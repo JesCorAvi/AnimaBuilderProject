@@ -1,12 +1,13 @@
 {
+  "mode": "column_aware_blocks_v2",
   "pdfsIndexed": 10,
-  "pagesIndexed": 1462,
+  "pagesIndexed": 1368,
   "matches": {
-    "advantages": "143/292",
-    "psychic_powers": "119/125",
-    "ki_and_nemesis": "61/71",
-    "spells_enriched": "92/640",
-    "martial_arts_ars": "105/145",
-    "races": "10/21"
+    "advantages": "132/292",
+    "psychic_powers": "41/125",
+    "ki_and_nemesis": "59/71",
+    "spells_enriched": "78/640",
+    "martial_arts_ars": "98/145",
+    "races": "6/21"
   }
 }

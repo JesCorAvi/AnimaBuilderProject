@@ -1390,7 +1390,7 @@
       },
       "efecto": "Crea una fuente de luz en un punto u objeto determinado por el hechicero",
       "viasCerradas": [],
-      "descripcionPdf": "Crear Luz Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Crea una fuente de luz en un punto u objeto determinado por el hechicero. Grado Base Intermedio Avanzado Arcano Zeon 20 50 100 200 Int. R. 5 8 10 12 Base: 5 metros de zona iluminada. Intermedio: 25 metros de zona iluminada. Avanzado: 100 metros de zona iluminada.",
+      "descripcionPdf": "Crear Luz Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Crea una fuente de luz en un punto u objeto determinado por el hechicero. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 5 metros de zona iluminada. Intermedio: 25 metros de zona iluminada. Avanzado: 100 metros de zona iluminada. Arcano: 500 metros de zona iluminada.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 126
     },
@@ -1688,10 +1688,7 @@
         "arcano": "Daño 150."
       },
       "efecto": "Proyecta una descarga de energía mágica basada en luz. El ataque se realiza en la TA de Energía",
-      "viasCerradas": [],
-      "descripcionPdf": "Descarga de Luz Nivel: 22 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga de energía mágica basada en luz. El ataque se realiza en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon 50 90 120 150 Int. R. 6 9 12 15 Base: Daño 60. Intermedio: Daño 90. Avanzado: Daño 120. Arcano: Daño 150.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 127
+      "viasCerradas": []
     },
     {
       "fila": 16,
@@ -1840,7 +1837,7 @@
       },
       "efecto": "Detecta cualquier fuente de vida. El conjuro no dará más información que el número de seres vivos y el lugar exacto donde se encuentran con respecto al lanzador",
       "viasCerradas": [],
-      "descripcionPdf": "Detectar Vida Nivel: 32 Acción: Activa Tipo: Detección Efecto: Detecta cualquier fuente de vida. El conjuro no dará más información que el número de seres vivos y el lugar exacto donde se encuentran con respecto al lanzador. Grado Base Intermedio Avanzado Arcano Zeon 60 100 150 300 Int. R. 6 9 12 15 Base: Radio de 25 metros / RM 140.",
+      "descripcionPdf": "Detectar Vida Nivel: 32 Acción: Activa Tipo: Detección Efecto: Detecta cualquier fuente de vida. El conjuro no dará más información que el número de seres vivos y el lugar exacto donde se encuentran con respecto al lanzador. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Radio de 25 metros / RM 140. Intermedio: Radio de 50 metros / RM 180. Avanzado: Radio de 150 metros / RM 220.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 127
     },
@@ -2435,7 +2432,7 @@
       },
       "efecto": "Proyecta una descarga basada en luz. Ataca en la TA de Energía",
       "viasCerradas": [],
-      "descripcionPdf": "Luz Catastrófica Nivel: 72 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga basada en luz. Ataca en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon 140 180 240 350 Int. R. 10 12 14 16 Base: Daño 120 / 25 metros de radio. Intermedio: Daño 150 / 100 metros de radio. Avanzado: Daño 200 / 150 metros de radio.",
+      "descripcionPdf": "Luz Catastrófica Nivel: 72 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga basada en luz. Ataca en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Daño 120 / 25 metros de radio. Intermedio: Daño 150 / 100 metros de radio. Avanzado: Daño 200 / 150 metros de radio. Arcano: Daño 250 / 250 metros de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 130
     },
@@ -2882,7 +2879,7 @@
       },
       "efecto": "Oscurece completamente una zona. Todo lo que hay en su interior se percibe como en una noche cerrada y sin luna",
       "viasCerradas": [],
-      "descripcionPdf": "Crear Oscuridad Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Oscurece completamente una zona. Todo lo que hay en su interior se percibe como en una noche cerrada y sin luna. Grado Base Intermedio Avanzado Arcano Zeon 20 50 100 200 Int. R. 5 8 10 12 Base: 5 metros de radio. Intermedio: 25 metros de radio. Avanzado: 100 metros de radio.",
+      "descripcionPdf": "Crear Oscuridad Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Oscurece completamente una zona. Todo lo que hay en su interior se percibe como en una noche cerrada y sin luna. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 5 metros de radio. Intermedio: 25 metros de radio. Avanzado: 100 metros de radio. Arcano: 500 metros de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 132
     },
@@ -3180,10 +3177,7 @@
         "arcano": "Daño 150"
       },
       "efecto": "Proyecta una descarga mágica basada en oscuridad. El ataque se realiza en la TA de Energía",
-      "viasCerradas": [],
-      "descripcionPdf": "Descarga Oscura Nivel: 22 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga mágica basada en oscuridad. El ataque se realiza en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon 50 90 120 150 Int. R. 6 9 12 15 Base: Daño 60. Intermedio: Daño 90. Avanzado: Daño 120. Arcano: Daño 150.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 133
+      "viasCerradas": []
     },
     {
       "fila": 57,
@@ -3702,7 +3696,7 @@
       },
       "efecto": "Introduce algún tipo de sentimiento negativo, como odio, miedo o ira, en los individuos designados por el hechicero. El afectado puede repetir el control una vez al día.",
       "viasCerradas": [],
-      "descripcionPdf": "Crear Sentimientos Negativos Nivel: 58 Acción: Activa Tipo: Anímico Efecto: Introduce algún tipo de sentimiento negativo, como odio, miedo o ira, en los individuos designados por el hechicero. El afectado puede repetir el control una vez al día. Grado Base Intermedio Avanzado Arcano Zeon 100 180 240 300 Int. R.",
+      "descripcionPdf": "Crear Sentimientos Negativos Nivel: 58 Acción: Activa Tipo: Anímico Efecto: Introduce algún tipo de sentimiento negativo, como odio, miedo o ira, en los individuos designados por el hechicero. El afectado puede repetir el control una vez al día. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Radio de 20 metros / RM o RP 120. Intermedio: Radio de 100 metros / RM o RP 160.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 134
     },
@@ -3927,7 +3921,7 @@
       },
       "efecto": "Proyecta una descarga de energía basada en oscuridad. Ataca en la TA de Energía.",
       "viasCerradas": [],
-      "descripcionPdf": "Oscuridad Catastrófica Nivel: 72 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga de energía basada en oscuridad. Ataca en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon 140 180 240 350 Int. R. 10 12 14 16 Base: Daño 120 / 25 metros de radio. Intermedio: Daño 150 / 100 metros de radio.",
+      "descripcionPdf": "Oscuridad Catastrófica Nivel: 72 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga de energía basada en oscuridad. Ataca en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Daño 120 / 25 metros de radio. Intermedio: Daño 150 / 100 metros de radio. Avanzado: Daño 200 / 150 metros de radio. Arcano: Daño 250 / 250 metros de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 135
     },
@@ -4374,7 +4368,7 @@
       },
       "efecto": "Crea un objeto de naturaleza simple, cuya presencia no podrá ser mayor a 25",
       "viasCerradas": [],
-      "descripcionPdf": "Creación Menor Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Crea un objeto de naturaleza simple, cuya presencia no podrá ser mayor de 25. Grado Base Intermedio Avanzado Arcano Zeon 30 80 100 120 Int. R. 5 8 10 12 Base: 1 objeto / presencia máxima 25. Intermedio: 5 objetos / presencia máxima 25. Avanzado: 1 objetos / presencia máxima 30.",
+      "descripcionPdf": "Creación Menor Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Crea un objeto de naturaleza simple, cuya presencia no podrá ser mayor de 25. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 1 objeto / presencia máxima 25. Intermedio: 5 objetos / presencia máxima 25. Avanzado: 1 objetos / presencia máxima 30. Arcano: 5 objetos / presencia máxima 25.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 137
     },
@@ -4451,7 +4445,7 @@
       },
       "efecto": "Crea intensidades de uno de los tres tipos de energía existentes: frío, fuego o electricidad.",
       "viasCerradas": [],
-      "descripcionPdf": "Crear Energía Nivel: 8 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de uno de los tres tipos de energía existentes: frío, fuego o electricidad. Grado Base Intermedio Avanzado Arcano Zeon 40 150 200 250 Int. R. 5 8 10 12 Base: 1 intensidad. Intermedio: 5 intensidades. Avanzado: 10 intensidades. Arcano: 20 intensidades.",
+      "descripcionPdf": "Crear Energía Nivel: 8 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de uno de los tres tipos de energía existentes: frío, fuego o electricidad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 1 intensidad. Intermedio: 5 intensidades. Avanzado: 10 intensidades. Arcano: 20 intensidades.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 137
     },
@@ -4602,7 +4596,7 @@
       },
       "efecto": "Forma una barrera de energía que protege frente a cualquier fuente de ataque.",
       "viasCerradas": [],
-      "descripcionPdf": "Escudo Real Nivel: 18 Acción: Pasiva Tipo: Defensa Efecto: Forma una barrera de energía que protege frente a cualquier fuente de ataque. Grado Base Intermedio Avanzado Arcano Zeon 40 150 260 400 Int. R. 6 8 10 12 Base: 500 Puntos de Resistencia. Intermedio: 3.000 Puntos de Resistencia. Avanzado: 5.000 Puntos de Resistencia.",
+      "descripcionPdf": "Escudo Real Nivel: 18 Acción: Pasiva Tipo: Defensa Efecto: Forma una barrera de energía que protege frente a cualquier fuente de ataque. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 500 Puntos de Resistencia. Intermedio: 3.000 Puntos de Resistencia. Avanzado: 5.000 Puntos de Resistencia. Arcano: 10.000 Puntos de Resistencia.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 137
     },
@@ -5863,7 +5857,7 @@
       },
       "efecto": "Altera la solidez de un objeto. Cualquier cuerpo afectado perderá automáticamente su barrera de daño y, en caso de ser un arma o una armadura, reducirá su entereza",
       "viasCerradas": [],
-      "descripcionPdf": "Fragilidad Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Altera la solidez de un objeto, disminuyendo su resistencia y volviéndolo quebradizo. Cualquier cuerpo afectado perderá automáticamente su barrera de daño y, en el caso de que sea un arma o una armadura, reducirá su entereza.",
+      "descripcionPdf": "Fragilidad Nivel: 2 Acción: Activa Tipo: Efecto Efecto: Altera la solidez de un objeto, disminuyendo su resistencia y volviéndolo quebradizo. Cualquier cuerpo afectado perderá automáticamente su barrera de daño y, en el caso de que sea un arma o una armadura, reducirá su entereza. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: -2 a su entereza / Presencia máxima afectable 30.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 142
     },
@@ -5903,7 +5897,7 @@
       },
       "efecto": "Desmantela un objeto que esté formado por varias partes. Sólo afecta a cosas inanimadas.",
       "viasCerradas": [],
-      "descripcionPdf": "Desmantelar Nivel: 6 Acción: Activa Tipo: Efecto Efecto: Desmantela un objeto que esté formado por varias piezas. Solo afecta a cosas inanimadas. Grado Base Intermedio Avanzado Arcano Zeon 40 80 120 150 Int. R. 5 8 10 12 Base: Presencia máxima 20. Intermedio: Presencia máxima 40. Avanzado: Presencia máxima 60.",
+      "descripcionPdf": "Desmantelar Nivel: 6 Acción: Activa Tipo: Efecto Efecto: Desmantela un objeto que esté formado por varias piezas. Solo afecta a cosas inanimadas. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Presencia máxima 20. Intermedio: Presencia máxima 40. Avanzado: Presencia máxima 60. Arcano: Presencia máxima 80.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 142
     },
@@ -5980,7 +5974,7 @@
       },
       "efecto": "Afecta a la esencia de un objeto sin vida, destruyéndolo completamente, siempre que su presencia no sea superior a lo permitido por el grado del conjuro",
       "viasCerradas": [],
-      "descripcionPdf": "Destrucción Menor Nivel: 10 Acción: Activa Tipo: Efecto Coste: 50 Efecto: Afecta a la esencia de un objeto sin vida, destruyéndolo completamente, siempre que su presencia no sea superior a lo permitido por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon 50 90 140 180 Int. R. 6 9 11 13 Base: Presencia máxima 20.",
+      "descripcionPdf": "Destrucción Menor Nivel: 10 Acción: Activa Tipo: Efecto Coste: 50 Efecto: Afecta a la esencia de un objeto sin vida, destruyéndolo completamente, siempre que su presencia no sea superior a lo permitido por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Presencia máxima 20. Intermedio: Presencia máxima 40. Avanzado: Presencia máxima 60. Arcano: Presencia máxima 80.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 143
     },
@@ -6093,10 +6087,7 @@
         "arcano": "Valor zeónico 350"
       },
       "efecto": "Destruye un sortilegio hasta cierto valor de Zeon. Dado que es un conjuro pasivo, puede emplearse para anular cualquier hechizo que se lance en el mismo asalto.",
-      "viasCerradas": [],
-      "descripcionPdf": "Destrucción de Magia Nivel: 18 Acción: Pasiva Tipo: Efecto Efecto: Destruye un sortilegio hasta cierto valor de Zeon. Dado que es un conjuro pasivo, puede emplearse para anular cualquier hechizo que se lance en el mismo asalto en el que se usa la Destrucción de Magia. Grado Base Intermedio Avanzado Arcano Zeon 60 150 300 500 Int. R.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 143
+      "viasCerradas": []
     },
     {
       "fila": 137,
@@ -6170,10 +6161,7 @@
         "arcano": "Dificultad Inhumana (320)"
       },
       "efecto": "Este hechizo deshace las energías matriciales de un poder psíquico. Dado que es pasivo, puede emplearse para anular cualquier poder lanzado en el mismo turno.",
-      "viasCerradas": [],
-      "descripcionPdf": "Destrucción de Matrices Nivel: 22 Acción: Pasivo Tipo: Efecto Efecto: Este hechizo deshace las energías matriciales de un poder psíquico. Dado que es un conjuro pasivo, puede emplearse para anular cualquier poder psíquico que se utilice en el mismo asalto en que se usa la destrucción de Matrices.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 144
+      "viasCerradas": []
     },
     {
       "fila": 139,
@@ -6322,7 +6310,7 @@
       },
       "efecto": "Arrebata los sentidos de un individuo que no supere la RM. El brujo es quien decide qué sentidos son afectados.",
       "viasCerradas": [],
-      "descripcionPdf": "Destrucción de Sentidos Nivel: 32 Acción: Activa Tipo: Anímico Coste: 100 Efecto: El brujo arrebata los sentidos de un individuo que no supere una RM contra 100. El mago es quien decide de cuáles despojar. Grado Base Intermedio Avanzado Arcano Zeon 100 140 200 280 Int. R. 8 10 12 15 Base: 100 RM. Intermedio: 120 RM. Avanzado: 140 RM.",
+      "descripcionPdf": "Destrucción de Sentidos Nivel: 32 Acción: Activa Tipo: Anímico Coste: 100 Efecto: El brujo arrebata los sentidos de un individuo que no supere una RM contra 100. El mago es quien decide de cuáles despojar. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 100 RM. Intermedio: 120 RM. Avanzado: 140 RM. Arcano: 180 RM.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 144
     },
@@ -6361,10 +6349,7 @@
         "arcano": "Daño 250"
       },
       "efecto": "Proyecta una descarga mística, que ataca en la TA de Energía.",
-      "viasCerradas": [],
-      "descripcionPdf": "Descarga Nivel: 36 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga mística. El ataque se realiza en la TA de energía. Grado Base Intermedio Avanzado Arcano Zeon 80 140 220 300 Int. R. 6 9 12 15 Base: Daño 100. Intermedio: Daño 150. Avanzado: Daño 200. Arcano: Daño 250.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 144
+      "viasCerradas": []
     },
     {
       "fila": 144,
@@ -6439,7 +6424,7 @@
       },
       "efecto": "El afectado disminuirá todas sus resistencias en una cantidad equivalente a la cifra por la que no supere la RM del conjuro",
       "viasCerradas": [],
-      "descripcionPdf": "Destruir Resistencias Nivel: 40 Acción: Activa Tipo: Anímico Efecto: El afectado por este conjuro disminuirá todas sus Resistencias, en una cantidad equivalente a la cifra por la que no supere la RM. Grado Base Intermedio Avanzado Arcano Zeon 80 160 240 300 Int. R. 7 9 12 15 Base: RM 120. Intermedio: RM 160. Avanzado: RM 200.",
+      "descripcionPdf": "Destruir Resistencias Nivel: 40 Acción: Activa Tipo: Anímico Efecto: El afectado por este conjuro disminuirá todas sus Resistencias, en una cantidad equivalente a la cifra por la que no supere la RM. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 120. Intermedio: RM 160. Avanzado: RM 200. Arcano: RM 240.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 144
     },
@@ -6516,7 +6501,7 @@
       },
       "efecto": "Desencadena una cúpula de energía sobrenatural, que estalla en un área. El ataque se realiza en la TA de Energía, y no es posible seleccionar blancos.",
       "viasCerradas": [],
-      "descripcionPdf": "Cúpula de Destrucción Nivel: 46 Acción: Activa Tipo: Ataque Efecto: Desencadena una cúpula de energía sobrenatural, que estalla en un área. El ataque se realiza en la TA de energía y no es posible seleccionar blancos en su interior. Grado Base Intermedio Avanzado Arcano Zeon 100 180 240 300 Int. R.",
+      "descripcionPdf": "Cúpula de Destrucción Nivel: 46 Acción: Activa Tipo: Ataque Efecto: Desencadena una cúpula de energía sobrenatural, que estalla en un área. El ataque se realiza en la TA de energía y no es posible seleccionar blancos en su interior. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 10 metros de radio / Daño 80. Intermedio: 50 metros de radio / Daño 120. Avanzado: 100 metros de radio / Daño 160.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 144
     },
@@ -6630,7 +6615,7 @@
       },
       "efecto": "Afecta a los recuerdos de un individuo, haciéndole olvidar todo lo que el hechicero desee. No influye en las habilidades, sólo en la memoria consciente.",
       "viasCerradas": [],
-      "descripcionPdf": "Destruir Recuerdos Nivel: 52 Acción: Activa Tipo: Anímico Efecto: Afecta a los recuerdos de un individuo, haciéndole olvidar todo lo que el hechicero desee. Este conjuro no influye en las habilidades de un personaje, sólo a su memoria consciente. Grado Base Intermedio Avanzado Arcano Zeon 140 180 240 300 Int. R.",
+      "descripcionPdf": "Destruir Recuerdos Nivel: 52 Acción: Activa Tipo: Anímico Efecto: Afecta a los recuerdos de un individuo, haciéndole olvidar todo lo que el hechicero desee. Este conjuro no influye en las habilidades de un personaje, sólo a su memoria consciente. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM o RP 100. Intermedio: RM o RP 120. Avanzado: RM o RP 160. Arcano: RM o RP 200.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 145
     },
@@ -6781,7 +6766,7 @@
       },
       "efecto": "Proyecta una poderosa descarga mística. El ataque se realiza en la TA de Energía.",
       "viasCerradas": [],
-      "descripcionPdf": "Descarga Mayor Nivel: 62 Acción: Activa Tipo: Ataque Efecto: Proyecta una poderosa descarga mística. El ataque se realiza en la TA de energía. Grado Base Intermedio Avanzado Arcano Zeon 150 300 450 600 Int. R. 8 10 13 16 Base: Daño 150. Intermedio: Daño 300. Avanzado: Daño 450. Arcano: Daño 600.",
+      "descripcionPdf": "Descarga Mayor Nivel: 62 Acción: Activa Tipo: Ataque Efecto: Proyecta una poderosa descarga mística. El ataque se realiza en la TA de energía. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Daño 150. Intermedio: Daño 300. Avanzado: Daño 450. Arcano: Daño 600.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 145
     },
@@ -7450,7 +7435,7 @@
       },
       "efecto": "Reduce el peso de un cuerpo material orgánico o inorgánico hasta un mínimo de 1 kilogramo.",
       "viasCerradas": [],
-      "descripcionPdf": "Reducir Peso Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Reduce el peso de un cuerpo material orgánico o inorgánico hasta un mínimo de 1 kilogramo. Grado Base Intermedio Avanzado Arcano Zeon 40 140 240 350 Int. R. 5 8 10 12 Base: -20 Kg. Intermedio: -150 Kg. Avanzado: -300 Kg. Arcano: -500 Kg.",
+      "descripcionPdf": "Reducir Peso Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Reduce el peso de un cuerpo material orgánico o inorgánico hasta un mínimo de 1 kilogramo. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: -20 Kg. Intermedio: -150 Kg. Avanzado: -300 Kg. Arcano: -500 Kg.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 148
     },
@@ -7675,9 +7660,9 @@
       },
       "efecto": "Otorga al afectado la capacidad de moverse con un Tipo de Vuelo místico determinado por el grado del conjuro.",
       "viasCerradas": [],
-      "descripcionPdf": "Vuelo Representa que el personaje tiene ya un completo control de su masa, pudiendo moverse libremente por el aire de la misma forma que lo haría por el suelo. Esta habilidad permite alcanzar un Tipo de vuelo equivalente a su Movimiento, en lugar de estar limitado a una cuarta parte como en la Levitación.",
+      "descripcionPdf": "Vuelo Nivel: 70-80 Acción: Activa Tipo: Efecto Efecto: Otorga al afectado la capacidad de moverse por el aire a voluntad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Tipo de Vuelo Místico 8. Intermedio: Tipo de Vuelo Místico 10. Avanzado: Tipo de Vuelo Místico 12. Arcano: Tipo de Vuelo Místico 14.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 104
+      "paginaPdf": 190
     },
     {
       "fila": 180,
@@ -7715,7 +7700,7 @@
       },
       "efecto": "Aumenta la capacidad de reacción de un sujeto, otorgándole un bono a su turno. A partir de turno 200, este incremento se reduce a la mitad.",
       "viasCerradas": [],
-      "descripcionPdf": "Incremento de Reacción Nivel: 32 Acción: Activa Efecto: Aumenta la capacidad de reacción de un sujeto, otorgándole un bono a su turno. A partir de turno 200, este incremento se reduce a la mitad. Grado Base Intermedio Avanzado Arcano Zeon 60 90 120 150 Int. R. 6 9 12 15 Base: +30 al turno. Intermedio: +60 al turno. Avanzado: +90 al turno.",
+      "descripcionPdf": "Incremento de Reacción Nivel: 32 Acción: Activa Efecto: Aumenta la capacidad de reacción de un sujeto, otorgándole un bono a su turno. A partir de turno 200, este incremento se reduce a la mitad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +30 al turno. Intermedio: +60 al turno. Avanzado: +90 al turno. Arcano: +120 al turno.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 149
     },
@@ -8014,7 +7999,7 @@
       },
       "efecto": "Permite controlar la forma y dirección de una fuente eléctrica. Si se trata de un ser basado naturalmente en electricidad, el mago podrá controlarlo si este no supera una RM",
       "viasCerradas": [],
-      "descripcionPdf": "Control de la Electricidad Nivel: 60 Acción: Activa Tipo: Efecto, Anímico Efecto: Permite controlar la forma y dirección de una fuente eléctrica. Si se trata de un ser basado naturalmente en electricidad, el mago podrá controlarlo si este no supera una RM. Grado Base Intermedio Avanzado Arcano Zeon 80 150 240 350 Int. R.",
+      "descripcionPdf": "Control de la Electricidad Nivel: 60 Acción: Activa Tipo: Efecto, Anímico Efecto: Permite controlar la forma y dirección de una fuente eléctrica. Si se trata de un ser basado naturalmente en electricidad, el mago podrá controlarlo si este no supera una RM. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 120 / 5 intensidades. Intermedio: RM 160 / 15 intensidades. Avanzado: RM 180 / 25 intensidades.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 150
     },
@@ -8535,7 +8520,7 @@
       },
       "efecto": "Crea intensidades de frío o hielo. Mientras se mantenga el conjuro, la temperatura se conservará.",
       "viasCerradas": [],
-      "descripcionPdf": "Crear Frío Nivel: 6 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de frío o hielo. Mientras se mantenga el conjuro, la temperatura se conservará. Grado Base Intermedio Avanzado Arcano Zeon 30 50 90 140 Int. R. 5 7 10 12 Base: 1 Intensidad. Intermedio: 3 Intensidades. Avanzado: 5 Intensidades. Arcano: 8 Intensidades.",
+      "descripcionPdf": "Crear Frío Nivel: 6 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de frío o hielo. Mientras se mantenga el conjuro, la temperatura se conservará. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 1 Intensidad. Intermedio: 3 Intensidades. Avanzado: 5 Intensidades. Arcano: 8 Intensidades.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 152
     },
@@ -8760,7 +8745,7 @@
       },
       "efecto": "Este hechizo hiela los sentimientos de una persona, otorgándole inmunidad psicológica contra todos los estados emocionales.",
       "viasCerradas": [],
-      "descripcionPdf": "Congelar las Emociones Nivel: 26 Acción: Activa Tipo: Efecto Efecto: Este hechizo hiela los sentimientos de una persona, otorgándole inmunidad psicológica contra todos los estados emocionales. Grado Base Intermedio Avanzado Arcano Zeon 60 90 120 150 Int. R. 6 9 12 15 Base: Afecta a estados naturales.",
+      "descripcionPdf": "Congelar las Emociones Nivel: 26 Acción: Activa Tipo: Efecto Efecto: Este hechizo hiela los sentimientos de una persona, otorgándole inmunidad psicológica contra todos los estados emocionales. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Afecta a estados naturales. Intermedio: Como en grado base, pero el afectado deja de sentir también dolor.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 152
     },
@@ -8948,7 +8933,7 @@
       },
       "efecto": "Produce una potente descarga de hielo capaz de dañar energía. El lanzador puede elegir libremente entre atacar en Frío o en Penetrantes.",
       "viasCerradas": [],
-      "descripcionPdf": "Ataque de Hielo Nivel: 42 Acción: Activa Tipo: Ataque Efecto: Produce una potente descarga de hielo capaz de dañar energía. El lanzador puede elegir libremente entre atacar en Frío o en Penetrantes. Grado Base Intermedio Avanzado Arcano Zeon 80 160 240 300 Int. R. 6 9 12 15 Base: Daño 100. Intermedio: Daño 150. Avanzado: Daño 200.",
+      "descripcionPdf": "Ataque de Hielo Nivel: 42 Acción: Activa Tipo: Ataque Efecto: Produce una potente descarga de hielo capaz de dañar energía.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 153
     },
@@ -9617,7 +9602,7 @@
       },
       "efecto": "Crea intensidades de fuego. Mientras se mantenga el conjuro, la temperatura se mantendrá",
       "viasCerradas": [],
-      "descripcionPdf": "Crear Fuego Nivel: 6 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de fuego. Mientras se mantenga el conjuro, la temperatura se conservará. Grado Base Intermedio Avanzado Arcano Zeon 30 80 100 120 Int. R. 5 8 10 12 Base: 1 intensidad de fuego. Intermedio: 6 intensidades de fuego. Avanzado: 8 intensidades de fuego.",
+      "descripcionPdf": "Crear Fuego Nivel: 6 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de fuego. Mientras se mantenga el conjuro, la temperatura se conservará. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 1 intensidad de fuego. Intermedio: 6 intensidades de fuego. Avanzado: 8 intensidades de fuego. Arcano: 10 intensidades de fuego.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 156
     },
@@ -9768,7 +9753,7 @@
       },
       "efecto": "Proyecta un ataque ígneo que estalla en un área. No es posible seleccionar blancos en el interior de la explosión. Ataca en la TA de calor",
       "viasCerradas": [],
-      "descripcionPdf": "Bola de Fuego Nivel: 16 Acción: Activa Tipo: Ataque Efecto: Proyecta un ataque ígneo que estalla en un área. No es posible seleccionar blancos en el interior de la explosión. Ataca en la TA de calor. Grado Base Intermedio Avanzado Arcano Zeon 50 100 160 250 Int. R. 6 9 12 15 Base: Daño base 50 / Área de 5 metros de radio.",
+      "descripcionPdf": "Bola de Fuego Nivel: 16 Acción: Activa Tipo: Ataque Efecto: Proyecta un ataque ígneo que estalla en un área. No es posible seleccionar blancos en el interior de la explosión. Ataca en la TA de calor. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Daño base 50 / Área de 5 metros de radio. Intermedio: Daño base 100 / Área de 25 metros de radio. Avanzado: Daño base 140 / Área de 80 metros de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 157
     },
@@ -10807,7 +10792,7 @@
       },
       "efecto": "Incrementa el peso de un cuerpo, ya sea orgánico o inorgánico",
       "viasCerradas": [],
-      "descripcionPdf": "Aumentar Peso Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Incrementa el peso de un cuerpo físico ya sea orgánico o inorganico. Grado Base Intermedio Avanzado Arcano Zeon 40 120 200 320 Int. R. 5 8 10 12 Base: +20 kilogramos. Intermedio: +120 kilogramos. Avanzado: +200 kilogramos. Arcano: +300 kilogramos.",
+      "descripcionPdf": "Aumentar Peso Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Incrementa el peso de un cuerpo físico ya sea orgánico o inorganico. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +20 kilogramos. Intermedio: +120 kilogramos. Avanzado: +200 kilogramos. Arcano: +300 kilogramos.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 160
     },
@@ -11143,9 +11128,9 @@
       },
       "efecto": "Mediante la magia, el brujo incrementa la capacidad de un cuerpo para romper cosas.",
       "viasCerradas": [],
-      "descripcionPdf": "rotura Este efecto suma una cantidad a la rotura del arma del personaje. Rotura Primario Secundario CM Mant. Nv +5 1 2 5 1 +10 2 4 10 1 +15 4 6 15 2 +20 6 9 20 3 +25 8 11 25 4 2 +30 12 15 30 5 2 +35 14 18 35 6 2 +40 18 22 40 8 3 Car. primaria: Fuerza Elementos afines: Tierra, Fuego Car.",
+      "descripcionPdf": "Rotura Nivel: 40 Acción: Activa Tipo: Efecto Efecto: Mediante la magia, el brujo incrementa la capacidad de un cuerpo para romper cosas. A efectos de juego, la rotura del objeto o arma sobre el que se lance. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +4 a la rotura. Intermedio: +8 a la rotura. Avanzado: +12 a la rotura. Arcano: +15 a la rotura.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 111
+      "paginaPdf": 161
     },
     {
       "fila": 276,
@@ -12996,7 +12981,7 @@
       },
       "efecto": "Crea un olor ilusorio. El conjuro afectará en radio a aquellos sujetos que no superen una RM. El hechicero puede elegir quién huele el aroma dentro del área y quién no.",
       "viasCerradas": [],
-      "descripcionPdf": "Ilusión Olfativa Nivel: 6 Acción: Activa Tipo: Automático Efecto: Crea un olor ilusorio. El conjuro afectará en radio a aquellos sujetos que no superen una RM. El hechicero puede elegir quién huele el aroma dentro del área y quién no. Grado Base Intermedio Avanzado Arcano Zeon 30 50 90 120 Int. R.",
+      "descripcionPdf": "Ilusión Olfativa Nivel: 6 Acción: Activa Tipo: Automático Efecto: Crea un olor ilusorio. El conjuro afectará en radio a aquellos sujetos que no superen una RM. El hechicero puede elegir quién huele el aroma dentro del área y quién no. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 100 / radio de 20 metros. Intermedio: RM 120 / radio de 50 metros. Avanzado: RM 140 / radio de 100 metros.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 169
     },
@@ -13110,7 +13095,7 @@
       },
       "efecto": "Otorga al brujo la capacidad de sentir las Ilusiónes en un radio. Mientras esté activa la detección, cualquier conjuro de esta via será automáticamente revelado al hechicero.",
       "viasCerradas": [],
-      "descripcionPdf": "Detectar Ilusiones Nivel: 16 Acción: Activa Tipo: Automático Efecto: Otorga al brujo la capacidad de sentir las ilusiones en un radio. Mientras esté activa la detección, cualquier conjuro de esta vía será automáticamente revelado al hechicero. Grado Base Intermedio Avanzado Arcano Zeon 60 160 200 240 Int. R.",
+      "descripcionPdf": "Detectar Ilusiones Nivel: 16 Acción: Activa Tipo: Automático Efecto: Otorga al brujo la capacidad de sentir las ilusiones en un radio. Mientras esté activa la detección, cualquier conjuro de esta vía será automáticamente revelado al hechicero. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Afecta a conjuros de grado base. Intermedio: Afecta a conjuros de grado intermedio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 170
     },
@@ -13594,7 +13579,7 @@
       },
       "efecto": "Destruye un conjruo activo que pertenezca a la vía de ilusión.",
       "viasCerradas": [],
-      "descripcionPdf": "Destruir Ilusiones Nivel: 60 Acción: Activa Tipo: Efecto Efecto: Destruye un conjuro activo que pertenezca a la vía de Ilusión. Grado Base Intermedio Avanzado Arcano Zeon 80 180 300 500 Int. R. 7 10 12 15 Base: Zeón máximo 80. Intermedio: Zeón máximo 140. Avanzado: Zeón máximo 200. Arcano: Zeón máximo 300.",
+      "descripcionPdf": "Destruir Ilusiones Nivel: 60 Acción: Activa Tipo: Efecto Efecto: Destruye un conjuro activo que pertenezca a la vía de Ilusión. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Zeón máximo 80. Intermedio: Zeón máximo 140. Avanzado: Zeón máximo 200. Arcano: Zeón máximo 300.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 171
     },
@@ -14114,10 +14099,7 @@
         "arcano": "Permite ver toda clase de ser espiritual o sobrenatural"
       },
       "efecto": "Permite ver ciertas clases de seres espirituales invisibles al ojo humano.",
-      "viasCerradas": [],
-      "descripcionPdf": "ión de Sentidos 86 Libre Acceso (1-90) 88 Inexistencia 90 Engañar a la Muerte 92 Libre Acceso (1-100) 94 Mundo de Mentiras 96 Libre Acceso (1-100) 98 La Falsa Realidad 100 Nigromancia Sentir la Muerte 2 Libre Acceso (1-10) 4 Ver el Más Allá 6 Dominar a los Carroñeros 8 Escudo Espectral 10 Drenar Vida 12 Libre Acceso (1-20) 14 Detección Nigromá",
-      "fuentePdf": "anima_Complemento_Web_Anima_Vol_1.pdf",
-      "paginaPdf": 17
+      "viasCerradas": []
     },
     {
       "fila": 359,
@@ -14266,7 +14248,7 @@
       },
       "efecto": "Permite al nigromante detectar la presencia de cualquier criatura viva o muerta que se encuentre cerca de él. Para resistirse a sus efectos, hay que superar una RM.",
       "viasCerradas": [],
-      "descripcionPdf": "Detección Nigromántica Nivel: 16 Acción: Activa Tipo: Detección Efecto: Permite al nigromante detectar la presencia de cualquier criatura viva o muerta que se encuentre cerca de él. Para resistirse a sus efectos, hay que superar una RM. Grado Base Intermedio Avanzado Arcano Zeon 50 80 100 120 Int. R.",
+      "descripcionPdf": "Detección Nigromántica Nivel: 16 Acción: Activa Tipo: Detección Efecto: Permite al nigromante detectar la presencia de cualquier criatura viva o muerta que se encuentre cerca de él. Para resistirse a sus efectos, hay que superar una RM. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 120 / 20 metros de radio. Intermedio: RM 160 / 50 metros de radio. Avanzado: RM 200 / 100 metros de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 174
     },
@@ -14380,7 +14362,7 @@
       },
       "efecto": "Hace recuperar puntos de vida a una criatura nigromántica. No tiene ningún efecto sobre seres vivos.",
       "viasCerradas": [],
-      "descripcionPdf": "Necromitud Nivel: 22 Acción: Activa Tipo: Efecto Efecto: Hace recuperar puntos de vida a una criatura nigromántica. No tiene ningún efecto sobre seres vivos. Grado Base Intermedio Avanzado Arcano Zeon 80 100 120 140 Int. R. 8 10 12 14 Base: 50 puntos de vida. Intermedio: 100 puntos de vida. Avanzado: 150 puntos de vida.",
+      "descripcionPdf": "Necromitud Nivel: 22 Acción: Activa Tipo: Efecto Efecto: Hace recuperar puntos de vida a una criatura nigromántica. No tiene ningún efecto sobre seres vivos. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 50 puntos de vida. Intermedio: 100 puntos de vida. Avanzado: 150 puntos de vida. Arcano: 250 puntos de vida.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 174
     },
@@ -14420,7 +14402,7 @@
       },
       "efecto": "Proyecta una potente descarga nigromántica. El ataque se realiza en la TA de energía.",
       "viasCerradas": [],
-      "descripcionPdf": "Descarga de Muerte Nivel: 26 Acción: Activa Tipo: Ataque Efecto: Proyecta una potente descarga nigromántica. El ataque se realiza en la TA de energía. Grado Base Intermedio Avanzado Arcano Zeon 60 90 120 150 Int. R. 6 9 12 15 Base: Daño 80. Intermedio: Daño 100. Avanzado: Daño 140. Arcano: Daño 180.",
+      "descripcionPdf": "Descarga de Muerte Nivel: 26 Acción: Activa Tipo: Ataque Efecto: Proyecta una potente descarga nigromántica. El ataque se realiza en la TA de energía. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Daño 80. Intermedio: Daño 100. Avanzado: Daño 140. Arcano: Daño 180.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 174
     },
@@ -14718,10 +14700,7 @@
         "arcano": "5.000 puntos de Resistencia"
       },
       "efecto": "Empleando la esencia de almas muertas, forma un escudo de energía que protege frente a cualquier clase de ataque.",
-      "viasCerradas": [],
-      "descripcionPdf": "Escudo Nigromántico Nivel: 46 Acción: Pasiva Tipo: Defensa Efecto: Empleando la esencia de almas muertas, forma un escudo de energía que protege frente a cualquier clase de ataque. Grado Base Intermedio Avanzado Arcano Zeon 80 160 240 300 Int. R. 9 11 13 15 Base: 1.000 puntos de Resistencia. Intermedio: 2.000 puntos de Resistencia.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 176
+      "viasCerradas": []
     },
     {
       "fila": 375,
@@ -14833,7 +14812,7 @@
       },
       "efecto": "El cuerpo físico del nigromante se convierte en una crepitante masa espectral, que daña la esencia de cualquier ser vivo que se ponga en contacto con ella.",
       "viasCerradas": [],
-      "descripcionPdf": "Forma Espectral Nivel: 52 Acción: Activa Tipo: Efecto Efecto: El cuerpo físico del nigromante se convierte en una crepitante masa espectral, que daña la esencia de cualquier ser vivo que se ponga en contacto con ella. Grado Base Intermedio Avanzado Arcano Zeon 100 180 240 300 Int. R.",
+      "descripcionPdf": "Forma Espectral Nivel: 52 Acción: Activa Tipo: Efecto Efecto: El cuerpo físico del nigromante se convierte en una crepitante masa espectral, que daña la esencia de cualquier ser vivo que se ponga en contacto con ella. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: El brujo es inmaterial y sólo puede ser dañado por ataques que afecten energía.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 176
     },
@@ -15579,9 +15558,9 @@
         "Destrucción",
         "Fuego"
       ],
-      "descripcionPdf": "Apertura Atar Detección de Magia Detener Caída Deshacer Escritura Mensaje Estático Cambiar de Color Nivel 10-20 Crear Sonidos Recrear Imagen Encantar Respirar Líquidos Trepar Niebla Zona Resbaladiza Reparación Pasar Sin Dejar Marca Atraer Alimañas Menores Bolsa Infinita Inhumanidad Nivel 20-30 Nubes Causar Miedo Protección Mágica Escudo Mágico Celeridad Ser",
+      "descripcionPdf": "Apertura Nivel: 1-10 Acción: Activa Tipo: Efecto Efecto: Permite abrir cualquier puerta cerrada utilizando una habilidad final en Cerrajería determinada por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 80 en Cerrajería. Intermedio: 140 en Cerrajería. Avanzado: 240 en Cerrajería. Arcano: 280 en Cerrajería.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 180
     },
     {
       "fila": 399,
@@ -15816,7 +15795,7 @@
       "viasCerradas": [
         "Agua"
       ],
-      "descripcionPdf": "Crear Llamas Nivel: 1-10 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de fuego en una materia que sea naturalmente inflamable. Si prende, no será necesario mantener el conjuro. Grado Base Intermedio Avanzado Arcano Zeon 40 80 110 130 Int. R. 6 8 10 12 Base: 1 intensidad. Intermedio: 3 intensidades. Avanzado: 6 intensidades.",
+      "descripcionPdf": "Crear Llamas Nivel: 1-10 Acción: Activa Tipo: Efecto Efecto: Crea intensidades de fuego en una materia que sea naturalmente inflamable. Si prende, no será necesario mantener el conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 1 intensidad. Intermedio: 3 intensidades. Avanzado: 6 intensidades. Arcano: 9 intensidades.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 180
     },
@@ -15975,9 +15954,9 @@
       "viasCerradas": [
         "Tierra"
       ],
-      "descripcionPdf": "Saltar Trepar Sociales Estilo Intimidar Liderazgo Persuasión Subterfugio Cerrajería Disfraz Ocultarse Robo Sigilo Trampería Venenos Perceptivas Advertir Buscar Rastrear Intelectuales Animales Ciencia Herbolaria Historia Medicina Memorizar Navegación Ocultismo Tasación Valoración mágica Vigor Frialdad Proezas de fuerza Resistir el dolor Creativas Arte Baile F",
+      "descripcionPdf": "Saltar Nivel: 1-10 Acción: Activa Tipo: Efecto Efecto: El individuo afectado por este hechizo aumenta sobrenaturalmente su capacidad de saltar. El conjuro añade un bono a la base de la habilidad secundaria Saltar. Grado Base Intermedio Avanzado Arcano Zeon Int.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 15
+      "paginaPdf": 180
     },
     {
       "fila": 409,
@@ -16056,9 +16035,9 @@
       "viasCerradas": [
         "Destrucción"
       ],
-      "descripcionPdf": "Crear Sonidos Recrear Imagen Encantar Respirar Líquidos Trepar Niebla Zona Resbaladiza Reparación Pasar Sin Dejar Marca Atraer Alimañas Menores Bolsa Infinita Inhumanidad Nivel 20-30 Nubes Causar Miedo Protección Mágica Escudo Mágico Celeridad Serenidad Red Comprensión de Idiomas Levitación Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30",
+      "descripcionPdf": "Crear Sonidos Nivel: 10-20 Acción: Activa Tipo: Efecto Efecto: Crea un sonido en un lugar determinado. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: A 50 metros. Intermedio: A 200 metros. Avanzado: A 500 metros. Arcano: A 1 kilómetro.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 181
     },
     {
       "fila": 412,
@@ -16253,9 +16232,9 @@
       "viasCerradas": [
         "Aire"
       ],
-      "descripcionPdf": "Trepar Sociales Estilo Intimidar Liderazgo Persuasión Subterfugio Cerrajería Disfraz Ocultarse Robo Sigilo Trampería Venenos Perceptivas Advertir Buscar Rastrear Intelectuales Animales Ciencia Herbolaria Historia Medicina Memorizar Navegación Ocultismo Tasación Valoración mágica Vigor Frialdad Proezas de fuerza Resistir el dolor Creativas Arte Baile Forja Mú",
+      "descripcionPdf": "Trepar Nivel: 10-20 Acción: Activa Tipo: Efecto Efecto: Este conjuro aumenta sobrenaturalmente la capacidad de escalar de un individuo, añadiendo un bono a la base de su habilidad secundaria Trepar. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +50 a Trepar. Intermedio: +100 a Trepar. Avanzado: +150 a Trepar / Permite alcanzar la dificultad de Inhumano en los controles.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 15
+      "paginaPdf": 181
     },
     {
       "fila": 417,
@@ -16485,9 +16464,9 @@
       "viasCerradas": [
         "Fuego"
       ],
-      "descripcionPdf": "Niebla Zona Resbaladiza Reparación Pasar Sin Dejar Marca Atraer Alimañas Menores Bolsa Infinita Inhumanidad Nivel 20-30 Nubes Causar Miedo Protección Mágica Escudo Mágico Celeridad Serenidad Red Comprensión de Idiomas Levitación Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30-40 Cerrar Realmente Purificación Cambio de Aspecto Modificar e",
+      "descripcionPdf": "Niebla Nivel: 10-20 Acción: Activa Tipo: Efecto Efecto: Forma niebla con una intensidad a discreción del lanzador. Permanecerá estática donde fue lanzada. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 100 metros de radio. Intermedio: 250 metros de radio. Avanzado: 500 metros de radio. Arcano: 1 kilómetro de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 181
     },
     {
       "fila": 424,
@@ -16645,9 +16624,9 @@
       "viasCerradas": [
         "Destrucción"
       ],
-      "descripcionPdf": "Escudo Mágico Celeridad Serenidad Red Comprensión de Idiomas Levitación Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30-40 Cerrar Realmente Purificación Cambio de Aspecto Modificar el Tamaño Invocar Agresividad Eliminar Conjuros Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir S",
+      "descripcionPdf": "Escudo Mágico Nivel: 20-30 Acción: Pasiva Tipo: Defensa Efecto: Crea un escudo mágico que protege al hechicero frente a cualquier tipo de ataque, incluyendo los de carácter sobrenatural. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 300 puntos de resistencia. Intermedio: 1.000 puntos de resistencia. Avanzado: 2.000 puntos de resistencia. Arcano: 3.000 puntos de resistencia.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 183
     },
     {
       "fila": 428,
@@ -16723,10 +16702,7 @@
         "arcano": "Afecta a cualquier idioma"
       },
       "efecto": "Este conjuro permite comprender temporalmente un lenguaje desconocido, tanto si es escrito como oral",
-      "viasCerradas": [],
-      "descripcionPdf": "Comprensión de Idiomas Levitación Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30-40 Cerrar Realmente Purificación Cambio de Aspecto Modificar el Tamaño Invocar Agresividad Eliminar Conjuros Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir Sentimientos Nivel 40-50 Anulación de",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "viasCerradas": []
     },
     {
       "fila": 430,
@@ -16767,9 +16743,9 @@
         "Tierra",
         "Fuego"
       ],
-      "descripcionPdf": "Nubes Causar Miedo Protección Mágica Escudo Mágico Celeridad Serenidad Red Comprensión de Idiomas Levitación Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30-40 Cerrar Realmente Purificación Cambio de Aspecto Modificar el Tamaño Invocar Agresividad Eliminar Conjuros Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Pr",
+      "descripcionPdf": "Nubes Nivel: 20-30 Acción: Activa Tipo: Efecto Efecto: Forma una espesa capa de nubes. El hechicero tiene completo control sobre ellas, pudiendo moverlas o darles la forma que desee. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 100 metros de radio. Intermedio: 250 metros de radio. Avanzado: 500 metros de radio. Arcano: 1 kilómetro de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 182
     },
     {
       "fila": 431,
@@ -16844,9 +16820,9 @@
       },
       "efecto": "Envía un mensaje oral o escrito a una persona o lugar conocido, que se encuentre dentro de los límites espaciales del conjuro",
       "viasCerradas": [],
-      "descripcionPdf": "Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30-40 Cerrar Realmente Purificación Cambio de Aspecto Modificar el Tamaño Invocar Agresividad Eliminar Conjuros Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir Sentimientos Nivel 40-50 Anulación de Magia Deshacer Maldición Leer la M",
+      "descripcionPdf": "Enviar Mensaje Nivel: 20-30 Acción: Activa Tipo: Efecto Efecto: Envía un mensaje oral o escrito a una persona o lugar conocido, que se encuentre dentro de los límites espaciales del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 10 kilómetros / Hasta 500 palabras. Intermedio: 100 kilómetros / hasta 1.000 palabras. Avanzado: 250 kilómetros / 2.500 palabras.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 183
     },
     {
       "fila": 433,
@@ -16886,9 +16862,9 @@
       "viasCerradas": [
         "Tierra"
       ],
-      "descripcionPdf": "Celeridad Serenidad Red Comprensión de Idiomas Levitación Enviar Mensaje Protección Anticonceptiva Cerrar Mágicamente Nivel 30-40 Cerrar Realmente Purificación Cambio de Aspecto Modificar el Tamaño Invocar Agresividad Eliminar Conjuros Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir Sentimientos N",
+      "descripcionPdf": "Celeridad Nivel: 20-30 Acción: Activa Tipo: Efecto Efecto: Eleva el movimiento de un sujeto, al igual que le proporciona un bono a su turno. Los valores que hagan aumentar el Tipo de Movimiento por encima de 12 quedan reducidos a la mitad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +1 al Tipo de movimiento / +20 al turno. Intermedio: +2 al Tipo de movimiento / +40 al turno.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 183
     },
     {
       "fila": 434,
@@ -16928,9 +16904,9 @@
       "viasCerradas": [
         "Tierra"
       ],
-      "descripcionPdf": "Levitación Permite usar la energía física para elevarse por el aire y moverse libremente. Cada nivel de Tipo de vuelo que adquiera le cuesta al personaje un punto de Ki genérico. El máximo Tipo de vuelo que puede alcanzar es una cuarta parte de su Tipo de movimiento, redondeado hacia arriba.",
+      "descripcionPdf": "Levitación Nivel: 20-30 Acción: Activa Tipo: Efecto Efecto: El blanco de este conjuro podrá elevarse o descender verticalmente a voluntad por el aire, aunque no hacer movimientos horizontales. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Tipo de vuelo 4. Intermedio: Tipo de vuelo 6. Avanzado: Tipo de vuelo 8. Arcano: Tipo de vuelo 10.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 103
+      "paginaPdf": 183
     },
     {
       "fila": 435,
@@ -17007,9 +16983,9 @@
       "viasCerradas": [
         "Esencia"
       ],
-      "descripcionPdf": "Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir Sentimientos Nivel 40-50 Anulación de Magia Deshacer Maldición Leer la Mente Alterar Energía Enviar Sueños Absorber Información Amistad Causar Enfermedad Transporte Rápido Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualizar Cartografía Sor",
+      "descripcionPdf": "Resistencia al Dolor Nivel: 30-40 Acción: Activa Tipo: Efecto Efecto: Aumenta el aguante de un ser vivo, otorgando un bonificador a la habilidad secundaria Resistir el Dolor. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +50 a Resistir el dolor. Intermedio: +100 a Resistir el dolor. Avanzado: +150 a Resistir el dolor / Permite alcanzar Inhumanidad. Arcano: +200 a Resistir el dolor / Permite alcanzar Zen.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 185
     },
     {
       "fila": 438,
@@ -17049,9 +17025,9 @@
       "viasCerradas": [
         "Creación"
       ],
-      "descripcionPdf": "Eliminar Conjuros Resistencia al Dolor Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir Sentimientos Nivel 40-50 Anulación de Magia Deshacer Maldición Leer la Mente Alterar Energía Enviar Sueños Absorber Información Amistad Causar Enfermedad Transporte Rápido Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualiz",
+      "descripcionPdf": "Eliminar Conjuros Nivel: 30-40 Acción: Activa Tipo: Efecto Efecto: Destruye un conjuro activo cuyo valor zeónico no supere el indicado por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Valor zeónico máximo 60. Intermedio: Valor zeónico máximo 80. Avanzado: Valor zeónico máximo 100. Arcano: Valor zeónico máximo 120.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 185
     },
     {
       "fila": 439,
@@ -17204,9 +17180,9 @@
       },
       "efecto": "Elimina automáticamente cualquier enfermedad. Puede emplearse sobre varios individuos, siempre y cuando la suma de sus presencias no supere lo que determina el grado del conjuro",
       "viasCerradas": [],
-      "descripcionPdf": "Curar Enfermedades Percibir Sentimientos Nivel 40-50 Anulación de Magia Deshacer Maldición Leer la Mente Alterar Energía Enviar Sueños Absorber Información Amistad Causar Enfermedad Transporte Rápido Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualizar Cartografía Sordera Mudez Curar Heridas Eliminar Cansancio Montura Mágica Andar por las Paredes",
+      "descripcionPdf": "Curar Enfermedades Nivel: 30-40 Acción: Activa Tipo: Efecto Efecto: Elimina automáticamente cualquier enfermedad. Puede emplearse sobre varios individuos, siempre y cuando la suma de sus presencias no supere lo que determina el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Nivel máximo de la enfermedad 30 / Presencia máxima 80.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 185
     },
     {
       "fila": 443,
@@ -17246,9 +17222,9 @@
       "viasCerradas": [
         "Creación"
       ],
-      "descripcionPdf": "Descarga de Magia Eliminar los Sueños Extender la Presencia Curar Enfermedades Percibir Sentimientos Nivel 40-50 Anulación de Magia Deshacer Maldición Leer la Mente Alterar Energía Enviar Sueños Absorber Información Amistad Causar Enfermedad Transporte Rápido Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualizar Cartografía Sordera Mudez Curar Heri",
+      "descripcionPdf": "Descarga de Magia Nivel: 30-40 Acción: Activa Tipo: Ataque Efecto: Proyecta una descarga de energía mágica, que ataca en la TA de Energía. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Daño 40. Intermedio: Daño 60. Avanzado: Daño 80. Arcano: Daño 100.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 185
     },
     {
       "fila": 444,
@@ -17631,10 +17607,7 @@
       "efecto": "Destruye kilogramos de cualquier material inorgánico, siempre que no supere una Resistencia",
       "viasCerradas": [
         "Creación"
-      ],
-      "descripcionPdf": "Deshacer Escritura Mensaje Estático Cambiar de Color Nivel 10-20 Crear Sonidos Recrear Imagen Encantar Respirar Líquidos Trepar Niebla Zona Resbaladiza Reparación Pasar Sin Dejar Marca Atraer Alimañas Menores Bolsa Infinita Inhumanidad Nivel 20-30 Nubes Causar Miedo Protección Mágica Escudo Mágico Celeridad Serenidad Red Comprensión de Idiomas Levitación Env",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      ]
     },
     {
       "fila": 455,
@@ -17674,10 +17647,7 @@
       "viasCerradas": [
         "Ilusión",
         "Agua"
-      ],
-      "descripcionPdf": "Causar Enfermedad Transporte Rápido Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualizar Cartografía Sordera Mudez Curar Heridas Eliminar Cansancio Montura Mágica Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      ]
     },
     {
       "fila": 456,
@@ -17795,9 +17765,9 @@
       "viasCerradas": [
         "Aire"
       ],
-      "descripcionPdf": "Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualizar Cartografía Sordera Mudez Curar Heridas Eliminar Cansancio Montura Mágica Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
+      "descripcionPdf": "Enlentecer Nivel: 40-50 Acción: Activa Tipo: Anímico Efecto: Disminuye la velocidad de reacción y movimiento del sujeto sobre el que se lance el conjuro, provocando un penalizador a su movimiento si no supera una RM. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: -2 al Tipo de movimiento / RM 120. Intermedio: -4 al Tipo de movimiento / RM 140. Avanzado: -8 al Tipo de movimiento / RM 160.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 187
     },
     {
       "fila": 459,
@@ -17989,10 +17959,7 @@
       "viasCerradas": [
         "Creación",
         "Luz"
-      ],
-      "descripcionPdf": "Ceguera, el coste en Ki de esta última será de +7 en lugar de +5. Opción Coste CM Nv Penalizador a la acción +2 5 Reducción de RF +2 10 Ceguera +5 15 Reducción de características +2 10 Paralización parcial +6 10 Daño +5 10 Inconsciencia +8 15 Coma +10 30 2 Paralización total +8 20 2 Drenaje de vida +8 15 2 Control +10 40 3 Muerte +12 50 3 • Ceguera, In",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 110
+      ]
     },
     {
       "fila": 465,
@@ -18032,9 +17999,9 @@
       "viasCerradas": [
         "Creación"
       ],
-      "descripcionPdf": "Sordera Mudez Curar Heridas Eliminar Cansancio Montura Mágica Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
+      "descripcionPdf": "Sordera Nivel: 50-60 Acción: Activa Tipo: Anímico Efecto: Los sujetos dentro del radio del conjuro que fallen la RM perderán el sentido del oído. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Radio de 5 metros / RM 120. Intermedio: Radio de 25 metros / RM 140. Avanzado: Radio de 50 metros / RM 160. Arcano: Radio de 100 metros / RM 180.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 187
     },
     {
       "fila": 466,
@@ -18074,9 +18041,9 @@
       "viasCerradas": [
         "Creación"
       ],
-      "descripcionPdf": "Mudez Curar Heridas Eliminar Cansancio Montura Mágica Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
+      "descripcionPdf": "Mudez Nivel: 50-60 Acción: Activa Tipo: Anímico Efecto: Los sujetos dentro del radio del conjuro que fallen la RM perderán la capacidad de hablar. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Radio de 5 metros / RM 120. Intermedio: Radio de 25 metros / RM 150. Avanzado: Radio de 50 metros / RM 190. Arcano: Radio de 100 metros / RM 220.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 187
     },
     {
       "fila": 467,
@@ -18233,9 +18200,9 @@
       "viasCerradas": [
         "Agua"
       ],
-      "descripcionPdf": "Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
+      "descripcionPdf": "Andar por las Paredes Nivel: 50-60 Acción: Activa Tipo: Efecto Efecto: Permite a un individuo moverse por paredes o techos como si se tratase del suelo, anulando absolutamente cualquier regla de la gravedad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: A una cuarta parte del Tipo de Movimiento como máximo. Intermedio: A mitad de Tipo de Movimiento como máximo. Avanzado: Tipo de Movimiento pleno.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 188
     },
     {
       "fila": 471,
@@ -18275,9 +18242,9 @@
       "viasCerradas": [
         "Oscuridad"
       ],
-      "descripcionPdf": "Eliminar Cansancio Montura Mágica Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
+      "descripcionPdf": "Eliminar Cansancio Nivel: 50-60 Acción: Activa Tipo: Efecto Efecto: Este conjuro recupera el agotamiento físico que haya sufrido una persona, permitiendo recobrar sus puntos de Cansancio perdidos. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 1 Punto de Cansancio. Intermedio: 3 Puntos de Cansancio. Avanzado: 5 Puntos de Cansancio. Arcano: 7 Puntos de Cansancio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 187
     },
     {
       "fila": 472,
@@ -18434,9 +18401,9 @@
       "viasCerradas": [
         "Aire"
       ],
-      "descripcionPdf": "Paralizar Crear Emociones Resistir Olvido Rechazo Plaga Nivel 70-80 Inutilidad Esfera de Levitación Vuelo Desviar Trayectoria Estancar Conjuro Contención Marca de Detección Invisibilidad Dominio Erudición Ofensiva Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalidad Eliminar Necesidades Robar Conjuro Portal Prisma de",
+      "descripcionPdf": "Paralizar Nivel: 60-70 Acción: Activa Tipo: Anímico Efecto: Somete al efecto de Paralización Completa a cualquier sujeto que se encuentre en el área de acción del conjuro y falle la RM. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 10 metros de Radio / RM 80. Intermedio: 25 metros de Radio / RM 100. Avanzado: 50 metros de Radio / RM 120. Arcano: 100 metros de Radio / RM 140.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 189
     },
     {
       "fila": 477,
@@ -18475,10 +18442,7 @@
       "efecto": "El blanco de este conjuro se verá sometido temporalmente al efecto de Debilidad tal y como se explica en el Capítulo 14",
       "viasCerradas": [
         "Creación"
-      ],
-      "descripcionPdf": "Debilidad Cuerpo a Magia Paralizar Crear Emociones Resistir Olvido Rechazo Plaga Nivel 70-80 Inutilidad Esfera de Levitación Vuelo Desviar Trayectoria Estancar Conjuro Contención Marca de Detección Invisibilidad Dominio Erudición Ofensiva Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalidad Eliminar Necesidades Robar",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      ]
     },
     {
       "fila": 478,
@@ -18518,9 +18482,9 @@
       "viasCerradas": [
         "Destrucción"
       ],
-      "descripcionPdf": "Arma Mágica Alteración Menor Debilidad Cuerpo a Magia Paralizar Crear Emociones Resistir Olvido Rechazo Plaga Nivel 70-80 Inutilidad Esfera de Levitación Vuelo Desviar Trayectoria Estancar Conjuro Contención Marca de Detección Invisibilidad Dominio Erudición Ofensiva Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalida",
+      "descripcionPdf": "Arma Mágica Nivel: 60-70 Acción: Activa Tipo: Efecto Efecto: El brujo elabora con su magia un arma sobrenatural. La creación será considerada un objeto de la calidad determinada por el grado del sortilegio con la habilidad de dañar energía. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Calidad +5. Intermedio: Calidad +10. Avanzado: Calidad +15. Arcano: Calidad +20.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 189
     },
     {
       "fila": 479,
@@ -18560,9 +18524,9 @@
       "viasCerradas": [
         "Destrucción"
       ],
-      "descripcionPdf": "Resistir Olvido Rechazo Plaga Nivel 70-80 Inutilidad Esfera de Levitación Vuelo Desviar Trayectoria Estancar Conjuro Contención Marca de Detección Invisibilidad Dominio Erudición Ofensiva Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalidad Eliminar Necesidades Robar Conjuro Portal Prisma de Magia Localización Inmunid",
+      "descripcionPdf": "Resistir Nivel: 60-70 Acción: Pasiva Tipo: Efecto Efecto: Potencia una de las Resistencias de un sujeto. Sólo se mejora un único tipo, como la RM o RF; no en su totalidad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +20 a una Resistencia. Intermedio: +40 a una Resistencia. Avanzado: +60 a una Resistencia. Arcano: +80 a una Resistencia.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 190
     },
     {
       "fila": 480,
@@ -18719,10 +18683,7 @@
       "efecto": "El cuerpo designado por el hechicero se transformará en energía mágica",
       "viasCerradas": [
         "Tierra"
-      ],
-      "descripcionPdf": "Cuerpo a Magia Paralizar Crear Emociones Resistir Olvido Rechazo Plaga Nivel 70-80 Inutilidad Esfera de Levitación Vuelo Desviar Trayectoria Estancar Conjuro Contención Marca de Detección Invisibilidad Dominio Erudición Ofensiva Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalidad Eliminar Necesidades Robar Conjuro Po",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      ]
     },
     {
       "fila": 484,
@@ -19190,9 +19151,9 @@
       "viasCerradas": [
         "Tierra"
       ],
-      "descripcionPdf": "Vuelo Representa que el personaje tiene ya un completo control de su masa, pudiendo moverse libremente por el aire de la misma forma que lo haría por el suelo. Esta habilidad permite alcanzar un Tipo de vuelo equivalente a su Movimiento, en lugar de estar limitado a una cuarta parte como en la Levitación.",
+      "descripcionPdf": "Vuelo Nivel: 70-80 Acción: Activa Tipo: Efecto Efecto: Otorga al afectado la capacidad de moverse por el aire a voluntad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Tipo de Vuelo Místico 8. Intermedio: Tipo de Vuelo Místico 10. Avanzado: Tipo de Vuelo Místico 12. Arcano: Tipo de Vuelo Místico 14.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 104
+      "paginaPdf": 190
     },
     {
       "fila": 497,
@@ -19232,9 +19193,9 @@
       "viasCerradas": [
         "Creación"
       ],
-      "descripcionPdf": "Erudición Ofensiva Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalidad Eliminar Necesidades Robar Conjuro Portal Prisma de Magia Localización Inmunidad Física Devolución de Conjuro Preparar Conjuro Teletransporte Nivel 90-100 Sellar Escudar Contra Poderes Fortalecer la Magia Condicionamiento Posesión Imitar Conjuro V",
+      "descripcionPdf": "Erudición Ofensiva Nivel: 70-80 Acción: Activa Tipo: Efecto Efecto: Empleando este conjuro, el hechicero aumenta su Proyección Mágica ofensiva. Sólo puede emplearse a la vez un conjuro de Erudición Ofensiva sobre un sujeto concreto. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +20 a la Proyección mágica ofensiva. Intermedio: +30 a la Proyección mágica ofensiva.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 191
     },
     {
       "fila": 498,
@@ -19273,10 +19234,7 @@
       "efecto": "Empleando este conjuro, el hechicero aumenta su Proyección Mágica defensiva. Sólo puede emplearse a la vez un conjuro de Erudición Defensiva sobre un sujeto concreto",
       "viasCerradas": [
         "Destrucción"
-      ],
-      "descripcionPdf": "Erudición Defensiva Blanco Perfecto Nivel 80-90 Desencantamiento Conjuro Natural Inmortalidad Eliminar Necesidades Robar Conjuro Portal Prisma de Magia Localización Inmunidad Física Devolución de Conjuro Preparar Conjuro Teletransporte Nivel 90-100 Sellar Escudar Contra Poderes Fortalecer la Magia Condicionamiento Posesión Imitar Conjuro Vincular Mantenimien",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      ]
     },
     {
       "fila": 499,
@@ -20448,7 +20406,7 @@
       },
       "efecto": "El hechicero puede repetir cierta cantidad de tiradas por asalto, siempre y cuando ninguna de ellas sea un resultado de pifia. No es posible afectar dos veces la misma tirada",
       "viasCerradas": [],
-      "descripcionPdf": "Caminos del Caos Nivel: 44 Acción: Activa Efecto: El hechicero puede repetir cierta cantidad de tiradas por asalto, siempre y cuando ninguna de ellas sea un resultado de pifia. No es posible afectar dos veces la misma tirada. Grado Base Intermedio Avanzado Arcano Zeon 120 180 280 400 Int. R. 7 9 12 14 Base: Una tirada por asalto.",
+      "descripcionPdf": "Caminos del Caos Nivel: 44 Acción: Activa Efecto: El hechicero puede repetir cierta cantidad de tiradas por asalto, siempre y cuando ninguna de ellas sea un resultado de pifia. No es posible afectar dos veces la misma tirada. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Una tirada por asalto. Intermedio: Dos tiradas por asalto. Avanzado: Tres tiradas por asalto.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 33
     },
@@ -20747,7 +20705,7 @@
       },
       "efecto": "Canaliza el espíritu de batalla de los aliados, haciéndolos trabajar como un solo hombre y permitiéndoles anticiparse a las acciones de sus enemigos.",
       "viasCerradas": [],
-      "descripcionPdf": "Velocidad en la Batalla Nivel: 24 Acción: Activa Efecto: Canaliza el espíritu de batalla de los aliados, haciéndolos trabajar como un solo hombre y permitiéndoles anticiparse a las acciones de sus enemigos. Grado Base Intermedio Avanzado Arcano Zeon 50 90 120 150 Int. R. 6 9 12 15 Base: +10 al Turno / 10 metros de radio.",
+      "descripcionPdf": "Velocidad en la Batalla Nivel: 24 Acción: Activa Efecto: Canaliza el espíritu de batalla de los aliados, haciéndolos trabajar como un solo hombre y permitiéndoles anticiparse a las acciones de sus enemigos. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +10 al Turno / 10 metros de radio. Intermedio: +10 al Turno / 50 metros de radio. Avanzado: +20 al Turno / 250 metros de radio.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 35
     },
@@ -20787,7 +20745,7 @@
       },
       "efecto": "Incrementa la potencia destructiva de los aliados cercanos al PJ, otorgándoles a estos un Bono al Daño de todos sus ataques.",
       "viasCerradas": [],
-      "descripcionPdf": "Destrucción Desencadenada Nivel: 34 Acción: Activa Efecto: Incrementa la potencia destructiva de los aliados cercanos al personaje, otorgándoles a estos un bono al daño de todos sus ataques. Grado Base Intermedio Avanzado Arcano Zeon 80 120 160 200 Int. R. 7 9 12 15 Base: +20 al Daño / 10 metros de radio.",
+      "descripcionPdf": "Destrucción Desencadenada Nivel: 34 Acción: Activa Efecto: Incrementa la potencia destructiva de los aliados cercanos al personaje, otorgándoles a estos un bono al daño de todos sus ataques. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +20 al Daño / 10 metros de radio. Intermedio: +20 al Daño / 50 metros de radio. Avanzado: +30 al Daño / 250 metros de radio. Arcano: +40 al Daño / 500 metros de radio.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 35
     },
@@ -20827,7 +20785,7 @@
       },
       "efecto": "Incrementa la protección y resistencia de los aliados cercanos al brujo, otorgándoles a estos un Bono a sus Resistencias y Tipo de Armadura.",
       "viasCerradas": [],
-      "descripcionPdf": "Protección Final Nivel: 44 Acción: Activa Efecto: Incrementa la protección y resistencia de los aliados cercanos al personaje, otorgándoles a estos un bono a sus Resistencias y Tipo de Armadura. Grado Base Intermedio Avanzado Arcano Zeon 80 120 160 200 Int. R. 7 9 12 15 Base: +10 a todas las Resistencias / +1 TA / 10 metros de radio.",
+      "descripcionPdf": "Protección Final Nivel: 44 Acción: Activa Efecto: Incrementa la protección y resistencia de los aliados cercanos al personaje, otorgándoles a estos un bono a sus Resistencias y Tipo de Armadura. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +10 a todas las Resistencias / +1 TA / 10 metros de radio. Intermedio: +10 a todas las Resistencias / +2 TA / 50 metros de radio.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 35
     },
@@ -21459,7 +21417,7 @@
       },
       "efecto": "Protege contra cualquier efecto que pueda provocar la muerte de manera automática, otorgando un bono a todas las resistencias del objetivo.",
       "viasCerradas": [],
-      "descripcionPdf": "Resistencia a la Muerte Nivel: 14 Acción: Pasiva Efecto: Este conjuro protege contra cualquier efecto que pueda provocar la muerte de manera automática, otorgando un bono a las resistencias del objetivo contra efectos de dicha índole. Grado Base Intermedio Avanzado Arcano Zeon 60 90 120 140 Int. R. 6 9 12 14 Base: +20 a las Resistencias.",
+      "descripcionPdf": "Resistencia a la Muerte Nivel: 14 Acción: Pasiva Efecto: Este conjuro protege contra cualquier efecto que pueda provocar la muerte de manera automática, otorgando un bono a las resistencias del objetivo contra efectos de dicha índole. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +20 a las Resistencias. Intermedio: +40 a las Resistencias. Avanzado: +60 a las Resistencias. Arcano: +80 a las Resistencias.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 39
     },
@@ -21499,7 +21457,7 @@
       },
       "efecto": "Mata a las criaturas con Presencia 20 determinadas por el lanzador en un área, si no superan la RM determinada por el grado de conjuro.",
       "viasCerradas": [],
-      "descripcionPdf": "Exterminio Menor Nivel: 24 Acción: Activa Efecto: Mata a las criaturas con Presencia 20 determinadas por el lanzador en un área si estos no superan la RM determinada por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon 80 100 120 140 Int. R. 7 9 11 13 Base: RM 60 / 10 metros de radio. Intermedio: RM 80 / 25 metros de radio.",
+      "descripcionPdf": "Exterminio Menor Nivel: 24 Acción: Activa Efecto: Mata a las criaturas con Presencia 20 determinadas por el lanzador en un área si estos no superan la RM determinada por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 60 / 10 metros de radio. Intermedio: RM 80 / 25 metros de radio. Avanzado: RM 100 / 50 metros de radio. Arcano: RM 120 / 75 metros de radio.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 39
     },
@@ -21576,7 +21534,7 @@
       },
       "efecto": "Destruye automáticamente a criaturas no muertas sin alma en el radio de acción del conjuro. Las criaturas pueden resistirse superando la RM.",
       "viasCerradas": [],
-      "descripcionPdf": "Poner en Reposo Nivel: 44 Acción: Activa Efecto: Destruye automáticamente a criaturas no muertas sin alma en el radio de acción del conjuro. Las criaturas pueden resistirse a sus efectos superando la RM determinada por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon 60 90 120 150 Int. R.",
+      "descripcionPdf": "Poner en Reposo Nivel: 44 Acción: Activa Efecto: Destruye automáticamente a criaturas no muertas sin alma en el radio de acción del conjuro. Las criaturas pueden resistirse a sus efectos superando la RM determinada por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 120 / 10 metros de radio. Intermedio: RM 140 / 25 metros de radio. Avanzado: RM 160 / 50 metros de radio.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 39
     },
@@ -21616,7 +21574,7 @@
       },
       "efecto": "El lanzador es capaz de presentir la muerte en las cercanías.",
       "viasCerradas": [],
-      "descripcionPdf": "Sentir la Muerte Nivel: 2 Acción: Activa Tipo: Detección Efecto: El nigromante detecta, automáticamente, cualquier fallecimiento que ocurra en un radio a su alrededor. Este hechizo es también capaz de revelar criaturas no muertas, aunque estas tendrán derecho a una RM para evitar ser encontradas.",
+      "descripcionPdf": "Sentir la Muerte Nivel: 2 Acción: Activa Tipo: Detección Efecto: El nigromante detecta, automáticamente, cualquier fallecimiento que ocurra en un radio a su alrededor. Este hechizo es también capaz de revelar criaturas no muertas, aunque estas tendrán derecho a una RM para evitar ser encontradas. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: 100 metros de radio / RM 120.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 173
     },
@@ -21656,7 +21614,7 @@
       },
       "efecto": "Este hechizo mata a cualquier criatura dentro de su área que pueda ser considerada un ser vivo, sin importar su naturaleza o condición.",
       "viasCerradas": [],
-      "descripcionPdf": "Memento Mori Nivel: 64 Acción: Activa Efecto: Este hechizo mata a cualquier criatura dentro de su área que pueda ser considerada como un ser vivo, sin importar su naturaleza o condición. Los afectados pueden ignorar sus efectos superando una RM contra la dificultad determinada por el grado del conjuro.",
+      "descripcionPdf": "Memento Mori Nivel: 64 Acción: Activa Efecto: Este hechizo mata a cualquier criatura dentro de su área que pueda ser considerada como un ser vivo, sin importar su naturaleza o condición. Los afectados pueden ignorar sus efectos superando una RM contra la dificultad determinada por el grado del conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: RM 80 / 5 metros de radio.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 39
     },
@@ -22177,9 +22135,9 @@
       },
       "efecto": "Elimina las imperfecciones externas que puedan afectar al rostro del blanco del conjuro, cubriendo dichos defectos con una suave capa de maquillaje sobrenatural.",
       "viasCerradas": [],
-      "descripcionPdf": "rostros son siempre muy parecidos, con mínimos rasgos característicos. Para ser capaces de reconocerse entre ellos, se marcan la cara o las manos con los símbolos de su estirpe, introduciendo sus propias particularidades y detalles individuales. Viven entre los tres y los cuatro siglos, alcanzando la madurez a los cuarenta o cincuenta años.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 277
+      "descripcionPdf": "Rostro Nivel: 4 Acción: Activa Efecto: Elimina las imperfecciones externas que puedan afectar el rostro del blanco del conjuro, cubriendo dichos defectos con una suave capa de maquillaje sobrenatural y aplicando un leve efecto curativo que elimina cualquier afección cutánea y realza el color. El personaje obtiene un aspecto vital y saludable. Grado Base Intermedio Avanzado Arcano Zeon Int. R.",
+      "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
+      "paginaPdf": 42
     },
     {
       "fila": 584,
@@ -22476,7 +22434,7 @@
       },
       "efecto": "El blanco del conjuro altera su complexión física adquiriendo automáticamente una apariencia perfecta.",
       "viasCerradas": [],
-      "descripcionPdf": "Perfección Nivel: 84 Acción: Activa Efecto: El blanco del conjuro altera su complexión física adquiriendo automáticamente una apariencia perfecta. Grado Base Intermedio Avanzado Arcano Zeon 120 150 200 250 Int. R. 9 12 14 16 Base: El objetivo obtiene Apariencia 10 y un bono de +100 a Estilo, Persuasión, Intimidar y Liderazgo.",
+      "descripcionPdf": "Perfección Nivel: 84 Acción: Activa Efecto: El blanco del conjuro altera su complexión física adquiriendo automáticamente una apariencia perfecta. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: El objetivo obtiene Apariencia 10 y un bono de +100 a Estilo, Persuasión, Intimidar y Liderazgo.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 44
     },
@@ -22590,7 +22548,7 @@
       },
       "efecto": "El hechicero o el objetivo designado por éste alcanza un nivel de paz interior que le hace inmune cualquier efecto que pueda desequilibrar su estado de ánimo.",
       "viasCerradas": [],
-      "descripcionPdf": "Equilibrio Interior Nivel: 14 Acción: Pasiva Efecto: El hechicero o el objetivo designado por éste alcanza un nivel de paz interior que le hace inmune cualquier efecto que pueda desequilibrar su estado de ánimo. Grado Base Intermedio Avanzado Arcano Zeon 120 180 240 300 Int. R.",
+      "descripcionPdf": "Equilibrio Interior Nivel: 14 Acción: Pasiva Efecto: El hechicero o el objetivo designado por éste alcanza un nivel de paz interior que le hace inmune cualquier efecto que pueda desequilibrar su estado de ánimo. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: El personaje se vuelve inmune a los estados psicológicos negativos.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 44
     },
@@ -22778,7 +22736,7 @@
       },
       "efecto": "Mientras el hechicero no realice ninguna acción ofensiva durante un asalto puede aplicar un bono a su Proyección Mágica Defensiva.",
       "viasCerradas": [],
-      "descripcionPdf": "Defensa Absoluta Nivel: 64 Acción: Activa Efecto: Mientras el hechicero no realice ninguna acción ofensiva durante un asalto puede aplicar un bono a su Proyección Mágica defensiva. Grado Base Intermedio Avanzado Arcano Zeon 50 80 110 140 Int. R. 6 9 12 15 Base: +20 a la Proyección Mágica defensiva.",
+      "descripcionPdf": "Defensa Absoluta Nivel: 64 Acción: Activa Efecto: Mientras el hechicero no realice ninguna acción ofensiva durante un asalto puede aplicar un bono a su Proyección Mágica defensiva. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: +20 a la Proyección Mágica defensiva. Intermedio: +30 a la Proyección Mágica defensiva. Avanzado: +40 a la Proyección Mágica defensiva. Arcano: +50 a la Proyección Mágica defensiva.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 45
     },
@@ -23521,9 +23479,9 @@
       },
       "efecto": "El blanco del hechizo mejora su capacidad de aprender a niveles imposibles, disminuyendo el tiempo de estudio o practica para dominar el conocimiento que desea alcanzar.",
       "viasCerradas": [],
-      "descripcionPdf": "Aprendizaje El personaje tiene una enorme capacidad de aprendizaje para desarrollar su potencial, y saca siempre el máximo provecho a lo que ha visto o hecho. Efectos: Obtiene un beneficio adicional de 3 puntos de experiencia a la cantidad que le otorgue el Director de Juego al finalizar cada sesión de juego.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 22
+      "descripcionPdf": "Aprendizaje Nivel: 64 Acción: Activa Efecto: El blanco del hechizo mejora su capacidad de aprender a niveles imposibles, disminuyendo el tiempo de estudio o practica para dominar el conocimiento que desea alcanzar. Por ejemplo, podría lanzarse para aprender un sortilegio y este disminuía un grado su nivel de dificultad. Grado Base Intermedio Avanzado Arcano Zeon 100 Int. R.",
+      "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
+      "paginaPdf": 49
     },
     {
       "fila": 623,
@@ -23709,7 +23667,7 @@
       },
       "efecto": "Restaña las heridas mágicamente, impidiendo la pérdida de sangre y cerrando las heridas. Sólo es posible afectar a alguien una vez al día con este conjuro.",
       "viasCerradas": [],
-      "descripcionPdf": "Coagular Nivel: 14 Acción: Activa Efecto: Restaña las heridas mágicamente, impidiendo la pérdida de sangre y cerrando las heridas. Sólo es posible afectar a alguien una vez al día con este conjuro. Grado Base Intermedio Avanzado Arcano Zeon 40 80 120 160 Int. R.",
+      "descripcionPdf": "Coagular Nivel: 14 Acción: Activa Efecto: Restaña las heridas mágicamente, impidiendo la pérdida de sangre y cerrando las heridas. Sólo es posible afectar a alguien una vez al día con este conjuro. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Elimina automáticamente cualquier desangramiento Intermedio: Recupera un 20% de los puntos de vida perdidos por heridas producidas por cortes o hemorragias.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 50
     },
@@ -24267,7 +24225,7 @@
       },
       "efecto": "El hechicero crea un vórtice en la realidad permitiéndole crear un portal a la vigilia.",
       "viasCerradas": [],
-      "descripcionPdf": "Rasgar la Membrana Nivel: 64 Acción: Activa Efecto: El hechicero crea un vórtice en la realidad permitiéndole crear un portal a la Vigilia. Grado Base Intermedio Avanzado Arcano Zeon 200 240 280 320 Int. R. 10 12 14 16 Base: El portal sólo permite pasar al hechicero, y es sólo de una dirección.",
+      "descripcionPdf": "Rasgar la Membrana Nivel: 64 Acción: Activa Efecto: El hechicero crea un vórtice en la realidad permitiéndole crear un portal a la Vigilia. Grado Base Intermedio Avanzado Arcano Zeon 200 Int. R. 10 Base: El portal sólo permite pasar al hechicero, y es sólo de una dirección.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 52
     },
@@ -24418,7 +24376,7 @@
       },
       "efecto": "El personaje puede percibir sobrenaturalmente el paso del tiempo.",
       "viasCerradas": [],
-      "descripcionPdf": "Conocimiento Temporal Nivel: 4 Acción: Activa Efecto: El personaje puede percibir sobrenaturalmente el paso del tiempo. Grado Base Intermedio Avanzado Arcano Zeon 30 50 70 90 Int. R. 5 7 10 12 Base: Permite percibir sobrenaturalmente la hora y fecha que es en ese instante determinado usando el calendario conocido por el lanzador.",
+      "descripcionPdf": "Conocimiento Temporal Nivel: 4 Acción: Activa Efecto: El personaje puede percibir sobrenaturalmente el paso del tiempo. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Permite percibir sobrenaturalmente la hora y fecha que es en ese instante determinado usando el calendario conocido por el lanzador.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 53
     },
@@ -25420,7 +25378,7 @@
       },
       "efecto": "Cubre al hechicero de una energía sobrenatural que repele los efectos del vacío. Cualquier conjuro o poder relacionado con la nada no tiene efecto sobre él ni puede causarle daño.",
       "viasCerradas": [],
-      "descripcionPdf": "Protección contra el Vacío Nivel: 74 Acción: Activa Efecto: Cubre al hechicero de una energía sobrenatural que repele los efectos del vacío. Cualquier conjuro o poder relacionado con la nada no tiene efecto sobre él ni puede causarle daño. Grado Base Intermedio Avanzado Arcano Zeon 140 200 280 400 Int. R.",
+      "descripcionPdf": "Protección contra el Vacío Nivel: 74 Acción: Activa Efecto: Cubre al hechicero de una energía sobrenatural que repele los efectos del vacío. Cualquier conjuro o poder relacionado con la nada no tiene efecto sobre él ni puede causarle daño. Grado Base Intermedio Avanzado Arcano Zeon Int. R. 10 Base: Protege contra conjuros de esta sub-vía.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 59
     },

@@ -1,7 +1,8 @@
 import * as React from 'react';
-import { ADVANTAGES_DATA, CATEGORIES_DATA, CORE_TABLES, RACES } from '@/data';
+import { CATEGORIES_DATA, CORE_TABLES, RACES } from '@/data';
 import { createBlankCharacter, computeCharacter, STAT_KEYS, type StatKey } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 import { Badge, Button, Field, Input, Select } from '@/ui/primitives/ui';
 
@@ -22,12 +23,13 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
   });
   const [ventajas, setVentajas] = React.useState<string[]>([]);
   const [desventajas, setDesventajas] = React.useState<string[]>([]);
-  const [advQuery, setAdvQuery] = React.useState('');
 
   React.useEffect(() => {
     if (open) {
       setStep(0);
       setNombre('');
+      setVentajas([]);
+      setDesventajas([]);
     }
   }, [open]);
 
@@ -66,21 +68,6 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
   const baseRaces = RACES.filter((r) => !r.esNephilim);
   const nephilimRaces = RACES.filter((r) => r.esNephilim);
 
-  const filteredAdvs = React.useMemo(() => {
-    const q = advQuery.trim().toLowerCase();
-    return ADVANTAGES_DATA.ventajasYDesventajas
-      .filter((a) => !q || a.nombre.toLowerCase().includes(q) || a.tipo.toLowerCase().includes(q))
-      .slice(0, 40);
-  }, [advQuery]);
-
-  const toggleAdv = (name: string, isDis: boolean) => {
-    if (isDis) {
-      setDesventajas((prev) => (prev.includes(name) ? prev.filter((x) => x !== name) : [...prev, name]));
-    } else {
-      setVentajas((prev) => (prev.includes(name) ? prev.filter((x) => x !== name) : [...prev, name]));
-    }
-  };
-
   const handleFinish = async () => {
     await createCharacter(draft, 'principal');
     onClose();
@@ -89,7 +76,12 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
   const steps = ['Identidad y Categoría', 'Características', 'Ventajas y Desventajas', 'Confirmar'];
 
   return (
-    <ModalDialog open={open} onClose={onClose} title="Asistente guiado de creación" className="max-w-2xl">
+    <ModalDialog
+      open={open}
+      onClose={onClose}
+      title="Asistente guiado de creación"
+      className={step === 2 ? 'modal-dialog-wide' : undefined}
+    >
       <div className="space-y-5">
         <div className="flex flex-wrap gap-1.5 border-b border-border pb-3">
           {steps.map((label, i) => (
@@ -222,49 +214,20 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
         )}
 
         {step === 2 && (
-          <div className="space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-              <Input
-                type="search"
-                value={advQuery}
-                onChange={(e) => setAdvQuery(e.target.value)}
-                placeholder="Buscar ventaja o desventaja (ej. Don, Difícil de matar, Endeble)..."
-                className="flex-1 min-w-52"
-              />
-              <Badge variant={preview.pcResumen.libres < 0 ? 'danger' : 'success'}>
-                PC libres: {preview.pcResumen.libres}
-              </Badge>
-            </div>
-            <div className="max-h-60 overflow-y-auto space-y-1 pr-1">
-              {filteredAdvs.map((item) => {
-                const active = item.esDesventaja
-                  ? desventajas.includes(item.nombre)
-                  : ventajas.includes(item.nombre);
-                return (
-                  <button
-                    key={`${item.fila}-${item.nombre}`}
-                    type="button"
-                    onClick={() => toggleAdv(item.nombre, item.esDesventaja)}
-                    className={`w-full text-left flex items-center justify-between gap-2 px-3 py-2 rounded-lg border text-xs cursor-pointer transition-colors ${
-                      active
-                        ? item.esDesventaja
-                          ? 'border-warning bg-warning/10 text-foreground'
-                          : 'border-primary bg-primary/10 text-foreground'
-                        : 'border-border bg-surface-elevated hover:border-border-strong'
-                    }`}
-                  >
-                    <span className="truncate">
-                      <strong>{item.nombre}</strong>{' '}
-                      <span className="text-muted">({item.tipo})</span>
-                    </span>
-                    <Badge variant={item.esDesventaja ? 'warning' : 'primary'}>
-                      {item.esDesventaja ? `+${Math.abs(item.coste)}` : `-${item.coste}`} PC
-                    </Badge>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+          <AdvantageBrowserPanel
+            ventajas={ventajas}
+            desventajas={desventajas}
+            pcBase={preview.pcResumen.base}
+            pcVentajas={preview.pcResumen.ventajas}
+            pcLegados={preview.pcResumen.legados}
+            pcDesventajas={preview.pcResumen.desventajas}
+            pcLibres={preview.pcResumen.libres}
+            compact
+            onAddVentaja={(name) => setVentajas((prev) => [...prev, name])}
+            onRemoveVentaja={(idx) => setVentajas((prev) => prev.filter((_, i) => i !== idx))}
+            onAddDesventaja={(name) => setDesventajas((prev) => [...prev, name])}
+            onRemoveDesventaja={(idx) => setDesventajas((prev) => prev.filter((_, i) => i !== idx))}
+          />
         )}
 
         {step === 3 && (
@@ -296,6 +259,16 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
                   <div className="font-semibold tabular-nums">{preview.pcResumen.libres}</div>
                 </div>
               </div>
+              {(ventajas.length > 0 || desventajas.length > 0) && (
+                <div className="pt-2 border-t border-border/70 flex flex-wrap gap-1.5">
+                  {ventajas.map((v, i) => (
+                    <Badge key={`cv-${v}-${i}`} variant="primary">{v}</Badge>
+                  ))}
+                  {desventajas.map((d, i) => (
+                    <Badge key={`cd-${d}-${i}`} variant="warning">{d}</Badge>
+                  ))}
+                </div>
+              )}
             </div>
             <p className="text-xs text-muted">
               Tras crear la ficha podrás repartir PDs en combate, habilidades secundarias, Ki, magia, psíquica, equipo y más.

@@ -1,0 +1,563 @@
+{
+  "files": {
+    "advantages.json": {
+      "total_items": 132,
+      "with_pdf_desc": 132,
+      "missing_pdf_desc": 0,
+      "too_short": 0,
+      "bleed_headers_or_corrupt": 0,
+      "duplicates": 62,
+      "truncated_long": 0,
+      "issues_sample": [
+        {
+          "nombre": "Regeneración (1) básica",
+          "path": "ventajasYDesventajas[19]",
+          "issue": "duplicate_x3",
+          "sample": "Regeneración Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Aumenta la capacidad de un cuerpo para sanar todo tipo de her"
+        },
+        {
+          "nombre": "Regeneración (2) avanzada",
+          "path": "ventajasYDesventajas[20]",
+          "issue": "duplicate_x3",
+          "sample": "Regeneración Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Aumenta la capacidad de un cuerpo para sanar todo tipo de her"
+        },
+        {
+          "nombre": "Regeneración (3) mayor",
+          "path": "ventajasYDesventajas[21]",
+          "issue": "duplicate_x3",
+          "sample": "Regeneración Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Aumenta la capacidad de un cuerpo para sanar todo tipo de her"
+        },
+        {
+          "nombre": "Apto en una materia (1)",
+          "path": "ventajasYDesventajas[27]",
+          "issue": "duplicate_x2",
+          "sample": "Apto en una materia Representa que el personaje tiene una enorme capacidad de aprendizaje en una habilidad secundaria qu"
+        },
+        {
+          "nombre": "Apto en una materia (2)",
+          "path": "ventajasYDesventajas[28]",
+          "issue": "duplicate_x2",
+          "sample": "Apto en una materia Representa que el personaje tiene una enorme capacidad de aprendizaje en una habilidad secundaria qu"
+        },
+        {
+          "nombre": "Aprendizaje innato (1)",
+          "path": "ventajasYDesventajas[36]",
+          "issue": "duplicate_x3",
+          "sample": "Aprendizaje innato El personaje tiene una capacidad innata para mejorar en una habilidad secundaria. Sin esforzarse o pr"
+        },
+        {
+          "nombre": "Aprendizaje innato (2)",
+          "path": "ventajasYDesventajas[37]",
+          "issue": "duplicate_x3",
+          "sample": "Aprendizaje innato El personaje tiene una capacidad innata para mejorar en una habilidad secundaria. Sin esforzarse o pr"
+        },
+        {
+          "nombre": "Aprendizaje innato (3)",
+          "path": "ventajasYDesventajas[38]",
+          "issue": "duplicate_x3",
+          "sample": "Aprendizaje innato El personaje tiene una capacidad innata para mejorar en una habilidad secundaria. Sin esforzarse o pr"
+        },
+        {
+          "nombre": "Reflejos rápidos (1)",
+          "path": "ventajasYDesventajas[58]",
+          "issue": "duplicate_x3",
+          "sample": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cual"
+        },
+        {
+          "nombre": "Reflejos rápidos (2)",
+          "path": "ventajasYDesventajas[59]",
+          "issue": "duplicate_x3",
+          "sample": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cual"
+        },
+        {
+          "nombre": "Reflejos rápidos (3)",
+          "path": "ventajasYDesventajas[60]",
+          "issue": "duplicate_x3",
+          "sample": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cual"
+        },
+        {
+          "nombre": "Maestro marcial (1)",
+          "path": "ventajasYDesventajas[79]",
+          "issue": "duplicate_x3",
+          "sample": "Maestro marcial El conocimiento marcial del personaje es muy superior al de uno de su nivel. Generalmente, ha recibido u"
+        },
+        {
+          "nombre": "Maestro marcial (2)",
+          "path": "ventajasYDesventajas[80]",
+          "issue": "duplicate_x3",
+          "sample": "Maestro marcial El conocimiento marcial del personaje es muy superior al de uno de su nivel. Generalmente, ha recibido u"
+        },
+        {
+          "nombre": "Maestro marcial (3)",
+          "path": "ventajasYDesventajas[81]",
+          "issue": "duplicate_x3",
+          "sample": "Maestro marcial El conocimiento marcial del personaje es muy superior al de uno de su nivel. Generalmente, ha recibido u"
+        },
+        {
+          "nombre": "Infatigable (1)",
+          "path": "ventajasYDesventajas[82]",
+          "issue": "duplicate_x3",
+          "sample": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aum"
+        },
+        {
+          "nombre": "Infatigable (2)",
+          "path": "ventajasYDesventajas[83]",
+          "issue": "duplicate_x3",
+          "sample": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aum"
+        },
+        {
+          "nombre": "Infatigable (3)",
+          "path": "ventajasYDesventajas[84]",
+          "issue": "duplicate_x3",
+          "sample": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aum"
+        },
+        {
+          "nombre": "Recuperación de Ki (1)",
+          "path": "ventajasYDesventajas[85]",
+          "issue": "duplicate_x3",
+          "sample": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje"
+        },
+        {
+          "nombre": "Recuperación de Ki (2)",
+          "path": "ventajasYDesventajas[86]",
+          "issue": "duplicate_x3",
+          "sample": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje"
+        },
+        {
+          "nombre": "Recuperación de Ki (3)",
+          "path": "ventajasYDesventajas[87]",
+          "issue": "duplicate_x3",
+          "sample": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje"
+        },
+        {
+          "nombre": "Elan (1)",
+          "path": "ventajasYDesventajas[88]",
+          "issue": "duplicate_x3",
+          "sample": "Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl. Generalmente rep"
+        },
+        {
+          "nombre": "Elan (2)",
+          "path": "ventajasYDesventajas[89]",
+          "issue": "duplicate_x3",
+          "sample": "Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl. Generalmente rep"
+        },
+        {
+          "nombre": "Elan (3)",
+          "path": "ventajasYDesventajas[90]",
+          "issue": "duplicate_x3",
+          "sample": "Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl. Generalmente rep"
+        },
+        {
+          "nombre": "Aprendizaje (1)",
+          "path": "ventajasYDesventajas[91]",
+          "issue": "duplicate_x3",
+          "sample": "Aprendizaje El personaje tiene una enorme capacidad de aprendizaje para desarrollar su potencial, y saca siempre el máxi"
+        },
+        {
+          "nombre": "Aprendizaje (2)",
+          "path": "ventajasYDesventajas[92]",
+          "issue": "duplicate_x3",
+          "sample": "Aprendizaje El personaje tiene una enorme capacidad de aprendizaje para desarrollar su potencial, y saca siempre el máxi"
+        },
+        {
+          "nombre": "Aprendizaje (3)",
+          "path": "ventajasYDesventajas[93]",
+          "issue": "duplicate_x3",
+          "sample": "Aprendizaje El personaje tiene una enorme capacidad de aprendizaje para desarrollar su potencial, y saca siempre el máxi"
+        },
+        {
+          "nombre": "Familiar (2)",
+          "path": "ventajasYDesventajas[129]",
+          "issue": "duplicate_x2",
+          "sample": "Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar. Efectos"
+        },
+        {
+          "nombre": "Familiar (3)",
+          "path": "ventajasYDesventajas[130]",
+          "issue": "duplicate_x2",
+          "sample": "Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar. Efectos"
+        },
+        {
+          "nombre": "Convocador de masas (1)",
+          "path": "ventajasYDesventajas[131]",
+          "issue": "duplicate_x3",
+          "sample": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de c"
+        },
+        {
+          "nombre": "Convocador de masas (2)",
+          "path": "ventajasYDesventajas[132]",
+          "issue": "duplicate_x3",
+          "sample": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de c"
+        },
+        {
+          "nombre": "Convocador de masas (3)",
+          "path": "ventajasYDesventajas[133]",
+          "issue": "duplicate_x3",
+          "sample": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de c"
+        },
+        {
+          "nombre": "Magia innata mejorada (1)",
+          "path": "ventajasYDesventajas[154]",
+          "issue": "duplicate_x3",
+          "sample": "Magia innata mejorada El personaje con esta capacidad puede ejecutar sus conjuros innatos con un potencial más elevado d"
+        },
+        {
+          "nombre": "Magia innata mejorada (2)",
+          "path": "ventajasYDesventajas[155]",
+          "issue": "duplicate_x3",
+          "sample": "Magia innata mejorada El personaje con esta capacidad puede ejecutar sus conjuros innatos con un potencial más elevado d"
+        },
+        {
+          "nombre": "Magia innata mejorada (3)",
+          "path": "ventajasYDesventajas[156]",
+          "issue": "duplicate_x3",
+          "sample": "Magia innata mejorada El personaje con esta capacidad puede ejecutar sus conjuros innatos con un potencial más elevado d"
+        },
+        {
+          "nombre": "Recuperación de CVs (1)",
+          "path": "ventajasYDesventajas[185]",
+          "issue": "duplicate_x3",
+          "sample": "Recuperación de CVs El psíquico tiene la capacidad de recuperarse con facilidad de la tensión provocada por el uso poten"
+        },
+        {
+          "nombre": "Recuperación de CVs (2)",
+          "path": "ventajasYDesventajas[186]",
+          "issue": "duplicate_x3",
+          "sample": "Recuperación de CVs El psíquico tiene la capacidad de recuperarse con facilidad de la tensión provocada por el uso poten"
+        },
+        {
+          "nombre": "Recuperación de CVs (3)",
+          "path": "ventajasYDesventajas[187]",
+          "issue": "duplicate_x3",
+          "sample": "Recuperación de CVs El psíquico tiene la capacidad de recuperarse con facilidad de la tensión provocada por el uso poten"
+        },
+        {
+          "nombre": "Fondos iniciales (2 000 mo)",
+          "path": "ventajasYDesventajas[204]",
+          "issue": "duplicate_x3",
+          "sample": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta venta"
+        },
+        {
+          "nombre": "Fondos iniciales (5 000 mo)",
+          "path": "ventajasYDesventajas[205]",
+          "issue": "duplicate_x3",
+          "sample": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta venta"
+        },
+        {
+          "nombre": "Fondos iniciales (10 000 mo)",
+          "path": "ventajasYDesventajas[206]",
+          "issue": "duplicate_x3",
+          "sample": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta venta"
+        }
+      ]
+    },
+    "combat_arts.json": {
+      "total_items": 98,
+      "with_pdf_desc": 98,
+      "missing_pdf_desc": 0,
+      "too_short": 0,
+      "bleed_headers_or_corrupt": 0,
+      "duplicates": 86,
+      "truncated_long": 0,
+      "issues_sample": [
+        {
+          "nombre": "Aikido (Base)",
+          "path": "artesMarciales[0]",
+          "issue": "duplicate_x3",
+          "sample": "Aikido El Aikido es un arte marcial que permite defenderse de los ataques empleando la fuerza de los antagonistas contra"
+        },
+        {
+          "nombre": "Aikido (Avanzado)",
+          "path": "artesMarciales[1]",
+          "issue": "duplicate_x3",
+          "sample": "Aikido El Aikido es un arte marcial que permite defenderse de los ataques empleando la fuerza de los antagonistas contra"
+        },
+        {
+          "nombre": "Aikido (Supremo)",
+          "path": "artesMarciales[2]",
+          "issue": "duplicate_x3",
+          "sample": "Aikido El Aikido es un arte marcial que permite defenderse de los ataques empleando la fuerza de los antagonistas contra"
+        },
+        {
+          "nombre": "Boxeo (Base)",
+          "path": "artesMarciales[3]",
+          "issue": "duplicate_x3",
+          "sample": "Boxeo El boxeo es un tradicional sistema de combate que se ha hecho muy popular en el corazón del Viejo Continente duran"
+        },
+        {
+          "nombre": "Boxeo (Avanzado)",
+          "path": "artesMarciales[4]",
+          "issue": "duplicate_x3",
+          "sample": "Boxeo El boxeo es un tradicional sistema de combate que se ha hecho muy popular en el corazón del Viejo Continente duran"
+        },
+        {
+          "nombre": "Boxeo (Supremo)",
+          "path": "artesMarciales[5]",
+          "issue": "duplicate_x3",
+          "sample": "Boxeo El boxeo es un tradicional sistema de combate que se ha hecho muy popular en el corazón del Viejo Continente duran"
+        },
+        {
+          "nombre": "Capoeira (Base)",
+          "path": "artesMarciales[6]",
+          "issue": "duplicate_x3",
+          "sample": "Capoeira El Capoeira es un sistema de combate de apariencia caótica que emplea amplios movimientos acrobáticos de pierna"
+        },
+        {
+          "nombre": "Capoeira (Avanzado)",
+          "path": "artesMarciales[7]",
+          "issue": "duplicate_x3",
+          "sample": "Capoeira El Capoeira es un sistema de combate de apariencia caótica que emplea amplios movimientos acrobáticos de pierna"
+        },
+        {
+          "nombre": "Capoeira (Supremo)",
+          "path": "artesMarciales[8]",
+          "issue": "duplicate_x3",
+          "sample": "Capoeira El Capoeira es un sistema de combate de apariencia caótica que emplea amplios movimientos acrobáticos de pierna"
+        },
+        {
+          "nombre": "Grappling (Base)",
+          "path": "artesMarciales[9]",
+          "issue": "duplicate_x3",
+          "sample": "Grappling El Grappling es un arte que consiste en agarrar y apresar a tu oponente. Su entrenamiento se especializa en ca"
+        },
+        {
+          "nombre": "Grappling (Avanzado)",
+          "path": "artesMarciales[10]",
+          "issue": "duplicate_x3",
+          "sample": "Grappling El Grappling es un arte que consiste en agarrar y apresar a tu oponente. Su entrenamiento se especializa en ca"
+        },
+        {
+          "nombre": "Grappling (Supremo)",
+          "path": "artesMarciales[11]",
+          "issue": "duplicate_x3",
+          "sample": "Grappling El Grappling es un arte que consiste en agarrar y apresar a tu oponente. Su entrenamiento se especializa en ca"
+        },
+        {
+          "nombre": "Kardad (Base)",
+          "path": "artesMarciales[12]",
+          "issue": "duplicate_x3",
+          "sample": "Kardad Kardad es una síntesis de diferentes estilos de combate desarrollados por la casta de los guerreros de Baho que, "
+        },
+        {
+          "nombre": "Kardad (Avanzado)",
+          "path": "artesMarciales[13]",
+          "issue": "duplicate_x3",
+          "sample": "Kardad Kardad es una síntesis de diferentes estilos de combate desarrollados por la casta de los guerreros de Baho que, "
+        },
+        {
+          "nombre": "Kardad (Supremo)",
+          "path": "artesMarciales[14]",
+          "issue": "duplicate_x3",
+          "sample": "Kardad Kardad es una síntesis de diferentes estilos de combate desarrollados por la casta de los guerreros de Baho que, "
+        },
+        {
+          "nombre": "Kempo (Base)",
+          "path": "artesMarciales[15]",
+          "issue": "duplicate_x3",
+          "sample": "Kempo Es una disciplina de combate libre que emplea combinaciones de golpes. Su estilo consiste en atacar rápidamente al"
+        },
+        {
+          "nombre": "Kempo (Avanzado)",
+          "path": "artesMarciales[16]",
+          "issue": "duplicate_x3",
+          "sample": "Kempo Es una disciplina de combate libre que emplea combinaciones de golpes. Su estilo consiste en atacar rápidamente al"
+        },
+        {
+          "nombre": "Kempo (Supremo)",
+          "path": "artesMarciales[17]",
+          "issue": "duplicate_x3",
+          "sample": "Kempo Es una disciplina de combate libre que emplea combinaciones de golpes. Su estilo consiste en atacar rápidamente al"
+        },
+        {
+          "nombre": "Kuan (Base)",
+          "path": "artesMarciales[18]",
+          "issue": "duplicate_x3",
+          "sample": "Kuan Si tuviera que existir un único estilo de combate que se especializase en defenderse de proyectiles con las manos d"
+        },
+        {
+          "nombre": "Kuan (Avanzado)",
+          "path": "artesMarciales[19]",
+          "issue": "duplicate_x3",
+          "sample": "Kuan Si tuviera que existir un único estilo de combate que se especializase en defenderse de proyectiles con las manos d"
+        },
+        {
+          "nombre": "Kuan (Supremo)",
+          "path": "artesMarciales[20]",
+          "issue": "duplicate_x3",
+          "sample": "Kuan Si tuviera que existir un único estilo de combate que se especializase en defenderse de proyectiles con las manos d"
+        },
+        {
+          "nombre": "Kung Fu (Base)",
+          "path": "artesMarciales[21]",
+          "issue": "duplicate_x3",
+          "sample": "Kung Fu El Kung Fu es el arte marcial más importante y extendida en Shivat desde hace miles de años. Algunos aseguran in"
+        },
+        {
+          "nombre": "Kung Fu (Avanzado)",
+          "path": "artesMarciales[22]",
+          "issue": "duplicate_x3",
+          "sample": "Kung Fu El Kung Fu es el arte marcial más importante y extendida en Shivat desde hace miles de años. Algunos aseguran in"
+        },
+        {
+          "nombre": "Kung Fu (Supremo)",
+          "path": "artesMarciales[23]",
+          "issue": "duplicate_x3",
+          "sample": "Kung Fu El Kung Fu es el arte marcial más importante y extendida en Shivat desde hace miles de años. Algunos aseguran in"
+        },
+        {
+          "nombre": "Lama (Base)",
+          "path": "artesMarciales[24]",
+          "issue": "duplicate_x3",
+          "sample": "Lama De no ser porque es uno de los estilos básicos de combate menos conocidos del mundo, Lama sería considerado sin el "
+        },
+        {
+          "nombre": "Lama (Avanzado)",
+          "path": "artesMarciales[25]",
+          "issue": "duplicate_x3",
+          "sample": "Lama De no ser porque es uno de los estilos básicos de combate menos conocidos del mundo, Lama sería considerado sin el "
+        },
+        {
+          "nombre": "Lama (Supremo)",
+          "path": "artesMarciales[26]",
+          "issue": "duplicate_x3",
+          "sample": "Lama De no ser porque es uno de los estilos básicos de combate menos conocidos del mundo, Lama sería considerado sin el "
+        },
+        {
+          "nombre": "Malla-yuddha (Base)",
+          "path": "artesMarciales[27]",
+          "issue": "duplicate_x3",
+          "sample": "Malla-yuddha Malla-yuddha es un estilo marcial desarrollado por los nómadas en las tierras oscuras. Tenía como objetivo "
+        },
+        {
+          "nombre": "Malla-yuddha (Avanzado)",
+          "path": "artesMarciales[28]",
+          "issue": "duplicate_x3",
+          "sample": "Malla-yuddha Malla-yuddha es un estilo marcial desarrollado por los nómadas en las tierras oscuras. Tenía como objetivo "
+        },
+        {
+          "nombre": "Malla-yuddha (Supremo)",
+          "path": "artesMarciales[29]",
+          "issue": "duplicate_x3",
+          "sample": "Malla-yuddha Malla-yuddha es un estilo marcial desarrollado por los nómadas en las tierras oscuras. Tenía como objetivo "
+        },
+        {
+          "nombre": "Moai Thai (Base)",
+          "path": "artesMarciales[30]",
+          "issue": "duplicate_x3",
+          "sample": "Moai Thai El Moai Thai maximiza el uso de la fuerza de quienes lo practican. Al luchar, saca provecho de las partes más "
+        },
+        {
+          "nombre": "Moai Thai (Avanzado)",
+          "path": "artesMarciales[31]",
+          "issue": "duplicate_x3",
+          "sample": "Moai Thai El Moai Thai maximiza el uso de la fuerza de quienes lo practican. Al luchar, saca provecho de las partes más "
+        },
+        {
+          "nombre": "Moai Thai (Supremo)",
+          "path": "artesMarciales[32]",
+          "issue": "duplicate_x3",
+          "sample": "Moai Thai El Moai Thai maximiza el uso de la fuerza de quienes lo practican. Al luchar, saca provecho de las partes más "
+        },
+        {
+          "nombre": "Pankration (Base)",
+          "path": "artesMarciales[33]",
+          "issue": "duplicate_x3",
+          "sample": "Pankration Pankration es un ancestral estilo de combate desarrollado por los pobladores de Ilmora, mucho tiempo antes de"
+        },
+        {
+          "nombre": "Pankration (Avanzado)",
+          "path": "artesMarciales[34]",
+          "issue": "duplicate_x3",
+          "sample": "Pankration Pankration es un ancestral estilo de combate desarrollado por los pobladores de Ilmora, mucho tiempo antes de"
+        },
+        {
+          "nombre": "Pankration (Supremo)",
+          "path": "artesMarciales[35]",
+          "issue": "duplicate_x3",
+          "sample": "Pankration Pankration es un ancestral estilo de combate desarrollado por los pobladores de Ilmora, mucho tiempo antes de"
+        },
+        {
+          "nombre": "Sambo (Base)",
+          "path": "artesMarciales[36]",
+          "issue": "duplicate_x3",
+          "sample": "Sambo La denominación de Sambo proviene de Samooborona Biez Orousia, que significa defensa personal sin armas. Es un est"
+        },
+        {
+          "nombre": "Sambo (Avanzado)",
+          "path": "artesMarciales[37]",
+          "issue": "duplicate_x3",
+          "sample": "Sambo La denominación de Sambo proviene de Samooborona Biez Orousia, que significa defensa personal sin armas. Es un est"
+        },
+        {
+          "nombre": "Sambo (Supremo)",
+          "path": "artesMarciales[38]",
+          "issue": "duplicate_x3",
+          "sample": "Sambo La denominación de Sambo proviene de Samooborona Biez Orousia, que significa defensa personal sin armas. Es un est"
+        },
+        {
+          "nombre": "Shotokan (Base)",
+          "path": "artesMarciales[39]",
+          "issue": "duplicate_x3",
+          "sample": "Shotokan El Shotokan es un arte marcial en el que se emplean fuertes golpes tanto con los puños como con las piernas. Su"
+        }
+      ]
+    },
+    "ki_techniques.json": {
+      "total_items": 59,
+      "with_pdf_desc": 59,
+      "missing_pdf_desc": 0,
+      "too_short": 0,
+      "bleed_headers_or_corrupt": 0,
+      "duplicates": 0,
+      "truncated_long": 0,
+      "issues_sample": []
+    },
+    "magic.json": {
+      "total_items": 78,
+      "with_pdf_desc": 78,
+      "missing_pdf_desc": 0,
+      "too_short": 0,
+      "bleed_headers_or_corrupt": 0,
+      "duplicates": 2,
+      "truncated_long": 0,
+      "issues_sample": [
+        {
+          "nombre": "Vuelo (Aire)",
+          "path": "conjuros[168]",
+          "issue": "duplicate_x2",
+          "sample": "Vuelo Nivel: 70-80 Acción: Activa Tipo: Efecto Efecto: Otorga al afectado la capacidad de moverse por el aire a voluntad"
+        },
+        {
+          "nombre": "Vuelo (Libre Acceso)",
+          "path": "conjuros[471]",
+          "issue": "duplicate_x2",
+          "sample": "Vuelo Nivel: 70-80 Acción: Activa Tipo: Efecto Efecto: Otorga al afectado la capacidad de moverse por el aire a voluntad"
+        }
+      ]
+    },
+    "psychic.json": {
+      "total_items": 41,
+      "with_pdf_desc": 41,
+      "missing_pdf_desc": 0,
+      "too_short": 0,
+      "bleed_headers_or_corrupt": 0,
+      "duplicates": 0,
+      "truncated_long": 0,
+      "issues_sample": []
+    },
+    "races.json": {
+      "total_items": 6,
+      "with_pdf_desc": 6,
+      "missing_pdf_desc": 0,
+      "too_short": 0,
+      "bleed_headers_or_corrupt": 0,
+      "duplicates": 0,
+      "truncated_long": 0,
+      "issues_sample": []
+    }
+  },
+  "summary": {
+    "total_checked": 414,
+    "total_issues": 150
+  }
+}

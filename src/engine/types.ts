@@ -263,9 +263,11 @@ export const CharacterSheetSchema = z.object({
   tablaSobrenatural2: z.string().default(''),
   tablaSobrenaturalPsi: z.string().default(''),
 
-  // Habilidades secundarias (PDs!K129:Z184)
+  // Habilidades secundarias (PDs!K129:AD184)
   pdSecundarias: z.record(z.string(), z.array(z.number().min(0))).default({}),
-  bonoNatSecundarias: z.record(z.string(), z.number().min(0)).default({}),
+  bonoNatSecundarias: z.record(z.string(), z.number().min(0)).default({}), // PDs!W (multiplica bono característica)
+  habNatSecundarias: z.record(z.string(), z.number().min(0)).default({}), // PDs!X (+10 por cada Hab. Natural)
+  bonoNovelSecundarias: z.record(z.string(), z.number().min(0)).default({}), // PDs!Y (+10 por cada bono Novel)
   bonoEspSecundarias: z.record(z.string(), z.number()).default({}),
   especialidadesSecundarias: z.record(z.string(), z.string()).default({}),
   nombresSecundariasExtra: z.array(z.string()).default(['#1', '#2', '#3', '#4', '#5']),

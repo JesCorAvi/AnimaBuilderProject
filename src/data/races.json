@@ -267,10 +267,7 @@
     "regeneracion": 0,
     "cansancio": 0,
     "natura": 0,
-    "descripciones": "",
-    "descripcionPdf": "humanos de las características Como ya hemos dicho antes, el valor máximo que pueden alcanzar las características humanas naturales no podrá ser nunca superior a diez. Sin embargo, si el Director de Juego lo permite, un jugador tiene a su disposición algunas posibilidades de aumentar los atributos de su personaje por encima de dicho límite, ya sea mediante el uso de Puntos de Creación o al subir de nivel.",
-    "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-    "paginaPdf": 13
+    "descripciones": ""
   },
   {
     "nombre": "Sylvain",
@@ -298,9 +295,9 @@
     "cansancio": 0,
     "natura": 5,
     "descripciones": "Características sobrehumanas, Res. anímicas excepcionales, Inmunidad a enf. y venenos nat., Inhumanidad, Necesidades limitadas (1/5), Curación rápida, Pres. lo oscuro y lo luminoso, Lazo hacia la luz, Obligación mágica, Su visión del mundo (-3 PXs), Modificador de nivel: +2",
-    "descripcionPdf": "Sylvain 29 Jayán 30 D´Anjayni 31 Ebudan 32 Daimah 33 Duk´zarist 34 Capítulo 3: Las Categorías 35 La elección de categoría 35 Las categorías 36 Capítulo 4: Habilidades Secundarias 47 El concepto de habilidad secundaria 47 Controles de dificultad 47 Las habilidades secundarias 49 Habilidades especiales 56 Capítulo 5: Entre la Vida y la Muerte 58 La vida 58 La muerte 58 La recuperación 59 Capítulo 6: L",
-    "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-    "paginaPdf": 4
+    "descripcionPdf": "Sylvain. Tiene una estructura gramatical muy parecida al ailish de Alberia, aunque su fonética y escritura difieren completamente. Dael: Resulta muy difícil precisar el origen de este idioma, ya que no parece estar asociado a ninguna raza o etnia.",
+    "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
+    "paginaPdf": 17
   },
   {
     "nombre": "Jayán",
@@ -328,9 +325,9 @@
     "cansancio": 3,
     "natura": 0,
     "descripciones": "Gigantes, Físico excepcional, Aguante al cansancio, Resistencia física, El tercer ojo, Armas naturales, Fuerza Inhumana, Debilidad contra magia, Modificador de nivel: +1",
-    "descripcionPdf": "Jayán 30 D´Anjayni 31 Ebudan 32 Daimah 33 Duk´zarist 34 Capítulo 3: Las Categorías 35 La elección de categoría 35 Las categorías 36 Capítulo 4: Habilidades Secundarias 47 El concepto de habilidad secundaria 47 Controles de dificultad 47 Las habilidades secundarias 49 Habilidades especiales 56 Capítulo 5: Entre la Vida y la Muerte 58 La vida 58 La muerte 58 La recuperación 59 Capítulo 6: Las Capacidad",
-    "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-    "paginaPdf": 4
+    "descripcionPdf": "Jayán. Su característica más llamativa es que, dependiendo de la fuerza con la que se pronuncia, las palabras tienen matices diferentes, por lo que a veces es necesario alzar la voz o gritar un poco incluso en una conversación tranquila.",
+    "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_II_Más_Allá_del_Espejo.pdf",
+    "paginaPdf": 13
   },
   {
     "nombre": "D'Anjayni",
@@ -385,9 +382,9 @@
     "cansancio": 0,
     "natura": 10,
     "descripciones": "Or'inie, Alas de Serafin, Esencia celestial, Modificador de nivel: +1 (+3 Si Sue' Aman completo)",
-    "descripcionPdf": "Ebudan 32 Daimah 33 Duk´zarist 34 Capítulo 3: Las Categorías 35 La elección de categoría 35 Las categorías 36 Capítulo 4: Habilidades Secundarias 47 El concepto de habilidad secundaria 47 Controles de dificultad 47 Las habilidades secundarias 49 Habilidades especiales 56 Capítulo 5: Entre la Vida y la Muerte 58 La vida 58 La muerte 58 La recuperación 59 Capítulo 6: Las Capacidades Físicas 60 Las capac",
-    "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-    "paginaPdf": 4
+    "descripcionPdf": "Ebudan: Los Ebudan tenían nombres extremadamente complejos y largos, en los que se unían tanto el nombre de sus padres como el suyo propio.",
+    "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_II_Más_Allá_del_Espejo.pdf",
+    "paginaPdf": 188
   },
   {
     "nombre": "Daimah",
@@ -415,9 +412,9 @@
     "cansancio": 0,
     "natura": 5,
     "descripciones": "Cuerpo felino, Sentir el bosque, Garras y dientes, Inhumanidad, Pequeño tamaño, Naturaleza curativa, Resistencia a las caídas, Inmunidad a enf. y venenos nat., Esencia mística, Movimiento por los bosques, Ver la esencia, Modificador de nivel: +1",
-    "descripcionPdf": "Daimah 33 Duk´zarist 34 Capítulo 3: Las Categorías 35 La elección de categoría 35 Las categorías 36 Capítulo 4: Habilidades Secundarias 47 El concepto de habilidad secundaria 47 Controles de dificultad 47 Las habilidades secundarias 49 Habilidades especiales 56 Capítulo 5: Entre la Vida y la Muerte 58 La vida 58 La muerte 58 La recuperación 59 Capítulo 6: Las Capacidades Físicas 60 Las capacidades físi",
-    "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-    "paginaPdf": 4
+    "descripcionPdf": "Daimah Aunque pocos lo imaginan, lo cierto es que la cultura Daimah es extremadamente parecida a la actual civilización humana tal y como se concibe en el continente oriental de Varja.",
+    "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_II_Más_Allá_del_Espejo.pdf",
+    "paginaPdf": 186
   },
   {
     "nombre": "Duk'zarist",
@@ -472,9 +469,9 @@
     "cansancio": 0,
     "natura": 5,
     "descripciones": "Mente y alma superior, Comunicación sobrenatural, Mente compleja, El ojo del alma, Lazos existenciales, Fragilidad física, Alma innatural",
-    "descripcionPdf": "Devah 166 Nephilims 167 Vetala 168 Nephilims 169 Tuan Dalyr 170 Capítulo 3: Habilidades y Poderes 172 Seres Construidos 172 Sobre los Valores de Gnosis 172 Creación de Nuevos Poderes 172 Metamorfismo y Puntos de Vida 172 Habilidades Esenciales 173 Poderes de Combate 173 Ataque Adicional Indenepdiente 173 Ataque Retardado 173 Ataque Camuflado 173 Ataque Mantenido 174 Imparable 1",
+    "descripcionPdf": "Devah son considerablemente longevos, alcanzando frecuentemente los doscientos años de edad. No obstante, su apariencia nunca “envejece” por encima de los cuarenta años.",
     "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-    "paginaPdf": 5
+    "paginaPdf": 168
   },
   {
     "nombre": "Vetala",
@@ -502,9 +499,9 @@
     "cansancio": 0,
     "natura": 5,
     "descripciones": "Hijos de la noche, Aguante al daño crítico, Ultrasonidos, Éxtasis sanguíneo, Curación rápida, Vulnerable a la luz, Su visión del mundo",
-    "descripcionPdf": "Vetala 168 Nephilims 169 Tuan Dalyr 170 Capítulo 3: Habilidades y Poderes 172 Seres Construidos 172 Sobre los Valores de Gnosis 172 Creación de Nuevos Poderes 172 Metamorfismo y Puntos de Vida 172 Habilidades Esenciales 173 Poderes de Combate 173 Ataque Adicional Indenepdiente 173 Ataque Retardado 173 Ataque Camuflado 173 Ataque Mantenido 174 Imparable 174 Reflejar Ataques 174",
-    "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-    "paginaPdf": 5
+    "descripcionPdf": "Vetala La cultura Vetala es sin lugar a dudas una de las más cruentas y monstruosas de cuantas se han conocido en Gaïa, que se ha caracterizado desde sus orígenes por su absoluta falta de moral y su vulnerabilidad al sol, que les granjeó el sobrenombre de Hijos de la Noche.",
+    "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_II_Más_Allá_del_Espejo.pdf",
+    "paginaPdf": 190
   },
   {
     "nombre": "Tuan Dalyr",
@@ -531,10 +528,7 @@
     "regeneracion": 0,
     "cansancio": 0,
     "natura": 0,
-    "descripciones": "Armas naturales, Transformación, Sentido de animal, Hijos de la luna, Rasgos animales",
-    "descripcionPdf": "Tuan Dalyr 170 Capítulo 3: Habilidades y Poderes 172 Seres Construidos 172 Sobre los Valores de Gnosis 172 Creación de Nuevos Poderes 172 Metamorfismo y Puntos de Vida 172 Habilidades Esenciales 173 Poderes de Combate 173 Ataque Adicional Indenepdiente 173 Ataque Retardado 173 Ataque Camuflado 173 Ataque Mantenido 174 Imparable 174 Reflejar Ataques 174 Arma Natural a Distancia 17",
-    "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-    "paginaPdf": 5
+    "descripciones": "Armas naturales, Transformación, Sentido de animal, Hijos de la luna, Rasgos animales"
   },
   {
     "nombre": "Turak",
@@ -561,10 +555,7 @@
     "regeneracion": 1,
     "cansancio": 0,
     "natura": 5,
-    "descripciones": "Hombres dragón, Armas naturales, Escamas, Regeneración de lagarto, Cercanía con El dragón, Sangre fría, Aprendizaje lento (-3 PXs), Modificador de nivel: +1 (+2 si desarrolla más de 1 rasgo de Cercanía)",
-    "descripcionPdf": "Turak Ilustrado por © Wen Yu Li Guardianes de Dragones Además de sus ataques a la humanidad, una de las prioridades de la organización es localizar y proteger todos los dragones que permanecen en letargo por los efectos de la máquina de Rah. Su objetivo es protegerlos de cualquier daño mientras siguen vulnerables.",
-    "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_II_Más_Allá_del_Espejo.pdf",
-    "paginaPdf": 178
+    "descripciones": "Hombres dragón, Armas naturales, Escamas, Regeneración de lagarto, Cercanía con El dragón, Sangre fría, Aprendizaje lento (-3 PXs), Modificador de nivel: +1 (+2 si desarrolla más de 1 rasgo de Cercanía)"
   },
   {
     "nombre": "Criatura",
@@ -591,9 +582,6 @@
     "regeneracion": 0,
     "cansancio": 0,
     "natura": 0,
-    "descripciones": "",
-    "descripcionPdf": "criaturas, las características que definen su propia esencia. Las ventajas se adquieren invirtiendo los PD que indica su coste, mientras que las desventajas proporcionan PD adicionales que podrán utilizarse para adquirir otras Habilidades Esenciales o poderes. No hay límite en el número de ventajas o penalizadores que se pueden adquirir para una criatura.",
-    "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-    "paginaPdf": 306
+    "descripciones": ""
   }
 ]

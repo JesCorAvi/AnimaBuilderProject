@@ -88,6 +88,8 @@ export function createBlankCharacter(overrides: Partial<CharacterSheet> = {}): C
     tablaSobrenaturalPsi: '',
     pdSecundarias: {},
     bonoNatSecundarias: {},
+    habNatSecundarias: {},
+    bonoNovelSecundarias: {},
     bonoEspSecundarias: {},
     especialidadesSecundarias: {},
     nombresSecundariasExtra: ['#1', '#2', '#3', '#4', '#5'],

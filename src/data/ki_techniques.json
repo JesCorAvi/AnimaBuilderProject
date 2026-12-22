@@ -9617,7 +9617,7 @@
       "costeCM": 40,
       "profundidad": 0,
       "rama": "Ki",
-      "descripcionPdf": "Uso del Ki El uso del Ki es la habilidad básica necesaria para desarrollar las demás. Permite al personaje despertar su energía interna y utilizarla inconscientemente. Requisitos: Ninguno. Conocimiento marcial: 40 Control del Ki Esta habilidad otorga un control absoluto de la energía interna. El personaje es completamente consciente de su poder anímico y puede acumular su Ki. Una vez que la tiene, puede utilizar Técnicas de Dominio. Requisitos: Uso del Ki.",
+      "descripcionPdf": "Uso del Ki El uso del Ki es la habilidad básica necesaria para desarrollar las demás. Permite al personaje despertar su energía interna y utilizarla inconscientemente. Requisitos: Ninguno. Conocimiento marcial: 40 Control del Ki Esta habilidad otorga un control absoluto de la energía interna. El personaje es completamente consciente de su poder anímico y puede acumular su Ki.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9627,7 +9627,7 @@
       "costeCM": 30,
       "profundidad": 0,
       "rama": "Ki",
-      "descripcionPdf": "Control del Ki Esta habilidad otorga un control absoluto de la energía interna. El personaje es completamente consciente de su poder anímico y puede acumular su Ki. Una vez que la tiene, puede utilizar Técnicas de Dominio. Requisitos: Uso del Ki. Conocimiento marcial: 30 Detección del Ki El personaje es capaz de detectar las energías de los seres que se encuentren a su alrededor.",
+      "descripcionPdf": "Control del Ki Esta habilidad otorga un control absoluto de la energía interna. El personaje es completamente consciente de su poder anímico y puede acumular su Ki.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9637,7 +9637,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Detección del Ki El personaje es capaz de detectar las energías de los seres que se encuentren a su alrededor. De este modo es consciente de que hay algo que desprende energía cerca, aunque no puede determinar la forma, el tamaño o la intensidad de la fuente. La Detección del Ki penetra sin ningún problema a través de objetos sólidos y espacios cerrados, pero no le es posible traspasar lugares sellados con energía.",
+      "descripcionPdf": "Detección del Ki El personaje es capaz de detectar las energías de los seres que se encuentren a su alrededor. De este modo es consciente de que hay algo que desprende energía cerca, aunque no puede determinar la forma, el tamaño o la intensidad de la fuente. La Detección del Ki penetra sin ningún problema a través de objetos sólidos y espacios cerrados, pero no le es posible traspasar lugares sellados con energía. Esta capacidad se considera a todos los efectos como una habilidad secundaria especial.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9647,7 +9647,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Erudición La Erudición permite a quien realice una detección determinar la potencia y la forma de las energías que percibe. Utilizando Erudición, es posible descubrir si alguien está concentrando Ki o si un adversario es especialmente fuerte. También permite reconocer el tipo de energía de un individuo en concreto, si se le busca específicamente. Podría, por ejemplo, saber en qué celda se encuentra uno de sus compañeros sin la necesidad de abrir la puerta.",
+      "descripcionPdf": "Erudición La Erudición permite a quien realice una detección determinar la potencia y la forma de las energías que percibe. Utilizando Erudición, es posible descubrir si alguien está concentrando Ki o si un adversario es especialmente fuerte. También permite reconocer el tipo de energía de un individuo en concreto, si se le busca específicamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9667,7 +9667,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Dominio físico Esta habilidad proporciona la capacidad de fusionar su energía y su cuerpo. Gracias a ello, un personaje obtiene un bono de +10 a su RF contra cualquier tipo de Daño. Requisitos: Control del Ki. Coste: 10 CM Cambio físico El personaje puede usar su energía para alterar levemente su apariencia física. El cambio sólo será superficial, pero suficiente como para tener un aspecto diferente.",
+      "descripcionPdf": "Dominio físico Esta habilidad proporciona la capacidad de fusionar su energía y su cuerpo. Gracias a ello, un personaje obtiene un bono de +10 a su RF contra cualquier tipo de Daño.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 22
     },
@@ -9687,7 +9687,7 @@
       "costeCM": 20,
       "profundidad": 3,
       "rama": "Ki",
-      "descripcionPdf": "Cambio superior Representa que el personaje posee un absoluto dominio sobre su capacidad de cambio, permitiéndole adoptar ya formas muy diferentes. Puede incrementar considerablemente sus dimensiones (aunque no por encima de tamaño Grande), o disminuir su altura hasta la mitad. También es capaz de imitar formas no humanas que no tengan demasiada complejidad, incluso de elementos inanimados.",
+      "descripcionPdf": "Cambio superior Representa que el personaje posee un absoluto dominio sobre su capacidad de cambio, permitiéndole adoptar ya formas muy diferentes. Puede incrementar considerablemente sus dimensiones (aunque no por encima de tamaño Grande), o disminuir su altura hasta la mitad.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 22
     },
@@ -9718,7 +9718,7 @@
       "costeCM": 30,
       "profundidad": 3,
       "rama": "Ki",
-      "descripcionPdf": "Magnitud Magnitud permite al personaje incrementar la capacidad física de las copias que crea usando la Multiplicación de cuerpos. Si lo desea, puede invertir 3 puntos adicionales de Ki en el momento en el que forma una sombra, para disminuir su penalizador a la Acción a tan sólo -60 (y, consecuentemente, un -3 a sus Características). Este incremento y el gasto adicional que conlleva son voluntarios; es decir, aún puede seguir creando copias sin usar Magnitud.",
+      "descripcionPdf": "Magnitud Magnitud permite al personaje incrementar la capacidad física de las copias que crea usando la Multiplicación de cuerpos. Si lo desea, puede invertir 3 puntos adicionales de Ki en el momento en el que forma una sombra, para disminuir su penalizador a la Acción a tan sólo -60 (y, consecuentemente, un -3 a sus Características).",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 23
     },
@@ -9755,7 +9755,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Forzar Técnicas Esta habilidad confiere la capacidad de incrementar los efectos de las Técnicas de combate por encima de su poder original, invirtiendo en ellas una mayor cantidad de energía; es decir, un personaje puede gastar más Ki y obtener efectos superiores. Para forzar una Técnica es necesario Acumular el doble de puntos de Ki de su coste original: una cuyo valor fuera Agilidad 4 y Destreza 5, requeriría una Acumulación de Agilidad 8 y Destreza 10.",
+      "descripcionPdf": "Forzar Técnicas Esta habilidad confiere la capacidad de incrementar los efectos de las Técnicas de combate por encima de su poder original, invirtiendo en ellas una mayor cantidad de energía; es decir, un personaje puede gastar más Ki y obtener efectos superiores.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 21
     },
@@ -9765,7 +9765,7 @@
       "costeCM": 10,
       "profundidad": 0,
       "rama": "Ki",
-      "descripcionPdf": "Eliminación de peso Mediante el control de su energía, un personaje puede afectar su masa corporal e ignorar parcialmente los efectos de la gravedad.",
+      "descripcionPdf": "Eliminación de peso Mediante el control de su energía, un personaje puede afectar su masa corporal e ignorar parcialmente los efectos de la gravedad. Usando esta habilidad, simula que temporalmente elimina parte de su peso, lo que le permite realiza acciones virtualmente imposibles, como correr por las paredes o incluso por encima del agua, por lo que Durante un asalto completo, el personaje puede correr por cualquier tipo de superficie hasta el máximo de su desplazamiento.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9775,7 +9775,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Levitación Permite usar la energía física para elevarse por el aire y moverse libremente. Cada nivel de Tipo de vuelo que adquiera le cuesta al personaje un punto de Ki genérico. El máximo Tipo de vuelo que puede alcanzar es una cuarta parte de su Tipo de movimiento, redondeado hacia arriba. Para mantenerse en el aire, el personaje debe de invertir un punto de Ki adicional por minuto. Requisitos: Eliminación de peso.",
+      "descripcionPdf": "Levitación Permite usar la energía física para elevarse por el aire y moverse libremente. Cada nivel de Tipo de vuelo que adquiera le cuesta al personaje un punto de Ki genérico. El máximo Tipo de vuelo que puede alcanzar es una cuarta parte de su Tipo de movimiento, redondeado hacia arriba.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9785,7 +9785,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Movimiento de objetos Con esta habilidad, un sujeto es capaz de exteriorizar su energía y emplearla como una prolongación de su propio cuerpo, con la que tocar y mover cosas a distancia. El objeto debe de encontrarse a la vista o el personaje ha de tener una idea muy concreta de dónde se encuentra. El uso de esta habilidad cuesta un punto de Ki cada asalto por cada 5 kilos de peso. Requisitos: Levitación.",
+      "descripcionPdf": "Movimiento de objetos Con esta habilidad, un sujeto es capaz de exteriorizar su energía y emplearla como una prolongación de su propio cuerpo, con la que tocar y mover cosas a distancia. El objeto debe de encontrarse a la vista o el personaje ha de tener una idea muy concreta de dónde se encuentra.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 103
     },
@@ -9802,9 +9802,9 @@
       "costeCM": 20,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Vuelo Representa que el personaje tiene ya un completo control de su masa, pudiendo moverse libremente por el aire de la misma forma que lo haría por el suelo. Esta habilidad permite alcanzar un Tipo de vuelo equivalente a su Movimiento, en lugar de estar limitado a una cuarta parte como en la Levitación. Debe gastarse un punto de Ki genérico por cada Tipo de vuelo que se quiera alcanzar, y el mantenimiento sigue siendo un punto por minuto. Requisitos: Levitación.",
+      "descripcionPdf": "Vuelo Nivel: 70-80 Acción: Activa Tipo: Efecto Efecto: Otorga al afectado la capacidad de moverse por el aire a voluntad. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Tipo de Vuelo Místico 8. Intermedio: Tipo de Vuelo Místico 10. Avanzado: Tipo de Vuelo Místico 12. Arcano: Tipo de Vuelo Místico 14.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 104
+      "paginaPdf": 190
     },
     {
       "fila": 32,
@@ -9812,7 +9812,7 @@
       "costeCM": 10,
       "profundidad": 0,
       "rama": "Ki",
-      "descripcionPdf": "Extrusión de presencia Permite concentrar el Ki alrededor de uno mismo, como un aura invisible. De este modo, es capaz de tocar físicamente energía pura y elementos intangibles, como fuego, seres espectrales o incluso la magia. Cuando luche con su cuerpo, el personaje puede dañar a seres que sólo sean afectados por ataques sobrenaturales, hasta un valor equivalente al doble de su presencia.",
+      "descripcionPdf": "Extrusión de presencia Permite concentrar el Ki alrededor de uno mismo, como un aura invisible. De este modo, es capaz de tocar físicamente energía pura y elementos intangibles, como fuego, seres espectrales o incluso la magia. Cuando luche con su cuerpo, el personaje puede dañar a seres que sólo sean afectados por ataques sobrenaturales, hasta un valor equivalente al doble de su presencia. Es decir, alguien con presencia 50 sería capaz de dañar a criaturas como si empleara un arma mística de 100.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 104
     },
@@ -9822,7 +9822,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Armadura de energía Permite al personaje emplear su aura como armadura espiritual contra efectos esotéricos y ataques basados en energía pura. A todos los efectos, concede una TA 2 natural contra energía. Aunque cuenta como una armadura, no se aplican penalizadores al turno por emplear capas de protección adicionales. Requisitos: Extrusión de presencia.",
+      "descripcionPdf": "Armadura de energía Permite al personaje emplear su aura como armadura espiritual contra efectos esotéricos y ataques basados en energía pura. A todos los efectos, concede una TA 2 natural contra energía.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 104
     },
@@ -9856,9 +9856,9 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Ataque elemental El ataque tiene propiedades elementales, por lo que produce efectos incrementados contra criaturas que sean especialmente vulnerables a ellos. Es necesario elegir en qué elemento en concreto se basará. Si es fuego, puede atacar en la TA de Calor; si es aire, puede hacerlo en Electricidad, o en Frío si es de agua. Los ataques de piedra pueden optar entre impactar como un golpe Contundente, Penetrante o de Filo. Ataque Primario Secundario CM Mant.",
+      "descripcionPdf": "Ataque elemental La naturaleza del ser provoca que sus ataques sean realizados empleando un elemento concreto. Los basados en fuego podrán atacar en la TA de CALor, los basados en Aire pueden atacar en ELEctricidad, FILo o CONtundente, y los basados en Agua en la TA de FRÍo o en CONtundente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 113
+      "paginaPdf": 312
     },
     {
       "fila": 38,
@@ -9866,7 +9866,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Daño incrementado: Cualquier acción violenta que ejecute el personaje provoca un potente efecto incrementado. Esta habilidad aumenta el daño base de cualquiera de sus ataques en una cantidad equivalente a la mitad de su nivel de Elan, redondeada a la baja en grupos de cinco. Así pues, alguien con Elan 70 acrecentaría su daño base 35 puntos.",
+      "descripcionPdf": "Daño incrementado: Cualquier acción violenta que ejecute el personaje provoca un potente efecto incrementado. Esta habilidad aumenta el daño base de cualquiera de sus ataques en una cantidad equivalente a la mitad de su nivel de Elan, redondeada a la baja en grupos de cinco.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 285
     },
@@ -9876,7 +9876,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Alcance incrementado Esta habilidad permite controlar la forma de la energía que un personaje deja fluir hacia su arma, agrandando el tamaño efectivo que puede abarcar con sus ataques. Por tanto, las armas duplican el número de blancos que pueden alcanzar usando Ataques en área; las Pequeñas y las Medianas afectan a seis y ocho enemigos respectivamente, mientras que las Grandes llegan hasta a diez. Requisitos: Extensión del aura al arma.",
+      "descripcionPdf": "Alcance incrementado Esta habilidad permite controlar la forma de la energía que un personaje deja fluir hacia su arma, agrandando el tamaño efectivo que puede abarcar con sus ataques.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 19
     },
@@ -9886,7 +9886,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Velocidad incrementada Representa que el personaje ha aprendido a usar el flujo de Ki para incrementar de manera inhumana su velocidad y los movimientos de las armas que empuña. En consecuencia, obtiene un bono especial de +10 a su Turno. Velocidad incrementada también sirve en combate desarmado. Requisitos: Extensión del aura al arma.",
+      "descripcionPdf": "Velocidad incrementada Representa que el personaje ha aprendido a usar el flujo de Ki para incrementar de manera inhumana su velocidad y los movimientos de las armas que empuña. En consecuencia, obtiene un bono especial de +10 a su Turno.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 20
     },
@@ -9906,7 +9906,7 @@
       "costeCM": 30,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Absorción de energía El dominio de esta capacidad permite al personaje usar su energía interior cono protección, escudándose en ella para absorber un Daño plenamente sobrenatural o energético. Es decir, esta capacidad podría transformar el Daño provocado por una Descarga de Luz o una Técnica sobrenatural, pero no el sufrido por un espadazo que simplemente pueda dañar Energía.",
+      "descripcionPdf": "Absorción de energía El dominio de esta capacidad permite al personaje usar su energía interior cono protección, escudándose en ella para absorber un Daño plenamente sobrenatural o energético. Es decir, esta capacidad podría transformar el Daño provocado por una Descarga de Luz o una Técnica sobrenatural, pero no el sufrido por un espadazo que simplemente pueda dañar Energía. De ese modo, en lugar de perder puntos de vida puede sacrificar Ki a un ritmo de un punto genérico por cada cinco de Daño recibidos.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 20
     },
@@ -9916,7 +9916,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Escudo físico La mera energía residual que expele el personaje actúa como un escudo físico que repele cualquier ataque contra su cuerpo. Todos los impactos que carezcan de la potencia necesaria rebotan inofensivamente contra él sin causarle el más mínimo Daño. A efectos de juego, el personaje obtiene una Barrera de Daño natural equivalente a su Presencia base. Requisitos: Extrusión de presencia.",
+      "descripcionPdf": "Escudo físico La mera energía residual que expele el personaje actúa como un escudo físico que repele cualquier ataque contra su cuerpo. Todos los impactos que carezcan de la potencia necesaria rebotan inofensivamente contra él sin causarle el más mínimo Daño.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 20
     },
@@ -9925,10 +9925,7 @@
       "nombre": "Transmisión del Ki",
       "costeCM": 10,
       "profundidad": 0,
-      "rama": "Ki",
-      "descripcionPdf": "Transmisión del Ki Esta habilidad permite a un personaje transmitir o absorber Ki de otros sujetos. Si dos individuos con esta habilidad se encuentran, pueden intercambiar libremente puntos. Naturalmente, el Ki se intercambia entre las mismas características de las que provienen. El índice de la transmisión por asalto es la acumulación de los personajes. Requisitos: Uso del Ki.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 104
+      "rama": "Ki"
     },
     {
       "fila": 45,
@@ -9936,7 +9933,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Curación por Ki Permite curar dos puntos de vida por cada uno de Ki genérico que se gaste. El personaje puede sanarse a sí mismo o a cualquier otro individuo con el que esté en contacto. Esta habilidad no puede reparar completamente el daño, por lo que sólo permite recuperar la mitad del que se ha sufrido. Requisitos: Transmisión del Ki.",
+      "descripcionPdf": "Curación por Ki Permite curar dos puntos de vida por cada uno de Ki genérico que se gaste. El personaje puede sanarse a sí mismo o a cualquier otro individuo con el que esté en contacto.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 104
     },
@@ -9946,7 +9943,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Curación superior Incrementa los efectos de Curación por Ki, permitiendo a un personaje recuperar cinco puntos de vida por cada uno de Ki genérico que se gaste. Esta habilidad sigue sin permitir reparar completamente el Daño recibido, por lo que no es posible recuperar más de la mitad del Daño recibido. Requisitos: Curación por Ki.",
+      "descripcionPdf": "Curación superior Incrementa los efectos de Curación por Ki, permitiendo a un personaje recuperar cinco puntos de vida por cada uno de Ki genérico que se gaste.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 20
     },
@@ -9956,9 +9953,9 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Estabilizar 120 Difícil +10% del daño 140 Muy Difícil +20% del daño 180 Absurdo +30% del daño 240 Casi Imposible +40% del daño 280 Imposible +50% del daño 320 Inhumano +70% del daño Tabla 12: Tratamiento de heridas 0 5 1 Ilustrado por © Wen Yu Li",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 53
+      "descripcionPdf": "Estabilizar Habilita al personaje para detener desangramientos y sacar a otros individuos del estado de entre la vida y la muerte. Para impedir los efectos del desangramiento debe invertir entre 2 y 5 puntos de Ki genéricos, dependiendo de la gravedad de las heridas. Si se usa para estabilizar a alguien que se encuentra con puntos de vida negativos, esta habilidad permite al afectado realizar un nuevo control de Resistencia para salir de entre la vida y la muerte.",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 20
     },
     {
       "fila": 48,
@@ -9966,7 +9963,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Sacrificio vital +4 15 3 Sacrificio vital doble +10 50 4 Sacrificio de salud +2 10 2 Sacrificio de características +2 10 2 • Sacrificio vital: Es posible aumentar el daño base del ataque en una cantidad equivalente a los puntos de vida que se sacrifiquen en el momento de realizarla. Por ejemplo, si un personaje gasta 50 PV, añade un bono de +50 al daño base de la Técnica.",
+      "descripcionPdf": "• Sacrificio vital: Es posible aumentar el daño base del ataque en una cantidad equivalente a los puntos de vida que se sacrifiquen en el momento de realizarla. Por ejemplo, si un personaje gasta 50 PV, añade un bono de +50 al daño base de la Técnica.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 109
     },
@@ -9985,10 +9982,7 @@
       "nombre": "Ocultación del Ki",
       "costeCM": 10,
       "profundidad": 1,
-      "rama": "Ki",
-      "descripcionPdf": "Ocultación del Ki El personaje oculta los rastros de su energía, haciéndola invisible a las habilidades Detección y Erudición del Ki. Técnicamente, provoca un vacío espiritual que dificulta su localización. Al igual que Detección del Ki, se calcula como una habilidad secundaria especial: se saca la media entre el CM total y su habilidad en Ocultarse.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 105
+      "rama": "Ki"
     },
     {
       "fila": 51,
@@ -10006,7 +10000,7 @@
       "costeCM": 10,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Falsa muerte Capacita al personaje para entrar en un estado de coma, muy parecido a la muerte. Mientras permanezca en él no podrá moverse, pero será consciente de cualquier acontecimiento que ocurra a su alrededor. Quien examine el cuerpo pensará que está realmente muerto, ya que no respira, ni le late el corazón o desprende algún tipo de energía física.",
+      "descripcionPdf": "Falsa muerte Capacita al personaje para entrar en un estado de coma, muy parecido a la muerte. Mientras permanezca en él no podrá moverse, pero será consciente de cualquier acontecimiento que ocurra a su alrededor. Quien examine el cuerpo pensará que está realmente muerto, ya que no respira, ni le late el corazón o desprende algún tipo de energía física. Para descubrir que no es un difunto, debe superarse un control contra una dificultad de Imposible en la habilidad Medicina.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 105
     },
@@ -10016,7 +10010,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Eliminación de necesidades El sujeto que desarrolle esta habilidad ha alcanzado la capacidad de eliminar sus necesidades físicas, por lo que sólo necesita comer, beber o dormir una décima parte de lo que lo requiere una persona normal. Requisitos: Uso de la energía necesaria. Coste: 10 CM Eliminación de penalizadores El personaje disminuye a la mitad los penalizadores que sufra a causa del cansancio o por críticos.",
+      "descripcionPdf": "Eliminación de necesidades El sujeto que desarrolle esta habilidad ha alcanzado la capacidad de eliminar sus necesidades físicas, por lo que sólo necesita comer, beber o dormir una décima parte de lo que lo requiere una persona normal.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 105
     },
@@ -10047,7 +10041,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Eliminación de penalizadores El personaje disminuye a la mitad los penalizadores que sufra a causa del cansancio o por críticos. Esta habilidad no tiene efectos si los negativos son producidos por amputaciones u otros daños similares, ni tampoco ante aquellos que sean provocados por medios mágicos o psíquicos. Requisitos: Uso de la energía necesaria. Coste: 20 CM Recuperación El personaje puede emplear su Ki para recuperarse del agotamiento físico.",
+      "descripcionPdf": "Eliminación de penalizadores El personaje disminuye a la mitad los penalizadores que sufra a causa del cansancio o por críticos.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 105
     },
@@ -10057,9 +10051,9 @@
       "costeCM": 20,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Recuperación 40 Fácil Detener hemorragia 80 Media Estabilizar 120 Difícil +10% del daño 140 Muy Difícil +20% del daño 180 Absurdo +30% del daño 240 Casi Imposible +40% del daño 280 Imposible +50% del daño 320 Inhumano +70% del daño Tabla 12: Tratamiento de heridas 0 5 1 Ilustrado por © Wen Yu Li",
+      "descripcionPdf": "Recuperación El personaje puede emplear su Ki para recuperarse del agotamiento físico. El índice de recuperación es de un punto de Cansancio por cada 5 de Ki genéricos que se gasten.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 53
+      "paginaPdf": 105
     },
     {
       "fila": 59,
@@ -10067,7 +10061,7 @@
       "costeCM": 10,
       "profundidad": 3,
       "rama": "Ki",
-      "descripcionPdf": "Restituir a otros Otorga la capacidad de utilizar Recuperación sobre otros individuos, permitiéndoles recobrarse del agotamiento físico. El coste de Ki sigue siendo el mismo, al igual que se mantiene la limitación de un punto por asalto. Requisitos: Recuperación. Coste: 10 CM Incremento superior El Aumento de Características puede ser incrementado hasta cuatro puntos por encima de su valor original en lugar de tres.",
+      "descripcionPdf": "Restituir a otros Otorga la capacidad de utilizar Recuperación sobre otros individuos, permitiéndoles recobrarse del agotamiento físico.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 21
     },
@@ -10077,7 +10071,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Ki",
-      "descripcionPdf": "Aumento de características Cuando tu personaje sube de nivel tiene la capacidad de mejorar sus atributos. Por ello, cada nivel par de experiencia puedes sumar un punto a una de sus características primarias. Este aumento representa su progresión natural, su capacidad inherente de mejorar. Por ejemplo, un personaje de nivel seis habría aumentado hasta tres puntos cualesquiera de sus atributos.",
+      "descripcionPdf": "Aumento de características Cuando tu personaje sube de nivel tiene la capacidad de mejorar sus atributos. Por ello, cada nivel par de experiencia puedes sumar un punto a una de sus características primarias. Este aumento representa su progresión natural, su capacidad inherente de mejorar.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 28
     },
@@ -10087,7 +10081,7 @@
       "costeCM": 20,
       "profundidad": 2,
       "rama": "Ki",
-      "descripcionPdf": "Incremento superior El Aumento de Características puede ser incrementado hasta cuatro puntos por encima de su valor original en lugar de tres. Aunque el coste de Ki de su activación sigue siendo el mismo, su mantenimiento se reduce a un punto cada diez asaltos. Requisitos: Aumento de Características. Coste: 20 CM Técnicas de combate improvisadas Esta habilidad proporciona al personaje acceso a la Tabla de creación de Técnicas improvisadas.",
+      "descripcionPdf": "Incremento superior El Aumento de Características puede ser incrementado hasta cuatro puntos por encima de su valor original en lugar de tres.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 21
     },
@@ -10097,7 +10091,7 @@
       "costeCM": 50,
       "profundidad": 0,
       "rama": "Ki",
-      "descripcionPdf": "Técnicas de combate improvisadas Esta habilidad proporciona al personaje acceso a la Tabla de creación de Técnicas improvisadas. Las Técnicas de combate improvisadas aparecen explicadas en el Capítulo 5 de este libro. Requisitos: Uso del Ki.",
+      "descripcionPdf": "Técnicas de combate improvisadas Esta habilidad proporciona al personaje acceso a la Tabla de creación de Técnicas improvisadas.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 21
     }
@@ -10109,7 +10103,7 @@
       "costeCM": 70,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Uso del Némesis Uso del Némesis es la base de todas las habilidades de vacío existencial. Es el pilar fundamental de este arte y, una vez que se accede a esta capacidad, un personaje tiene acceso a sus CM para dominar otras habilidades del Némesis de manera independiente. A efectos de juego, es el requisito previo necesario para poder acceder al resto de habilidades. Requisitos: Ninguno.",
+      "descripcionPdf": "Uso del Némesis Uso del Némesis es la base de todas las habilidades de vacío existencial. Es el pilar fundamental de este arte y, una vez que se accede a esta capacidad, un personaje tiene acceso a sus CM para dominar otras habilidades del Némesis de manera independiente.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 23
     },
@@ -10119,7 +10113,7 @@
       "costeCM": 20,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Armadura de vacío El personaje obtiene la capacidad de usar el Némesis como una pantalla de vacío contra cualquier clase de impacto dirigido a él. En consecuencia, todos los ataques que reciba disminuyen automáticamente 10 puntos su Daño base. Si, por la causa que sea, este Daño llega a 0, los ataques no producen Daño alguno. Requisitos: Uso del Némesis.",
+      "descripcionPdf": "Armadura de vacío El personaje obtiene la capacidad de usar el Némesis como una pantalla de vacío contra cualquier clase de impacto dirigido a él. En consecuencia, todos los ataques que reciba disminuyen automáticamente 10 puntos su Daño base.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 24
     },
@@ -10129,7 +10123,7 @@
       "costeCM": 30,
       "profundidad": 1,
       "rama": "Némesis",
-      "descripcionPdf": "Noht Noht es una versión amplificada de la Armadura de vacío que otorga la capacidad de anular la mayor parte de la potencia de los ataques. En consecuencia, amplifica hasta -30 el negativo al Daño base de cualquier ataque que vaya dirigido contra el personaje. Requisitos: Armadura de vacío. Coste: 30 CM Anulación de Ki Usando el Némesis, el personaje puede generar un potente frío espiritual, un vendaval de energía negativa que interfiere y anula el Ki de los demás.",
+      "descripcionPdf": "Noht Noht es una versión amplificada de la Armadura de vacío que otorga la capacidad de anular la mayor parte de la potencia de los ataques.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 25
     },
@@ -10159,9 +10153,9 @@
       "costeCM": 30,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Anulación de Magia Deshacer Maldición Leer la Mente Alterar Energía Enviar Sueños Absorber Información Amistad Causar Enfermedad Transporte Rápido Enlentecer Mostrar lo Invisible Nivel 50-60 Ceguera Visualizar Cartografía Sordera Mudez Curar Heridas Eliminar Cansancio Montura Mágica Andar por las Paredes Fusionar con el Cuerpo Desproteger Nube Ácida Dormir Nivel 60-70 Aumento de Carac. Mentales Aumento de Carac.",
+      "descripcionPdf": "Anulación de Magia Nivel: 40-50 Acción: Activa Tipo: Automático Efecto: Anula los efectos de todos los conjuros (incluidos los del lanzador) que se encuentren en un radio alrededor del hechicero y cuyo valor zeónico no supere lo que determine el grado del conjuro. Ten en cuenta que no los destruye, sino simplemente neutraliza sus efectos mientras estén dentro del área. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Valor zeónico máximo 60 / 10 metros de radio.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 179
+      "paginaPdf": 185
     },
     {
       "fila": 50,
@@ -10169,7 +10163,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Némesis",
-      "descripcionPdf": "Anulación de magia mayor Una versión amplificada de la Anulación de magia, que permite al personaje usar la segunda columna de la Tabla 12 para determinar la cantidad de Zeon anulado. En consecuencia, el coste de Ki por asalto se incrementa hasta cinco, o a diez en el caso de que se centre sobre un único individuo. Requisitos: Anulación de magia.",
+      "descripcionPdf": "Anulación de magia mayor Una versión amplificada de la Anulación de magia, que permite al personaje usar la segunda columna de la Tabla 12 para determinar la cantidad de Zeon anulado.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 26
     },
@@ -10189,7 +10183,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Némesis",
-      "descripcionPdf": "Anulación de matrices mayor Como la anterior, salvo que el personaje puede usar si lo desea la segunda columna de la Tabla 13, para determinar el valor de potencial psíquico que disminuye con la Anulación. Esto incrementa el coste a cinco puntos de Ki por asalto, o a diez si se fija sobre un único blanco. Requisitos: Anulación de matrices.",
+      "descripcionPdf": "Anulación de matrices mayor Como la anterior, salvo que el personaje puede usar si lo desea la segunda columna de la Tabla 13, para determinar el valor de potencial psíquico que disminuye con la Anulación.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 26
     },
@@ -10209,7 +10203,7 @@
       "costeCM": 30,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Extrusión de vacío Permite extender el Némesis alrededor de uno mismo, haciendo que la energía envuelva el cuerpo de su usuario de manera imperceptible. Gracias a ello, es posible tocar físicamente Energía, dañando seres intangibles (hasta un valor equivalente al doble de su Presencia) o deteniendo ataques inmateriales con la Habilidad de Parada.",
+      "descripcionPdf": "Extrusión de vacío Permite extender el Némesis alrededor de uno mismo, haciendo que la energía envuelva el cuerpo de su usuario de manera imperceptible. Gracias a ello, es posible tocar físicamente Energía, dañando seres intangibles (hasta un valor equivalente al doble de su Presencia) o deteniendo ataques inmateriales con la Habilidad de Parada. Además de estas capacidades, la Extrusión de vacío hace que todos los ataques del personaje, aunque sean físicos, utilicen la Tabla de ENErgía y produzcan Daño por Frío.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10229,7 +10223,7 @@
       "costeCM": 10,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Cuerpo de vacío El personaje tiene la capacidad de fusionar la fuerza del Némesis con su cuerpo, haciendo que sus funciones vitales se alimenten de dicha energía. Gracias a ello obtiene un bono especial de +20 a todas sus Resistencias, tanto físicas como mentales y mágicas, al igual que deja de sufrir los efectos del desangramiento. Requisitos: Uso del Némesis.",
+      "descripcionPdf": "Cuerpo de vacío El personaje tiene la capacidad de fusionar la fuerza del Némesis con su cuerpo, haciendo que sus funciones vitales se alimenten de dicha energía.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10239,7 +10233,7 @@
       "costeCM": 10,
       "profundidad": 1,
       "rama": "Némesis",
-      "descripcionPdf": "Sin necesidades Desde el momento en el que domina esta habilidad, un personaje carece absolutamente de cualquier clase de necesidad física, tales como comer o dormir. No obstante, un individuo adicto a la comida o a la bebida seguiría teniendo ansia por comer, al igual que alguien con sueño profundo seguiría teniendo la necesidad psicológica de dormir de vez en cuando para no agotarse. Requisitos: Cuerpo de vacío.",
+      "descripcionPdf": "Sin necesidades Desde el momento en el que domina esta habilidad, un personaje carece absolutamente de cualquier clase de necesidad física, tales como comer o dormir.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10249,7 +10243,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Némesis",
-      "descripcionPdf": "Movimiento de vacío Habilita a moverse a través de los bucles existenciales que produce el poder del Némesis. A efectos de juego, el personaje puede utilizar su Característica de Poder en lugar de su Agilidad para determinar su Tipo de Movimiento, y no requiere Inhumanidad o Zen para desplazarse a una velocidad superior a 10.",
+      "descripcionPdf": "Movimiento de vacío Habilita a moverse a través de los bucles existenciales que produce el poder del Némesis. A efectos de juego, el personaje puede utilizar su Característica de Poder en lugar de su Agilidad para determinar su Tipo de Movimiento, y no requiere Inhumanidad o Zen para desplazarse a una velocidad superior a 10. Cuando alguien utiliza esta modalidad, aparentemente sus movimientos son extraños y caóticos, como si faltaran secuencias o imágenes entre una posición y otra.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10259,7 +10253,7 @@
       "costeCM": 20,
       "profundidad": 1,
       "rama": "Némesis",
-      "descripcionPdf": "Esencia de vacío Llevando un paso más lejos la fusión entre su cuerpo y el Némesis, el personaje se alimenta de la propia esencia de la nada, apartándose aún más de la existencia. Gracias a ello deja de sufrir penalizadores a causa del dolor o el cansancio, al igual que ignora los negativos de Críticos que no produzcan verdaderas carencias físicas, como miembros inutilizados o amputaciones. Requisitos: Cuerpo de vacío.",
+      "descripcionPdf": "Esencia de vacío Llevando un paso más lejos la fusión entre su cuerpo y el Némesis, el personaje se alimenta de la propia esencia de la nada, apartándose aún más de la existencia.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10269,7 +10263,7 @@
       "costeCM": 40,
       "profundidad": 2,
       "rama": "Némesis",
-      "descripcionPdf": "Uno con la nada Como paso final, el cuerpo del personaje se funde completamente con la energía del Némesis, haciendo que su forma física y espiritual sean una sola. En consecuencia, se encuentra más allá del dolor, del cansancio o el daño físico; no importa el tipo de heridas que pueda llegar a sufrir, su energía siempre mantendrá su forma original, anulando cualquier posible menoscabo.",
+      "descripcionPdf": "Uno con la nada Como paso final, el cuerpo del personaje se funde completamente con la energía del Némesis, haciendo que su forma física y espiritual sean una sola. En consecuencia, se encuentra más allá del dolor, del cansancio o el daño físico; no importa el tipo de heridas que pueda llegar a sufrir, su energía siempre mantendrá su forma original, anulando cualquier posible menoscabo. Así pues, si el personaje recibe una herida que le mutila un brazo, el Némesis mantendrá pegado lo que quede de él.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10279,7 +10273,7 @@
       "costeCM": 30,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Aura de vacío El personaje puede exteriorizar su aura, creado un frío existencial alrededor de sí que afecta a todo aquel que se le acerque. Cualquier ser vivo que entre en ella debe realizar un control de RF contra una dificultad del doble de la Presencia base del personaje, o sufrirá un penalizador de -20 a toda Acción.",
+      "descripcionPdf": "Aura de vacío El personaje puede exteriorizar su aura, creado un frío existencial alrededor de sí que afecta a todo aquel que se le acerque. Cualquier ser vivo que entre en ella debe realizar un control de RF contra una dificultad del doble de la Presencia base del personaje, o sufrirá un penalizador de -20 a toda Acción. Si alguien supera el control, ya no tiene necesidad de volverlo a repetir hasta que no transcurran unas horas, mientras que aquellos que fracasen tienen una nueva oportunidad cada cinco asaltos.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 27
     },
@@ -10289,7 +10283,7 @@
       "costeCM": 10,
       "profundidad": 0,
       "rama": "Némesis",
-      "descripcionPdf": "Indetección Nivel: 90 Acción: Activa Tipo: Efecto Efecto: El hechicero, o quien este designe, se vuelve completamente inmune ante ciertos tipos de detecciones sobrenaturales. Por ejemplo, un personaje que use este conjuro en grado Arcano sólo podría ser encontrado mediante los sentidos físicos, como la vista o el oído. Grado Base Intermedio Avanzado Arcano Zeon 350 450 600 800 Int. R.",
+      "descripcionPdf": "Indetección Nivel: 90 Acción: Activa Tipo: Efecto Efecto: El hechicero, o quien este designe, se vuelve completamente inmune ante ciertos tipos de detecciones sobrenaturales. Por ejemplo, un personaje que use este conjuro en grado Arcano sólo podría ser encontrado mediante los sentidos físicos, como la vista o el oído. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: El personaje se vuelve indetectable ante conjuros y habilidades psíquicas.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 136
     }

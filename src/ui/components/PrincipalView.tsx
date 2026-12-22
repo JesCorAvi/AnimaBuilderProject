@@ -17,7 +17,9 @@ import {
   type StatKey,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
+import { ModalDialog } from '@/ui/primitives/Dialog';
 import {
   CatalogPickerModal,
   CollapsibleSection,
@@ -75,27 +77,6 @@ export function PrincipalView({
 
   const baseRaces = RACES.filter((r) => !r.esNephilim);
   const nephilimRaces = RACES.filter((r) => r.esNephilim);
-
-  const advItems = React.useMemo<CatalogItem[]>(
-    () =>
-      ADVANTAGES_DATA.ventajasYDesventajas.map((a) => {
-        const isAdded = a.esDesventaja
-          ? sheet.desventajas.includes(a.nombre)
-          : sheet.ventajas.includes(a.nombre);
-        return {
-          id: `${a.fila}-${a.nombre}`,
-          title: a.nombre,
-          subtitle: `${a.tipo} · ${a.seccion}`,
-          group: a.esDesventaja ? 'Desventajas' : a.tipo || 'Ventajas',
-          metaBadge: a.esDesventaja ? `+${Math.abs(a.coste)} PC` : `-${a.coste} PC`,
-          metaVariant: a.esDesventaja ? 'warning' : 'primary',
-          description: a.descripcionPdf || 'Sin descripción adicional.',
-          isAdded,
-          actionLabel: isAdded ? 'Añadir otra / duplicar' : a.esDesventaja ? 'Añadir desventaja' : 'Añadir ventaja',
-        };
-      }),
-    [sheet.ventajas, sheet.desventajas],
-  );
 
   const legacyItems = React.useMemo<CatalogItem[]>(
     () =>
@@ -360,9 +341,14 @@ export function PrincipalView({
         title="Ventajas, Desventajas y Legados de Sangre"
         subtitle={`Base ${computed.pcResumen.base} PC + Desventajas ${computed.pcResumen.desventajas} PC − Gastados ${computed.pcResumen.gastados} PC`}
         badge={
-          <Badge variant={computed.pcResumen.libres < 0 ? 'danger' : 'success'}>
-            {computed.pcResumen.libres} PC libres
-          </Badge>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Badge variant={computed.pcResumen.libres < 0 ? 'danger' : 'success'}>
+              {computed.pcResumen.libres} PC libres
+            </Badge>
+            <Badge variant={sheet.desventajas.length > 3 ? 'danger' : 'neutral'}>
+              Desv. {sheet.desventajas.length}/3
+            </Badge>
+          </div>
         }
         rightSlot={
           <>
@@ -949,26 +935,35 @@ export function PrincipalView({
         </div>
       </SlideOverDrawer>
 
-      {/* MODAL PATHBUILDER: Ventajas y Desventajas */}
-      <CatalogPickerModal
+      {/* MODAL NIVEL20 / PATHBUILDER: Ventajas y Desventajas */}
+      <ModalDialog
         open={advPickerOpen}
         onClose={() => setAdvPickerOpen(false)}
-        title="Catálogo de Ventajas y Desventajas (292)"
-        searchPlaceholder="Buscar por nombre, tipo o efecto..."
-        items={advItems}
-        groups={Array.from(new Set(advItems.map((i) => i.group ?? 'Ventajas')))}
-        onPick={(item) => {
-          const def = ADVANTAGES_DATA.ventajasYDesventajas.find(
-            (a) => `${a.fila}-${a.nombre}` === item.id,
-          );
-          if (!def) return;
-          updateActive((s) =>
-            def.esDesventaja
-              ? { ...s, desventajas: [...s.desventajas, def.nombre] }
-              : { ...s, ventajas: [...s.ventajas, def.nombre] },
-          );
-        }}
-      />
+        title="Ventajas y Desventajas (292)"
+        className="modal-dialog-wide"
+      >
+        <AdvantageBrowserPanel
+          ventajas={sheet.ventajas}
+          desventajas={sheet.desventajas}
+          pcBase={computed.pcResumen.base}
+          pcVentajas={computed.pcResumen.ventajas}
+          pcLegados={computed.pcResumen.legados}
+          pcDesventajas={computed.pcResumen.desventajas}
+          pcLibres={computed.pcResumen.libres}
+          onAddVentaja={(nombre) =>
+            updateActive((s) => ({ ...s, ventajas: [...s.ventajas, nombre] }))
+          }
+          onRemoveVentaja={(idx) =>
+            updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, i) => i !== idx) }))
+          }
+          onAddDesventaja={(nombre) =>
+            updateActive((s) => ({ ...s, desventajas: [...s.desventajas, nombre] }))
+          }
+          onRemoveDesventaja={(idx) =>
+            updateActive((s) => ({ ...s, desventajas: s.desventajas.filter((_, i) => i !== idx) }))
+          }
+        />
+      </ModalDialog>
 
       {/* MODAL PATHBUILDER: Legados */}
       <CatalogPickerModal

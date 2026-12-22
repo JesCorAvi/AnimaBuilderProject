@@ -188,6 +188,14 @@ dialog.modal-dialog:modal {
   padding: 0;
 }
 
+dialog.modal-dialog.modal-dialog-wide:modal {
+  max-width: min(96vw, 70rem);
+}
+
+dialog.modal-dialog.modal-dialog-sm:modal {
+  max-width: min(94vw, 28rem);
+}
+
 /* Slide-over drawer anchored to right edge */
 dialog.slide-drawer:modal {
   overscroll-behavior: contain;

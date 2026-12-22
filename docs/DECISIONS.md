@@ -49,3 +49,19 @@ Este archivo documenta las decisiones de arquitectura, ambigüedades resueltas y
   3. `Principal!AO21` (`Tamaño`): suma `E12+AP12+E14+AP14` (solo la ventaja `+1 a característica`, no los bonos por nivel `H50:J53`).
   4. `PDs!AA129:AA184` (`Habilidades secundarias`): el penalizador `-30` por no entrenar aplica cuando `baseConRC < 5` (aunque haya bono de categoría) salvo `Con. de todas las materias` (`Tablas!G310`); `Mod_Fisico` aplica solo a las 7 habilidades físicas (`Acrobacias`, `Atletismo`, `Montar`, `Nadar`, `Trepar`, `Saltar`, `Pilotar`); el bono `U` (característica + natural) tiene tope `100`; y `Ki!F35:F36` leen `PDs!AA` (que incluye `modATA`/`modFisico`, no `Principal!O`).
 - **Decisión:** Replicado 1:1 en `combat.ts`, `magic.ts`, `characteristics.ts`, `secondarySkills.ts` y `computeCharacter.ts`. Validado al 100 % contra los 11 Golden Masters de Excel COM (incluidas las 3 fichas reales y las 56 habilidades secundarias por perfil sintético).
+
+## Auditoría Profunda, Importador `.xlsm` y PDFs v2 (Fases A–F)
+
+### DEC-011: Importador nativo `.xlsm`/`.xlsx` 100 % client-side (`fflate` + OOXML)
+- **Decisión:** Usar `fflate` en memoria (sin servidor ni DOM) para parsear `workbook.xml`, `sharedStrings.xml`, hojas y `xl/media/*` desde el navegador y desde Vitest (`src/importers/xlsmImporter.ts`), excluyendo los 4 tamaños fijos de imágenes de plantilla (`53248, 52930, 22061, 19417` bytes) al extraer el retrato personalizado. Auto-importar armaduras personalizadas no catalogadas hacia `combate.armadurasPersonalizadas` cuando existen en la hoja `Combate`.
+
+### DEC-012: Corrección exacta de `getSkillCost` y separación `PDs!W/X/Y/I`
+- **Hallazgo:** Al probar las 3 fichas reales (`Drago 2`, `Emma 6`, `Ryden 5`) contra `Ficha Anima v8.7.0.xlsm`, se detectó que `PDs!AN129:AN184` usa `MIN(Coste<Habilidad>, Coste<Grupo>)` (no sustitución directa), y que `PDs!U129`/`V129`/`AA129` separan `W` (Bono Natural multiplicador), `X` (`+10` Hab. Natural), `Y` (`+10` Bono Novel) e `I` (`+40` Especialidad).
+- **Decisión:** Corregido en `src/engine/secondarySkills.ts`, añadiendo `habNatSecundarias` y `bonoNovelSecundarias` con `.default({})` en `CharacterSheetSchema` para compatibilidad total con JSON previos y Golden Masters (`11/11` intactos).
+
+### DEC-013: Re-enriquecimiento textual de PDFs por columnas (`enrich_from_pdfs.py` v2)
+- **Hallazgo:** La v1 generaba `41` cabeceras/mezclas de columna (`bleed`) y falsos positivos en listados de conjuros/poderes psíquicos.
+- **Decisión:** Ordenar bloques por columna con `PyMuPDF`, recortar márgenes de cabecera/pie, exigir coincidencia estricta de título y palabras clave estructurales (`Nivel:`/`Efecto:` en conjuros y poderes) y rechazar índices/tablas, manteniendo intactos los números del Excel (`bleed=0`, `short=0`, `trunc=0` en los 414 ítems enriquecidos).
+
+### DEC-014: Rediseño maestro-detalle de Ventajas y Desventajas (`AdvantageBrowserPanel`)
+- **Decisión:** Separar explícitamente `Ventajas` y `Desventajas` (`X/3`), agrupar rangos/variantes (`(1)/(2)/(3)` y `: AGI/...`), añadir búsqueda limpia (sin coincidir por clave interna `tipo: 'Don'`), renombrar el chip `Don` a `Místicas / Con Don` y compartir el componente entre el Paso 3 del Asistente guiado y la hoja `Principal` dentro de `.modal-dialog-wide`.

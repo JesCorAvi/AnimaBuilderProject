@@ -38,10 +38,10 @@ export interface SecondarySkillsResult {
 }
 
 function getSkillCost(catName: string, skillName: string, group: string): number {
-  // Excel checks individual cost override first (e.g. CosteSigilo), then group cost (CosteSubterfugio)
+  // Fórmula exacta Ficha Anima v8.7.0 PDs!AN129:AN184 (y AL/AP/AR/AT):
+  // MIN(Coste<Habilidad>, Coste<Grupo>) cuando ambos existen; nunca encarece el coste de grupo.
   const indKey = `Coste${skillName}`;
   const indVal = getCategoryNum(catName, indKey);
-  if (indVal > 0) return indVal;
 
   const grpMap: Record<string, string> = {
     Atléticas: 'CosteAtléticas',
@@ -53,10 +53,11 @@ function getSkillCost(catName: string, skillName: string, group: string): number
     Creativas: 'CosteCreativas',
   };
   const grpKey = grpMap[group];
-  if (grpKey) {
-    const gv = getCategoryNum(catName, grpKey);
-    if (gv > 0) return gv;
-  }
+  const grpVal = grpKey ? getCategoryNum(catName, grpKey) : 0;
+
+  if (indVal > 0 && grpVal > 0) return Math.min(indVal, grpVal);
+  if (indVal > 0) return indVal;
+  if (grpVal > 0) return grpVal;
   return 2;
 }
 
@@ -116,11 +117,20 @@ export function computeSecondarySkills(
     const bonoCarac = char.stats[attrKey]?.bonus ?? 0;
     const bonoCat = sumCategoryBonus(categorias, def.nombre);
 
-    // Bono natural por nivel (PDs!X129:X184) y bono caracteristica con tope 100 (PDs!U129:U184)
+    // Bono natural (PDs!W129:W184), hab. naturales (PDs!X129:X184) y bono de Novel (PDs!Y129:Y184)
+    // Fórmula exacta v8.7.0 PDs!U129: =MIN(BonoCarac*(1+W)+10*Con.TodasMaterias+10*X, 100)
     const natCount = sheet.bonoNatSecundarias[def.nombre] ?? 0;
+    const habNatCount = sheet.habNatSecundarias?.[def.nombre] ?? 0;
+    const novelCount = sheet.bonoNovelSecundarias?.[def.nombre] ?? 0;
     bonosNaturalesUsados += natCount;
-    const bonoNaturalNivel = natCount * Math.max(0, bonoCarac);
-    const bonoCaracTotal = Math.min(100, bonoCarac + bonoNaturalNivel + (hasConTodasMaterias ? 10 : 0));
+    const bonoNaturalNivel = natCount * bonoCarac;
+    const bonoHabNatural = habNatCount * 10;
+    const bonoNovel = novelCount * 10;
+    const bonoCatConNovel = bonoCat + bonoNovel;
+    const bonoCaracTotal = Math.min(
+      100,
+      bonoCarac + bonoNaturalNivel + (hasConTodasMaterias ? 10 : 0) + bonoHabNatural,
+    );
 
     // Bono Raíz Cultural
     const bonoRaizCultural = rcObj?.bonos[def.nombre] ?? 0;
@@ -144,13 +154,22 @@ export function computeSecondarySkills(
     }
 
     const baseConRC = base + rcAppliedAsBase;
-    // PDs!AA129: IF(AND(T<5, Tablas!G$310=0), -30, 0)
+    // PDs!AA129: IF(AND(T<5, Tablas!G$310=0), -30, 0) + ... + IF(I="", 0, 40)
     const unskilledPen = baseConRC < 5 && !hasConTodasMaterias ? -30 : 0;
+    const specText = (sheet.especialidadesSecundarias[def.nombre] ?? '').trim();
+    const specBonus = specText ? 40 : 0;
     const skillModFisico = modFisicoSkills.has(def.nombre) ? modFisico : 0;
 
     // totalSinEquipo = exacto PDs!AA129:AA184 (incluye modATA y modFisico si aplica, excluye Principal!O)
     const totalSinEquipo =
-      baseConRC + bonoCaracTotal + bonoCat + bonoEspecial + unskilledPen + modATA + skillModFisico;
+      baseConRC +
+      bonoCaracTotal +
+      bonoCatConNovel +
+      bonoEspecial +
+      specBonus +
+      unskilledPen +
+      modATA +
+      skillModFisico;
     // total = exacto Principal!Q22:Q77 (añade penalizador de armadura/yelmo Principal!O)
     const total = totalSinEquipo + penalizadorEquipo;
 
@@ -162,10 +181,15 @@ export function computeSecondarySkills(
       { label: `Bono ${def.caracteristica}`, value: bonoCarac, source: `PDs!U${def.filaPDs}` },
       ...(hasConTodasMaterias ? [{ label: 'Con. de todas las materias', value: 10, source: 'Tablas!G310' }] : []),
       ...(bonoCat !== 0 ? [{ label: 'Categoría × Nivel', value: bonoCat, source: `PDs!V${def.filaPDs}` }] : []),
+      ...(bonoNovel !== 0 ? [{ label: `Bono de Novel (${novelCount}×)`, value: bonoNovel, source: `PDs!Y${def.filaPDs}` }] : []),
       ...(bonoNaturalNivel !== 0
-        ? [{ label: `Bono natural (${natCount}×)`, value: bonoNaturalNivel, source: `PDs!X${def.filaPDs}` }]
+        ? [{ label: `Bono natural (${natCount}×)`, value: bonoNaturalNivel, source: `PDs!W${def.filaPDs}` }]
+        : []),
+      ...(bonoHabNatural !== 0
+        ? [{ label: `Hab. natural (${habNatCount}×)`, value: bonoHabNatural, source: `PDs!X${def.filaPDs}` }]
         : []),
       ...(bonoEspecial !== 0 ? [{ label: 'Especial / RC', value: bonoEspecial, source: `PDs!Z${def.filaPDs}` }] : []),
+      ...(specBonus !== 0 ? [{ label: `Especialidad (${specText})`, value: specBonus, source: `PDs!I${def.filaPDs}` }] : []),
       ...(unskilledPen !== 0 ? [{ label: 'Sin entrenar (<5 base)', value: unskilledPen, source: `PDs!AA${def.filaPDs}` }] : []),
       ...(penalizadorEquipo !== 0
         ? [{ label: 'Penalizador Equipo/Armadura', value: penalizadorEquipo, source: `Principal!O${22 + idx}` }]
@@ -180,13 +204,13 @@ export function computeSecondarySkills(
       oficial: def.oficial,
       grupo: def.grupo,
       caracteristica: def.caracteristica,
-      especialidad: sheet.especialidadesSecundarias[def.nombre] ?? '',
+      especialidad: specText,
       costesPorCat,
       pdPorCat: pdArr,
       base: baseConRC,
       bonoCarac,
-      bonoCat,
-      bonoNaturalNivel,
+      bonoCat: bonoCatConNovel,
+      bonoNaturalNivel: bonoNaturalNivel + bonoHabNatural,
       bonoRaizCultural,
       bonoEspecial,
       penalizadorEquipo,

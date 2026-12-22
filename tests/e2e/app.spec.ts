@@ -24,8 +24,12 @@ test.describe('Anima: Beyond Fantasy Web Sheet — Rediseño Nivel20/Pathbuilder
     await page.getByRole('button', { name: 'Siguiente' }).click();
     await page.getByLabel('Característica base FUE').fill('9');
     await page.getByRole('button', { name: 'Siguiente' }).click();
-    await page.getByPlaceholder(/Buscar ventaja o desventaja/).fill('Difícil de matar');
-    await page.getByRole('button', { name: /Difícil de matar \(1\)/ }).click();
+    await page.getByPlaceholder(/Buscar ventaja/).fill('Difícil de matar');
+    await page.getByRole('button', { name: 'Elegir →' }).first().click();
+    await page.getByRole('button', { name: 'Añadir Difícil de matar (1)' }).click();
+    await page.getByRole('tab', { name: /Desventajas/ }).click();
+    await page.getByPlaceholder(/Buscar desventaja/).fill('Endeble');
+    await page.getByRole('button', { name: 'Añadir Endeble' }).first().click();
     await page.getByRole('button', { name: 'Siguiente' }).click();
     await page.getByRole('button', { name: 'Crear personaje' }).click();
 

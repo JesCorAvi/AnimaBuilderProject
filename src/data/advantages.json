@@ -182,9 +182,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Regeneración Descansando Sin descanso Reducción de Negativos Capacidades especiales 1 10 al día 5 al día -5 al día 2 20 al día 10 al día -5 al día 3 30 al día 15 al día -5 al día 4 40 al día 20 al día -10 al día 5 50 al día 25 al día -10 al día No quedan cicatrices 6 75 al día 30 al día -15 al día El personaje no sufre los efectos del desangramiento 7 100 al día 50 al día -20 al día Los miembros limpiamente amputados se recuperan si se unen al muñón durante una semana 8 250",
+      "descripcionPdf": "Regeneración Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Aumenta la capacidad de un cuerpo para sanar todo tipo de herida. Este conjuro otorga un nivel de Regeneración base a cualquier individuo designado por el mago, sustituyendo la que poseyera naturalmente. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Regeneración 4. Intermedio: Regeneración 8. Avanzado: Regeneración 12. Arcano: Regeneración 16.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 61
+      "paginaPdf": 137
     },
     {
       "fila": 277,
@@ -194,9 +194,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Regeneración Descansando Sin descanso Reducción de Negativos Capacidades especiales 1 10 al día 5 al día -5 al día 2 20 al día 10 al día -5 al día 3 30 al día 15 al día -5 al día 4 40 al día 20 al día -10 al día 5 50 al día 25 al día -10 al día No quedan cicatrices 6 75 al día 30 al día -15 al día El personaje no sufre los efectos del desangramiento 7 100 al día 50 al día -20 al día Los miembros limpiamente amputados se recuperan si se unen al muñón durante una semana 8 250",
+      "descripcionPdf": "Regeneración Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Aumenta la capacidad de un cuerpo para sanar todo tipo de herida. Este conjuro otorga un nivel de Regeneración base a cualquier individuo designado por el mago, sustituyendo la que poseyera naturalmente. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Regeneración 4. Intermedio: Regeneración 8. Avanzado: Regeneración 12. Arcano: Regeneración 16.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 61
+      "paginaPdf": 137
     },
     {
       "fila": 278,
@@ -206,9 +206,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Regeneración Descansando Sin descanso Reducción de Negativos Capacidades especiales 1 10 al día 5 al día -5 al día 2 20 al día 10 al día -5 al día 3 30 al día 15 al día -5 al día 4 40 al día 20 al día -10 al día 5 50 al día 25 al día -10 al día No quedan cicatrices 6 75 al día 30 al día -15 al día El personaje no sufre los efectos del desangramiento 7 100 al día 50 al día -20 al día Los miembros limpiamente amputados se recuperan si se unen al muñón durante una semana 8 250",
+      "descripcionPdf": "Regeneración Nivel: 10 Acción: Activa Tipo: Efecto Efecto: Aumenta la capacidad de un cuerpo para sanar todo tipo de herida. Este conjuro otorga un nivel de Regeneración base a cualquier individuo designado por el mago, sustituyendo la que poseyera naturalmente. Grado Base Intermedio Avanzado Arcano Zeon Int. R. Base: Regeneración 4. Intermedio: Regeneración 8. Avanzado: Regeneración 12. Arcano: Regeneración 16.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 61
+      "paginaPdf": 137
     },
     {
       "fila": 279,
@@ -218,7 +218,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Sentidos agudos Los sentidos del personaje están tan desarrollados como los de un animal. Efectos: Añade un punto a la Percepción del personaje a la hora de realizar controles de características y un bonificador especial de +50 a sus habilidades secundarias de Advertir y Buscar. Coste: 1 Don El personaje puede sentir y manejar las energías sobrenaturales del flujo de almas.",
+      "descripcionPdf": "Sentidos agudos Los sentidos del personaje están tan desarrollados como los de un animal. Efectos: Añade un punto a la Percepción del personaje a la hora de realizar controles de características y un bonificador especial de +50 a sus habilidades secundarias de Advertir y Buscar.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -230,7 +230,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "ste: 1 Ambidestria Una persona que goza de ambidestria tiene un perfecto control sobre ambas manos y puede utilizarlas con la misma habilidad. Efectos: Un personaje ambidiestro podrá efectuar maniobras con cualquier mano con idéntica habilidad. En combate, permite reducir a –10 los ataques efectuados con un arma adicional.",
+      "descripcionPdf": "Ambidestria Una persona que goza de ambidestria tiene un perfecto control sobre ambas manos y puede utilizarlas con la misma habilidad. Efectos: Un personaje ambidiestro podrá efectuar maniobras con cualquier mano con idéntica habilidad. En combate, permite reducir a –10 los ataques efectuados con un arma adicional.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -275,7 +275,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Apto en una materia Representa que el personaje tiene una enorme capacidad de aprendizaje en una habilidad secundaria que le permite desarrollarla con muy poco esfuerzo, por debajo incluso de lo que su categoría indica. Efectos: Esta ventaja reduce un punto el coste de desarrollo de una habilidad secundaria por cada Punto de Creación que se invierta. Limitación: Los costes de desarrollo no pueden reducirse por debajo de 1.",
+      "descripcionPdf": "Apto en una materia Representa que el personaje tiene una enorme capacidad de aprendizaje en una habilidad secundaria que le permite desarrollarla con muy poco esfuerzo, por debajo incluso de lo que su categoría indica. Efectos: Esta ventaja reduce un punto el coste de desarrollo de una habilidad secundaria por cada Punto de Creación que se invierta. Limitación: Los costes de desarrollo no pueden reducirse por debajo de 1. Esta ventaja sólo funciona con los costes de las habilidades secundarias.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -287,7 +287,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Apto en una materia Representa que el personaje tiene una enorme capacidad de aprendizaje en una habilidad secundaria que le permite desarrollarla con muy poco esfuerzo, por debajo incluso de lo que su categoría indica. Efectos: Esta ventaja reduce un punto el coste de desarrollo de una habilidad secundaria por cada Punto de Creación que se invierta. Limitación: Los costes de desarrollo no pueden reducirse por debajo de 1.",
+      "descripcionPdf": "Apto en una materia Representa que el personaje tiene una enorme capacidad de aprendizaje en una habilidad secundaria que le permite desarrollarla con muy poco esfuerzo, por debajo incluso de lo que su categoría indica. Efectos: Esta ventaja reduce un punto el coste de desarrollo de una habilidad secundaria por cada Punto de Creación que se invierta. Limitación: Los costes de desarrollo no pueden reducirse por debajo de 1. Esta ventaja sólo funciona con los costes de las habilidades secundarias.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -533,7 +533,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Sueño ligero El personaje permanece parcialmente consciente mientras duerme y es capaz de despertarse al más mínimo ruido o movimiento. Efecto: El personaje sólo aplica un penalizador de –20 a su habilidad de Advertir mientras duerme. Coste: 1 Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno.",
+      "descripcionPdf": "Sueño ligero El personaje permanece parcialmente consciente mientras duerme y es capaz de despertarse al más mínimo ruido o movimiento. Efecto: El personaje sólo aplica un penalizador de –20 a su habilidad de Advertir mientras duerme.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -557,7 +557,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Buena suerte El personaje tiene mucha suerte a la hora de poner en práctica cualquier cosa que se proponga y resulta muy raro que cometa un grave error. Efectos: Se reduce un punto la cifra requerida para pifiar. En circunstancias normales el personaje pifiará con un 2. Si alcanza la maestría en una habilidad, sólo pifiará con un 1. Coste: 1 Inquietante El personaje tiene la capacidad de poner nerviosas a las personas siempre que lo desee.",
+      "descripcionPdf": "Buena suerte El personaje tiene mucha suerte a la hora de poner en práctica cualquier cosa que se proponga y resulta muy raro que cometa un grave error. Efectos: Se reduce un punto la cifra requerida para pifiar. En circunstancias normales el personaje pifiará con un 2. Si alcanza la maestría en una habilidad, sólo pifiará con un 1.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -581,7 +581,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno. Los Puntos de Creación adicionales aumentarán el bono a +45 y a +60 respectivamente. Coste: 1, 2, 3 Inmunidad al dolor y al cansancio El personaje es especialmente resistente a los los efectos del dolor y de la fatiga.",
+      "descripcionPdf": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno. Los Puntos de Creación adicionales aumentarán el bono a +45 y a +60 respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -593,7 +593,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno. Los Puntos de Creación adicionales aumentarán el bono a +45 y a +60 respectivamente. Coste: 1, 2, 3 Inmunidad al dolor y al cansancio El personaje es especialmente resistente a los los efectos del dolor y de la fatiga.",
+      "descripcionPdf": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno. Los Puntos de Creación adicionales aumentarán el bono a +45 y a +60 respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -605,7 +605,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno. Los Puntos de Creación adicionales aumentarán el bono a +45 y a +60 respectivamente. Coste: 1, 2, 3 Inmunidad al dolor y al cansancio El personaje es especialmente resistente a los los efectos del dolor y de la fatiga.",
+      "descripcionPdf": "Reflejos rápidos El personaje posee unos reflejos excepcionales que le permiten responder con enorme velocidad ante cualquier situación. Efectos: Otorga un bonificador especial de +25 al turno. Los Puntos de Creación adicionales aumentarán el bono a +45 y a +60 respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 21
     },
@@ -731,7 +731,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Armadura mística El aura del personaje forma una capa de energía mística a su alrededor que le protege contra los ataques sobrenaturales. Efectos: Otorga un Tipo de Armadura natural de 4 contra los ataques basados en Energía. Aunque cuenta como una armadura, no se aplican penalizadores al turno por emplear capas de protección adicionales. Coste: 1 Artefacto El personaje posee un artefacto místico de enorme poder.",
+      "descripcionPdf": "Armadura mística El aura del personaje forma una capa de energía mística a su alrededor que le protege contra los ataques sobrenaturales. Efectos: Otorga un Tipo de Armadura natural de 4 contra los ataques basados en Energía. Aunque cuenta como una armadura, no se aplican penalizadores al turno por emplear capas de protección adicionales.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -779,9 +779,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Ver lo sobrenatural Los ojos del personaje pueden llegar a ver los telares del flujo de las almas y al mismo tiempo percibir la energía de las matrices psíquicas. Efectos: El personaje ve lo sobrenatural, tanto magia y matrices psíquicas como criaturas espirituales. Por tanto, no aplica el penalizador de cegado en ninguna de dichas situaciones.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 22
+      "descripcionPdf": "Ver lo Sobrenatural Ver la magia o lo sobrenatural permite a un personaje percibir las alteraciones místicas como algo tangible y real, pero eso no significa en absoluto que por el mero hecho de tener dicha ventaja sea capaz de determinar si un individuo es mago o no simplemente con la mirada. Salvo si alguien realiza un conjuro directamente en presencia suya, el hecho de ver magia no permite detectar la energía mística innata en un sujeto (salvo, claro está, que el brujo desee exteriorizarla).",
+      "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
+      "paginaPdf": 120
     },
     {
       "fila": 336,
@@ -827,7 +827,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aumenta tres puntos el Cansancio del personaje. Los Puntos de Creación adicionales lo incrementan seis y nueve puntos respectivamente. Coste: 1, 2, 3 Ver lo sobrenatural Los ojos del personaje pueden llegar a ver los telares del flujo de las almas y al mismo tiempo percibir la energía de las matrices psíquicas.",
+      "descripcionPdf": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aumenta tres puntos el Cansancio del personaje. Los Puntos de Creación adicionales lo incrementan seis y nueve puntos respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -839,7 +839,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aumenta tres puntos el Cansancio del personaje. Los Puntos de Creación adicionales lo incrementan seis y nueve puntos respectivamente. Coste: 1, 2, 3 Ver lo sobrenatural Los ojos del personaje pueden llegar a ver los telares del flujo de las almas y al mismo tiempo percibir la energía de las matrices psíquicas.",
+      "descripcionPdf": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aumenta tres puntos el Cansancio del personaje. Los Puntos de Creación adicionales lo incrementan seis y nueve puntos respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -851,7 +851,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aumenta tres puntos el Cansancio del personaje. Los Puntos de Creación adicionales lo incrementan seis y nueve puntos respectivamente. Coste: 1, 2, 3 Ver lo sobrenatural Los ojos del personaje pueden llegar a ver los telares del flujo de las almas y al mismo tiempo percibir la energía de las matrices psíquicas.",
+      "descripcionPdf": "Infatigable El aguante a la fatiga del personaje es muy superior al que debería permitirle su Constitución. Efectos: Aumenta tres puntos el Cansancio del personaje. Los Puntos de Creación adicionales lo incrementan seis y nueve puntos respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -863,7 +863,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje recupera un punto de Ki por característica cada diez minutos, en lugar de uno por hora. La inversión de puntos adicionales disminuye el tiempo a cinco y un minuto respectivamente. Coste: 1, 2, 3 Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl.",
+      "descripcionPdf": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje recupera un punto de Ki por característica cada diez minutos, en lugar de uno por hora. La inversión de puntos adicionales disminuye el tiempo a cinco y un minuto respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -875,7 +875,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje recupera un punto de Ki por característica cada diez minutos, en lugar de uno por hora. La inversión de puntos adicionales disminuye el tiempo a cinco y un minuto respectivamente. Coste: 1, 2, 3 Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl.",
+      "descripcionPdf": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje recupera un punto de Ki por característica cada diez minutos, en lugar de uno por hora. La inversión de puntos adicionales disminuye el tiempo a cinco y un minuto respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -887,7 +887,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje recupera un punto de Ki por característica cada diez minutos, en lugar de uno por hora. La inversión de puntos adicionales disminuye el tiempo a cinco y un minuto respectivamente. Coste: 1, 2, 3 Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl.",
+      "descripcionPdf": "Recuperación de Ki La energía espiritual del personaje se recupera a un índice superior al normal. Efectos: El personaje recupera un punto de Ki por característica cada diez minutos, en lugar de uno por hora. La inversión de puntos adicionales disminuye el tiempo a cinco y un minuto respectivamente.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -899,9 +899,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "ELAN: Una extensa lista de dones divinos entre catorce grandes potencias a elegir. Y MUCHO MÁS: Multitud de elementos tan interesantes como divertidos, como razas sobrenaturales, un compendio de monstruos y todas las reglas para crear los tuyos propios.",
+      "descripcionPdf": "Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl. Generalmente representa que la estirpe del personaje estuvo ligada a la potencia y mantiene aún algún tipo de vínculo con todos los miembros de la familia. También es posible que dicha atención se deba a alguna de las acciones que haya realizado. De momento, goza de sus favores, aunque a partir del instante en el que el jugador tome control de su personaje, la relación dependerá de cómo se comporte.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 2
+      "paginaPdf": 22
     },
     {
       "fila": 347,
@@ -911,9 +911,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "ELAN: Una extensa lista de dones divinos entre catorce grandes potencias a elegir. Y MUCHO MÁS: Multitud de elementos tan interesantes como divertidos, como razas sobrenaturales, un compendio de monstruos y todas las reglas para crear los tuyos propios.",
+      "descripcionPdf": "Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl. Generalmente representa que la estirpe del personaje estuvo ligada a la potencia y mantiene aún algún tipo de vínculo con todos los miembros de la familia. También es posible que dicha atención se deba a alguna de las acciones que haya realizado. De momento, goza de sus favores, aunque a partir del instante en el que el jugador tome control de su personaje, la relación dependerá de cómo se comporte.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 2
+      "paginaPdf": 22
     },
     {
       "fila": 348,
@@ -923,9 +923,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "ELAN: Una extensa lista de dones divinos entre catorce grandes potencias a elegir. Y MUCHO MÁS: Multitud de elementos tan interesantes como divertidos, como razas sobrenaturales, un compendio de monstruos y todas las reglas para crear los tuyos propios.",
+      "descripcionPdf": "Elan De manera inconsciente, el personaje ha conseguido atraer la atención de un Shajad o de una Beryl. Generalmente representa que la estirpe del personaje estuvo ligada a la potencia y mantiene aún algún tipo de vínculo con todos los miembros de la familia. También es posible que dicha atención se deba a alguna de las acciones que haya realizado. De momento, goza de sus favores, aunque a partir del instante en el que el jugador tome control de su personaje, la relación dependerá de cómo se comporte.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 2
+      "paginaPdf": 22
     },
     {
       "fila": 349,
@@ -1117,10 +1117,7 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "",
-      "descripcionPdf": "Superviviente 10 0 Magia Opuesta 20 10 Poder Natural 20 10 Ambivalencia Psíquica 30 15 Modificador Psíquico Incrementado 20 10 Poder Innato 20 5 Inmune al Dolor 20 0 Vulnerable al Daño (Desventaja) -30 0 Punto Vulnerable Adicional (Desventaja) -20 0 Sentido del Peligro, Recuperación de Ki, Potencial Enfrentado, Al Límite, Superviviente, Magia Opuesta, Poder Natural, Ambivalencia Psíquica y Modificador Psíquico Incrementado: Todos estos poderes son equivalentes a las Ventaj",
-      "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-      "paginaPdf": 175
+      "implementada": ""
     },
     {
       "fila": 373,
@@ -1139,7 +1136,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Inmunidad psíquica: Excepto rabia o ira, es incapaz de sentir ninguna otra emoción y, por tanto, ignora el resto de los estados psicológicos. Inmunidad: El Filisnogos es virtualmente inmune a los efectos de todos los elementos, salvo el frío y el agua. Por tanto, los ataques basados en aire, electricidad, tierra, fuego, luz y oscuridad le producen sólo la mitad de daño.",
+      "descripcionPdf": "Inmunidad psíquica: Excepto rabia o ira, es incapaz de sentir ninguna otra emoción y, por tanto, ignora el resto de los estados psicológicos. Inmunidad: El Filisnogos es virtualmente inmune a los efectos de todos los elementos, salvo el frío y el agua.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 333
     },
@@ -1178,7 +1175,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Acumulación Plena El personaje está dotado de la capacidad de acumular sus energías físicas de un modo innato, sin la necesidad de tener que concentrarse para lograrlo. Consecuentemente, es capaz de usar plenamente su Ki con completa libertad, sir ver reducidos sus poderes por ninguna circunstancia. Efectos: El personaje no reduce sus Acumulaciones de Ki por realizar Acciones pasivas o activas.",
+      "descripcionPdf": "Acumulación Plena El personaje está dotado de la capacidad de acumular sus energías físicas de un modo innato, sin la necesidad de tener que concentrarse para lograrlo.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 18
     },
@@ -1190,7 +1187,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Aprendizaje Marcial El personaje posee una asombrosa facilidad para dominar Técnicas y Habilidades del Ki en muy poco tiempo, incluso aquellas que deberían resultarle increíblemente difíciles de aprender. Efectos: Alguien con esta ventaja incrementa en dos niveles el Grado de aprendizaje que le otorgue su CM en la Tabla 6. De este modo, un personaje con 120 puntos de CM (Grado 2º) aprendería en la práctica como si tuviese Grado 4º.",
+      "descripcionPdf": "Aprendizaje Marcial El personaje posee una asombrosa facilidad para dominar Técnicas y Habilidades del Ki en muy poco tiempo, incluso aquellas que deberían resultarle increíblemente difíciles de aprender.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 18
     },
@@ -1202,7 +1199,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Ki Imperceptible La energía física del personaje es excepcionalmente difícil de detectar, pues desaparece sin dejar ningún rastro. Efectos: Esta ventaja otorga un bono especial de +10 a Ocultación del Ki por nivel. Límites: Esta ventaja no otorga ningún beneficio si el personaje no desarrolla la Habilidad Ocultación del Ki. Coste: 1 Poder Innato Toda la energía física del personaje proviene de su alma, que nutre de poder a sus Técnicas y Habilidades del Ki.",
+      "descripcionPdf": "Ki Imperceptible La energía física del personaje es excepcionalmente difícil de detectar, pues desaparece sin dejar ningún rastro.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 18
     },
@@ -1214,9 +1211,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Poder innato 20+ Variable Un uso adicional 5 10 Sin límite 80 25 Penalizadores Condicionado -30 10 Requiere un turno entero de preparatoria -10 10 Requiere 2 turnos enteros de preparatoria -20 10 Requiere 3 turnos enteros de preparatoria -30 10 Requiere 5 turnos enteros de preparatoria -40 10 Requiere 10 turnos enteros de preparatoria -50 10 Prohibiciones Los seres elementales de agua no podrán usar poderes de piroquinesis, al igual que los de fuego no tendrán acces",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 316
+      "descripcionPdf": "Poder Innato Toda la energía física del personaje proviene de su alma, que nutre de poder a sus Técnicas y Habilidades del Ki. Efectos: A la hora de calcular sus puntos de Ki iniciales, en lugar de utilizar con normalidad el valor básico de sus Características, el personaje emplea tan sólo su atributo de Poder y multiplica por seis la cantidad que este le otorgue.",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 383,
@@ -1226,7 +1223,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Técnicas Desvinculadas Las Técnicas del personaje están completamente desvinculadas entre sí, sin la necesidad de mantener una estructura de correlación entre ellas. Efectos: El personaje puede desarrollar o aprender Técnicas de Dominio con libertad, sin la necesidad de seguir las reglas de Árbol. Es decir, no necesita Técnicas de nivel inferior para aprender otras de nivel superior.",
+      "descripcionPdf": "Técnicas Desvinculadas Las Técnicas del personaje están completamente desvinculadas entre sí, sin la necesidad de mantener una estructura de correlación entre ellas. Efectos: El personaje puede desarrollar o aprender Técnicas de Dominio con libertad, sin la necesidad de seguir las reglas de Árbol.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 18
     },
@@ -1256,7 +1253,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Percepción del Ki Los sentidos del personaje tienen la capacidad natural de percibir el Ki, lo que le permite incrementar enormemente sus habilidades de detección. Efectos: Esta ventaja otorga un bono especial de +10 a Detección del Ki por nivel. Límites: Esta ventaja no otorga ningún beneficio si el personaje no desarrolla la Habilidad Detección del Ki. Coste: 1 Límite Dual El personaje posee un potencial dual que le permite atar su esencia a dos Límites.",
+      "descripcionPdf": "Percepción del Ki Los sentidos del personaje tienen la capacidad natural de percibir el Ki, lo que le permite incrementar enormemente sus habilidades de detección.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 19
     },
@@ -1268,7 +1265,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Límite Dual El personaje posee un potencial dual que le permite atar su esencia a dos Límites. Efectos: El personaje puede escoger hasta dos Límites en lugar de uno. Coste: 1 Inutilidad Gestual El personaje no requiere realizar gestos para practicar Sellos de Invocación, ya que la esencia de estos se encuentra ligada directamente a su alma. Efectos: El personaje no reduce su Acumulación de Ki, incluso si no es capaz de usar las manos.",
+      "descripcionPdf": "Límite Dual El personaje posee un potencial dual que le permite atar su esencia a dos Límites. Efectos: El personaje puede escoger hasta dos Límites en lugar de uno.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 19
     },
@@ -1280,7 +1277,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Inutilidad Gestual El personaje no requiere realizar gestos para practicar Sellos de Invocación, ya que la esencia de estos se encuentra ligada directamente a su alma. Efectos: El personaje no reduce su Acumulación de Ki, incluso si no es capaz de usar las manos. Coste: 1 Sellos Magistrales Los Sellos de Invocación realizados por el personaje gozan de una potencia inusitada, ya que su alma refuerza sus efectos enormemente.",
+      "descripcionPdf": "Inutilidad Gestual El personaje no requiere realizar gestos para practicar Sellos de Invocación, ya que la esencia de estos se encuentra ligada directamente a su alma.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 19
     },
@@ -1292,7 +1289,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Sellos Magistrales Los Sellos de Invocación realizados por el personaje gozan de una potencia inusitada, ya que su alma refuerza sus efectos enormemente. Efectos: A la hora de fijar el Control de Dificultad de una invocación utilizando Sellos, el personaje es considerado como si tuviera dos niveles más. Así, un personaje de segundo nivel podría invocar criaturas como si fuera de nivel 4.",
+      "descripcionPdf": "Sellos Magistrales Los Sellos de Invocación realizados por el personaje gozan de una potencia inusitada, ya que su alma refuerza sus efectos enormemente. Efectos: A la hora de fijar el Control de Dificultad de una invocación utilizando Sellos, el personaje es considerado como si tuviera dos niveles más.",
       "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
       "paginaPdf": 19
     },
@@ -1304,7 +1301,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Don Incompleto El personaje que posee esta ventaja ha nacido con ciertas capacidades para la magia, y en ocasiones puede usar conjuros menores de un modo similar a un verdadero dotado. Efectos: El personaje no puede ver la magia, pero es capaz de lanzar conjuros de un modo limitado. Cada vez que quiera usar un sortilegio, debe de realizar un control de Poder contra una dificultad 10 más un punto por cada diez niveles de magia de dicho sortilegio.",
+      "descripcionPdf": "Don Incompleto El personaje que posee esta ventaja ha nacido con ciertas capacidades para la magia, y en ocasiones puede usar conjuros menores de un modo similar a un verdadero dotado.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1316,7 +1313,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Esencia Sheele El personaje está ligado existencialmente a la esencia de las Sheele, por lo que en caso de que una se ligue a él, la elemental de magia obtiene poderes muy superiores a lo normal. Efectos: Si el personaje se une a una Sheele, esta puede obtener dos mejoras adicionales en el momento de sellar la ataduras. Coste: 1 Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar.",
+      "descripcionPdf": "Esencia Sheele El personaje está ligado existencialmente a la esencia de las Sheele, por lo que en caso de que una se ligue a él, la elemental de magia obtiene poderes muy superiores a lo normal.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1328,7 +1325,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar. Efectos: El personaje comienza la partida con una criatura de su nivel como familiar. El punto de creación adicional permite que el familiar en cuestión sea incluso un nivel por encima del nivel del personaje. Coste: 2, 3 Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas.",
+      "descripcionPdf": "Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar. Efectos: El personaje comienza la partida con una criatura de su nivel como familiar.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1340,7 +1337,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar. Efectos: El personaje comienza la partida con una criatura de su nivel como familiar. El punto de creación adicional permite que el familiar en cuestión sea incluso un nivel por encima del nivel del personaje. Coste: 2, 3 Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas.",
+      "descripcionPdf": "Familiar En un momento de su vida, el personaje ha sido capaz de firmar un pacto con una criatura como familiar. Efectos: El personaje comienza la partida con una criatura de su nivel como familiar.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1352,7 +1349,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas. Efectos: El personaje cuenta como si tuviera un nivel más a la hora de realizar invocaciones en masa. Los puntos adicionales incrementan el nivel teórico del personaje a dos o tres puntos.",
+      "descripcionPdf": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas. Efectos: El personaje cuenta como si tuviera un nivel más a la hora de realizar invocaciones en masa.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1364,7 +1361,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas. Efectos: El personaje cuenta como si tuviera un nivel más a la hora de realizar invocaciones en masa. Los puntos adicionales incrementan el nivel teórico del personaje a dos o tres puntos.",
+      "descripcionPdf": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas. Efectos: El personaje cuenta como si tuviera un nivel más a la hora de realizar invocaciones en masa.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1376,7 +1373,7 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas. Efectos: El personaje cuenta como si tuviera un nivel más a la hora de realizar invocaciones en masa. Los puntos adicionales incrementan el nivel teórico del personaje a dos o tres puntos.",
+      "descripcionPdf": "Convocador de Masas Alguien con esta habilidad tiene una enorme facilidad para realizar invocaciones de gran número de criaturas. Efectos: El personaje cuenta como si tuviera un nivel más a la hora de realizar invocaciones en masa.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1603,10 +1600,7 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "",
-      "descripcionPdf": "Potencial enfrentado Los poderes místicos del personaje son superiores cuando chocan directamente contra otra habilidad sobrenatural. Efectos: El personaje aplica un bonificador de +50 a sus tiradas para calcular el resultado del choque de conjuros. Coste: 1 Recuperación superior de magia La esencia del personaje actúa como un imán para la magia y es capaz de regenerar su poder a un ritmo muy superior que el de otros individuos dotados de capacidades místicas.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 23
+      "implementada": ""
     },
     {
       "fila": 425,
@@ -1616,7 +1610,7 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Inutilidad somática El brujo no necesita realizar gestos físicos para desarrollar su magia, por lo que puede hacer cualquier tipo de acción corporal sin ver por ello reducida la capacidad de controlar sus poderes. Efectos: El personaje no reduce su ACT por no ser capaz de gesticular. Coste: 1 Inutilidad oral El brujo no está ligado a la necesidad de pronunciar ensalmos para controlar los poderes del flujo de almas.",
+      "descripcionPdf": "Inutilidad somática El brujo no necesita realizar gestos físicos para desarrollar su magia, por lo que puede hacer cualquier tipo de acción corporal sin ver por ello reducida la capacidad de controlar sus poderes. Efectos: El personaje no reduce su ACT por no ser capaz de gesticular.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 23
     },
@@ -1628,7 +1622,7 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Inutilidad oral El brujo no está ligado a la necesidad de pronunciar ensalmos para controlar los poderes del flujo de almas. Efecto: El personaje puede lanzar conjuros en completo silencio sin ver reducido su ACT. Coste: 1 Desequilibrio elemental Representa que el personaje es naturalmente afín a los poderes de una vía mágica específica, siendo a la vez más débil en la opuesta.",
+      "descripcionPdf": "Inutilidad oral El brujo no está ligado a la necesidad de pronunciar ensalmos para controlar los poderes del flujo de almas. Efecto: El personaje puede lanzar conjuros en completo silencio sin ver reducido su ACT.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 23
     },
@@ -1750,10 +1744,7 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1",
-      "descripcionPdf": "Magia Opuesta 20 10 Poder Natural 20 10 Ambivalencia Psíquica 30 15 Modificador Psíquico Incrementado 20 10 Poder Innato 20 5 Inmune al Dolor 20 0 Vulnerable al Daño (Desventaja) -30 0 Punto Vulnerable Adicional (Desventaja) -20 0 Sentido del Peligro, Recuperación de Ki, Potencial Enfrentado, Al Límite, Superviviente, Magia Opuesta, Poder Natural, Ambivalencia Psíquica y Modificador Psíquico Incrementado: Todos estos poderes son equivalentes a las Ventajas de Creación con",
-      "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-      "paginaPdf": 175
+      "implementada": "1"
     },
     {
       "fila": 441,
@@ -1789,10 +1780,7 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "",
-      "descripcionPdf": "Poder Natural 20 10 Ambivalencia Psíquica 30 15 Modificador Psíquico Incrementado 20 10 Poder Innato 20 5 Inmune al Dolor 20 0 Vulnerable al Daño (Desventaja) -30 0 Punto Vulnerable Adicional (Desventaja) -20 0 Sentido del Peligro, Recuperación de Ki, Potencial Enfrentado, Al Límite, Superviviente, Magia Opuesta, Poder Natural, Ambivalencia Psíquica y Modificador Psíquico Incrementado: Todos estos poderes son equivalentes a las Ventajas de Creación con el mismo nombre que",
-      "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-      "paginaPdf": 175
+      "implementada": ""
     },
     {
       "fila": 445,
@@ -1820,7 +1808,7 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Hechicero Nato Las formulas místicas y el desarrollo de conjuros es algo natural para el personaje, quien es capaz de desarrollar y aprender con enorme facilidad incluso los sortilegios más complejos. Efectos: El mago incrementa dos niveles su Grado de Aprendizaje en la Tabla 1. Requisito: Requiere el Don Coste: 1 Aprendizaje Mágico Gradual Conforme va incrementando sus capacidades y poderes el personaje también aumenta sus conocimientos mágicos de un modo innato.",
+      "descripcionPdf": "Hechicero Nato Las formulas místicas y el desarrollo de conjuros es algo natural para el personaje, quien es capaz de desarrollar y aprender con enorme facilidad incluso los sortilegios más complejos.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 13
     },
@@ -1832,7 +1820,7 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Aprendizaje Mágico Gradual: La ventaja para personajes con el Don Aprendizaje Mágico Gradual proporciona puntos de Nivel de Magia cada vez que el personaje sube de nivel para invertir en conjuros. Invirtiendo PD: Un personaje puede gastar Puntos de Desarrollo para incrementar su Nivel de Magia. Cada 5 PD que invierta con tal fin proporcionan 5 puntos de Nivel de Magia, sin importar la Categoría o Arquetipo al que pertenezca.",
+      "descripcionPdf": "Aprendizaje Mágico Gradual: La ventaja para personajes con el Don Aprendizaje Mágico Gradual proporciona puntos de Nivel de Magia cada vez que el personaje sube de nivel para invertir en conjuros.",
       "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
       "paginaPdf": 9
     },
@@ -1844,7 +1832,7 @@
       "tipo": "Psiquicos",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Concentración extrema El personaje puede concentrarse mucho más que el resto de los psíquicos y sacar mayor rendimiento de sus habilidades. Efectos: El psíquico dobla el bono que le reporta la concentración a su potencial. Por ejemplo, si se concentra un asalto completo obtiene un +20 en lugar de un +10. Coste: 2 Mantenimiento añadido El personaje tiene la capacidad de mantener sus poderes psíquicos por encima de lo que le permite su potencial.",
+      "descripcionPdf": "Concentración extrema El personaje puede concentrarse mucho más que el resto de los psíquicos y sacar mayor rendimiento de sus habilidades. Efectos: El psíquico dobla el bono que le reporta la concentración a su potencial. Por ejemplo, si se concentra un asalto completo obtiene un +20 en lugar de un +10.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 23
     },
@@ -1856,7 +1844,7 @@
       "tipo": "Psiquicos",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Calibre El psíquico es capaz de potenciar más de lo normal su habilidad para enfocar sus poderes sobre un objetivo. Efectos: Los CV invertidos para mejorar la Proyección Psíquica aumentarán su habilidad en +20 en lugar de +10. Coste: 1 Concentración extrema El personaje puede concentrarse mucho más que el resto de los psíquicos y sacar mayor rendimiento de sus habilidades. Efectos: El psíquico dobla el bono que le reporta la concentración a su potencial.",
+      "descripcionPdf": "Calibre El psíquico es capaz de potenciar más de lo normal su habilidad para enfocar sus poderes sobre un objetivo. Efectos: Los CV invertidos para mejorar la Proyección Psíquica aumentarán su habilidad en +20 en lugar de +10.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 23
     },
@@ -1867,10 +1855,7 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "",
-      "descripcionPdf": "Mantenimiento añadido El personaje tiene la capacidad de mantener sus poderes psíquicos por encima de lo que le permite su potencial. Efectos: Los poderes mantenidos innatamente se hallan un nivel de dificultad por encima de lo que le permite su potencial psíquico.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 23
+      "implementada": ""
     },
     {
       "fila": 454,
@@ -2042,7 +2027,7 @@
       "tipo": "Psiquicos",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Concentración pasiva El psíquico es capaz de concentrarse en cualquier situación, sin importar su dificultad o complicación. Efectos: El psíquico puede concentrarse para potenciar un poder incluso mientras ejecuta acciones activas. Coste: 2 Desventajas comunes Esta es la lista de desventajas que puedes elegir para tu personaje. El beneficio indica la cantidad de Puntos de Creación que obtendrás adquiriendo cada una de ellas.",
+      "descripcionPdf": "Concentración pasiva El psíquico es capaz de concentrarse en cualquier situación, sin importar su dificultad o complicación. Efectos: El psíquico puede concentrarse para potenciar un poder incluso mientras ejecuta acciones activas.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 24
     },
@@ -2054,7 +2039,7 @@
       "tipo": "Psiquicos",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Ambivalencia Psíquica 30 15 Modificador Psíquico Incrementado 20 10 Poder Innato 20 5 Inmune al Dolor 20 0 Vulnerable al Daño (Desventaja) -30 0 Punto Vulnerable Adicional (Desventaja) -20 0 Sentido del Peligro, Recuperación de Ki, Potencial Enfrentado, Al Límite, Superviviente, Magia Opuesta, Poder Natural, Ambivalencia Psíquica y Modificador Psíquico Incrementado: Todos estos poderes son equivalentes a las Ventajas de Creación con el mismo nombre que aparecen tanto el e",
+      "descripcionPdf": "Ambivalencia Psíquica 15 Modificador Psíquico Incrementado",
       "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
       "paginaPdf": 175
     },
@@ -2075,7 +2060,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta ventaja proporciona una cantidad de dinero inicial o equipo valorado en 2.000 Escudos de Oro (MO). Los puntos invertidos adicionalmente aumentan esta cantidad a 5.000 y a 10.000 Escudos respectivamente.",
+      "descripcionPdf": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta ventaja proporciona una cantidad de dinero inicial o equipo valorado en 2.000 Escudos de Oro (MO). Los puntos invertidos adicionalmente aumentan esta cantidad a 5.000 y a 10.000 Escudos respectivamente. Limitación: Es posible que el Director de Juego prefiera dar una cantidad de dinero distinta a la recomendada, para encajar mejor al personaje dentro de los objetivos de su partida.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 20
     },
@@ -2087,7 +2072,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta ventaja proporciona una cantidad de dinero inicial o equipo valorado en 2.000 Escudos de Oro (MO). Los puntos invertidos adicionalmente aumentan esta cantidad a 5.000 y a 10.000 Escudos respectivamente.",
+      "descripcionPdf": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta ventaja proporciona una cantidad de dinero inicial o equipo valorado en 2.000 Escudos de Oro (MO). Los puntos invertidos adicionalmente aumentan esta cantidad a 5.000 y a 10.000 Escudos respectivamente. Limitación: Es posible que el Director de Juego prefiera dar una cantidad de dinero distinta a la recomendada, para encajar mejor al personaje dentro de los objetivos de su partida.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 20
     },
@@ -2099,7 +2084,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta ventaja proporciona una cantidad de dinero inicial o equipo valorado en 2.000 Escudos de Oro (MO). Los puntos invertidos adicionalmente aumentan esta cantidad a 5.000 y a 10.000 Escudos respectivamente.",
+      "descripcionPdf": "Fondos iniciales El personaje es un individuo que posee una gran fortuna en material y equipamiento. Efectos: Esta ventaja proporciona una cantidad de dinero inicial o equipo valorado en 2.000 Escudos de Oro (MO). Los puntos invertidos adicionalmente aumentan esta cantidad a 5.000 y a 10.000 Escudos respectivamente. Limitación: Es posible que el Director de Juego prefiera dar una cantidad de dinero distinta a la recomendada, para encajar mejor al personaje dentro de los objetivos de su partida.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 20
     },
@@ -2147,7 +2132,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Artefacto El personaje posee un artefacto místico de enorme poder. Efectos: El jugador y el Director de Juego deberán ponerse de acuerdo con las habilidades del artefacto. Los puntos invertidos adicionalmente aumentan teóricamente las capacidades del objeto. Coste: 1, 2, 3 Acceso a poderes psíquicos naturales El personaje está dotado de una limitada capacidad psíquica que le permite utilizar inconscientemente una habilidad determinada.",
+      "descripcionPdf": "Artefacto El personaje posee un artefacto místico de enorme poder. Efectos: El jugador y el Director de Juego deberán ponerse de acuerdo con las habilidades del artefacto. Los puntos invertidos adicionalmente aumentan teóricamente las capacidades del objeto.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -2159,7 +2144,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Artefacto El personaje posee un artefacto místico de enorme poder. Efectos: El jugador y el Director de Juego deberán ponerse de acuerdo con las habilidades del artefacto. Los puntos invertidos adicionalmente aumentan teóricamente las capacidades del objeto. Coste: 1, 2, 3 Acceso a poderes psíquicos naturales El personaje está dotado de una limitada capacidad psíquica que le permite utilizar inconscientemente una habilidad determinada.",
+      "descripcionPdf": "Artefacto El personaje posee un artefacto místico de enorme poder. Efectos: El jugador y el Director de Juego deberán ponerse de acuerdo con las habilidades del artefacto. Los puntos invertidos adicionalmente aumentan teóricamente las capacidades del objeto.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -2171,7 +2156,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Artefacto El personaje posee un artefacto místico de enorme poder. Efectos: El jugador y el Director de Juego deberán ponerse de acuerdo con las habilidades del artefacto. Los puntos invertidos adicionalmente aumentan teóricamente las capacidades del objeto. Coste: 1, 2, 3 Acceso a poderes psíquicos naturales El personaje está dotado de una limitada capacidad psíquica que le permite utilizar inconscientemente una habilidad determinada.",
+      "descripcionPdf": "Artefacto El personaje posee un artefacto místico de enorme poder. Efectos: El jugador y el Director de Juego deberán ponerse de acuerdo con las habilidades del artefacto. Los puntos invertidos adicionalmente aumentan teóricamente las capacidades del objeto.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 22
     },
@@ -2183,7 +2168,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Fama Por una causa u otra, el personaje es un individuo excepcionalmente conocido en todas partes. Puede que sea un actor famoso o que corran leyendas sobre su habilidad marcial (sean o no ciertas), pero en cualquier caso, es una verdadera celebridad. Efectos: Los efectos de esta ventaja se aplican únicamente al plano interpretativo. El jugador debe determinar la causa de la fama de su personaje en el momento de su creación.",
+      "descripcionPdf": "Fama Por una causa u otra, el personaje es un individuo excepcionalmente conocido en todas partes. Puede que sea un actor famoso o que corran leyendas sobre su habilidad marcial (sean o no ciertas), pero en cualquier caso, es una verdadera celebridad.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2195,7 +2180,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Fama Por una causa u otra, el personaje es un individuo excepcionalmente conocido en todas partes. Puede que sea un actor famoso o que corran leyendas sobre su habilidad marcial (sean o no ciertas), pero en cualquier caso, es una verdadera celebridad. Efectos: Los efectos de esta ventaja se aplican únicamente al plano interpretativo. El jugador debe determinar la causa de la fama de su personaje en el momento de su creación.",
+      "descripcionPdf": "Fama Por una causa u otra, el personaje es un individuo excepcionalmente conocido en todas partes. Puede que sea un actor famoso o que corran leyendas sobre su habilidad marcial (sean o no ciertas), pero en cualquier caso, es una verdadera celebridad.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2207,7 +2192,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "rritorios tiene además una sección titulada Raíces culturales. En ella aparecen una serie de bonos especiales que el personaje recibe a sus habilidades secundarias en primer nivel, en el caso de que adquiera la ventaja correspondiente que aparece el Capítulo 7. Dependiendo de la clase social de cada uno, las bonificaciones pueden ser diferentes.",
+      "descripcionPdf": "Raíces culturales y Posición social Si lo deseas, puedes usar las tablas que aparecen en los diversos territorios para determinar la categoría social a la que pertenece inicialmente tu personaje. Depende del Director de Juego si debes tirar los dados o eres libre de elegirla. Aquellas clases sociales marcadas como Privilegiadas (Priv.) otorgan una enorme ventaja sobre las demás, por lo que no es posible acceder a ellas de manera convencional.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 36
     },
@@ -2219,7 +2204,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Santo sin la necesidad de adquirirlo con Puntos de Creación. Sin embargo, eligiendo esta ventaja puede comenzar directamente con tal consideración, sin que haya de hacer nada más. Como grupo que son, las desventajas de trasfondo otorgan Puntos de Creación que sólo pueden usarse para elegir a su vez ventajas de trasfondo. Ventajas de trasfondo A continuación aparece una lista con las nuevas ventajas de trasfondo a la que los personajes tienen acceso.",
+      "descripcionPdf": "Santo El personaje ha recibido la consideración de Santo por parte de la Iglesia, lo cual significa que oficialmente sus poderes son un don divino y no una emanación demoníaca. Por consiguiente, es libre de usar sus capacidades sobrenaturales de manera limitada, sin temor a ser perseguido por la Inquisición o sufrir otras consecuencias.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2231,7 +2216,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "posición social y al país de origen del personaje. En cada una de las naciones de Gaïa aparece un listado de los distintos modificadores que otorgan las raíces culturales. Coste: 1 Santo El personaje ha recibido la consideración de Santo por parte de la Iglesia, lo cual significa que oficialmente sus poderes son un don divino y no una emanación demoníaca.",
+      "descripcionPdf": "Posición social Representa que el personaje pertenece a la clase más alta de la sociedad, un estatus superior de nobleza. Por tanto, comenzará ostentando un título de prestigio y una considerable fortuna personal.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2243,7 +2228,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "posición social y al país de origen del personaje. En cada una de las naciones de Gaïa aparece un listado de los distintos modificadores que otorgan las raíces culturales. Coste: 1 Santo El personaje ha recibido la consideración de Santo por parte de la Iglesia, lo cual significa que oficialmente sus poderes son un don divino y no una emanación demoníaca.",
+      "descripcionPdf": "Posición social Representa que el personaje pertenece a la clase más alta de la sociedad, un estatus superior de nobleza. Por tanto, comenzará ostentando un título de prestigio y una considerable fortuna personal.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2255,7 +2240,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Contactos El personaje tiene conocidos que pueden brindarle información, o incluso ayuda limitada, en los momentos en que lo requiera. Dependiendo del grado de esta ventaja, serán más o menos útiles o poderosos. Si lo desea, el personaje puede también tener lazos con una organización de Gaïa. Efectos: Siempre que lo requiera, un individuo con esta ventaja puede usar sus contactos para obtener información o ayuda limitada dentro de sus ámbitos de influencia.",
+      "descripcionPdf": "Contactos El personaje tiene conocidos que pueden brindarle información, o incluso ayuda limitada, en los momentos en que lo requiera. Dependiendo del grado de esta ventaja, serán más o menos útiles o poderosos.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2267,7 +2252,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Contactos El personaje tiene conocidos que pueden brindarle información, o incluso ayuda limitada, en los momentos en que lo requiera. Dependiendo del grado de esta ventaja, serán más o menos útiles o poderosos. Si lo desea, el personaje puede también tener lazos con una organización de Gaïa. Efectos: Siempre que lo requiera, un individuo con esta ventaja puede usar sus contactos para obtener información o ayuda limitada dentro de sus ámbitos de influencia.",
+      "descripcionPdf": "Contactos El personaje tiene conocidos que pueden brindarle información, o incluso ayuda limitada, en los momentos en que lo requiera. Dependiendo del grado de esta ventaja, serán más o menos útiles o poderosos.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2279,7 +2264,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Contactos El personaje tiene conocidos que pueden brindarle información, o incluso ayuda limitada, en los momentos en que lo requiera. Dependiendo del grado de esta ventaja, serán más o menos útiles o poderosos. Si lo desea, el personaje puede también tener lazos con una organización de Gaïa. Efectos: Siempre que lo requiera, un individuo con esta ventaja puede usar sus contactos para obtener información o ayuda limitada dentro de sus ámbitos de influencia.",
+      "descripcionPdf": "Contactos El personaje tiene conocidos que pueden brindarle información, o incluso ayuda limitada, en los momentos en que lo requiera. Dependiendo del grado de esta ventaja, serán más o menos útiles o poderosos.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 290
     },
@@ -2291,7 +2276,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Aliado poderoso Hay alguien de cierto poder o influencia que está dispuesto a ayudar al personaje en todo momento. Puede ser un importante noble, un gran señor del crimen o un poderoso hechicero, que no reparará en nada con tal de apoyar al personaje cuando este lo requiera. Efectos: Los efectos de esta ventaja se aplican únicamente al plano interpretativo. Naturalmente, cuanto mayor sea la inversión, mayor será el poder personal de su aliado.",
+      "descripcionPdf": "Aliado poderoso Hay alguien de cierto poder o influencia que está dispuesto a ayudar al personaje en todo momento. Puede ser un importante noble, un gran señor del crimen o un poderoso hechicero, que no reparará en nada con tal de apoyar al personaje cuando este lo requiera.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -2303,7 +2288,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Aliado poderoso Hay alguien de cierto poder o influencia que está dispuesto a ayudar al personaje en todo momento. Puede ser un importante noble, un gran señor del crimen o un poderoso hechicero, que no reparará en nada con tal de apoyar al personaje cuando este lo requiera. Efectos: Los efectos de esta ventaja se aplican únicamente al plano interpretativo. Naturalmente, cuanto mayor sea la inversión, mayor será el poder personal de su aliado.",
+      "descripcionPdf": "Aliado poderoso Hay alguien de cierto poder o influencia que está dispuesto a ayudar al personaje en todo momento. Puede ser un importante noble, un gran señor del crimen o un poderoso hechicero, que no reparará en nada con tal de apoyar al personaje cuando este lo requiera.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -2315,7 +2300,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Aliado poderoso Hay alguien de cierto poder o influencia que está dispuesto a ayudar al personaje en todo momento. Puede ser un importante noble, un gran señor del crimen o un poderoso hechicero, que no reparará en nada con tal de apoyar al personaje cuando este lo requiera. Efectos: Los efectos de esta ventaja se aplican únicamente al plano interpretativo. Naturalmente, cuanto mayor sea la inversión, mayor será el poder personal de su aliado.",
+      "descripcionPdf": "Aliado poderoso Hay alguien de cierto poder o influencia que está dispuesto a ayudar al personaje en todo momento. Puede ser un importante noble, un gran señor del crimen o un poderoso hechicero, que no reparará en nada con tal de apoyar al personaje cuando este lo requiera.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -2408,7 +2393,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "2",
-      "descripcionPdf": "Miopía La vista del personaje esta afectada por un problema que no le deja ver bien. Para él, muchas cosas permanecerán borrosas y tendrá dificultades incluso para leer, por lo que necesitará la ayuda de algún instrumento para suplir su carencia. Efectos: Aplicará un negativo de –50 a cualquier tirada de la habilidad Advertir o Buscar en la que se emplee la vista y un –3 a cualquier control de Percepción que la requiera.",
+      "descripcionPdf": "Miopía La vista del personaje esta afectada por un problema que no le deja ver bien. Para él, muchas cosas permanecerán borrosas y tendrá dificultades incluso para leer, por lo que necesitará la ayuda de algún instrumento para suplir su carencia. Efectos: Aplicará un negativo de –50 a cualquier tirada de la habilidad Advertir o Buscar en la que se emplee la vista y un –3 a cualquier control de Percepción que la requiera. Este penalizador también se aplicará a la puntería.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 24
     },
@@ -2441,7 +2426,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Fácil posesión Aunque su voluntad sea fuerte, el personaje es muy propenso a ser dominado por cualquier entidad con la capacidad de afectar a su mente o alterar su personalidad. Efectos: El personaje aplica un negativo de –50 a cualquier RP o RM que realice contra algún tipo de dominio o posesión capaz de modificar su conducta. Beneficio: 1 Vulnerabilidad a la magia Esta desventaja representa que el personaje es muy propenso a verse afectado por las energías mágicas.",
+      "descripcionPdf": "Fácil posesión Aunque su voluntad sea fuerte, el personaje es muy propenso a ser dominado por cualquier entidad con la capacidad de afectar a su mente o alterar su personalidad. Efectos: El personaje aplica un negativo de –50 a cualquier RP o RM que realice contra algún tipo de dominio o posesión capaz de modificar su conducta.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 24
     },
@@ -2483,7 +2468,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "1",
-      "descripcionPdf": "Debilidad física El personaje es excepcionalmente débil ante los daños físicos, por lo que cada vez que recibe una herida crítica tiene serias posibilidades de morir o sufrir daños irreversibles. Efectos: La RF del personaje queda reducida a la mitad. Beneficio: 1 Aspecto desagradable El personaje tiene terribles deformaciones que vuelven su aspecto muy desagradable a la vista. Efectos: Reduce la apariencia del personaje a 2.",
+      "descripcionPdf": "Debilidad física El personaje es excepcionalmente débil ante los daños físicos, por lo que cada vez que recibe una herida crítica tiene serias posibilidades de morir o sufrir daños irreversibles. Efectos: La RF del personaje queda reducida a la mitad.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 24
     },
@@ -2495,7 +2480,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Aspecto desagradable El personaje tiene terribles deformaciones que vuelven su aspecto muy desagradable a la vista. Efectos: Reduce la apariencia del personaje a 2. Limitación: El personaje tiene que tener como mínimo un 7 en apariencia. Esta característica debe de haber sido generada mediante una tirada, no elegida libremente por el jugador. Beneficio: 1 Desafortunado La desgracia acompaña al personaje allí donde va.",
+      "descripcionPdf": "Aspecto desagradable El personaje tiene terribles deformaciones que vuelven su aspecto muy desagradable a la vista. Efectos: Reduce la apariencia del personaje a 2. Limitación: El personaje tiene que tener como mínimo un 7 en apariencia. Esta característica debe de haber sido generada mediante una tirada, no elegida libremente por el jugador.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 24
     },
@@ -2519,7 +2504,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Enfermedad grave El personaje sufre algún tipo de enfermedad degenerativa que acabará matándole. Suele quedarle una media de poco más de un año de vida al empezar la partida, pero el periodo de tiempo puede ser menor o mayor si el Director de Juego lo necesita para encajar con los límites temporales de su campaña.",
+      "descripcionPdf": "Enfermedad grave El personaje sufre algún tipo de enfermedad degenerativa que acabará matándole. Suele quedarle una media de poco más de un año de vida al empezar la partida, pero el periodo de tiempo puede ser menor o mayor si el Director de Juego lo necesita para encajar con los límites temporales de su campaña. Al contrario de lo que pueda parecer, un personaje con esta desventaja no sólo es perfectamente jugable, sino que precisamente puede tener como objetivo adicional encontrar algún medio para curarse.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 24
     },
@@ -2530,10 +2515,7 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "",
-      "descripcionPdf": "Alergia grave El personaje tiene algún tipo de alergia hacia algo, tan grave que, por el mero contacto o inhalación, recibirá una terrible reacción alérgica que perdurará durante horas. Algunos ejemplos de alergias habituales son hacia el metal, al polen, o incluso hacia la luz solar.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 25
+      "implementada": ""
     },
     {
       "fila": 519,
@@ -2567,7 +2549,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Mala suerte El personaje tiene muy mala suerte a la hora de hacer lo que se propone y suele fracasar estrepitosamente mucho más de lo que le gustaría. Efectos: La cifra requerida para pifiar aumenta en dos puntos. En las habilidades normales pifiará con un resultado de 5 y, si es maestro, lo hará con 4. Beneficio: 1 Mudo De alguna manera, el personaje está privado de la capacidad física de hablar. Efectos: El personaje no puede hablar.",
+      "descripcionPdf": "Mala suerte El personaje tiene muy mala suerte a la hora de hacer lo que se propone y suele fracasar estrepitosamente mucho más de lo que le gustaría. Efectos: La cifra requerida para pifiar aumenta en dos puntos. En las habilidades normales pifiará con un resultado de 5 y, si es maestro, lo hará con 4.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2603,7 +2585,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Ciego Por alguna razón el personaje está privado del sentido de la vista, o lo que es lo mismo, está completamente ciego. Efectos: El personaje no podrá usar ninguna habilidad que requiera ver. Aplicará en todo momento el penalizador de cegado. Beneficio: 2 Sordo Como su nombre indica, el personaje está completamente sordo, es decir, carece de capacidad auditiva. Efectos: El personaje no podrá emplear ninguna habilidad que requiera el uso del oído.",
+      "descripcionPdf": "Ciego Por alguna razón el personaje está privado del sentido de la vista, o lo que es lo mismo, está completamente ciego. Efectos: El personaje no podrá usar ninguna habilidad que requiera ver. Aplicará en todo momento el penalizador de cegado.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2615,7 +2597,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Sordo Como su nombre indica, el personaje está completamente sordo, es decir, carece de capacidad auditiva. Efectos: El personaje no podrá emplear ninguna habilidad que requiera el uso del oído. Beneficio: 1 Aprendizaje lento La habilidad de aprendizaje del personaje es mucho más limitada que la de un individuo normal.",
+      "descripcionPdf": "Sordo Como su nombre indica, el personaje está completamente sordo, es decir, carece de capacidad auditiva. Efectos: El personaje no podrá emplear ninguna habilidad que requiera el uso del oído.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2626,10 +2608,7 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1",
-      "descripcionPdf": "Arma exclusiva Esta desventaja representa que el personaje está acostumbrado a luchar exclusivamente con un arma concreta y su habilidad empleando cualquier otra, incluso del mismo tipo, será mucho menor. Efectos: El personaje aplicará un penalizador de –30 a su habilidad de combate con cualquier arma distinta a la suya. Limitación: Esta desventaja sólo puede ser adquirida por los arquetipos de Luchador, Acechador, Domine o Sin Categoría.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 25
+      "implementada": "1"
     },
     {
       "fila": 527,
@@ -2699,7 +2678,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "1",
-      "descripcionPdf": "Vulnerable al dolor El personaje no es capaz de resistir el dolor físico, que le aterra y perjudica excepcionalmente. Efectos: Dobla cualquier penalizador causado por el dolor, ya sea producido por críticos o efectos místicos. Beneficio: 1 Exhausto Un personaje con esta desventaja es muy vulnerable a los efectos del Cansancio. No solo se cansa con mayor facilidad que los demás, sino que sufre especialmente los efectos de la fatiga.",
+      "descripcionPdf": "Vulnerable al dolor El personaje no es capaz de resistir el dolor físico, que le aterra y perjudica excepcionalmente. Efectos: Dobla cualquier penalizador causado por el dolor, ya sea producido por críticos o efectos místicos.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2711,7 +2690,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "1",
-      "descripcionPdf": "Exhausto Un personaje con esta desventaja es muy vulnerable a los efectos del Cansancio. No solo se cansa con mayor facilidad que los demás, sino que sufre especialmente los efectos de la fatiga. Efectos: Dobla los penalizadores a la acción provocados por la fatiga y resta un punto el Cansancio base del personaje. Beneficio: 1 Desventajas para personajes con el Don Sólo quienes tengan el Don podrán elegir desventajas de esta lista.",
+      "descripcionPdf": "Exhausto Un personaje con esta desventaja es muy vulnerable a los efectos del Cansancio. No solo se cansa con mayor facilidad que los demás, sino que sufre especialmente los efectos de la fatiga. Efectos: Dobla los penalizadores a la acción provocados por la fatiga y resta un punto el Cansancio base del personaje.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2732,7 +2711,7 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Cobardía, Honorabilidad, Infamia y Habilidad. La suma de todos ellos es la fama total del personaje. Cada vez que un personaje consigue puntos de fama, el Director de Juego le dice de qué manera debe repartirlos entre los diferentes campos. La fama de un personaje debe interpretarse dependiendo de la relación que exista entre dichos valores.",
+      "descripcionPdf": "Cobardía: Mide la aprensión del individuo ante situaciones que requieran valor. Es la fama que se consigue por comportarse de un modo pusilánime, o escapar cobardemente del peligro.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 293
     },
@@ -2770,10 +2749,7 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "",
-      "descripcionPdf": "maldito. Por desgracia, dichos pilares no forman parte de ninguna construcción, sino que pertenecen al espinazo de un dragón de Gaira que lleva dormido allí desde que Rah activó su máquina. De hecho, si las excavaciones prosiguen durante un tiempo prolongado, existe la muy seria posibilidad de que despierte, produciendo caos y devastación a su paso.",
-      "fuentePdf": "anima_Complemento_Web_Anima_Vol_1.pdf",
-      "paginaPdf": 13
+      "implementada": ""
     },
     {
       "fila": 541,
@@ -2782,10 +2758,7 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "",
-      "descripcionPdf": "maldito. Por desgracia, dichos pilares no forman parte de ninguna construcción, sino que pertenecen al espinazo de un dragón de Gaira que lleva dormido allí desde que Rah activó su máquina. De hecho, si las excavaciones prosiguen durante un tiempo prolongado, existe la muy seria posibilidad de que despierte, produciendo caos y devastación a su paso.",
-      "fuentePdf": "anima_Complemento_Web_Anima_Vol_1.pdf",
-      "paginaPdf": 13
+      "implementada": ""
     },
     {
       "fila": 542,
@@ -2804,7 +2777,7 @@
       "tipo": "Don",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Obligación oral Los vocablos místicos son un elemento fundamental en la magia del personaje. Sólo puede realizar conjuros si es capaz de entonar sus ensalmos. Efectos: El personaje debe de tener la capacidad de hablar para acumular magia y realizar sus conjuros. Beneficio: 1 Obligación somática La gesticulación es necesaria para que el personaje teja la magia.",
+      "descripcionPdf": "Obligación oral Los vocablos místicos son un elemento fundamental en la magia del personaje. Sólo puede realizar conjuros si es capaz de entonar sus ensalmos. Efectos: El personaje debe de tener la capacidad de hablar para acumular magia y realizar sus conjuros.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2816,7 +2789,7 @@
       "tipo": "Don",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Obligación somática La gesticulación es necesaria para que el personaje teja la magia. Si no tiene libertad completa de movimientos, será incapaz de manejar sus poderes y, por ello, no podrá emplear su poder. Efectos: El personaje debe moverse libremente para acumular magia y realizar sus conjuros. Beneficio: 1 Extenuación mágica La tensión de la magia provoca una intensa fatiga en el hechicero cuando maneja grandes energías místicas.",
+      "descripcionPdf": "Obligación somática La gesticulación es necesaria para que el personaje teja la magia. Si no tiene libertad completa de movimientos, será incapaz de manejar sus poderes y, por ello, no podrá emplear su poder. Efectos: El personaje debe moverse libremente para acumular magia y realizar sus conjuros.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 25
     },
@@ -2839,10 +2812,7 @@
       "seccion": "DESVENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": true,
-      "implementada": "",
-      "descripcionPdf": "Magia atada a acción El control que posee el personaje de los poderes del flujo de almas es caprichoso y sólo responde ante él mientras realiza una acción determinada. Si, por ejemplo, su magia está atada al baile, sus conjuros sólo serán lanzados mientras dance, o si lo están a la lucha, mientras está combatiendo.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 26
+      "implementada": ""
     },
     {
       "fila": 548,
@@ -2864,7 +2834,7 @@
       "tipo": "Don",
       "esDesventaja": true,
       "implementada": "1",
-      "descripcionPdf": "Magia estanca La magia no fluye de un modo natural a través del cuerpo y alma del personaje. Existe algún tipo de bloqueo que le impide canalizar los poderes del ambiente y su propia alma tampoco regenera magia. Cuando consume su poder, el brujo jamás lo recupera por sí mismo. El único método a su alcance será alimentarse de las energías místicas de otros seres mágicos u objetos.",
+      "descripcionPdf": "Magia estanca La magia no fluye de un modo natural a través del cuerpo y alma del personaje. Existe algún tipo de bloqueo que le impide canalizar los poderes del ambiente y su propia alma tampoco regenera magia. Cuando consume su poder, el brujo jamás lo recupera por sí mismo. El único método a su alcance será alimentarse de las energías místicas de otros seres mágicos u objetos. Efectos: El personaje carece de regeneración zeónica, por lo que no recuperará naturalmente los puntos de Zeon que consuma.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 26
     },
@@ -2900,7 +2870,7 @@
       "tipo": "Psiquicos",
       "esDesventaja": true,
       "implementada": "1",
-      "descripcionPdf": "Sin concentración Los poderes del personaje no dependen en absoluto de su capacidad de concentración, ya que son demasiado inconstantes como para que este pueda prepararse para potenciar sus habilidades. Efectos: Un psíquico con esta desventaja no podrá aplicar bonificadores a su potencial psíquico concentrándose. Beneficio: 1 Poder único Los poderes psíquicos del personaje no le permiten utilizar varias habilidades al unísono.",
+      "descripcionPdf": "Sin concentración Los poderes del personaje no dependen en absoluto de su capacidad de concentración, ya que son demasiado inconstantes como para que este pueda prepararse para potenciar sus habilidades. Efectos: Un psíquico con esta desventaja no podrá aplicar bonificadores a su potencial psíquico concentrándose.",
       "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
       "paginaPdf": 26
     },
@@ -2923,10 +2893,7 @@
       "seccion": "DESVENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": true,
-      "implementada": "",
-      "descripcionPdf": "Poder único Los poderes psíquicos del personaje no le permiten utilizar varias habilidades al unísono. Mientras emplea una, se centra tanto que pierde la capacidad de proyectar otras, salvo las que estuviese manteniendo inconscientemente. Efectos: El psíquico sólo podrá utilizar un único poder psíquico por asalto. Ello no le impide seguir usando otros mantenidos, siempre que los originara en asaltos anteriores.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 26
+      "implementada": ""
     },
     {
       "fila": 556,
@@ -2957,7 +2924,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Paria Por alguna causa, el personaje es completamente rechazado por la sociedad. La gente lo desprecia allá donde va, y rehuyen siempre su compañía. Puede que pertenezca a una familia conocida por ser culpable de alta traición, que se le haya acusado de multitud de crímenes horrendos o cualquier otra causa que pueda producir el rechazo. Efectos: El personaje es automáticamente considerado un paria en todos los círculos sociales.",
+      "descripcionPdf": "Paria Por alguna causa, el personaje es completamente rechazado por la sociedad. La gente lo desprecia allá donde va, y rehuyen siempre su compañía.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -2969,7 +2936,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Enemigo poderoso A lo largo de su vida, el personaje se ha ganado un peligroso enemigo que le persigue incansablemente para destruirle. Puede que un importante señor del crimen vaya tras él, o que la Inquisición lo haya considerado un brujo y le busque con el fin de eliminarlo. Efectos: Los efectos de esta desventaja se aplican únicamente al plano interpretativo.",
+      "descripcionPdf": "Enemigo poderoso A lo largo de su vida, el personaje se ha ganado un peligroso enemigo que le persigue incansablemente para destruirle.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -2981,7 +2948,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Enemigo poderoso A lo largo de su vida, el personaje se ha ganado un peligroso enemigo que le persigue incansablemente para destruirle. Puede que un importante señor del crimen vaya tras él, o que la Inquisición lo haya considerado un brujo y le busque con el fin de eliminarlo. Efectos: Los efectos de esta desventaja se aplican únicamente al plano interpretativo.",
+      "descripcionPdf": "Enemigo poderoso A lo largo de su vida, el personaje se ha ganado un peligroso enemigo que le persigue incansablemente para destruirle.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -2993,7 +2960,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Deudas Para su desgracia, el personaje ha contraído una deuda descomunal que se ve incapaz de pagar. Ya le ha costado todo lo que tiene, pero aún está obligado a desembolsar mucho más. Está en manos del jugador y del Director de Juego determinar la naturaleza exacta de la deuda; quizás deba pagarla mensualmente para satisfacer las tarifas del hospital de su madre, o puede que su familia quedase arruinada y haya heredado su débito.",
+      "descripcionPdf": "Deudas Para su desgracia, el personaje ha contraído una deuda descomunal que se ve incapaz de pagar. Ya le ha costado todo lo que tiene, pero aún está obligado a desembolsar mucho más.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -3005,7 +2972,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Código de conducta En el lugar donde se crió, el personaje vivió atado a un estricto código de conducta que aún pende sobre él. No puede desobedecerlo, así que se verá obligado a seguirlo en cualquier circunstancia. Simplemente, no sabe vivir de otra manera. Efectos: El personaje debe seguir un estricto código de conducta, relacionado de algún modo con su país de origen.",
+      "descripcionPdf": "Código de conducta En el lugar donde se crió, el personaje vivió atado a un estricto código de conducta que aún pende sobre él. No puede desobedecerlo, así que se verá obligado a seguirlo en cualquier circunstancia.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },
@@ -3017,7 +2984,7 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Secreto inconfesable El personaje oculta un oscuro y terrorífico secreto, algo que si saliera a la luz podría significar su ruina y la de aquellos que le importan. Es posible que sea culpable de un aterrador crimen, o que de pequeño fuera usado para llevar a cabo un terrible ritual que produjese la muerte de miles de personas, desencadenándose un infierno sobre él si los sectarios descubrieran que está vivo.",
+      "descripcionPdf": "Secreto inconfesable El personaje oculta un oscuro y terrorífico secreto, algo que si saliera a la luz podría significar su ruina y la de aquellos que le importan.",
       "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
       "paginaPdf": 291
     },

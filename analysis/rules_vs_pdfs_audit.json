@@ -1,0 +1,77 @@
+{
+  "categoriesCount": 22,
+  "magicPathsCount": 11,
+  "spellsCount": 640,
+  "kiAbilitiesCount": 52,
+  "nemesisAbilitiesCount": 19,
+  "coreExxetRefs": {
+    "límite de desventajas": [],
+    "turno natural": [
+      309,
+      319
+    ],
+    "armadura dura": [
+      94,
+      111
+    ],
+    "mano torpe": [],
+    "libre acceso": [
+      4,
+      26,
+      120,
+      121,
+      125
+    ]
+  },
+  "arcanaExxetRefs": {
+    "metamagia": [],
+    "sheele": [
+      5,
+      13,
+      90,
+      91,
+      92
+    ],
+    "teoremas": [
+      4,
+      14,
+      17,
+      22
+    ],
+    "onmyodo": [
+      4,
+      14,
+      15,
+      117,
+      130
+    ],
+    "shamanica": [
+      4,
+      14,
+      17,
+      18,
+      117
+    ]
+  },
+  "dominusExxetRefs": {
+    "némesis": [
+      2,
+      4,
+      6,
+      7,
+      16
+    ],
+    "sello del dragón": [],
+    "ars magnus": [
+      5,
+      84,
+      86,
+      88,
+      97
+    ],
+    "acumulación plena": [
+      18
+    ]
+  },
+  "tableDiscrepancies": []
+}

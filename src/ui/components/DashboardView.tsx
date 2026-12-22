@@ -2,6 +2,7 @@ import * as React from 'react';
 import {
   Copy,
   Download,
+  FileSpreadsheet,
   Play,
   Plus,
   Search,
@@ -12,7 +13,9 @@ import {
   Wand2,
 } from 'lucide-react';
 import { createBlankCharacter, createStarterPresets } from '@/engine';
+import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter';
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
+import { XlsmImportDialog } from '@/ui/components/XlsmImportDialog';
 import { Badge, Button, Card, CardContent, Input } from '@/ui/primitives/ui';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 
@@ -42,7 +45,12 @@ export function DashboardView() {
   const [query, setQuery] = React.useState('');
   const [importError, setImportError] = React.useState<string | null>(null);
   const [confirmDeleteId, setConfirmDeleteId] = React.useState<string | null>(null);
+  const [pendingXlsm, setPendingXlsm] = React.useState<XlsmImportResult | null>(null);
+  const [xlsmLoading, setXlsmLoading] = React.useState(false);
+  const [isDragging, setIsDragging] = React.useState(false);
+  const dragDepthRef = React.useRef(0);
   const fileRef = React.useRef<HTMLInputElement>(null);
+  const xlsmRef = React.useRef<HTMLInputElement>(null);
 
   const filtered = React.useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -54,6 +62,24 @@ export function DashboardView() {
         .includes(q);
     });
   }, [characters, query]);
+
+  const processXlsmFile = async (file: File) => {
+    setXlsmLoading(true);
+    setImportError(null);
+    try {
+      const buf = await file.arrayBuffer();
+      const result = importAnimaXlsm(buf);
+      setPendingXlsm(result);
+    } catch (err: unknown) {
+      setImportError(
+        err instanceof Error
+          ? err.message
+          : 'No se pudo leer el archivo Excel (.xlsm/.xlsx).',
+      );
+    } finally {
+      setXlsmLoading(false);
+    }
+  };
 
   const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
@@ -68,10 +94,80 @@ export function DashboardView() {
     }
   };
 
+  const handleImportXlsmInput = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    await processXlsmFile(file);
+  };
+
+  const handleDragEnter = (e: React.DragEvent<HTMLDivElement>) => {
+    if (!e.dataTransfer.types.includes('Files')) return;
+    e.preventDefault();
+    dragDepthRef.current += 1;
+    setIsDragging(true);
+  };
+
+  const handleDragOver = (e: React.DragEvent<HTMLDivElement>) => {
+    if (!e.dataTransfer.types.includes('Files')) return;
+    e.preventDefault();
+    e.dataTransfer.dropEffect = 'copy';
+  };
+
+  const handleDragLeave = (e: React.DragEvent<HTMLDivElement>) => {
+    if (!e.dataTransfer.types.includes('Files')) return;
+    e.preventDefault();
+    dragDepthRef.current = Math.max(0, dragDepthRef.current - 1);
+    if (dragDepthRef.current === 0) setIsDragging(false);
+  };
+
+  const handleDrop = async (e: React.DragEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    dragDepthRef.current = 0;
+    setIsDragging(false);
+    const file = e.dataTransfer.files?.[0];
+    if (!file) return;
+    const lower = file.name.toLowerCase();
+    if (lower.endsWith('.xlsm') || lower.endsWith('.xlsx')) {
+      await processXlsmFile(file);
+    } else if (lower.endsWith('.json')) {
+      try {
+        const text = await file.text();
+        await importJson(text);
+        setImportError(null);
+      } catch (err: unknown) {
+        setImportError(err instanceof Error ? err.message : 'Archivo JSON inválido.');
+      }
+    } else {
+      setImportError('Formato no soportado. Arrastra una ficha .xlsm, .xlsx o .json.');
+    }
+  };
+
   const deleteTarget = characters.find((c) => c.id === confirmDeleteId);
 
   return (
-    <div className="max-w-6xl mx-auto space-y-6 py-2">
+    <div
+      className="relative max-w-6xl mx-auto space-y-6 py-2"
+      onDragEnter={handleDragEnter}
+      onDragOver={handleDragOver}
+      onDragLeave={handleDragLeave}
+      onDrop={(e) => void handleDrop(e)}
+    >
+      {isDragging && (
+        <div
+          aria-live="polite"
+          className="pointer-events-none fixed inset-4 z-50 rounded-2xl border-2 border-dashed border-primary bg-surface/92 backdrop-blur-sm flex flex-col items-center justify-center gap-2 text-center shadow-xl"
+        >
+          <FileSpreadsheet className="h-10 w-10 text-primary" aria-hidden="true" />
+          <p className="text-lg font-bold text-foreground">
+            Suelta aquí tu ficha de Anima
+          </p>
+          <p className="text-sm text-muted">
+            Compatible con Excel (<code>.xlsm</code> / <code>.xlsx</code>) y copias <code>.json</code>
+          </p>
+        </div>
+      )}
+
       {/* Cabecera estilo Nivel20 */}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
@@ -79,11 +175,20 @@ export function DashboardView() {
             Mis Personajes
           </h1>
           <p className="text-sm text-muted mt-1">
-            {characters.length} ficha(s) guardada(s) en este navegador · Fidelidad matemática a{' '}
-            <span className="font-mono text-xs">Ficha Anima v8.7.0.xlsm</span>
+            {characters.length} ficha(s) guardada(s) · Arrastra{' '}
+            <span className="font-mono text-xs">.xlsm</span> o <span className="font-mono text-xs">.json</span>{' '}
+            · Paridad <span className="font-mono text-xs">v8.7.0</span>
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          <input
+            ref={xlsmRef}
+            type="file"
+            accept=".xlsm,.xlsx,application/vnd.ms-excel.sheet.macroEnabled.12,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+            onChange={(e) => void handleImportXlsmInput(e)}
+            className="hidden"
+            aria-label="Importar archivo Excel (.xlsm) de personaje"
+          />
           <input
             ref={fileRef}
             type="file"
@@ -92,6 +197,15 @@ export function DashboardView() {
             className="hidden"
             aria-label="Importar archivo JSON de personaje"
           />
+          <Button
+            variant="outline"
+            size="md"
+            disabled={xlsmLoading}
+            onClick={() => xlsmRef.current?.click()}
+          >
+            <FileSpreadsheet className="h-4 w-4" aria-hidden="true" />
+            {xlsmLoading ? 'Leyendo Excel…' : 'Importar Excel (.xlsm)'}
+          </Button>
           <Button variant="outline" size="md" onClick={() => fileRef.current?.click()}>
             <Upload className="h-4 w-4" aria-hidden="true" />
             Importar JSON
@@ -306,11 +420,20 @@ export function DashboardView() {
         </div>
       )}
 
+      <XlsmImportDialog
+        result={pendingXlsm}
+        onClose={() => setPendingXlsm(null)}
+        onConfirm={(res) => {
+          void createCharacter(res.sheet, 'principal');
+          setPendingXlsm(null);
+        }}
+      />
+
       <ModalDialog
         open={Boolean(deleteTarget)}
         onClose={() => setConfirmDeleteId(null)}
         title="Confirmar eliminación"
-        className="max-w-md"
+        className="modal-dialog-sm"
       >
         <div className="space-y-4">
           <p className="text-sm text-foreground">
