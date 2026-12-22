@@ -1,0 +1,301 @@
+import { Printer } from 'lucide-react';
+import { MAGIC_DATA, PSYCHIC_DATA } from '@/data';
+import { DAMAGE_TYPE_KEYS, STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
+import { useCharacterStore } from '@/store/useCharacterStore';
+import { Button, Card, CardContent, SectionTitle, ToggleSwitch } from '@/ui/primitives/ui';
+
+export function PrintSheetView({
+  sheet,
+  computed,
+}: {
+  sheet: CharacterSheet;
+  computed: ComputedCharacter;
+}) {
+  const { updateActive, printMode, setPrintMode } = useCharacterStore();
+  const prefs = sheet.preferencias;
+
+  return (
+    <div className="space-y-4">
+      <div className="no-print space-y-4">
+        <SectionTitle
+          icon={<Printer className="h-5 w-5 text-primary" aria-hidden="true" />}
+          title="Vista de Impresión / Exportación PDF"
+          subtitle="Paridad con las macros ExportPDF.bas y ExportPDFGrimorio.bas de Ficha Anima v8.7.0.xlsm"
+          actions={
+            <>
+              <Button
+                size="sm"
+                variant={printMode === 'ficha' ? 'default' : 'secondary'}
+                onClick={() => setPrintMode('ficha')}
+              >
+                Ficha completa
+              </Button>
+              <Button
+                size="sm"
+                variant={printMode === 'grimorio' ? 'default' : 'secondary'}
+                onClick={() => setPrintMode('grimorio')}
+              >
+                Grimorio / Técnicas
+              </Button>
+              <Button size="sm" onClick={() => window.print()}>
+                <Printer className="h-3.5 w-3.5" aria-hidden="true" />
+                Imprimir / Guardar PDF
+              </Button>
+            </>
+          }
+        />
+
+        <Card>
+          <CardContent className="p-3.5 flex flex-wrap gap-x-5 gap-y-2.5">
+            <ToggleSwitch
+              label="Incluir idiomas"
+              checked={prefs.pdfMostrarIdiomas}
+              onChange={(v) => updateActive((s) => ({ ...s, preferencias: { ...s.preferencias, pdfMostrarIdiomas: v } }))}
+            />
+            <ToggleSwitch
+              label="Incluir equipo"
+              checked={prefs.pdfMostrarEquipo}
+              onChange={(v) => updateActive((s) => ({ ...s, preferencias: { ...s.preferencias, pdfMostrarEquipo: v } }))}
+            />
+            <ToggleSwitch
+              label="Incluir Sheele"
+              checked={prefs.pdfMostrarSheele}
+              onChange={(v) => updateActive((s) => ({ ...s, preferencias: { ...s.preferencias, pdfMostrarSheele: v } }))}
+            />
+            <ToggleSwitch
+              label="Incluir notas"
+              checked={prefs.pdfMostrarNotas}
+              onChange={(v) => updateActive((s) => ({ ...s, preferencias: { ...s.preferencias, pdfMostrarNotas: v } }))}
+            />
+            <ToggleSwitch
+              label="Ahorrar tinta (B/N)"
+              checked={prefs.pdfAhorrarTinta}
+              onChange={(v) => updateActive((s) => ({ ...s, preferencias: { ...s.preferencias, pdfAhorrarTinta: v } }))}
+            />
+          </CardContent>
+        </Card>
+      </div>
+
+      {/* Documento imprimible */}
+      <article
+        className={`print-page mx-auto max-w-4xl rounded-xl border border-border bg-white text-black p-6 space-y-4 shadow-sm ${
+          prefs.pdfAhorrarTinta ? 'print-ink-saver' : ''
+        }`}
+      >
+        <header className="flex items-start justify-between gap-4 border-b-2 border-neutral-800 pb-3">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">{computed.resumen.nombre}</h1>
+            <p className="text-xs text-neutral-700">
+              {sheet.general.raza}
+              {sheet.general.nephilim ? ` · ${sheet.general.nephilim}` : ''} — {computed.resumen.categoriasTexto} · Nivel{' '}
+              {computed.resumen.nivelTexto}
+            </p>
+            {sheet.general.jugador && (
+              <p className="text-[11px] text-neutral-600">
+                Jugador: {sheet.general.jugador} {sheet.general.campana ? `· Campaña: ${sheet.general.campana}` : ''}
+              </p>
+            )}
+          </div>
+          {sheet.general.retratoDataUrl && (
+            <img
+              src={sheet.general.retratoDataUrl}
+              alt={computed.resumen.nombre}
+              className="h-20 w-16 object-contain border border-neutral-400"
+            />
+          )}
+        </header>
+
+        {printMode === 'ficha' ? (
+          <>
+            <section className="grid grid-cols-8 gap-1.5 text-center print-avoid-break">
+              {STAT_KEYS.map((k) => {
+                const st = computed.char.stats[k];
+                return (
+                  <div key={k} className="border border-neutral-400 rounded p-1.5">
+                    <div className="text-[10px] font-bold">{k}</div>
+                    <div className="text-base font-bold tabular-nums">{st.final}</div>
+                    <div className="text-[10px] tabular-nums">{st.bonus >= 0 ? `+${st.bonus}` : st.bonus}</div>
+                  </div>
+                );
+              })}
+            </section>
+
+            <section className="grid grid-cols-4 gap-2 text-xs print-avoid-break">
+              <div className="border border-neutral-400 rounded p-2">
+                <strong>PV:</strong> {computed.char.pv.total} · <strong>Regen:</strong> {computed.char.regeneracion.total}
+              </div>
+              <div className="border border-neutral-400 rounded p-2">
+                <strong>Cansancio:</strong> {computed.char.cansancio.total} · <strong>Mov:</strong> {computed.char.tipoMovimiento.total}
+              </div>
+              <div className="border border-neutral-400 rounded p-2">
+                <strong>Turno Nat:</strong> {computed.char.turnoNatural.total} · <strong>Pres:</strong> {computed.char.presencia.total}
+              </div>
+              <div className="border border-neutral-400 rounded p-2">
+                <strong>Tam:</strong> {computed.char.tamano.total} ({computed.char.tamanoCategoria})
+              </div>
+            </section>
+
+            <section className="grid grid-cols-5 gap-1.5 text-center text-xs print-avoid-break">
+              {(['RF', 'RE', 'RV', 'RM', 'RP'] as const).map((r) => (
+                <div key={r} className="border border-neutral-400 rounded p-1.5">
+                  <strong>{r}:</strong> {computed.char.resistencias[r].total}
+                </div>
+              ))}
+            </section>
+
+            <section className="space-y-1 text-xs print-avoid-break">
+              <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Combate y Armaduras</h2>
+              <p>
+                <strong>TA Cuerpo:</strong>{' '}
+                {DAMAGE_TYPE_KEYS.map((d) => `${d} ${computed.combat.taCuerpo[d]}`).join(' · ')}
+              </p>
+              <p>
+                <strong>TA Cabeza:</strong>{' '}
+                {DAMAGE_TYPE_KEYS.map((d) => `${d} ${computed.combat.taCabeza[d]}`).join(' · ')}
+              </p>
+              {computed.combat.armas.length > 0 && (
+                <ul className="list-disc pl-5">
+                  {computed.combat.armas.map((w) => (
+                    <li key={w.id}>
+                      <strong>{w.nombre}</strong> ({w.conocida}): Turno {w.turnoFinal} · HA {w.haFinal} · HD ({w.defensaTipo}) {w.hdFinal} · Daño {w.danoFinal} [{w.critico1}]
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+
+            {prefs.mostrarKi && (computed.ki.kiTotal > 0 || computed.ki.cmTotal > 0) && (
+              <section className="text-xs space-y-1 print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Dominios del Ki</h2>
+                <p>
+                  Ki: <strong>{computed.ki.kiTotal}</strong> · Acum: <strong>{computed.ki.acumTotal}</strong> · CM: <strong>{computed.ki.cmUsado}/{computed.ki.cmTotal}</strong>
+                </p>
+                {sheet.ki.habilidadesActivas.length > 0 && (
+                  <p>Habilidades: {sheet.ki.habilidadesActivas.join(', ')}</p>
+                )}
+              </section>
+            )}
+
+            {prefs.mostrarMagia && computed.magic.zeonMax > 0 && (
+              <section className="text-xs space-y-1 print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Capacidades Místicas</h2>
+                <p>
+                  Zeón: <strong>{computed.magic.zeonMax}</strong> · ACT: <strong>{computed.magic.actFinal}</strong> · Reg: <strong>{computed.magic.regZeonFinal}</strong> · Proy. Of/Def: <strong>{computed.magic.proyMagOfensiva}/{computed.magic.proyMagDefensiva}</strong>
+                </p>
+                {computed.magic.vias.length > 0 && (
+                  <p>Vías: {computed.magic.vias.map((v) => `${v.via} (${v.nivelVia})`).join(', ')}</p>
+                )}
+              </section>
+            )}
+
+            {prefs.mostrarPsiquica && computed.psychic.cvFinal > 0 && (
+              <section className="text-xs space-y-1 print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Poderes Psíquicos</h2>
+                <p>
+                  CV: <strong>{computed.psychic.cvGastados}/{computed.psychic.cvFinal}</strong> · Potencial: <strong>{computed.psychic.potencialPsi}</strong> · Proy. Of/Def: <strong>{computed.psychic.proyPsiOfensiva}/{computed.psychic.proyPsiDefensiva}</strong>
+                </p>
+              </section>
+            )}
+
+            {prefs.mostrarPoderes && (sheet.ventajas.length > 0 || sheet.desventajas.length > 0) && (
+              <section className="text-xs space-y-1 print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Ventajas y Desventajas</h2>
+                {sheet.ventajas.length > 0 && <p><strong>Ventajas:</strong> {sheet.ventajas.join(', ')}</p>}
+                {sheet.desventajas.length > 0 && <p><strong>Desventajas:</strong> {sheet.desventajas.join(', ')}</p>}
+              </section>
+            )}
+
+            <section className="text-xs print-avoid-break">
+              <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px] mb-1">Habilidades Secundarias</h2>
+              <div className="grid grid-cols-3 gap-x-4 gap-y-0.5">
+                {computed.secondary.skills.filter((s) => s.oficial).map((sk) => (
+                  <div key={sk.orden} className="flex justify-between border-b border-dotted border-neutral-300">
+                    <span>{sk.nombre}</span>
+                    <strong className="tabular-nums">{sk.total}</strong>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {prefs.pdfMostrarIdiomas && sheet.general.idiomas.length > 0 && (
+              <section className="text-xs print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Idiomas</h2>
+                <p>{sheet.general.idiomas.join(', ')}</p>
+              </section>
+            )}
+
+            {prefs.pdfMostrarSheele && sheet.sheele.vinculada !== 'No' && (
+              <section className="text-xs print-break-before space-y-1">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Sheele: {computed.sheele.nombre} ({computed.sheele.tipo})</h2>
+                <p>Zeón: {computed.sheele.zeonMax} · PV: {computed.sheele.pv} · Presencia: {computed.sheele.presencia} · Regen: {computed.sheele.regeneracion}</p>
+              </section>
+            )}
+
+            {prefs.pdfMostrarEquipo && sheet.inventario.length > 0 && (
+              <section className="text-xs space-y-1 print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Equipo e Inventario</h2>
+                <p>Monedas: {sheet.general.monedasOro} MO · {sheet.general.monedasPlata} MP · {sheet.general.monedasCobre} MC</p>
+                <ul className="grid grid-cols-2 gap-x-4 list-disc pl-4">
+                  {sheet.inventario.map((it) => (
+                    <li key={it.id}>{it.nombre} ×{it.cantidad} ({it.ubicacion})</li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {prefs.pdfMostrarNotas && sheet.notas.principal && (
+              <section className="text-xs space-y-1 print-avoid-break">
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Notas</h2>
+                <p className="whitespace-pre-wrap">{sheet.notas.principal}</p>
+              </section>
+            )}
+          </>
+        ) : (
+          <div className="space-y-4 text-xs">
+            {sheet.ki.tecnicas.length > 0 && (
+              <section className="space-y-2">
+                <h2 className="font-bold border-b border-neutral-500 pb-0.5 uppercase">Técnicas de Ki</h2>
+                {computed.ki.tecnicas.map((t, i) => (
+                  <div key={t.id} className="border border-neutral-400 rounded p-2 print-avoid-break">
+                    <strong>{t.nombre}</strong> (Nv {t.nivel} · {t.cmFinal} CM · {t.costeKiTotal} Ki)
+                    <p className="text-neutral-700 mt-0.5">{sheet.ki.tecnicas[i]?.descripcion}</p>
+                  </div>
+                ))}
+              </section>
+            )}
+
+            {sheet.misticos.conjurosVia.length > 0 && (
+              <section className="space-y-2">
+                <h2 className="font-bold border-b border-neutral-500 pb-0.5 uppercase">Grimorio Místico</h2>
+                {sheet.misticos.conjurosVia.map((name) => {
+                  const sp = MAGIC_DATA.conjuros.find((c) => c.nombre === name);
+                  return (
+                    <div key={name} className="border border-neutral-400 rounded p-2 print-avoid-break">
+                      <strong>{name}</strong> {sp ? `(${sp.via} · Nv ${sp.nivel} · ${sp.tipo})` : ''}
+                      {sp && <p className="text-neutral-700 mt-0.5">{sp.efecto || sp.descripcionPdf}</p>}
+                    </div>
+                  );
+                })}
+              </section>
+            )}
+
+            {sheet.psiquicos.poderes.length > 0 && (
+              <section className="space-y-2">
+                <h2 className="font-bold border-b border-neutral-500 pb-0.5 uppercase">Grimorio Psíquico</h2>
+                {sheet.psiquicos.poderes.map((pw) => {
+                  const def = PSYCHIC_DATA.poderes.find((p) => p.nombre === pw.nombre);
+                  return (
+                    <div key={pw.nombre} className="border border-neutral-400 rounded p-2 print-avoid-break">
+                      <strong>{pw.nombre}</strong> {def ? `(${def.disciplina} · Nv ${def.nivel})` : ''}
+                      {def?.descripcionPdf && <p className="text-neutral-700 mt-0.5">{def.descripcionPdf}</p>}
+                    </div>
+                  );
+                })}
+              </section>
+            )}
+          </div>
+        )}
+      </article>
+    </div>
+  );
+}

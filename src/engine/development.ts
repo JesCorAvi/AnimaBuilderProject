@@ -92,6 +92,13 @@ export interface DevelopmentResult {
   pdPrimariasCombate: number;
   pdPrimariasMagia: number;
   pdPrimariasPsi: number;
+  pdAtaqueDefensa: number;
+  limites: {
+    combate: number;
+    ataqueDefensa: number;
+    magia: number;
+    psi: number;
+  };
   pdSecundarias: number;
   pdTablasYArtes: number;
   pdMultiplosVida: number;
@@ -503,10 +510,16 @@ export function computeDevelopment(
 
   // Last category primary limits check
   const lastCat = categorias[categorias.length - 1];
+  const limites = {
+    combate: lastCat ? Math.floor(pdTotales * lastCat.limiteCombate) : pdTotales,
+    ataqueDefensa: Math.floor(pdTotales / 2),
+    magia: lastCat ? Math.floor(pdTotales * lastCat.limiteMagia) : pdTotales,
+    psi: lastCat ? Math.floor(pdTotales * lastCat.limitePsi) : pdTotales,
+  };
   if (lastCat) {
-    const maxComb = pdTotales * lastCat.limiteCombate;
-    const maxMag = pdTotales * lastCat.limiteMagia;
-    const maxPsi = pdTotales * lastCat.limitePsi;
+    const maxComb = limites.combate;
+    const maxMag = limites.magia;
+    const maxPsi = limites.psi;
     if (pdPrimariasCombate + pdTablasYArtes > maxComb) {
       warnings.push({
         id: 'limit-combat-pct',
@@ -541,6 +554,8 @@ export function computeDevelopment(
     pdPrimariasCombate,
     pdPrimariasMagia,
     pdPrimariasPsi,
+    pdAtaqueDefensa: haPd + hpPd + hePd,
+    limites,
     pdSecundarias,
     pdTablasYArtes,
     pdMultiplosVida,

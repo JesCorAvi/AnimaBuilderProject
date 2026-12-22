@@ -1,0 +1,315 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border-col);
+  --color-border-strong: var(--border-strong-col);
+  --color-muted: var(--muted-fg);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-fg);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-fg);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-ki: var(--ki-col);
+  --color-magic: var(--magic-col);
+  --color-psychic: var(--psychic-col);
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Cinzel", "Georgia", "Palatino Linotype", serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  /* Light (Parchment & Ink) */
+  --bg-light: #f6f3ed;
+  --fg-light: #1e1a16;
+  --surface-light: #fffdf9;
+  --surface-elevated-light: #f0ebe1;
+  --surface-muted-light: #e8e0d2;
+  --border-light: #d6cbb8;
+  --border-strong-light: #b6a58b;
+  --muted-light: #5c5144;
+  --primary-light: #6d2839;
+  --primary-fg-light: #fffaf5;
+  --accent-light: #9a6b16;
+  --accent-fg-light: #fffdf7;
+  --success-light: #1d6f42;
+  --warning-light: #a15c07;
+  --danger-light: #a61b1b;
+  --ki-light: #b45309;
+  --magic-light: #3730a3;
+  --psychic-light: #0f766e;
+
+  /* Dark (Obsidian & Burnished Gold) */
+  --bg-dark: #0e1017;
+  --fg-dark: #eef0f6;
+  --surface-dark: #151924;
+  --surface-elevated-dark: #1d2231;
+  --surface-muted-dark: #252b3d;
+  --border-dark: #2c3348;
+  --border-strong-dark: #434d6b;
+  --muted-dark: #9aa3bd;
+  --primary-dark: #d99b43;
+  --primary-fg-dark: #11131a;
+  --accent-dark: #c96f53;
+  --accent-fg-dark: #fff9f5;
+  --success-dark: #4ade80;
+  --warning-dark: #fbbf24;
+  --danger-dark: #f87171;
+  --ki-dark: #f59e0b;
+  --magic-dark: #818cf8;
+  --psychic-dark: #2dd4bf;
+
+  --bg: var(--bg-light);
+  --fg: var(--fg-light);
+  --surface: var(--surface-light);
+  --surface-elevated: var(--surface-elevated-light);
+  --surface-muted: var(--surface-muted-light);
+  --border-col: var(--border-light);
+  --border-strong-col: var(--border-strong-light);
+  --muted-fg: var(--muted-light);
+  --primary: var(--primary-light);
+  --primary-fg: var(--primary-fg-light);
+  --accent: var(--accent-light);
+  --accent-fg: var(--accent-fg-light);
+  --success: var(--success-light);
+  --warning: var(--warning-light);
+  --danger: var(--danger-light);
+  --ki-col: var(--ki-light);
+  --magic-col: var(--magic-light);
+  --psychic-col: var(--psychic-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg: var(--bg-dark);
+    --fg: var(--fg-dark);
+    --surface: var(--surface-dark);
+    --surface-elevated: var(--surface-elevated-dark);
+    --surface-muted: var(--surface-muted-dark);
+    --border-col: var(--border-dark);
+    --border-strong-col: var(--border-strong-dark);
+    --muted-fg: var(--muted-dark);
+    --primary: var(--primary-dark);
+    --primary-fg: var(--primary-fg-dark);
+    --accent: var(--accent-dark);
+    --accent-fg: var(--accent-fg-dark);
+    --success: var(--success-dark);
+    --warning: var(--warning-dark);
+    --danger: var(--danger-dark);
+    --ki-col: var(--ki-dark);
+    --magic-col: var(--magic-dark);
+    --psychic-col: var(--psychic-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --bg: light-dark(var(--bg-light), var(--bg-dark));
+    --fg: light-dark(var(--fg-light), var(--fg-dark));
+    --surface: light-dark(var(--surface-light), var(--surface-dark));
+    --surface-elevated: light-dark(var(--surface-elevated-light), var(--surface-elevated-dark));
+    --surface-muted: light-dark(var(--surface-muted-light), var(--surface-muted-dark));
+    --border-col: light-dark(var(--border-light), var(--border-dark));
+    --border-strong-col: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --muted-fg: light-dark(var(--muted-light), var(--muted-dark));
+    --primary: light-dark(var(--primary-light), var(--primary-dark));
+    --primary-fg: light-dark(var(--primary-fg-light), var(--primary-fg-dark));
+    --accent: light-dark(var(--accent-light), var(--accent-dark));
+    --accent-fg: light-dark(var(--accent-fg-light), var(--accent-fg-dark));
+    --success: light-dark(var(--success-light), var(--success-dark));
+    --warning: light-dark(var(--warning-light), var(--warning-dark));
+    --danger: light-dark(var(--danger-light), var(--danger-dark));
+    --ki-col: light-dark(var(--ki-light), var(--ki-dark));
+    --magic-col: light-dark(var(--magic-light), var(--magic-dark));
+    --psychic-col: light-dark(var(--psychic-light), var(--psychic-dark));
+  }
+
+  accent-color: var(--primary);
+  scrollbar-color: var(--border-strong-col) transparent;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+}
+
+/* Native <dialog> scroll containment & backdrop */
+dialog:modal {
+  overscroll-behavior: contain;
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--border-strong-col);
+  border-radius: 0.875rem;
+  box-shadow: 0 24px 64px -16px rgb(0 0 0 / 0.45);
+  max-width: min(92vw, 44rem);
+  max-height: 88dvh;
+  margin: auto;
+  padding: 0;
+}
+
+dialog::backdrop {
+  background: rgb(8 10 15 / 0.62);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Responsive accessible tables */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border: 1px solid var(--border-col);
+  border-radius: 0.625rem;
+  background: var(--surface);
+}
+
+.anima-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.8125rem;
+}
+
+.anima-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background: var(--surface-elevated);
+  color: var(--muted-fg);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 0.625rem;
+  border-bottom: 1px solid var(--border-col);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.anima-table tbody td,
+.anima-table tbody th {
+  padding: 0.45rem 0.625rem;
+  border-bottom: 1px solid var(--border-col);
+  vertical-align: middle;
+}
+
+.anima-table tbody tr:last-child td,
+.anima-table tbody tr:last-child th {
+  border-bottom: none;
+}
+
+.anima-table tbody th[scope="row"] {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--surface);
+  font-weight: 600;
+  text-align: left;
+}
+
+.anima-table tbody tr:hover td,
+.anima-table tbody tr:hover th[scope="row"] {
+  background: var(--surface-elevated);
+}
+
+/* Single-row accessible tabs with shape indicator */
+.nav-tab[aria-selected="true"] {
+  color: var(--primary);
+  position: relative;
+}
+
+.nav-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 2.5px solid var(--primary);
+}
+
+/* Input normalization */
+input[type="number"] {
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Popover styling */
+[popover].breakdown-popover {
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--border-strong-col);
+  border-radius: 0.625rem;
+  box-shadow: 0 12px 32px -8px rgb(0 0 0 / 0.4);
+  padding: 0.75rem;
+  max-width: min(90vw, 22rem);
+}
+
+@supports (position-area: block-end) {
+  [popover].breakdown-popover {
+    inset: auto;
+    margin: 0.25rem 0 0;
+    position-area: block-end span-inline-end;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+}
+
+/* Print / PDF parity (ExportPDF.bas & ExportPDFGrimorio.bas) */
+@media print {
+  :root,
+  html,
+  body {
+    color-scheme: light !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 9.5pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page {
+    box-shadow: none !important;
+    border: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-break-before {
+    break-before: page;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+
+  .print-ink-saver * {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #000000 !important;
+    border-color: #666666 !important;
+  }
+}
