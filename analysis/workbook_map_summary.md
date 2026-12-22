@@ -1,0 +1,1236 @@
+# Workbook Map Summary — Ficha Anima v8.7.0.xlsm
+
+## 1. Hojas (23)
+
+| # | Estado | Nombre | CodeName | Dim | NonEmpty | Fórmulas | DV | Comments |
+|---:|---|---|---|---|---:|---:|---:|---:|
+| 0 | visible | `DISCLAIMER` | `Hoja5` | A1:AL22 | 5 | 1 | 1 | 0 |
+| 1 | visible | `Resumen` | `Sheet10` | A1:BC187 | 213 | 101 | 2 | 0 |
+| 2 | visible | `General` | `Sheet1` | A1:AO66 | 90 | 19 | 7 | 0 |
+| 3 | hidden | `NamedRangesList` | `Hoja6` | A1:C666 | 1998 | 1330 | 0 | 0 |
+| 4 | visible | `Principal` | `Sheet2` | A1:AU79 | 889 | 637 | 16 | 0 |
+| 5 | visible | `PDs` | `Sheet3` | A1:AV202 | 2727 | 2380 | 20 | 0 |
+| 6 | visible | `Combate` | `Sheet4` | A1:BG73 | 1224 | 844 | 13 | 2 |
+| 7 | visible | `Ki` | `Sheet5` | A1:AN74 | 527 | 290 | 28 | 0 |
+| 8 | visible | `Creación de Técnicas` | `Hoja12` | A1:AY353 | 3721 | 2423 | 12 | 0 |
+| 9 | visible | `Místicos` | `Sheet6` | A1:BI75 | 1153 | 827 | 12 | 0 |
+| 10 | visible | `Metamagia` | `Sheet7` | A1:AK66 | 322 | 122 | 6 | 0 |
+| 11 | visible | `Sheele` | `Hoja2` | A1:X101 | 478 | 321 | 5 | 0 |
+| 12 | visible | `Psíquicos` | `Sheet8` | A1:AY66 | 480 | 296 | 5 | 0 |
+| 13 | visible | `Elan` | `Sheet12` | A1:AM51 | 206 | 180 | 3 | 0 |
+| 14 | visible | `Personalización` | `Sheet9` | A1:BD140 | 1013 | 388 | 61 | 4 |
+| 15 | hidden | `Tablas` | `Sheet11` | A1:DF2109 | 38114 | 18576 | 1 | 1 |
+| 16 | hidden | `Tablas Técnicas` | `Hoja13` | A1:X854 | 9663 | 1644 | 0 | 0 |
+| 17 | hidden | `Tablas Magia` | `Hoja1` | A1:AA680 | 15380 | 782 | 0 | 0 |
+| 18 | hidden | `Tablas Sheele` | `Hoja3` | A1:R242 | 1850 | 410 | 0 | 0 |
+| 19 | hidden | `Tablas psiquica` | `Hoja4` | A1:AL145 | 3480 | 1128 | 0 | 0 |
+| 20 | visible | `Grimorio Magia` | `Hoja7` | A1:BX67 | 728 | 452 | 1 | 0 |
+| 21 | visible | `Grimorio de Vía` | `Hoja10` | A1:AL335 | 1981 | 1297 | 3 | 0 |
+| 22 | visible | `Grimorio Psíquica` | `Hoja11` | A1:DD80 | 2437 | 976 | 1 | 0 |
+
+## 2. Comentarios de celda (7)
+
+- `Combate!C10` (Alonso Rojo Curto): Nota: Para cada Tipo de Armadura solo se contabiliza la mejor  "dura" y las dos mejores "blandas" o "naturales". / 
+- `Combate!R20` (Alonso Rojo Curto): Nota: No estamos aplicando penalizador por defender con la mano torpe. No hay consenso al respecto.
+- `Personalización!C34` (Leira): Incluir ventajas especiales a la lista: / - Mutación / - Desplazamiento rápido / 
+- `Personalización!C44` (Leira): Estos bonos son temporales y no pueden utilizarse para cumplir requisitos de ninguna habilidad.
+- `Personalización!I49` (Leira): Estos bonos son temporales y no pueden utilizarse para cumplir requisitos de ninguna habilidad.
+- `Personalización!V84` (Alonso Rojo Curto): Seleccionar críticos en la sección 'Ventajas y Creación'
+- `Tablas!L644` (Alonso Rojo Curto): a.- Si está en la lista, es conocida. / b.- Si ninguna de las tipologías del arma aparece entre las conocidas de ninguna forma, es Distinta.  / c.- Si la tipología aparece tal cual entre las conocidas, o el arma tiene dos tipologías y AMBAS aparecen, es Similar. / d.- En el resto de casos es Mixta.
+
+## 3. Rangos con nombre por hoja (661)
+
+
+### `(formula/other)` (3)
+
+- `Munición` -> `Tablas!#REF!`
+- `Vodoun` -> `Místicos!#REF!`
+- `_xleta.T` -> `#NAME?`
+
+### `Combate` (18)
+
+- `HA_SinArmas` -> `Combate!$AT$17`
+- `HA_SinArmas_final` -> `Combate!$I$21`
+- `HD_SinArmas` -> `Combate!$AT$23`
+- `HD_SinArmas_final` -> `Combate!$J$21`
+- `HE_SinArmas` -> `Combate!$AT$21`
+- `HE_SinArmas_final` -> `Combate!$AT$27`
+- `HP_SinArmas` -> `Combate!$AT$19`
+- `HP_SinArmas_final` -> `Combate!$AT$25`
+- `Mod_ATA` -> `Combate!$AD$15`
+- `Mod_Fisico` -> `Combate!$AF$15`
+- `NotasCapacidadesCombate` -> `Combate!$AB$67`
+- `NotasCapacidadesCombateTitulo` -> `Combate!$AB$66`
+- `NotasEquipoCombate` -> `Combate!$C$67`
+- `NotasEquipoCombateTitulo` -> `Combate!$C$66`
+- `Par_Esq` -> `Combate!$K$21`
+- `PenNatural` -> `Combate!$S$17`
+- `Tabla_Combate` -> `Combate!$AW$30:$BF$46`
+- `Turno_SinArmas_final` -> `Combate!$H$21`
+
+### `Elan` (3)
+
+- `Cercanía_Dragón` [local:Elan] -> `Elan!$U$10:$Y$12`
+- `Elan` -> `Elan!$G$11`
+- `Elan1_Nombre` -> `Elan!$C$11`
+
+### `General` (24)
+
+- `Altura` -> `General!$I$24`
+- `Apariencia` -> `General!$P$24`
+- `ClaseSocial` -> `General!$N$26`
+- `Contactos` -> `General!$AF$56`
+- `Edad` -> `General!$F$26`
+- `Etnia` -> `General!$Q$23`
+- `MarcaBordeFinalEquipo` -> `General!$AL$64`
+- `MarcaBordeInicioEquipo` -> `General!$X$3`
+- `MarcaFinalEquipo` -> `General!$AN$66`
+- `MarcaInicioEquipo` -> `General!$V$1`
+- `Monedas_Cobre` -> `General!$Y$63`
+- `Monedas_Oro` -> `General!$Y$59`
+- `Monedas_Plata` -> `General!$Y$61`
+- `Nephilim` -> `General!$J$23`
+- `Nombre` -> `General!$F$22`
+- `Ojos` -> `General!$I$25`
+- `Pelo` -> `General!$N$25`
+- `Peso` -> `General!$L$24`
+- `Raza` -> `General!$F$23`
+- `Region` -> `General!$I$26`
+- `Sexo` -> `General!$F$24`
+- `Tez` -> `General!$F$25`
+- `Títulos` -> `General!$X$56`
+- `VersionEquipo` -> `General!$AM$66`
+
+### `Ki` (62)
+
+- `AlcanceIncrementado` -> `Ki!$R$39`
+- `Armad_Ene` -> `Ki!$R$33`
+- `ArmaduraArcana` -> `Ki!$R$35`
+- `ArmaduraMayor` -> `Ki!$R$34`
+- `ArmaduradeEnergia` -> `Ki!$R$33`
+- `AtaquesElementalesKi` -> `Ki!$AK$22`
+- `AuradeVacío` -> `Ki!$B$61`
+- `CM_usado` -> `Ki!$E$29`
+- `ControldelKi` -> `Ki!$R$12`
+- `CriaturasSellosKi` -> `Ki!$AK$21`
+- `CuerpodeVacío` -> `Ki!$B$56`
+- `DañoIncrementado` -> `Ki!$R$38`
+- `DestrucciónporKi` -> `Ki!$R$41`
+- `DetecciónKi` -> `Ki!$F$35`
+- `DeteccióndelKi` -> `Ki!$R$13`
+- `Dominiofísico` -> `Ki!$R$16`
+- `Eliminacióndepeso` -> `Ki!$R$27`
+- `Erudición` -> `Ki!$R$14`
+- `EsenciadeVacío` -> `Ki!$B$59`
+- `Extensióndelauraalarma` -> `Ki!$R$36`
+- `Extrusióndepresencia` -> `Ki!$R$32`
+- `Extrusióndevacío` -> `Ki!$B$54`
+- `Indetección` -> `Ki!$B$62`
+- `KiAccumulationAGI_final` -> `Ki!$D$12`
+- `KiAccumulationCON_final` -> `Ki!$D$14`
+- `KiAccumulationDES_final` -> `Ki!$D$16`
+- `KiAccumulationFUE_final` -> `Ki!$D$18`
+- `KiAccumulationPOD_final` -> `Ki!$D$20`
+- `KiAccumulationVOL_final` -> `Ki!$D$22`
+- `Ki_final` -> `Ki!$F$24`
+- `Levitación` -> `Ki!$R$28`
+- `Magnitud` -> `Ki!$R$22`
+- `MagnitudArcana` -> `Ki!$R$23`
+- `MovimientodeMasas` -> `Ki!$R$30`
+- `MovimientodeObjetos` -> `Ki!$R$29`
+- `MovimientodeVacío` -> `Ki!$B$58`
+- `MultdeCuerpos` -> `Ki!$R$19`
+- `MultdeCuerposArcana` -> `Ki!$R$21`
+- `MultdeCuerposMayor` -> `Ki!$R$20`
+- `NotasKi` -> `Ki!$C$67`
+- `NotasKiTitulo` -> `Ki!$C$66`
+- `OcultaciónKi` -> `Ki!$F$36`
+- `OcultacióndelKi` -> `Ki!$R$50`
+- `Sello_Agua_Mayor` -> `Ki!$Z$18`
+- `Sello_Agua_Menor` -> `Ki!$Z$17`
+- `Sello_Aire_Mayor` -> `Ki!$Z$16`
+- `Sello_Aire_Menor` -> `Ki!$Z$15`
+- `Sello_Fuego_Mayor` -> `Ki!$Z$20`
+- `Sello_Fuego_Menor` -> `Ki!$Z$19`
+- `Sello_Madera_Mayor` -> `Ki!$Z$12`
+- `Sello_Madera_Menor` -> `Ki!$Z$11`
+- `Sello_Metal_Mayor` -> `Ki!$Z$14`
+- `Sello_Metal_Menor` -> `Ki!$Z$13`
+- `SellosDragónAprendidos` -> `Ki!$H$38`
+- `SinNecesidades` -> `Ki!$B$57`
+- `TransmisióndelKi` -> `Ki!$R$44`
+- `TécnicasKi` -> `Ki!$AN$26`
+- `Unoconlanada` -> `Ki!$B$60`
+- `UsodelKi` -> `Ki!$R$10`
+- `Usodelaenergíanecesaria` -> `Ki!$R$49`
+- `VelocidadIncrementada` -> `Ki!$R$40`
+- `VueloKi` -> `Ki!$R$31`
+
+### `Místicos` (15)
+
+- `ConjurosSeleccionados` -> `Místicos!$Y$51`
+- `EspecialidadConvocatoria` -> `Místicos!$P$26`
+- `InvocacionesSeleccionadas` -> `Místicos!$J$62`
+- `LibresAccesosSeleccionados` -> `Místicos!$AG$51`
+- `Mantenimientos_Magia` -> `Místicos!$I$62`
+- `MetamagiasSeleccionadas` -> `Místicos!$W$74`
+- `NivelMagia_usado` -> `Místicos!$E$12`
+- `NotasMisticos` -> `Místicos!$C$64`
+- `NotasMisticosTitulo` -> `Místicos!$C$63`
+- `Onmyodo` -> `Místicos!$BA$11:$BH$24`
+- `Orden_VíasAprendidas` -> `Místicos!$C$15:$C$25`
+- `ProyecciónMágicaDefensiva_final` -> `Místicos!$Q$12`
+- `ProyecciónMágicaOfensiva_final` -> `Místicos!$P$12`
+- `RegZeon_final` -> `Místicos!$J$9`
+- `Tabla_VíasDesarolladas` -> `Místicos!$D$15:$H$25`
+
+### `PDs` (91)
+
+- `ACT_final` -> `PDs!$AA$94`
+- `Acrobacias_final` -> `PDs!$AA$129`
+- `Advertir_final` -> `PDs!$AA$143`
+- `Alquimia_final` -> `PDs!$AA$172`
+- `Animales_final` -> `PDs!$AA$146`
+- `Animismo_final` -> `PDs!$AA$173`
+- `Arte_final` -> `PDs!$AA$168`
+- `Atar_final` -> `PDs!$AA$100`
+- `Atletismo_final` -> `PDs!$AA$130`
+- `Baile_final` -> `PDs!$AA$169`
+- `Buscar_final` -> `PDs!$AA$144`
+- `CM_final` -> `PDs!$AA$42`
+- `CV_final` -> `PDs!$AA$111`
+- `Caligrafíaritual_final` -> `PDs!$AA$176`
+- `Callejeo_final` -> `PDs!$AA$141`
+- `Categoría_1` -> `PDs!$O$7`
+- `Categoría_2` -> `PDs!$O$9`
+- `Categoría_3` -> `PDs!$O$11`
+- `Categoría_4` -> `PDs!$O$13`
+- `Categoría_5` -> `PDs!$O$15`
+- `Cerrajería_final` -> `PDs!$AA$161`
+- `Ciencia_final` -> `PDs!$AA$147`
+- `Comercio_final` -> `PDs!$AA$140`
+- `Compra_AM_TablasArmas` -> `PDs!$E$78:$AA$80`
+- `Compra_ArsMagnus` -> `PDs!$E$81:$AA$85`
+- `Compra_ArtesMarciales` -> `PDs!$E$59:$AA$77`
+- `Compra_TablasArmas` -> `PDs!$E$43:$AA$48`
+- `Compra_TablasEstilo` -> `PDs!$E$49:$K$58`
+- `Compra_TablasEstilos` -> `PDs!$E$49:$AA$58`
+- `Conf.marionetas_final` -> `PDs!$AA$179`
+- `ConfMarionetas_final` -> `PDs!$AA$179`
+- `Confección_final` -> `PDs!$AA$178`
+- `Controlar_final` -> `PDs!$AA$99`
+- `Convocar_final` -> `PDs!$AA$98`
+- `Desconvocar_final` -> `PDs!$AA$101`
+- `Disfraz_final` -> `PDs!$AA$162`
+- `Estilo_final` -> `PDs!$AA$136`
+- `Etiqueta_final` -> `PDs!$AA$142`
+- `Forja_final` -> `PDs!$AA$170`
+- `Frialdad_final` -> `PDs!$AA$158`
+- `HA_final` -> `PDs!$AA$25`
+- `HD_final` -> `PDs!$AD$26`
+- `HE_final` -> `PDs!$AA$27`
+- `HP_final` -> `PDs!$AA$26`
+- `Herbolaria_final` -> `PDs!$AA$149`
+- `Historia_final` -> `PDs!$AA$150`
+- `Intimidar_final` -> `PDs!$AA$137`
+- `Ley_final` -> `PDs!$AA$148`
+- `Liderazgo_final` -> `PDs!$AA$138`
+- `Limite_Primarias_Combinado` -> `PDs!$AI$6`
+- `Limite_Primarias_Individual` -> `PDs!$AI$8`
+- `Limite_Primarias_MasConveniente` -> `PDs!$AI$7`
+- `Limite_Primarias_Maximo` -> `PDs!$AI$10`
+- `ListaLímitePrimarias` -> `PDs!$AH$6:$AH$9`
+- `LlevarArmadura_final` -> `PDs!$AA$28`
+- `Medicina_final` -> `PDs!$AA$152`
+- `Memorizar_final` -> `PDs!$AA$153`
+- `Montar_final` -> `PDs!$AA$131`
+- `MúltiplesCategorías` -> `PDs!$AI$5`
+- `Múltiploderegeneración_final` -> `PDs!$AA$95`
+- `Música_final` -> `PDs!$AA$174`
+- `Nadar_final` -> `PDs!$AA$132`
+- `Navegación_final` -> `PDs!$AA$154`
+- `Nivel_Total` -> `PDs!$R$17`
+- `NiveldeMagia_final` -> `PDs!$AA$97`
+- `NotasPDs` -> `PDs!$D$197`
+- `NotasPDsTitulo` -> `PDs!$C$197`
+- `Ocultarse_final` -> `PDs!$AA$163`
+- `Ocultismo_final` -> `PDs!$AA$155`
+- `Orfebrería_final` -> `PDs!$AA$177`
+- `P.Fuerza_final` -> `PDs!$AA$159`
+- `PDTotales` -> `PDs!$Z$194`
+- `Persuasión_final` -> `PDs!$AA$139`
+- `Pilotar_final` -> `PDs!$AA$135`
+- `ProyecciónMágica_final` -> `PDs!$AA$96`
+- `Proyecciónpsíquica_final` -> `PDs!$AA$112`
+- `Rastrear_final` -> `PDs!$AA$145`
+- `Res.Dolor_final` -> `PDs!$AA$160`
+- `Robo_final` -> `PDs!$AA$164`
+- `Runas_final` -> `PDs!$AA$171`
+- `Saltar_final` -> `PDs!$AA$134`
+- `Secundarias_extra` -> `PDs!$F$176:$F$184`
+- `Sigilo_final` -> `PDs!$AA$165`
+- `T.Manos_final` -> `PDs!$AA$175`
+- `Tactica_final` -> `PDs!$AA$151`
+- `Tasación_final` -> `PDs!$AA$156`
+- `Trampería_final` -> `PDs!$AA$166`
+- `Trepar_final` -> `PDs!$AA$133`
+- `V.Mágica_final` -> `PDs!$AA$157`
+- `Venenos_final` -> `PDs!$AA$167`
+- `Zeón_final` -> `PDs!$AA$93`
+
+### `Personalización` (7)
+
+- `Cercanía_Dragón` -> `Personalización!$C$40:$G$42`
+- `Nivel_Sobrenatural` [local:Elan] -> `Personalización!$F$6`
+- `Nivel_Sobrenatural` -> `Personalización!$F$6`
+- `NotasPersonalizacion` -> `Personalización!$C$134`
+- `NotasPersonalizacionTitulo` -> `Personalización!$C$133`
+- `SueAman` -> `Personalización!$E$50`
+- `Tabla_FamiliarDemonio` -> `Personalización!$AN$59:$AN$63`
+
+### `Principal` (58)
+
+- `AGI` -> `Principal!$G$11`
+- `Acumulacion` -> `Principal!$Y$13`
+- `AjusteNivel` -> `Principal!$AA$27`
+- `Arma_Desarrollada` -> `Principal!$F$31`
+- `Bono_Agi` -> `Principal!$H$11`
+- `Bono_Con` -> `Principal!$H$12`
+- `Bono_Des` -> `Principal!$H$13`
+- `Bono_Fue` -> `Principal!$H$14`
+- `Bono_Int` -> `Principal!$H$15`
+- `Bono_Per` -> `Principal!$H$16`
+- `Bono_Pod` -> `Principal!$H$17`
+- `Bono_Vol` -> `Principal!$H$18`
+- `CON` -> `Principal!$G$12`
+- `Cansancio` -> `Principal!$N$16`
+- `Características` -> `Principal!$D$11:$D$18`
+- `Características_10` -> `Principal!$D$11:$D$18`
+- `DES` -> `Principal!$G$13`
+- `DesventajasSeleccionadas` -> `Principal!$C$55`
+- `Don` -> `Principal!$AN$36`
+- `FUE` -> `Principal!$G$14`
+- `HabilidadesEsenciales_Adquiridas` -> `Principal!$AM$12:$AM$23`
+- `INT` -> `Principal!$G$15`
+- `IdiomaBase` -> `Principal!$D$68`
+- `Idiomas` -> `Principal!$D$78`
+- `IdiomasExtra` -> `Principal!$C$78`
+- `LegadosSeleccionados` -> `Principal!$G$55`
+- `NotasIdiomas` -> `Principal!$E$78`
+- `NotasIdiomasTitulo` -> `Principal!$C$67`
+- `NotasPoderes` -> `Principal!$W$74`
+- `NotasPoderesTitulo` -> `Principal!$V$74`
+- `NotasPrincipal` -> `Principal!$G$68`
+- `NotasPrincipalTitulo` -> `Principal!$G$67`
+- `PER` -> `Principal!$G$16`
+- `POD` -> `Principal!$G$17`
+- `PoderesDeCriatura_Adquiridos` -> `Principal!$AO$42:$AO$69`
+- `PoderesDeCriatura_AdquiridosNombres` -> `Principal!$AM$42:$AM$69`
+- `Presencia_final` -> `Principal!$J$57`
+- `Psíquico` -> `Principal!$AN$37`
+- `PuntosDeDestino_Gastados` -> `Principal!$J$77`
+- `PuntosDeDestino_Max` -> `Principal!$J$76`
+- `RE_final` -> `Principal!$J$59`
+- `RF_final` -> `Principal!$J$58`
+- `RM_final` -> `Principal!$J$61`
+- `RP_final` -> `Principal!$J$62`
+- `RV_final` -> `Principal!$J$60`
+- `Regeneración` -> `Principal!$J$11`
+- `Regeneración_final` -> `Principal!$J$11`
+- `Tabla_Características` -> `Principal!$D$11:$H$18`
+- `Tamaño` -> `Principal!$K$6`
+- `TipoDeCriatura` -> `Principal!$Y$11`
+- `Turno_Nat_final` -> `Principal!$D$31`
+- `VOL` -> `Principal!$G$18`
+- `VentajasComunesSeleccionadas` -> `Principal!$D$55`
+- `VentajasSobrenaturalesSeleccionadas` -> `Principal!$E$55`
+- `VentajasTrasfondoSeleccionadas` -> `Principal!$F$55`
+- `Vida_final` -> `Principal!$N$11`
+- `maxHA` -> `Principal!$H$24`
+- `maxHD` -> `Principal!$H$26`
+
+### `Psíquicos` (12)
+
+- `AGI_DES` -> `Psíquicos!$AR$10:$AR$11`
+- `AGI_DES_AMBOS` -> `Psíquicos!$AR$12`
+- `CVLibres_actual` -> `Psíquicos!$I$16`
+- `CVLibres_final` -> `Psíquicos!$F$20`
+- `Disciplinas_Psi_Actuales` -> `Psíquicos!$AR$13`
+- `Innatos_Psi` -> `Psíquicos!$M$13`
+- `NotasPsiquicos` -> `Psíquicos!$C$53`
+- `NotasPsiquicosTitulo` -> `Psíquicos!$C$52`
+- `PodPsi_IncremHab` -> `Psíquicos!$AO$12`
+- `PoderesPsi` -> `IFERROR(MID(Psíquicos!W6,3,LEN(Psíquicos!W6)),"")`
+- `Poderes_Psi_Actuales` -> `Psíquicos!$AR$16`
+- `PotencialPsi_final` -> `Psíquicos!$H$11`
+
+### `Resumen` (18)
+
+- `AhorrarTinta` -> `Resumen!$AU$16`
+- `CategoríasSeleccionadas` -> `Resumen!$AT$29`
+- `ElanSeleccionado` -> `Resumen!$AT$81`
+- `HabilidadesKiNemesis` -> `Resumen!$AT$40`
+- `MarcaFinalNotas` -> `Resumen!$AL$187`
+- `MarcaFinalResumen` -> `Resumen!$AL$106`
+- `MarcaInicioNotas` -> `Resumen!$A$107`
+- `MarcaInicioResumen` -> `Resumen!$A$1`
+- `MostrarEquipo` -> `Resumen!$AU$15`
+- `MostrarIdiomas` -> `Resumen!$AU$14`
+- `MostrarNotas` -> `Resumen!$AU$18`
+- `MostrarNotasPag` -> `Resumen!$AU$3`
+- `MostrarSheele` -> `Resumen!$AU$17`
+- `NotasResumen` -> `Resumen!$D$112`
+- `Patrones_Psi_Actuales` -> `Resumen!$AT$62`
+- `ResumenNombre` -> `Resumen!$M$3`
+- `Version` -> `Resumen!$AK$105`
+- `Versión` -> `Resumen!$AK$105`
+
+### `Sheele` (6)
+
+- `MarcaBordeSheele` -> `Sheele!$S$87`
+- `MarcaFinalSheele` -> `Sheele!$U$89`
+- `MarcaInicioSheele` -> `Sheele!$A$1`
+- `NotasSheele` -> `Sheele!$C$92`
+- `NotasSheeleTitulo` -> `Sheele!$C$91`
+- `VersionSheele` -> `Sheele!$T$89`
+
+### `Tablas` (273)
+
+- `Abbadon` -> `Tablas!$E$1884:$E$1894`
+- `Alt_Paladín` -> `Tablas!$G$8:$G$9`
+- `Armaduras` -> `Tablas!$D$580:$D$632`
+- `ArmasAM` -> `Tablas!$I$947:$I$977`
+- `ArmasAM_HA` -> `Tablas!$K$947:$K$977`
+- `ArmasAM_HE` -> `Tablas!$L$947:$L$977`
+- `ArmasAM_HP` -> `Tablas!$M$947:$M$977`
+- `ArmasNaturales_Daño` -> `Tablas!$E$639`
+- `Armas_Arquetipo` -> `Tablas!$X$586:$X$601`
+- `Armas_Conocidas` -> `Tablas!$AG$614`
+- `ArsMagnusSeleccionados` -> `Tablas!$E$2109`
+- `Ars_Magnus` -> `Tablas!$C$985:$C$1046`
+- `ArtesM_Daño` -> `Tablas!$Q$941`
+- `ArtesMarcialesSeleccionadas` -> `Tablas!$E$2108`
+- `Azrael` -> `Tablas!$E$1871:$E$1882`
+- `Barakiel` -> `Tablas!$E$1896:$E$1908`
+- `BonoMaestro_HA` -> `Tablas!$O$940`
+- `BonoMaestro_HD` -> `Tablas!$P$940`
+- `Bono_Tamaño_Criatura` -> `Tablas!$J$1307`
+- `Bono_Tamaño_PCs` -> `Tablas!$K$319`
+- `Bonos_Cat_Base` -> `Tablas!$E$224:$CE$225`
+- `Bonos_Raza_Base` -> `Tablas!$K$130:$AB$131`
+- `Calidades` -> `Tablas!$AC$598:$AC$606`
+- `Categorías` -> `Tablas!$D$202:$D$223`
+- `Clases_Sociales` -> `Tablas!$F$136:$F$139`
+- `Con.TodasMaterias` -> `Tablas!$G$310`
+- `Crítico` -> `Tablas!$Q$49:$Q$56`
+- `Disciplinas_Psi` -> `Tablas!$D$1190:$D$1202`
+- `Disciplinas_Psi_Totales` -> `Tablas!$D$1190:$D$1203`
+- `Edamiel` -> `Tablas!$E$1922:$E$1932`
+- `ElanPersonalizado` -> `Tablas!$E$1948:$E$1963`
+- `Erebus` -> `Tablas!$E$1859:$E$1869`
+- `Eriol` -> `Tablas!$E$1910:$E$1920`
+- `Especialización_Conjurador` -> `Tablas!$C$1075:$C$1081`
+- `Etnias` -> `Tablas!$C$113:$C$128`
+- `Gabriel` -> `Tablas!$E$1819:$E$1830`
+- `Grado_AM_Avanzadas` -> `Tablas!$AG$855:$AG$856`
+- `Grado_AM_Básicas` -> `Tablas!$AF$855:$AF$857`
+- `Género` -> `Tablas!$C$107:$C$109`
+- `Habilidades_Esenciales` -> `Tablas!$E$1249:$E$1455`
+- `Habilidades_Secundarias` -> `Tablas!$M$281:$M$336`
+- `Habilidades_Secundarias_Oficial` -> `Tablas!$M$281:$M$331`
+- `Incansable` -> `Tablas!$AA$58`
+- `Inhumanidad` -> `Tablas!$AI$55`
+- `Inhumanidad_IP` -> `Tablas!$AI$65`
+- `Inhumanidad_TM` -> `Tablas!$AI$64`
+- `Invocaciones` -> `Tablas!$Z$1065:$Z$1239`
+- `Jedah` -> `Tablas!$E$1805:$E$1817`
+- `Lenguas` -> `Tablas!$BO$107:$DC$107`
+- `Lista_A1Mano` -> `Tablas!$AC$637`
+- `Lista_A2Manos` -> `Tablas!$AH$637`
+- `Lista_Armas` -> `Tablas!$D$638:$D$774`
+- `Lista_ArmasArquetipo` -> `Tablas!$X$586:$X$601`
+- `Lista_ArmasYVirgo` -> `Tablas!$AX$640:$AX$781`
+- `Lista_ArtesMarciales` -> `Tablas!$AE$855:$AE$891`
+- `Lista_Calidad` -> `Tablas!$AC$598:$AC$610`
+- `Lista_ClaseSocial` -> `Tablas!$F$136:INDEX(Tablas!$F$136:$F$140,SUMPRODUCT(--(Tablas!$F$136:$F$140<>"")))`
+- `Lista_Desventajas` -> `Tablas!$C$498`
+- `Lista_Dificultades` -> `Tablas!$U$27:$U$36`
+- `Lista_EquipoArtesMarciales` -> `Tablas!$AC$590:$AC$594`
+- `Lista_HabEsenciales` -> `Tablas!$W$1338:$W$1425`
+- `Lista_LegadosSangre` -> `Tablas!$L$235:$L$266`
+- `Lista_LuzyOscuridad` -> `Tablas!$C$1763:$C$1776`
+- `Lista_LuzyOscuridadmasuno` -> `Tablas!$C$1763:$C$1777`
+- `Lista_ManosArma` -> `Tablas!$AE$578:$AE$579`
+- `Lista_Nephilims` -> `Tablas!$J$109:$J$118`
+- `Lista_OpcionesAplicaciónRC` -> `Tablas!$C$132:$C$134`
+- `Lista_PoderesCriatura` -> `Tablas!$W$1247:$W$1336`
+- `Lista_ProyA1Mano` -> `Tablas!$AM$637`
+- `Lista_ProyA2manos` -> `Tablas!$AR$637`
+- `Lista_Razas` -> `Tablas!$J$118:$J$129`
+- `Lista_TablasArtesArmas` -> `Tablas!$E$947:$E$977`
+- `Lista_Tipologías` -> `Tablas!$X$603:$X$614`
+- `Lista_VentajasComun` -> `Tablas!$C$256`
+- `Lista_VentajasDon` -> `Tablas!$C$407:$C$449`
+- `Lista_VentajasDonYPsi` -> `Tablas!$C$407:$C$473`
+- `Lista_VentajasPsi` -> `Tablas!$C$450:$C$473`
+- `Lista_VentajasTrasfondo` -> `Tablas!$C$475:$C$497`
+- `Lista_Vías` -> `Tablas!$E$1089:$E$1099`
+- `Localización` -> `Tablas!$AC$583:$AC$586`
+- `Límites` -> `Tablas!$D$1065:$D$1071`
+- `Meseguis` -> `Tablas!$E$1934:$E$1946`
+- `Mikael` -> `Tablas!$E$1765:$E$1776`
+- `Name_Tabla_Cat` -> `Tablas!$D$201:$CI$201`
+- `NivelesLA_ViaMayorNoSubvía` -> `Tablas!$U$1090:$U$1099`
+- `NivelesLA_ViaMenorNosubvía` -> `Tablas!$V$1090:$V$1109`
+- `NivelesLA_ViaMenorSubvía` -> `Tablas!$W$1090:$W$1099`
+- `Noah` -> `Tablas!$E$1832:$E$1843`
+- `Ojos_de_la_Muerte` -> `Tablas!$P$244`
+- `PD_o_PC` -> `Tablas!$W$41:$W$42`
+- `Patrones` -> `Tablas!$D$1210:$D$1225`
+- `PodHab_Acumularataque` -> `Tablas!$Z$1293:$AG$1293`
+- `PodHab_Armadurafísica` -> `Tablas!$Z$1278:$AQ$1278`
+- `PodHab_Armaduramística` -> `Tablas!$Z$1279:$AG$1279`
+- `PodHab_Armanaturaladistancia` -> `Tablas!$Z$1294:$AI$1294`
+- `PodHab_Ataqueadicional` -> `Tablas!$Z$1249:$AL$1249`
+- `PodHab_Ataqueautomáticocondicionado` -> `Tablas!$Z$1295:$AW$1295+Tablas!$Z$1295:$AO$1295`
+- `PodHab_Ataquecamuflado` -> `Tablas!$Z$1297:$AD$1297`
+- `PodHab_Ataqueelemental` -> `Tablas!$Z$1250:$AJ$1250`
+- `PodHab_Ataqueespecial` -> `Tablas!$Z$1251:$BK$1251`
+- `PodHab_Ataqueespecialincrementado` -> `Tablas!$Z$1298:$AD$1298`
+- `PodHab_Ataquemantenido` -> `Tablas!$Z$1299:$AD$1299`
+- `PodHab_Ataqueretardado` -> `Tablas!$Z$1300:$AC$1300`
+- `PodHab_Ataquesmúltiplesaleatorios` -> `Tablas!$Z$1301:$AL$1301`
+- `PodHab_Ataquevenenoso` -> `Tablas!$Z$1253:$AJ$1253`
+- `PodHab_Aura` -> `Tablas!$Z$1283:$BH$1283`
+- `PodHab_Barreradedaño` -> `Tablas!$Z$1276:$AF$1276`
+- `PodHab_CaracterísticaIncrementada` -> `Tablas!$Z$1349:$BM$1349`
+- `PodHab_ConNaturaldeVía` -> `Tablas!$Z$1370:$CB$1370`
+- `PodHab_Críticoincrementado` -> `Tablas!$Z$1254:$AI$1254`
+- `PodHab_Dañoincrementado` -> `Tablas!$Z$1256:$AH$1256`
+- `PodHab_Degeneración` -> `Tablas!$Z$1272:$AD$1272`
+- `PodHab_Desplazamientoespecial` -> `Tablas!$Z$1262:$AE$1262`
+- `PodHab_Detecciónsobrenatural` -> `Tablas!$Z$1290:$AM$1290`
+- `PodHab_Efectomísticoañadido` -> `Tablas!$Z$1257:$BJ$1257`
+- `PodHab_Efectopermanente` -> `Tablas!$Z$1312:$AA$1312`
+- `PodHab_Escudo` -> `Tablas!$Z$1304:$AG$1304`
+- `PodHab_Espaciocerrado` -> `Tablas!$Z$1323:$AB$1323`
+- `PodHab_Existenciacompacta` -> `Tablas!$Z$1324:$AA$1324`
+- `PodHab_Forma` -> `Tablas!$Z$1284:$AE$1284`
+- `PodHab_HabilidadesEspirituales` -> `Tablas!$Z$1281:$AB$1281`
+- `PodHab_Imparable` -> `Tablas!$Z$1307:$AB$1307`
+- `PodHab_Indetecciones` -> `Tablas!$Z$1285:$AK$1285`
+- `PodHab_Inmunidad` -> `Tablas!$Z$1274:$AQ$1274`
+- `PodHab_Maestríasobrenatural` -> `Tablas!$Z$1317:$AE$1317`
+- `PodHab_MagiaInnata` -> `Tablas!$Z$1286:$AI$1286`
+- `PodHab_Magianatural` -> `Tablas!$Z$1318:$AA$1318`
+- `PodHab_Metamorfismo` -> `Tablas!$Z$1288:$AC$1288`
+- `PodHab_Modificadordearmadura` -> `Tablas!$Z$1258:$AD$1258`
+- `PodHab_PenalaResistenciamística` -> `Tablas!$Z$1270:$AI$1270`
+- `PodHab_Presaespecial` -> `Tablas!$Z$1259:$AE$1259`
+- `PodHab_Psíquicainnata` -> `Tablas!$Z$1287:$AI$1287`
+- `PodHab_Reacciónincrementada` -> `Tablas!$Z$1260:$AB$1260`
+- `PodHab_Reduccióndedaño` -> `Tablas!$Z$1308:$AE$1308`
+- `PodHab_Reflejarataques` -> `Tablas!$Z$1309:$AC$1309`
+- `PodHab_Regeneración` -> `Tablas!$Z$1271:$AL$1271`
+- `PodHab_Resistenciafísicamejorada` -> `Tablas!$Z$1268:$AG$1268`
+- `PodHab_Resistenciamísticamejorada` -> `Tablas!$Z$1269:$AI$1269`
+- `PodHab_Rotura` -> `Tablas!$Z$1310:$AD$1310`
+- `PodHab_Sentidoagudizado` -> `Tablas!$Z$1365:$AD$1365`
+- `PodHab_Sentidosespeciales` -> `Tablas!$Z$1314:$AB$1314`
+- `PodHab_Tamañononatural` -> `Tablas!$Z$1367:$AI$1367`
+- `PodHab_Tipodemovimiento` -> `Tablas!$Z$1264:$AC$1264`
+- `PodHab_Transformación` -> `Tablas!$Z$1315:$AD$1315`
+- `PodHab_Transporteautomático` -> `Tablas!$Z$1263:$AO$1263`
+- `PodHab_Visiónespecial` -> `Tablas!$Z$1291:$AF$1291`
+- `PodHab_Vuelomístico` -> `Tablas!$Z$1266:$AG$1266`
+- `PodHab_Vuelonatural` -> `Tablas!$Z$1265:$AD$1265`
+- `PodHab_Vulaelemento` -> `Tablas!$Z$1392:$AA$1392`
+- `PodHab_Vulnerabilidadextrema` -> `Tablas!$Z$1275:$AP$1275`
+- `Proyectiles1M` -> `Tablas!$AM$647:$AM$662`
+- `Proyectiles2M` -> `Tablas!$AR$647:$AR$667`
+- `Rafael` -> `Tablas!$E$1845:$E$1857`
+- `Raiz_noblanco` -> `Tablas!$F$136:$F$139`
+- `RaícesCulturales_Especial1` -> `Tablas!$L$136:$L$137`
+- `RaícesCulturales_Especial2` -> `Tablas!$N$136:$N$137`
+- `Regiones` -> `Tablas!$C$138:$C$194`
+- `Subvia_Agua` -> `Tablas!$R$1120:$R$1126`
+- `Subvia_Aire` -> `Tablas!$T$1120:$T$1128`
+- `Subvia_Creación` -> `Tablas!$O$1120:$O$1127`
+- `Subvia_Destrucción` -> `Tablas!$P$1120:$P$1126`
+- `Subvia_Esencia` -> `Tablas!$U$1120:$U$1124`
+- `Subvia_Fuego` -> `Tablas!$Q$1120:$Q$1123`
+- `Subvia_Ilusión` -> `Tablas!$V$1120:$V$1124`
+- `Subvia_Luz` -> `Tablas!$M$1120:$M$1127`
+- `Subvia_Nigromancia` -> `Tablas!$W$1120:$W$1127`
+- `Subvia_Oscuridad` -> `Tablas!$N$1120:$N$1132`
+- `Subvia_Tierra` -> `Tablas!$S$1120:$S$1123`
+- `Subvias` -> `Tablas!$C$1119:$C$1132`
+- `Subvías_Agua` -> `Tablas!$R$1119:$R$1134`
+- `Subvías_Aire` -> `Tablas!$T$1119:$T$1134`
+- `Subvías_Creación` -> `Tablas!$O$1119:$O$1134`
+- `Subvías_Destrucción` -> `Tablas!$P$1119:$P$1134`
+- `Subvías_Esencia` -> `Tablas!$U$1119:$U$1134`
+- `Subvías_Fuego` -> `Tablas!$Q$1119:$Q$1134`
+- `Subvías_Ilusión` -> `Tablas!$V$1119:$V$1134`
+- `Subvías_Luz` -> `Tablas!$M$1119:$M$1134`
+- `Subvías_Nigromancia` -> `Tablas!$W$1119:$W$1134`
+- `Subvías_Oscuridad` -> `Tablas!$N$1119:$N$1134`
+- `Subvías_Tierra` -> `Tablas!$S$1119:$S$1134`
+- `Tabla_AM_Armas` -> `Tablas!$E$947:$N$977`
+- `Tabla_Acum` -> `Tablas!$P$14:$Q$33`
+- `Tabla_AlcanceFUE` -> `Tablas!$L$14:$N$33`
+- `Tabla_ArmaDistinta` -> `Tablas!$T$578:$U$581`
+- `Tabla_Armaduras` -> `Tablas!$D$580:$R$632`
+- `Tabla_ArmasArquetípicas` -> `Tablas!$X$586:$AA$601`
+- `Tabla_ArmasEnormes` -> `Tablas!$AE$598:$AK$600`
+- `Tabla_ArmasyEscudos` -> `Tablas!$D$638:$Y$840`
+- `Tabla_ArsMagnus` -> `Tablas!$E$985:$R$1046`
+- `Tabla_ArtesMarciales` -> `Tablas!$D$850:$AC$939`
+- `Tabla_BonoStats` -> `Tablas!$C$14:$E$33`
+- `Tabla_CaracterísticasGéminis` -> `Tablas!$AH$579:$AK$586`
+- `Tabla_Categorías` -> `Tablas!$D$202:$CI$223`
+- `Tabla_Cercanía_Dragón` -> `Tablas!$F$112:$F$117`
+- `Tabla_Cordura` -> `Tablas!$AA$27:$AC$36`
+- `Tabla_CosteConjuros` -> `Tablas!$F$1104:$G$1114`
+- `Tabla_CreaciónSeres` -> `Tablas!$W$47:$AF$54`
+- `Tabla_CualidadesGéminis` -> `Tablas!$AG$579:$AG$586`
+- `Tabla_DesElemental` -> `Tablas!$H$1104:$I$1115`
+- `Tabla_Desvío` -> `Tablas!$AC$952`
+- `Tabla_Dificultades` -> `Tablas!$T$26:$U$38`
+- `Tabla_DisciplinasPsi` -> `Tablas!$D$1190:$N$1202`
+- `Tabla_Elan` -> `Tablas!$E$1764:$R$1963`
+- `Tabla_ElementosKi` -> `Tablas!$O$1110:$O$1115`
+- `Tabla_ElementosKiCrit` -> `Tablas!$O$1110:$P$1115`
+- `Tabla_EquipoArtesMarciales` -> `Tablas!$AC$590:$AF$594`
+- `Tabla_ExpNecesaria` -> `Tablas!$P$69:$AA$99`
+- `Tabla_ExpTotal` -> `Tablas!$C$69:$N$99`
+- `Tabla_Fama` -> `Tablas!$AE$27:$AG$34`
+- `Tabla_Fuerza` -> `Tablas!$G$14:$J$33`
+- `Tabla_Gnosis` -> `Tablas!$W$27:$Y$37`
+- `Tabla_HabEsenciales` -> `Tablas!$E$1249:$J$1455`
+- `Tabla_Idiomas` -> `Tablas!$AI$27:$AJ$46`
+- `Tabla_LegadosSangre` -> `Tablas!$N$235:$S$257`
+- `Tabla_Listas_PodHabMonstruo` -> `Tablas!$W$1247:$Y$1425`
+- `Tabla_LímiteSecundarias` -> `Tablas!$T$42:$U$45`
+- `Tabla_Límites` -> `Tablas!$C$1065:$M$1071`
+- `Tabla_MagiaInnata` -> `Tablas!$E$1104:$F$1113`
+- `Tabla_MagiaNatural_DifBase` -> `Tablas!$G$1078:$H$1082`
+- `Tabla_ModElan` -> `Tablas!$T$1764:$Y$1884`
+- `Tabla_Municiones` -> `Tablas!$AC$801:$AV$824`
+- `Tabla_NivelMagia` -> `Tablas!$P$1065:$Q$1084`
+- `Tabla_NumAcciones` -> `Tablas!$Q$38:$R$45`
+- `Tabla_NumeroConjurosLA` -> `Tablas!$S$1065:$U$1084`
+- `Tabla_PatronesM` -> `Tablas!$D$1210:$W$1225`
+- `Tabla_PodCriatura` -> `Tablas!$O$1249:$S$1755`
+- `Tabla_PotPsi` -> `Tablas!$W$1064:$X$1083`
+- `Tabla_PotPsitporCV` -> `Tablas!$L$1104:$M$1113`
+- `Tabla_RaicesCulturales` -> `Tablas!$G$141:$DF$196`
+- `Tabla_Razas` -> `Tablas!$J$109:$BL$129`
+- `Tabla_Regen` -> `Tablas!$C$38:$H$65`
+- `Tabla_SelecciónConjuros` -> `Tablas!$M$1075:$N$1085`
+- `Tabla_SiNo` -> `Tablas!$C$8:$C$9`
+- `Tabla_Subvías_VíasPermitidas` -> `Tablas!$M$1120:$W$1133`
+- `Tabla_Subvías_VíasProhibidas` -> `Tablas!$C$1119:$K$1132`
+- `Tabla_SueAman` -> `Tablas!$F$107:$F$108`
+- `Tabla_Tabla_Estilos` -> `Tablas!$R$947:$AB$968`
+- `Tabla_TablasArmas` -> `Tablas!$X$579:$AA$584`
+- `Tabla_TablasSobrenat` -> `Tablas!$E$1051:$L$1053`
+- `Tabla_TipoMovimiento` -> `Tablas!$J$38:$K$57`
+- `Tabla_Tipologías` -> `Tablas!$X$603:$AA$614`
+- `Tabla_ValoresBase` -> `Tablas!$M$37:$O$56`
+- `Tabla_Valores_Base` -> `Tablas!$M$37:$O$56`
+- `Tabla_Ventajas` -> `Tablas!$E$256:$J$569`
+- `Tabla_VíasOpuestas` -> `Tablas!$E$1089:$K$1099`
+- `Tabla_Yelmos` -> `Tablas!$V$619:$AI$628`
+- `TablasDeEstilo` -> `Tablas!$E$2107`
+- `Tablas_Estilo` -> `Tablas!$R$947:$R$968`
+- `Tablas_Místicas` -> `Tablas!$E$1051:$E$1052`
+- `Tablas_Psíquicas` -> `Tablas!$E$1053`
+- `Tablas_de_Armas` -> `Tablas!$X$579:$X$584`
+- `Tamaño_Armas` -> `Tablas!$AE$598:$AE$600`
+- `Teoremas_Magia` -> `Tablas!$E$1075:$E$1079`
+- `Tipo_Acción` -> `Tablas!$E$8:$E$9`
+- `Tipo_Armadura` -> `Tablas!$AC$578:$AC$580`
+- `Tipo_Conjuro` -> `Tablas!$K$1075:$K$1080`
+- `Tipo_Ser` -> `Tablas!$F$121:$F$129`
+- `TipodeMovimiento` -> `Tablas!$U$58`
+- `Tipologías_Conocidas` -> `Tablas!$Z$637`
+- `Uriel` -> `Tablas!$E$1791:$E$1803`
+- `Ventajas_Lista` -> `Tablas!$E$305:$E$404`
+- `VentajasyDesventajas_Lista` -> `Tablas!$C$256:$C$569`
+- `ViasMayores` -> `Tablas!$E$1089:$F$1099`
+- `VirgoAprendido` -> `Tablas!$S$1020`
+- `Vías` -> `Tablas!$E$1089:$E$1100`
+- `VíasDeMagiaSeleccionadas` -> `Tablas!$G$2030`
+- `VíasYSubvías` -> `Tablas!$C$1085:$C$1110`
+- `Yelmos` -> `Tablas!$V$620:$V$628`
+- `Zemial` -> `Tablas!$E$1778:$E$1789`
+- `Zen` -> `Tablas!$AJ$55`
+- `Zen_IP` -> `Tablas!$AJ$65`
+- `Zen_TM` -> `Tablas!$AJ$64`
+- `zTablas` -> `Tablas!$1:$1048576`
+
+### `Tablas Magia` (39)
+
+- `Conjuros` -> `'Tablas Magia'!$D$6:$D$680`
+- `Conjuros_Agua` -> `'Tablas Magia'!$D$201:$D$231`
+- `Conjuros_Aire` -> `'Tablas Magia'!$D$170:$D$200`
+- `Conjuros_Caos` -> `'Tablas Magia'!$D$527:$D$537`
+- `Conjuros_Conocimiento` -> `'Tablas Magia'!$D$615:$D$625`
+- `Conjuros_Creación` -> `'Tablas Magia'!$D$88:$D$128`
+- `Conjuros_Destrucción` -> `'Tablas Magia'!$D$129:$D$169`
+- `Conjuros_Esencia` -> `'Tablas Magia'!$D$294:$D$324`
+- `Conjuros_Fuego` -> `'Tablas Magia'!$D$232:$D$262`
+- `Conjuros_Guerra` -> `'Tablas Magia'!$D$538:$D$548`
+- `Conjuros_Ilusión` -> `'Tablas Magia'!$D$325:$D$355`
+- `Conjuros_LibreAcceso` -> `'Tablas Magia'!$D$397:$D$526`
+- `Conjuros_LibreAcceso10` -> `'Tablas Magia'!$D$397:$D$409`
+- `Conjuros_LibreAcceso20` -> `'Tablas Magia'!$D$397:$D$422`
+- `Conjuros_LibreAcceso30` -> `'Tablas Magia'!$D$397:$D$435`
+- `Conjuros_LibreAcceso40` -> `'Tablas Magia'!$D$397:$D$448`
+- `Conjuros_LibreAcceso50` -> `'Tablas Magia'!$D$397:$D$461`
+- `Conjuros_LibreAcceso60` -> `'Tablas Magia'!$D$397:$D$474`
+- `Conjuros_LibreAcceso70` -> `'Tablas Magia'!$D$397:$D$487`
+- `Conjuros_LibreAcceso80` -> `'Tablas Magia'!$D$397:$D$500`
+- `Conjuros_LibreAcceso90` -> `'Tablas Magia'!$D$397:$D$513`
+- `Conjuros_Literae` -> `'Tablas Magia'!$D$549:$D$559`
+- `Conjuros_Luz` -> `'Tablas Magia'!$D$6:$D$46`
+- `Conjuros_Muerte` -> `'Tablas Magia'!$D$560:$D$570`
+- `Conjuros_Musical` -> `'Tablas Magia'!$D$571:$D$581`
+- `Conjuros_Nigromancia` -> `'Tablas Magia'!$D$356:$D$396`
+- `Conjuros_Nobleza` -> `'Tablas Magia'!$D$582:$D$592`
+- `Conjuros_Oscuridad` -> `'Tablas Magia'!$D$47:$D$87`
+- `Conjuros_Paz` -> `'Tablas Magia'!$D$593:$D$603`
+- `Conjuros_Pecado` -> `'Tablas Magia'!$D$604:$D$614`
+- `Conjuros_Sangre` -> `'Tablas Magia'!$D$626:$D$636`
+- `Conjuros_Sueños` -> `'Tablas Magia'!$D$637:$D$647`
+- `Conjuros_Tiempo` -> `'Tablas Magia'!$D$648:$D$658`
+- `Conjuros_Tierra` -> `'Tablas Magia'!$D$263:$D$293`
+- `Conjuros_Umbral` -> `'Tablas Magia'!$D$659:$D$669`
+- `Conjuros_Vacío` -> `'Tablas Magia'!$D$670:$D$680`
+- `Conjuros_grimorio` -> `'Tablas Magia'!$D$6:$D$680`
+- `Tabla_Conjuros` -> `'Tablas Magia'!$D$6:$Z$680`
+- `Tabla_Conjuros_LA` -> `'Tablas Magia'!$D$397:$Z$526`
+
+### `Tablas Sheele` (12)
+
+- `MejorasSheele_General` -> `'Tablas Sheele'!$C$91:$C$108`
+- `Mejoras_Agua` -> `'Tablas Sheele'!$C$121:$C$131`
+- `Mejoras_Aire` -> `'Tablas Sheele'!$C$110:$C$120`
+- `Mejoras_Fuego` -> `'Tablas Sheele'!$C$132:$C$142`
+- `Mejoras_Ilusión` -> `'Tablas Sheele'!$C$187:$C$197`
+- `Mejoras_Luz` -> `'Tablas Sheele'!$C$154:$C$164`
+- `Mejoras_Naturaleza` -> `'Tablas Sheele'!$C$176:$C$186`
+- `Mejoras_Oscuridad` -> `'Tablas Sheele'!$C$165:$C$175`
+- `Mejoras_Sheele` -> `'Tablas Sheele'!$M$29:$M$57`
+- `Mejoras_Tierra` -> `'Tablas Sheele'!$C$143:$C$153`
+- `Sheele_Vinculada` -> `'Tablas Sheele'!$L$4:$L$6`
+- `Tipo_Sheele` -> `'Tablas Sheele'!$C$5:$C$12`
+
+### `Tablas psiquica` (5)
+
+- `Bono_IncremTotal` -> `'Tablas psiquica'!$AH$62`
+- `Pod_Psi_Innatos_Disponibles` -> `INDIRECT('Tablas psiquica'!$AL$6)`
+- `Poderes_Psi_Disponibles` -> `INDIRECT('Tablas psiquica'!$AK$6)`
+- `Poderes_psi` -> `'Tablas psiquica'!$D$7:$D$145`
+- `Tabla_PoderesPsi` -> `'Tablas psiquica'!$D$7:$T$145`
+
+### `_xlnm` (15)
+
+- `_xlnm.Print_Area` [local:Combate] -> `Combate!$A$1:$AS$73`
+- `_xlnm.Print_Area` [local:Creación de Técnicas] -> `'Creación de Técnicas'!$A$1:$AI$352`
+- `_xlnm.Print_Area` [local:Elan] -> `Elan!$A$1:$AK$51`
+- `_xlnm.Print_Area` [local:Grimorio de Vía] -> `'Grimorio de Vía'!$A$1:$AL$335`
+- `_xlnm.Print_Area` [local:Grimorio Magia] -> `'Grimorio Magia'!$A$1:$BX$67`
+- `_xlnm.Print_Area` [local:Grimorio Psíquica] -> `'Grimorio Psíquica'!$A$1:$DD$80`
+- `_xlnm.Print_Area` [local:Ki] -> `Ki!$A$1:$AL$74`
+- `_xlnm.Print_Area` [local:Místicos] -> `Místicos!$A$1:$AY$75`
+- `_xlnm.Print_Area` [local:PDs] -> `PDs!$A$1:$AC$201`
+- `_xlnm.Print_Area` [local:Personalización] -> `Personalización!$A$1:$AL$80`
+- `_xlnm.Print_Area` [local:Principal] -> `Principal!$A$1:$AL$79`
+- `_xlnm.Print_Area` [local:Psíquicos] -> `Psíquicos!$A$1:$AN$66`
+- `_xlnm.Print_Area` [local:Resumen] -> `Resumen!$A$1:$AL$187`
+- `_xlnm.Print_Area` [local:Sheele] -> `Sheele!$A$1:$U$89`
+- `_xlnm.Print_Titles` [local:Creación de Técnicas] -> `'Creación de Técnicas'!$1:$10`
+
+## 4. Bloques en hojas de tablas ocultas
+
+
+### Hoja `NamedRangesList` (hidden, 1 bloques)
+
+- `A1:C666`: 665 filas (col0=665), cols=3, hdr=[Name, Refers To, Value]
+
+### Hoja `Elan` (visible, 3 bloques)
+
+- `J4:J6`: 2 filas (col0=2), cols=1, hdr=[Nombre:]
+- `AL8:AM9`: 1 filas (col0=1), cols=2, hdr=[Elan 1:, Elan 2:]
+- `AL11:AL25`: 14 filas (col0=14), cols=1, hdr=[Poder prohibido por requisitos]
+
+### Hoja `Personalización` (visible, 69 bloques)
+
+- `AM3:AN6`: 3 filas (col0=3), cols=2, hdr=[A 1 mano, Tablas!$AG$639:$AG$639]
+- `AR3:AR6`: 3 filas (col0=3), cols=1, hdr=[Turno]
+- `V6:W15`: 9 filas (col0=0), cols=2, hdr=[Modificadores especiales, Armas]
+- `AP8:AP16`: 8 filas (col0=8), cols=1, hdr=[AGI]
+- `I9:I15`: 6 filas (col0=6), cols=1, hdr=[Ventajas en Secundarias]
+- `K10:L15`: 5 filas (col0=5), cols=2, hdr=[Libres, Habilidad 1]
+- `C11:C13`: 2 filas (col0=2), cols=1, hdr=[Raíces culturales]
+- `AM14:AN15`: 1 filas (col0=1), cols=2, hdr=[Sue Aman conseguido, False]
+- `V17:V29`: 12 filas (col0=12), cols=1, hdr=[Armas personalizadas]
+- `AM17:AM20`: 3 filas (col0=3), cols=1, hdr=[Tablas bono especial ELAN]
+- `Y19:Y21`: 2 filas (col0=2), cols=1, hdr=[Turno]
+- `Y23:Y25`: 2 filas (col0=2), cols=1, hdr=[Turno]
+- `AM23:AM32`: 9 filas (col0=9), cols=1, hdr=[Tablas razas]
+- `AO24:AO32`: 8 filas (col0=8), cols=1, hdr=[Tuan Dalyr]
+- `AQ24:AQ28`: 4 filas (col0=4), cols=1, hdr=[Fase lunar]
+- `Y27:Y29`: 2 filas (col0=2), cols=1, hdr=[Turno]
+- `V31:W32`: 1 filas (col0=0), cols=2, hdr=[Armadura personalizada, Nombre:]
+- `AM34:AM40`: 6 filas (col0=6), cols=1, hdr=[Tablas Ki]
+- `AO34:AP39`: 5 filas (col0=2), cols=2, hdr=[Tipo, Clase]
+- `AR34:AR38`: 4 filas (col0=4), cols=1, hdr=[Clas Desventaja]
+- `E36:F37`: 1 filas (col0=1), cols=2, hdr=[Crit. 1:, -]
+- `V43:V47`: 4 filas (col0=4), cols=1, hdr=[Arma #1]
+- `C44:C48`: 4 filas (col0=4), cols=1, hdr=[Vetala]
+- `G46:G48`: 2 filas (col0=2), cols=1, hdr=[No]
+- `AM46:AM52`: 6 filas (col0=6), cols=1, hdr=[Técnicas de Ki personalizadas]
+- `I49:J50`: 1 filas (col0=0), cols=2, hdr=[Tuan Dalyr, Bonos de transformación:]
+- `AE53:AE61`: 8 filas (col0=8), cols=1, hdr=[Selección de Conjuro especializado]
+- `C57:C76`: 19 filas (col0=19), cols=1, hdr=[Técnicas de Ki: Efecto personalizado 1]
+- `AN57:AN63`: 6 filas (col0=6), cols=1, hdr=[Tablas Familiar Demonio]
+- `W67:W69`: 2 filas (col0=2), cols=1, hdr=[Bonificadores:]
+- `N89:N91`: 2 filas (col0=2), cols=1, hdr=[Bonos finales]
+- `V92:V95`: 3 filas (col0=3), cols=1, hdr=[Nombre:]
+- `AN92:AR93`: 1 filas (col0=1), cols=5, hdr=[Resumen, Turno, HA, HD, Daño]
+- `C93:D94`: 1 filas (col0=0), cols=2, hdr=[Elan Personalizado, Nombre:]
+- `Y93:AA95`: 2 filas (col0=1), cols=3, hdr=[PVs, 40, A 1 mano]
+- `AD94:AG95`: 1 filas (col0=1), cols=4, hdr=[Turno, Daño, At., Defensa]
+- `AI94:AK95`: 1 filas (col0=1), cols=3, hdr=[Turno, Daño, #N/A]
+- `AN95:AN99`: 4 filas (col0=4), cols=1, hdr=[Tamaño marioneta]
+- `AQ95:AU97`: 2 filas (col0=0), cols=5, hdr=[Manos, ReqFUE, FUEP, Bono, Turno final]
+- `X97:AJ100`: 3 filas (col0=3), cols=13, hdr=[Base, Esp, Total, Crit 1, Crit 2, Ent., Rotura, Pres., Crit 1, Crit 2]
+
+### Hoja `Tablas` (hidden, 1 bloques)
+
+- `A1:DF2105`: 2104 filas (col0=2104), cols=110, hdr=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+### Hoja `Tablas Técnicas` (hidden, 9 bloques)
+
+- `C8:L643`: 635 filas (col0=635), cols=10, hdr=[Efecto, Opción, Coste 1, Coste 2, CM, mant, SMe, SMa, Nv, Referencia]
+- `O8:X88`: 80 filas (col0=80), cols=10, hdr=[Lista Efectos Técnicas, Ref. Opciones Efecto, Tipo, Clase, Características, Elemento 1, Elemento 2, Elemento 3, Todos elementos, Reducción CM Legado]
+- `O91:P97`: 6 filas (col0=5), cols=2, hdr=[Reducción de CM, Reducción de Ki]
+- `O99:P105`: 6 filas (col0=6), cols=2, hdr=[Elementos, Legado]
+- `O164:Q192`: 28 filas (col0=28), cols=3, hdr=[Lista Efectos Técnicas, Ref. Opciones Efecto, Clase]
+- `O198:S301`: 103 filas (col0=103), cols=5, hdr=[Desventaja, Opción, CM, Nivel, Referencia]
+- `C653:M854`: 201 filas (col0=201), cols=11, hdr=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+- `U653:U679`: 26 filas (col0=26), cols=1, hdr=[Técnicas Propias]
+- `U840:V845`: 5 filas (col0=5), cols=2, hdr=[Aire, 1]
+
+### Hoja `Tablas Magia` (hidden, 35 bloques)
+
+- `D4:AA680`: 676 filas (col0=676), cols=24, hdr=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+- `B7:B46`: 39 filas (col0=39), cols=1, hdr=[Luz2]
+- `B48:B87`: 39 filas (col0=39), cols=1, hdr=[Oscuridad2]
+- `B89:B128`: 39 filas (col0=39), cols=1, hdr=[Creación2]
+- `B130:B169`: 39 filas (col0=39), cols=1, hdr=[Destrucción2]
+- `B171:B200`: 29 filas (col0=29), cols=1, hdr=[Aire2]
+- `B202:B231`: 29 filas (col0=29), cols=1, hdr=[Agua2]
+- `B233:B262`: 29 filas (col0=29), cols=1, hdr=[Fuego2]
+- `B264:B293`: 29 filas (col0=29), cols=1, hdr=[Tierra2]
+- `B295:B324`: 29 filas (col0=29), cols=1, hdr=[Esencia2]
+- `B326:B355`: 29 filas (col0=29), cols=1, hdr=[Ilusión2]
+- `B357:B396`: 39 filas (col0=39), cols=1, hdr=[Nigromancia2]
+- `B398:B422`: 24 filas (col0=24), cols=1, hdr=[Libre acceso2]
+- `B424:B435`: 11 filas (col0=11), cols=1, hdr=[Libre acceso22]
+- `B437:B448`: 11 filas (col0=11), cols=1, hdr=[Libre acceso32]
+- `B450:B461`: 11 filas (col0=11), cols=1, hdr=[Libre acceso42]
+- `B463:B474`: 11 filas (col0=11), cols=1, hdr=[Libre acceso52]
+- `B476:B487`: 11 filas (col0=11), cols=1, hdr=[Libre acceso62]
+- `B489:B500`: 11 filas (col0=11), cols=1, hdr=[Libre acceso72]
+- `B502:B513`: 11 filas (col0=11), cols=1, hdr=[Libre acceso82]
+- `B515:B526`: 11 filas (col0=11), cols=1, hdr=[Libre acceso92]
+- `B528:B537`: 9 filas (col0=9), cols=1, hdr=[Caos4]
+- `B539:B548`: 9 filas (col0=9), cols=1, hdr=[Guerra4]
+- `B550:B559`: 9 filas (col0=9), cols=1, hdr=[Literae4]
+- `B561:B570`: 9 filas (col0=9), cols=1, hdr=[Muerte4]
+- `B572:B581`: 9 filas (col0=9), cols=1, hdr=[Musical4]
+- `B583:B592`: 9 filas (col0=9), cols=1, hdr=[Nobleza4]
+- `B594:B603`: 9 filas (col0=9), cols=1, hdr=[Paz4]
+- `B605:B614`: 9 filas (col0=9), cols=1, hdr=[Pecado4]
+- `B616:B625`: 9 filas (col0=9), cols=1, hdr=[Conocimiento4]
+- `B627:B636`: 9 filas (col0=9), cols=1, hdr=[Sangre4]
+- `B638:B647`: 9 filas (col0=9), cols=1, hdr=[Sueños4]
+- `B649:B658`: 9 filas (col0=9), cols=1, hdr=[Tiempo4]
+- `B660:B669`: 9 filas (col0=9), cols=1, hdr=[Umbral4]
+- `B671:B680`: 9 filas (col0=9), cols=1, hdr=[Vacío4]
+
+### Hoja `Tablas Sheele` (hidden, 23 bloques)
+
+- `A1:A242`: 241 filas (col0=241), cols=1, hdr=[1]
+- `C4:G12`: 8 filas (col0=8), cols=5, hdr=[Tipo_Sheele, Mejoras_Tipo_Sheele, Stats_Sheele, Poderes_Sheele, Nombre]
+- `I4:J13`: 9 filas (col0=9), cols=2, hdr=[Habilidad Controlar, Zeon Máximo]
+- `L4:L6`: 2 filas (col0=2), cols=1, hdr=[No]
+- `C17:E25`: 8 filas (col0=8), cols=3, hdr=[Nombre, Adquirido, 1]
+- `G17:N25`: 8 filas (col0=8), cols=8, hdr=[Aire, Agua, Fuego, Tierra, Luz, Oscuridad, Naturaleza, Ilusión]
+- `M29:M57`: 28 filas (col0=28), cols=1, hdr=[> ESOTÉRICAS]
+- `F60:G62`: 2 filas (col0=1), cols=2, hdr=[20, 60]
+- `K63:K66`: 3 filas (col0=3), cols=1, hdr=[20]
+- `I64:I66`: 2 filas (col0=2), cols=1, hdr=[20]
+- `C89:C197`: 108 filas (col0=108), cols=1, hdr=[Mejoras de Sheele]
+- `F92:L198`: 106 filas (col0=95), cols=7, hdr=[0, 1, 0, -, -, -, A voluntad. Intangibilidad e invisibilidad.]
+- `R92:R96`: 4 filas (col0=4), cols=1, hdr=[-]
+- `R103:R105`: 2 filas (col0=2), cols=1, hdr=[-]
+- `R111:R120`: 9 filas (col0=9), cols=1, hdr=[-]
+- `R122:R131`: 9 filas (col0=9), cols=1, hdr=[-]
+- `R133:R142`: 9 filas (col0=9), cols=1, hdr=[-]
+- `R144:R153`: 9 filas (col0=9), cols=1, hdr=[-]
+- `R155:R164`: 9 filas (col0=9), cols=1, hdr=[-]
+- `R166:R174`: 8 filas (col0=8), cols=1, hdr=[-]
+- `R177:R186`: 9 filas (col0=9), cols=1, hdr=[-]
+- `R188:R194`: 6 filas (col0=6), cols=1, hdr=[-]
+- `C202:L242`: 40 filas (col0=40), cols=10, hdr=[1, 2, 3, 4, 5, 6, 7, 8, ¿Implementado?, Tipo de vuelo]
+
+### Hoja `Tablas psiquica` (hidden, 8 bloques)
+
+- `A1:A145`: 144 filas (col0=144), cols=1, hdr=[1]
+- `D5:S145`: 140 filas (col0=140), cols=16, hdr=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+- `U5:AH111`: 106 filas (col0=106), cols=14, hdr=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+- `AK5:AL11`: 6 filas (col0=6), cols=2, hdr=[Pod., Mant.]
+- `AJ6:AL11`: 5 filas (col0=5), cols=3, hdr=[Refer:, 'Tablas Psiquica'!$AK$7:$AK$11, 'Tablas Psiquica'!$AL$7:$AL$11]
+- `U113:U130`: 17 filas (col0=17), cols=1, hdr=[Tabla Grimorio]
+- `AC120:AF124`: 4 filas (col0=0), cols=4, hdr=[Controlar la causalidad, Escudo magnético, Aleph, Holograma]
+- `X127:Y128`: 1 filas (col0=1), cols=2, hdr=[Un instante eterno, Incremento total]
+
+## 5. Rangos con nombre en hojas `Tablas*` (con conteo de filas)
+
+- `zTablas` -> `Tablas!1:1048576` (rows=None, cols=None, refs=0)
+- `Tabla_Cordura` -> `Tablas!AA27:AC36` (rows=10, cols=3, refs=2)
+- `Incansable` -> `Tablas!AA58` (rows=1, cols=1, refs=2)
+- `Tipo_Armadura` -> `Tablas!AC578:AC580` (rows=3, cols=1, refs=0)
+- `Localización` -> `Tablas!AC583:AC586` (rows=4, cols=1, refs=0)
+- `Lista_EquipoArtesMarciales` -> `Tablas!AC590:AC594` (rows=5, cols=1, refs=0)
+- `Tabla_EquipoArtesMarciales` -> `Tablas!AC590:AF594` (rows=5, cols=4, refs=5)
+- `Calidades` -> `Tablas!AC598:AC606` (rows=9, cols=1, refs=0)
+- `Lista_Calidad` -> `Tablas!AC598:AC610` (rows=13, cols=1, refs=0)
+- `Lista_A1Mano` -> `Tablas!AC637` (rows=1, cols=1, refs=6)
+- `Tabla_Municiones` -> `Tablas!AC801:AV824` (rows=24, cols=20, refs=0)
+- `Tabla_Desvío` -> `Tablas!AC952` (rows=1, cols=1, refs=17)
+- `Tabla_Fama` -> `Tablas!AE27:AG34` (rows=8, cols=3, refs=2)
+- `Lista_ManosArma` -> `Tablas!AE578:AE579` (rows=2, cols=1, refs=10)
+- `Tamaño_Armas` -> `Tablas!AE598:AE600` (rows=3, cols=1, refs=0)
+- `Tabla_ArmasEnormes` -> `Tablas!AE598:AK600` (rows=3, cols=7, refs=100)
+- `Lista_ArtesMarciales` -> `Tablas!AE855:AE891` (rows=37, cols=1, refs=0)
+- `Grado_AM_Básicas` -> `Tablas!AF855:AF857` (rows=3, cols=1, refs=19)
+- `Tabla_CualidadesGéminis` -> `Tablas!AG579:AG586` (rows=8, cols=1, refs=0)
+- `Armas_Conocidas` -> `Tablas!AG614` (rows=1, cols=1, refs=289)
+- `Grado_AM_Avanzadas` -> `Tablas!AG855:AG856` (rows=2, cols=1, refs=19)
+- `Tabla_CaracterísticasGéminis` -> `Tablas!AH579:AK586` (rows=8, cols=4, refs=9)
+- `Lista_A2Manos` -> `Tablas!AH637` (rows=1, cols=1, refs=6)
+- `Tabla_Idiomas` -> `Tablas!AI27:AJ46` (rows=20, cols=2, refs=1)
+- `Inhumanidad` -> `Tablas!AI55` (rows=1, cols=1, refs=42)
+- `Inhumanidad_TM` -> `Tablas!AI64` (rows=1, cols=1, refs=1)
+- `Inhumanidad_IP` -> `Tablas!AI65` (rows=1, cols=1, refs=6)
+- `Zen` -> `Tablas!AJ55` (rows=1, cols=1, refs=25)
+- `Zen_TM` -> `Tablas!AJ64` (rows=1, cols=1, refs=2)
+- `Zen_IP` -> `Tablas!AJ65` (rows=1, cols=1, refs=13)
+- `Lista_ProyA1Mano` -> `Tablas!AM637` (rows=1, cols=1, refs=4)
+- `Proyectiles1M` -> `Tablas!AM647:AM662` (rows=13, cols=1, refs=0)
+- `Lista_ProyA2manos` -> `Tablas!AR637` (rows=1, cols=1, refs=4)
+- `Proyectiles2M` -> `Tablas!AR647:AR667` (rows=18, cols=1, refs=0)
+- `Lista_ArmasYVirgo` -> `Tablas!AX640:AX781` (rows=142, cols=1, refs=2556)
+- `Lenguas` -> `Tablas!BO107:DC107` (rows=1, cols=41, refs=0)
+- `Tabla_Límites` -> `Tablas!C1065:M1071` (rows=7, cols=11, refs=0)
+- `Especialización_Conjurador` -> `Tablas!C1075:C1081` (rows=7, cols=1, refs=0)
+- `Género` -> `Tablas!C107:C109` (rows=3, cols=1, refs=0)
+- `VíasYSubvías` -> `Tablas!C1085:C1110` (rows=26, cols=1, refs=0)
+- `Subvias` -> `Tablas!C1119:C1132` (rows=14, cols=1, refs=0)
+- `Tabla_Subvías_VíasProhibidas` -> `Tablas!C1119:K1132` (rows=14, cols=9, refs=0)
+- `Etnias` -> `Tablas!C113:C128` (rows=16, cols=1, refs=0)
+- `Lista_OpcionesAplicaciónRC` -> `Tablas!C132:C134` (rows=3, cols=1, refs=0)
+- `Regiones` -> `Tablas!C138:C194` (rows=57, cols=1, refs=0)
+- `Tabla_BonoStats` -> `Tablas!C14:E33` (rows=20, cols=3, refs=28)
+- `Lista_LuzyOscuridad` -> `Tablas!C1763:C1776` (rows=14, cols=1, refs=2)
+- `Lista_LuzyOscuridadmasuno` -> `Tablas!C1763:C1777` (rows=15, cols=1, refs=0)
+- `Lista_VentajasComun` -> `Tablas!C256` (rows=1, cols=1, refs=1)
+- `VentajasyDesventajas_Lista` -> `Tablas!C256:C569` (rows=311, cols=1, refs=0)
+- `Tabla_Regen` -> `Tablas!C38:H65` (rows=28, cols=6, refs=8)
+- `Lista_VentajasDon` -> `Tablas!C407:C449` (rows=43, cols=1, refs=0)
+- `Lista_VentajasDonYPsi` -> `Tablas!C407:C473` (rows=67, cols=1, refs=0)
+- `Lista_VentajasPsi` -> `Tablas!C450:C473` (rows=24, cols=1, refs=0)
+- `Lista_VentajasTrasfondo` -> `Tablas!C475:C497` (rows=23, cols=1, refs=0)
+- `Lista_Desventajas` -> `Tablas!C498` (rows=1, cols=1, refs=1)
+- `Tabla_ExpTotal` -> `Tablas!C69:N99` (rows=31, cols=12, refs=2)
+- `Tabla_SiNo` -> `Tablas!C8:C9` (rows=2, cols=1, refs=0)
+- `Ars_Magnus` -> `Tablas!C985:C1046` (rows=62, cols=1, refs=0)
+- `Límites` -> `Tablas!D1065:D1071` (rows=7, cols=1, refs=0)
+- `Disciplinas_Psi` -> `Tablas!D1190:D1202` (rows=13, cols=1, refs=0)
+- `Disciplinas_Psi_Totales` -> `Tablas!D1190:D1203` (rows=14, cols=1, refs=0)
+- `Tabla_DisciplinasPsi` -> `Tablas!D1190:N1202` (rows=13, cols=11, refs=6)
+- `Patrones` -> `Tablas!D1210:D1225` (rows=16, cols=1, refs=0)
+- `Tabla_PatronesM` -> `Tablas!D1210:W1225` (rows=16, cols=20, refs=0)
+- `Name_Tabla_Cat` -> `Tablas!D201:CI201` (rows=1, cols=84, refs=380)
+- `Tabla_Categorías` -> `Tablas!D202:CI223` (rows=22, cols=84, refs=405)
+- `Categorías` -> `Tablas!D202:D223` (rows=22, cols=1, refs=0)
+- `Armaduras` -> `Tablas!D580:D632` (rows=53, cols=1, refs=0)
+- `Tabla_Armaduras` -> `Tablas!D580:R632` (rows=53, cols=15, refs=42)
+- `Lista_Armas` -> `Tablas!D638:D774` (rows=137, cols=1, refs=0)
+- `Tabla_ArmasyEscudos` -> `Tablas!D638:Y840` (rows=203, cols=22, refs=901)
+- `Tabla_ArtesMarciales` -> `Tablas!D850:AC939` (rows=90, cols=26, refs=38)
+- `Tablas_Místicas` -> `Tablas!E1051:E1052` (rows=2, cols=1, refs=0)
+- `Tabla_TablasSobrenat` -> `Tablas!E1051:L1053` (rows=3, cols=8, refs=33)
+- `Tablas_Psíquicas` -> `Tablas!E1053` (rows=1, cols=1, refs=0)
+- `Teoremas_Magia` -> `Tablas!E1075:E1079` (rows=5, cols=1, refs=0)
+- `Lista_Vías` -> `Tablas!E1089:E1099` (rows=11, cols=1, refs=12)
+- `Vías` -> `Tablas!E1089:E1100` (rows=12, cols=1, refs=0)
+- `ViasMayores` -> `Tablas!E1089:F1099` (rows=11, cols=2, refs=12)
+- `Tabla_VíasOpuestas` -> `Tablas!E1089:K1099` (rows=11, cols=7, refs=11)
+- `Tabla_MagiaInnata` -> `Tablas!E1104:F1113` (rows=10, cols=2, refs=1)
+- `Habilidades_Esenciales` -> `Tablas!E1249:E1455` (rows=207, cols=1, refs=0)
+- `Tabla_HabEsenciales` -> `Tablas!E1249:J1455` (rows=207, cols=6, refs=30)
+- `Tabla_Elan` -> `Tablas!E1764:R1963` (rows=200, cols=14, refs=94)
+- `Mikael` -> `Tablas!E1765:E1776` (rows=12, cols=1, refs=0)
+- `Zemial` -> `Tablas!E1778:E1789` (rows=12, cols=1, refs=0)
+- `Uriel` -> `Tablas!E1791:E1803` (rows=13, cols=1, refs=0)
+- `Jedah` -> `Tablas!E1805:E1817` (rows=13, cols=1, refs=0)
+- `Gabriel` -> `Tablas!E1819:E1830` (rows=12, cols=1, refs=0)
+- `Noah` -> `Tablas!E1832:E1843` (rows=12, cols=1, refs=0)
+- `Rafael` -> `Tablas!E1845:E1857` (rows=13, cols=1, refs=0)
+- `Erebus` -> `Tablas!E1859:E1869` (rows=11, cols=1, refs=0)
+- `Azrael` -> `Tablas!E1871:E1882` (rows=12, cols=1, refs=0)
+- `Abbadon` -> `Tablas!E1884:E1894` (rows=11, cols=1, refs=0)
+- `Barakiel` -> `Tablas!E1896:E1908` (rows=13, cols=1, refs=0)
+- `Eriol` -> `Tablas!E1910:E1920` (rows=11, cols=1, refs=0)
+- `Edamiel` -> `Tablas!E1922:E1932` (rows=11, cols=1, refs=0)
+- `Meseguis` -> `Tablas!E1934:E1946` (rows=13, cols=1, refs=0)
+- `ElanPersonalizado` -> `Tablas!E1948:E1963` (rows=16, cols=1, refs=0)
+- `TablasDeEstilo` -> `Tablas!E2107` (rows=1, cols=1, refs=0)
+- `ArtesMarcialesSeleccionadas` -> `Tablas!E2108` (rows=1, cols=1, refs=0)
+- `ArsMagnusSeleccionados` -> `Tablas!E2109` (rows=1, cols=1, refs=0)
+- `Bonos_Cat_Base` -> `Tablas!E224:CE225` (rows=2, cols=79, refs=75)
+- `Tabla_Ventajas` -> `Tablas!E256:J569` (rows=314, cols=6, refs=255)
+- `Ventajas_Lista` -> `Tablas!E305:E404` (rows=100, cols=1, refs=0)
+- `ArmasNaturales_Daño` -> `Tablas!E639` (rows=1, cols=1, refs=10)
+- `Tipo_Acción` -> `Tablas!E8:E9` (rows=2, cols=1, refs=0)
+- `Lista_TablasArtesArmas` -> `Tablas!E947:E977` (rows=31, cols=1, refs=0)
+- `Tabla_AM_Armas` -> `Tablas!E947:N977` (rows=31, cols=10, refs=24)
+- `Tabla_ArsMagnus` -> `Tablas!E985:R1046` (rows=62, cols=14, refs=42)
+- `Tabla_SueAman` -> `Tablas!F107:F108` (rows=2, cols=1, refs=0)
+- `Tabla_CosteConjuros` -> `Tablas!F1104:G1114` (rows=10, cols=2, refs=0)
+- `Tabla_Cercanía_Dragón` -> `Tablas!F112:F117` (rows=6, cols=1, refs=0)
+- `Tipo_Ser` -> `Tablas!F121:F129` (rows=9, cols=1, refs=0)
+- `Lista_ClaseSocial` -> `Tablas!F136` (rows=1, cols=1, refs=0)
+- `Clases_Sociales` -> `Tablas!F136:F139` (rows=4, cols=1, refs=0)
+- `Raiz_noblanco` -> `Tablas!F136:F139` (rows=4, cols=1, refs=0)
+- `Lista_ClaseSocial` -> `Tablas!F136:F140` (rows=5, cols=1, refs=0)
+- `Lista_ClaseSocial` -> `Tablas!F136:F140` (rows=5, cols=1, refs=0)
+- `Tabla_MagiaNatural_DifBase` -> `Tablas!G1078:H1082` (rows=5, cols=2, refs=5)
+- `Tabla_RaicesCulturales` -> `Tablas!G141:DF196` (rows=56, cols=104, refs=59)
+- `Tabla_Fuerza` -> `Tablas!G14:J33` (rows=20, cols=4, refs=20)
+- `VíasDeMagiaSeleccionadas` -> `Tablas!G2030` (rows=1, cols=1, refs=0)
+- `Con.TodasMaterias` -> `Tablas!G310` (rows=1, cols=1, refs=56)
+- `Alt_Paladín` -> `Tablas!G8:G9` (rows=2, cols=1, refs=0)
+- `Tabla_DesElemental` -> `Tablas!H1104:I1115` (rows=12, cols=2, refs=0)
+- `ArmasAM` -> `Tablas!I947:I977` (rows=30, cols=1, refs=30)
+- `Tabla_Razas` -> `Tablas!J109:BL129` (rows=21, cols=55, refs=37)
+- `Lista_Nephilims` -> `Tablas!J109:J118` (rows=10, cols=1, refs=0)
+- `Lista_Razas` -> `Tablas!J118:J129` (rows=12, cols=1, refs=0)
+- `Bono_Tamaño_Criatura` -> `Tablas!J1307` (rows=1, cols=1, refs=1)
+- `Tabla_TipoMovimiento` -> `Tablas!J38:K57` (rows=20, cols=2, refs=5)
+- `Tipo_Conjuro` -> `Tablas!K1075:K1080` (rows=6, cols=1, refs=0)
+- `Bonos_Raza_Base` -> `Tablas!K130:AB131` (rows=2, cols=18, refs=12)
+- `Bono_Tamaño_PCs` -> `Tablas!K319` (rows=1, cols=1, refs=1)
+- `ArmasAM_HA` -> `Tablas!K947:K977` (rows=29, cols=1, refs=10)
+- `Tabla_PotPsitporCV` -> `Tablas!L1104:M1113` (rows=10, cols=2, refs=1)
+- `RaícesCulturales_Especial1` -> `Tablas!L136:L137` (rows=0, cols=1, refs=1)
+- `Tabla_AlcanceFUE` -> `Tablas!L14:N33` (rows=20, cols=3, refs=22)
+- `Lista_LegadosSangre` -> `Tablas!L235:L266` (rows=32, cols=1, refs=0)
+- `ArmasAM_HE` -> `Tablas!L947:L977` (rows=29, cols=1, refs=10)
+- `Tabla_SelecciónConjuros` -> `Tablas!M1075:N1085` (rows=11, cols=2, refs=0)
+- `Subvías_Luz` -> `Tablas!M1119:M1134` (rows=16, cols=1, refs=0)
+- `Subvia_Luz` -> `Tablas!M1120:M1127` (rows=8, cols=1, refs=0)
+- `Tabla_Subvías_VíasPermitidas` -> `Tablas!M1120:W1133` (rows=14, cols=11, refs=0)
+- `Habilidades_Secundarias_Oficial` -> `Tablas!M281:M331` (rows=51, cols=1, refs=0)
+- `Habilidades_Secundarias` -> `Tablas!M281:M336` (rows=56, cols=1, refs=0)
+- `Tabla_Valores_Base` -> `Tablas!M37:O56` (rows=20, cols=3, refs=1)
+- `Tabla_ValoresBase` -> `Tablas!M37:O56` (rows=20, cols=3, refs=1)
+- `ArmasAM_HP` -> `Tablas!M947:M977` (rows=29, cols=1, refs=10)
+- `Subvías_Oscuridad` -> `Tablas!N1119:N1134` (rows=16, cols=1, refs=0)
+- `Subvia_Oscuridad` -> `Tablas!N1120:N1132` (rows=13, cols=1, refs=0)
+- `RaícesCulturales_Especial2` -> `Tablas!N136:N137` (rows=0, cols=1, refs=1)
+- `Tabla_LegadosSangre` -> `Tablas!N235:S257` (rows=23, cols=6, refs=0)
+- `Tabla_ElementosKi` -> `Tablas!O1110:O1115` (rows=6, cols=1, refs=0)
+- `Tabla_ElementosKiCrit` -> `Tablas!O1110:P1115` (rows=6, cols=2, refs=0)
+- `Subvías_Creación` -> `Tablas!O1119:O1134` (rows=16, cols=1, refs=0)
+- `Subvia_Creación` -> `Tablas!O1120:O1127` (rows=8, cols=1, refs=0)
+- `Tabla_PodCriatura` -> `Tablas!O1249:S1755` (rows=507, cols=5, refs=56)
+- `BonoMaestro_HA` -> `Tablas!O940` (rows=1, cols=1, refs=1)
+- `Tabla_NivelMagia` -> `Tablas!P1065:Q1084` (rows=20, cols=2, refs=1)
+- `Subvías_Destrucción` -> `Tablas!P1119:P1134` (rows=16, cols=1, refs=0)
+- `Subvia_Destrucción` -> `Tablas!P1120:P1126` (rows=7, cols=1, refs=0)
+- `Tabla_Acum` -> `Tablas!P14:Q33` (rows=20, cols=2, refs=6)
+- `Ojos_de_la_Muerte` -> `Tablas!P244` (rows=1, cols=1, refs=17)
+- `Tabla_ExpNecesaria` -> `Tablas!P69:AA99` (rows=31, cols=12, refs=1)
+- `BonoMaestro_HD` -> `Tablas!P940` (rows=1, cols=1, refs=2)
+- `Subvías_Fuego` -> `Tablas!Q1119:Q1134` (rows=16, cols=1, refs=0)
+- `Subvia_Fuego` -> `Tablas!Q1120:Q1123` (rows=4, cols=1, refs=0)
+- `Tabla_NumAcciones` -> `Tablas!Q38:R45` (rows=8, cols=2, refs=2)
+- `Crítico` -> `Tablas!Q49:Q56` (rows=8, cols=1, refs=0)
+- `ArtesM_Daño` -> `Tablas!Q941` (rows=1, cols=1, refs=1)
+- `Subvías_Agua` -> `Tablas!R1119:R1134` (rows=16, cols=1, refs=0)
+- `Subvia_Agua` -> `Tablas!R1120:R1126` (rows=7, cols=1, refs=0)
+- `Tabla_Tabla_Estilos` -> `Tablas!R947:AB968` (rows=22, cols=11, refs=60)
+- `Tablas_Estilo` -> `Tablas!R947:R968` (rows=22, cols=1, refs=0)
+- `VirgoAprendido` -> `Tablas!S1020` (rows=1, cols=1, refs=34)
+- `Tabla_NumeroConjurosLA` -> `Tablas!S1065:U1084` (rows=20, cols=3, refs=11)
+- `Subvías_Tierra` -> `Tablas!S1119:S1134` (rows=16, cols=1, refs=0)
+- `Subvia_Tierra` -> `Tablas!S1120:S1123` (rows=4, cols=1, refs=0)
+- `Subvías_Aire` -> `Tablas!T1119:T1134` (rows=16, cols=1, refs=0)
+- `Subvia_Aire` -> `Tablas!T1120:T1128` (rows=9, cols=1, refs=0)
+- `Tabla_ModElan` -> `Tablas!T1764:Y1884` (rows=98, cols=6, refs=75)
+- `Tabla_Dificultades` -> `Tablas!T26:U38` (rows=13, cols=2, refs=1)
+- `Tabla_LímiteSecundarias` -> `Tablas!T42:U45` (rows=4, cols=2, refs=56)
+- `Tabla_ArmaDistinta` -> `Tablas!T578:U581` (rows=4, cols=2, refs=21)
+- `NivelesLA_ViaMayorNoSubvía` -> `Tablas!U1090:U1099` (rows=10, cols=1, refs=1)
+- `Subvías_Esencia` -> `Tablas!U1119:U1134` (rows=16, cols=1, refs=0)
+- `Subvia_Esencia` -> `Tablas!U1120:U1124` (rows=5, cols=1, refs=0)
+- `Lista_Dificultades` -> `Tablas!U27:U36` (rows=10, cols=1, refs=1)
+- `TipodeMovimiento` -> `Tablas!U58` (rows=1, cols=1, refs=1)
+- `NivelesLA_ViaMenorNosubvía` -> `Tablas!V1090:V1109` (rows=20, cols=1, refs=1)
+- `Subvías_Ilusión` -> `Tablas!V1119:V1134` (rows=16, cols=1, refs=0)
+- `Subvia_Ilusión` -> `Tablas!V1120:V1124` (rows=5, cols=1, refs=0)
+- `Tabla_Yelmos` -> `Tablas!V619:AI628` (rows=10, cols=14, refs=12)
+- `Yelmos` -> `Tablas!V620:V628` (rows=9, cols=1, refs=0)
+- `Tabla_PotPsi` -> `Tablas!W1064:X1083` (rows=20, cols=2, refs=1)
+- `NivelesLA_ViaMenorSubvía` -> `Tablas!W1090:W1099` (rows=10, cols=1, refs=1)
+- `Subvías_Nigromancia` -> `Tablas!W1119:W1134` (rows=16, cols=1, refs=0)
+- `Subvia_Nigromancia` -> `Tablas!W1120:W1127` (rows=8, cols=1, refs=0)
+- `Lista_PoderesCriatura` -> `Tablas!W1247:W1336` (rows=90, cols=1, refs=1)
+- `Tabla_Listas_PodHabMonstruo` -> `Tablas!W1247:Y1425` (rows=179, cols=3, refs=40)
+- `Lista_HabEsenciales` -> `Tablas!W1338:W1425` (rows=88, cols=1, refs=0)
+- `Tabla_Gnosis` -> `Tablas!W27:Y37` (rows=11, cols=3, refs=1)
+- `PD_o_PC` -> `Tablas!W41:W42` (rows=2, cols=1, refs=0)
+- `Tabla_CreaciónSeres` -> `Tablas!W47:AF54` (rows=8, cols=10, refs=16)
+- `Tabla_TablasArmas` -> `Tablas!X579:AA584` (rows=6, cols=4, refs=6)
+- `Tablas_de_Armas` -> `Tablas!X579:X584` (rows=6, cols=1, refs=0)
+- `Tabla_ArmasArquetípicas` -> `Tablas!X586:AA601` (rows=16, cols=4, refs=6)
+- `Armas_Arquetipo` -> `Tablas!X586:X601` (rows=16, cols=1, refs=0)
+- `Lista_ArmasArquetipo` -> `Tablas!X586:X601` (rows=16, cols=1, refs=0)
+- `Tabla_Tipologías` -> `Tablas!X603:AA614` (rows=12, cols=4, refs=6)
+- `Lista_Tipologías` -> `Tablas!X603:X614` (rows=12, cols=1, refs=0)
+- `Invocaciones` -> `Tablas!Z1065:Z1239` (rows=175, cols=1, refs=0)
+- `PodHab_Ataqueadicional` -> `Tablas!Z1249:AL1249` (rows=1, cols=13, refs=0)
+- `PodHab_Ataqueelemental` -> `Tablas!Z1250:AJ1250` (rows=1, cols=11, refs=0)
+- `PodHab_Ataqueespecial` -> `Tablas!Z1251:BK1251` (rows=1, cols=38, refs=0)
+- `PodHab_Ataquevenenoso` -> `Tablas!Z1253:AJ1253` (rows=1, cols=11, refs=0)
+- `PodHab_Críticoincrementado` -> `Tablas!Z1254:AI1254` (rows=1, cols=10, refs=0)
+- `PodHab_Dañoincrementado` -> `Tablas!Z1256:AH1256` (rows=1, cols=9, refs=0)
+- `PodHab_Efectomísticoañadido` -> `Tablas!Z1257:BJ1257` (rows=1, cols=37, refs=0)
+- `PodHab_Modificadordearmadura` -> `Tablas!Z1258:AD1258` (rows=1, cols=5, refs=0)
+- `PodHab_Presaespecial` -> `Tablas!Z1259:AE1259` (rows=1, cols=6, refs=0)
+- `PodHab_Reacciónincrementada` -> `Tablas!Z1260:AB1260` (rows=1, cols=3, refs=0)
+- `PodHab_Desplazamientoespecial` -> `Tablas!Z1262:AE1262` (rows=1, cols=6, refs=0)
+- `PodHab_Transporteautomático` -> `Tablas!Z1263:AO1263` (rows=1, cols=16, refs=0)
+- `PodHab_Tipodemovimiento` -> `Tablas!Z1264:AC1264` (rows=1, cols=4, refs=0)
+- `PodHab_Vuelonatural` -> `Tablas!Z1265:AD1265` (rows=1, cols=5, refs=0)
+- `PodHab_Vuelomístico` -> `Tablas!Z1266:AG1266` (rows=1, cols=8, refs=0)
+- `PodHab_Resistenciafísicamejorada` -> `Tablas!Z1268:AG1268` (rows=1, cols=8, refs=0)
+- `PodHab_Resistenciamísticamejorada` -> `Tablas!Z1269:AI1269` (rows=1, cols=10, refs=0)
+- `PodHab_PenalaResistenciamística` -> `Tablas!Z1270:AI1270` (rows=1, cols=10, refs=0)
+- `PodHab_Regeneración` -> `Tablas!Z1271:AL1271` (rows=1, cols=13, refs=0)
+- `PodHab_Degeneración` -> `Tablas!Z1272:AD1272` (rows=1, cols=5, refs=0)
+- `PodHab_Inmunidad` -> `Tablas!Z1274:AQ1274` (rows=1, cols=18, refs=0)
+- `PodHab_Vulnerabilidadextrema` -> `Tablas!Z1275:AP1275` (rows=1, cols=17, refs=0)
+- `PodHab_Barreradedaño` -> `Tablas!Z1276:AF1276` (rows=1, cols=7, refs=0)
+- `PodHab_Armadurafísica` -> `Tablas!Z1278:AQ1278` (rows=1, cols=18, refs=0)
+- `PodHab_Armaduramística` -> `Tablas!Z1279:AG1279` (rows=1, cols=8, refs=0)
+- `PodHab_HabilidadesEspirituales` -> `Tablas!Z1281:AB1281` (rows=1, cols=3, refs=0)
+- `PodHab_Aura` -> `Tablas!Z1283:BH1283` (rows=1, cols=35, refs=0)
+- `PodHab_Forma` -> `Tablas!Z1284:AE1284` (rows=1, cols=6, refs=0)
+- `PodHab_Indetecciones` -> `Tablas!Z1285:AK1285` (rows=1, cols=12, refs=0)
+- `PodHab_MagiaInnata` -> `Tablas!Z1286:AI1286` (rows=1, cols=10, refs=0)
+- `PodHab_Psíquicainnata` -> `Tablas!Z1287:AI1287` (rows=1, cols=10, refs=0)
+- `PodHab_Metamorfismo` -> `Tablas!Z1288:AC1288` (rows=1, cols=4, refs=0)
+- `PodHab_Detecciónsobrenatural` -> `Tablas!Z1290:AM1290` (rows=1, cols=14, refs=0)
+- `PodHab_Visiónespecial` -> `Tablas!Z1291:AF1291` (rows=1, cols=7, refs=0)
+- `PodHab_Acumularataque` -> `Tablas!Z1293:AG1293` (rows=1, cols=8, refs=0)
+- `PodHab_Armanaturaladistancia` -> `Tablas!Z1294:AI1294` (rows=1, cols=10, refs=0)
+- `PodHab_Ataqueautomáticocondicionado` -> `Tablas!Z1295:AO1295` (rows=1, cols=16, refs=0)
+- `PodHab_Ataqueautomáticocondicionado` -> `Tablas!Z1295:AW1295` (rows=1, cols=24, refs=0)
+- `PodHab_Ataquecamuflado` -> `Tablas!Z1297:AD1297` (rows=1, cols=5, refs=0)
+- `PodHab_Ataqueespecialincrementado` -> `Tablas!Z1298:AD1298` (rows=1, cols=5, refs=0)
+- `PodHab_Ataquemantenido` -> `Tablas!Z1299:AD1299` (rows=1, cols=5, refs=0)
+- `PodHab_Ataqueretardado` -> `Tablas!Z1300:AC1300` (rows=1, cols=4, refs=0)
+- `PodHab_Ataquesmúltiplesaleatorios` -> `Tablas!Z1301:AL1301` (rows=1, cols=13, refs=0)
+- `PodHab_Escudo` -> `Tablas!Z1304:AG1304` (rows=1, cols=8, refs=0)
+- `PodHab_Imparable` -> `Tablas!Z1307:AB1307` (rows=1, cols=3, refs=0)
+- `PodHab_Reduccióndedaño` -> `Tablas!Z1308:AE1308` (rows=1, cols=6, refs=0)
+- `PodHab_Reflejarataques` -> `Tablas!Z1309:AC1309` (rows=1, cols=4, refs=0)
+- `PodHab_Rotura` -> `Tablas!Z1310:AD1310` (rows=1, cols=5, refs=0)
+- `PodHab_Efectopermanente` -> `Tablas!Z1312:AA1312` (rows=1, cols=2, refs=0)
+- `PodHab_Sentidosespeciales` -> `Tablas!Z1314:AB1314` (rows=1, cols=3, refs=0)
+- `PodHab_Transformación` -> `Tablas!Z1315:AD1315` (rows=1, cols=5, refs=0)
+- `PodHab_Maestríasobrenatural` -> `Tablas!Z1317:AE1317` (rows=1, cols=6, refs=0)
+- `PodHab_Magianatural` -> `Tablas!Z1318:AA1318` (rows=1, cols=2, refs=0)
+- `PodHab_Espaciocerrado` -> `Tablas!Z1323:AB1323` (rows=1, cols=3, refs=0)
+- `PodHab_Existenciacompacta` -> `Tablas!Z1324:AA1324` (rows=1, cols=2, refs=0)
+- `PodHab_CaracterísticaIncrementada` -> `Tablas!Z1349:BM1349` (rows=1, cols=40, refs=0)
+- `PodHab_Sentidoagudizado` -> `Tablas!Z1365:AD1365` (rows=1, cols=5, refs=0)
+- `PodHab_Tamañononatural` -> `Tablas!Z1367:AI1367` (rows=1, cols=10, refs=0)
+- `PodHab_ConNaturaldeVía` -> `Tablas!Z1370:CB1370` (rows=1, cols=55, refs=0)
+- `PodHab_Vulaelemento` -> `Tablas!Z1392:AA1392` (rows=1, cols=2, refs=0)
+- `Tipologías_Conocidas` -> `Tablas!Z637` (rows=1, cols=1, refs=138)
+- `Conjuros_Destrucción` -> `Tablas Magia!D129:D169` (rows=41, cols=1, refs=0)
+- `Conjuros_Aire` -> `Tablas Magia!D170:D200` (rows=31, cols=1, refs=0)
+- `Conjuros_Agua` -> `Tablas Magia!D201:D231` (rows=31, cols=1, refs=0)
+- `Conjuros_Fuego` -> `Tablas Magia!D232:D262` (rows=31, cols=1, refs=0)
+- `Conjuros_Tierra` -> `Tablas Magia!D263:D293` (rows=31, cols=1, refs=0)
+- `Conjuros_Esencia` -> `Tablas Magia!D294:D324` (rows=31, cols=1, refs=0)
+- `Conjuros_Ilusión` -> `Tablas Magia!D325:D355` (rows=31, cols=1, refs=0)
+- `Conjuros_Nigromancia` -> `Tablas Magia!D356:D396` (rows=41, cols=1, refs=0)
+- `Conjuros_LibreAcceso10` -> `Tablas Magia!D397:D409` (rows=13, cols=1, refs=0)
+- `Conjuros_LibreAcceso20` -> `Tablas Magia!D397:D422` (rows=26, cols=1, refs=0)
+- `Conjuros_LibreAcceso30` -> `Tablas Magia!D397:D435` (rows=39, cols=1, refs=0)
+- `Conjuros_LibreAcceso40` -> `Tablas Magia!D397:D448` (rows=52, cols=1, refs=0)
+- `Conjuros_LibreAcceso50` -> `Tablas Magia!D397:D461` (rows=65, cols=1, refs=0)
+- `Conjuros_LibreAcceso60` -> `Tablas Magia!D397:D474` (rows=78, cols=1, refs=0)
+- `Conjuros_LibreAcceso70` -> `Tablas Magia!D397:D487` (rows=91, cols=1, refs=0)
+- `Conjuros_LibreAcceso80` -> `Tablas Magia!D397:D500` (rows=104, cols=1, refs=0)
+- `Conjuros_LibreAcceso90` -> `Tablas Magia!D397:D513` (rows=117, cols=1, refs=0)
+- `Conjuros_LibreAcceso` -> `Tablas Magia!D397:D526` (rows=130, cols=1, refs=0)
+- `Tabla_Conjuros_LA` -> `Tablas Magia!D397:Z526` (rows=130, cols=23, refs=0)
+- `Conjuros_Oscuridad` -> `Tablas Magia!D47:D87` (rows=41, cols=1, refs=0)
+- `Conjuros_Caos` -> `Tablas Magia!D527:D537` (rows=11, cols=1, refs=0)
+- `Conjuros_Guerra` -> `Tablas Magia!D538:D548` (rows=11, cols=1, refs=0)
+- `Conjuros_Literae` -> `Tablas Magia!D549:D559` (rows=11, cols=1, refs=0)
+- `Conjuros_Muerte` -> `Tablas Magia!D560:D570` (rows=11, cols=1, refs=0)
+- `Conjuros_Musical` -> `Tablas Magia!D571:D581` (rows=11, cols=1, refs=0)
+- `Conjuros_Nobleza` -> `Tablas Magia!D582:D592` (rows=11, cols=1, refs=0)
+- `Conjuros_Paz` -> `Tablas Magia!D593:D603` (rows=11, cols=1, refs=0)
+- `Conjuros_Pecado` -> `Tablas Magia!D604:D614` (rows=11, cols=1, refs=0)
+- `Conjuros_Conocimiento` -> `Tablas Magia!D615:D625` (rows=11, cols=1, refs=0)
+- `Conjuros_Sangre` -> `Tablas Magia!D626:D636` (rows=11, cols=1, refs=0)
+- `Conjuros_Sueños` -> `Tablas Magia!D637:D647` (rows=11, cols=1, refs=0)
+- `Conjuros_Tiempo` -> `Tablas Magia!D648:D658` (rows=11, cols=1, refs=0)
+- `Conjuros_Umbral` -> `Tablas Magia!D659:D669` (rows=11, cols=1, refs=0)
+- `Conjuros_Vacío` -> `Tablas Magia!D670:D680` (rows=11, cols=1, refs=0)
+- `Conjuros_Luz` -> `Tablas Magia!D6:D46` (rows=41, cols=1, refs=0)
+- `Conjuros` -> `Tablas Magia!D6:D680` (rows=675, cols=1, refs=0)
+- `Conjuros_grimorio` -> `Tablas Magia!D6:D680` (rows=675, cols=1, refs=0)
+- `Tabla_Conjuros` -> `Tablas Magia!D6:Z680` (rows=675, cols=23, refs=78)
+- `Conjuros_Creación` -> `Tablas Magia!D88:D128` (rows=41, cols=1, refs=0)
+- `Mejoras_Aire` -> `Tablas Sheele!C110:C120` (rows=11, cols=1, refs=0)
+- `Mejoras_Agua` -> `Tablas Sheele!C121:C131` (rows=11, cols=1, refs=0)
+- `Mejoras_Fuego` -> `Tablas Sheele!C132:C142` (rows=11, cols=1, refs=0)
+- `Mejoras_Tierra` -> `Tablas Sheele!C143:C153` (rows=11, cols=1, refs=0)
+- `Mejoras_Luz` -> `Tablas Sheele!C154:C164` (rows=11, cols=1, refs=0)
+- `Mejoras_Oscuridad` -> `Tablas Sheele!C165:C175` (rows=11, cols=1, refs=0)
+- `Mejoras_Naturaleza` -> `Tablas Sheele!C176:C186` (rows=11, cols=1, refs=0)
+- `Mejoras_Ilusión` -> `Tablas Sheele!C187:C197` (rows=11, cols=1, refs=0)
+- `Tipo_Sheele` -> `Tablas Sheele!C5:C12` (rows=8, cols=1, refs=0)
+- `MejorasSheele_General` -> `Tablas Sheele!C91:C108` (rows=18, cols=1, refs=0)
+- `Sheele_Vinculada` -> `Tablas Sheele!L4:L6` (rows=3, cols=1, refs=0)
+- `Mejoras_Sheele` -> `Tablas Sheele!M29:M57` (rows=29, cols=1, refs=0)
+- `Bono_IncremTotal` -> `Tablas psiquica!AH62` (rows=1, cols=1, refs=5)
+- `Poderes_Psi_Disponibles` -> `Tablas psiquica!AK6` (rows=1, cols=1, refs=0)
+- `Pod_Psi_Innatos_Disponibles` -> `Tablas psiquica!AL6` (rows=1, cols=1, refs=0)
+- `Poderes_psi` -> `Tablas psiquica!D7:D145` (rows=139, cols=1, refs=1)
+- `Tabla_PoderesPsi` -> `Tablas psiquica!D7:T145` (rows=139, cols=17, refs=102)
