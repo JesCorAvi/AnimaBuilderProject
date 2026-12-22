@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+tmp/
+referencia/
+*.log
+.DS_Store
+Thumbs.db
+playwright-report/
+test-results/
+__pycache__/
+*.pyc
