@@ -1,0 +1,555 @@
+# Formula Spec — `Principal` (637 formulas, 553 unique patterns)
+
+- `T2`..`T3` (x2: T2, T3) = `=Tablas!J1260`  *(cached: 10)*
+- `K4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AD4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `K5` = `=IF(LEN(PDs!E11)<=AM4,PDs!E11,"… /"&RIGHT(PDs!E11,AM4-FIND("/",RIGHT(PDs!E11,AM4))))`  *(cached: None)*
+- `AD5` = `=IF(LEN(PDs!E11)<=AM6,PDs!E11,"… /"&RIGHT(PDs!E11,AM6-FIND("/",RIGHT(PDs!E11,AM6))))`  *(cached: None)*
+- `AI5` = `=$O$6`  *(cached: '0')*
+- `K6` = `=MIN(IF(Raza="Criatura",45,IF(OR(Raza="Jayán",AND(Raza="Turak",COUNTIF(Cercanía_Dragón,"Descomunales"))),24,22)),AS21)`  *(cached: 1)*
+- `L6` = `=IF(Raza="Criatura",VLOOKUP(Tamaño,Tabla_CreaciónSeres,2),IF(AND(OR(Raza="Jayán",AND(Raza="Turak",COUNTIF(Cercanía_Dragón,"Descomunales"))),Tamaño>22),"Grande","Medio"))`  *(cached: 'Medio')*
+- `O6` = `=PDs!R17&IF(Principal!AA27=0,""," + "&Principal!AA27)`  *(cached: '0')*
+- `K7` = `=TipoDeCriatura&IF(AND(TipoDeCriatura="Natural",NOT(Raza=0)),", "&Raza&" ","")&IF(Nephilim="",""," ("&Nephilim&")")&" "&Principal!AB13`  *(cached: 'Natural 10')*
+- `D10` = `=SUM(E11:E18)+COUNTIF(E11:E18,10)&" pts"`  *(cached: '0 pts')*
+- `AJ10` = `=SUM(AJ12:AJ23)+IF(OR(TipoDeCriatura="Ánima",TipoDeCriatura="Ánima, Elemental",TipoDeCriatura="No muerto, Espectro"),100,0)+AJ27`  *(cached: 0)*
+- `G11`..`G18` (x7: G11, G13, G14, G15, G16, G17, G18) = `=MIN(20,MAX(0,AS11+F11))`  *(cached: 0)*
+- `H11`..`H18` (x8: H11, H12, H13, H14, H15, H16, H17, H18) = `=IF(G11<1,0,VLOOKUP(G11,Tablas!$C$14:$D$33,2))`  *(cached: 0)*
+- `J11` = `=MIN(20,IF(COUNTIF(AB42:AE69,"Degeneración")>0,0,AS19+L13))`  *(cached: 0)*
+- `K11` = `=INDEX(Tabla_Regen,M11,3)&INDEX(Tabla_Regen,M11,4)`  *(cached: 'Ninguna')*
+- `M11` = `=MATCH(J11,INDEX(Tabla_Regen,,2),0)`  *(cached: 1)*
+- `N11` = `=PDs!Z188`  *(cached: 20)*
+- `AO11`..`AO18` (x7: AO11, AO13, AO14, AO15, AO16, AO17, AO18) = `=E11+HLOOKUP(D11,Bonos_Raza_Base,2,FALSE)`  *(cached: 0)*
+- `AP11`..`AP18` (x8: AP11, AP12, AP13, AP14, AP15, AP16, AP17, AP18) = `=Tablas!G242`  *(cached: 0)*
+- `AQ11`..`AQ16` (x4: AQ11, AQ12, AQ15, AQ16) = `=AO11+Tablas!F242+AP11+Tablas!J1266`  *(cached: 0)*
+- `AR11`..`AR13` (x2: AR11, AR13) = `=Bono_IncremTotal+IF(ISNUMBER(FIND(D11,PodPsi_IncremHab)),'Tablas psiquica'!$AH$57,FALSE)`  *(cached: 0)*
+- `AS11`..`AS20` (x8: AS11, AS12, AS13, AS14, AS16, AS17, AS18, AS20) = `=IF(AQ11<10,MIN(10,AR11+AQ11)+TRUNC(MAX(0,(AR11+AQ11-10)/2,0)),AQ11+TRUNC(AR11/2,0))`  *(cached: 0)*
+- `AT11` = `=IF(AQ11<10,MIN(10,(AR11-IF(ISNUMBER(FIND(D11,PodPsi_IncremHab)),'Tablas psiquica'!$AH$57,FALSE))+AQ11)+TRUNC(MAX(0,((AR11-IF(ISNUMBER(FIND(D11,PodPsi_IncremHab)),'Tablas psiquica'!$AH$57,FALSE))+AQ11-10)/2,0)),AQ11+TRUNC((AR11-IF(ISNUMBER(FIND(D11,PodPsi_IncremHab)),'Tablas psiquica'!$AH$57,FALSE))/2,0))`  *(cached: 0)*
+- `AU11` = `=E11+AP11>IF(Raza="Criatura",Tablas!$J$1260,11)`  *(cached: False)*
+- `D12` = `=IF(OR($Y$11="Ánima",$Y$11="Ánima, Elemental",$Y$11="No muerto, Espectro"),"-","CON")`  *(cached: 'CON')*
+- `G12` = `=MIN(20,MAX(0,IF(OR(TipoDeCriatura="Ánima",TipoDeCriatura="Ánima, Elemental",TipoDeCriatura="No muerto, Espectro"),POD,AS12+F12)))`  *(cached: 0)*
+- `K12` = `=IF(Tablas!$S$1460=0,INDEX(Tabla_Regen,MATCH(J11,INDEX(Tabla_Regen,,2),0),5),Tablas!$S$1460&" PV al día")`  *(cached: 'Ninguna')*
+- `AI12` = `=IF(AD12="","",VLOOKUP(AD12&IF(AG12="",""," "&AG12),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ12` = `=IF(AD12="","",VLOOKUP(AD12&IF(AG12="",""," "&AG12),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK12` = `=SUBSTITUTE(IF(AD12="","",VLOOKUP(AD12,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM12` = `=AD12&IF(AG12="",""," "&AG12)`  *(cached: None)*
+- `AN12` = `=IF(OR($Y$11="Ánima",$Y$11="Ánima, Elemental",$Y$11="No muerto, Espectro"),"-","CON")`  *(cached: 'CON')*
+- `AO12` = `=IF(OR(TipoDeCriatura="Ánima",TipoDeCriatura="Ánima, Elemental",TipoDeCriatura="No muerto, Espectro"),E17+HLOOKUP(D17,Bonos_Raza_Base,2,FALSE),E12+HLOOKUP(D12,Bonos_Raza_Base,2,FALSE))`  *(cached: 0)*
+- `AR12` = `=Bono_IncremTotal`  *(cached: 0)*
+- `AU12` = `=E12+AP12>IF(Raza="Criatura",Tablas!$J$1260,11)`  *(cached: False)*
+- `AI13` = `=IF(AD13="","",VLOOKUP(AD13&IF(AG13="",""," "&AG13),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ13` = `=IF(AD13="","",VLOOKUP(AD13&IF(AG13="",""," "&AG13),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK13` = `=SUBSTITUTE(IF(AD13="","",VLOOKUP(AD13,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM13` = `=AD13&IF(AG13="",""," "&AG13)`  *(cached: None)*
+- `AQ13` = `=AO13+Tablas!F244+AP13+Tablas!J1268+Tablas!K1800+Tablas!$K$1880`  *(cached: 0)*
+- `AU13` = `=E13+AP13>IF(Raza="Criatura",Tablas!$J$1260,11)`  *(cached: False)*
+- `N14` = `=IF(Tablas!$G$535>0," Endeble con: "&TRUNC(N11/3)&" PVs ","")&IF(Tablas!$G$359>0," Al límite con: "&TRUNC(N11/4)&" PVs ","")`  *(cached: None)*
+- `AB14` = `=IF(TipoDeCriatura="Natural",MAX(Principal!AB13-HLOOKUP("Natura",Bonos_Raza_Base,2,FALSE),0),"-")`  *(cached: 10)*
+- `AI14` = `=IF(AD14="","",VLOOKUP(AD14&IF(AG14="",""," "&AG14),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ14` = `=IF(AD14="","",VLOOKUP(AD14&IF(AG14="",""," "&AG14),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK14` = `=SUBSTITUTE(IF(AD14="","",VLOOKUP(AD14,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM14` = `=AD14&IF(AG14="",""," "&AG14)`  *(cached: None)*
+- `AQ14` = `=AO14+Tablas!F245+AP14+Tablas!J1269+Tablas!$K$1880`  *(cached: 0)*
+- `AR14` = `=Bono_IncremTotal+'Tablas psiquica'!$AH$54`  *(cached: 0)*
+- `AU14` = `=E14+AP14>IF(Raza="Criatura",Tablas!$J$1260,11)`  *(cached: False)*
+- `V15` = `=IF(TipoDeCriatura="Natural",IF(AB14=0,"Sin tirada abierta",IF(AB14>14,"Tirada abierta adicional","")),"")&IF(TipoDeCriatura="Natural",IF(AB14>19,", Núcleo trascendental",""),"")`  *(cached: None)*
+- `AI15` = `=IF(AD15="","",VLOOKUP(AD15&IF(AG15="",""," "&AG15),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ15` = `=IF(AD15="","",VLOOKUP(AD15&IF(AG15="",""," "&AG15),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK15` = `=SUBSTITUTE(IF(AD15="","",VLOOKUP(AD15,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM15` = `=AD15&IF(AG15="",""," "&AG15)`  *(cached: None)*
+- `AS15` = `=AQ15+Tablas!$K$1813+Personalización!$N$91`  *(cached: 0)*
+- `AU15` = `=E15+AP15>IF(Raza="Criatura",Tablas!$J$1261,12)`  *(cached: False)*
+- `J16` = `=MIN(20,IF(J18="",VLOOKUP("Suelo",Tablas!$S$58:$U$64,3,FALSE),VLOOKUP(J18,Tablas!$S$58:$U$64,3,FALSE)))`  *(cached: 1)*
+- `L16` = `=Combate!E16+IF(General!AL31>VALUE(LEFT(General!AH32,LEN(General!AH32)-3)),2,0)+IF(General!AL31>VALUE(LEFT(General!AK32,LEN(General!AK32)-3)),3,0)-TRUNC((IF(Combate!AD14<0,Combate!AD14,0)+IF(Combate!AF14<0,Combate!AF14,0))/20)`  *(cached: 0)*
+- `N16` = `=IF(Incansable,0,AS22)+O18`  *(cached: 0)*
+- `V16` = `=IF(Principal!$AB$13>24,"Poderes de monstruo","")&IF(Principal!$AB$13>29,", Percepción expandida","")&IF(Principal!$AB$13>29,", Control elemental","")&IF(Principal!$AB$13>34,", Influir en la realidad","")&IF(Principal!$AB$13>34,", Inmortal","")&IF(Principal!$AB$13>34,", Presencia","")&IF(Principal!$AB$13>39,", Áuspice","")&IF(Principal!$AB$13>39,", Avatar","")&IF(Principal!$AB$13>44,", Caminar entre mundos","")`  *(cached: None)*
+- `AI16` = `=IF(AD16="","",VLOOKUP(AD16&IF(AG16="",""," "&AG16),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ16` = `=IF(AD16="","",VLOOKUP(AD16&IF(AG16="",""," "&AG16),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK16` = `=SUBSTITUTE(IF(AD16="","",VLOOKUP(AD16,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM16` = `=AD16&IF(AG16="",""," "&AG16)`  *(cached: None)*
+- `AR16` = `=Bono_IncremTotal+'Tablas psiquica'!$AH$59`  *(cached: 0)*
+- `AU16` = `=E16+AP16>IF(Raza="Criatura",Tablas!$J$1261,12)`  *(cached: False)*
+- `K17` = `=IF(J16<1,"",VLOOKUP(J16,Tabla_TipoMovimiento,2))`  *(cached: '< 1 m / asalto')*
+- `AI17` = `=IF(AD17="","",VLOOKUP(AD17&IF(AG17="",""," "&AG17),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ17` = `=IF(AD17="","",VLOOKUP(AD17&IF(AG17="",""," "&AG17),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK17` = `=SUBSTITUTE(IF(AD17="","",VLOOKUP(AD17,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM17` = `=AD17&IF(AG17="",""," "&AG17)`  *(cached: None)*
+- `AQ17` = `=AO17+Tablas!$F$248+AP17+IF(OR(Sheele!O5="",Sheele!O5="No"),0,-1)+Tablas!$J$1272+Tablas!$K$1800+Tablas!$K$1813+Personalización!$O$91+Personalización!$AO$59`  *(cached: 0)*
+- `AU17` = `=E17+AP17>IF(Raza="Criatura",Tablas!$J$1261,12)`  *(cached: False)*
+- `AI18` = `=IF(AD18="","",VLOOKUP(AD18&IF(AG18="",""," "&AG18),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ18` = `=IF(AD18="","",VLOOKUP(AD18&IF(AG18="",""," "&AG18),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK18` = `=SUBSTITUTE(IF(AD18="","",VLOOKUP(AD18,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM18` = `=AD18&IF(AG18="",""," "&AG18)`  *(cached: None)*
+- `AQ18` = `=AO18+Tablas!F249+AP18+Tablas!J1273+Tablas!$K$1800+Tablas!$K$1813+Personalización!$P$91`  *(cached: 0)*
+- `AU18` = `=E18+AP18>IF(Raza="Criatura",Tablas!$J$1261,12)`  *(cached: False)*
+- `C19` = `=IF(COUNTIF($AU$11:$AU$18,TRUE),"Exceso de "&INDEX($AN$11:$AN$18,MATCH(TRUE,$AU$11:$AU$18,0))&" inicial","")`  *(cached: None)*
+- `I19` = `=IF(Combate!AD15=0,"",TRUNC(Combate!AD15/20,0))`  *(cached: None)*
+- `AI19` = `=IF(AD19="","",VLOOKUP(AD19&IF(AG19="",""," "&AG19),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ19` = `=IF(AD19="","",VLOOKUP(AD19&IF(AG19="",""," "&AG19),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK19` = `=SUBSTITUTE(IF(AD19="","",VLOOKUP(AD19,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM19` = `=AD19&IF(AG19="",""," "&AG19)`  *(cached: None)*
+- `AO19` = `=IF(OR(TipoDeCriatura="Entre mundos, Creación",TipoDeCriatura="No muerto",TipoDeCriatura="No muerto, Creación"),0,IF(G12=0,0,VLOOKUP(G12,Tabla_Regen,2))+HLOOKUP("Regeneración",Bonos_Raza_Base,2,FALSE))`  *(cached: 0)*
+- `AQ19` = `=AO19+Tablas!G276*2+Tablas!G277*4+Tablas!G278*6+Tablas!P241`  *(cached: 0)*
+- `AR19` = `='Tablas psiquica'!AH61`  *(cached: 0)*
+- `AS19` = `=MAX(IF(AQ19+AR19>18,MAX(18,AQ19),AQ19+AR19),Tablas!S1446)`  *(cached: 0)*
+- `E20` = `=INDEX(Tabla_Regen,MATCH(Regeneración_final,INDEX(Tabla_Regen,,2),0),6)`  *(cached: None)*
+- `AI20` = `=IF(AD20="","",VLOOKUP(AD20&IF(AG20="",""," "&AG20),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ20` = `=IF(AD20="","",VLOOKUP(AD20&IF(AG20="",""," "&AG20),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK20` = `=SUBSTITUTE(IF(AD20="","",VLOOKUP(AD20,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM20` = `=AD20&IF(AG20="",""," "&AG20)`  *(cached: None)*
+- `AO20` = `=IF(MovimientodeVacío,MAX(AT11+IF(Raza="Criatura",VLOOKUP(Tamaño,Tabla_CreaciónSeres,4),0)),AT11+IF(Raza="Criatura",VLOOKUP(Tamaño,Tabla_CreaciónSeres,4),0))`  *(cached: 0)*
+- `AQ20` = `=AO20+Tablas!$S$1401+Tablas!$G$342*2-L16`  *(cached: 0)*
+- `AR20` = `='Tablas psiquica'!AH56`  *(cached: 0)*
+- `AI21` = `=IF(AD21="","",VLOOKUP(AD21&IF(AG21="",""," "&AG21),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ21` = `=IF(AD21="","",VLOOKUP(AD21&IF(AG21="",""," "&AG21),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK21` = `=SUBSTITUTE(IF(AD21="","",VLOOKUP(AD21,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM21` = `=AD21&IF(AG21="",""," "&AG21)`  *(cached: None)*
+- `AO21` = `=MAX(1,IF(OR(TipoDeCriatura="Ánima", TipoDeCriatura="Ánima, Elemental", TipoDeCriatura="No muerto, Espectro"),E17+AP17,E12+AP12)+E14+AP14-IF(Sexo="Mujer",1,0))+HLOOKUP(AN21,Bonos_Raza_Base,2,FALSE)`  *(cached: 1)*
+- `AQ21` = `=IF(Bono_Tamaño_Criatura+Bono_Tamaño_PCs>0,MIN(Bono_Tamaño_Criatura+Bono_Tamaño_PCs,5),MAX(Bono_Tamaño_Criatura+Bono_Tamaño_PCs,-5))`  *(cached: 0)*
+- `AS21` = `=AO21+AQ21`  *(cached: 1)*
+- `O22`..`O62` (x8: O22, O23, O26, D27, O27, O52, O56, O62) = `=PenNatural`  *(cached: 0)*
+- `Q22` = `=IF(Acrobacias_final="-","-",Acrobacias_final+O22)`  *(cached: -30)*
+- `Y22` = `=IF(AA22=0,"",Raza)`  *(cached: None)*
+- `AA22` = `=IF(Personalización!$L$6="Sin ajuste por Raza",0,IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,7,FALSE)))`  *(cached: 0)*
+- `AI22` = `=IF(AD22="","",VLOOKUP(AD22&IF(AG22="",""," "&AG22),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ22` = `=IF(AD22="","",VLOOKUP(AD22&IF(AG22="",""," "&AG22),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK22` = `=SUBSTITUTE(IF(AD22="","",VLOOKUP(AD22,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM22` = `=AD22&IF(AG22="",""," "&AG22)`  *(cached: None)*
+- `AO22` = `=CON+HLOOKUP(AN22,Bonos_Raza_Base,2,FALSE)`  *(cached: 0)*
+- `AQ22` = `=AO22+3*Tablas!G339+6*Tablas!G340+9*Tablas!G341-Tablas!G533`  *(cached: 0)*
+- `AS22` = `=AQ22+2*Tablas!H1250`  *(cached: 0)*
+- `Q23` = `=IF(Atletismo_final="-","-",Atletismo_final+O23)`  *(cached: -30)*
+- `AB23` = `=IF(Y23="PDs",VLOOKUP(Principal!$AB$13,Tablas!W27:X37,2),0)`  *(cached: 0)*
+- `AI23` = `=IF(AD23="","",VLOOKUP(AD23&IF(AG23="",""," "&AG23),Tabla_HabEsenciales,2,FALSE))`  *(cached: None)*
+- `AJ23` = `=IF(AD23="","",VLOOKUP(AD23&IF(AG23="",""," "&AG23),Tabla_HabEsenciales,3,FALSE))`  *(cached: None)*
+- `AK23` = `=SUBSTITUTE(IF(AD23="","",VLOOKUP(AD23,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM23` = `=AD23&IF(AG23="",""," "&AG23)`  *(cached: None)*
+- `D24` = `=IF(Raza="Criatura",VLOOKUP(Tamaño,Tabla_CreaciónSeres,3),20)+IF(Raza="Nephilim Turak",-10)+IF(Raza="Turak",-20)+IF(AND(L6="Grande",OR(Raza="Turak",Raza="Jayán")),-10,0)+25*Tablas!G315+45*Tablas!G316+60*Tablas!G317-30*Tablas!G527-60*Tablas!G528`  *(cached: 20)*
+- `H24` = `=MAX(HA_final,HA_SinArmas_final)`  *(cached: 0)*
+- `Q24` = `=IF(Montar_final="-","-",Montar_final+O24)`  *(cached: -30)*
+- `AA24` = `=IF(Personalización!$L$7="Sin ajuste por Legados",0,IF(Principal!Y24="No",0,IF(SUM(Tablas!$P$236:$P$266)>0,1,0)))`  *(cached: 0)*
+- `AB24` = `=40*Tablas!P248+80*Tablas!P249+120*Tablas!P250`  *(cached: 0)*
+- `AD24` = `=IF(OR(TipoDeCriatura="Entre mundos, Creación",TipoDeCriatura="No muerto, Creación"),"Exención Física, Regeneración 0, Inmune a Convocatoria",IF(OR(TipoDeCriatura="Ánima",TipoDeCriatura="Ánima, Elemental"),"Invisibilidad, Intangibilidad, Exención Física, Sin Entre la vida y la muerte",IF(TipoDeCriatura="No muerto, Espectro","Invisibilidad, Intangibilidad, Exención Física, Sin Entre la vida y la muerte, Cuerpo espectral por 25 PDs",IF(TipoDeCriatura="No muerto","Exención Física, Regeneración 0",""))))`  *(cached: None)*
+- `D25` = `=Bono_Agi+Bono_Des`  *(cached: 0)*
+- `E25` = `=SUM(D24:D28)`  *(cached: 40)*
+- `I25` = `=Combate!AD15+Combate!AF15`  *(cached: 0)*
+- `O25` = `=PenNatural-MIN(MAX(LlevarArmadura_final-Combate!H16,0)+Combate!H17,0)+Combate!H17`  *(cached: 0)*
+- `Q25` = `=IF(Nadar_final="-","-",Nadar_final+O25)`  *(cached: -30)*
+- `AA25` = `=IF(Personalización!$O$6="Sin ajuste por Artefactos",0,IF(Y25="Sí",1,0))`  *(cached: 0)*
+- `AN25` = `=AND(Personalización!AN15,TipoDeCriatura="Natural")`  *(cached: False)*
+- `D26` = `=HLOOKUP("Turno",Bonos_Cat_Base,2,FALSE)`  *(cached: 0)*
+- `E26` = `=$D$29+$D$30`  *(cached: 0)*
+- `F26` = `=IF(HP_final>HE_final,"H. Parada:","H. Esquiva:")`  *(cached: 'H. Esquiva:')*
+- `H26` = `=MAX(HP_final,HE_final,HD_SinArmas_final)`  *(cached: 0)*
+- `Q26` = `=IF(Trepar_final="-","-",Trepar_final+O26)`  *(cached: -30)*
+- `AA26` = `=IF(Personalización!$O$7="Sin ajuste por PDs",0,ROUNDUP((AB27-AB22-AB23-AB24-AB25)/100,0))`  *(cached: 0)*
+- `AN26` = `=AB13<AP26`  *(cached: False)*
+- `AP26` = `=IF(OR(Tablas!J1801>0,Tablas!J1815>0,(AND(Raza="Ebudan",SueAman="Cumplido",Personalización!E52="Sí"))),30,0)`  *(cached: 0)*
+- `Q27` = `=IF(Saltar_final="-","-",Saltar_final+O27)`  *(cached: -30)*
+- `V27` = `=IF(COUNTA(Personalización!$L$6:$Q$7)>0,"Sin ajuste(s)","")`  *(cached: None)*
+- `AA27` = `=SUM(AA22:AA26)`  *(cached: 0)*
+- `AB27` = `=SUM(AB22:AB26)+50*Tablas!G352+100*Tablas!G353+150*Tablas!G354+Tablas!K1889`  *(cached: 0)*
+- `AJ27` = `=IF(Principal!Y14="No",0,IF(Principal!E11>0,VLOOKUP(Principal!E11,Tabla_BonoStats,3),0)+IF(Principal!E12>0,VLOOKUP(Principal!E12,Tabla_BonoStats,3),0)+IF(Principal!E13>0,VLOOKUP(Principal!E13,Tabla_BonoStats,3),0)+IF(Principal!E14>0,VLOOKUP(Principal!E14,Tabla_BonoStats,3),0)+IF(Principal!E15>0,VLOOKUP(Principal!E15,Tabla_BonoStats,3),0)+IF(Principal!E16>0,VLOOKUP(Principal!E16,Tabla_BonoStats,3),0)+IF(Principal!E17>0,VLOOKUP(Principal!E17,Tabla_BonoStats,3),0)+IF(Principal!E18>0,VLOOKUP(Principal!E18,Tabla_BonoStats,3),0))`  *(cached: 0)*
+- `D28` = `=20+Tablas!$S$1268`  *(cached: 20)*
+- `H28` = `=LlevarArmadura_final`  *(cached: 0)*
+- `Q28` = `=IF(Pilotar_final="-","-",Pilotar_final+O28)`  *(cached: -30)*
+- `D29` = `=IF(Ki!P40="-",10,0)+'Tablas psiquica'!$AH$58`  *(cached: 0)*
+- `Q29` = `=IF(Estilo_final="-","-",Estilo_final+O29)`  *(cached: -30)*
+- `F30` = `=IF(Tablas!G526>0,"Arma exclusiva:","Arma desarrollada:")`  *(cached: 'Arma desarrollada:')*
+- `I30` = `=IF(Tablas!H1446>0,"Sin Pen. por Dolor",IF(Tablas!$G$532>0,IF(OR(Tablas!$G$334>0,Ki!$P$57="-"),"x1/2 Pen. por Cansancio","x2 Pen. por Dolor"),IF(Tablas!$G$533>0,IF(OR(Tablas!$G$334>0,Ki!$P$57="-"),"x1/2 Pen. por Dolor","x2 Pen. por Cansancio"),IF(AND(Tablas!$G$334>0,Ki!$P$57="-"),"x1/3 Penalizadores",IF(OR(Tablas!$G$334>0,Ki!$P$57="-"),"x1/2 Penalizadores","")))))`  *(cached: None)*
+- `Q30` = `=IF(Intimidar_final="-","-",Intimidar_final+O30)`  *(cached: -30)*
+- `V30` = `=IF(Raza="","",VLOOKUP(Raza,Tabla_Razas,20,FALSE))`  *(cached: None)*
+- `AF30` = `=Tablas!R267`  *(cached: None)*
+- `D31` = `=$E$25+IF(AND(FALSE,$E$25+$E$26>200),(200+$E$26-$E$25)/2,$E$26)+IF(Mod_ATA<0,TRUNC(Mod_ATA/2,0),0)`  *(cached: 40)*
+- `Q31` = `=IF(Liderazgo_final="-","-",Liderazgo_final+O31)`  *(cached: -30)*
+- `J32` = `=VLOOKUP(G13+G11,Tabla_NumAcciones,2)`  *(cached: 1)*
+- `Q32` = `=IF(Persuasión_final="-","-",Persuasión_final+O32)`  *(cached: -30)*
+- `AN32` = `=IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36",Lista_VentajasComun)`  *(cached: 'Tablas!$C$257:$C$397')*
+- `AT32` = `=IF(SUM(Tablas!$I$1104:$I$1115)>0,"+20 RM afín y -20 RM opuesta: Des. elemental","")`  *(cached: None)*
+- `Q33` = `=IF(Comercio_final="-","-",Comercio_final+O33)`  *(cached: -30)*
+- `AN33` = `=IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36",IF(AND(Don,Psíquico),"Lista_VentajasDonYPsi",IF(Don,"Lista_VentajasDon",IF(Psíquico,"Lista_VentajasPsi","$AO$37"))))`  *(cached: '$AO$37')*
+- `AT33` = `=IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),"+20 Resistencias afines y -20 opuestas: Elemental","")`  *(cached: None)*
+- `J34` = `=IF(AND(Raza="Criatura",AN39),0,3)+J49-Tablas!C234+IF(Y23="PDs",0,IF($AB$13=0,0,VLOOKUP($AB$13,Tabla_Gnosis,3,FALSE)))`  *(cached: 3)*
+- `Q34` = `=IF(Callejeo_final="-","-",Callejeo_final+O34)`  *(cached: -30)*
+- `AN34` = `=IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36","Lista_VentajasTrasfondo")`  *(cached: 'Lista_VentajasTrasfondo')*
+- `AT34` = `=IF(ISNUMBER(SEARCH("Afinidad Elemental",AF30)),"+20 Resistencias afines: Legado","")`  *(cached: None)*
+- `Q35` = `=IF(Etiqueta_final="-","-",Etiqueta_final+O35)`  *(cached: -30)*
+- `AF35` = `=IF(ISNUMBER(SEARCH("Afinidad Elemental",AF30)),"+10 Daño base ataques elemento afín","")`  *(cached: None)*
+- `AN35` = `=IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36","Lista_LegadosSangre")`  *(cached: 'Lista_LegadosSangre')*
+- `AT35` = `=IF(Tablas!$P$241>0,"+10 RF ante críticos: Toa","")`  *(cached: None)*
+- `O36`..`O37` (x2: O36, O37) = `=IF(Combate!$C$15=0,0,VLOOKUP(Combate!$C$15,Tabla_Yelmos,3,FALSE))`  *(cached: 0)*
+- `Q36` = `=IF(Advertir_final="-","-",Advertir_final+O36)`  *(cached: -30)*
+- `AN36` = `=OR(ISNUMBER(SEARCH("Don",$C35&$C36&$C37&$C38&$C39&$C40&$C41&$C42)),Tablas!H1251>0)`  *(cached: False)*
+- `AT36` = `=IF(AT32<>"",AT32&", ","")&IF(AT33<>"",AT33&", ","")&IF(AT34<>"",AT34&", ","")&IF(AT35<>"",AT35&", ","")`  *(cached: None)*
+- `Q37` = `=IF(Buscar_final="-","-",Buscar_final+O37)`  *(cached: -30)*
+- `V37` = `=IF(Nephilim="","",VLOOKUP(Nephilim,Tabla_Razas,20,FALSE))`  *(cached: None)*
+- `AN37` = `=OR(ISNUMBER(SEARCH("psiquica",$C35&$C36&$C37&$C38&$C39&$C40&$C41&$C42)),Tablas!H1252>0,Tablas!H1253>0)`  *(cached: False)*
+- `Q38` = `=IF(Rastrear_final="-","-",Rastrear_final+O38)`  *(cached: -30)*
+- `AN38` = `=IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36",Lista_Desventajas)`  *(cached: 'Tablas!$C$499:$C$555')*
+- `Q39` = `=IF(Animales_final="-","-",Animales_final+O39)`  *(cached: -30)*
+- `V39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,22,FALSE))`  *(cached: 0)*
+- `W39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,25,FALSE))`  *(cached: 0)*
+- `X39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,28,FALSE))`  *(cached: 0)*
+- `Y39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,31,FALSE))`  *(cached: 0)*
+- `Z39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,34,FALSE))`  *(cached: 0)*
+- `AA39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,37,FALSE))`  *(cached: 0)*
+- `AB39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,40,FALSE))`  *(cached: 0)*
+- `AC39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,43,FALSE))`  *(cached: 0)*
+- `AD39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,46,FALSE))`  *(cached: 0)*
+- `AE39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,49,FALSE))`  *(cached: 0)*
+- `AF39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,52,FALSE))`  *(cached: 0)*
+- `AG39` = `=IF(Raza=0,0,VLOOKUP(Raza,Tabla_Razas,55,FALSE))`  *(cached: 0)*
+- `AN39` = `=Personalización!F9<>"Sí (No oficial)"`  *(cached: True)*
+- `Q40` = `=IF(Ciencia_final="-","-",Ciencia_final+O40)`  *(cached: '-')*
+- `AJ40` = `=IF(ISNUMBER(SUM(AJ42:AJ69)+AJ70),SUM(AJ42:AJ69)+AJ70,0)`  *(cached: 0)*
+- `Q41` = `=IF(Ley_final="-","-",Ley_final+O41)`  *(cached: -30)*
+- `AS41` = `=AK44`  *(cached: None)*
+- `Q42` = `=IF(Herbolaria_final="-","-",Herbolaria_final+O42)`  *(cached: -30)*
+- `S42` = `=IF(V42="",MAX($S$41:S41)+1,0)`  *(cached: 1)*
+- `T42` = `=IF(V42="",0,MAX($T$41:T41)+1)`  *(cached: 0)*
+- `U42` = `=IF(V42="",Tablas!A1,V42&1)`  *(cached: 1)*
+- `AI42` = `=IF(AB42="","",IFERROR(VLOOKUP(AO42,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ42` = `=IF(AB42=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO42,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO42,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO42,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO42,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO42,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK42` = `=SUBSTITUTE(IF(AB42="","",VLOOKUP(AB42,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM42` = `=IF(AB42="","",AB42)`  *(cached: None)*
+- `AN42`..`AN69` (x28: AN42, AN43, AN44, AN45, AN46, AN47, AN48, AN49...) = `=V42&AM42`  *(cached: None)*
+- `AO42` = `=AB42&IF(AF42="",""," "&AF42)`  *(cached: None)*
+- `AP42` = `=COUNTIF($AN$41:AN41,V42&AB42&"*")`  *(cached: 1)*
+- `AT42` = `=IF(AD12="","",AD12&IF(AG12="",""," ("&AG12&")"))`  *(cached: None)*
+- `Q43` = `=IF(Historia_final="-","-",Historia_final+O43)`  *(cached: '-')*
+- `S43` = `=IF(V43="",MAX($S$41:S42)+1,0)`  *(cached: 2)*
+- `T43` = `=IF(V43="",0,MAX($T$41:T42)+1)`  *(cached: 0)*
+- `U43` = `=IF(V43="",Tablas!A2,IF(COUNTIF(V$42:V42,V43)>0,V43&COUNTIF(V$42:V42,V43)+1,V43&1))`  *(cached: 2)*
+- `AI43` = `=IF(AB43="","",IFERROR(VLOOKUP(AO43,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ43` = `=IF(AB43=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO43,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO43,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO43,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO43,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO43,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK43` = `=SUBSTITUTE(IF(AB43="","",VLOOKUP(AB43,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM43` = `=IF(AB43="","",AB43)`  *(cached: None)*
+- `AO43` = `=AB43&IF(AF43="",""," "&AF43)`  *(cached: None)*
+- `AP43` = `=COUNTIF($AN$41:AN42,V43&AB43&"*")`  *(cached: 2)*
+- `AQ43` = `=IF(A48="","",VLOOKUP(A48,Tablas!$E$498:$J$564,6,FALSE))`  *(cached: None)*
+- `AS43` = `=IF(C51="","",VLOOKUP(C51,Tablas!$E$498:$J$564,6,FALSE))`  *(cached: None)*
+- `AT43` = `=IF(AD13="","",AD13&IF(AG13="",""," ("&AG13&")"))`  *(cached: None)*
+- `Q44` = `=IF(Tactica_final="-","-",Tactica_final+O44)`  *(cached: -30)*
+- `S44` = `=IF(V44="",MAX($S$41:S43)+1,0)`  *(cached: 3)*
+- `T44` = `=IF(V44="",0,MAX($T$41:T43)+1)`  *(cached: 0)*
+- `U44` = `=IF(V44="",Tablas!A3,IF(COUNTIF(V$42:V43,V44)>0,V44&COUNTIF(V$42:V43,V44)+1,V44&1))`  *(cached: 3)*
+- `AI44` = `=IF(AB44="","",IFERROR(VLOOKUP(AO44,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ44` = `=IF(AB44=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO44,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO44,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO44,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO44,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO44,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK44` = `=SUBSTITUTE(IF(AB44="","",VLOOKUP(AB44,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM44` = `=IF(AB44="","",AB44)`  *(cached: None)*
+- `AO44` = `=AB44&IF(AF44="",""," "&AF44)`  *(cached: None)*
+- `AP44` = `=COUNTIF($AN$41:AN43,V44&AB44&"*")`  *(cached: 3)*
+- `AQ44` = `=IF(A49="","",VLOOKUP(A49,Tablas!$E$498:$J$564,6,FALSE))`  *(cached: None)*
+- `AS44` = `=IF(C52="","",VLOOKUP(C52,Tablas!$E$498:$J$564,6,FALSE))`  *(cached: None)*
+- `AT44` = `=IF(AD14="","",AD14&IF(AG14="",""," ("&AG14&")"))`  *(cached: None)*
+- `Q45` = `=IF(Medicina_final="-","-",Medicina_final+O45)`  *(cached: '-')*
+- `S45` = `=IF(V45="",MAX($S$41:S44)+1,0)`  *(cached: 4)*
+- `T45` = `=IF(V45="",0,MAX($T$41:T44)+1)`  *(cached: 0)*
+- `U45` = `=IF(V45="",Tablas!A4,IF(COUNTIF(V$42:V44,V45)>0,V45&COUNTIF(V$42:V44,V45)+1,V45&1))`  *(cached: 4)*
+- `AI45` = `=IF(AB45="","",IFERROR(VLOOKUP(AO45,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ45` = `=IF(AB45=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO45,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO45,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO45,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO45,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO45,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK45` = `=SUBSTITUTE(IF(AB45="","",VLOOKUP(AB45,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM45` = `=IF(AB45="","",AB45)`  *(cached: None)*
+- `AO45` = `=AB45&IF(AF45="",""," "&AF45)`  *(cached: None)*
+- `AP45` = `=COUNTIF($AN$41:AN44,V45&AB45&"*")`  *(cached: 4)*
+- `AS45` = `=IF(C53="","",VLOOKUP(C53,Tablas!$E$498:$J$564,6,FALSE))`  *(cached: None)*
+- `AT45` = `=IF(AD15="","",AD15&IF(AG15="",""," ("&AG15&")"))`  *(cached: None)*
+- `Q46` = `=IF(Memorizar_final="-","-",Memorizar_final+O46)`  *(cached: -30)*
+- `S46` = `=IF(V46="",MAX($S$41:S45)+1,0)`  *(cached: 5)*
+- `T46` = `=IF(V46="",0,MAX($T$41:T45)+1)`  *(cached: 0)*
+- `U46` = `=IF(V46="",Tablas!A5,IF(COUNTIF(V$42:V45,V46)>0,V46&COUNTIF(V$42:V45,V46)+1,V46&1))`  *(cached: 5)*
+- `AI46` = `=IF(AB46="","",IFERROR(VLOOKUP(AO46,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ46` = `=IF(AB46=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO46,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO46,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO46,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO46,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO46,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK46` = `=SUBSTITUTE(IF(AB46="","",VLOOKUP(AB46,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM46` = `=IF(AB46="","",AB46)`  *(cached: None)*
+- `AO46` = `=AB46&IF(AF46="",""," "&AF46)`  *(cached: None)*
+- `AP46` = `=COUNTIF($AN$41:AN45,V46&AB46&"*")`  *(cached: 5)*
+- `AT46` = `=IF(AD16="","",AD16&IF(AG16="",""," ("&AG16&")"))`  *(cached: None)*
+- `Q47` = `=IF(Navegación_final="-","-",Navegación_final+O47)`  *(cached: -30)*
+- `S47` = `=IF(V47="",MAX($S$41:S46)+1,0)`  *(cached: 6)*
+- `T47` = `=IF(V47="",0,MAX($T$41:T46)+1)`  *(cached: 0)*
+- `U47` = `=IF(V47="",Tablas!A6,IF(COUNTIF(V$42:V46,V47)>0,V47&COUNTIF(V$42:V46,V47)+1,V47&1))`  *(cached: 6)*
+- `AI47` = `=IF(AB47="","",IFERROR(VLOOKUP(AO47,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ47` = `=IF(AB47=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO47,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO47,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO47,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO47,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO47,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK47` = `=SUBSTITUTE(IF(AB47="","",VLOOKUP(AB47,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM47` = `=IF(AB47="","",AB47)`  *(cached: None)*
+- `AO47` = `=AB47&IF(AF47="",""," "&AF47)`  *(cached: None)*
+- `AP47` = `=COUNTIF($AN$41:AN46,V47&AB47&"*")`  *(cached: 6)*
+- `AT47` = `=IF(AD17="","",AD17&IF(AG17="",""," ("&AG17&")"))`  *(cached: None)*
+- `J48` = `=TRUNC(Nivel_Total/2)+IF(Nivel_Total>=16,(TRUNC((Nivel_Total-14)/2)^2+TRUNC((Nivel_Total-14)/2))/2)-SUM($H$50:$H$53,$J$50:$J$53)-$J$49`  *(cached: 0)*
+- `Q48` = `=IF(Ocultismo_final="-","-",Ocultismo_final+O48)`  *(cached: -30)*
+- `S48` = `=IF(V48="",MAX($S$41:S47)+1,0)`  *(cached: 7)*
+- `T48` = `=IF(V48="",0,MAX($T$41:T47)+1)`  *(cached: 0)*
+- `U48` = `=IF(V48="",Tablas!A7,IF(COUNTIF(V$42:V47,V48)>0,V48&COUNTIF(V$42:V47,V48)+1,V48&1))`  *(cached: 7)*
+- `AI48` = `=IF(AB48="","",IFERROR(VLOOKUP(AO48,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ48` = `=IF(AB48=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO48,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO48,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO48,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO48,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO48,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK48` = `=SUBSTITUTE(IF(AB48="","",VLOOKUP(AB48,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM48` = `=IF(AB48="","",AB48)`  *(cached: None)*
+- `AO48` = `=AB48&IF(AF48="",""," "&AF48)`  *(cached: None)*
+- `AP48` = `=COUNTIF($AN$41:AN47,V48&AB48&"*")`  *(cached: 7)*
+- `AT48` = `=IF(AD18="","",AD18&IF(AG18="",""," ("&AG18&")"))`  *(cached: None)*
+- `Q49` = `=IF(Tasación_final="-","-",Tasación_final+O49)`  *(cached: '-')*
+- `S49` = `=IF(V49="",MAX($S$41:S48)+1,0)`  *(cached: 8)*
+- `T49` = `=IF(V49="",0,MAX($T$41:T48)+1)`  *(cached: 0)*
+- `U49` = `=IF(V49="",Tablas!A8,IF(COUNTIF(V$42:V48,V49)>0,V49&COUNTIF(V$42:V48,V49)+1,V49&1))`  *(cached: 8)*
+- `AI49` = `=IF(AB49="","",IFERROR(VLOOKUP(AO49,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ49` = `=IF(AB49=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO49,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO49,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO49,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO49,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO49,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK49` = `=SUBSTITUTE(IF(AB49="","",VLOOKUP(AB49,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM49` = `=IF(AB49="","",AB49)`  *(cached: None)*
+- `AO49` = `=AB49&IF(AF49="",""," "&AF49)`  *(cached: None)*
+- `AP49` = `=COUNTIF($AN$41:AN48,V49&AB49&"*")`  *(cached: 8)*
+- `AT49` = `=IF(AD19="","",AD19&IF(AG19="",""," ("&AG19&")"))`  *(cached: None)*
+- `Q50` = `=IF(V.Mágica_final="-","-",V.Mágica_final+O50)`  *(cached: '-')*
+- `S50` = `=IF(V50="",MAX($S$41:S49)+1,0)`  *(cached: 9)*
+- `T50` = `=IF(V50="",0,MAX($T$41:T49)+1)`  *(cached: 0)*
+- `U50` = `=IF(V50="",Tablas!A9,IF(COUNTIF(V$42:V49,V50)>0,V50&COUNTIF(V$42:V49,V50)+1,V50&1))`  *(cached: 9)*
+- `AI50` = `=IF(AB50="","",IFERROR(VLOOKUP(AO50,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ50` = `=IF(AB50=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO50,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO50,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO50,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO50,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO50,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK50` = `=SUBSTITUTE(IF(AB50="","",VLOOKUP(AB50,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM50` = `=IF(AB50="","",AB50)`  *(cached: None)*
+- `AO50` = `=AB50&IF(AF50="",""," "&AF50)`  *(cached: None)*
+- `AP50` = `=COUNTIF($AN$41:AN49,V50&AB50&"*")`  *(cached: 9)*
+- `AT50` = `=IF(AD20="","",AD20&IF(AG20="",""," ("&AG20&")"))`  *(cached: None)*
+- `Q51` = `=IF(Frialdad_final="-","-",Frialdad_final+O51)`  *(cached: -30)*
+- `S51` = `=IF(V51="",MAX($S$41:S50)+1,0)`  *(cached: 10)*
+- `T51` = `=IF(V51="",0,MAX($T$41:T50)+1)`  *(cached: 0)*
+- `U51` = `=IF(V51="",Tablas!A10,IF(COUNTIF(V$42:V50,V51)>0,V51&COUNTIF(V$42:V50,V51)+1,V51&1))`  *(cached: 10)*
+- `AI51` = `=IF(AB51="","",IFERROR(VLOOKUP(AO51,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ51` = `=IF(AB51=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO51,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO51,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO51,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO51,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO51,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK51` = `=SUBSTITUTE(IF(AB51="","",VLOOKUP(AB51,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM51` = `=IF(AB51="","",AB51)`  *(cached: None)*
+- `AO51` = `=AB51&IF(AF51="",""," "&AF51)`  *(cached: None)*
+- `AP51` = `=COUNTIF($AN$41:AN50,V51&AB51&"*")`  *(cached: 10)*
+- `AT51` = `=IF(AD21="","",AD21&IF(AG21="",""," ("&AG21&")"))`  *(cached: None)*
+- `Q52` = `=IF(P.Fuerza_final="-","-",P.Fuerza_final+O52)`  *(cached: -30)*
+- `S52` = `=IF(V52="",MAX($S$41:S51)+1,0)`  *(cached: 11)*
+- `T52` = `=IF(V52="",0,MAX($T$41:T51)+1)`  *(cached: 0)*
+- `U52` = `=IF(V52="",Tablas!A11,IF(COUNTIF(V$42:V51,V52)>0,V52&COUNTIF(V$42:V51,V52)+1,V52&1))`  *(cached: 11)*
+- `AI52` = `=IF(AB52="","",IFERROR(VLOOKUP(AO52,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ52` = `=IF(AB52=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO52,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO52,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO52,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO52,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO52,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK52` = `=SUBSTITUTE(IF(AB52="","",VLOOKUP(AB52,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM52` = `=IF(AB52="","",AB52)`  *(cached: None)*
+- `AO52` = `=AB52&IF(AF52="",""," "&AF52)`  *(cached: None)*
+- `AP52` = `=COUNTIF($AN$41:AN51,V52&AB52&"*")`  *(cached: 11)*
+- `AT52` = `=IF(AD22="","",AD22&IF(AG22="",""," ("&AG22&")"))`  *(cached: None)*
+- `Q53` = `=IF(Res.Dolor_final="-","-",Res.Dolor_final+O53)`  *(cached: -30)*
+- `S53` = `=IF(V53="",MAX($S$41:S52)+1,0)`  *(cached: 12)*
+- `T53` = `=IF(V53="",0,MAX($T$41:T52)+1)`  *(cached: 0)*
+- `U53` = `=IF(V53="",Tablas!A12,IF(COUNTIF(V$42:V52,V53)>0,V53&COUNTIF(V$42:V52,V53)+1,V53&1))`  *(cached: 12)*
+- `AI53` = `=IF(AB53="","",IFERROR(VLOOKUP(AO53,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ53` = `=IF(AB53=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO53,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO53,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO53,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO53,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO53,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK53` = `=SUBSTITUTE(IF(AB53="","",VLOOKUP(AB53,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM53` = `=IF(AB53="","",AB53)`  *(cached: None)*
+- `AO53` = `=AB53&IF(AF53="",""," "&AF53)`  *(cached: None)*
+- `AP53` = `=COUNTIF($AN$41:AN52,V53&AB53&"*")`  *(cached: 12)*
+- `AT53` = `=IF(AD23="","",AD23&IF(AG23="",""," ("&AG23&")"))`  *(cached: None)*
+- `C54` = `=IF(F54<=0,"",IF(COUNTIF(Principal!$AS$43:$AS$45,"Trasfondo")>0,"PC exclusivos trasfondo",""))`  *(cached: None)*
+- `F54` = `=-Tablas!$F$234`  *(cached: 0)*
+- `G54` = `=IF(J54<=0,"",IF(AND(COUNTIF(Principal!$AS$43:$AS$45,"Don")>0,COUNTIF(Principal!$AS$43:$AS$45,"Psiquicos")>0),"PC exclusivos Don/Psíquicos",IF(COUNTIF(Principal!$AS$43:$AS$45,"Don")>0,"PC exclusivos Don",IF(COUNTIF(Principal!$AS$43:$AS$45,"Psiquicos")>0,"PC exclusivos Psíquica",""))))`  *(cached: None)*
+- `J54` = `=-Tablas!E234`  *(cached: 0)*
+- `Q54` = `=IF(Cerrajería_final="-","-",Cerrajería_final+O54)`  *(cached: -30)*
+- `S54` = `=IF(V54="",MAX($S$41:S53)+1,0)`  *(cached: 13)*
+- `T54` = `=IF(V54="",0,MAX($T$41:T53)+1)`  *(cached: 0)*
+- `U54` = `=IF(V54="",Tablas!A13,IF(COUNTIF(V$42:V53,V54)>0,V54&COUNTIF(V$42:V53,V54)+1,V54&1))`  *(cached: 13)*
+- `AI54` = `=IF(AB54="","",IFERROR(VLOOKUP(AO54,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ54` = `=IF(AB54=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO54,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO54,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO54,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO54,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO54,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK54` = `=SUBSTITUTE(IF(AB54="","",VLOOKUP(AB54,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM54` = `=IF(AB54="","",AB54)`  *(cached: None)*
+- `AO54` = `=AB54&IF(AF54="",""," "&AF54)`  *(cached: None)*
+- `AP54` = `=COUNTIF($AN$41:AN53,V54&AB54&"*")`  *(cached: 13)*
+- `C55` = `=_xlfn.TEXTJOIN(", ", TRUE, C51:F53)`  *(cached: None)*
+- `D55` = `=_xlfn.TEXTJOIN(", ", TRUE, C35:F42)`  *(cached: None)*
+- `E55` = `=_xlfn.TEXTJOIN(", ", TRUE, C43:F49)`  *(cached: None)*
+- `F55` = `=_xlfn.TEXTJOIN(", ", TRUE, G35:J40)`  *(cached: None)*
+- `G55` = `=_xlfn.TEXTJOIN(", ", TRUE, G41:J47)`  *(cached: None)*
+- `Q55` = `=IF(Disfraz_final="-","-",Disfraz_final+O55)`  *(cached: -30)*
+- `S55` = `=IF(V55="",MAX($S$41:S54)+1,0)`  *(cached: 14)*
+- `T55` = `=IF(V55="",0,MAX($T$41:T54)+1)`  *(cached: 0)*
+- `U55` = `=IF(V55="",Tablas!A14,IF(COUNTIF(V$42:V54,V55)>0,V55&COUNTIF(V$42:V54,V55)+1,V55&1))`  *(cached: 14)*
+- `AI55` = `=IF(AB55="","",IFERROR(VLOOKUP(AO55,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ55` = `=IF(AB55=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO55,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO55,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO55,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO55,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO55,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK55` = `=SUBSTITUTE(IF(AB55="","",VLOOKUP(AB55,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM55` = `=IF(AB55="","",AB55)`  *(cached: None)*
+- `AO55` = `=AB55&IF(AF55="",""," "&AF55)`  *(cached: None)*
+- `AP55` = `=COUNTIF($AN$41:AN54,V55&AB55&"*")`  *(cached: 14)*
+- `Q56` = `=IF(Ocultarse_final="-","-",Ocultarse_final+O56)`  *(cached: -30)*
+- `S56` = `=IF(V56="",MAX($S$41:S55)+1,0)`  *(cached: 15)*
+- `T56` = `=IF(V56="",0,MAX($T$41:T55)+1)`  *(cached: 0)*
+- `U56` = `=IF(V56="",Tablas!A15,IF(COUNTIF(V$42:V55,V56)>0,V56&COUNTIF(V$42:V55,V56)+1,V56&1))`  *(cached: 15)*
+- `AI56` = `=IF(AB56="","",IFERROR(VLOOKUP(AO56,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ56` = `=IF(AB56=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO56,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO56,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO56,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO56,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO56,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK56` = `=SUBSTITUTE(IF(AB56="","",VLOOKUP(AB56,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM56` = `=IF(AB56="","",AB56)`  *(cached: None)*
+- `AO56` = `=AB56&IF(AF56="",""," "&AF56)`  *(cached: None)*
+- `AP56` = `=COUNTIF($AN$41:AN55,V56&AB56&"*")`  *(cached: 15)*
+- `AT56` = `=Tablas!$L$2067`  *(cached: None)*
+- `F57` = `=IF(SUM(PDs!$S$7:$S$16)=0,20,25+(SUM(PDs!$S$7:$S$16)*5))`  *(cached: 20)*
+- `J57` = `=F57+I57`  *(cached: 20)*
+- `Q57` = `=IF(Robo_final="-","-",Robo_final+O57)`  *(cached: -30)*
+- `S57` = `=IF(V57="",MAX($S$41:S56)+1,0)`  *(cached: 16)*
+- `T57` = `=IF(V57="",0,MAX($T$41:T56)+1)`  *(cached: 0)*
+- `U57` = `=IF(V57="",Tablas!A16,IF(COUNTIF(V$42:V56,V57)>0,V57&COUNTIF(V$42:V56,V57)+1,V57&1))`  *(cached: 16)*
+- `AI57` = `=IF(AB57="","",IFERROR(VLOOKUP(AO57,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ57` = `=IF(AB57=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO57,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO57,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO57,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO57,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO57,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK57` = `=SUBSTITUTE(IF(AB57="","",VLOOKUP(AB57,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM57` = `=IF(AB57="","",AB57)`  *(cached: None)*
+- `AO57` = `=AB57&IF(AF57="",""," "&AF57)`  *(cached: None)*
+- `AP57` = `=COUNTIF($AN$41:AN56,V57&AB57&"*")`  *(cached: 16)*
+- `AT57` = `=Tablas!$O$2067`  *(cached: None)*
+- `F58`..`F62` (x5: F58, F59, F60, F61, F62) = `=$F$57`  *(cached: 20)*
+- `G58`..`G60` (x3: G58, G59, G60) = `=$H$12`  *(cached: 0)*
+- `H58`..`H62` (x5: H58, H59, H60, H61, H62) = `=IF(Raza=0,0,IF(Nephilim=0,VLOOKUP(Raza,Tabla_Razas,Tablas!A2,FALSE),IF(SIGN(VLOOKUP(Raza,Tabla_Razas,Tablas!A2,FALSE))=SIGN(VLOOKUP(Nephilim,Tabla_Razas,Tablas!A2,FALSE)),SIGN(VLOOKUP(Raza,Tabla_Razas,Tablas!A2,FALSE))*MAX(ABS(VLOOKUP(Raza,Tabla_Razas,Tablas!A2,FALSE)),ABS(VLOOKUP(Nephilim,Tabla_Razas,Tablas!A2,FALSE))),SUM(VLOOKUP(Raza,Tabla_Razas,Tablas!A2,FALSE),VLOOKUP(Nephilim,Tabla_Razas,Tablas!A2,FALSE)))))`  *(cached: 0)*
+- `J58` = `=TRUNC((SUM(F58:I58)+IF(Dominiofísico,10,0)+IF(CuerpodeVacío,20,0)+Tablas!$G$267*25+Tablas!$G$268*50+Tablas!$K$1768+Tablas!$K$1834+Tablas!$S$1418+'Tablas psiquica'!$AH$60)*IF(Tablas!$G$514>0,0.5,1),0)`  *(cached: 20)*
+- `O58` = `=PenNatural-MIN(MAX(LlevarArmadura_final-Combate!H16,0)+Combate!H17,0)+MIN(Combate!H17+MAX(LlevarArmadura_final-Combate!H16,0),ROUNDDOWN(Combate!H17/2,0))`  *(cached: 0)*
+- `Q58` = `=IF(Sigilo_final="-","-",Sigilo_final+O58)`  *(cached: -30)*
+- `S58` = `=IF(V58="",MAX($S$41:S57)+1,0)`  *(cached: 17)*
+- `T58` = `=IF(V58="",0,MAX($T$41:T57)+1)`  *(cached: 0)*
+- `U58` = `=IF(V58="",Tablas!A17,IF(COUNTIF(V$42:V57,V58)>0,V58&COUNTIF(V$42:V57,V58)+1,V58&1))`  *(cached: 17)*
+- `AI58` = `=IF(AB58="","",IFERROR(VLOOKUP(AO58,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ58` = `=IF(AB58=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO58,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO58,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO58,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO58,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO58,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK58` = `=SUBSTITUTE(IF(AB58="","",VLOOKUP(AB58,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM58` = `=IF(AB58="","",AB58)`  *(cached: None)*
+- `AO58` = `=AB58&IF(AF58="",""," "&AF58)`  *(cached: None)*
+- `AP58` = `=COUNTIF($AN$41:AN57,V58&AB58&"*")`  *(cached: 17)*
+- `AT58` = `=Tablas!$R$2067`  *(cached: None)*
+- `J59` = `=TRUNC((SUM(F59:I59)+IF(CuerpodeVacío,20,0)+Tablas!$G$267*25+Tablas!$G$268*50+Tablas!$K$1768+Tablas!S1419)*IF(Tablas!$G$508>0,0.5,1),0)`  *(cached: 20)*
+- `Q59` = `=IF(Trampería_final="-","-",Trampería_final+O59)`  *(cached: -30)*
+- `S59` = `=IF(V59="",MAX($S$41:S58)+1,0)`  *(cached: 18)*
+- `T59` = `=IF(V59="",0,MAX($T$41:T58)+1)`  *(cached: 0)*
+- `U59` = `=IF(V59="",Tablas!A18,IF(COUNTIF(V$42:V58,V59)>0,V59&COUNTIF(V$42:V58,V59)+1,V59&1))`  *(cached: 18)*
+- `AI59` = `=IF(AB59="","",IFERROR(VLOOKUP(AO59,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ59` = `=IF(AB59=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO59,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO59,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO59,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO59,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO59,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK59` = `=SUBSTITUTE(IF(AB59="","",VLOOKUP(AB59,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM59` = `=IF(AB59="","",AB59)`  *(cached: None)*
+- `AO59` = `=AB59&IF(AF59="",""," "&AF59)`  *(cached: None)*
+- `AP59` = `=COUNTIF($AN$41:AN58,V59&AB59&"*")`  *(cached: 18)*
+- `AT59` = `=Tablas!$U$2067`  *(cached: None)*
+- `J60` = `=TRUNC((SUM(F60:I60)+IF(CuerpodeVacío,20,0)+Tablas!$G$267*25+Tablas!$G$268*50+20*Tablas!$P$255+Tablas!$K$1768+Tablas!$S$1420)*IF(Tablas!$G$509>0,0.5,1),0)`  *(cached: 20)*
+- `Q60` = `=IF(Venenos_final="-","-",Venenos_final+O60)`  *(cached: '-')*
+- `S60` = `=IF(V60="",MAX($S$41:S59)+1,0)`  *(cached: 19)*
+- `T60` = `=IF(V60="",0,MAX($T$41:T59)+1)`  *(cached: 0)*
+- `U60` = `=IF(V60="",Tablas!A19,IF(COUNTIF(V$42:V59,V60)>0,V60&COUNTIF(V$42:V59,V60)+1,V60&1))`  *(cached: 19)*
+- `AI60` = `=IF(AB60="","",IFERROR(VLOOKUP(AO60,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ60` = `=IF(AB60=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO60,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO60,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO60,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO60,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO60,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK60` = `=SUBSTITUTE(IF(AB60="","",VLOOKUP(AB60,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM60` = `=IF(AB60="","",AB60)`  *(cached: None)*
+- `AO60` = `=AB60&IF(AF60="",""," "&AF60)`  *(cached: None)*
+- `AP60` = `=COUNTIF($AN$41:AN59,V60&AB60&"*")`  *(cached: 19)*
+- `AT60` = `=Tablas!$X$2067`  *(cached: None)*
+- `G61`..`G62` (x2: G61, G62) = `=H17`  *(cached: 0)*
+- `J61` = `=TRUNC((SUM(F61:I61)+IF(CuerpodeVacío,20,0)+Tablas!$G$281*10+Tablas!$G$269*25+Tablas!$G$270*50+Tablas!$K$1768+Tablas!S1436)*IF(Tablas!G511>0,0.5,1),0)`  *(cached: 20)*
+- `Q61` = `=IF(Arte_final="-","-",Arte_final+O61)`  *(cached: -30)*
+- `S61` = `=IF(V61="",MAX($S$41:S60)+1,0)`  *(cached: 20)*
+- `T61` = `=IF(V61="",0,MAX($T$41:T60)+1)`  *(cached: 0)*
+- `U61` = `=IF(V61="",Tablas!A20,IF(COUNTIF(V$42:V60,V61)>0,V61&COUNTIF(V$42:V60,V61)+1,V61&1))`  *(cached: 20)*
+- `AI61` = `=IF(AB61="","",IFERROR(VLOOKUP(AO61,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ61` = `=IF(AB61=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO61,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO61,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO61,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO61,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO61,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK61` = `=SUBSTITUTE(IF(AB61="","",VLOOKUP(AB61,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM61` = `=IF(AB61="","",AB61)`  *(cached: None)*
+- `AO61` = `=AB61&IF(AF61="",""," "&AF61)`  *(cached: None)*
+- `AP61` = `=COUNTIF($AN$41:AN60,V61&AB61&"*")`  *(cached: 20)*
+- `AT61` = `=Tablas!$AA$2067`  *(cached: None)*
+- `J62` = `=SUM(F62:I62)+IF(CuerpodeVacío,20,0)+Tablas!$G$271*25+Tablas!$G$272*50+Tablas!$K$1768+Tablas!$S$1426+'Tablas psiquica'!$AH$8`  *(cached: 20)*
+- `Q62` = `=IF(Baile_final="-","-",Baile_final+O62)`  *(cached: '-')*
+- `S62` = `=IF(V62="",MAX($S$41:S61)+1,0)`  *(cached: 21)*
+- `T62` = `=IF(V62="",0,MAX($T$41:T61)+1)`  *(cached: 0)*
+- `U62` = `=IF(V62="",Tablas!A21,IF(COUNTIF(V$42:V61,V62)>0,V62&COUNTIF(V$42:V61,V62)+1,V62&1))`  *(cached: 21)*
+- `AI62` = `=IF(AB62="","",IFERROR(VLOOKUP(AO62,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ62` = `=IF(AB62=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO62,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO62,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO62,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO62,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO62,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK62` = `=SUBSTITUTE(IF(AB62="","",VLOOKUP(AB62,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM62` = `=IF(AB62="","",AB62)`  *(cached: None)*
+- `AO62` = `=AB62&IF(AF62="",""," "&AF62)`  *(cached: None)*
+- `AP62` = `=COUNTIF($AN$41:AN61,V62&AB62&"*")`  *(cached: 21)*
+- `AT62` = `=Tablas!$AD$2067`  *(cached: None)*
+- `Q63` = `=IF(Forja_final="-","-",Forja_final+O63)`  *(cached: '-')*
+- `S63` = `=IF(V63="",MAX($S$41:S62)+1,0)`  *(cached: 22)*
+- `T63` = `=IF(V63="",0,MAX($T$41:T62)+1)`  *(cached: 0)*
+- `U63` = `=IF(V63="",Tablas!A22,IF(COUNTIF(V$42:V62,V63)>0,V63&COUNTIF(V$42:V62,V63)+1,V63&1))`  *(cached: 22)*
+- `AI63` = `=IF(AB63="","",IFERROR(VLOOKUP(AO63,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ63` = `=IF(AB63=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO63,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO63,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO63,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO63,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO63,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK63` = `=SUBSTITUTE(IF(AB63="","",VLOOKUP(AB63,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM63` = `=IF(AB63="","",AB63)`  *(cached: None)*
+- `AO63` = `=AB63&IF(AF63="",""," "&AF63)`  *(cached: None)*
+- `AP63` = `=COUNTIF($AN$41:AN62,V63&AB63&"*")`  *(cached: 22)*
+- `AT63` = `=Tablas!$AG$2067`  *(cached: None)*
+- `Q64` = `=IF(Runas_final="-","-",Runas_final+O64)`  *(cached: -30)*
+- `S64` = `=IF(V64="",MAX($S$41:S63)+1,0)`  *(cached: 23)*
+- `T64` = `=IF(V64="",0,MAX($T$41:T63)+1)`  *(cached: 0)*
+- `U64` = `=IF(V64="",Tablas!A23,IF(COUNTIF(V$42:V63,V64)>0,V64&COUNTIF(V$42:V63,V64)+1,V64&1))`  *(cached: 23)*
+- `AI64` = `=IF(AB64="","",IFERROR(VLOOKUP(AO64,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ64` = `=IF(AB64=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO64,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO64,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO64,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO64,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO64,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK64` = `=SUBSTITUTE(IF(AB64="","",VLOOKUP(AB64,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM64` = `=IF(AB64="","",AB64)`  *(cached: None)*
+- `AO64` = `=AB64&IF(AF64="",""," "&AF64)`  *(cached: None)*
+- `AP64` = `=COUNTIF($AN$41:AN63,V64&AB64&"*")`  *(cached: 23)*
+- `AT64` = `=Tablas!$AJ$2067`  *(cached: None)*
+- `D65` = `=IFERROR(LEFT(AT36,LEN(AT36)-2),"")`  *(cached: None)*
+- `Q65` = `=IF(Alquimia_final="-","-",Alquimia_final+O65)`  *(cached: -30)*
+- `S65` = `=IF(V65="",MAX($S$41:S64)+1,0)`  *(cached: 24)*
+- `T65` = `=IF(V65="",0,MAX($T$41:T64)+1)`  *(cached: 0)*
+- `U65` = `=IF(V65="",Tablas!A24,IF(COUNTIF(V$42:V64,V65)>0,V65&COUNTIF(V$42:V64,V65)+1,V65&1))`  *(cached: 24)*
+- `AI65` = `=IF(AB65="","",IFERROR(VLOOKUP(AO65,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ65` = `=IF(AB65=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO65,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO65,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO65,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO65,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO65,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK65` = `=SUBSTITUTE(IF(AB65="","",VLOOKUP(AB65,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM65` = `=IF(AB65="","",AB65)`  *(cached: None)*
+- `AO65` = `=AB65&IF(AF65="",""," "&AF65)`  *(cached: None)*
+- `AP65` = `=COUNTIF($AN$41:AN64,V65&AB65&"*")`  *(cached: 24)*
+- `AT65` = `=Tablas!$AM$2067`  *(cached: None)*
+- `Q66` = `=IF(Animismo_final="-","-",Animismo_final+O66)`  *(cached: -30)*
+- `S66` = `=IF(V66="",MAX($S$41:S65)+1,0)`  *(cached: 25)*
+- `T66` = `=IF(V66="",0,MAX($T$41:T65)+1)`  *(cached: 0)*
+- `U66` = `=IF(V66="",Tablas!A25,IF(COUNTIF(V$42:V65,V66)>0,V66&COUNTIF(V$42:V65,V66)+1,V66&1))`  *(cached: 25)*
+- `AI66` = `=IF(AB66="","",IFERROR(VLOOKUP(AO66,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ66` = `=IF(AB66=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO66,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO66,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO66,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO66,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO66,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK66` = `=SUBSTITUTE(IF(AB66="","",VLOOKUP(AB66,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM66` = `=IF(AB66="","",AB66)`  *(cached: None)*
+- `AO66` = `=AB66&IF(AF66="",""," "&AF66)`  *(cached: None)*
+- `AP66` = `=COUNTIF($AN$41:AN65,V66&AB66&"*")`  *(cached: 25)*
+- `E67` = `=IF(INT=0,0,VLOOKUP(INT,Tabla_Idiomas,2))`  *(cached: 0)*
+- `Q67` = `=IF(Música_final="-","-",Música_final+O67)`  *(cached: '-')*
+- `S67` = `=IF(V67="",MAX($S$41:S66)+1,0)`  *(cached: 26)*
+- `T67` = `=IF(V67="",0,MAX($T$41:T66)+1)`  *(cached: 0)*
+- `U67` = `=IF(V67="",Tablas!A26,IF(COUNTIF(V$42:V66,V67)>0,V67&COUNTIF(V$42:V66,V67)+1,V67&1))`  *(cached: 26)*
+- `AI67` = `=IF(AB67="","",IFERROR(VLOOKUP(AO67,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ67` = `=IF(AB67=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO67,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO67,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO67,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO67,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO67,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK67` = `=SUBSTITUTE(IF(AB67="","",VLOOKUP(AB67,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM67` = `=IF(AB67="","",AB67)`  *(cached: None)*
+- `AO67` = `=AB67&IF(AF67="",""," "&AF67)`  *(cached: None)*
+- `AP67` = `=COUNTIF($AN$41:AN66,V67&AB67&"*")`  *(cached: 26)*
+- `Q68` = `=IF(T.Manos_final="-","-",T.Manos_final+O68)`  *(cached: -30)*
+- `S68` = `=IF(V68="",MAX($S$41:S67)+1,0)`  *(cached: 27)*
+- `T68` = `=IF(V68="",0,MAX($T$41:T67)+1)`  *(cached: 0)*
+- `U68` = `=IF(V68="",Tablas!A27,IF(COUNTIF(V$42:V67,V68)>0,V68&COUNTIF(V$42:V67,V68)+1,V68&1))`  *(cached: 27)*
+- `AI68` = `=IF(AB68="","",IFERROR(VLOOKUP(AO68,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ68` = `=IF(AB68=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO68,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO68,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO68,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO68,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO68,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK68` = `=SUBSTITUTE(IF(AB68="","",VLOOKUP(AB68,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM68` = `=IF(AB68="","",AB68)`  *(cached: None)*
+- `AO68` = `=AB68&IF(AF68="",""," "&AF68)`  *(cached: None)*
+- `AP68` = `=COUNTIF($AN$41:AN67,V68&AB68&"*")`  *(cached: 27)*
+- `Q69` = `=IF(Caligrafíaritual_final="-","-",Caligrafíaritual_final+O69)`  *(cached: -30)*
+- `S69` = `=IF(V69="",MAX($S$41:S68)+1,0)`  *(cached: 28)*
+- `T69` = `=IF(V69="",0,MAX($T$41:T68)+1)`  *(cached: 0)*
+- `U69` = `=IF(V69="",Tablas!A28,IF(COUNTIF(V$42:V68,V69)>0,V69&COUNTIF(V$42:V68,V69)+1,V69&1))`  *(cached: 28)*
+- `AI69` = `=IF(AB69="","",IFERROR(VLOOKUP(AO69,Tabla_PodCriatura,2,FALSE),0))`  *(cached: None)*
+- `AJ69` = `=IF(AB69=0,"",IFERROR(IF(OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental"),IF(VLOOKUP(AO69,Tabla_PodCriatura,3,FALSE)<0,VLOOKUP(AO69,Tabla_PodCriatura,3,FALSE),MAX(VLOOKUP(AO69,Tabla_PodCriatura,3,FALSE)-10,VLOOKUP(AO69,Tabla_PodCriatura,3,FALSE)/2)),VLOOKUP(AO69,Tabla_PodCriatura,3,FALSE)),0))`  *(cached: None)*
+- `AK69` = `=SUBSTITUTE(IF(AB69="","",VLOOKUP(AB69,Tabla_Listas_PodHabMonstruo,3,FALSE)),".","")`  *(cached: None)*
+- `AM69` = `=IF(AB69="","",AB69)`  *(cached: None)*
+- `AO69` = `=AB69&IF(AF69="",""," "&AF69)`  *(cached: None)*
+- `AP69` = `=COUNTIF($AN$41:AN68,V69&AB69&"*")`  *(cached: 28)*
+- `Q70` = `=IF(Orfebrería_final="-","-",Orfebrería_final+O70)`  *(cached: -30)*
+- `V70` = `=IF(SUM(AJ42:AJ69)>PDs!T7/2,"Exceso de PDs en Poderes","Agrupa poderes de ataque en un mismo nombre para combinar sus efectos y que aparezcan en la pestaña Combate. "&IF(OR(COUNTIF(AB42:AE69,"Magia innata")>0,COUNTIF(AB42:AE69,"Psíquica innata")>0),CHAR(10)&"Para comprar poderes Innatos, crea un Poder Personalizado en la pestaña Personalización. ","")&IF(COUNTIF(AJ42:AJ69,"<0")=0,"",CHAR(10)&"Recuerda que no puedes reducir el coste de un poder por debajo del 50% de su coste original a base de comprar desventajas. "))`  *(cached: 'Agrupa poderes de ataque en un mismo nombre para combinar sus efectos y que aparezcan en la pestaña Combate. ')*
+- `Q71` = `=IF(Confección_final="-","-",Confección_final+O71)`  *(cached: -30)*
+- `Q72` = `=IF(Conf.marionetas_final="-","-",Conf.marionetas_final+O72)`  *(cached: -30)*
+- `M73` = `=IF(PDs!E180="","-",PDs!E180)`  *(cached: '-')*
+- `Q73` = `=IF(PDs!AA180="-","-",PDs!AA180+O73)`  *(cached: '-')*
+- `M74` = `=IF(PDs!E181="","-",PDs!E181)`  *(cached: '-')*
+- `Q74` = `=IF(PDs!AA181="-","-",PDs!AA181+O74)`  *(cached: '-')*
+- `M75` = `=IF(PDs!E182="","-",PDs!E182)`  *(cached: '-')*
+- `Q75` = `=IF(PDs!AA182="-","-",PDs!AA182+O75)`  *(cached: '-')*
+- `J76` = `=IF(TipoDeCriatura="Natural",IF(AB14>19,9,IF(AB14>14,6,IF(AB14>9,3,0))),"")`  *(cached: 3)*
+- `M76` = `=IF(PDs!E183="","-",PDs!E183)`  *(cached: '-')*
+- `Q76` = `=IF(PDs!AA183="-","-",PDs!AA183+O76)`  *(cached: '-')*
+- `M77` = `=IF(PDs!E184="","-",PDs!E184)`  *(cached: '-')*
+- `Q77` = `=IF(PDs!AA184="-","-",PDs!AA184+O77)`  *(cached: '-')*
+- `C78` = `=_xlfn.TEXTJOIN(", ", TRUE, D69:E77)`  *(cached: None)*
+- `D78` = `=IF(D68<>"",D68&", ","")&IF(D69<>"",D69&", ","")&IF(D70<>"",D70&", ","")&IF(D71<>"",D71&", ","")&IF(D72<>"",D72&", ","")&IF(D73<>"",D73&", ","")&IF(D74<>"",D74&", ","")&IF(D75<>"",D75&", ","")&IF(D76<>"",D76&", ","")&IF(D77<>"",D77&", ","")`  *(cached: None)*
+- `E78` = `=IFERROR(LEFT(D78,LEN(D78)-2),"")`  *(cached: None)*

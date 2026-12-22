@@ -1,0 +1,57 @@
+# Formula Spec — `Metamagia` (122 formulas, 55 unique patterns)
+
+- `AC4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AC5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `AG5` = `=Principal!$O$6`  *(cached: '0')*
+- `T12` = `=R6="Sí"`  *(cached: True)*
+- `I14`..`AA64` (x68: I14, AA14, F15, L15, X15, AD15, I19, R19...) = `=IF(J13>0,1,0)`  *(cached: 0)*
+- `F23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!H20),"","Nv "&Metamagia!H20)`  *(cached: 'Nv 3')*
+- `I23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!K20),"","Nv "&Metamagia!K20)`  *(cached: 'Nv 4')*
+- `L23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!N20),"","Nv "&Metamagia!N20)`  *(cached: 'Nv 2')*
+- `O23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!Q20),"","Nv "&Metamagia!Q20)`  *(cached: 'Nv 4')*
+- `R23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!T20),"","Nv "&Metamagia!T20)`  *(cached: 'Nv 5')*
+- `X23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!Z20),"","Nv "&Metamagia!Z20)`  *(cached: 'Nv 3')*
+- `AA23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AC20),"","Nv "&Metamagia!AC20)`  *(cached: 'Nv 5')*
+- `AD23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AF20),"","Nv "&Metamagia!AF20)`  *(cached: 'Nv 2')*
+- `AG23` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AI20),"","Nv "&Metamagia!AI20)`  *(cached: 'Nv 3')*
+- `I28` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!K25),"","Nv "&Metamagia!K25)`  *(cached: 'Nv 6')*
+- `R28` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!T25),"","Nv "&Metamagia!T25)`  *(cached: 'Nv 2')*
+- `AA28` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AC25),"","Nv "&Metamagia!AC25)`  *(cached: 'Nv 8')*
+- `F29` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!H26),"","Nv "&Metamagia!H26)`  *(cached: 'Nv 6')*
+- `L29` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!N26),"","Nv "&Metamagia!N26)`  *(cached: 'Nv 6')*
+- `X29` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!Z26),"","Nv "&Metamagia!Z26)`  *(cached: 'Nv 7')*
+- `AD29` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AF26),"","Nv "&Metamagia!AF26)`  *(cached: 'Nv 8')*
+- `C31` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!E28),"","Nv "&Metamagia!E28)`  *(cached: 'Nv 4')*
+- `AG31` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AI28),"","Nv "&Metamagia!AI28)`  *(cached: 'Nv 4')*
+- `I33` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!K30),"","Nv "&Metamagia!K30)`  *(cached: 'Nv 7')*
+- `AA33` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AC30),"","Nv "&Metamagia!AC30)`  *(cached: 'Nv 9')*
+- `F36` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!H33),"","Nv "&Metamagia!H33)`  *(cached: 'Nv 10')*
+- `X36` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!Z33),"","Nv "&Metamagia!Z33)`  *(cached: 'Nv 10')*
+- `P37` = `=Místicos!$C$12`  *(cached: 0)*
+- `R37` = `=Místicos!$E$12`  *(cached: 0)*
+- `T37` = `=D23+D31+D38+D45+D53+G14+G23+G29+G36+G47+G53+G62+J13+J18+J23+J28+J33+J43+J48+J53+J58+J63+M14+M23+M29+M40+M47+M53+M62+P23+P53+S18+S23+S28+S48+S53+S58+V23+V53+Y14+Y23+Y29+Y36+Y47+Y53+Y62+AB13+AB18+AB23+AB28+AB33+AB43+AB48+AB53+AB58+AB63+AE14+AE23+AE29+AE40+AE47+AE53+AE62+AH23+AH31+AH38+AH45+AH53`  *(cached: 0)*
+- `C38` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!E35),"","Nv "&Metamagia!E35)`  *(cached: 'Nv 5')*
+- `AG38` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AI35),"","Nv "&Metamagia!AI35)`  *(cached: 'Nv 5')*
+- `L40` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!N37),"","Nv "&Metamagia!N37)`  *(cached: 'Nv 10')*
+- `AD40` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AF37),"","Nv "&Metamagia!AF37)`  *(cached: 'Nv 10')*
+- `I43` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!K40),"","Nv "&Metamagia!K40)`  *(cached: 'Nv 7')*
+- `AA43` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AC40),"","Nv "&Metamagia!AC40)`  *(cached: 'Nv 9')*
+- `C45` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!E42),"","Nv "&Metamagia!E42)`  *(cached: 'Nv 2')*
+- `AG45` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AI42),"","Nv "&Metamagia!AI42)`  *(cached: 'Nv 3')*
+- `F47` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!H44),"","Nv "&Metamagia!H44)`  *(cached: 'Nv 6')*
+- `L47` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!N44),"","Nv "&Metamagia!N44)`  *(cached: 'Nv 9')*
+- `X47` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!Z44),"","Nv "&Metamagia!Z44)`  *(cached: 'Nv 8')*
+- `AD47` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AF44),"","Nv "&Metamagia!AF44)`  *(cached: 'Nv 10')*
+- `I48` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!K45),"","Nv "&Metamagia!K45)`  *(cached: 'Nv 6')*
+- `R48` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!T45),"","Nv "&Metamagia!T45)`  *(cached: 'Nv 2')*
+- `AA48` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AC45),"","Nv "&Metamagia!AC45)`  *(cached: 'Nv 6')*
+- `F53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!H50),"","Nv "&Metamagia!H50)`  *(cached: 'Nv 3')*
+- `I53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!K50),"","Nv "&Metamagia!K50)`  *(cached: 'Nv 3')*
+- `L53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!N50),"","Nv "&Metamagia!N50)`  *(cached: 'Nv 3')*
+- `R53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!T50),"","Nv "&Metamagia!T50)`  *(cached: 'Nv 5')*
+- `U53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!W50),"","Nv "&Metamagia!W50)`  *(cached: 'Nv 4')*
+- `X53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!Z50),"","Nv "&Metamagia!Z50)`  *(cached: 'Nv 3')*
+- `AA53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AC50),"","Nv "&Metamagia!AC50)`  *(cached: 'Nv 6')*
+- `AD53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AF50),"","Nv "&Metamagia!AF50)`  *(cached: 'Nv 3')*
+- `AG53` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!AI50),"","Nv "&Metamagia!AI50)`  *(cached: 'Nv 3')*
+- `R58` = `=IF(AND($T$12,PDs!$R$17>=Metamagia!T55),"","Nv "&Metamagia!T55)`  *(cached: 'Nv 5')*

@@ -1,0 +1,450 @@
+[
+  {
+    "orden": 1,
+    "nombre": "Acrobacias",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "AGI",
+    "filaPDs": 129
+  },
+  {
+    "orden": 2,
+    "nombre": "Atletismo",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "AGI",
+    "filaPDs": 130
+  },
+  {
+    "orden": 3,
+    "nombre": "Montar",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "AGI",
+    "filaPDs": 131
+  },
+  {
+    "orden": 4,
+    "nombre": "Nadar",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "AGI",
+    "filaPDs": 132
+  },
+  {
+    "orden": 5,
+    "nombre": "Trepar",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "AGI",
+    "filaPDs": 133
+  },
+  {
+    "orden": 6,
+    "nombre": "Saltar",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "FUE",
+    "filaPDs": 134
+  },
+  {
+    "orden": 7,
+    "nombre": "Pilotar",
+    "oficial": true,
+    "grupo": "Atléticas",
+    "caracteristica": "DES",
+    "filaPDs": 135
+  },
+  {
+    "orden": 8,
+    "nombre": "Estilo",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "POD",
+    "filaPDs": 136
+  },
+  {
+    "orden": 9,
+    "nombre": "Intimidar",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "VOL",
+    "filaPDs": 137
+  },
+  {
+    "orden": 10,
+    "nombre": "Liderazgo",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "POD",
+    "filaPDs": 138
+  },
+  {
+    "orden": 11,
+    "nombre": "Persuasión",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "INT",
+    "filaPDs": 139
+  },
+  {
+    "orden": 12,
+    "nombre": "Comercio",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "INT",
+    "filaPDs": 140
+  },
+  {
+    "orden": 13,
+    "nombre": "Callejeo",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "INT",
+    "filaPDs": 141
+  },
+  {
+    "orden": 14,
+    "nombre": "Etiqueta",
+    "oficial": true,
+    "grupo": "Sociales",
+    "caracteristica": "INT",
+    "filaPDs": 142
+  },
+  {
+    "orden": 15,
+    "nombre": "Advertir",
+    "oficial": true,
+    "grupo": "Perc.",
+    "caracteristica": "PER",
+    "filaPDs": 143
+  },
+  {
+    "orden": 16,
+    "nombre": "Buscar",
+    "oficial": true,
+    "grupo": "Perceptivas",
+    "caracteristica": "PER",
+    "filaPDs": 144
+  },
+  {
+    "orden": 17,
+    "nombre": "Rastrear",
+    "oficial": true,
+    "grupo": "Perceptivas",
+    "caracteristica": "PER",
+    "filaPDs": 145
+  },
+  {
+    "orden": 18,
+    "nombre": "Animales",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 146
+  },
+  {
+    "orden": 19,
+    "nombre": "Ciencia",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 147
+  },
+  {
+    "orden": 20,
+    "nombre": "Ley",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 148
+  },
+  {
+    "orden": 21,
+    "nombre": "Herbolaria",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 149
+  },
+  {
+    "orden": 22,
+    "nombre": "Historia",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 150
+  },
+  {
+    "orden": 23,
+    "nombre": "Tactica",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 151
+  },
+  {
+    "orden": 24,
+    "nombre": "Medicina",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 152
+  },
+  {
+    "orden": 25,
+    "nombre": "Memorizar",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 153
+  },
+  {
+    "orden": 26,
+    "nombre": "Navegación",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 154
+  },
+  {
+    "orden": 27,
+    "nombre": "Ocultismo",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 155
+  },
+  {
+    "orden": 28,
+    "nombre": "Tasación",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "INT",
+    "filaPDs": 156
+  },
+  {
+    "orden": 29,
+    "nombre": "V. Mágica",
+    "oficial": true,
+    "grupo": "Intelectuales",
+    "caracteristica": "POD",
+    "filaPDs": 157
+  },
+  {
+    "orden": 30,
+    "nombre": "Frialdad",
+    "oficial": true,
+    "grupo": "Vigor",
+    "caracteristica": "VOL",
+    "filaPDs": 158
+  },
+  {
+    "orden": 31,
+    "nombre": "P. Fuerza",
+    "oficial": true,
+    "grupo": "Vigor",
+    "caracteristica": "FUE",
+    "filaPDs": 159
+  },
+  {
+    "orden": 32,
+    "nombre": "Res. Dolor",
+    "oficial": true,
+    "grupo": "Vigor",
+    "caracteristica": "VOL",
+    "filaPDs": 160
+  },
+  {
+    "orden": 33,
+    "nombre": "Cerrajería",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "DES",
+    "filaPDs": 161
+  },
+  {
+    "orden": 34,
+    "nombre": "Disfraz",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "DES",
+    "filaPDs": 162
+  },
+  {
+    "orden": 35,
+    "nombre": "Ocultarse",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "PER",
+    "filaPDs": 163
+  },
+  {
+    "orden": 36,
+    "nombre": "Robo",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "DES",
+    "filaPDs": 164
+  },
+  {
+    "orden": 37,
+    "nombre": "Sigilo",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "AGI",
+    "filaPDs": 165
+  },
+  {
+    "orden": 38,
+    "nombre": "Trampería",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "DES",
+    "filaPDs": 166
+  },
+  {
+    "orden": 39,
+    "nombre": "Venenos",
+    "oficial": true,
+    "grupo": "Subterfugio",
+    "caracteristica": "INT",
+    "filaPDs": 167
+  },
+  {
+    "orden": 40,
+    "nombre": "Arte",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "POD",
+    "filaPDs": 168
+  },
+  {
+    "orden": 41,
+    "nombre": "Baile",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "AGI",
+    "filaPDs": 169
+  },
+  {
+    "orden": 42,
+    "nombre": "Forja",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "DES",
+    "filaPDs": 170
+  },
+  {
+    "orden": 43,
+    "nombre": "Runas",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "DES",
+    "filaPDs": 171
+  },
+  {
+    "orden": 44,
+    "nombre": "Alquimia",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "INT",
+    "filaPDs": 172
+  },
+  {
+    "orden": 45,
+    "nombre": "Animismo",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "POD",
+    "filaPDs": 173
+  },
+  {
+    "orden": 46,
+    "nombre": "Música",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "POD",
+    "filaPDs": 174
+  },
+  {
+    "orden": 47,
+    "nombre": "T. Manos",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "DES",
+    "filaPDs": 175
+  },
+  {
+    "orden": 48,
+    "nombre": "Caligrafía ritual",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "DES",
+    "filaPDs": 176
+  },
+  {
+    "orden": 49,
+    "nombre": "Orfebrería",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "DES",
+    "filaPDs": 177
+  },
+  {
+    "orden": 50,
+    "nombre": "Confección",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "DES",
+    "filaPDs": 178
+  },
+  {
+    "orden": 51,
+    "nombre": "Conf. marionetas",
+    "oficial": true,
+    "grupo": "Creativas",
+    "caracteristica": "POD",
+    "filaPDs": 179
+  },
+  {
+    "orden": 52,
+    "nombre": "#1",
+    "oficial": false,
+    "grupo": "Extra",
+    "caracteristica": "",
+    "filaPDs": 180
+  },
+  {
+    "orden": 53,
+    "nombre": "#2",
+    "oficial": false,
+    "grupo": "Extra",
+    "caracteristica": "",
+    "filaPDs": 181
+  },
+  {
+    "orden": 54,
+    "nombre": "#3",
+    "oficial": false,
+    "grupo": "Extra",
+    "caracteristica": "",
+    "filaPDs": 182
+  },
+  {
+    "orden": 55,
+    "nombre": "#4",
+    "oficial": false,
+    "grupo": "Extra",
+    "caracteristica": "",
+    "filaPDs": 183
+  },
+  {
+    "orden": 56,
+    "nombre": "#5",
+    "oficial": false,
+    "grupo": "Extra",
+    "caracteristica": "",
+    "filaPDs": 184
+  }
+]

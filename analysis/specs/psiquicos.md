@@ -1,0 +1,271 @@
+# Formula Spec — `Psíquicos` (296 formulas, 269 unique patterns)
+
+- `L4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AE4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `L5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `P5`..`AI5` (x2: P5, AI5) = `=Principal!$O$6`  *(cached: '0')*
+- `AE5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `AS7` = `=COUNTIF($AD$17:$AH$62,"Incrementar Habilidad")=0`  *(cached: True)*
+- `AR9` = `=IF(COUNTIF(AD17:AH62,"Incrementar Habilidad")>1,"AGI_DES_AMBOS","AGI_DES")`  *(cached: 'AGI_DES')*
+- `AC10` = `=C25&C27&C29&C31&C33&C35&Psíquicos!V11&Psíquicos!V13&Psíquicos!V15&Psíquicos!V17&Psíquicos!V19&Psíquicos!V21&Psíquicos!V23&Psíquicos!V25&Psíquicos!V27&Psíquicos!V29&Psíquicos!V31&Psíquicos!V33&Psíquicos!V35&Psíquicos!V37&Psíquicos!V39&Psíquicos!V41&Psíquicos!V43&Psíquicos!V45&Psíquicos!V47&Psíquicos!V49&Psíquicos!V51&Psíquicos!V53&Psíquicos!V55&Psíquicos!V57&Psíquicos!V59&Psíquicos!V61&Psíquicos!V63`  *(cached: None)*
+- `H11` = `=IF(VOL=0,0,VLOOKUP(VOL,Tabla_PotPsi,2))+IF(M10=0,0,VLOOKUP(M10,Tabla_PotPsitporCV,2))+J13+MIN(0,Mod_ATA)`  *(cached: 0)*
+- `J11` = `=IF(J13=0,"","Sumar")`  *(cached: None)*
+- `K11` = `=IF(J13=0,"",TRUNC(J13/5,0))`  *(cached: None)*
+- `L11` = `=IF(J13=0,"","a la Fatiga")`  *(cached: None)*
+- `U11`..`U63` (x27: U11, U13, U15, U17, U19, U21, U23, U25...) = `=IF(V11=0,0,1)`  *(cached: 0)*
+- `AB11` = `=IF(AA11=0,"",IF(AA11*10<100,AA11*10,100))`  *(cached: None)*
+- `AI11` = `=IF(AD11="","-",IF(AL11="-","Ventaja no escogida",IF(INDEX(Tabla_Dificultades,MATCH(AL11,INDEX(Tabla_Dificultades,,2),0),1)<INDEX(Tabla_Dificultades,MATCH(AL12,INDEX(Tabla_Dificultades,,2),0),1),"Poder no válido",AL11)))`  *(cached: '-')*
+- `AL11` = `=IF(Tablas!$G$331>0,"DIF",IF(Tablas!$G$332>0,"MDF",IF(Tablas!$G$333>0,"ABS","-")))`  *(cached: '-')*
+- `C12` = `=CV_final`  *(cached: 0)*
+- `E12` = `=F18+F15+F16+F17+F19`  *(cached: 0)*
+- `J12` = `=IF(SUM(Tablas!$G$458:$G$470)+SUM(Tablas!$H$1398:$H$1410),"+1 grado: Des. Psíquico.","")`  *(cached: None)*
+- `O12` = `=Turno_Nat_final`  *(cached: 40)*
+- `P12` = `=IF(PDs!E113="Tabla de Proyección Psíquica",Proyecciónpsíquica_final-PDs!V112+PDs!V25,Proyecciónpsíquica_final)`  *(cached: 0)*
+- `Q12` = `=IF(PDs!E113="Tabla de Proyección Psíquica",Proyecciónpsíquica_final-PDs!V112+MAX(PDs!V26,PDs!V27),Proyecciónpsíquica_final)`  *(cached: 0)*
+- `V12` = `=IF(V11=0,"",VLOOKUP(V11,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z12` = `=IF(V11=0,"",VLOOKUP(V11,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD12` = `=IF(AD11=0,"",VLOOKUP(AD11,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH12` = `=IF(AD11=0,"",VLOOKUP(AD11,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AL12` = `=INDEX(Lista_Dificultades,1+COUNTIF(INDEX('Tablas psiquica'!$I$7:$R$145,MATCH(AD11,Poderes_psi,0),),"*Fatiga*"))`  *(cached: '#N/A')*
+- `AB13` = `=IF(AA13=0,"",IF(AA13*10<100,AA13*10,100))`  *(cached: None)*
+- `AR13` = `=IF(Psíquicos!C25=0,"",Psíquicos!C25)&IF(Psíquicos!C27=0,"",", "&Psíquicos!C27)&IF(Psíquicos!C29=0,"",", "&Psíquicos!C29)&IF(Psíquicos!C31=0,"",", "&Psíquicos!C31)&IF(Psíquicos!C33=0,"",", "&Psíquicos!C33)&IF(Psíquicos!C35=0,"",", "&Psíquicos!C35)`  *(cached: None)*
+- `V14` = `=IF(V13=0,"",VLOOKUP(V13,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z14` = `=IF(V13=0,"",VLOOKUP(V13,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `F15` = `=IF(C25=0,0,1)+IF(C27=0,0,1)+IF(C29=0,0,1)+IF(C31=0,0,1)+IF(C33=0,0,1)+IF(C35=0,0,1)`  *(cached: 0)*
+- `AB15` = `=IF(AA15=0,"",IF(AA15*10<100,AA15*10,100))`  *(cached: None)*
+- `AR15` = `=IF(V11<>"",", "&V11&IF(AA11>0," (+"&AA11&" CV)",""),"")&IF(V13<>"",", "&V13&IF(AA13>0," (+"&AA13&" CV)",""),"")&IF(V15<>"",", "&V15&IF(AA15>0," (+"&AA15&" CV)",""),"")&IF(V17<>"",", "&V17&IF(AA17>0," (+"&AA17&" CV)",""),"")&IF(V19<>"",", "&V19&IF(AA19>0," (+"&AA19&" CV)",""),"")&IF(V21<>"",", "&V21&IF(AA21>0," (+"&AA21&" CV)",""),"")&IF(V23<>"",", "&V23&IF(AA23>0," (+"&AA23&" CV)",""),"")&IF(V25<>"",", "&V25&IF(AA25>0," (+"&AA25&" CV)",""),"")&IF(V27<>"",", "&V27&IF(AA27>0," (+"&AA27&" CV)",""),"")&IF(V29<>"",", "&V29&IF(AA29>0," (+"&AA29&" CV)",""),"")&IF(V31<>"",", "&V31&IF(AA31>0," (+"&AA31&" CV)",""),"")&IF(V33<>"",", "&V33&IF(AA33>0," (+"&AA33&" CV)",""),"")&IF(V35<>"",", "&V35&IF(AA35>0," (+"&AA35&" CV)",""),"")&IF(V37<>"",", "&V37&IF(AA37>0," (+"&AA37&" CV)",""),"")&IF(V39<>"",", "&V39&IF(AA39>0," (+"&AA39&" CV)",""),"")&IF(V41<>"",", "&V41&IF(AA41>0," (+"&AA41&" CV)",""),"")&IF(V43<>"",", "&V43&IF(AA43>0," (+"&AA43&" CV)",""),"")&IF(V45<>"",", "&V45&IF(AA45>0," (+"&AA45&" CV)",""),"")&IF(V47<>"",", "&V47&IF(AA47>0," (+"&AA47&" CV)",""),"")&IF(V49<>"",", "&V49&IF(AA49>0," (+"&AA49&" CV)",""),"")&IF(COUNTIF(V51:V64,"?*")>0,", + ...","")`  *(cached: None)*
+- `F16` = `=SUM(U11:U63)`  *(cached: 0)*
+- `I16` = `=F20-SUM(AI11:AI64)`  *(cached: 0)*
+- `V16` = `=IF(V15=0,"",VLOOKUP(V15,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z16` = `=IF(V15=0,"",VLOOKUP(V15,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AL16` = `=COUNTA(AD17,AD19,AD21,AD23,AD25,AD27,AD29,AD31,AD33,AD35,AD37,AD39,AD41,AD43,AD45,AD47,AD49,AD51,AD53,AD55,AD57,AD59,AD61)`  *(cached: 0)*
+- `AR16` = `=IFERROR(MID(Psíquicos!AR15,3,LEN(Psíquicos!AR15)),"")`  *(cached: None)*
+- `F17` = `=SUM(AA11:AA64)`  *(cached: 0)*
+- `Q17` = `=IF(OR(Tablas!G553>0,Tablas!H1432>0),"+0",IF(AND(Tablas!G451=0,Tablas!H1396=0),"+10","+20"))`  *(cached: '+10')*
+- `AB17` = `=IF(AA17=0,"",IF(AA17*10<100,AA17*10,100))`  *(cached: None)*
+- `AK17` = `=IF(AD17<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD17,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL17-20*AI17)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL17)))))),"")`  *(cached: None)*
+- `AL17` = `=$H$11+IF(ISNA(VLOOKUP(AD17,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD17,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD17,$V$11:$AB$64,7,FALSE)))+AI17*20+AJ17`  *(cached: 0)*
+- `AS17` = `=IF(INDEX($V$11:$Z$64,AR17,1)=0,"",INDEX($V$11:$Z$64,AR17,1))`  *(cached: None)*
+- `F18` = `=M10`  *(cached: 0)*
+- `K18` = `=IF(AND(Tablas!G452=0,Tablas!H1397=0),"+10 / CV","+20 / CV")`  *(cached: '+10 / CV')*
+- `L18` = `=IF(AND(Tablas!G452=0,Tablas!H1429=0),"(Max +50)","(Max +100)")`  *(cached: '(Max +50)')*
+- `Q18` = `=IF(OR(Tablas!G553>0,Tablas!H1432>0),"+0",IF(AND(Tablas!G451=0,Tablas!H1396=0),"+20","+40"))`  *(cached: '+20')*
+- `V18` = `=IF(V17=0,"",VLOOKUP(V17,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z18` = `=IF(V17=0,"",VLOOKUP(V17,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD18` = `=IF(AD17=0,"",VLOOKUP(AD17,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH18` = `=IF(AD17=0,"",VLOOKUP(AD17,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS18` = `=IF(INDEX($V$11:$Z$64,AR18,1)=0,"",INDEX($V$11:$Z$64,AR18,1))`  *(cached: None)*
+- `F19` = `=2*M13`  *(cached: 0)*
+- `Q19` = `=IF(OR(Tablas!G553>0,Tablas!H1432>0),"+0",IF(AND(Tablas!G451=0,Tablas!H1396=0),"+30","+60"))`  *(cached: '+30')*
+- `AB19` = `=IF(AA19=0,"",IF(AA19*10<100,AA19*10,100))`  *(cached: None)*
+- `AK19` = `=IF(AD19<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD19,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL19-20*AI19)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL19)))))),"")`  *(cached: None)*
+- `AL19` = `=$H$11+IF(ISNA(VLOOKUP(AD19,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD19,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD19,$V$11:$AB$64,7,FALSE)))+AI19*20+AJ19`  *(cached: 0)*
+- `AS19` = `=IF(INDEX($V$11:$Z$64,AR19,1)=0,"",INDEX($V$11:$Z$64,AR19,1))`  *(cached: None)*
+- `F20` = `=C12-E12`  *(cached: 0)*
+- `Q20` = `=IF(OR(Tablas!G553>0,Tablas!H1432>0),"+0",IF(AND(Tablas!G451=0,Tablas!H1396=0),"+40","+80"))`  *(cached: '+40')*
+- `V20` = `=IF(V19=0,"",VLOOKUP(V19,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z20` = `=IF(V19=0,"",VLOOKUP(V19,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD20` = `=IF(AD19=0,"",VLOOKUP(AD19,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH20` = `=IF(AD19=0,"",VLOOKUP(AD19,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS20` = `=IF(INDEX($V$11:$Z$64,AR20,1)=0,"",INDEX($V$11:$Z$64,AR20,1))`  *(cached: None)*
+- `Q21` = `=IF(OR(Tablas!G553>0,Tablas!H1432>0),"+0",IF(AND(Tablas!G451=0,Tablas!H1396=0),"+50","+100"))`  *(cached: '+50')*
+- `AB21` = `=IF(AA21=0,"",IF(AA21*10<100,AA21*10,100))`  *(cached: None)*
+- `AK21` = `=IF(AD21<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD21,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL21-20*AI21)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL21)))))),"")`  *(cached: None)*
+- `AL21` = `=$H$11+IF(ISNA(VLOOKUP(AD21,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD21,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD21,$V$11:$AB$64,7,FALSE)))+AI21*20+AJ21`  *(cached: 0)*
+- `AS21` = `=IF(INDEX($V$11:$Z$64,AR21,1)=0,"",INDEX($V$11:$Z$64,AR21,1))`  *(cached: None)*
+- `C22` = `=IF(F20<0,"Exceso de CVs",IF(AL16>M13,"Exceso de innatos activos",""))`  *(cached: None)*
+- `O22` = `=IF(OR(Tablas!G553>0,Tablas!H1432>0),"Sin concentración",IF(AND(Tablas!G451=0,Tablas!H1396=0),"","Concentración extrema"))`  *(cached: None)*
+- `V22` = `=IF(V21=0,"",VLOOKUP(V21,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z22` = `=IF(V21=0,"",VLOOKUP(V21,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD22` = `=IF(AD21=0,"",VLOOKUP(AD21,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH22` = `=IF(AD21=0,"",VLOOKUP(AD21,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS22` = `=IF(INDEX($V$11:$Z$64,AR22,1)=0,"",INDEX($V$11:$Z$64,AR22,1))`  *(cached: None)*
+- `AB23` = `=IF(AA23=0,"",IF(AA23*10<100,AA23*10,100))`  *(cached: None)*
+- `AK23` = `=IF(AD23<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD23,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL23-20*AI23)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL23)))))),"")`  *(cached: None)*
+- `AL23` = `=$H$11+IF(ISNA(VLOOKUP(AD23,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD23,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD23,$V$11:$AB$64,7,FALSE)))+AI23*20+AJ23`  *(cached: 0)*
+- `AS23` = `=IF(INDEX($V$11:$Z$64,AR23,1)=0,"",INDEX($V$11:$Z$64,AR23,1))`  *(cached: None)*
+- `V24` = `=IF(V23=0,"",VLOOKUP(V23,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z24` = `=IF(V23=0,"",VLOOKUP(V23,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD24` = `=IF(AD23=0,"",VLOOKUP(AD23,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH24` = `=IF(AD23=0,"",VLOOKUP(AD23,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS24` = `=IF(INDEX($V$11:$Z$64,AR24,1)=0,"",INDEX($V$11:$Z$64,AR24,1))`  *(cached: None)*
+- `F25` = `=IF(C25=0,"",VLOOKUP(C25,Tabla_DisciplinasPsi,2,FALSE))`  *(cached: None)*
+- `AB25` = `=IF(AA25=0,"",IF(AA25*10<100,AA25*10,100))`  *(cached: None)*
+- `AK25` = `=IF(AD25<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD25,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL25-20*AI25)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL25)))))),"")`  *(cached: None)*
+- `AL25` = `=$H$11+IF(ISNA(VLOOKUP(AD25,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD25,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD25,$V$11:$AB$64,7,FALSE)))+AI25*20+AJ25`  *(cached: 0)*
+- `AS25` = `=IF(INDEX($V$11:$Z$64,AR25,1)=0,"",INDEX($V$11:$Z$64,AR25,1))`  *(cached: None)*
+- `V26` = `=IF(V25=0,"",VLOOKUP(V25,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z26` = `=IF(V25=0,"",VLOOKUP(V25,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD26` = `=IF(AD25=0,"",VLOOKUP(AD25,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH26` = `=IF(AD25=0,"",VLOOKUP(AD25,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS26` = `=IF(INDEX($V$11:$Z$64,AR26,1)=0,"",INDEX($V$11:$Z$64,AR26,1))`  *(cached: None)*
+- `F27` = `=IF(C27=0,"",VLOOKUP(C27,Tabla_DisciplinasPsi,2,FALSE))`  *(cached: None)*
+- `AB27` = `=IF(AA27=0,"",IF(AA27*10<100,AA27*10,100))`  *(cached: None)*
+- `AK27` = `=IF(AD27<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD27,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL27-20*AI27)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL27)))))),"")`  *(cached: None)*
+- `AL27` = `=$H$11+IF(ISNA(VLOOKUP(AD27,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD27,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD27,$V$11:$AB$64,7,FALSE)))+AI27*20+AJ27`  *(cached: 0)*
+- `AS27` = `=IF(INDEX($V$11:$Z$64,AR27,1)=0,"",INDEX($V$11:$Z$64,AR27,1))`  *(cached: None)*
+- `V28` = `=IF(V27=0,"",VLOOKUP(V27,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z28` = `=IF(V27=0,"",VLOOKUP(V27,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD28` = `=IF(AD27=0,"",VLOOKUP(AD27,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH28` = `=IF(AD27=0,"",VLOOKUP(AD27,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS28` = `=IF(INDEX($V$11:$Z$64,AR28,1)=0,"",INDEX($V$11:$Z$64,AR28,1))`  *(cached: None)*
+- `F29` = `=IF(C29=0,"",VLOOKUP(C29,Tabla_DisciplinasPsi,2,FALSE))`  *(cached: None)*
+- `AB29` = `=IF(AA29=0,"",IF(AA29*10<100,AA29*10,100))`  *(cached: None)*
+- `AK29` = `=IF(AD29<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD29,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL29-20*AI29)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL29)))))),"")`  *(cached: None)*
+- `AL29` = `=$H$11+IF(ISNA(VLOOKUP(AD29,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD29,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD29,$V$11:$AB$64,7,FALSE)))+AI29*20+AJ29`  *(cached: 0)*
+- `AS29` = `=IF(INDEX($V$11:$Z$64,AR29,1)=0,"",INDEX($V$11:$Z$64,AR29,1))`  *(cached: None)*
+- `V30` = `=IF(V29=0,"",VLOOKUP(V29,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z30` = `=IF(V29=0,"",VLOOKUP(V29,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD30` = `=IF(AD29=0,"",VLOOKUP(AD29,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH30` = `=IF(AD29=0,"",VLOOKUP(AD29,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS30` = `=IF(INDEX($V$11:$Z$64,AR30,1)=0,"",INDEX($V$11:$Z$64,AR30,1))`  *(cached: None)*
+- `F31` = `=IF(C31=0,"",VLOOKUP(C31,Tabla_DisciplinasPsi,2,FALSE))`  *(cached: None)*
+- `AB31` = `=IF(AA31=0,"",IF(AA31*10<100,AA31*10,100))`  *(cached: None)*
+- `AK31` = `=IF(AD31<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD31,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL31-20*AI31)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL31)))))),"")`  *(cached: None)*
+- `AL31` = `=$H$11+IF(ISNA(VLOOKUP(AD31,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD31,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD31,$V$11:$AB$64,7,FALSE)))+AI31*20+AJ31`  *(cached: 0)*
+- `AS31` = `=IF(INDEX($V$11:$Z$64,AR31,1)=0,"",INDEX($V$11:$Z$64,AR31,1))`  *(cached: None)*
+- `V32` = `=IF(V31=0,"",VLOOKUP(V31,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z32` = `=IF(V31=0,"",VLOOKUP(V31,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD32` = `=IF(AD31=0,"",VLOOKUP(AD31,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH32` = `=IF(AD31=0,"",VLOOKUP(AD31,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS32` = `=IF(INDEX($V$11:$Z$64,AR32,1)=0,"",INDEX($V$11:$Z$64,AR32,1))`  *(cached: None)*
+- `F33` = `=IF(C33=0,"",VLOOKUP(C33,Tabla_DisciplinasPsi,2,FALSE))`  *(cached: None)*
+- `AB33` = `=IF(AA33=0,"",IF(AA33*10<100,AA33*10,100))`  *(cached: None)*
+- `AK33` = `=IF(AD33<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD33,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL33-20*AI33)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL33)))))),"")`  *(cached: None)*
+- `AL33` = `=$H$11+IF(ISNA(VLOOKUP(AD33,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD33,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD33,$V$11:$AB$64,7,FALSE)))+AI33*20+AJ33`  *(cached: 0)*
+- `AS33` = `=IF(INDEX($V$11:$Z$64,AR33,1)=0,"",INDEX($V$11:$Z$64,AR33,1))`  *(cached: None)*
+- `V34` = `=IF(V33=0,"",VLOOKUP(V33,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z34` = `=IF(V33=0,"",VLOOKUP(V33,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD34` = `=IF(AD33=0,"",VLOOKUP(AD33,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH34` = `=IF(AD33=0,"",VLOOKUP(AD33,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS34` = `=IF(INDEX($V$11:$Z$64,AR34,1)=0,"",INDEX($V$11:$Z$64,AR34,1))`  *(cached: None)*
+- `F35` = `=IF(C35=0,"",VLOOKUP(C35,Tabla_DisciplinasPsi,2,FALSE))`  *(cached: None)*
+- `AB35` = `=IF(AA35=0,"",IF(AA35*10<100,AA35*10,100))`  *(cached: None)*
+- `AK35` = `=IF(AD35<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD35,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL35-20*AI35)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL35)))))),"")`  *(cached: None)*
+- `AL35` = `=$H$11+IF(ISNA(VLOOKUP(AD35,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD35,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD35,$V$11:$AB$64,7,FALSE)))+AI35*20+AJ35`  *(cached: 0)*
+- `AS35` = `=IF(INDEX($V$11:$Z$64,AR35,1)=0,"",INDEX($V$11:$Z$64,AR35,1))`  *(cached: None)*
+- `V36` = `=IF(V35=0,"",VLOOKUP(V35,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z36` = `=IF(V35=0,"",VLOOKUP(V35,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD36` = `=IF(AD35=0,"",VLOOKUP(AD35,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH36` = `=IF(AD35=0,"",VLOOKUP(AD35,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS36` = `=IF(INDEX($V$11:$Z$64,AR36,1)=0,"",INDEX($V$11:$Z$64,AR36,1))`  *(cached: None)*
+- `AB37` = `=IF(AA37=0,"",IF(AA37*10<100,AA37*10,100))`  *(cached: None)*
+- `AK37` = `=IF(AD37<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD37,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL37-20*AI37)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL37)))))),"")`  *(cached: None)*
+- `AL37` = `=$H$11+IF(ISNA(VLOOKUP(AD37,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD37,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD37,$V$11:$AB$64,7,FALSE)))+AI37*20+AJ37`  *(cached: 0)*
+- `AS37` = `=IF(INDEX($V$11:$Z$64,AR37,1)=0,"",INDEX($V$11:$Z$64,AR37,1))`  *(cached: None)*
+- `V38` = `=IF(V37=0,"",VLOOKUP(V37,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z38` = `=IF(V37=0,"",VLOOKUP(V37,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD38` = `=IF(AD37=0,"",VLOOKUP(AD37,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH38` = `=IF(AD37=0,"",VLOOKUP(AD37,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS38` = `=IF(INDEX($V$11:$Z$64,AR38,1)=0,"",INDEX($V$11:$Z$64,AR38,1))`  *(cached: None)*
+- `C39` = `=IF(PDs!E114=0,"",PDs!E114)`  *(cached: None)*
+- `F39` = `=IF(C39="","",VLOOKUP(C39,Tablas!$D$1210:$R$1225,15,FALSE))`  *(cached: None)*
+- `AB39` = `=IF(AA39=0,"",IF(AA39*10<100,AA39*10,100))`  *(cached: None)*
+- `AK39` = `=IF(AD39<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD39,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL39-20*AI39)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL39)))))),"")`  *(cached: None)*
+- `AL39` = `=$H$11+IF(ISNA(VLOOKUP(AD39,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD39,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD39,$V$11:$AB$64,7,FALSE)))+AI39*20+AJ39`  *(cached: 0)*
+- `AS39` = `=IF(INDEX($V$11:$Z$64,AR39,1)=0,"",INDEX($V$11:$Z$64,AR39,1))`  *(cached: None)*
+- `F40` = `=IF(C39="","",VLOOKUP(C39,Tablas!$D$1210:$R$1225,7,FALSE))`  *(cached: None)*
+- `V40` = `=IF(V39=0,"",VLOOKUP(V39,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z40` = `=IF(V39=0,"",VLOOKUP(V39,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD40` = `=IF(AD39=0,"",VLOOKUP(AD39,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH40` = `=IF(AD39=0,"",VLOOKUP(AD39,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS40` = `=IF(INDEX($V$11:$Z$64,AR40,1)=0,"",INDEX($V$11:$Z$64,AR40,1))`  *(cached: None)*
+- `C41` = `=IF(PDs!E115=0,"",PDs!E115)`  *(cached: None)*
+- `F41` = `=IF(C41="","",VLOOKUP(C41,Tablas!$D$1210:$R$1225,15,FALSE))`  *(cached: None)*
+- `AB41` = `=IF(AA41=0,"",IF(AA41*10<100,AA41*10,100))`  *(cached: None)*
+- `AK41` = `=IF(AD41<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD41,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL41-20*AI41)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL41)))))),"")`  *(cached: None)*
+- `AL41` = `=$H$11+IF(ISNA(VLOOKUP(AD41,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD41,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD41,$V$11:$AB$64,7,FALSE)))+AI41*20+AJ41`  *(cached: 0)*
+- `AS41` = `=IF(INDEX($V$11:$Z$64,AR41,1)=0,"",INDEX($V$11:$Z$64,AR41,1))`  *(cached: None)*
+- `F42` = `=IF(C41="","",VLOOKUP(C41,Tablas!$D$1210:$R$1225,7,FALSE))`  *(cached: None)*
+- `V42` = `=IF(V41=0,"",VLOOKUP(V41,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z42` = `=IF(V41=0,"",VLOOKUP(V41,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD42` = `=IF(AD41=0,"",VLOOKUP(AD41,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH42` = `=IF(AD41=0,"",VLOOKUP(AD41,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AS42` = `=IF(INDEX($V$11:$Z$64,AR42,1)=0,"",INDEX($V$11:$Z$64,AR42,1))`  *(cached: None)*
+- `C43` = `=IF(PDs!E116=0,"",PDs!E116)`  *(cached: None)*
+- `F43` = `=IF(C43="","",VLOOKUP(C43,Tablas!$D$1210:$R$1225,15,FALSE))`  *(cached: None)*
+- `AB43` = `=IF(AA43=0,"",IF(AA43*10<100,AA43*10,100))`  *(cached: None)*
+- `AK43` = `=IF(AD43<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD43,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL43-20*AI43)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL43)))))),"")`  *(cached: None)*
+- `AL43` = `=$H$11+IF(ISNA(VLOOKUP(AD43,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD43,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD43,$V$11:$AB$64,7,FALSE)))+AI43*20+AJ43`  *(cached: 0)*
+- `AS43` = `=IF(INDEX($V$11:$Z$64,AR43,1)=0,"",INDEX($V$11:$Z$64,AR43,1))`  *(cached: None)*
+- `F44` = `=IF(C43="","",VLOOKUP(C43,Tablas!$D$1210:$R$1225,7,FALSE))`  *(cached: None)*
+- `V44` = `=IF(V43=0,"",VLOOKUP(V43,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z44` = `=IF(V43=0,"",VLOOKUP(V43,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD44` = `=IF(AD43=0,"",VLOOKUP(AD43,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH44` = `=IF(AD43=0,"",VLOOKUP(AD43,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `C45` = `=IF(PDs!E117=0,"",PDs!E117)`  *(cached: None)*
+- `F45` = `=IF(C45="","",VLOOKUP(C45,Tablas!$D$1210:$R$1225,15,FALSE))`  *(cached: None)*
+- `AB45` = `=IF(AA45=0,"",IF(AA45*10<100,AA45*10,100))`  *(cached: None)*
+- `AK45` = `=IF(AD45<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD45,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL45-20*AI45)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL45)))))),"")`  *(cached: None)*
+- `AL45` = `=$H$11+IF(ISNA(VLOOKUP(AD45,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD45,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD45,$V$11:$AB$64,7,FALSE)))+AI45*20+AJ45`  *(cached: 0)*
+- `F46` = `=IF(C45="","",VLOOKUP(C45,Tablas!$D$1210:$R$1225,7,FALSE))`  *(cached: None)*
+- `V46` = `=IF(V45=0,"",VLOOKUP(V45,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z46` = `=IF(V45=0,"",VLOOKUP(V45,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD46` = `=IF(AD45=0,"",VLOOKUP(AD45,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH46` = `=IF(AD45=0,"",VLOOKUP(AD45,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `C47` = `=IF(PDs!E118=0,"",PDs!E118)`  *(cached: None)*
+- `F47` = `=IF(C47="","",VLOOKUP(C47,Tablas!$D$1210:$R$1225,15,FALSE))`  *(cached: None)*
+- `AB47` = `=IF(AA47=0,"",IF(AA47*10<100,AA47*10,100))`  *(cached: None)*
+- `AK47` = `=IF(AD47<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD47,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL47-20*AI47)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL47)))))),"")`  *(cached: None)*
+- `AL47` = `=$H$11+IF(ISNA(VLOOKUP(AD47,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD47,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD47,$V$11:$AB$64,7,FALSE)))+AI47*20+AJ47`  *(cached: 0)*
+- `F48` = `=IF(C47="","",VLOOKUP(C47,Tablas!$D$1210:$R$1225,7,FALSE))`  *(cached: None)*
+- `V48` = `=IF(V47=0,"",VLOOKUP(V47,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z48` = `=IF(V47=0,"",VLOOKUP(V47,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD48` = `=IF(AD47=0,"",VLOOKUP(AD47,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH48` = `=IF(AD47=0,"",VLOOKUP(AD47,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `C49` = `=IF(PDs!E119=0,"",PDs!E119)`  *(cached: None)*
+- `F49` = `=IF(C49="","",VLOOKUP(C49,Tablas!$D$1210:$R$1225,15,FALSE))`  *(cached: None)*
+- `AB49` = `=IF(AA49=0,"",IF(AA49*10<100,AA49*10,100))`  *(cached: None)*
+- `AK49` = `=IF(AD49<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD49,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL49-20*AI49)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL49)))))),"")`  *(cached: None)*
+- `AL49` = `=$H$11+IF(ISNA(VLOOKUP(AD49,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD49,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD49,$V$11:$AB$64,7,FALSE)))+AI49*20+AJ49`  *(cached: 0)*
+- `F50` = `=IF(C49="","",VLOOKUP(C49,Tablas!$D$1210:$R$1225,7,FALSE))`  *(cached: None)*
+- `V50` = `=IF(V49=0,"",VLOOKUP(V49,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z50` = `=IF(V49=0,"",VLOOKUP(V49,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD50` = `=IF(AD49=0,"",VLOOKUP(AD49,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH50` = `=IF(AD49=0,"",VLOOKUP(AD49,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB51` = `=IF(AA51=0,"",IF(AA51*10<100,AA51*10,100))`  *(cached: None)*
+- `AK51` = `=IF(AD51<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD51,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL51-20*AI51)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL51)))))),"")`  *(cached: None)*
+- `AL51` = `=$H$11+IF(ISNA(VLOOKUP(AD51,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD51,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD51,$V$11:$AB$64,7,FALSE)))+AI51*20+AJ51`  *(cached: 0)*
+- `V52` = `=IF(V51=0,"",VLOOKUP(V51,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z52` = `=IF(V51=0,"",VLOOKUP(V51,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD52` = `=IF(AD51=0,"",VLOOKUP(AD51,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH52` = `=IF(AD51=0,"",VLOOKUP(AD51,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB53` = `=IF(AA53=0,"",IF(AA53*10<100,AA53*10,100))`  *(cached: None)*
+- `AK53` = `=IF(AD53<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD53,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL53-20*AI53)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL53)))))),"")`  *(cached: None)*
+- `AL53` = `=$H$11+IF(ISNA(VLOOKUP(AD53,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD53,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD53,$V$11:$AB$64,7,FALSE)))+AI53*20+AJ53`  *(cached: 0)*
+- `V54` = `=IF(V53=0,"",VLOOKUP(V53,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z54` = `=IF(V53=0,"",VLOOKUP(V53,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD54` = `=IF(AD53=0,"",VLOOKUP(AD53,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH54` = `=IF(AD53=0,"",VLOOKUP(AD53,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB55` = `=IF(AA55=0,"",IF(AA55*10<100,AA55*10,100))`  *(cached: None)*
+- `AK55` = `=IF(AD55<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD55,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL55-20*AI55)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL55)))))),"")`  *(cached: None)*
+- `AL55` = `=$H$11+IF(ISNA(VLOOKUP(AD55,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD55,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD55,$V$11:$AB$64,7,FALSE)))+AI55*20+AJ55`  *(cached: 0)*
+- `V56` = `=IF(V55=0,"",VLOOKUP(V55,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z56` = `=IF(V55=0,"",VLOOKUP(V55,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD56` = `=IF(AD55=0,"",VLOOKUP(AD55,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH56` = `=IF(AD55=0,"",VLOOKUP(AD55,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB57` = `=IF(AA57=0,"",IF(AA57*10<100,AA57*10,100))`  *(cached: None)*
+- `AK57` = `=IF(AD57<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD57,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL57-20*AI57)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL57)))))),"")`  *(cached: None)*
+- `AL57` = `=$H$11+IF(ISNA(VLOOKUP(AD57,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD57,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD57,$V$11:$AB$64,7,FALSE)))+AI57*20+AJ57`  *(cached: 0)*
+- `V58` = `=IF(V57=0,"",VLOOKUP(V57,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z58` = `=IF(V57=0,"",VLOOKUP(V57,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD58` = `=IF(AD57=0,"",VLOOKUP(AD57,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH58` = `=IF(AD57=0,"",VLOOKUP(AD57,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB59` = `=IF(AA59=0,"",IF(AA59*10<100,AA59*10,100))`  *(cached: None)*
+- `AK59` = `=IF(AD59<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD59,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL59-20*AI59)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL59)))))),"")`  *(cached: None)*
+- `AL59` = `=$H$11+IF(ISNA(VLOOKUP(AD59,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD59,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD59,$V$11:$AB$64,7,FALSE)))+AI59*20+AJ59`  *(cached: 0)*
+- `V60` = `=IF(V59=0,"",VLOOKUP(V59,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z60` = `=IF(V59=0,"",VLOOKUP(V59,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD60` = `=IF(AD59=0,"",VLOOKUP(AD59,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH60` = `=IF(AD59=0,"",VLOOKUP(AD59,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB61` = `=IF(AA61=0,"",IF(AA61*10<100,AA61*10,100))`  *(cached: None)*
+- `AK61` = `=IF(AD61<>"",INDEX(Tablas!$U$26:$U$38,MAX(MATCH(VLOOKUP(Psíquicos!$AD61,'Tablas psiquica'!$U$7:$AH$111,2,FALSE),Tablas!$U$26:$U$38,0),MAX(SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL61-20*AI61)))+IF(OR(Tablas!$G$453>0,Tablas!$H$1393>0),1,0)+IF(COUNTIF($C$39:$E$50,"Introversión")>COUNTIF($C$39:$E$50,"Cancelación: Introversión"),1,0),SUMPRODUCT(--(Tablas!$T$26:$T$38<=(AL61)))))),"")`  *(cached: None)*
+- `AL61` = `=$H$11+IF(ISNA(VLOOKUP(AD61,$V$11:$AB$64,7,FALSE)),0,IF(VLOOKUP(AD61,$V$11:$AB$64,7,FALSE)="",0,VLOOKUP(AD61,$V$11:$AB$64,7,FALSE)))+AI61*20+AJ61`  *(cached: 0)*
+- `V62` = `=IF(V61=0,"",VLOOKUP(V61,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z62` = `=IF(V61=0,"",VLOOKUP(V61,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AD62` = `=IF(AD61=0,"",VLOOKUP(AD61,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `AH62` = `=IF(AD61=0,"",VLOOKUP(AD61,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AB63` = `=IF(AA63=0,"",IF(AA63*10<100,AA63*10,100))`  *(cached: None)*
+- `V64` = `=IF(V63=0,"",VLOOKUP(V63,Tabla_PoderesPsi,2,FALSE))`  *(cached: None)*
+- `Z64` = `=IF(V63=0,"",VLOOKUP(V63,Tabla_PoderesPsi,3,FALSE))`  *(cached: None)*
+- `AR64` = `=V58`  *(cached: None)*

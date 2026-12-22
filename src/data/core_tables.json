@@ -1,0 +1,3178 @@
+{
+  "bonoStats": [
+    {
+      "value": 1,
+      "bonus": -30,
+      "cost": 1
+    },
+    {
+      "value": 2,
+      "bonus": -20,
+      "cost": 2
+    },
+    {
+      "value": 3,
+      "bonus": -10,
+      "cost": 3
+    },
+    {
+      "value": 4,
+      "bonus": -5,
+      "cost": 4
+    },
+    {
+      "value": 5,
+      "bonus": 0,
+      "cost": 5
+    },
+    {
+      "value": 6,
+      "bonus": 5,
+      "cost": 6
+    },
+    {
+      "value": 7,
+      "bonus": 5,
+      "cost": 7
+    },
+    {
+      "value": 8,
+      "bonus": 10,
+      "cost": 8
+    },
+    {
+      "value": 9,
+      "bonus": 10,
+      "cost": 10
+    },
+    {
+      "value": 10,
+      "bonus": 15,
+      "cost": 15
+    },
+    {
+      "value": 11,
+      "bonus": 20,
+      "cost": 20
+    },
+    {
+      "value": 12,
+      "bonus": 20,
+      "cost": 30
+    },
+    {
+      "value": 13,
+      "bonus": 25,
+      "cost": 40
+    },
+    {
+      "value": 14,
+      "bonus": 25,
+      "cost": 50
+    },
+    {
+      "value": 15,
+      "bonus": 30,
+      "cost": 60
+    },
+    {
+      "value": 16,
+      "bonus": 35,
+      "cost": 70
+    },
+    {
+      "value": 17,
+      "bonus": 35,
+      "cost": 80
+    },
+    {
+      "value": 18,
+      "bonus": 40,
+      "cost": 90
+    },
+    {
+      "value": 19,
+      "bonus": 40,
+      "cost": 100
+    },
+    {
+      "value": 20,
+      "bonus": 45,
+      "cost": 150
+    }
+  ],
+  "fuerza": [
+    {
+      "fue": 1,
+      "bonusRotura": 0,
+      "pesoNatural": 0.5,
+      "cargaMaxima": 1
+    },
+    {
+      "fue": 2,
+      "bonusRotura": 0,
+      "pesoNatural": 5,
+      "cargaMaxima": 10
+    },
+    {
+      "fue": 3,
+      "bonusRotura": 0,
+      "pesoNatural": 10,
+      "cargaMaxima": 20
+    },
+    {
+      "fue": 4,
+      "bonusRotura": 0,
+      "pesoNatural": 15,
+      "cargaMaxima": 40
+    },
+    {
+      "fue": 5,
+      "bonusRotura": 0,
+      "pesoNatural": 25,
+      "cargaMaxima": 60
+    },
+    {
+      "fue": 6,
+      "bonusRotura": 0,
+      "pesoNatural": 40,
+      "cargaMaxima": 120
+    },
+    {
+      "fue": 7,
+      "bonusRotura": 0,
+      "pesoNatural": 60,
+      "cargaMaxima": 180
+    },
+    {
+      "fue": 8,
+      "bonusRotura": 1,
+      "pesoNatural": 80,
+      "cargaMaxima": 260
+    },
+    {
+      "fue": 9,
+      "bonusRotura": 1,
+      "pesoNatural": 100,
+      "cargaMaxima": 350
+    },
+    {
+      "fue": 10,
+      "bonusRotura": 2,
+      "pesoNatural": 150,
+      "cargaMaxima": 420
+    },
+    {
+      "fue": 11,
+      "bonusRotura": 3,
+      "pesoNatural": 200,
+      "cargaMaxima": 600
+    },
+    {
+      "fue": 12,
+      "bonusRotura": 3,
+      "pesoNatural": 350,
+      "cargaMaxima": 1000
+    },
+    {
+      "fue": 13,
+      "bonusRotura": 4,
+      "pesoNatural": 1000,
+      "cargaMaxima": 3000
+    },
+    {
+      "fue": 14,
+      "bonusRotura": 4,
+      "pesoNatural": 5000,
+      "cargaMaxima": 25000
+    },
+    {
+      "fue": 15,
+      "bonusRotura": 5,
+      "pesoNatural": 15000,
+      "cargaMaxima": 100000
+    },
+    {
+      "fue": 16,
+      "bonusRotura": 5,
+      "pesoNatural": 100000,
+      "cargaMaxima": 500000
+    },
+    {
+      "fue": 17,
+      "bonusRotura": 5,
+      "pesoNatural": 500000,
+      "cargaMaxima": 2500000
+    },
+    {
+      "fue": 18,
+      "bonusRotura": 5,
+      "pesoNatural": 1000000,
+      "cargaMaxima": 10000000
+    },
+    {
+      "fue": 19,
+      "bonusRotura": 5,
+      "pesoNatural": 10000000,
+      "cargaMaxima": 150000000
+    },
+    {
+      "fue": 20,
+      "bonusRotura": 5,
+      "pesoNatural": 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104,
+      "cargaMaxima": 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104
+    }
+  ],
+  "alcanceFUE": [
+    {
+      "fue": 1,
+      "alcanceExtra": -30,
+      "calidadArma": ""
+    },
+    {
+      "fue": 2,
+      "alcanceExtra": -30,
+      "calidadArma": ""
+    },
+    {
+      "fue": 3,
+      "alcanceExtra": -30,
+      "calidadArma": ""
+    },
+    {
+      "fue": 4,
+      "alcanceExtra": -10,
+      "calidadArma": ""
+    },
+    {
+      "fue": 5,
+      "alcanceExtra": 0,
+      "calidadArma": ""
+    },
+    {
+      "fue": 6,
+      "alcanceExtra": 0,
+      "calidadArma": ""
+    },
+    {
+      "fue": 7,
+      "alcanceExtra": 10,
+      "calidadArma": ""
+    },
+    {
+      "fue": 8,
+      "alcanceExtra": 20,
+      "calidadArma": ""
+    },
+    {
+      "fue": 9,
+      "alcanceExtra": 30,
+      "calidadArma": ""
+    },
+    {
+      "fue": 10,
+      "alcanceExtra": 50,
+      "calidadArma": "0"
+    },
+    {
+      "fue": 11,
+      "alcanceExtra": 100,
+      "calidadArma": "5"
+    },
+    {
+      "fue": 12,
+      "alcanceExtra": 250,
+      "calidadArma": ""
+    },
+    {
+      "fue": 13,
+      "alcanceExtra": 500,
+      "calidadArma": "10"
+    },
+    {
+      "fue": 14,
+      "alcanceExtra": 1000,
+      "calidadArma": ""
+    },
+    {
+      "fue": 15,
+      "alcanceExtra": 5000,
+      "calidadArma": "15"
+    },
+    {
+      "fue": 16,
+      "alcanceExtra": 10000,
+      "calidadArma": ""
+    },
+    {
+      "fue": 17,
+      "alcanceExtra": 10000,
+      "calidadArma": ""
+    },
+    {
+      "fue": 18,
+      "alcanceExtra": 10000,
+      "calidadArma": ""
+    },
+    {
+      "fue": 19,
+      "alcanceExtra": 10000,
+      "calidadArma": ""
+    },
+    {
+      "fue": 20,
+      "alcanceExtra": 10000,
+      "calidadArma": "20"
+    }
+  ],
+  "acumulaciones": [
+    {
+      "value": 1,
+      "accum": 1
+    },
+    {
+      "value": 2,
+      "accum": 1
+    },
+    {
+      "value": 3,
+      "accum": 1
+    },
+    {
+      "value": 4,
+      "accum": 1
+    },
+    {
+      "value": 5,
+      "accum": 1
+    },
+    {
+      "value": 6,
+      "accum": 1
+    },
+    {
+      "value": 7,
+      "accum": 1
+    },
+    {
+      "value": 8,
+      "accum": 1
+    },
+    {
+      "value": 9,
+      "accum": 1
+    },
+    {
+      "value": 10,
+      "accum": 2
+    },
+    {
+      "value": 11,
+      "accum": 2
+    },
+    {
+      "value": 12,
+      "accum": 2
+    },
+    {
+      "value": 13,
+      "accum": 3
+    },
+    {
+      "value": 14,
+      "accum": 3
+    },
+    {
+      "value": 15,
+      "accum": 3
+    },
+    {
+      "value": 16,
+      "accum": 4
+    },
+    {
+      "value": 17,
+      "accum": 4
+    },
+    {
+      "value": 18,
+      "accum": 4
+    },
+    {
+      "value": 19,
+      "accum": 4
+    },
+    {
+      "value": 20,
+      "accum": 4
+    }
+  ],
+  "regeneracion": [
+    {
+      "con": 1,
+      "regeneracion": 0,
+      "descansando": "",
+      "unidad": "Ninguna",
+      "redNegativos": "Ninguna",
+      "especial": ""
+    },
+    {
+      "con": 2,
+      "regeneracion": 0,
+      "descansando": "",
+      "unidad": "Ninguna",
+      "redNegativos": "Ninguna",
+      "especial": ""
+    },
+    {
+      "con": 3,
+      "regeneracion": 1,
+      "descansando": "10",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 4,
+      "regeneracion": 1,
+      "descansando": "10",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 5,
+      "regeneracion": 1,
+      "descansando": "10",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 6,
+      "regeneracion": 1,
+      "descansando": "10",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 7,
+      "regeneracion": 1,
+      "descansando": "10",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 8,
+      "regeneracion": 2,
+      "descansando": "20",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 9,
+      "regeneracion": 2,
+      "descansando": "20",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 10,
+      "regeneracion": 3,
+      "descansando": "30",
+      "unidad": "PV / día",
+      "redNegativos": "-5 al día",
+      "especial": ""
+    },
+    {
+      "con": 11,
+      "regeneracion": 4,
+      "descansando": "40",
+      "unidad": "PV / día",
+      "redNegativos": "-10 al día",
+      "especial": ""
+    },
+    {
+      "con": 12,
+      "regeneracion": 5,
+      "descansando": "50",
+      "unidad": "PV / día *",
+      "redNegativos": "-10 al día",
+      "especial": "Sin cicatrices."
+    },
+    {
+      "con": 13,
+      "regeneracion": 6,
+      "descansando": "75",
+      "unidad": "PV / día *",
+      "redNegativos": "-15 al día",
+      "especial": "Sin desangramiento. Sin cicatrices."
+    },
+    {
+      "con": 14,
+      "regeneracion": 7,
+      "descansando": "100",
+      "unidad": "PV / día *",
+      "redNegativos": "-20 al día",
+      "especial": "Miembros limpios unidos se recuperan en 1 semana. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 15,
+      "regeneracion": 8,
+      "descansando": "250",
+      "unidad": "PV / día *",
+      "redNegativos": "-25 al día",
+      "especial": "Miembros limpios unidos se recuperan en 5 días. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 16,
+      "regeneracion": 9,
+      "descansando": "500",
+      "unidad": "PV / día *",
+      "redNegativos": "-30 al día",
+      "especial": "Miembros limpios unidos se recuperan en 3 días. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 17,
+      "regeneracion": 10,
+      "descansando": "1",
+      "unidad": "PV / min *",
+      "redNegativos": "-40 al día",
+      "especial": "Miembros limpios unidos se recuperan en 1 día. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 18,
+      "regeneracion": 11,
+      "descansando": "2",
+      "unidad": "PV / min *",
+      "redNegativos": "-50 al día",
+      "especial": "Miembros unidos se recuperan en 1 semana, limpios en 1 día. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 19,
+      "regeneracion": 12,
+      "descansando": "5",
+      "unidad": "PV / min *",
+      "redNegativos": "-5 por hora",
+      "especial": "Miembros unidos se recuperan en 3 días, limpios en 1 día. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 20,
+      "regeneracion": 12,
+      "descansando": "5",
+      "unidad": "PV / min *",
+      "redNegativos": "-5 por hora",
+      "especial": "Miembros unidos se recuperan en 3 días, limpios en 1 día. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 13,
+      "descansando": "10",
+      "unidad": "PV / min *",
+      "redNegativos": "-10 por hora",
+      "especial": "Miembros unidos se recuperan en 1 día. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 14,
+      "descansando": "1",
+      "unidad": "PV / turno *",
+      "redNegativos": "-15 por hora",
+      "especial": "Miembros unidos se recuperan en horas. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 15,
+      "descansando": "5",
+      "unidad": "PV / turno *",
+      "redNegativos": "-20 por hora",
+      "especial": "Salvo cabeza, miembros crecen en 1 semana, unidos en 1 asalto. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 16,
+      "descansando": "10",
+      "unidad": "PV / turno *",
+      "redNegativos": "-10 por minuto",
+      "especial": "Salvo cabeza, miembros crecen en 1 día, unidos en 1 asalto. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 17,
+      "descansando": "25",
+      "unidad": "PV / turno *",
+      "redNegativos": "-10 por asalto",
+      "especial": "Salvo cabeza, miembros crecen en minutos, unidos en 1 asalto. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 18,
+      "descansando": "50",
+      "unidad": "PV / turno *",
+      "redNegativos": "-25 por asalto",
+      "especial": "Salvo cabeza, miembros crecen en asaltos, unidos en 1 asalto. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 19,
+      "descansando": "100",
+      "unidad": "PV / turno *",
+      "redNegativos": "Todos",
+      "especial": "Los miembros crecen en 1 asalto. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    },
+    {
+      "con": 0,
+      "regeneracion": 20,
+      "descansando": "250",
+      "unidad": "PV / turno *",
+      "redNegativos": "Todos",
+      "especial": "Inmune a críticos físicos. Los miembros crecen en 1 asalto. Supera entre la vida y la muerte. Sin cicatrices. Sin desangramiento."
+    }
+  ],
+  "tipoMovimiento": [
+    {
+      "agi": 1,
+      "movimiento": "< 1 m / asalto"
+    },
+    {
+      "agi": 2,
+      "movimiento": "4 m / asalto"
+    },
+    {
+      "agi": 3,
+      "movimiento": "8 m / asalto"
+    },
+    {
+      "agi": 4,
+      "movimiento": "15 m / asalto"
+    },
+    {
+      "agi": 5,
+      "movimiento": "20 m / asalto"
+    },
+    {
+      "agi": 6,
+      "movimiento": "22 m / asalto"
+    },
+    {
+      "agi": 7,
+      "movimiento": "25 m / asalto"
+    },
+    {
+      "agi": 8,
+      "movimiento": "28 m / asalto"
+    },
+    {
+      "agi": 9,
+      "movimiento": "32 m / asalto"
+    },
+    {
+      "agi": 10,
+      "movimiento": "35 m / asalto"
+    },
+    {
+      "agi": 11,
+      "movimiento": "40 m / asalto"
+    },
+    {
+      "agi": 12,
+      "movimiento": "50 m / asalto"
+    },
+    {
+      "agi": 13,
+      "movimiento": "80 m / asalto"
+    },
+    {
+      "agi": 14,
+      "movimiento": "150 m / asalto"
+    },
+    {
+      "agi": 15,
+      "movimiento": "250 m / asalto"
+    },
+    {
+      "agi": 16,
+      "movimiento": "500 m / asalto"
+    },
+    {
+      "agi": 17,
+      "movimiento": "1 km / asalto"
+    },
+    {
+      "agi": 18,
+      "movimiento": "5 km / asalto"
+    },
+    {
+      "agi": 19,
+      "movimiento": "25 km / asalto"
+    },
+    {
+      "agi": 20,
+      "movimiento": "Esp*"
+    }
+  ],
+  "valoresBase": [
+    {
+      "stat": 1,
+      "pvZeon": 5,
+      "actBase": 0
+    },
+    {
+      "stat": 2,
+      "pvZeon": 20,
+      "actBase": 0
+    },
+    {
+      "stat": 3,
+      "pvZeon": 40,
+      "actBase": 0
+    },
+    {
+      "stat": 4,
+      "pvZeon": 55,
+      "actBase": 0
+    },
+    {
+      "stat": 5,
+      "pvZeon": 70,
+      "actBase": 5
+    },
+    {
+      "stat": 6,
+      "pvZeon": 85,
+      "actBase": 5
+    },
+    {
+      "stat": 7,
+      "pvZeon": 95,
+      "actBase": 5
+    },
+    {
+      "stat": 8,
+      "pvZeon": 110,
+      "actBase": 10
+    },
+    {
+      "stat": 9,
+      "pvZeon": 120,
+      "actBase": 10
+    },
+    {
+      "stat": 10,
+      "pvZeon": 135,
+      "actBase": 10
+    },
+    {
+      "stat": 11,
+      "pvZeon": 150,
+      "actBase": 10
+    },
+    {
+      "stat": 12,
+      "pvZeon": 160,
+      "actBase": 15
+    },
+    {
+      "stat": 13,
+      "pvZeon": 175,
+      "actBase": 15
+    },
+    {
+      "stat": 14,
+      "pvZeon": 185,
+      "actBase": 15
+    },
+    {
+      "stat": 15,
+      "pvZeon": 200,
+      "actBase": 20
+    },
+    {
+      "stat": 16,
+      "pvZeon": 215,
+      "actBase": 25
+    },
+    {
+      "stat": 17,
+      "pvZeon": 225,
+      "actBase": 25
+    },
+    {
+      "stat": 18,
+      "pvZeon": 240,
+      "actBase": 30
+    },
+    {
+      "stat": 19,
+      "pvZeon": 250,
+      "actBase": 30
+    },
+    {
+      "stat": 20,
+      "pvZeon": 265,
+      "actBase": 35
+    }
+  ],
+  "numAcciones": [
+    {
+      "desPlusAgi": 0,
+      "numAcciones": 1
+    },
+    {
+      "desPlusAgi": 11,
+      "numAcciones": 2
+    },
+    {
+      "desPlusAgi": 15,
+      "numAcciones": 3
+    },
+    {
+      "desPlusAgi": 20,
+      "numAcciones": 4
+    },
+    {
+      "desPlusAgi": 23,
+      "numAcciones": 5
+    },
+    {
+      "desPlusAgi": 26,
+      "numAcciones": 6
+    },
+    {
+      "desPlusAgi": 29,
+      "numAcciones": 8
+    },
+    {
+      "desPlusAgi": 32,
+      "numAcciones": 10
+    }
+  ],
+  "limiteSecundarias": [
+    {
+      "valor": 0,
+      "limite": 200
+    },
+    {
+      "valor": 4,
+      "limite": 280
+    },
+    {
+      "valor": 7,
+      "limite": 320
+    },
+    {
+      "valor": 10,
+      "limite": 1000
+    }
+  ],
+  "dificultades": [
+    {
+      "valor": 0,
+      "codigo": "-"
+    },
+    {
+      "valor": 20,
+      "codigo": "RUT"
+    },
+    {
+      "valor": 40,
+      "codigo": "FAC"
+    },
+    {
+      "valor": 80,
+      "codigo": "MED"
+    },
+    {
+      "valor": 120,
+      "codigo": "DIF"
+    },
+    {
+      "valor": 140,
+      "codigo": "MDF"
+    },
+    {
+      "valor": 180,
+      "codigo": "ABS"
+    },
+    {
+      "valor": 240,
+      "codigo": "CIM"
+    },
+    {
+      "valor": 280,
+      "codigo": "IMP"
+    },
+    {
+      "valor": 320,
+      "codigo": "INH"
+    },
+    {
+      "valor": 440,
+      "codigo": "ZEN"
+    },
+    {
+      "valor": 999,
+      "codigo": "ZEN"
+    },
+    {
+      "valor": 9999,
+      "codigo": "ZEN"
+    }
+  ],
+  "gnosis": [
+    {
+      "gnosis": 0,
+      "pds": 0,
+      "pcs": 0
+    },
+    {
+      "gnosis": 5,
+      "pds": 0,
+      "pcs": 0
+    },
+    {
+      "gnosis": 10,
+      "pds": 0,
+      "pcs": 0
+    },
+    {
+      "gnosis": 15,
+      "pds": 0,
+      "pcs": 0
+    },
+    {
+      "gnosis": 20,
+      "pds": 0,
+      "pcs": 0
+    },
+    {
+      "gnosis": 25,
+      "pds": 0,
+      "pcs": 0
+    },
+    {
+      "gnosis": 30,
+      "pds": 50,
+      "pcs": 1
+    },
+    {
+      "gnosis": 35,
+      "pds": 150,
+      "pcs": 3
+    },
+    {
+      "gnosis": 40,
+      "pds": 300,
+      "pcs": 6
+    },
+    {
+      "gnosis": 45,
+      "pds": 500,
+      "pcs": 10
+    },
+    {
+      "gnosis": 50,
+      "pds": 750,
+      "pcs": 15
+    }
+  ],
+  "cordura": [
+    {
+      "sumStats": 0,
+      "saludMental": "-",
+      "umbral": "-"
+    },
+    {
+      "sumStats": 9,
+      "saludMental": "20",
+      "umbral": "5"
+    },
+    {
+      "sumStats": 13,
+      "saludMental": "30",
+      "umbral": "10"
+    },
+    {
+      "sumStats": 16,
+      "saludMental": "50",
+      "umbral": "15"
+    },
+    {
+      "sumStats": 19,
+      "saludMental": "80",
+      "umbral": "20"
+    },
+    {
+      "sumStats": 22,
+      "saludMental": "120",
+      "umbral": "25"
+    },
+    {
+      "sumStats": 25,
+      "saludMental": "150",
+      "umbral": "30"
+    },
+    {
+      "sumStats": 29,
+      "saludMental": "200",
+      "umbral": "40"
+    },
+    {
+      "sumStats": 32,
+      "saludMental": "350",
+      "umbral": "50"
+    },
+    {
+      "sumStats": 35,
+      "saludMental": "500",
+      "umbral": "60"
+    }
+  ],
+  "fama": [
+    {
+      "fama": 0,
+      "reconocimiento": "Desconocido",
+      "umbral": "0"
+    },
+    {
+      "fama": 10,
+      "reconocimiento": "Conocido",
+      "umbral": "-1"
+    },
+    {
+      "fama": 20,
+      "reconocimiento": "Popular",
+      "umbral": "-3"
+    },
+    {
+      "fama": 30,
+      "reconocimiento": "Renombrado",
+      "umbral": "-5"
+    },
+    {
+      "fama": 40,
+      "reconocimiento": "Famoso",
+      "umbral": "-10"
+    },
+    {
+      "fama": 50,
+      "reconocimiento": "Célebre",
+      "umbral": "-15"
+    },
+    {
+      "fama": 70,
+      "reconocimiento": "Legendario",
+      "umbral": "-25"
+    },
+    {
+      "fama": 100,
+      "reconocimiento": "Épico",
+      "umbral": "-"
+    }
+  ],
+  "idiomasPorInt": [
+    {
+      "int": 1,
+      "numIdiomas": 1
+    },
+    {
+      "int": 2,
+      "numIdiomas": 1
+    },
+    {
+      "int": 3,
+      "numIdiomas": 1
+    },
+    {
+      "int": 4,
+      "numIdiomas": 1
+    },
+    {
+      "int": 5,
+      "numIdiomas": 1
+    },
+    {
+      "int": 6,
+      "numIdiomas": 2
+    },
+    {
+      "int": 7,
+      "numIdiomas": 3
+    },
+    {
+      "int": 8,
+      "numIdiomas": 4
+    },
+    {
+      "int": 9,
+      "numIdiomas": 4
+    },
+    {
+      "int": 10,
+      "numIdiomas": 5
+    },
+    {
+      "int": 11,
+      "numIdiomas": 6
+    },
+    {
+      "int": 12,
+      "numIdiomas": 7
+    },
+    {
+      "int": 13,
+      "numIdiomas": 8
+    },
+    {
+      "int": 14,
+      "numIdiomas": 9
+    },
+    {
+      "int": 15,
+      "numIdiomas": 10
+    },
+    {
+      "int": 16,
+      "numIdiomas": 10
+    },
+    {
+      "int": 17,
+      "numIdiomas": 10
+    },
+    {
+      "int": 18,
+      "numIdiomas": 10
+    },
+    {
+      "int": 19,
+      "numIdiomas": 10
+    },
+    {
+      "int": 20,
+      "numIdiomas": 10
+    }
+  ],
+  "creacionSeres": [
+    {
+      "fuePlusCon": -5,
+      "tamano": "Minúsculo",
+      "turnoBase": 40,
+      "tipoMovimiento": -4,
+      "multAcum": 1,
+      "armadura": 1,
+      "atFisico": 5,
+      "armaNatural": 20,
+      "rotura": -4,
+      "entereza": 4
+    },
+    {
+      "fuePlusCon": 1,
+      "tamano": "Minúsculo",
+      "turnoBase": 40,
+      "tipoMovimiento": -4,
+      "multAcum": 1,
+      "armadura": 1,
+      "atFisico": 5,
+      "armaNatural": 20,
+      "rotura": -4,
+      "entereza": 4
+    },
+    {
+      "fuePlusCon": 4,
+      "tamano": "Pequeño",
+      "turnoBase": 30,
+      "tipoMovimiento": -2,
+      "multAcum": 2,
+      "armadura": 2,
+      "atFisico": 10,
+      "armaNatural": 30,
+      "rotura": -2,
+      "entereza": 8
+    },
+    {
+      "fuePlusCon": 9,
+      "tamano": "Medio",
+      "turnoBase": 20,
+      "tipoMovimiento": 0,
+      "multAcum": 5,
+      "armadura": 3,
+      "atFisico": 10,
+      "armaNatural": 40,
+      "rotura": 0,
+      "entereza": 12
+    },
+    {
+      "fuePlusCon": 23,
+      "tamano": "Grande",
+      "turnoBase": 10,
+      "tipoMovimiento": 0,
+      "multAcum": 5,
+      "armadura": 4,
+      "atFisico": 20,
+      "armaNatural": 60,
+      "rotura": 4,
+      "entereza": 16
+    },
+    {
+      "fuePlusCon": 25,
+      "tamano": "Enorme",
+      "turnoBase": 0,
+      "tipoMovimiento": 1,
+      "multAcum": 10,
+      "armadura": 6,
+      "atFisico": 30,
+      "armaNatural": 100,
+      "rotura": 8,
+      "entereza": 20
+    },
+    {
+      "fuePlusCon": 29,
+      "tamano": "Gigantesco",
+      "turnoBase": -10,
+      "tipoMovimiento": 2,
+      "multAcum": 15,
+      "armadura": 8,
+      "atFisico": 40,
+      "armaNatural": 120,
+      "rotura": 12,
+      "entereza": 28
+    },
+    {
+      "fuePlusCon": 34,
+      "tamano": "Colosal",
+      "turnoBase": -20,
+      "tipoMovimiento": 3,
+      "multAcum": 20,
+      "armadura": 10,
+      "atFisico": 60,
+      "armaNatural": 140,
+      "rotura": 16,
+      "entereza": 34
+    }
+  ],
+  "expTotal": [
+    {
+      "nivel": 0,
+      "porAjuste": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nivel": 1,
+      "porAjuste": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nivel": 2,
+      "porAjuste": [
+        100,
+        125,
+        150,
+        175,
+        200,
+        225,
+        250,
+        275,
+        300,
+        325,
+        350
+      ]
+    },
+    {
+      "nivel": 3,
+      "porAjuste": [
+        225,
+        275,
+        325,
+        375,
+        425,
+        475,
+        525,
+        575,
+        625,
+        675,
+        725
+      ]
+    },
+    {
+      "nivel": 4,
+      "porAjuste": [
+        375,
+        450,
+        525,
+        600,
+        675,
+        750,
+        825,
+        900,
+        975,
+        1050,
+        1125
+      ]
+    },
+    {
+      "nivel": 5,
+      "porAjuste": [
+        550,
+        650,
+        750,
+        850,
+        950,
+        1050,
+        1150,
+        1250,
+        1350,
+        1450,
+        1550
+      ]
+    },
+    {
+      "nivel": 6,
+      "porAjuste": [
+        750,
+        875,
+        1000,
+        1125,
+        1250,
+        1375,
+        1500,
+        1625,
+        1750,
+        1875,
+        2000
+      ]
+    },
+    {
+      "nivel": 7,
+      "porAjuste": [
+        975,
+        1125,
+        1275,
+        1425,
+        1575,
+        1725,
+        1875,
+        2025,
+        2175,
+        2325,
+        2475
+      ]
+    },
+    {
+      "nivel": 8,
+      "porAjuste": [
+        1225,
+        1400,
+        1575,
+        1750,
+        1925,
+        2100,
+        2275,
+        2450,
+        2625,
+        2800,
+        2975
+      ]
+    },
+    {
+      "nivel": 9,
+      "porAjuste": [
+        1500,
+        1700,
+        1900,
+        2100,
+        2300,
+        2500,
+        2700,
+        2900,
+        3100,
+        3300,
+        3500
+      ]
+    },
+    {
+      "nivel": 10,
+      "porAjuste": [
+        1800,
+        2025,
+        2250,
+        2475,
+        2700,
+        2925,
+        3150,
+        3375,
+        3600,
+        3825,
+        4050
+      ]
+    },
+    {
+      "nivel": 11,
+      "porAjuste": [
+        2125,
+        2375,
+        2625,
+        2875,
+        3125,
+        3375,
+        3625,
+        3875,
+        4125,
+        4375,
+        4625
+      ]
+    },
+    {
+      "nivel": 12,
+      "porAjuste": [
+        2475,
+        2750,
+        3025,
+        3300,
+        3575,
+        3850,
+        4125,
+        4400,
+        4675,
+        4950,
+        5225
+      ]
+    },
+    {
+      "nivel": 13,
+      "porAjuste": [
+        2850,
+        3150,
+        3450,
+        3750,
+        4050,
+        4350,
+        4650,
+        4950,
+        5250,
+        5550,
+        5850
+      ]
+    },
+    {
+      "nivel": 14,
+      "porAjuste": [
+        3250,
+        3575,
+        3900,
+        4225,
+        4550,
+        4875,
+        5200,
+        5525,
+        5850,
+        6175,
+        6500
+      ]
+    },
+    {
+      "nivel": 15,
+      "porAjuste": [
+        3675,
+        4025,
+        4375,
+        4725,
+        5075,
+        5425,
+        5775,
+        6125,
+        6475,
+        6825,
+        7175
+      ]
+    },
+    {
+      "nivel": 16,
+      "porAjuste": [
+        4125,
+        4500,
+        4875,
+        5250,
+        5625,
+        6000,
+        6375,
+        6750,
+        7125,
+        7500,
+        7875
+      ]
+    },
+    {
+      "nivel": 17,
+      "porAjuste": [
+        4600,
+        5000,
+        5400,
+        5800,
+        6200,
+        6600,
+        7000,
+        7400,
+        7800,
+        8200,
+        8600
+      ]
+    },
+    {
+      "nivel": 18,
+      "porAjuste": [
+        5100,
+        5525,
+        5950,
+        6375,
+        6800,
+        7225,
+        7650,
+        8075,
+        8500,
+        8925,
+        9350
+      ]
+    },
+    {
+      "nivel": 19,
+      "porAjuste": [
+        5625,
+        6075,
+        6525,
+        6975,
+        7425,
+        7875,
+        8325,
+        8775,
+        9225,
+        9675,
+        10125
+      ]
+    },
+    {
+      "nivel": 20,
+      "porAjuste": [
+        6175,
+        6650,
+        7125,
+        7600,
+        8075,
+        8550,
+        9025,
+        9500,
+        9975,
+        10450,
+        10925
+      ]
+    },
+    {
+      "nivel": 21,
+      "porAjuste": [
+        6750,
+        7250,
+        7750,
+        8250,
+        8750,
+        9250,
+        9750,
+        10250,
+        10750,
+        11250,
+        11750
+      ]
+    },
+    {
+      "nivel": 22,
+      "porAjuste": [
+        7350,
+        7875,
+        8400,
+        8925,
+        9450,
+        9975,
+        10500,
+        11025,
+        11550,
+        12075,
+        12600
+      ]
+    },
+    {
+      "nivel": 23,
+      "porAjuste": [
+        7975,
+        8525,
+        9075,
+        9625,
+        10175,
+        10725,
+        11275,
+        11825,
+        12375,
+        12925,
+        13475
+      ]
+    },
+    {
+      "nivel": 24,
+      "porAjuste": [
+        8625,
+        9200,
+        9775,
+        10350,
+        10925,
+        11500,
+        12075,
+        12650,
+        13225,
+        13800,
+        14375
+      ]
+    },
+    {
+      "nivel": 25,
+      "porAjuste": [
+        9300,
+        9900,
+        10500,
+        11100,
+        11700,
+        12300,
+        12900,
+        13500,
+        14100,
+        14700,
+        15300
+      ]
+    },
+    {
+      "nivel": 26,
+      "porAjuste": [
+        10000,
+        10625,
+        11250,
+        11875,
+        12500,
+        13125,
+        13750,
+        14375,
+        15000,
+        15625,
+        16250
+      ]
+    },
+    {
+      "nivel": 27,
+      "porAjuste": [
+        10725,
+        11375,
+        12025,
+        12675,
+        13325,
+        13975,
+        14625,
+        15275,
+        15925,
+        16575,
+        17225
+      ]
+    },
+    {
+      "nivel": 28,
+      "porAjuste": [
+        11475,
+        12150,
+        12825,
+        13500,
+        14175,
+        14850,
+        15525,
+        16200,
+        16875,
+        17550,
+        18225
+      ]
+    },
+    {
+      "nivel": 29,
+      "porAjuste": [
+        12250,
+        12950,
+        13650,
+        14350,
+        15050,
+        15750,
+        16450,
+        17150,
+        17850,
+        18550,
+        19250
+      ]
+    },
+    {
+      "nivel": 30,
+      "porAjuste": [
+        13050,
+        13775,
+        14500,
+        15225,
+        15950,
+        16675,
+        17400,
+        18125,
+        18850,
+        19575,
+        20300
+      ]
+    }
+  ],
+  "expNecesaria": [
+    {
+      "nivel": 0,
+      "porAjuste": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "nivel": 1,
+      "porAjuste": [
+        100,
+        125,
+        150,
+        175,
+        200,
+        225,
+        250,
+        275,
+        300,
+        325,
+        350
+      ]
+    },
+    {
+      "nivel": 2,
+      "porAjuste": [
+        125,
+        150,
+        175,
+        200,
+        225,
+        250,
+        275,
+        300,
+        325,
+        350,
+        375
+      ]
+    },
+    {
+      "nivel": 3,
+      "porAjuste": [
+        150,
+        175,
+        200,
+        225,
+        250,
+        275,
+        300,
+        325,
+        350,
+        375,
+        400
+      ]
+    },
+    {
+      "nivel": 4,
+      "porAjuste": [
+        175,
+        200,
+        225,
+        250,
+        275,
+        300,
+        325,
+        350,
+        375,
+        400,
+        425
+      ]
+    },
+    {
+      "nivel": 5,
+      "porAjuste": [
+        200,
+        225,
+        250,
+        275,
+        300,
+        325,
+        350,
+        375,
+        400,
+        425,
+        450
+      ]
+    },
+    {
+      "nivel": 6,
+      "porAjuste": [
+        225,
+        250,
+        275,
+        300,
+        325,
+        350,
+        375,
+        400,
+        425,
+        450,
+        475
+      ]
+    },
+    {
+      "nivel": 7,
+      "porAjuste": [
+        250,
+        275,
+        300,
+        325,
+        350,
+        375,
+        400,
+        425,
+        450,
+        475,
+        500
+      ]
+    },
+    {
+      "nivel": 8,
+      "porAjuste": [
+        275,
+        300,
+        325,
+        350,
+        375,
+        400,
+        425,
+        450,
+        475,
+        500,
+        525
+      ]
+    },
+    {
+      "nivel": 9,
+      "porAjuste": [
+        300,
+        325,
+        350,
+        375,
+        400,
+        425,
+        450,
+        475,
+        500,
+        525,
+        550
+      ]
+    },
+    {
+      "nivel": 10,
+      "porAjuste": [
+        325,
+        350,
+        375,
+        400,
+        425,
+        450,
+        475,
+        500,
+        525,
+        550,
+        575
+      ]
+    },
+    {
+      "nivel": 11,
+      "porAjuste": [
+        350,
+        375,
+        400,
+        425,
+        450,
+        475,
+        500,
+        525,
+        550,
+        575,
+        600
+      ]
+    },
+    {
+      "nivel": 12,
+      "porAjuste": [
+        375,
+        400,
+        425,
+        450,
+        475,
+        500,
+        525,
+        550,
+        575,
+        600,
+        625
+      ]
+    },
+    {
+      "nivel": 13,
+      "porAjuste": [
+        400,
+        425,
+        450,
+        475,
+        500,
+        525,
+        550,
+        575,
+        600,
+        625,
+        650
+      ]
+    },
+    {
+      "nivel": 14,
+      "porAjuste": [
+        425,
+        450,
+        475,
+        500,
+        525,
+        550,
+        575,
+        600,
+        625,
+        650,
+        675
+      ]
+    },
+    {
+      "nivel": 15,
+      "porAjuste": [
+        450,
+        475,
+        500,
+        525,
+        550,
+        575,
+        600,
+        625,
+        650,
+        675,
+        700
+      ]
+    },
+    {
+      "nivel": 16,
+      "porAjuste": [
+        475,
+        500,
+        525,
+        550,
+        575,
+        600,
+        625,
+        650,
+        675,
+        700,
+        725
+      ]
+    },
+    {
+      "nivel": 17,
+      "porAjuste": [
+        500,
+        525,
+        550,
+        575,
+        600,
+        625,
+        650,
+        675,
+        700,
+        725,
+        750
+      ]
+    },
+    {
+      "nivel": 18,
+      "porAjuste": [
+        525,
+        550,
+        575,
+        600,
+        625,
+        650,
+        675,
+        700,
+        725,
+        750,
+        775
+      ]
+    },
+    {
+      "nivel": 19,
+      "porAjuste": [
+        550,
+        575,
+        600,
+        625,
+        650,
+        675,
+        700,
+        725,
+        750,
+        775,
+        800
+      ]
+    },
+    {
+      "nivel": 20,
+      "porAjuste": [
+        575,
+        600,
+        625,
+        650,
+        675,
+        700,
+        725,
+        750,
+        775,
+        800,
+        825
+      ]
+    },
+    {
+      "nivel": 21,
+      "porAjuste": [
+        600,
+        625,
+        650,
+        675,
+        700,
+        725,
+        750,
+        775,
+        800,
+        825,
+        850
+      ]
+    },
+    {
+      "nivel": 22,
+      "porAjuste": [
+        625,
+        650,
+        675,
+        700,
+        725,
+        750,
+        775,
+        800,
+        825,
+        850,
+        875
+      ]
+    },
+    {
+      "nivel": 23,
+      "porAjuste": [
+        650,
+        675,
+        700,
+        725,
+        750,
+        775,
+        800,
+        825,
+        850,
+        875,
+        900
+      ]
+    },
+    {
+      "nivel": 24,
+      "porAjuste": [
+        675,
+        700,
+        725,
+        750,
+        775,
+        800,
+        825,
+        850,
+        875,
+        900,
+        925
+      ]
+    },
+    {
+      "nivel": 25,
+      "porAjuste": [
+        700,
+        725,
+        750,
+        775,
+        800,
+        825,
+        850,
+        875,
+        900,
+        925,
+        950
+      ]
+    },
+    {
+      "nivel": 26,
+      "porAjuste": [
+        725,
+        750,
+        775,
+        800,
+        825,
+        850,
+        875,
+        900,
+        925,
+        950,
+        975
+      ]
+    },
+    {
+      "nivel": 27,
+      "porAjuste": [
+        750,
+        775,
+        800,
+        825,
+        850,
+        875,
+        900,
+        925,
+        950,
+        975,
+        1000
+      ]
+    },
+    {
+      "nivel": 28,
+      "porAjuste": [
+        775,
+        800,
+        825,
+        850,
+        875,
+        900,
+        925,
+        950,
+        975,
+        1000,
+        1025
+      ]
+    },
+    {
+      "nivel": 29,
+      "porAjuste": [
+        800,
+        825,
+        850,
+        875,
+        900,
+        925,
+        950,
+        975,
+        1000,
+        1025,
+        1050
+      ]
+    },
+    {
+      "nivel": 30,
+      "porAjuste": [
+        825,
+        850,
+        875,
+        900,
+        925,
+        950,
+        975,
+        1000,
+        1025,
+        1050,
+        1075
+      ]
+    }
+  ],
+  "generos": [
+    "Hombre",
+    "Mujer",
+    "Otro"
+  ],
+  "etnias": [
+    "Asher",
+    "Aion",
+    "Zínner",
+    "Tayahar",
+    "Ryuan",
+    "Norne",
+    "Vildian",
+    "Daevar",
+    "Kwa",
+    "Celsus",
+    "Dravado",
+    "Basano",
+    "Sulem",
+    "Achí",
+    "Eruk",
+    "Roman"
+  ],
+  "clasesSociales": [],
+  "regiones": [
+    ">> VIEJO CONTINENTE",
+    "> El Sacro Santo Imperio de Abel",
+    "Abel",
+    "Ilmora",
+    "Helenia",
+    "Dalaborn",
+    "Alberia",
+    "Galgados",
+    "Arlan",
+    "Kanon",
+    "> La Alianza Azur",
+    "Togarini",
+    "Remo",
+    "Bellafonte",
+    "> Los Yermos Gélidos",
+    "Goldar",
+    "Haufman",
+    "Hendell",
+    "> Las Tierras Oscuras",
+    "Moth",
+    "Dwänholf",
+    ">La Costa De Comercio",
+    "Gabriel",
+    "Phaion Eien Seimon",
+    ">Los Estados Episcopales",
+    "El Dominio",
+    "Argos",
+    "> Tierras de Al-Enneth",
+    "Kushistán",
+    "Estigia",
+    "Salazar",
+    "> Estados independientes",
+    "Nanwe",
+    "Lucrecio",
+    "Kashmir",
+    "Baho",
+    "> Las tierras Orientales",
+    "Lannet",
+    "Shivat",
+    ">> NUEVO CONTINENTE",
+    "Manterra",
+    "Corinia",
+    "Arabal",
+    "Pristina",
+    "Ygdramar",
+    "Elcia",
+    "Espheria",
+    "Itzi",
+    "Dafne",
+    "Bekent",
+    ">> INTERREGNOS",
+    "Heinlein",
+    "Dravenor",
+    "Theresia",
+    "Deloran",
+    ">> PERSONALIZACIÓN",
+    "Región Personalizada"
+  ],
+  "opcionesAplicacionRC": [
+    "No",
+    "Como bono Especial",
+    "Como base (No oficial)"
+  ],
+  "cercaniaDragon": [
+    "Descomunales",
+    "Alas de dragón",
+    "Ojos de cazador",
+    "Cola",
+    "Anfibios",
+    "Escamas de metal"
+  ],
+  "tiposSer": [
+    "Natural",
+    "Entre mundos",
+    "Entre mundos, Elemental",
+    "Entre mundos, Creación",
+    "Ánima",
+    "Ánima, Elemental",
+    "No muerto",
+    "No muerto, Creación",
+    "No muerto, Espectro"
+  ],
+  "lenguas": [
+    {
+      "nombre": "Ailish",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Akerón",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Arkes",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Brukeniano",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Hermital",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Irula",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Jashú",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Kannawa",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Kola",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Latín",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Latín Modal",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Maka'k",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Ogashima",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Sheeham",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Tarazv",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Ukk",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Valoa",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Yamato",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Yamato shun",
+      "tipo": "Comunes"
+    },
+    {
+      "nombre": "Dael",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Dagón",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Draedico",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Draedico antiguo",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "E'ankabut",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Elium lacrimae",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Kadath",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Kamyu",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Legameton",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Lileth",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Nepranus",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Nuth",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "S'lish",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Uktalta",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Ultwe'alariel",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Yvah",
+      "tipo": "Muertas"
+    },
+    {
+      "nombre": "Lengua P. #1",
+      "tipo": "Personalizadas"
+    },
+    {
+      "nombre": "Lengua P. #2",
+      "tipo": "Personalizadas"
+    },
+    {
+      "nombre": "Lengua P. #3",
+      "tipo": "Personalizadas"
+    }
+  ],
+  "armaDistinta": [
+    {
+      "tipo": "Conocida",
+      "penalizador": 0
+    },
+    {
+      "tipo": "Distinta",
+      "penalizador": -60
+    },
+    {
+      "tipo": "Mixta",
+      "penalizador": -40
+    },
+    {
+      "tipo": "Similar",
+      "penalizador": -20
+    }
+  ],
+  "armasEnormes": [
+    {
+      "tamanoArma": "Normal",
+      "tamanoMinimo": 1,
+      "tamanoNoPen": 1,
+      "fueExtra": 0,
+      "multDano": 1,
+      "enterezaExtra": 0,
+      "roturaExtra": 0
+    },
+    {
+      "tamanoArma": "Enorme",
+      "tamanoMinimo": 9,
+      "tamanoNoPen": 23,
+      "fueExtra": 2,
+      "multDano": 1.5,
+      "enterezaExtra": 6,
+      "roturaExtra": 3
+    },
+    {
+      "tamanoArma": "Gigante",
+      "tamanoMinimo": 23,
+      "tamanoNoPen": 29,
+      "fueExtra": 5,
+      "multDano": 2,
+      "enterezaExtra": 16,
+      "roturaExtra": 8
+    }
+  ],
+  "calidades": [
+    -10,
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "equipoArtesMarciales": [
+    {
+      "nombre": "Sin equipo",
+      "bonoDano": 0,
+      "penTurno": 0,
+      "penHaHd": 0
+    },
+    {
+      "nombre": "Equipo (Turno)",
+      "bonoDano": 10,
+      "penTurno": -10,
+      "penHaHd": 0
+    },
+    {
+      "nombre": "Equipo (HA/HD)",
+      "bonoDano": 10,
+      "penTurno": 0,
+      "penHaHd": -5
+    },
+    {
+      "nombre": "Equipo pesado (Turno)",
+      "bonoDano": 20,
+      "penTurno": -20,
+      "penHaHd": 0
+    },
+    {
+      "nombre": "Equipo pesado (HA/HD)",
+      "bonoDano": 20,
+      "penTurno": 0,
+      "penHaHd": -10
+    }
+  ],
+  "caracteristicasGeminis": [
+    {
+      "dificultad": "Medio",
+      "resistenciaPv": 40,
+      "ta": 2,
+      "cualidades": 0
+    },
+    {
+      "dificultad": "Difícil",
+      "resistenciaPv": 60,
+      "ta": 2,
+      "cualidades": 1
+    },
+    {
+      "dificultad": "Muy Difícil",
+      "resistenciaPv": 80,
+      "ta": 3,
+      "cualidades": 1
+    },
+    {
+      "dificultad": "Absurdo",
+      "resistenciaPv": 100,
+      "ta": 3,
+      "cualidades": 2
+    },
+    {
+      "dificultad": "Casi Imposible",
+      "resistenciaPv": 140,
+      "ta": 4,
+      "cualidades": 3
+    },
+    {
+      "dificultad": "Imposible",
+      "resistenciaPv": 180,
+      "ta": 4,
+      "cualidades": 4
+    },
+    {
+      "dificultad": "Inhumano",
+      "resistenciaPv": 240,
+      "ta": 5,
+      "cualidades": 5
+    },
+    {
+      "dificultad": "Zen",
+      "resistenciaPv": 280,
+      "ta": 6,
+      "cualidades": 6
+    }
+  ],
+  "tablasArmas": [
+    {
+      "nombre": "Arma similar",
+      "coste": 10,
+      "descripcion": "Uso de arma similar:"
+    },
+    {
+      "nombre": "Arma mixta",
+      "coste": 15,
+      "descripcion": "Uso de arma mixta:"
+    },
+    {
+      "nombre": "Arma distinta / Desarmado",
+      "coste": 20,
+      "descripcion": "Uso de arma distinta:"
+    },
+    {
+      "nombre": "Tabla de tipología",
+      "coste": 50,
+      "descripcion": "Tipología de armas:"
+    },
+    {
+      "nombre": "Tabla de armas improvisadas",
+      "coste": 50,
+      "descripcion": "Armas improvisadas"
+    },
+    {
+      "nombre": "Tabla de armas arquetípicas",
+      "coste": 50,
+      "descripcion": "Tabla de profesión:"
+    }
+  ],
+  "armasArquetipicas": [
+    {
+      "nombre": "Tabla personalizada #1",
+      "coste": 0,
+      "armasTexto": "",
+      "armas": []
+    },
+    {
+      "nombre": "Tabla personalizada #2",
+      "coste": 0,
+      "armasTexto": "",
+      "armas": []
+    },
+    {
+      "nombre": "Tabla personalizada #3",
+      "coste": 0,
+      "armasTexto": "",
+      "armas": []
+    },
+    {
+      "nombre": "Tabla personalizada #4",
+      "coste": 0,
+      "armasTexto": "",
+      "armas": []
+    },
+    {
+      "nombre": "Bárbaro",
+      "coste": 0,
+      "armasTexto": "Hacha de guerra, Hacha a dos manos, Espada a dos manos, Espada bastarda, Maza pesada",
+      "armas": [
+        "Hacha de guerra",
+        "Hacha a dos manos",
+        "Espada a dos manos",
+        "Espada bastarda",
+        "Maza pesada"
+      ]
+    },
+    {
+      "nombre": "Caballero",
+      "coste": 0,
+      "armasTexto": "Espada larga, Lanza de caballería, Maza ligera, Espada bastarda y Escudo medio",
+      "armas": [
+        "Espada larga",
+        "Lanza de caballería",
+        "Maza ligera",
+        "Espada bastarda y Escudo medio"
+      ]
+    },
+    {
+      "nombre": "Nómada",
+      "coste": 0,
+      "armasTexto": "Daga, Turcus, Arco largo, Cimitarra y Lanza",
+      "armas": [
+        "Daga",
+        "Turcus",
+        "Arco largo",
+        "Cimitarra y Lanza"
+      ]
+    },
+    {
+      "nombre": "Gladiador",
+      "coste": 0,
+      "armasTexto": "Espada corta, Red, Rodela, Tridente y Látigo",
+      "armas": [
+        "Espada corta",
+        "Red",
+        "Rodela",
+        "Tridente y Látigo"
+      ]
+    },
+    {
+      "nombre": "Cazador",
+      "coste": 0,
+      "armasTexto": "Jabalina, Arco Corto, Espada corta, Lanza y Boleadoras",
+      "armas": [
+        "Jabalina",
+        "Arco Corto",
+        "Espada corta",
+        "Lanza y Boleadoras"
+      ]
+    },
+    {
+      "nombre": "Ninja",
+      "coste": 0,
+      "armasTexto": "Katana, Tanto, Garras, Shuriken y Kusari-Gama",
+      "armas": [
+        "Katana",
+        "Tanto",
+        "Garras",
+        "Shuriken y Kusari-Gama"
+      ]
+    },
+    {
+      "nombre": "Asesino",
+      "coste": 0,
+      "armasTexto": "Espada corta, Ballesta de mano, Garrote, Cerbatana y Estilete",
+      "armas": [
+        "Espada corta",
+        "Ballesta de mano",
+        "Garrote",
+        "Cerbatana y Estilete"
+      ]
+    },
+    {
+      "nombre": "Soldado",
+      "coste": 0,
+      "armasTexto": "Ballesta, Espada larga, Alabarda, Lanza y Escudo medio",
+      "armas": [
+        "Ballesta",
+        "Espada larga",
+        "Alabarda",
+        "Lanza y Escudo medio"
+      ]
+    },
+    {
+      "nombre": "Duelista",
+      "coste": 0,
+      "armasTexto": "Estoque, Florete, Daga de parada, Sable y Espada larga",
+      "armas": [
+        "Estoque",
+        "Florete",
+        "Daga de parada",
+        "Sable y Espada larga"
+      ]
+    },
+    {
+      "nombre": "Aborigen",
+      "coste": 0,
+      "armasTexto": "Jabalina, Lanza, Escudo corporal, Arco Corto y Cerbatana",
+      "armas": [
+        "Jabalina",
+        "Lanza",
+        "Escudo corporal",
+        "Arco Corto y Cerbatana"
+      ]
+    },
+    {
+      "nombre": "Pirata",
+      "coste": 0,
+      "armasTexto": "Arpón, Red, Garfio, Sable y Hacha de mano",
+      "armas": [
+        "Arpón",
+        "Red",
+        "Garfio",
+        "Sable y Hacha de mano"
+      ]
+    },
+    {
+      "nombre": "Bandido",
+      "coste": 0,
+      "armasTexto": "Daga, Ballesta, Espada corta, Maza ligera y Garrote",
+      "armas": [
+        "Daga",
+        "Ballesta",
+        "Espada corta",
+        "Maza ligera y Garrote"
+      ]
+    }
+  ],
+  "tipologias": [
+    {
+      "nombre": "-",
+      "coste": 0,
+      "armasTexto": "",
+      "armas": []
+    },
+    {
+      "nombre": "Asta",
+      "coste": 0,
+      "armasTexto": "Arpón, Bastón de Combate, Berdiche, Brandistock, Glavius, Goedendag, Guandao, Jabalina, Lanza, Lanza de caballería, Pica, Pudao, Tridente, Vara, Anciano de primavera, Kumade, Lajatang, Nagimaki, Naginata, Sang Kauw, Sode Garami, Uchi-ne",
+      "armas": [
+        "Arpón",
+        "Bastón de Combate",
+        "Berdiche",
+        "Brandistock",
+        "Glavius",
+        "Goedendag",
+        "Guandao",
+        "Jabalina",
+        "Lanza",
+        "Lanza de caballería",
+        "Pica",
+        "Pudao",
+        "Tridente",
+        "Vara",
+        "Anciano de primavera",
+        "Kumade",
+        "Lajatang",
+        "Nagimaki",
+        "Naginata",
+        "Sang Kauw",
+        "Sode Garami",
+        "Uchi-ne"
+      ]
+    },
+    {
+      "nombre": "Corta",
+      "coste": 0,
+      "armasTexto": "Cestus, Cinquedea, Daga, Daga de parada, Dirk, Escramasajón, Espada corta, Estilete, Garfio, Hu Die Dao, Katzbalger, Kerambit, Kukri, Lujiaodao, Pata, Abanico de combate, Bumerán, Cuervo, Garras, Katar, Sai, Shuko, Shuriken, Tanto, Tonfa, Jutte, Kama, Kris, Kunai",
+      "armas": [
+        "Cestus",
+        "Cinquedea",
+        "Daga",
+        "Daga de parada",
+        "Dirk",
+        "Escramasajón",
+        "Espada corta",
+        "Estilete",
+        "Garfio",
+        "Hu Die Dao",
+        "Katzbalger",
+        "Kerambit",
+        "Kukri",
+        "Lujiaodao",
+        "Pata",
+        "Abanico de combate",
+        "Bumerán",
+        "Cuervo",
+        "Garras",
+        "Katar",
+        "Sai",
+        "Shuko",
+        "Shuriken",
+        "Tanto",
+        "Tonfa",
+        "Jutte",
+        "Kama",
+        "Kris",
+        "Kunai"
+      ]
+    },
+    {
+      "nombre": "Cuerda",
+      "coste": 0,
+      "armasTexto": "Cadena, Látigo, Lazo, Liu Xing Chui, Red, Urumi, Nunchaku, Kau Sin Ke",
+      "armas": [
+        "Cadena",
+        "Látigo",
+        "Lazo",
+        "Liu Xing Chui",
+        "Red",
+        "Urumi",
+        "Nunchaku",
+        "Kau Sin Ke"
+      ]
+    },
+    {
+      "nombre": "Escudo",
+      "coste": 0,
+      "armasTexto": "Escudo corporal, Escudo medio, Rodela",
+      "armas": [
+        "Escudo corporal",
+        "Escudo medio",
+        "Rodela"
+      ]
+    },
+    {
+      "nombre": "Espada",
+      "coste": 0,
+      "armasTexto": "Bracamarte, Cimitarra, Espada ancha, Espada larga, Estoque, Koncerz, Sable, Shang Gou, Spatha, Katana, Katana de doble hoja, Boku-to, Ninja-to, Wakizashi",
+      "armas": [
+        "Bracamarte",
+        "Cimitarra",
+        "Espada ancha",
+        "Espada larga",
+        "Estoque",
+        "Koncerz",
+        "Sable",
+        "Shang Gou",
+        "Spatha",
+        "Katana",
+        "Katana de doble hoja",
+        "Boku-to",
+        "Ninja-to",
+        "Wakizashi"
+      ]
+    },
+    {
+      "nombre": "Hacha",
+      "coste": 0,
+      "armasTexto": "Hacha de guerra, Hacha de mano",
+      "armas": [
+        "Hacha de guerra",
+        "Hacha de mano"
+      ]
+    },
+    {
+      "nombre": "Mandoble",
+      "coste": 0,
+      "armasTexto": "Claymore, Espada a dos manos, Grosse Messer, Montante, Nodachi, Quebradora",
+      "armas": [
+        "Claymore",
+        "Espada a dos manos",
+        "Grosse Messer",
+        "Montante",
+        "Nodachi",
+        "Quebradora"
+      ]
+    },
+    {
+      "nombre": "Maza",
+      "coste": 0,
+      "armasTexto": "Chui, Garrote, Gran martillo guerra, Martillo de guerra, Maza Barra, Maza ligera, Kiseru, Tetsubo",
+      "armas": [
+        "Chui",
+        "Garrote",
+        "Gran martillo guerra",
+        "Martillo de guerra",
+        "Maza Barra",
+        "Maza ligera",
+        "Kiseru",
+        "Tetsubo"
+      ]
+    },
+    {
+      "nombre": "Lanzamiento",
+      "coste": 0,
+      "armasTexto": "Bolas, Boleadoras, Dardos de mano, Turcus",
+      "armas": [
+        "Bolas",
+        "Boleadoras",
+        "Dardos de mano",
+        "Turcus"
+      ]
+    },
+    {
+      "nombre": "Proyectiles",
+      "coste": 0,
+      "armasTexto": "Arcabuz, Arco compuesto, Arco corto, Arco de balas, Arco largo, Atlatl, Ballesta, Ballesta de mano, Ballesta de repetición, Ballesta pesada, Cerbatana, Daikyu, Honda, Pistola, Balista ligera, Balista pesada, Cañón",
+      "armas": [
+        "Arcabuz",
+        "Arco compuesto",
+        "Arco corto",
+        "Arco de balas",
+        "Arco largo",
+        "Atlatl",
+        "Ballesta",
+        "Ballesta de mano",
+        "Ballesta de repetición",
+        "Ballesta pesada",
+        "Cerbatana",
+        "Daikyu",
+        "Honda",
+        "Pistola",
+        "Balista ligera",
+        "Balista pesada",
+        "Cañón"
+      ]
+    },
+    {
+      "nombre": "Munición",
+      "coste": 0,
+      "armasTexto": "Balas, Balas de cañón, Dardos de cerbatana, Flechas de descarga, Flechas de fajo, Flechas de mella, Piedras, Saetas, Saetas ligeras, Saetas pesadas",
+      "armas": [
+        "Balas",
+        "Balas de cañón",
+        "Dardos de cerbatana",
+        "Flechas de descarga",
+        "Flechas de fajo",
+        "Flechas de mella",
+        "Piedras",
+        "Saetas",
+        "Saetas ligeras",
+        "Saetas pesadas"
+      ]
+    }
+  ],
+  "tablasSobrenat": [
+    {
+      "nombre": "Proyección Mágica como ataque",
+      "coste": 75,
+      "descripcion": "Permite usar la H. Ataque como Proyección Mágica ofensiva"
+    },
+    {
+      "nombre": "Proyección Mágica como defensa",
+      "coste": 75,
+      "descripcion": "Permite usar la H. Defensa como Proyección Mágica defensiva"
+    },
+    {
+      "nombre": "Tabla de Proyección Psíquica",
+      "coste": 100,
+      "descripcion": "Permite usar Ataque y Defensa como Proyección Psíquica"
+    }
+  ],
+  "limitesKi": [
+    {
+      "nombre": "Agon: Límite de la Guerra",
+      "coste": 20,
+      "descripcion": "Recuperación de 1 punto de Ki por cada asalto de combate. Máximo de 80 puntos de Ki al día."
+    },
+    {
+      "nombre": "Caelum: Límite del Peligro",
+      "coste": 15,
+      "descripcion": "Recuperación de 30 puntos de Ki cuando los PVs disminuyan debajo de 1/4 del total. Una vez al día."
+    },
+    {
+      "nombre": "Cenobus: Límite del Sacrificio",
+      "coste": 20,
+      "descripcion": "Recuperación de 1 punto de Ki por cada 5 PVs recibidos. Máximo de 60 puntos de Ki por día."
+    },
+    {
+      "nombre": "Cruor: Límite de la Sangre",
+      "coste": 10,
+      "descripcion": "Recuperación de 10 puntos de Ki por cada Crítico que reciba el personaje."
+    },
+    {
+      "nombre": "Custodium: Límite del Guardián",
+      "coste": 10,
+      "descripcion": "Rec. de 30 de Ki (o 40) cuando alguien allegado esté en peligro o sea gravemente herido (o muerto)."
+    },
+    {
+      "nombre": "Mors: Límite de la Muerte",
+      "coste": 20,
+      "descripcion": "Recuperación de 1 punto de Ki por cada enemigo muerto. Máximo de 10 puntos de Ki por asalto."
+    },
+    {
+      "nombre": "Terminus: Límite de Fin",
+      "coste": 10,
+      "descripcion": "Recuperación de 30 puntos de Ki cuando sus PVs pasen a ser negativos. Una vez al día."
+    }
+  ],
+  "elementosKi": [
+    {
+      "elemento": "Fuego",
+      "critico": "CAL"
+    },
+    {
+      "elemento": "Aire",
+      "critico": "FIL"
+    },
+    {
+      "elemento": "Agua",
+      "critico": "FRI"
+    },
+    {
+      "elemento": "Tierra",
+      "critico": "CON"
+    },
+    {
+      "elemento": "Luz",
+      "critico": ""
+    },
+    {
+      "elemento": "Oscuridad",
+      "critico": ""
+    }
+  ],
+  "criticos": [
+    "-",
+    "FIL",
+    "CON",
+    "PEN",
+    "CAL",
+    "ELE",
+    "FRI",
+    "ENE"
+  ],
+  "localizacionesArmadura": [
+    "Camisola",
+    "Peto",
+    "Completa",
+    "Cabeza"
+  ],
+  "tiposArmadura": [
+    "Natural",
+    "Blanda",
+    "Dura"
+  ],
+  "manosArma": [
+    "A una mano",
+    "A dos manos"
+  ],
+  "tiposAccion": [
+    "Activa",
+    "Pasiva"
+  ],
+  "altPaladin": [
+    "Estándar",
+    "Alternativo"
+  ],
+  "sueAmanOpciones": [
+    "Cumplido",
+    "No Cumplido"
+  ],
+  "siNo": [
+    "Sí",
+    "No"
+  ]
+}

@@ -1,0 +1,1757 @@
+# Formula Spec — `Creación de Técnicas` (2423 formulas, 1754 unique patterns)
+
+- `L4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `L5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `P5` = `=Principal!$O$6`  *(cached: '0')*
+- `R5` = `=Ki!C12&" "&Ki!D12&" "&Ki!C14&" "&Ki!D14&" "&Ki!C16&" "&Ki!D16&"
+"&Ki!C18&" "&Ki!D18&" "&Ki!C20&" "&Ki!D20&" "&Ki!C22&" "&Ki!D22`  *(cached: 'AGI 0 CON 0 DES 0\nFUE 0 POD 0 VOL 0')*
+- `C12` = `="Técnica "&B12`  *(cached: 'Técnica 1')*
+- `U12` = `=MAX(IF(P12=3,60,IF(P12=2,40,20)),MIN(SUM(N16:N23)-10*Y21+AC21+IF(S12="Sí",10*P12,0)+IF(COUNTIF(K16:M20,"Mantenido")>0,P12*10)+MAX(IF(COUNTIF(K16:M20,"Sostenimiento Menor")>0,P12*20)+IF(COUNTIF(K16:M20,"Sostenimiento Mayor")>0,P12*30))))`  *(cached: 20)*
+- `X12` = `=IFERROR(LEFT(AK28&AL28&AM28&AN28&AO28&AP28,LEN(AK28&AL28&AM28&AN28&AO28&AP28)-2),"")`  *(cached: None)*
+- `N16`..`N327` (x50: N16, N17, N18, N19, N20, N50, N51, N52...) = `=IF(AW16>0,IF(VLOOKUP(F16,'Tablas Técnicas'!$O$9:$X$88,10,0),MAX(5,AW16-5),AW16),0)`  *(cached: 0)*
+- `O16` = `=AS16&" / "&AT16`  *(cached: '0 / 0')*
+- `P16` = `=W16+Y16+AA16+AC16+AE16+AG16&" / "&IF(K16<>"Mantenido",0,SUM(IF($AL16:$AR16='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q16` = `=IFERROR(VLOOKUP(F16,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AK16`..`AK323` (x10: AK16, AK50, AK84, AK118, AK152, AK187, AK221, AK255...) = `=P12`  *(cached: 1)*
+- `AL16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!A$1)="",COUNTIF(AM16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!A$1)="","",$F16&INDEX($D29:$D35,Tablas!A$1)))`  *(cached: None)*
+- `AM16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!B$1)="",COUNTIF(AN16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!B$1)="","",$F16&INDEX($D29:$D35,Tablas!B$1)))`  *(cached: None)*
+- `AN16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!C$1)="",COUNTIF(AO16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!C$1)="","",$F16&INDEX($D29:$D35,Tablas!C$1)))`  *(cached: None)*
+- `AO16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!D$1)="",COUNTIF(AP16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!D$1)="","",$F16&INDEX($D29:$D35,Tablas!D$1)))`  *(cached: None)*
+- `AP16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!E$1)="",COUNTIF(AQ16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!E$1)="","",$F16&INDEX($D29:$D35,Tablas!E$1)))`  *(cached: None)*
+- `AQ16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!F$1)="",COUNTIF(AR16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!F$1)="","",$F16&INDEX($D29:$D35,Tablas!F$1)))`  *(cached: None)*
+- `AR16` = `=IF(AND(ISNUMBER(MATCH($F16,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D29:$D35,Tablas!G$1)="",COUNTIF(AS16:$AS16,$F16)=0),$F16,IF(INDEX($D29:$D35,Tablas!G$1)="","",$F16&INDEX($D29:$D35,Tablas!G$1)))`  *(cached: None)*
+- `AS16`..`AS327` (x50: AS16, AS17, AS18, AS19, AS20, AS50, AS51, AS52...) = `=V16+X16+Z16+AB16+AD16+AF16`  *(cached: 0)*
+- `AT16` = `=SUM(IF($AL16:$AR16='Tablas Técnicas'!$L$10:$L$643,IF(D16="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K16="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K16="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P16,2))+AU16+AV16`  *(cached: 0)*
+- `AU16` = `=IFERROR(IF(V16=0,0,VALUE(MID(Q16,SEARCH("AGI",Q16)+4,1))),0)+IFERROR(IF(X16=0,0,VALUE(MID(Q16,SEARCH("CON",Q16)+4,1))),0)+IFERROR(IF(Z16=0,0,VALUE(MID(Q16,SEARCH("DES",Q16)+4,1))),0)+IFERROR(IF(AB16=0,0,VALUE(MID(Q16,SEARCH("FUE",Q16)+4,1))),0)+IFERROR(IF(AD16=0,0,VALUE(MID(Q16,SEARCH("POD",Q16)+4,1))),0)+IFERROR(IF(AF16=0,0,VALUE(MID(Q16,SEARCH("VOL",Q16)+4,1))),0)`  *(cached: 0)*
+- `AV16` = `=(COUNTIF(AL16:AR16,"*Estado añadido:*")-1)*COUNTIF(AL16:AR16,"*Estado añadido:*")`  *(cached: 0)*
+- `AW16`..`AW327` (x50: AW16, AW17, AW18, AW19, AW20, AW50, AW51, AW52...) = `=SUM(IF($AL16:$AR16='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$G$10:$G$643,0))`  *(cached: 0)*
+- `AX16` = `=IF(F16="","",F16&" ("&IF(AL16="","",SUBSTITUTE(AL16,F16,"")&", ")&IF(AM16="","",SUBSTITUTE(AM16,F16,"")&", ")&IF(AN16="","",SUBSTITUTE(AN16,F16,"")&", ")&IF(AO16="","",SUBSTITUTE(AO16,F16,"")&", ")&IF(AP16="","",SUBSTITUTE(AP16,F16,"")&", ")&IF(AQ16="","",SUBSTITUTE(AQ16,F16,"")&", ")&IF(AR16="","",SUBSTITUTE(AR16,F16,"")&", ")&IF(OR(K16="",K16="-"),"",K16&", "))`  *(cached: None)*
+- `AY16` = `=IFERROR(LEFT(AX16,LEN(AX16)-2)&"), ","")`  *(cached: None)*
+- `O17` = `=AS17&" / "&AT17`  *(cached: '0 / 0')*
+- `P17` = `=W17+Y17+AA17+AC17+AE17+AG17&" / "&IF(K17<>"Mantenido",0,SUM(IF($AL17:$AR17='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q17` = `=IFERROR(VLOOKUP(F17,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AK17`..`AK324` (x10: AK17, AK51, AK85, AK119, AK153, AK188, AK222, AK256...) = `=P12`  *(cached: 1)*
+- `AL17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!A$1)="",COUNTIF(AM17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!A$1)="","",$F17&INDEX($J29:$J35,Tablas!A$1)))`  *(cached: None)*
+- `AM17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!B$1)="",COUNTIF(AN17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!B$1)="","",$F17&INDEX($J29:$J35,Tablas!B$1)))`  *(cached: None)*
+- `AN17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!C$1)="",COUNTIF(AO17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!C$1)="","",$F17&INDEX($J29:$J35,Tablas!C$1)))`  *(cached: None)*
+- `AO17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!D$1)="",COUNTIF(AP17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!D$1)="","",$F17&INDEX($J29:$J35,Tablas!D$1)))`  *(cached: None)*
+- `AP17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!E$1)="",COUNTIF(AQ17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!E$1)="","",$F17&INDEX($J29:$J35,Tablas!E$1)))`  *(cached: None)*
+- `AQ17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!F$1)="",COUNTIF(AR17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!F$1)="","",$F17&INDEX($J29:$J35,Tablas!F$1)))`  *(cached: None)*
+- `AR17` = `=IF(AND(ISNUMBER(MATCH($F17,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J29:$J35,Tablas!G$1)="",COUNTIF(AS17:$AS17,$F17)=0),$F17,IF(INDEX($J29:$J35,Tablas!G$1)="","",$F17&INDEX($J29:$J35,Tablas!G$1)))`  *(cached: None)*
+- `AT17` = `=SUM(IF($AL17:$AR17='Tablas Técnicas'!$L$10:$L$643,IF(D17="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K17="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K17="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P17,2))+AU17+AV17`  *(cached: 0)*
+- `AU17` = `=IFERROR(IF(V17=0,0,VALUE(MID(Q17,SEARCH("AGI",Q17)+4,1))),0)+IFERROR(IF(X17=0,0,VALUE(MID(Q17,SEARCH("CON",Q17)+4,1))),0)+IFERROR(IF(Z17=0,0,VALUE(MID(Q17,SEARCH("DES",Q17)+4,1))),0)+IFERROR(IF(AB17=0,0,VALUE(MID(Q17,SEARCH("FUE",Q17)+4,1))),0)+IFERROR(IF(AD17=0,0,VALUE(MID(Q17,SEARCH("POD",Q17)+4,1))),0)+IFERROR(IF(AF17=0,0,VALUE(MID(Q17,SEARCH("VOL",Q17)+4,1))),0)`  *(cached: 0)*
+- `AV17` = `=(COUNTIF(AL17:AR17,"*Estado añadido:*")-1)*COUNTIF(AL17:AR17,"*Estado añadido:*")`  *(cached: 0)*
+- `AX17` = `=IF(F17="","",F17&" ("&IF(AL17="","",SUBSTITUTE(AL17,F17,"")&", ")&IF(AM17="","",SUBSTITUTE(AM17,F17,"")&", ")&IF(AN17="","",SUBSTITUTE(AN17,F17,"")&", ")&IF(AO17="","",SUBSTITUTE(AO17,F17,"")&", ")&IF(AP17="","",SUBSTITUTE(AP17,F17,"")&", ")&IF(AQ17="","",SUBSTITUTE(AQ17,F17,"")&", ")&IF(AR17="","",SUBSTITUTE(AR17,F17,"")&", ")&IF(OR(K17="",K17="-"),"",K17&", "))`  *(cached: None)*
+- `AY17` = `=IFERROR(LEFT(AX17,LEN(AX17)-2)&"), ","")`  *(cached: None)*
+- `O18` = `=AS18&" / "&AT18`  *(cached: '0 / 0')*
+- `P18` = `=W18+Y18+AA18+AC18+AE18+AG18&" / "&IF(K18<>"Mantenido",0,SUM(IF($AL18:$AR18='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q18` = `=IFERROR(VLOOKUP(F18,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AK18`..`AK325` (x10: AK18, AK52, AK86, AK120, AK154, AK189, AK223, AK257...) = `=P12`  *(cached: 1)*
+- `AL18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!A$1)="",COUNTIF(AM18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!A$1)="","",$F18&INDEX($P29:$P35,Tablas!A$1)))`  *(cached: None)*
+- `AM18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!B$1)="",COUNTIF(AN18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!B$1)="","",$F18&INDEX($P29:$P35,Tablas!B$1)))`  *(cached: None)*
+- `AN18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!C$1)="",COUNTIF(AO18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!C$1)="","",$F18&INDEX($P29:$P35,Tablas!C$1)))`  *(cached: None)*
+- `AO18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!D$1)="",COUNTIF(AP18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!D$1)="","",$F18&INDEX($P29:$P35,Tablas!D$1)))`  *(cached: None)*
+- `AP18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!E$1)="",COUNTIF(AQ18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!E$1)="","",$F18&INDEX($P29:$P35,Tablas!E$1)))`  *(cached: None)*
+- `AQ18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!F$1)="",COUNTIF(AR18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!F$1)="","",$F18&INDEX($P29:$P35,Tablas!F$1)))`  *(cached: None)*
+- `AR18` = `=IF(AND(ISNUMBER(MATCH($F18,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P29:$P35,Tablas!G$1)="",COUNTIF(AS18:$AS18,$F18)=0),$F18,IF(INDEX($P29:$P35,Tablas!G$1)="","",$F18&INDEX($P29:$P35,Tablas!G$1)))`  *(cached: None)*
+- `AT18` = `=SUM(IF($AL18:$AR18='Tablas Técnicas'!$L$10:$L$643,IF(D18="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K18="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K18="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P18,2))+AU18+AV18`  *(cached: 0)*
+- `AU18` = `=IFERROR(IF(V18=0,0,VALUE(MID(Q18,SEARCH("AGI",Q18)+4,1))),0)+IFERROR(IF(X18=0,0,VALUE(MID(Q18,SEARCH("CON",Q18)+4,1))),0)+IFERROR(IF(Z18=0,0,VALUE(MID(Q18,SEARCH("DES",Q18)+4,1))),0)+IFERROR(IF(AB18=0,0,VALUE(MID(Q18,SEARCH("FUE",Q18)+4,1))),0)+IFERROR(IF(AD18=0,0,VALUE(MID(Q18,SEARCH("POD",Q18)+4,1))),0)+IFERROR(IF(AF18=0,0,VALUE(MID(Q18,SEARCH("VOL",Q18)+4,1))),0)`  *(cached: 0)*
+- `AV18` = `=(COUNTIF(AL18:AR18,"*Estado añadido:*")-1)*COUNTIF(AL18:AR18,"*Estado añadido:*")`  *(cached: 0)*
+- `AX18` = `=IF(F18="","",F18&" ("&IF(AL18="","",SUBSTITUTE(AL18,F18,"")&", ")&IF(AM18="","",SUBSTITUTE(AM18,F18,"")&", ")&IF(AN18="","",SUBSTITUTE(AN18,F18,"")&", ")&IF(AO18="","",SUBSTITUTE(AO18,F18,"")&", ")&IF(AP18="","",SUBSTITUTE(AP18,F18,"")&", ")&IF(AQ18="","",SUBSTITUTE(AQ18,F18,"")&", ")&IF(AR18="","",SUBSTITUTE(AR18,F18,"")&", ")&IF(OR(K18="",K18="-"),"",K18&", "))`  *(cached: None)*
+- `AY18` = `=IFERROR(LEFT(AX18,LEN(AX18)-2)&"), ","")`  *(cached: None)*
+- `O19` = `=AS19&" / "&AT19`  *(cached: '0 / 0')*
+- `P19` = `=W19+Y19+AA19+AC19+AE19+AG19&" / "&IF(K19<>"Mantenido",0,SUM(IF($AL19:$AR19='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q19` = `=IFERROR(VLOOKUP(F19,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AK19`..`AK326` (x10: AK19, AK53, AK87, AK121, AK155, AK190, AK224, AK258...) = `=P12`  *(cached: 1)*
+- `AL19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!A$1)="",COUNTIF(AM19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!A$1)="","",$F19&INDEX($V29:$V35,Tablas!A$1)))`  *(cached: None)*
+- `AM19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!B$1)="",COUNTIF(AN19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!B$1)="","",$F19&INDEX($V29:$V35,Tablas!B$1)))`  *(cached: None)*
+- `AN19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!C$1)="",COUNTIF(AO19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!C$1)="","",$F19&INDEX($V29:$V35,Tablas!C$1)))`  *(cached: None)*
+- `AO19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!D$1)="",COUNTIF(AP19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!D$1)="","",$F19&INDEX($V29:$V35,Tablas!D$1)))`  *(cached: None)*
+- `AP19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!E$1)="",COUNTIF(AQ19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!E$1)="","",$F19&INDEX($V29:$V35,Tablas!E$1)))`  *(cached: None)*
+- `AQ19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!F$1)="",COUNTIF(AR19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!F$1)="","",$F19&INDEX($V29:$V35,Tablas!F$1)))`  *(cached: None)*
+- `AR19` = `=IF(AND(ISNUMBER(MATCH($F19,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V29:$V35,Tablas!G$1)="",COUNTIF(AS19:$AS19,$F19)=0),$F19,IF(INDEX($V29:$V35,Tablas!G$1)="","",$F19&INDEX($V29:$V35,Tablas!G$1)))`  *(cached: None)*
+- `AT19` = `=SUM(IF($AL19:$AR19='Tablas Técnicas'!$L$10:$L$643,IF(D19="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K19="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K19="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P19,2))+AU19+AV19`  *(cached: 0)*
+- `AU19` = `=IFERROR(IF(V19=0,0,VALUE(MID(Q19,SEARCH("AGI",Q19)+4,1))),0)+IFERROR(IF(X19=0,0,VALUE(MID(Q19,SEARCH("CON",Q19)+4,1))),0)+IFERROR(IF(Z19=0,0,VALUE(MID(Q19,SEARCH("DES",Q19)+4,1))),0)+IFERROR(IF(AB19=0,0,VALUE(MID(Q19,SEARCH("FUE",Q19)+4,1))),0)+IFERROR(IF(AD19=0,0,VALUE(MID(Q19,SEARCH("POD",Q19)+4,1))),0)+IFERROR(IF(AF19=0,0,VALUE(MID(Q19,SEARCH("VOL",Q19)+4,1))),0)`  *(cached: 0)*
+- `AV19` = `=(COUNTIF(AL19:AR19,"*Estado añadido:*")-1)*COUNTIF(AL19:AR19,"*Estado añadido:*")`  *(cached: 0)*
+- `AX19` = `=IF(F19="","",F19&" ("&IF(AL19="","",SUBSTITUTE(AL19,F19,"")&", ")&IF(AM19="","",SUBSTITUTE(AM19,F19,"")&", ")&IF(AN19="","",SUBSTITUTE(AN19,F19,"")&", ")&IF(AO19="","",SUBSTITUTE(AO19,F19,"")&", ")&IF(AP19="","",SUBSTITUTE(AP19,F19,"")&", ")&IF(AQ19="","",SUBSTITUTE(AQ19,F19,"")&", ")&IF(AR19="","",SUBSTITUTE(AR19,F19,"")&", ")&IF(OR(K19="",K19="-"),"",K19&", "))`  *(cached: None)*
+- `AY19` = `=IFERROR(LEFT(AX19,LEN(AX19)-2)&"), ","")`  *(cached: None)*
+- `O20` = `=AS20&" / "&AT20`  *(cached: '0 / 0')*
+- `P20` = `=W20+Y20+AA20+AC20+AE20+AG20&" / "&IF(K20<>"Mantenido",0,SUM(IF($AL20:$AR20='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q20` = `=IFERROR(VLOOKUP(F20,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AK20`..`AK327` (x10: AK20, AK54, AK88, AK122, AK156, AK191, AK225, AK259...) = `=P12`  *(cached: 1)*
+- `AL20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!A$1)="",COUNTIF(AM20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!A$1)="","",$F20&INDEX($AB29:$AB35,Tablas!A$1)))`  *(cached: None)*
+- `AM20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!B$1)="",COUNTIF(AN20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!B$1)="","",$F20&INDEX($AB29:$AB35,Tablas!B$1)))`  *(cached: None)*
+- `AN20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!C$1)="",COUNTIF(AO20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!C$1)="","",$F20&INDEX($AB29:$AB35,Tablas!C$1)))`  *(cached: None)*
+- `AO20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!D$1)="",COUNTIF(AP20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!D$1)="","",$F20&INDEX($AB29:$AB35,Tablas!D$1)))`  *(cached: None)*
+- `AP20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!E$1)="",COUNTIF(AQ20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!E$1)="","",$F20&INDEX($AB29:$AB35,Tablas!E$1)))`  *(cached: None)*
+- `AQ20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!F$1)="",COUNTIF(AR20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!F$1)="","",$F20&INDEX($AB29:$AB35,Tablas!F$1)))`  *(cached: None)*
+- `AR20` = `=IF(AND(ISNUMBER(MATCH($F20,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB29:$AB35,Tablas!G$1)="",COUNTIF(AS20:$AS20,$F20)=0),$F20,IF(INDEX($AB29:$AB35,Tablas!G$1)="","",$F20&INDEX($AB29:$AB35,Tablas!G$1)))`  *(cached: None)*
+- `AT20` = `=SUM(IF($AL20:$AR20='Tablas Técnicas'!$L$10:$L$643,IF(D20="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K20="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K20="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P20,2))+AU20+AV20`  *(cached: 0)*
+- `AU20` = `=IFERROR(IF(V20=0,0,VALUE(MID(Q20,SEARCH("AGI",Q20)+4,1))),0)+IFERROR(IF(X20=0,0,VALUE(MID(Q20,SEARCH("CON",Q20)+4,1))),0)+IFERROR(IF(Z20=0,0,VALUE(MID(Q20,SEARCH("DES",Q20)+4,1))),0)+IFERROR(IF(AB20=0,0,VALUE(MID(Q20,SEARCH("FUE",Q20)+4,1))),0)+IFERROR(IF(AD20=0,0,VALUE(MID(Q20,SEARCH("POD",Q20)+4,1))),0)+IFERROR(IF(AF20=0,0,VALUE(MID(Q20,SEARCH("VOL",Q20)+4,1))),0)`  *(cached: 0)*
+- `AV20` = `=(COUNTIF(AL20:AR20,"*Estado añadido:*")-1)*COUNTIF(AL20:AR20,"*Estado añadido:*")`  *(cached: 0)*
+- `AX20` = `=IF(F20="","",F20&" ("&IF(AL20="","",SUBSTITUTE(AL20,F20,"")&", ")&IF(AM20="","",SUBSTITUTE(AM20,F20,"")&", ")&IF(AN20="","",SUBSTITUTE(AN20,F20,"")&", ")&IF(AO20="","",SUBSTITUTE(AO20,F20,"")&", ")&IF(AP20="","",SUBSTITUTE(AP20,F20,"")&", ")&IF(AQ20="","",SUBSTITUTE(AQ20,F20,"")&", ")&IF(AR20="","",SUBSTITUTE(AR20,F20,"")&", ")&IF(OR(K20="",K20="-"),"",K20&", "))`  *(cached: None)*
+- `AY20` = `=IFERROR(LEFT(AX20,LEN(AX20)-2)&"), ","")`  *(cached: None)*
+- `N21` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F21&K21,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S21` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F21&K21,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U21` = `=IFERROR("("&VLOOKUP(F21,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD21` = `="Ki sin repartir: "&AL29-AL30&IF(AM29=0,""," ("&AM29-AM30&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AK21`..`AK328` (x10: AK21, AK55, AK89, AK123, AK157, AK192, AK226, AK260...) = `=P12`  *(cached: 1)*
+- `AL21`..`AL330` (x30: AL21, AL22, AL23, AL55, AL56, AL57, AL89, AL90...) = `=VLOOKUP(F21,'Tablas Técnicas'!$O$165:$Q$188,2,FALSE)`  *(cached: '#N/A')*
+- `AY21` = `=IF(F21="","",F21&IF(K21="",""," ("&IF(F21="Atadura Elemental",O21&IF(Q21="","",", "&Q21),K21)&")")&", ")`  *(cached: None)*
+- `N22` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F22&K22,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S22` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F22&K22,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U22` = `=IFERROR("("&VLOOKUP(F22,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V22` = `="Mod. "&V14`  *(cached: 'Mod. AGI')*
+- `X22` = `="Mod. "&X14`  *(cached: 'Mod. CON')*
+- `Z22` = `="Mod. "&Z14`  *(cached: 'Mod. DES')*
+- `AB22` = `="Mod. "&AB14`  *(cached: 'Mod. FUE')*
+- `AD22` = `="Mod. "&AD14`  *(cached: 'Mod. POD')*
+- `AF22` = `="Mod. "&AF14`  *(cached: 'Mod. VOL')*
+- `AK22`..`AK329` (x10: AK22, AK56, AK90, AK124, AK158, AK193, AK227, AK261...) = `=P12`  *(cached: 1)*
+- `AY22` = `=IF(F22="","",F22&IF(K22="",""," ("&IF(F22="Atadura Elemental",O22&IF(Q22="","",", "&Q22),K22)&")")&", ")`  *(cached: None)*
+- `N23` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F23&K23,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S23` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F23&K23,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U23` = `=IFERROR("("&VLOOKUP(F23,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AK23`..`AK330` (x10: AK23, AK57, AK91, AK125, AK159, AK194, AK228, AK262...) = `=P12`  *(cached: 1)*
+- `AY23` = `=IF(F23="","",F23&IF(K23="",""," ("&IF(F23="Atadura Elemental",O23&IF(Q23="","",", "&Q23),K23)&")")&", ")`  *(cached: None)*
+- `AO24`..`AO331` (x10: AO24, AO58, AO92, AO126, AO160, AO195, AO229, AO263...) = `=LEFT(AY16&AY17&AY18&AY19&AY20,LEN(AY16&AY17&AY18&AY19&AY20)-2)`  *(cached: '#VALUE!')*
+- `D25` = `=IF(F16="","",F16)`  *(cached: None)*
+- `J25` = `=IF(F17="","",F17)`  *(cached: None)*
+- `P25` = `=IF(F18="","",F18)`  *(cached: None)*
+- `V25` = `=IF(F19="","",F19)`  *(cached: None)*
+- `AB25` = `=IF(F20="","",F20)`  *(cached: None)*
+- `AO25`..`AO332` (x10: AO25, AO59, AO93, AO127, AO161, AO196, AO230, AO264...) = `=LEFT(AY21&AY22&AY23,LEN(AY21&AY22&AY23)-2)`  *(cached: '#VALUE!')*
+- `E26` = `=IFERROR(VLOOKUP(D25,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I26` = `=IFERROR(VLOOKUP(D25,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K26` = `=IFERROR(VLOOKUP(J25,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O26` = `=IFERROR(VLOOKUP(J25,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q26` = `=IFERROR(VLOOKUP(P25,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U26` = `=IFERROR(VLOOKUP(P25,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W26` = `=IFERROR(VLOOKUP(V25,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA26` = `=IFERROR(VLOOKUP(V25,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC26` = `=IFERROR(VLOOKUP(AB25,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG26` = `=IFERROR(VLOOKUP(AB25,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I27` = `=IFERROR(IF(D25="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D29,'Tablas Técnicas'!$O$100:$O$105,1,0))),D29,"Variable"),VLOOKUP(D25,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O27` = `=IFERROR(IF(J25="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J29,'Tablas Técnicas'!$O$100:$O$105,1,0))),J29,"Variable"),VLOOKUP(J25,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U27` = `=IFERROR(IF(P25="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P29,'Tablas Técnicas'!$O$100:$O$105,1,0))),P29,"Variable"),VLOOKUP(P25,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA27` = `=IFERROR(IF(V25="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V29,'Tablas Técnicas'!$O$100:$O$105,1,0))),V29,"Variable"),VLOOKUP(V25,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG27` = `=IFERROR(IF(AB25="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB29,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB29,"Variable"),VLOOKUP(AB25,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK28` = `=IF(V14="","",IF(SUM(V16:V20)=0,"",V14&" "&SUM(V16:V20)+V23&IF(SUM(W16:W20)=0,""," ("&SUM(W16:W20)&")")&", "))`  *(cached: None)*
+- `AL28` = `=IF(X14="","",IF(SUM(X16:X20)=0,"",X14&" "&SUM(X16:X20)+X23&IF(SUM(Y16:Y20)=0,""," ("&SUM(Y16:Y20)&")")&", "))`  *(cached: None)*
+- `AM28` = `=IF(Z14="","",IF(SUM(Z16:Z20)=0,"",Z14&" "&SUM(Z16:Z20)+Z23&IF(SUM(AA16:AA20)=0,""," ("&SUM(AA16:AA20)&")")&", "))`  *(cached: None)*
+- `AN28` = `=IF(AB14="","",IF(SUM(AB16:AB20)=0,"",AB14&" "&SUM(AB16:AB20)+AB23&IF(SUM(AC16:AC20)=0,""," ("&SUM(AC16:AC20)&")")&", "))`  *(cached: None)*
+- `AO28` = `=IF(AD14="","",IF(SUM(AD16:AD20)=0,"",AD14&" "&SUM(AD16:AD20)+AD23&IF(SUM(AE16:AE20)=0,""," ("&SUM(AE16:AE20)&")")&", "))`  *(cached: None)*
+- `AP28` = `=IF(AF14="","",IF(SUM(AF16:AF20)=0,"",AF14&" "&SUM(AF16:AF20)+AF23&IF(SUM(AG16:AG20)=0,""," ("&SUM(AG16:AG20)&")")&", "))`  *(cached: None)*
+- `I29` = `=IF(OR(D25="",D29=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D29),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O29` = `=IF(OR(J25="",J29=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J29),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U29` = `=IF(OR(P25="",P29=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P29),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA29` = `=IF(OR(V25="",V29=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V29),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG29` = `=IF(OR(AB25="",AB29=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB29),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH29`..`AH336` (x10: AH29, AH63, AH97, AH131, AH165, AH200, AH234, AH268...) = `=P12`  *(cached: 1)*
+- `AL29` = `=MAX(0,SUM(AT16:AT20)+ABS($AC21*2/5))+IF(AM38,0,Y21)+IF(S12="Sí",3*P12,0)`  *(cached: 0)*
+- `AM29` = `=IF(ISNUMBER(SEARCH("Mantenido",K16&K17&K18&K19&K20)),MAX(0,SUM(VALUE(RIGHT($P16:$P20,2)))),0)`  *(cached: 0)*
+- `I30` = `=IF(OR(D25="",D30=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D30),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O30` = `=IF(OR(J25="",J30=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J30),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U30` = `=IF(OR(P25="",P30=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P30),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA30` = `=IF(OR(V25="",V30=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V30),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG30` = `=IF(OR(AB25="",AB30=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB30),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH30`..`AH337` (x10: AH30, AH64, AH98, AH132, AH166, AH201, AH235, AH269...) = `=P12`  *(cached: 1)*
+- `AL30`..`AL337` (x10: AL30, AL64, AL98, AL132, AL166, AL201, AL235, AL269...) = `=SUM(V16:V20,X16:X20,Z16:Z20,AB16:AB20,AD16:AD20,AF16:AF20)+SUM(V23:AG23)`  *(cached: 0)*
+- `AM30`..`AM337` (x10: AM30, AM64, AM98, AM132, AM166, AM201, AM235, AM269...) = `=SUM(W16:W20,Y16:Y20,AA16:AA20,AC16:AC20,AE16:AE20,AG16:AG20)`  *(cached: 0)*
+- `I31` = `=IF(OR(D25="",D31=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D31),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O31` = `=IF(OR(J25="",J31=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J31),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U31` = `=IF(OR(P25="",P31=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P31),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA31` = `=IF(OR(V25="",V31=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V31),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG31` = `=IF(OR(AB25="",AB31=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB31),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH31`..`AH338` (x10: AH31, AH65, AH99, AH133, AH167, AH202, AH236, AH270...) = `=P12`  *(cached: 1)*
+- `I32` = `=IF(OR(D25="",D32=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D32),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O32` = `=IF(OR(J25="",J32=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J32),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U32` = `=IF(OR(P25="",P32=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P32),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA32` = `=IF(OR(V25="",V32=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V32),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG32` = `=IF(OR(AB25="",AB32=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB32),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH32`..`AH339` (x10: AH32, AH66, AH100, AH134, AH168, AH203, AH237, AH271...) = `=P12`  *(cached: 1)*
+- `I33` = `=IF(OR(D25="",D33=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D33),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O33` = `=IF(OR(J25="",J33=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J33),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U33` = `=IF(OR(P25="",P33=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P33),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA33` = `=IF(OR(V25="",V33=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V33),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG33` = `=IF(OR(AB25="",AB33=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB33),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH33`..`AH340` (x10: AH33, AH67, AH101, AH135, AH169, AH204, AH238, AH272...) = `=P12`  *(cached: 1)*
+- `AM33`..`AM340` (x10: AM33, AM67, AM101, AM135, AM169, AM204, AM238, AM272...) = `=U12>IF(P12=3,200,IF(P12=2,100,50))`  *(cached: False)*
+- `I34` = `=IF(OR(D25="",D34=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D34),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O34` = `=IF(OR(J25="",J34=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J34),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U34` = `=IF(OR(P25="",P34=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P34),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA34` = `=IF(OR(V25="",V34=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V34),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG34` = `=IF(OR(AB25="",AB34=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB34),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH34`..`AH341` (x10: AH34, AH68, AH102, AH136, AH170, AH205, AH239, AH273...) = `=P12`  *(cached: 1)*
+- `AM34`..`AM341` (x10: AM34, AM68, AM102, AM136, AM170, AM205, AM239, AM273...) = `=MAX(I29:I35,O29:O35,U29:U35,AA29:AA35,AG29:AG35,RIGHT(S21:S23,1))>P12`  *(cached: False)*
+- `I35` = `=IF(OR(D25="",D35=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D35),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O35` = `=IF(OR(J25="",J35=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J35),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U35` = `=IF(OR(P25="",P35=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P35),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA35` = `=IF(OR(V25="",V35=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V35),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG35` = `=IF(OR(AB25="",AB35=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB25),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB35),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AH35`..`AH342` (x10: AH35, AH69, AH103, AH137, AH171, AH206, AH240, AH274...) = `=P12`  *(cached: 1)*
+- `AM35` = `=AND(COUNTIF(K16:M20,"Mantenido"),OR(COUNTIF(K16:M20,"Sostenimiento Menor"),COUNTIF(K16:M20,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM36` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K16)),OR(P12=1,MAX(I29:I35)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K17)),OR(P12=1,MAX(O29:O35)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K18)),OR(P12=1,MAX(U29:U35)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K19)),OR(P12=1,MAX(AA29:AA35)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K20)),OR(P12=1,MAX(AG29:AG35)=3)))`  *(cached: False)*
+- `AM37` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F21:J23,1,0)),5,IF(I27="",1,SUMPRODUCT(--NOT($O21:$R23=""),--(ISNUMBER(SEARCH($O21:$R23,I27)))))+IF(O27="",1,SUMPRODUCT(--NOT($O21:$R23=""),--(ISNUMBER(SEARCH($O21:$R23,O27)))))+IF(U27="",1,SUMPRODUCT(--NOT($O21:$R23=""),--(ISNUMBER(SEARCH($O21:$R23,U27)))))+IF(AA27="",1,SUMPRODUCT(--NOT($O21:$R23=""),--(ISNUMBER(SEARCH($O21:$R23,AA27)))))+IF(AG27="",1,SUMPRODUCT(--NOT($O21:$R23=""),--(ISNUMBER(SEARCH($O21:$R23,AG27)))))))<5`  *(cached: False)*
+- `AM38`..`AM345` (x10: AM38, AM72, AM106, AM140, AM174, AM209, AM243, AM277...) = `=AND((IF(SUM(V16:V20)>0,1,0)+IF(SUM(X16:X20)>0,1,0)+IF(SUM(Z16:Z20)>0,1,0)+IF(SUM(AB16:AB20)>0,1,0)+IF(SUM(AD16:AD20,)>0,1,0)+IF(SUM(AF16:AF20)>0,1,0))<3,OR(V23<0,X23<0,Z23<0,AB23<0,AD23<0,AF23<0,Y21<0))`  *(cached: False)*
+- `AM39`..`AM346` (x10: AM39, AM73, AM107, AM141, AM175, AM210, AM244, AM278...) = `=OR(-V23>TRUNC(SUM(V16:V20)/2),-X23>TRUNC(SUM(X16:X20)/2),-Z23>TRUNC(SUM(Z16:Z20)/2),-AB23>TRUNC(SUM(AB16:AB20)/2),-AD23>TRUNC(SUM(AD16:AD20)/2),-AF23>TRUNC(SUM(AF16:AF20)/2))`  *(cached: False)*
+- `AM40` = `=COUNTIF(D16:E20,"Primario")>1`  *(cached: False)*
+- `AM41` = `=SUM(V23:AG23)<>Y21+ABS(AC21)*2/5+IF(S12="Sí",3*P12,0)`  *(cached: False)*
+- `AM42`..`AM349` (x10: AM42, AM76, AM110, AM144, AM178, AM213, AM247, AM281...) = `=AL29-AL30+AM29-AM30<>0`  *(cached: False)*
+- `D43` = `=IF(AM33,"Exceso de CM. ","")&IF(AM34,"Efectos o desventajas de nivel excesivo. ","")&IF(AM35,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM36,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM37,"Efectos no compatibles con la atadura elemental. ","")&IF(AM38,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM39,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM40,"Solo un efecto puede ser Primario. ","")&IF(AM41,"La modificación de costes de Ki es incorrecta. ","")&IF(AM42,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM43,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM43` = `=ABS(SUM(N21:N23))>(SUM(N16:N20)-10*Y21+AC21+IF(S12="Sí",10*P12,0)+IF(COUNTIF(K16:M20,"Mantenido")>0,P12*10)+MAX(IF(COUNTIF(K16:M20,"Sostenimiento Menor")>0,P12*20)+IF(COUNTIF(K16:M20,"Sostenimiento Mayor")>0,P12*30)))/2`  *(cached: False)*
+- `D44` = `=IFERROR(VLOOKUP(D25,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J44` = `=IFERROR(VLOOKUP(J25,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P44` = `=IFERROR(VLOOKUP(P25,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V44` = `=IFERROR(VLOOKUP(V25,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB44` = `=IFERROR(VLOOKUP(AB25,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `B46`..`B349` (x248: B46, B47, B48, B49, B50, B51, B52, B53...) = `=1+B12`  *(cached: 2)*
+- `C46` = `="Técnica "&B46`  *(cached: 'Técnica 2')*
+- `U46` = `=MAX(IF(P46=3,60,IF(P46=2,40,20)),MIN(SUM(N50:N57)-10*Y55+AC55+IF(S46="Sí",10*P46,0)+IF(COUNTIF(K50:M54,"Mantenido")>0,P46*10)+MAX(IF(COUNTIF(K50:M54,"Sostenimiento Menor")>0,P46*20)+IF(COUNTIF(K50:M54,"Sostenimiento Mayor")>0,P46*30))))`  *(cached: 20)*
+- `X46` = `=IFERROR(LEFT(AK62&AL62&AM62&AN62&AO62&AP62,LEN(AK62&AL62&AM62&AN62&AO62&AP62)-2),"")`  *(cached: None)*
+- `O50` = `=AS50&" / "&AT50`  *(cached: '0 / 0')*
+- `P50` = `=W50+Y50+AA50+AC50+AE50+AG50&" / "&IF(K50<>"Mantenido",0,SUM(IF($AL50:$AR50='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q50` = `=IFERROR(VLOOKUP(F50,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!A$1)="",COUNTIF(AM50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!A$1)="","",$F50&INDEX($D63:$D69,Tablas!A$1)))`  *(cached: None)*
+- `AM50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!B$1)="",COUNTIF(AN50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!B$1)="","",$F50&INDEX($D63:$D69,Tablas!B$1)))`  *(cached: None)*
+- `AN50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!C$1)="",COUNTIF(AO50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!C$1)="","",$F50&INDEX($D63:$D69,Tablas!C$1)))`  *(cached: None)*
+- `AO50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!D$1)="",COUNTIF(AP50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!D$1)="","",$F50&INDEX($D63:$D69,Tablas!D$1)))`  *(cached: None)*
+- `AP50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!E$1)="",COUNTIF(AQ50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!E$1)="","",$F50&INDEX($D63:$D69,Tablas!E$1)))`  *(cached: None)*
+- `AQ50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!F$1)="",COUNTIF(AR50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!F$1)="","",$F50&INDEX($D63:$D69,Tablas!F$1)))`  *(cached: None)*
+- `AR50` = `=IF(AND(ISNUMBER(MATCH($F50,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D63:$D69,Tablas!G$1)="",COUNTIF(AS50:$AS50,$F50)=0),$F50,IF(INDEX($D63:$D69,Tablas!G$1)="","",$F50&INDEX($D63:$D69,Tablas!G$1)))`  *(cached: None)*
+- `AT50` = `=SUM(IF($AL50:$AR50='Tablas Técnicas'!$L$10:$L$643,IF(D50="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K50="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K50="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P50,2))+AU50+AV50`  *(cached: 0)*
+- `AU50` = `=IFERROR(IF(V50=0,0,VALUE(MID(Q50,SEARCH("AGI",Q50)+4,1))),0)+IFERROR(IF(X50=0,0,VALUE(MID(Q50,SEARCH("CON",Q50)+4,1))),0)+IFERROR(IF(Z50=0,0,VALUE(MID(Q50,SEARCH("DES",Q50)+4,1))),0)+IFERROR(IF(AB50=0,0,VALUE(MID(Q50,SEARCH("FUE",Q50)+4,1))),0)+IFERROR(IF(AD50=0,0,VALUE(MID(Q50,SEARCH("POD",Q50)+4,1))),0)+IFERROR(IF(AF50=0,0,VALUE(MID(Q50,SEARCH("VOL",Q50)+4,1))),0)`  *(cached: 0)*
+- `AV50` = `=(COUNTIF(AL50:AR50,"*Estado añadido:*")-1)*COUNTIF(AL50:AR50,"*Estado añadido:*")`  *(cached: 0)*
+- `AX50` = `=IF(F50="","",F50&" ("&IF(AL50="","",SUBSTITUTE(AL50,F50,"")&", ")&IF(AM50="","",SUBSTITUTE(AM50,F50,"")&", ")&IF(AN50="","",SUBSTITUTE(AN50,F50,"")&", ")&IF(AO50="","",SUBSTITUTE(AO50,F50,"")&", ")&IF(AP50="","",SUBSTITUTE(AP50,F50,"")&", ")&IF(AQ50="","",SUBSTITUTE(AQ50,F50,"")&", ")&IF(AR50="","",SUBSTITUTE(AR50,F50,"")&", ")&IF(OR(K50="",K50="-"),"",K50&", "))`  *(cached: None)*
+- `AY50` = `=IFERROR(LEFT(AX50,LEN(AX50)-2)&"), ","")`  *(cached: None)*
+- `O51` = `=AS51&" / "&AT51`  *(cached: '0 / 0')*
+- `P51` = `=W51+Y51+AA51+AC51+AE51+AG51&" / "&IF(K51<>"Mantenido",0,SUM(IF($AL51:$AR51='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q51` = `=IFERROR(VLOOKUP(F51,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!A$1)="",COUNTIF(AM51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!A$1)="","",$F51&INDEX($J63:$J69,Tablas!A$1)))`  *(cached: None)*
+- `AM51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!B$1)="",COUNTIF(AN51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!B$1)="","",$F51&INDEX($J63:$J69,Tablas!B$1)))`  *(cached: None)*
+- `AN51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!C$1)="",COUNTIF(AO51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!C$1)="","",$F51&INDEX($J63:$J69,Tablas!C$1)))`  *(cached: None)*
+- `AO51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!D$1)="",COUNTIF(AP51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!D$1)="","",$F51&INDEX($J63:$J69,Tablas!D$1)))`  *(cached: None)*
+- `AP51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!E$1)="",COUNTIF(AQ51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!E$1)="","",$F51&INDEX($J63:$J69,Tablas!E$1)))`  *(cached: None)*
+- `AQ51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!F$1)="",COUNTIF(AR51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!F$1)="","",$F51&INDEX($J63:$J69,Tablas!F$1)))`  *(cached: None)*
+- `AR51` = `=IF(AND(ISNUMBER(MATCH($F51,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J63:$J69,Tablas!G$1)="",COUNTIF(AS51:$AS51,$F51)=0),$F51,IF(INDEX($J63:$J69,Tablas!G$1)="","",$F51&INDEX($J63:$J69,Tablas!G$1)))`  *(cached: None)*
+- `AT51` = `=SUM(IF($AL51:$AR51='Tablas Técnicas'!$L$10:$L$643,IF(D51="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K51="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K51="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P51,2))+AU51+AV51`  *(cached: 0)*
+- `AU51` = `=IFERROR(IF(V51=0,0,VALUE(MID(Q51,SEARCH("AGI",Q51)+4,1))),0)+IFERROR(IF(X51=0,0,VALUE(MID(Q51,SEARCH("CON",Q51)+4,1))),0)+IFERROR(IF(Z51=0,0,VALUE(MID(Q51,SEARCH("DES",Q51)+4,1))),0)+IFERROR(IF(AB51=0,0,VALUE(MID(Q51,SEARCH("FUE",Q51)+4,1))),0)+IFERROR(IF(AD51=0,0,VALUE(MID(Q51,SEARCH("POD",Q51)+4,1))),0)+IFERROR(IF(AF51=0,0,VALUE(MID(Q51,SEARCH("VOL",Q51)+4,1))),0)`  *(cached: 0)*
+- `AV51` = `=(COUNTIF(AL51:AR51,"*Estado añadido:*")-1)*COUNTIF(AL51:AR51,"*Estado añadido:*")`  *(cached: 0)*
+- `AX51` = `=IF(F51="","",F51&" ("&IF(AL51="","",SUBSTITUTE(AL51,F51,"")&", ")&IF(AM51="","",SUBSTITUTE(AM51,F51,"")&", ")&IF(AN51="","",SUBSTITUTE(AN51,F51,"")&", ")&IF(AO51="","",SUBSTITUTE(AO51,F51,"")&", ")&IF(AP51="","",SUBSTITUTE(AP51,F51,"")&", ")&IF(AQ51="","",SUBSTITUTE(AQ51,F51,"")&", ")&IF(AR51="","",SUBSTITUTE(AR51,F51,"")&", ")&IF(OR(K51="",K51="-"),"",K51&", "))`  *(cached: None)*
+- `AY51` = `=IFERROR(LEFT(AX51,LEN(AX51)-2)&"), ","")`  *(cached: None)*
+- `O52` = `=AS52&" / "&AT52`  *(cached: '0 / 0')*
+- `P52` = `=W52+Y52+AA52+AC52+AE52+AG52&" / "&IF(K52<>"Mantenido",0,SUM(IF($AL52:$AR52='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q52` = `=IFERROR(VLOOKUP(F52,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!A$1)="",COUNTIF(AM52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!A$1)="","",$F52&INDEX($P63:$P69,Tablas!A$1)))`  *(cached: None)*
+- `AM52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!B$1)="",COUNTIF(AN52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!B$1)="","",$F52&INDEX($P63:$P69,Tablas!B$1)))`  *(cached: None)*
+- `AN52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!C$1)="",COUNTIF(AO52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!C$1)="","",$F52&INDEX($P63:$P69,Tablas!C$1)))`  *(cached: None)*
+- `AO52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!D$1)="",COUNTIF(AP52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!D$1)="","",$F52&INDEX($P63:$P69,Tablas!D$1)))`  *(cached: None)*
+- `AP52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!E$1)="",COUNTIF(AQ52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!E$1)="","",$F52&INDEX($P63:$P69,Tablas!E$1)))`  *(cached: None)*
+- `AQ52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!F$1)="",COUNTIF(AR52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!F$1)="","",$F52&INDEX($P63:$P69,Tablas!F$1)))`  *(cached: None)*
+- `AR52` = `=IF(AND(ISNUMBER(MATCH($F52,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P63:$P69,Tablas!G$1)="",COUNTIF(AS52:$AS52,$F52)=0),$F52,IF(INDEX($P63:$P69,Tablas!G$1)="","",$F52&INDEX($P63:$P69,Tablas!G$1)))`  *(cached: None)*
+- `AT52` = `=SUM(IF($AL52:$AR52='Tablas Técnicas'!$L$10:$L$643,IF(D52="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K52="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K52="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P52,2))+AU52+AV52`  *(cached: 0)*
+- `AU52` = `=IFERROR(IF(V52=0,0,VALUE(MID(Q52,SEARCH("AGI",Q52)+4,1))),0)+IFERROR(IF(X52=0,0,VALUE(MID(Q52,SEARCH("CON",Q52)+4,1))),0)+IFERROR(IF(Z52=0,0,VALUE(MID(Q52,SEARCH("DES",Q52)+4,1))),0)+IFERROR(IF(AB52=0,0,VALUE(MID(Q52,SEARCH("FUE",Q52)+4,1))),0)+IFERROR(IF(AD52=0,0,VALUE(MID(Q52,SEARCH("POD",Q52)+4,1))),0)+IFERROR(IF(AF52=0,0,VALUE(MID(Q52,SEARCH("VOL",Q52)+4,1))),0)`  *(cached: 0)*
+- `AV52` = `=(COUNTIF(AL52:AR52,"*Estado añadido:*")-1)*COUNTIF(AL52:AR52,"*Estado añadido:*")`  *(cached: 0)*
+- `AX52` = `=IF(F52="","",F52&" ("&IF(AL52="","",SUBSTITUTE(AL52,F52,"")&", ")&IF(AM52="","",SUBSTITUTE(AM52,F52,"")&", ")&IF(AN52="","",SUBSTITUTE(AN52,F52,"")&", ")&IF(AO52="","",SUBSTITUTE(AO52,F52,"")&", ")&IF(AP52="","",SUBSTITUTE(AP52,F52,"")&", ")&IF(AQ52="","",SUBSTITUTE(AQ52,F52,"")&", ")&IF(AR52="","",SUBSTITUTE(AR52,F52,"")&", ")&IF(OR(K52="",K52="-"),"",K52&", "))`  *(cached: None)*
+- `AY52` = `=IFERROR(LEFT(AX52,LEN(AX52)-2)&"), ","")`  *(cached: None)*
+- `O53` = `=AS53&" / "&AT53`  *(cached: '0 / 0')*
+- `P53` = `=W53+Y53+AA53+AC53+AE53+AG53&" / "&IF(K53<>"Mantenido",0,SUM(IF($AL53:$AR53='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q53` = `=IFERROR(VLOOKUP(F53,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!A$1)="",COUNTIF(AM53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!A$1)="","",$F53&INDEX($V63:$V69,Tablas!A$1)))`  *(cached: None)*
+- `AM53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!B$1)="",COUNTIF(AN53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!B$1)="","",$F53&INDEX($V63:$V69,Tablas!B$1)))`  *(cached: None)*
+- `AN53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!C$1)="",COUNTIF(AO53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!C$1)="","",$F53&INDEX($V63:$V69,Tablas!C$1)))`  *(cached: None)*
+- `AO53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!D$1)="",COUNTIF(AP53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!D$1)="","",$F53&INDEX($V63:$V69,Tablas!D$1)))`  *(cached: None)*
+- `AP53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!E$1)="",COUNTIF(AQ53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!E$1)="","",$F53&INDEX($V63:$V69,Tablas!E$1)))`  *(cached: None)*
+- `AQ53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!F$1)="",COUNTIF(AR53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!F$1)="","",$F53&INDEX($V63:$V69,Tablas!F$1)))`  *(cached: None)*
+- `AR53` = `=IF(AND(ISNUMBER(MATCH($F53,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V63:$V69,Tablas!G$1)="",COUNTIF(AS53:$AS53,$F53)=0),$F53,IF(INDEX($V63:$V69,Tablas!G$1)="","",$F53&INDEX($V63:$V69,Tablas!G$1)))`  *(cached: None)*
+- `AT53` = `=SUM(IF($AL53:$AR53='Tablas Técnicas'!$L$10:$L$643,IF(D53="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K53="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K53="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P53,2))+AU53+AV53`  *(cached: 0)*
+- `AU53` = `=IFERROR(IF(V53=0,0,VALUE(MID(Q53,SEARCH("AGI",Q53)+4,1))),0)+IFERROR(IF(X53=0,0,VALUE(MID(Q53,SEARCH("CON",Q53)+4,1))),0)+IFERROR(IF(Z53=0,0,VALUE(MID(Q53,SEARCH("DES",Q53)+4,1))),0)+IFERROR(IF(AB53=0,0,VALUE(MID(Q53,SEARCH("FUE",Q53)+4,1))),0)+IFERROR(IF(AD53=0,0,VALUE(MID(Q53,SEARCH("POD",Q53)+4,1))),0)+IFERROR(IF(AF53=0,0,VALUE(MID(Q53,SEARCH("VOL",Q53)+4,1))),0)`  *(cached: 0)*
+- `AV53` = `=(COUNTIF(AL53:AR53,"*Estado añadido:*")-1)*COUNTIF(AL53:AR53,"*Estado añadido:*")`  *(cached: 0)*
+- `AX53` = `=IF(F53="","",F53&" ("&IF(AL53="","",SUBSTITUTE(AL53,F53,"")&", ")&IF(AM53="","",SUBSTITUTE(AM53,F53,"")&", ")&IF(AN53="","",SUBSTITUTE(AN53,F53,"")&", ")&IF(AO53="","",SUBSTITUTE(AO53,F53,"")&", ")&IF(AP53="","",SUBSTITUTE(AP53,F53,"")&", ")&IF(AQ53="","",SUBSTITUTE(AQ53,F53,"")&", ")&IF(AR53="","",SUBSTITUTE(AR53,F53,"")&", ")&IF(OR(K53="",K53="-"),"",K53&", "))`  *(cached: None)*
+- `AY53` = `=IFERROR(LEFT(AX53,LEN(AX53)-2)&"), ","")`  *(cached: None)*
+- `O54` = `=AS54&" / "&AT54`  *(cached: '0 / 0')*
+- `P54` = `=W54+Y54+AA54+AC54+AE54+AG54&" / "&IF(K54<>"Mantenido",0,SUM(IF($AL54:$AR54='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q54` = `=IFERROR(VLOOKUP(F54,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!A$1)="",COUNTIF(AM54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!A$1)="","",$F54&INDEX($AB63:$AB69,Tablas!A$1)))`  *(cached: None)*
+- `AM54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!B$1)="",COUNTIF(AN54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!B$1)="","",$F54&INDEX($AB63:$AB69,Tablas!B$1)))`  *(cached: None)*
+- `AN54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!C$1)="",COUNTIF(AO54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!C$1)="","",$F54&INDEX($AB63:$AB69,Tablas!C$1)))`  *(cached: None)*
+- `AO54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!D$1)="",COUNTIF(AP54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!D$1)="","",$F54&INDEX($AB63:$AB69,Tablas!D$1)))`  *(cached: None)*
+- `AP54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!E$1)="",COUNTIF(AQ54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!E$1)="","",$F54&INDEX($AB63:$AB69,Tablas!E$1)))`  *(cached: None)*
+- `AQ54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!F$1)="",COUNTIF(AR54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!F$1)="","",$F54&INDEX($AB63:$AB69,Tablas!F$1)))`  *(cached: None)*
+- `AR54` = `=IF(AND(ISNUMBER(MATCH($F54,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB63:$AB69,Tablas!G$1)="",COUNTIF(AS54:$AS54,$F54)=0),$F54,IF(INDEX($AB63:$AB69,Tablas!G$1)="","",$F54&INDEX($AB63:$AB69,Tablas!G$1)))`  *(cached: None)*
+- `AT54` = `=SUM(IF($AL54:$AR54='Tablas Técnicas'!$L$10:$L$643,IF(D54="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K54="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K54="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P54,2))+AU54+AV54`  *(cached: 0)*
+- `AU54` = `=IFERROR(IF(V54=0,0,VALUE(MID(Q54,SEARCH("AGI",Q54)+4,1))),0)+IFERROR(IF(X54=0,0,VALUE(MID(Q54,SEARCH("CON",Q54)+4,1))),0)+IFERROR(IF(Z54=0,0,VALUE(MID(Q54,SEARCH("DES",Q54)+4,1))),0)+IFERROR(IF(AB54=0,0,VALUE(MID(Q54,SEARCH("FUE",Q54)+4,1))),0)+IFERROR(IF(AD54=0,0,VALUE(MID(Q54,SEARCH("POD",Q54)+4,1))),0)+IFERROR(IF(AF54=0,0,VALUE(MID(Q54,SEARCH("VOL",Q54)+4,1))),0)`  *(cached: 0)*
+- `AV54` = `=(COUNTIF(AL54:AR54,"*Estado añadido:*")-1)*COUNTIF(AL54:AR54,"*Estado añadido:*")`  *(cached: 0)*
+- `AX54` = `=IF(F54="","",F54&" ("&IF(AL54="","",SUBSTITUTE(AL54,F54,"")&", ")&IF(AM54="","",SUBSTITUTE(AM54,F54,"")&", ")&IF(AN54="","",SUBSTITUTE(AN54,F54,"")&", ")&IF(AO54="","",SUBSTITUTE(AO54,F54,"")&", ")&IF(AP54="","",SUBSTITUTE(AP54,F54,"")&", ")&IF(AQ54="","",SUBSTITUTE(AQ54,F54,"")&", ")&IF(AR54="","",SUBSTITUTE(AR54,F54,"")&", ")&IF(OR(K54="",K54="-"),"",K54&", "))`  *(cached: None)*
+- `AY54` = `=IFERROR(LEFT(AX54,LEN(AX54)-2)&"), ","")`  *(cached: None)*
+- `N55` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F55&K55,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S55` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F55&K55,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U55` = `=IFERROR("("&VLOOKUP(F55,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD55` = `="Ki sin repartir: "&AL63-AL64&IF(AM63=0,""," ("&AM63-AM64&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY55` = `=IF(F55="","",F55&IF(K55="",""," ("&IF(F55="Atadura Elemental",O55&IF(Q55="","",", "&Q55),K55)&")")&", ")`  *(cached: None)*
+- `N56` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F56&K56,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S56` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F56&K56,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U56` = `=IFERROR("("&VLOOKUP(F56,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V56` = `="Mod. "&V48`  *(cached: 'Mod. AGI')*
+- `X56` = `="Mod. "&X48`  *(cached: 'Mod. CON')*
+- `Z56` = `="Mod. "&Z48`  *(cached: 'Mod. DES')*
+- `AB56` = `="Mod. "&AB48`  *(cached: 'Mod. FUE')*
+- `AD56` = `="Mod. "&AD48`  *(cached: 'Mod. POD')*
+- `AF56` = `="Mod. "&AF48`  *(cached: 'Mod. VOL')*
+- `AY56` = `=IF(F56="","",F56&IF(K56="",""," ("&IF(F56="Atadura Elemental",O56&IF(Q56="","",", "&Q56),K56)&")")&", ")`  *(cached: None)*
+- `N57` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F57&K57,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S57` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F57&K57,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U57` = `=IFERROR("("&VLOOKUP(F57,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY57` = `=IF(F57="","",F57&IF(K57="",""," ("&IF(F57="Atadura Elemental",O57&IF(Q57="","",", "&Q57),K57)&")")&", ")`  *(cached: None)*
+- `D59` = `=IF(F50="","",F50)`  *(cached: None)*
+- `J59` = `=IF(F51="","",F51)`  *(cached: None)*
+- `P59` = `=IF(F52="","",F52)`  *(cached: None)*
+- `V59` = `=IF(F53="","",F53)`  *(cached: None)*
+- `AB59` = `=IF(F54="","",F54)`  *(cached: None)*
+- `E60` = `=IFERROR(VLOOKUP(D59,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I60` = `=IFERROR(VLOOKUP(D59,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K60` = `=IFERROR(VLOOKUP(J59,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O60` = `=IFERROR(VLOOKUP(J59,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q60` = `=IFERROR(VLOOKUP(P59,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U60` = `=IFERROR(VLOOKUP(P59,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W60` = `=IFERROR(VLOOKUP(V59,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA60` = `=IFERROR(VLOOKUP(V59,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC60` = `=IFERROR(VLOOKUP(AB59,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG60` = `=IFERROR(VLOOKUP(AB59,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I61` = `=IFERROR(IF(D59="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D63,'Tablas Técnicas'!$O$100:$O$105,1,0))),D63,"Variable"),VLOOKUP(D59,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O61` = `=IFERROR(IF(J59="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J63,'Tablas Técnicas'!$O$100:$O$105,1,0))),J63,"Variable"),VLOOKUP(J59,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U61` = `=IFERROR(IF(P59="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P63,'Tablas Técnicas'!$O$100:$O$105,1,0))),P63,"Variable"),VLOOKUP(P59,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA61` = `=IFERROR(IF(V59="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V63,'Tablas Técnicas'!$O$100:$O$105,1,0))),V63,"Variable"),VLOOKUP(V59,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG61` = `=IFERROR(IF(AB59="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB63,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB63,"Variable"),VLOOKUP(AB59,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK62` = `=IF(V48="","",IF(SUM(V50:V54)=0,"",V48&" "&SUM(V50:V54)+V57&IF(SUM(W50:W54)=0,""," ("&SUM(W50:W54)&")")&", "))`  *(cached: None)*
+- `AL62` = `=IF(X48="","",IF(SUM(X50:X54)=0,"",X48&" "&SUM(X50:X54)+X57&IF(SUM(Y50:Y54)=0,""," ("&SUM(Y50:Y54)&")")&", "))`  *(cached: None)*
+- `AM62` = `=IF(Z48="","",IF(SUM(Z50:Z54)=0,"",Z48&" "&SUM(Z50:Z54)+Z57&IF(SUM(AA50:AA54)=0,""," ("&SUM(AA50:AA54)&")")&", "))`  *(cached: None)*
+- `AN62` = `=IF(AB48="","",IF(SUM(AB50:AB54)=0,"",AB48&" "&SUM(AB50:AB54)+AB57&IF(SUM(AC50:AC54)=0,""," ("&SUM(AC50:AC54)&")")&", "))`  *(cached: None)*
+- `AO62` = `=IF(AD48="","",IF(SUM(AD50:AD54)=0,"",AD48&" "&SUM(AD50:AD54)+AD57&IF(SUM(AE50:AE54)=0,""," ("&SUM(AE50:AE54)&")")&", "))`  *(cached: None)*
+- `AP62` = `=IF(AF48="","",IF(SUM(AF50:AF54)=0,"",AF48&" "&SUM(AF50:AF54)+AF57&IF(SUM(AG50:AG54)=0,""," ("&SUM(AG50:AG54)&")")&", "))`  *(cached: None)*
+- `I63` = `=IF(OR(D59="",D63=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D63),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O63` = `=IF(OR(J59="",J63=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J63),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U63` = `=IF(OR(P59="",P63=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P63),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA63` = `=IF(OR(V59="",V63=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V63),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG63` = `=IF(OR(AB59="",AB63=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB63),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL63` = `=MAX(0,SUM(AT50:AT54)+ABS($AC55*2/5))+IF(AM72,0,Y55)+IF(S46="Sí",3*P46,0)`  *(cached: 0)*
+- `AM63` = `=IF(ISNUMBER(SEARCH("Mantenido",K50&K51&K52&K53&K54)),MAX(0,SUM(VALUE(RIGHT($P50:$P54,2)))),0)`  *(cached: 0)*
+- `I64` = `=IF(OR(D59="",D64=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D64),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O64` = `=IF(OR(J59="",J64=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J64),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U64` = `=IF(OR(P59="",P64=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P64),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA64` = `=IF(OR(V59="",V64=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V64),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG64` = `=IF(OR(AB59="",AB64=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB64),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I65` = `=IF(OR(D59="",D65=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D65),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O65` = `=IF(OR(J59="",J65=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J65),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U65` = `=IF(OR(P59="",P65=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P65),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA65` = `=IF(OR(V59="",V65=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V65),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG65` = `=IF(OR(AB59="",AB65=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB65),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I66` = `=IF(OR(D59="",D66=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D66),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O66` = `=IF(OR(J59="",J66=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J66),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U66` = `=IF(OR(P59="",P66=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P66),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA66` = `=IF(OR(V59="",V66=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V66),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG66` = `=IF(OR(AB59="",AB66=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB66),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I67` = `=IF(OR(D59="",D67=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D67),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O67` = `=IF(OR(J59="",J67=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J67),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U67` = `=IF(OR(P59="",P67=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P67),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA67` = `=IF(OR(V59="",V67=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V67),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG67` = `=IF(OR(AB59="",AB67=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB67),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I68` = `=IF(OR(D59="",D68=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D68),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O68` = `=IF(OR(J59="",J68=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J68),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U68` = `=IF(OR(P59="",P68=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P68),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA68` = `=IF(OR(V59="",V68=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V68),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG68` = `=IF(OR(AB59="",AB68=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB68),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I69` = `=IF(OR(D59="",D69=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D69),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O69` = `=IF(OR(J59="",J69=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J69),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U69` = `=IF(OR(P59="",P69=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P69),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA69` = `=IF(OR(V59="",V69=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V69),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG69` = `=IF(OR(AB59="",AB69=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB59),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB69),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM69` = `=AND(COUNTIF(K50:M54,"Mantenido"),OR(COUNTIF(K50:M54,"Sostenimiento Menor"),COUNTIF(K50:M54,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM70` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K50)),OR(P46=1,MAX(I63:I69)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K51)),OR(P46=1,MAX(O63:O69)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K52)),OR(P46=1,MAX(U63:U69)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K53)),OR(P46=1,MAX(AA63:AA69)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K54)),OR(P46=1,MAX(AG63:AG69)=3)))`  *(cached: False)*
+- `AM71` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F55:J57,1,0)),5,IF(I61="",1,SUMPRODUCT(--NOT($O55:$R57=""),--(ISNUMBER(SEARCH($O55:$R57,I61)))))+IF(O61="",1,SUMPRODUCT(--NOT($O55:$R57=""),--(ISNUMBER(SEARCH($O55:$R57,O61)))))+IF(U61="",1,SUMPRODUCT(--NOT($O55:$R57=""),--(ISNUMBER(SEARCH($O55:$R57,U61)))))+IF(AA61="",1,SUMPRODUCT(--NOT($O55:$R57=""),--(ISNUMBER(SEARCH($O55:$R57,AA61)))))+IF(AG61="",1,SUMPRODUCT(--NOT($O55:$R57=""),--(ISNUMBER(SEARCH($O55:$R57,AG61)))))))<5`  *(cached: False)*
+- `AM74` = `=COUNTIF(D50:E54,"Primario")>1`  *(cached: False)*
+- `AM75` = `=SUM(V57:AG57)<>Y55+ABS(AC55)*2/5+IF(S46="Sí",3*P46,0)`  *(cached: False)*
+- `D77` = `=IF(AM67,"Exceso de CM. ","")&IF(AM68,"Efectos o desventajas de nivel excesivo. ","")&IF(AM69,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM70,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM71,"Efectos no compatibles con la atadura elemental. ","")&IF(AM72,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM73,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM74,"Solo un efecto puede ser Primario. ","")&IF(AM75,"La modificación de costes de Ki es incorrecta. ","")&IF(AM76,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM77,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM77` = `=ABS(SUM(N55:N57))>(SUM(N50:N54)-10*Y55+AC55+IF(S46="Sí",10*P46,0)+IF(COUNTIF(K50:M54,"Mantenido")>0,P46*10)+MAX(IF(COUNTIF(K50:M54,"Sostenimiento Menor")>0,P46*20)+IF(COUNTIF(K50:M54,"Sostenimiento Mayor")>0,P46*30)))/2`  *(cached: False)*
+- `D78` = `=IFERROR(VLOOKUP(D59,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J78` = `=IFERROR(VLOOKUP(J59,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P78` = `=IFERROR(VLOOKUP(P59,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V78` = `=IFERROR(VLOOKUP(V59,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB78` = `=IFERROR(VLOOKUP(AB59,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C80` = `="Técnica "&B80`  *(cached: 'Técnica 3')*
+- `U80` = `=MAX(IF(P80=3,60,IF(P80=2,40,20)),MIN(SUM(N84:N91)-10*Y89+AC89+IF(S80="Sí",10*P80,0)+IF(COUNTIF(K84:M88,"Mantenido")>0,P80*10)+MAX(IF(COUNTIF(K84:M88,"Sostenimiento Menor")>0,P80*20)+IF(COUNTIF(K84:M88,"Sostenimiento Mayor")>0,P80*30))))`  *(cached: 20)*
+- `X80` = `=IFERROR(LEFT(AK96&AL96&AM96&AN96&AO96&AP96,LEN(AK96&AL96&AM96&AN96&AO96&AP96)-2),"")`  *(cached: None)*
+- `O84` = `=AS84&" / "&AT84`  *(cached: '0 / 0')*
+- `P84` = `=W84+Y84+AA84+AC84+AE84+AG84&" / "&IF(K84<>"Mantenido",0,SUM(IF($AL84:$AR84='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q84` = `=IFERROR(VLOOKUP(F84,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!A$1)="",COUNTIF(AM84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!A$1)="","",$F84&INDEX($D97:$D103,Tablas!A$1)))`  *(cached: None)*
+- `AM84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!B$1)="",COUNTIF(AN84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!B$1)="","",$F84&INDEX($D97:$D103,Tablas!B$1)))`  *(cached: None)*
+- `AN84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!C$1)="",COUNTIF(AO84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!C$1)="","",$F84&INDEX($D97:$D103,Tablas!C$1)))`  *(cached: None)*
+- `AO84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!D$1)="",COUNTIF(AP84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!D$1)="","",$F84&INDEX($D97:$D103,Tablas!D$1)))`  *(cached: None)*
+- `AP84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!E$1)="",COUNTIF(AQ84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!E$1)="","",$F84&INDEX($D97:$D103,Tablas!E$1)))`  *(cached: None)*
+- `AQ84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!F$1)="",COUNTIF(AR84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!F$1)="","",$F84&INDEX($D97:$D103,Tablas!F$1)))`  *(cached: None)*
+- `AR84` = `=IF(AND(ISNUMBER(MATCH($F84,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D97:$D103,Tablas!G$1)="",COUNTIF(AS84:$AS84,$F84)=0),$F84,IF(INDEX($D97:$D103,Tablas!G$1)="","",$F84&INDEX($D97:$D103,Tablas!G$1)))`  *(cached: None)*
+- `AT84` = `=SUM(IF($AL84:$AR84='Tablas Técnicas'!$L$10:$L$643,IF(D84="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K84="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K84="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P84,2))+AU84+AV84`  *(cached: 0)*
+- `AU84` = `=IFERROR(IF(V84=0,0,VALUE(MID(Q84,SEARCH("AGI",Q84)+4,1))),0)+IFERROR(IF(X84=0,0,VALUE(MID(Q84,SEARCH("CON",Q84)+4,1))),0)+IFERROR(IF(Z84=0,0,VALUE(MID(Q84,SEARCH("DES",Q84)+4,1))),0)+IFERROR(IF(AB84=0,0,VALUE(MID(Q84,SEARCH("FUE",Q84)+4,1))),0)+IFERROR(IF(AD84=0,0,VALUE(MID(Q84,SEARCH("POD",Q84)+4,1))),0)+IFERROR(IF(AF84=0,0,VALUE(MID(Q84,SEARCH("VOL",Q84)+4,1))),0)`  *(cached: 0)*
+- `AV84` = `=(COUNTIF(AL84:AR84,"*Estado añadido:*")-1)*COUNTIF(AL84:AR84,"*Estado añadido:*")`  *(cached: 0)*
+- `AX84` = `=IF(F84="","",F84&" ("&IF(AL84="","",SUBSTITUTE(AL84,F84,"")&", ")&IF(AM84="","",SUBSTITUTE(AM84,F84,"")&", ")&IF(AN84="","",SUBSTITUTE(AN84,F84,"")&", ")&IF(AO84="","",SUBSTITUTE(AO84,F84,"")&", ")&IF(AP84="","",SUBSTITUTE(AP84,F84,"")&", ")&IF(AQ84="","",SUBSTITUTE(AQ84,F84,"")&", ")&IF(AR84="","",SUBSTITUTE(AR84,F84,"")&", ")&IF(OR(K84="",K84="-"),"",K84&", "))`  *(cached: None)*
+- `AY84` = `=IFERROR(LEFT(AX84,LEN(AX84)-2)&"), ","")`  *(cached: None)*
+- `O85` = `=AS85&" / "&AT85`  *(cached: '0 / 0')*
+- `P85` = `=W85+Y85+AA85+AC85+AE85+AG85&" / "&IF(K85<>"Mantenido",0,SUM(IF($AL85:$AR85='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q85` = `=IFERROR(VLOOKUP(F85,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!A$1)="",COUNTIF(AM85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!A$1)="","",$F85&INDEX($J97:$J103,Tablas!A$1)))`  *(cached: None)*
+- `AM85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!B$1)="",COUNTIF(AN85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!B$1)="","",$F85&INDEX($J97:$J103,Tablas!B$1)))`  *(cached: None)*
+- `AN85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!C$1)="",COUNTIF(AO85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!C$1)="","",$F85&INDEX($J97:$J103,Tablas!C$1)))`  *(cached: None)*
+- `AO85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!D$1)="",COUNTIF(AP85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!D$1)="","",$F85&INDEX($J97:$J103,Tablas!D$1)))`  *(cached: None)*
+- `AP85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!E$1)="",COUNTIF(AQ85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!E$1)="","",$F85&INDEX($J97:$J103,Tablas!E$1)))`  *(cached: None)*
+- `AQ85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!F$1)="",COUNTIF(AR85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!F$1)="","",$F85&INDEX($J97:$J103,Tablas!F$1)))`  *(cached: None)*
+- `AR85` = `=IF(AND(ISNUMBER(MATCH($F85,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J97:$J103,Tablas!G$1)="",COUNTIF(AS85:$AS85,$F85)=0),$F85,IF(INDEX($J97:$J103,Tablas!G$1)="","",$F85&INDEX($J97:$J103,Tablas!G$1)))`  *(cached: None)*
+- `AT85` = `=SUM(IF($AL85:$AR85='Tablas Técnicas'!$L$10:$L$643,IF(D85="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K85="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K85="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P85,2))+AU85+AV85`  *(cached: 0)*
+- `AU85` = `=IFERROR(IF(V85=0,0,VALUE(MID(Q85,SEARCH("AGI",Q85)+4,1))),0)+IFERROR(IF(X85=0,0,VALUE(MID(Q85,SEARCH("CON",Q85)+4,1))),0)+IFERROR(IF(Z85=0,0,VALUE(MID(Q85,SEARCH("DES",Q85)+4,1))),0)+IFERROR(IF(AB85=0,0,VALUE(MID(Q85,SEARCH("FUE",Q85)+4,1))),0)+IFERROR(IF(AD85=0,0,VALUE(MID(Q85,SEARCH("POD",Q85)+4,1))),0)+IFERROR(IF(AF85=0,0,VALUE(MID(Q85,SEARCH("VOL",Q85)+4,1))),0)`  *(cached: 0)*
+- `AV85` = `=(COUNTIF(AL85:AR85,"*Estado añadido:*")-1)*COUNTIF(AL85:AR85,"*Estado añadido:*")`  *(cached: 0)*
+- `AX85` = `=IF(F85="","",F85&" ("&IF(AL85="","",SUBSTITUTE(AL85,F85,"")&", ")&IF(AM85="","",SUBSTITUTE(AM85,F85,"")&", ")&IF(AN85="","",SUBSTITUTE(AN85,F85,"")&", ")&IF(AO85="","",SUBSTITUTE(AO85,F85,"")&", ")&IF(AP85="","",SUBSTITUTE(AP85,F85,"")&", ")&IF(AQ85="","",SUBSTITUTE(AQ85,F85,"")&", ")&IF(AR85="","",SUBSTITUTE(AR85,F85,"")&", ")&IF(OR(K85="",K85="-"),"",K85&", "))`  *(cached: None)*
+- `AY85` = `=IFERROR(LEFT(AX85,LEN(AX85)-2)&"), ","")`  *(cached: None)*
+- `O86` = `=AS86&" / "&AT86`  *(cached: '0 / 0')*
+- `P86` = `=W86+Y86+AA86+AC86+AE86+AG86&" / "&IF(K86<>"Mantenido",0,SUM(IF($AL86:$AR86='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q86` = `=IFERROR(VLOOKUP(F86,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!A$1)="",COUNTIF(AM86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!A$1)="","",$F86&INDEX($P97:$P103,Tablas!A$1)))`  *(cached: None)*
+- `AM86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!B$1)="",COUNTIF(AN86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!B$1)="","",$F86&INDEX($P97:$P103,Tablas!B$1)))`  *(cached: None)*
+- `AN86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!C$1)="",COUNTIF(AO86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!C$1)="","",$F86&INDEX($P97:$P103,Tablas!C$1)))`  *(cached: None)*
+- `AO86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!D$1)="",COUNTIF(AP86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!D$1)="","",$F86&INDEX($P97:$P103,Tablas!D$1)))`  *(cached: None)*
+- `AP86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!E$1)="",COUNTIF(AQ86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!E$1)="","",$F86&INDEX($P97:$P103,Tablas!E$1)))`  *(cached: None)*
+- `AQ86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!F$1)="",COUNTIF(AR86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!F$1)="","",$F86&INDEX($P97:$P103,Tablas!F$1)))`  *(cached: None)*
+- `AR86` = `=IF(AND(ISNUMBER(MATCH($F86,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P97:$P103,Tablas!G$1)="",COUNTIF(AS86:$AS86,$F86)=0),$F86,IF(INDEX($P97:$P103,Tablas!G$1)="","",$F86&INDEX($P97:$P103,Tablas!G$1)))`  *(cached: None)*
+- `AT86` = `=SUM(IF($AL86:$AR86='Tablas Técnicas'!$L$10:$L$643,IF(D86="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K86="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K86="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P86,2))+AU86+AV86`  *(cached: 0)*
+- `AU86` = `=IFERROR(IF(V86=0,0,VALUE(MID(Q86,SEARCH("AGI",Q86)+4,1))),0)+IFERROR(IF(X86=0,0,VALUE(MID(Q86,SEARCH("CON",Q86)+4,1))),0)+IFERROR(IF(Z86=0,0,VALUE(MID(Q86,SEARCH("DES",Q86)+4,1))),0)+IFERROR(IF(AB86=0,0,VALUE(MID(Q86,SEARCH("FUE",Q86)+4,1))),0)+IFERROR(IF(AD86=0,0,VALUE(MID(Q86,SEARCH("POD",Q86)+4,1))),0)+IFERROR(IF(AF86=0,0,VALUE(MID(Q86,SEARCH("VOL",Q86)+4,1))),0)`  *(cached: 0)*
+- `AV86` = `=(COUNTIF(AL86:AR86,"*Estado añadido:*")-1)*COUNTIF(AL86:AR86,"*Estado añadido:*")`  *(cached: 0)*
+- `AX86` = `=IF(F86="","",F86&" ("&IF(AL86="","",SUBSTITUTE(AL86,F86,"")&", ")&IF(AM86="","",SUBSTITUTE(AM86,F86,"")&", ")&IF(AN86="","",SUBSTITUTE(AN86,F86,"")&", ")&IF(AO86="","",SUBSTITUTE(AO86,F86,"")&", ")&IF(AP86="","",SUBSTITUTE(AP86,F86,"")&", ")&IF(AQ86="","",SUBSTITUTE(AQ86,F86,"")&", ")&IF(AR86="","",SUBSTITUTE(AR86,F86,"")&", ")&IF(OR(K86="",K86="-"),"",K86&", "))`  *(cached: None)*
+- `AY86` = `=IFERROR(LEFT(AX86,LEN(AX86)-2)&"), ","")`  *(cached: None)*
+- `O87` = `=AS87&" / "&AT87`  *(cached: '0 / 0')*
+- `P87` = `=W87+Y87+AA87+AC87+AE87+AG87&" / "&IF(K87<>"Mantenido",0,SUM(IF($AL87:$AR87='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q87` = `=IFERROR(VLOOKUP(F87,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!A$1)="",COUNTIF(AM87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!A$1)="","",$F87&INDEX($V97:$V103,Tablas!A$1)))`  *(cached: None)*
+- `AM87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!B$1)="",COUNTIF(AN87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!B$1)="","",$F87&INDEX($V97:$V103,Tablas!B$1)))`  *(cached: None)*
+- `AN87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!C$1)="",COUNTIF(AO87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!C$1)="","",$F87&INDEX($V97:$V103,Tablas!C$1)))`  *(cached: None)*
+- `AO87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!D$1)="",COUNTIF(AP87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!D$1)="","",$F87&INDEX($V97:$V103,Tablas!D$1)))`  *(cached: None)*
+- `AP87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!E$1)="",COUNTIF(AQ87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!E$1)="","",$F87&INDEX($V97:$V103,Tablas!E$1)))`  *(cached: None)*
+- `AQ87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!F$1)="",COUNTIF(AR87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!F$1)="","",$F87&INDEX($V97:$V103,Tablas!F$1)))`  *(cached: None)*
+- `AR87` = `=IF(AND(ISNUMBER(MATCH($F87,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V97:$V103,Tablas!G$1)="",COUNTIF(AS87:$AS87,$F87)=0),$F87,IF(INDEX($V97:$V103,Tablas!G$1)="","",$F87&INDEX($V97:$V103,Tablas!G$1)))`  *(cached: None)*
+- `AT87` = `=SUM(IF($AL87:$AR87='Tablas Técnicas'!$L$10:$L$643,IF(D87="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K87="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K87="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P87,2))+AU87+AV87`  *(cached: 0)*
+- `AU87` = `=IFERROR(IF(V87=0,0,VALUE(MID(Q87,SEARCH("AGI",Q87)+4,1))),0)+IFERROR(IF(X87=0,0,VALUE(MID(Q87,SEARCH("CON",Q87)+4,1))),0)+IFERROR(IF(Z87=0,0,VALUE(MID(Q87,SEARCH("DES",Q87)+4,1))),0)+IFERROR(IF(AB87=0,0,VALUE(MID(Q87,SEARCH("FUE",Q87)+4,1))),0)+IFERROR(IF(AD87=0,0,VALUE(MID(Q87,SEARCH("POD",Q87)+4,1))),0)+IFERROR(IF(AF87=0,0,VALUE(MID(Q87,SEARCH("VOL",Q87)+4,1))),0)`  *(cached: 0)*
+- `AV87` = `=(COUNTIF(AL87:AR87,"*Estado añadido:*")-1)*COUNTIF(AL87:AR87,"*Estado añadido:*")`  *(cached: 0)*
+- `AX87` = `=IF(F87="","",F87&" ("&IF(AL87="","",SUBSTITUTE(AL87,F87,"")&", ")&IF(AM87="","",SUBSTITUTE(AM87,F87,"")&", ")&IF(AN87="","",SUBSTITUTE(AN87,F87,"")&", ")&IF(AO87="","",SUBSTITUTE(AO87,F87,"")&", ")&IF(AP87="","",SUBSTITUTE(AP87,F87,"")&", ")&IF(AQ87="","",SUBSTITUTE(AQ87,F87,"")&", ")&IF(AR87="","",SUBSTITUTE(AR87,F87,"")&", ")&IF(OR(K87="",K87="-"),"",K87&", "))`  *(cached: None)*
+- `AY87` = `=IFERROR(LEFT(AX87,LEN(AX87)-2)&"), ","")`  *(cached: None)*
+- `O88` = `=AS88&" / "&AT88`  *(cached: '0 / 0')*
+- `P88` = `=W88+Y88+AA88+AC88+AE88+AG88&" / "&IF(K88<>"Mantenido",0,SUM(IF($AL88:$AR88='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q88` = `=IFERROR(VLOOKUP(F88,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!A$1)="",COUNTIF(AM88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!A$1)="","",$F88&INDEX($AB97:$AB103,Tablas!A$1)))`  *(cached: None)*
+- `AM88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!B$1)="",COUNTIF(AN88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!B$1)="","",$F88&INDEX($AB97:$AB103,Tablas!B$1)))`  *(cached: None)*
+- `AN88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!C$1)="",COUNTIF(AO88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!C$1)="","",$F88&INDEX($AB97:$AB103,Tablas!C$1)))`  *(cached: None)*
+- `AO88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!D$1)="",COUNTIF(AP88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!D$1)="","",$F88&INDEX($AB97:$AB103,Tablas!D$1)))`  *(cached: None)*
+- `AP88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!E$1)="",COUNTIF(AQ88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!E$1)="","",$F88&INDEX($AB97:$AB103,Tablas!E$1)))`  *(cached: None)*
+- `AQ88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!F$1)="",COUNTIF(AR88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!F$1)="","",$F88&INDEX($AB97:$AB103,Tablas!F$1)))`  *(cached: None)*
+- `AR88` = `=IF(AND(ISNUMBER(MATCH($F88,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB97:$AB103,Tablas!G$1)="",COUNTIF(AS88:$AS88,$F88)=0),$F88,IF(INDEX($AB97:$AB103,Tablas!G$1)="","",$F88&INDEX($AB97:$AB103,Tablas!G$1)))`  *(cached: None)*
+- `AT88` = `=SUM(IF($AL88:$AR88='Tablas Técnicas'!$L$10:$L$643,IF(D88="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K88="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K88="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P88,2))+AU88+AV88`  *(cached: 0)*
+- `AU88` = `=IFERROR(IF(V88=0,0,VALUE(MID(Q88,SEARCH("AGI",Q88)+4,1))),0)+IFERROR(IF(X88=0,0,VALUE(MID(Q88,SEARCH("CON",Q88)+4,1))),0)+IFERROR(IF(Z88=0,0,VALUE(MID(Q88,SEARCH("DES",Q88)+4,1))),0)+IFERROR(IF(AB88=0,0,VALUE(MID(Q88,SEARCH("FUE",Q88)+4,1))),0)+IFERROR(IF(AD88=0,0,VALUE(MID(Q88,SEARCH("POD",Q88)+4,1))),0)+IFERROR(IF(AF88=0,0,VALUE(MID(Q88,SEARCH("VOL",Q88)+4,1))),0)`  *(cached: 0)*
+- `AV88` = `=(COUNTIF(AL88:AR88,"*Estado añadido:*")-1)*COUNTIF(AL88:AR88,"*Estado añadido:*")`  *(cached: 0)*
+- `AX88` = `=IF(F88="","",F88&" ("&IF(AL88="","",SUBSTITUTE(AL88,F88,"")&", ")&IF(AM88="","",SUBSTITUTE(AM88,F88,"")&", ")&IF(AN88="","",SUBSTITUTE(AN88,F88,"")&", ")&IF(AO88="","",SUBSTITUTE(AO88,F88,"")&", ")&IF(AP88="","",SUBSTITUTE(AP88,F88,"")&", ")&IF(AQ88="","",SUBSTITUTE(AQ88,F88,"")&", ")&IF(AR88="","",SUBSTITUTE(AR88,F88,"")&", ")&IF(OR(K88="",K88="-"),"",K88&", "))`  *(cached: None)*
+- `AY88` = `=IFERROR(LEFT(AX88,LEN(AX88)-2)&"), ","")`  *(cached: None)*
+- `N89` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F89&K89,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S89` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F89&K89,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U89` = `=IFERROR("("&VLOOKUP(F89,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD89` = `="Ki sin repartir: "&AL97-AL98&IF(AM97=0,""," ("&AM97-AM98&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY89` = `=IF(F89="","",F89&IF(K89="",""," ("&IF(F89="Atadura Elemental",O89&IF(Q89="","",", "&Q89),K89)&")")&", ")`  *(cached: None)*
+- `N90` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F90&K90,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S90` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F90&K90,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U90` = `=IFERROR("("&VLOOKUP(F90,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V90` = `="Mod. "&V82`  *(cached: 'Mod. AGI')*
+- `X90` = `="Mod. "&X82`  *(cached: 'Mod. CON')*
+- `Z90` = `="Mod. "&Z82`  *(cached: 'Mod. DES')*
+- `AB90` = `="Mod. "&AB82`  *(cached: 'Mod. FUE')*
+- `AD90` = `="Mod. "&AD82`  *(cached: 'Mod. POD')*
+- `AF90` = `="Mod. "&AF82`  *(cached: 'Mod. VOL')*
+- `AY90` = `=IF(F90="","",F90&IF(K90="",""," ("&IF(F90="Atadura Elemental",O90&IF(Q90="","",", "&Q90),K90)&")")&", ")`  *(cached: None)*
+- `N91` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F91&K91,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S91` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F91&K91,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U91` = `=IFERROR("("&VLOOKUP(F91,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY91` = `=IF(F91="","",F91&IF(K91="",""," ("&IF(F91="Atadura Elemental",O91&IF(Q91="","",", "&Q91),K91)&")")&", ")`  *(cached: None)*
+- `D93` = `=IF(F84="","",F84)`  *(cached: None)*
+- `J93` = `=IF(F85="","",F85)`  *(cached: None)*
+- `P93` = `=IF(F86="","",F86)`  *(cached: None)*
+- `V93` = `=IF(F87="","",F87)`  *(cached: None)*
+- `AB93` = `=IF(F88="","",F88)`  *(cached: None)*
+- `E94` = `=IFERROR(VLOOKUP(D93,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I94` = `=IFERROR(VLOOKUP(D93,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K94` = `=IFERROR(VLOOKUP(J93,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O94` = `=IFERROR(VLOOKUP(J93,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q94` = `=IFERROR(VLOOKUP(P93,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U94` = `=IFERROR(VLOOKUP(P93,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W94` = `=IFERROR(VLOOKUP(V93,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA94` = `=IFERROR(VLOOKUP(V93,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC94` = `=IFERROR(VLOOKUP(AB93,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG94` = `=IFERROR(VLOOKUP(AB93,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I95` = `=IFERROR(IF(D93="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D97,'Tablas Técnicas'!$O$100:$O$105,1,0))),D97,"Variable"),VLOOKUP(D93,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O95` = `=IFERROR(IF(J93="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J97,'Tablas Técnicas'!$O$100:$O$105,1,0))),J97,"Variable"),VLOOKUP(J93,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U95` = `=IFERROR(IF(P93="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P97,'Tablas Técnicas'!$O$100:$O$105,1,0))),P97,"Variable"),VLOOKUP(P93,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA95` = `=IFERROR(IF(V93="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V97,'Tablas Técnicas'!$O$100:$O$105,1,0))),V97,"Variable"),VLOOKUP(V93,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG95` = `=IFERROR(IF(AB93="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB97,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB97,"Variable"),VLOOKUP(AB93,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK96` = `=IF(V82="","",IF(SUM(V84:V88)=0,"",V82&" "&SUM(V84:V88)+V91&IF(SUM(W84:W88)=0,""," ("&SUM(W84:W88)&")")&", "))`  *(cached: None)*
+- `AL96` = `=IF(X82="","",IF(SUM(X84:X88)=0,"",X82&" "&SUM(X84:X88)+X91&IF(SUM(Y84:Y88)=0,""," ("&SUM(Y84:Y88)&")")&", "))`  *(cached: None)*
+- `AM96` = `=IF(Z82="","",IF(SUM(Z84:Z88)=0,"",Z82&" "&SUM(Z84:Z88)+Z91&IF(SUM(AA84:AA88)=0,""," ("&SUM(AA84:AA88)&")")&", "))`  *(cached: None)*
+- `AN96` = `=IF(AB82="","",IF(SUM(AB84:AB88)=0,"",AB82&" "&SUM(AB84:AB88)+AB91&IF(SUM(AC84:AC88)=0,""," ("&SUM(AC84:AC88)&")")&", "))`  *(cached: None)*
+- `AO96` = `=IF(AD82="","",IF(SUM(AD84:AD88)=0,"",AD82&" "&SUM(AD84:AD88)+AD91&IF(SUM(AE84:AE88)=0,""," ("&SUM(AE84:AE88)&")")&", "))`  *(cached: None)*
+- `AP96` = `=IF(AF82="","",IF(SUM(AF84:AF88)=0,"",AF82&" "&SUM(AF84:AF88)+AF91&IF(SUM(AG84:AG88)=0,""," ("&SUM(AG84:AG88)&")")&", "))`  *(cached: None)*
+- `I97` = `=IF(OR(D93="",D97=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D97),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O97` = `=IF(OR(J93="",J97=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J97),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U97` = `=IF(OR(P93="",P97=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P97),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA97` = `=IF(OR(V93="",V97=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V97),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG97` = `=IF(OR(AB93="",AB97=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB97),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL97` = `=MAX(0,SUM(AT84:AT88)+ABS($AC89*2/5))+IF(AM106,0,Y89)+IF(S80="Sí",3*P80,0)`  *(cached: 0)*
+- `AM97` = `=IF(ISNUMBER(SEARCH("Mantenido",K84&K85&K86&K87&K88)),MAX(0,SUM(VALUE(RIGHT($P84:$P88,2)))),0)`  *(cached: 0)*
+- `I98` = `=IF(OR(D93="",D98=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D98),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O98` = `=IF(OR(J93="",J98=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J98),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U98` = `=IF(OR(P93="",P98=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P98),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA98` = `=IF(OR(V93="",V98=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V98),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG98` = `=IF(OR(AB93="",AB98=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB98),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I99` = `=IF(OR(D93="",D99=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D99),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O99` = `=IF(OR(J93="",J99=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J99),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U99` = `=IF(OR(P93="",P99=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P99),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA99` = `=IF(OR(V93="",V99=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V99),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG99` = `=IF(OR(AB93="",AB99=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB99),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I100` = `=IF(OR(D93="",D100=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D100),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O100` = `=IF(OR(J93="",J100=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J100),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U100` = `=IF(OR(P93="",P100=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P100),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA100` = `=IF(OR(V93="",V100=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V100),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG100` = `=IF(OR(AB93="",AB100=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB100),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I101` = `=IF(OR(D93="",D101=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D101),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O101` = `=IF(OR(J93="",J101=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J101),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U101` = `=IF(OR(P93="",P101=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P101),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA101` = `=IF(OR(V93="",V101=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V101),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG101` = `=IF(OR(AB93="",AB101=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB101),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I102` = `=IF(OR(D93="",D102=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D102),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O102` = `=IF(OR(J93="",J102=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J102),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U102` = `=IF(OR(P93="",P102=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P102),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA102` = `=IF(OR(V93="",V102=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V102),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG102` = `=IF(OR(AB93="",AB102=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB102),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I103` = `=IF(OR(D93="",D103=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D103),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O103` = `=IF(OR(J93="",J103=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J103),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U103` = `=IF(OR(P93="",P103=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P103),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA103` = `=IF(OR(V93="",V103=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V103),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG103` = `=IF(OR(AB93="",AB103=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB93),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB103),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM103` = `=AND(COUNTIF(K84:M88,"Mantenido"),OR(COUNTIF(K84:M88,"Sostenimiento Menor"),COUNTIF(K84:M88,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM104` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K84)),OR(P80=1,MAX(I97:I103)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K85)),OR(P80=1,MAX(O97:O103)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K86)),OR(P80=1,MAX(U97:U103)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K87)),OR(P80=1,MAX(AA97:AA103)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K88)),OR(P80=1,MAX(AG97:AG103)=3)))`  *(cached: False)*
+- `AM105` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F89:J91,1,0)),5,IF(I95="",1,SUMPRODUCT(--NOT($O89:$R91=""),--(ISNUMBER(SEARCH($O89:$R91,I95)))))+IF(O95="",1,SUMPRODUCT(--NOT($O89:$R91=""),--(ISNUMBER(SEARCH($O89:$R91,O95)))))+IF(U95="",1,SUMPRODUCT(--NOT($O89:$R91=""),--(ISNUMBER(SEARCH($O89:$R91,U95)))))+IF(AA95="",1,SUMPRODUCT(--NOT($O89:$R91=""),--(ISNUMBER(SEARCH($O89:$R91,AA95)))))+IF(AG95="",1,SUMPRODUCT(--NOT($O89:$R91=""),--(ISNUMBER(SEARCH($O89:$R91,AG95)))))))<5`  *(cached: False)*
+- `AM108` = `=COUNTIF(D84:E88,"Primario")>1`  *(cached: False)*
+- `AM109` = `=SUM(V91:AG91)<>Y89+ABS(AC89)*2/5+IF(S80="Sí",3*P80,0)`  *(cached: False)*
+- `D111` = `=IF(AM101,"Exceso de CM. ","")&IF(AM102,"Efectos o desventajas de nivel excesivo. ","")&IF(AM103,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM104,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM105,"Efectos no compatibles con la atadura elemental. ","")&IF(AM106,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM107,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM108,"Solo un efecto puede ser Primario. ","")&IF(AM109,"La modificación de costes de Ki es incorrecta. ","")&IF(AM110,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM111,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM111` = `=ABS(SUM(N89:N91))>(SUM(N84:N88)-10*Y89+AC89+IF(S80="Sí",10*P80,0)+IF(COUNTIF(K84:M88,"Mantenido")>0,P80*10)+MAX(IF(COUNTIF(K84:M88,"Sostenimiento Menor")>0,P80*20)+IF(COUNTIF(K84:M88,"Sostenimiento Mayor")>0,P80*30)))/2`  *(cached: False)*
+- `D112` = `=IFERROR(VLOOKUP(D93,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J112` = `=IFERROR(VLOOKUP(J93,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P112` = `=IFERROR(VLOOKUP(P93,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V112` = `=IFERROR(VLOOKUP(V93,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB112` = `=IFERROR(VLOOKUP(AB93,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C114` = `="Técnica "&B114`  *(cached: 'Técnica 4')*
+- `U114` = `=MAX(IF(P114=3,60,IF(P114=2,40,20)),MIN(SUM(N118:N125)-10*Y123+AC123+IF(S114="Sí",10*P114,0)+IF(COUNTIF(K118:M122,"Mantenido")>0,P114*10)+MAX(IF(COUNTIF(K118:M122,"Sostenimiento Menor")>0,P114*20)+IF(COUNTIF(K118:M122,"Sostenimiento Mayor")>0,P114*30))))`  *(cached: 20)*
+- `X114` = `=IFERROR(LEFT(AK130&AL130&AM130&AN130&AO130&AP130,LEN(AK130&AL130&AM130&AN130&AO130&AP130)-2),"")`  *(cached: None)*
+- `O118` = `=AS118&" / "&AT118`  *(cached: '0 / 0')*
+- `P118` = `=W118+Y118+AA118+AC118+AE118+AG118&" / "&IF(K118<>"Mantenido",0,SUM(IF($AL118:$AR118='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q118` = `=IFERROR(VLOOKUP(F118,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!A$1)="",COUNTIF(AM118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!A$1)="","",$F118&INDEX($D131:$D137,Tablas!A$1)))`  *(cached: None)*
+- `AM118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!B$1)="",COUNTIF(AN118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!B$1)="","",$F118&INDEX($D131:$D137,Tablas!B$1)))`  *(cached: None)*
+- `AN118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!C$1)="",COUNTIF(AO118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!C$1)="","",$F118&INDEX($D131:$D137,Tablas!C$1)))`  *(cached: None)*
+- `AO118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!D$1)="",COUNTIF(AP118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!D$1)="","",$F118&INDEX($D131:$D137,Tablas!D$1)))`  *(cached: None)*
+- `AP118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!E$1)="",COUNTIF(AQ118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!E$1)="","",$F118&INDEX($D131:$D137,Tablas!E$1)))`  *(cached: None)*
+- `AQ118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!F$1)="",COUNTIF(AR118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!F$1)="","",$F118&INDEX($D131:$D137,Tablas!F$1)))`  *(cached: None)*
+- `AR118` = `=IF(AND(ISNUMBER(MATCH($F118,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D131:$D137,Tablas!G$1)="",COUNTIF(AS118:$AS118,$F118)=0),$F118,IF(INDEX($D131:$D137,Tablas!G$1)="","",$F118&INDEX($D131:$D137,Tablas!G$1)))`  *(cached: None)*
+- `AT118` = `=SUM(IF($AL118:$AR118='Tablas Técnicas'!$L$10:$L$643,IF(D118="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K118="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K118="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P118,2))+AU118+AV118`  *(cached: 0)*
+- `AU118` = `=IFERROR(IF(V118=0,0,VALUE(MID(Q118,SEARCH("AGI",Q118)+4,1))),0)+IFERROR(IF(X118=0,0,VALUE(MID(Q118,SEARCH("CON",Q118)+4,1))),0)+IFERROR(IF(Z118=0,0,VALUE(MID(Q118,SEARCH("DES",Q118)+4,1))),0)+IFERROR(IF(AB118=0,0,VALUE(MID(Q118,SEARCH("FUE",Q118)+4,1))),0)+IFERROR(IF(AD118=0,0,VALUE(MID(Q118,SEARCH("POD",Q118)+4,1))),0)+IFERROR(IF(AF118=0,0,VALUE(MID(Q118,SEARCH("VOL",Q118)+4,1))),0)`  *(cached: 0)*
+- `AV118` = `=(COUNTIF(AL118:AR118,"*Estado añadido:*")-1)*COUNTIF(AL118:AR118,"*Estado añadido:*")`  *(cached: 0)*
+- `AX118` = `=IF(F118="","",F118&" ("&IF(AL118="","",SUBSTITUTE(AL118,F118,"")&", ")&IF(AM118="","",SUBSTITUTE(AM118,F118,"")&", ")&IF(AN118="","",SUBSTITUTE(AN118,F118,"")&", ")&IF(AO118="","",SUBSTITUTE(AO118,F118,"")&", ")&IF(AP118="","",SUBSTITUTE(AP118,F118,"")&", ")&IF(AQ118="","",SUBSTITUTE(AQ118,F118,"")&", ")&IF(AR118="","",SUBSTITUTE(AR118,F118,"")&", ")&IF(OR(K118="",K118="-"),"",K118&", "))`  *(cached: None)*
+- `AY118` = `=IFERROR(LEFT(AX118,LEN(AX118)-2)&"), ","")`  *(cached: None)*
+- `O119` = `=AS119&" / "&AT119`  *(cached: '0 / 0')*
+- `P119` = `=W119+Y119+AA119+AC119+AE119+AG119&" / "&IF(K119<>"Mantenido",0,SUM(IF($AL119:$AR119='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q119` = `=IFERROR(VLOOKUP(F119,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!A$1)="",COUNTIF(AM119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!A$1)="","",$F119&INDEX($J131:$J137,Tablas!A$1)))`  *(cached: None)*
+- `AM119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!B$1)="",COUNTIF(AN119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!B$1)="","",$F119&INDEX($J131:$J137,Tablas!B$1)))`  *(cached: None)*
+- `AN119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!C$1)="",COUNTIF(AO119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!C$1)="","",$F119&INDEX($J131:$J137,Tablas!C$1)))`  *(cached: None)*
+- `AO119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!D$1)="",COUNTIF(AP119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!D$1)="","",$F119&INDEX($J131:$J137,Tablas!D$1)))`  *(cached: None)*
+- `AP119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!E$1)="",COUNTIF(AQ119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!E$1)="","",$F119&INDEX($J131:$J137,Tablas!E$1)))`  *(cached: None)*
+- `AQ119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!F$1)="",COUNTIF(AR119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!F$1)="","",$F119&INDEX($J131:$J137,Tablas!F$1)))`  *(cached: None)*
+- `AR119` = `=IF(AND(ISNUMBER(MATCH($F119,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J131:$J137,Tablas!G$1)="",COUNTIF(AS119:$AS119,$F119)=0),$F119,IF(INDEX($J131:$J137,Tablas!G$1)="","",$F119&INDEX($J131:$J137,Tablas!G$1)))`  *(cached: None)*
+- `AT119` = `=SUM(IF($AL119:$AR119='Tablas Técnicas'!$L$10:$L$643,IF(D119="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K119="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K119="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P119,2))+AU119+AV119`  *(cached: 0)*
+- `AU119` = `=IFERROR(IF(V119=0,0,VALUE(MID(Q119,SEARCH("AGI",Q119)+4,1))),0)+IFERROR(IF(X119=0,0,VALUE(MID(Q119,SEARCH("CON",Q119)+4,1))),0)+IFERROR(IF(Z119=0,0,VALUE(MID(Q119,SEARCH("DES",Q119)+4,1))),0)+IFERROR(IF(AB119=0,0,VALUE(MID(Q119,SEARCH("FUE",Q119)+4,1))),0)+IFERROR(IF(AD119=0,0,VALUE(MID(Q119,SEARCH("POD",Q119)+4,1))),0)+IFERROR(IF(AF119=0,0,VALUE(MID(Q119,SEARCH("VOL",Q119)+4,1))),0)`  *(cached: 0)*
+- `AV119` = `=(COUNTIF(AL119:AR119,"*Estado añadido:*")-1)*COUNTIF(AL119:AR119,"*Estado añadido:*")`  *(cached: 0)*
+- `AX119` = `=IF(F119="","",F119&" ("&IF(AL119="","",SUBSTITUTE(AL119,F119,"")&", ")&IF(AM119="","",SUBSTITUTE(AM119,F119,"")&", ")&IF(AN119="","",SUBSTITUTE(AN119,F119,"")&", ")&IF(AO119="","",SUBSTITUTE(AO119,F119,"")&", ")&IF(AP119="","",SUBSTITUTE(AP119,F119,"")&", ")&IF(AQ119="","",SUBSTITUTE(AQ119,F119,"")&", ")&IF(AR119="","",SUBSTITUTE(AR119,F119,"")&", ")&IF(OR(K119="",K119="-"),"",K119&", "))`  *(cached: None)*
+- `AY119` = `=IFERROR(LEFT(AX119,LEN(AX119)-2)&"), ","")`  *(cached: None)*
+- `O120` = `=AS120&" / "&AT120`  *(cached: '0 / 0')*
+- `P120` = `=W120+Y120+AA120+AC120+AE120+AG120&" / "&IF(K120<>"Mantenido",0,SUM(IF($AL120:$AR120='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q120` = `=IFERROR(VLOOKUP(F120,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!A$1)="",COUNTIF(AM120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!A$1)="","",$F120&INDEX($P131:$P137,Tablas!A$1)))`  *(cached: None)*
+- `AM120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!B$1)="",COUNTIF(AN120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!B$1)="","",$F120&INDEX($P131:$P137,Tablas!B$1)))`  *(cached: None)*
+- `AN120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!C$1)="",COUNTIF(AO120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!C$1)="","",$F120&INDEX($P131:$P137,Tablas!C$1)))`  *(cached: None)*
+- `AO120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!D$1)="",COUNTIF(AP120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!D$1)="","",$F120&INDEX($P131:$P137,Tablas!D$1)))`  *(cached: None)*
+- `AP120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!E$1)="",COUNTIF(AQ120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!E$1)="","",$F120&INDEX($P131:$P137,Tablas!E$1)))`  *(cached: None)*
+- `AQ120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!F$1)="",COUNTIF(AR120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!F$1)="","",$F120&INDEX($P131:$P137,Tablas!F$1)))`  *(cached: None)*
+- `AR120` = `=IF(AND(ISNUMBER(MATCH($F120,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P131:$P137,Tablas!G$1)="",COUNTIF(AS120:$AS120,$F120)=0),$F120,IF(INDEX($P131:$P137,Tablas!G$1)="","",$F120&INDEX($P131:$P137,Tablas!G$1)))`  *(cached: None)*
+- `AT120` = `=SUM(IF($AL120:$AR120='Tablas Técnicas'!$L$10:$L$643,IF(D120="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K120="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K120="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P120,2))+AU120+AV120`  *(cached: 0)*
+- `AU120` = `=IFERROR(IF(V120=0,0,VALUE(MID(Q120,SEARCH("AGI",Q120)+4,1))),0)+IFERROR(IF(X120=0,0,VALUE(MID(Q120,SEARCH("CON",Q120)+4,1))),0)+IFERROR(IF(Z120=0,0,VALUE(MID(Q120,SEARCH("DES",Q120)+4,1))),0)+IFERROR(IF(AB120=0,0,VALUE(MID(Q120,SEARCH("FUE",Q120)+4,1))),0)+IFERROR(IF(AD120=0,0,VALUE(MID(Q120,SEARCH("POD",Q120)+4,1))),0)+IFERROR(IF(AF120=0,0,VALUE(MID(Q120,SEARCH("VOL",Q120)+4,1))),0)`  *(cached: 0)*
+- `AV120` = `=(COUNTIF(AL120:AR120,"*Estado añadido:*")-1)*COUNTIF(AL120:AR120,"*Estado añadido:*")`  *(cached: 0)*
+- `AX120` = `=IF(F120="","",F120&" ("&IF(AL120="","",SUBSTITUTE(AL120,F120,"")&", ")&IF(AM120="","",SUBSTITUTE(AM120,F120,"")&", ")&IF(AN120="","",SUBSTITUTE(AN120,F120,"")&", ")&IF(AO120="","",SUBSTITUTE(AO120,F120,"")&", ")&IF(AP120="","",SUBSTITUTE(AP120,F120,"")&", ")&IF(AQ120="","",SUBSTITUTE(AQ120,F120,"")&", ")&IF(AR120="","",SUBSTITUTE(AR120,F120,"")&", ")&IF(OR(K120="",K120="-"),"",K120&", "))`  *(cached: None)*
+- `AY120` = `=IFERROR(LEFT(AX120,LEN(AX120)-2)&"), ","")`  *(cached: None)*
+- `O121` = `=AS121&" / "&AT121`  *(cached: '0 / 0')*
+- `P121` = `=W121+Y121+AA121+AC121+AE121+AG121&" / "&IF(K121<>"Mantenido",0,SUM(IF($AL121:$AR121='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q121` = `=IFERROR(VLOOKUP(F121,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!A$1)="",COUNTIF(AM121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!A$1)="","",$F121&INDEX($V131:$V137,Tablas!A$1)))`  *(cached: None)*
+- `AM121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!B$1)="",COUNTIF(AN121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!B$1)="","",$F121&INDEX($V131:$V137,Tablas!B$1)))`  *(cached: None)*
+- `AN121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!C$1)="",COUNTIF(AO121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!C$1)="","",$F121&INDEX($V131:$V137,Tablas!C$1)))`  *(cached: None)*
+- `AO121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!D$1)="",COUNTIF(AP121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!D$1)="","",$F121&INDEX($V131:$V137,Tablas!D$1)))`  *(cached: None)*
+- `AP121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!E$1)="",COUNTIF(AQ121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!E$1)="","",$F121&INDEX($V131:$V137,Tablas!E$1)))`  *(cached: None)*
+- `AQ121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!F$1)="",COUNTIF(AR121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!F$1)="","",$F121&INDEX($V131:$V137,Tablas!F$1)))`  *(cached: None)*
+- `AR121` = `=IF(AND(ISNUMBER(MATCH($F121,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V131:$V137,Tablas!G$1)="",COUNTIF(AS121:$AS121,$F121)=0),$F121,IF(INDEX($V131:$V137,Tablas!G$1)="","",$F121&INDEX($V131:$V137,Tablas!G$1)))`  *(cached: None)*
+- `AT121` = `=SUM(IF($AL121:$AR121='Tablas Técnicas'!$L$10:$L$643,IF(D121="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K121="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K121="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P121,2))+AU121+AV121`  *(cached: 0)*
+- `AU121` = `=IFERROR(IF(V121=0,0,VALUE(MID(Q121,SEARCH("AGI",Q121)+4,1))),0)+IFERROR(IF(X121=0,0,VALUE(MID(Q121,SEARCH("CON",Q121)+4,1))),0)+IFERROR(IF(Z121=0,0,VALUE(MID(Q121,SEARCH("DES",Q121)+4,1))),0)+IFERROR(IF(AB121=0,0,VALUE(MID(Q121,SEARCH("FUE",Q121)+4,1))),0)+IFERROR(IF(AD121=0,0,VALUE(MID(Q121,SEARCH("POD",Q121)+4,1))),0)+IFERROR(IF(AF121=0,0,VALUE(MID(Q121,SEARCH("VOL",Q121)+4,1))),0)`  *(cached: 0)*
+- `AV121` = `=(COUNTIF(AL121:AR121,"*Estado añadido:*")-1)*COUNTIF(AL121:AR121,"*Estado añadido:*")`  *(cached: 0)*
+- `AX121` = `=IF(F121="","",F121&" ("&IF(AL121="","",SUBSTITUTE(AL121,F121,"")&", ")&IF(AM121="","",SUBSTITUTE(AM121,F121,"")&", ")&IF(AN121="","",SUBSTITUTE(AN121,F121,"")&", ")&IF(AO121="","",SUBSTITUTE(AO121,F121,"")&", ")&IF(AP121="","",SUBSTITUTE(AP121,F121,"")&", ")&IF(AQ121="","",SUBSTITUTE(AQ121,F121,"")&", ")&IF(AR121="","",SUBSTITUTE(AR121,F121,"")&", ")&IF(OR(K121="",K121="-"),"",K121&", "))`  *(cached: None)*
+- `AY121` = `=IFERROR(LEFT(AX121,LEN(AX121)-2)&"), ","")`  *(cached: None)*
+- `O122` = `=AS122&" / "&AT122`  *(cached: '0 / 0')*
+- `P122` = `=W122+Y122+AA122+AC122+AE122+AG122&" / "&IF(K122<>"Mantenido",0,SUM(IF($AL122:$AR122='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q122` = `=IFERROR(VLOOKUP(F122,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!A$1)="",COUNTIF(AM122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!A$1)="","",$F122&INDEX($AB131:$AB137,Tablas!A$1)))`  *(cached: None)*
+- `AM122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!B$1)="",COUNTIF(AN122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!B$1)="","",$F122&INDEX($AB131:$AB137,Tablas!B$1)))`  *(cached: None)*
+- `AN122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!C$1)="",COUNTIF(AO122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!C$1)="","",$F122&INDEX($AB131:$AB137,Tablas!C$1)))`  *(cached: None)*
+- `AO122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!D$1)="",COUNTIF(AP122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!D$1)="","",$F122&INDEX($AB131:$AB137,Tablas!D$1)))`  *(cached: None)*
+- `AP122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!E$1)="",COUNTIF(AQ122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!E$1)="","",$F122&INDEX($AB131:$AB137,Tablas!E$1)))`  *(cached: None)*
+- `AQ122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!F$1)="",COUNTIF(AR122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!F$1)="","",$F122&INDEX($AB131:$AB137,Tablas!F$1)))`  *(cached: None)*
+- `AR122` = `=IF(AND(ISNUMBER(MATCH($F122,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB131:$AB137,Tablas!G$1)="",COUNTIF(AS122:$AS122,$F122)=0),$F122,IF(INDEX($AB131:$AB137,Tablas!G$1)="","",$F122&INDEX($AB131:$AB137,Tablas!G$1)))`  *(cached: None)*
+- `AT122` = `=SUM(IF($AL122:$AR122='Tablas Técnicas'!$L$10:$L$643,IF(D122="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K122="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K122="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P122,2))+AU122+AV122`  *(cached: 0)*
+- `AU122` = `=IFERROR(IF(V122=0,0,VALUE(MID(Q122,SEARCH("AGI",Q122)+4,1))),0)+IFERROR(IF(X122=0,0,VALUE(MID(Q122,SEARCH("CON",Q122)+4,1))),0)+IFERROR(IF(Z122=0,0,VALUE(MID(Q122,SEARCH("DES",Q122)+4,1))),0)+IFERROR(IF(AB122=0,0,VALUE(MID(Q122,SEARCH("FUE",Q122)+4,1))),0)+IFERROR(IF(AD122=0,0,VALUE(MID(Q122,SEARCH("POD",Q122)+4,1))),0)+IFERROR(IF(AF122=0,0,VALUE(MID(Q122,SEARCH("VOL",Q122)+4,1))),0)`  *(cached: 0)*
+- `AV122` = `=(COUNTIF(AL122:AR122,"*Estado añadido:*")-1)*COUNTIF(AL122:AR122,"*Estado añadido:*")`  *(cached: 0)*
+- `AX122` = `=IF(F122="","",F122&" ("&IF(AL122="","",SUBSTITUTE(AL122,F122,"")&", ")&IF(AM122="","",SUBSTITUTE(AM122,F122,"")&", ")&IF(AN122="","",SUBSTITUTE(AN122,F122,"")&", ")&IF(AO122="","",SUBSTITUTE(AO122,F122,"")&", ")&IF(AP122="","",SUBSTITUTE(AP122,F122,"")&", ")&IF(AQ122="","",SUBSTITUTE(AQ122,F122,"")&", ")&IF(AR122="","",SUBSTITUTE(AR122,F122,"")&", ")&IF(OR(K122="",K122="-"),"",K122&", "))`  *(cached: None)*
+- `AY122` = `=IFERROR(LEFT(AX122,LEN(AX122)-2)&"), ","")`  *(cached: None)*
+- `N123` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F123&K123,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S123` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F123&K123,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U123` = `=IFERROR("("&VLOOKUP(F123,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD123` = `="Ki sin repartir: "&AL131-AL132&IF(AM131=0,""," ("&AM131-AM132&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY123` = `=IF(F123="","",F123&IF(K123="",""," ("&IF(F123="Atadura Elemental",O123&IF(Q123="","",", "&Q123),K123)&")")&", ")`  *(cached: None)*
+- `N124` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F124&K124,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S124` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F124&K124,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U124` = `=IFERROR("("&VLOOKUP(F124,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V124` = `="Mod. "&V116`  *(cached: 'Mod. AGI')*
+- `X124` = `="Mod. "&X116`  *(cached: 'Mod. CON')*
+- `Z124` = `="Mod. "&Z116`  *(cached: 'Mod. DES')*
+- `AB124` = `="Mod. "&AB116`  *(cached: 'Mod. FUE')*
+- `AD124` = `="Mod. "&AD116`  *(cached: 'Mod. POD')*
+- `AF124` = `="Mod. "&AF116`  *(cached: 'Mod. VOL')*
+- `AY124` = `=IF(F124="","",F124&IF(K124="",""," ("&IF(F124="Atadura Elemental",O124&IF(Q124="","",", "&Q124),K124)&")")&", ")`  *(cached: None)*
+- `N125` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F125&K125,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S125` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F125&K125,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U125` = `=IFERROR("("&VLOOKUP(F125,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY125` = `=IF(F125="","",F125&IF(K125="",""," ("&IF(F125="Atadura Elemental",O125&IF(Q125="","",", "&Q125),K125)&")")&", ")`  *(cached: None)*
+- `D127` = `=IF(F118="","",F118)`  *(cached: None)*
+- `J127` = `=IF(F119="","",F119)`  *(cached: None)*
+- `P127` = `=IF(F120="","",F120)`  *(cached: None)*
+- `V127` = `=IF(F121="","",F121)`  *(cached: None)*
+- `AB127` = `=IF(F122="","",F122)`  *(cached: None)*
+- `E128` = `=IFERROR(VLOOKUP(D127,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I128` = `=IFERROR(VLOOKUP(D127,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K128` = `=IFERROR(VLOOKUP(J127,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O128` = `=IFERROR(VLOOKUP(J127,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q128` = `=IFERROR(VLOOKUP(P127,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U128` = `=IFERROR(VLOOKUP(P127,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W128` = `=IFERROR(VLOOKUP(V127,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA128` = `=IFERROR(VLOOKUP(V127,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC128` = `=IFERROR(VLOOKUP(AB127,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG128` = `=IFERROR(VLOOKUP(AB127,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I129` = `=IFERROR(IF(D127="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D131,'Tablas Técnicas'!$O$100:$O$105,1,0))),D131,"Variable"),VLOOKUP(D127,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O129` = `=IFERROR(IF(J127="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J131,'Tablas Técnicas'!$O$100:$O$105,1,0))),J131,"Variable"),VLOOKUP(J127,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U129` = `=IFERROR(IF(P127="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P131,'Tablas Técnicas'!$O$100:$O$105,1,0))),P131,"Variable"),VLOOKUP(P127,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA129` = `=IFERROR(IF(V127="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V131,'Tablas Técnicas'!$O$100:$O$105,1,0))),V131,"Variable"),VLOOKUP(V127,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG129` = `=IFERROR(IF(AB127="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB131,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB131,"Variable"),VLOOKUP(AB127,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK130` = `=IF(V116="","",IF(SUM(V118:V122)=0,"",V116&" "&SUM(V118:V122)+V125&IF(SUM(W118:W122)=0,""," ("&SUM(W118:W122)&")")&", "))`  *(cached: None)*
+- `AL130` = `=IF(X116="","",IF(SUM(X118:X122)=0,"",X116&" "&SUM(X118:X122)+X125&IF(SUM(Y118:Y122)=0,""," ("&SUM(Y118:Y122)&")")&", "))`  *(cached: None)*
+- `AM130` = `=IF(Z116="","",IF(SUM(Z118:Z122)=0,"",Z116&" "&SUM(Z118:Z122)+Z125&IF(SUM(AA118:AA122)=0,""," ("&SUM(AA118:AA122)&")")&", "))`  *(cached: None)*
+- `AN130` = `=IF(AB116="","",IF(SUM(AB118:AB122)=0,"",AB116&" "&SUM(AB118:AB122)+AB125&IF(SUM(AC118:AC122)=0,""," ("&SUM(AC118:AC122)&")")&", "))`  *(cached: None)*
+- `AO130` = `=IF(AD116="","",IF(SUM(AD118:AD122)=0,"",AD116&" "&SUM(AD118:AD122)+AD125&IF(SUM(AE118:AE122)=0,""," ("&SUM(AE118:AE122)&")")&", "))`  *(cached: None)*
+- `AP130` = `=IF(AF116="","",IF(SUM(AF118:AF122)=0,"",AF116&" "&SUM(AF118:AF122)+AF125&IF(SUM(AG118:AG122)=0,""," ("&SUM(AG118:AG122)&")")&", "))`  *(cached: None)*
+- `I131` = `=IF(OR(D127="",D131=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D131),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O131` = `=IF(OR(J127="",J131=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J131),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U131` = `=IF(OR(P127="",P131=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P131),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA131` = `=IF(OR(V127="",V131=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V131),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG131` = `=IF(OR(AB127="",AB131=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB131),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL131` = `=MAX(0,SUM(AT118:AT122)+ABS($AC123*2/5))+IF(AM140,0,Y123)+IF(S114="Sí",3*P114,0)`  *(cached: 0)*
+- `AM131` = `=IF(ISNUMBER(SEARCH("Mantenido",K118&K119&K120&K121&K122)),MAX(0,SUM(VALUE(RIGHT($P118:$P122,2)))),0)`  *(cached: 0)*
+- `I132` = `=IF(OR(D127="",D132=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D132),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O132` = `=IF(OR(J127="",J132=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J132),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U132` = `=IF(OR(P127="",P132=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P132),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA132` = `=IF(OR(V127="",V132=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V132),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG132` = `=IF(OR(AB127="",AB132=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB132),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I133` = `=IF(OR(D127="",D133=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D133),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O133` = `=IF(OR(J127="",J133=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J133),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U133` = `=IF(OR(P127="",P133=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P133),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA133` = `=IF(OR(V127="",V133=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V133),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG133` = `=IF(OR(AB127="",AB133=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB133),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I134` = `=IF(OR(D127="",D134=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D134),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O134` = `=IF(OR(J127="",J134=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J134),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U134` = `=IF(OR(P127="",P134=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P134),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA134` = `=IF(OR(V127="",V134=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V134),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG134` = `=IF(OR(AB127="",AB134=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB134),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I135` = `=IF(OR(D127="",D135=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D135),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O135` = `=IF(OR(J127="",J135=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J135),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U135` = `=IF(OR(P127="",P135=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P135),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA135` = `=IF(OR(V127="",V135=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V135),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG135` = `=IF(OR(AB127="",AB135=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB135),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I136` = `=IF(OR(D127="",D136=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D136),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O136` = `=IF(OR(J127="",J136=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J136),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U136` = `=IF(OR(P127="",P136=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P136),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA136` = `=IF(OR(V127="",V136=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V136),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG136` = `=IF(OR(AB127="",AB136=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB136),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I137` = `=IF(OR(D127="",D137=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D137),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O137` = `=IF(OR(J127="",J137=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J137),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U137` = `=IF(OR(P127="",P137=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P137),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA137` = `=IF(OR(V127="",V137=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V137),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG137` = `=IF(OR(AB127="",AB137=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB127),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB137),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM137` = `=AND(COUNTIF(K118:M122,"Mantenido"),OR(COUNTIF(K118:M122,"Sostenimiento Menor"),COUNTIF(K118:M122,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM138` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K118)),OR(P114=1,MAX(I131:I137)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K119)),OR(P114=1,MAX(O131:O137)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K120)),OR(P114=1,MAX(U131:U137)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K121)),OR(P114=1,MAX(AA131:AA137)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K122)),OR(P114=1,MAX(AG131:AG137)=3)))`  *(cached: False)*
+- `AM139` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F123:J125,1,0)),5,IF(I129="",1,SUMPRODUCT(--NOT($O123:$R125=""),--(ISNUMBER(SEARCH($O123:$R125,I129)))))+IF(O129="",1,SUMPRODUCT(--NOT($O123:$R125=""),--(ISNUMBER(SEARCH($O123:$R125,O129)))))+IF(U129="",1,SUMPRODUCT(--NOT($O123:$R125=""),--(ISNUMBER(SEARCH($O123:$R125,U129)))))+IF(AA129="",1,SUMPRODUCT(--NOT($O123:$R125=""),--(ISNUMBER(SEARCH($O123:$R125,AA129)))))+IF(AG129="",1,SUMPRODUCT(--NOT($O123:$R125=""),--(ISNUMBER(SEARCH($O123:$R125,AG129)))))))<5`  *(cached: False)*
+- `AM142` = `=COUNTIF(D118:E122,"Primario")>1`  *(cached: False)*
+- `AM143` = `=SUM(V125:AG125)<>Y123+ABS(AC123)*2/5+IF(S114="Sí",3*P114,0)`  *(cached: False)*
+- `D145` = `=IF(AM135,"Exceso de CM. ","")&IF(AM136,"Efectos o desventajas de nivel excesivo. ","")&IF(AM137,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM138,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM139,"Efectos no compatibles con la atadura elemental. ","")&IF(AM140,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM141,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM142,"Solo un efecto puede ser Primario. ","")&IF(AM143,"La modificación de costes de Ki es incorrecta. ","")&IF(AM144,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM145,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM145` = `=ABS(SUM(N123:N125))>(SUM(N118:N122)-10*Y123+AC123+IF(S114="Sí",10*P114,0)+IF(COUNTIF(K118:M122,"Mantenido")>0,P114*10)+MAX(IF(COUNTIF(K118:M122,"Sostenimiento Menor")>0,P114*20)+IF(COUNTIF(K118:M122,"Sostenimiento Mayor")>0,P114*30)))/2`  *(cached: False)*
+- `D146` = `=IFERROR(VLOOKUP(D127,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J146` = `=IFERROR(VLOOKUP(J127,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P146` = `=IFERROR(VLOOKUP(P127,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V146` = `=IFERROR(VLOOKUP(V127,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB146` = `=IFERROR(VLOOKUP(AB127,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C148` = `="Técnica "&B148`  *(cached: 'Técnica 5')*
+- `U148` = `=MAX(IF(P148=3,60,IF(P148=2,40,20)),MIN(SUM(N152:N159)-10*Y157+AC157+IF(S148="Sí",10*P148,0)+IF(COUNTIF(K152:M156,"Mantenido")>0,P148*10)+MAX(IF(COUNTIF(K152:M156,"Sostenimiento Menor")>0,P148*20)+IF(COUNTIF(K152:M156,"Sostenimiento Mayor")>0,P148*30))))`  *(cached: 20)*
+- `X148` = `=IFERROR(LEFT(AK164&AL164&AM164&AN164&AO164&AP164,LEN(AK164&AL164&AM164&AN164&AO164&AP164)-2),"")`  *(cached: None)*
+- `O152` = `=AS152&" / "&AT152`  *(cached: '0 / 0')*
+- `P152` = `=W152+Y152+AA152+AC152+AE152+AG152&" / "&IF(K152<>"Mantenido",0,SUM(IF($AL152:$AR152='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q152` = `=IFERROR(VLOOKUP(F152,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!A$1)="",COUNTIF(AM152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!A$1)="","",$F152&INDEX($D165:$D171,Tablas!A$1)))`  *(cached: None)*
+- `AM152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!B$1)="",COUNTIF(AN152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!B$1)="","",$F152&INDEX($D165:$D171,Tablas!B$1)))`  *(cached: None)*
+- `AN152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!C$1)="",COUNTIF(AO152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!C$1)="","",$F152&INDEX($D165:$D171,Tablas!C$1)))`  *(cached: None)*
+- `AO152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!D$1)="",COUNTIF(AP152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!D$1)="","",$F152&INDEX($D165:$D171,Tablas!D$1)))`  *(cached: None)*
+- `AP152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!E$1)="",COUNTIF(AQ152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!E$1)="","",$F152&INDEX($D165:$D171,Tablas!E$1)))`  *(cached: None)*
+- `AQ152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!F$1)="",COUNTIF(AR152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!F$1)="","",$F152&INDEX($D165:$D171,Tablas!F$1)))`  *(cached: None)*
+- `AR152` = `=IF(AND(ISNUMBER(MATCH($F152,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D165:$D171,Tablas!G$1)="",COUNTIF(AS152:$AS152,$F152)=0),$F152,IF(INDEX($D165:$D171,Tablas!G$1)="","",$F152&INDEX($D165:$D171,Tablas!G$1)))`  *(cached: None)*
+- `AT152` = `=SUM(IF($AL152:$AR152='Tablas Técnicas'!$L$10:$L$643,IF(D152="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K152="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K152="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P152,2))+AU152+AV152`  *(cached: 0)*
+- `AU152` = `=IFERROR(IF(V152=0,0,VALUE(MID(Q152,SEARCH("AGI",Q152)+4,1))),0)+IFERROR(IF(X152=0,0,VALUE(MID(Q152,SEARCH("CON",Q152)+4,1))),0)+IFERROR(IF(Z152=0,0,VALUE(MID(Q152,SEARCH("DES",Q152)+4,1))),0)+IFERROR(IF(AB152=0,0,VALUE(MID(Q152,SEARCH("FUE",Q152)+4,1))),0)+IFERROR(IF(AD152=0,0,VALUE(MID(Q152,SEARCH("POD",Q152)+4,1))),0)+IFERROR(IF(AF152=0,0,VALUE(MID(Q152,SEARCH("VOL",Q152)+4,1))),0)`  *(cached: 0)*
+- `AV152` = `=(COUNTIF(AL152:AR152,"*Estado añadido:*")-1)*COUNTIF(AL152:AR152,"*Estado añadido:*")`  *(cached: 0)*
+- `AX152` = `=IF(F152="","",F152&" ("&IF(AL152="","",SUBSTITUTE(AL152,F152,"")&", ")&IF(AM152="","",SUBSTITUTE(AM152,F152,"")&", ")&IF(AN152="","",SUBSTITUTE(AN152,F152,"")&", ")&IF(AO152="","",SUBSTITUTE(AO152,F152,"")&", ")&IF(AP152="","",SUBSTITUTE(AP152,F152,"")&", ")&IF(AQ152="","",SUBSTITUTE(AQ152,F152,"")&", ")&IF(AR152="","",SUBSTITUTE(AR152,F152,"")&", ")&IF(OR(K152="",K152="-"),"",K152&", "))`  *(cached: None)*
+- `AY152` = `=IFERROR(LEFT(AX152,LEN(AX152)-2)&"), ","")`  *(cached: None)*
+- `O153` = `=AS153&" / "&AT153`  *(cached: '0 / 0')*
+- `P153` = `=W153+Y153+AA153+AC153+AE153+AG153&" / "&IF(K153<>"Mantenido",0,SUM(IF($AL153:$AR153='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q153` = `=IFERROR(VLOOKUP(F153,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!A$1)="",COUNTIF(AM153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!A$1)="","",$F153&INDEX($J165:$J171,Tablas!A$1)))`  *(cached: None)*
+- `AM153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!B$1)="",COUNTIF(AN153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!B$1)="","",$F153&INDEX($J165:$J171,Tablas!B$1)))`  *(cached: None)*
+- `AN153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!C$1)="",COUNTIF(AO153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!C$1)="","",$F153&INDEX($J165:$J171,Tablas!C$1)))`  *(cached: None)*
+- `AO153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!D$1)="",COUNTIF(AP153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!D$1)="","",$F153&INDEX($J165:$J171,Tablas!D$1)))`  *(cached: None)*
+- `AP153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!E$1)="",COUNTIF(AQ153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!E$1)="","",$F153&INDEX($J165:$J171,Tablas!E$1)))`  *(cached: None)*
+- `AQ153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!F$1)="",COUNTIF(AR153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!F$1)="","",$F153&INDEX($J165:$J171,Tablas!F$1)))`  *(cached: None)*
+- `AR153` = `=IF(AND(ISNUMBER(MATCH($F153,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J165:$J171,Tablas!G$1)="",COUNTIF(AS153:$AS153,$F153)=0),$F153,IF(INDEX($J165:$J171,Tablas!G$1)="","",$F153&INDEX($J165:$J171,Tablas!G$1)))`  *(cached: None)*
+- `AT153` = `=SUM(IF($AL153:$AR153='Tablas Técnicas'!$L$10:$L$643,IF(D153="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K153="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K153="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P153,2))+AU153+AV153`  *(cached: 0)*
+- `AU153` = `=IFERROR(IF(V153=0,0,VALUE(MID(Q153,SEARCH("AGI",Q153)+4,1))),0)+IFERROR(IF(X153=0,0,VALUE(MID(Q153,SEARCH("CON",Q153)+4,1))),0)+IFERROR(IF(Z153=0,0,VALUE(MID(Q153,SEARCH("DES",Q153)+4,1))),0)+IFERROR(IF(AB153=0,0,VALUE(MID(Q153,SEARCH("FUE",Q153)+4,1))),0)+IFERROR(IF(AD153=0,0,VALUE(MID(Q153,SEARCH("POD",Q153)+4,1))),0)+IFERROR(IF(AF153=0,0,VALUE(MID(Q153,SEARCH("VOL",Q153)+4,1))),0)`  *(cached: 0)*
+- `AV153` = `=(COUNTIF(AL153:AR153,"*Estado añadido:*")-1)*COUNTIF(AL153:AR153,"*Estado añadido:*")`  *(cached: 0)*
+- `AX153` = `=IF(F153="","",F153&" ("&IF(AL153="","",SUBSTITUTE(AL153,F153,"")&", ")&IF(AM153="","",SUBSTITUTE(AM153,F153,"")&", ")&IF(AN153="","",SUBSTITUTE(AN153,F153,"")&", ")&IF(AO153="","",SUBSTITUTE(AO153,F153,"")&", ")&IF(AP153="","",SUBSTITUTE(AP153,F153,"")&", ")&IF(AQ153="","",SUBSTITUTE(AQ153,F153,"")&", ")&IF(AR153="","",SUBSTITUTE(AR153,F153,"")&", ")&IF(OR(K153="",K153="-"),"",K153&", "))`  *(cached: None)*
+- `AY153` = `=IFERROR(LEFT(AX153,LEN(AX153)-2)&"), ","")`  *(cached: None)*
+- `O154` = `=AS154&" / "&AT154`  *(cached: '0 / 0')*
+- `P154` = `=W154+Y154+AA154+AC154+AE154+AG154&" / "&IF(K154<>"Mantenido",0,SUM(IF($AL154:$AR154='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q154` = `=IFERROR(VLOOKUP(F154,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!A$1)="",COUNTIF(AM154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!A$1)="","",$F154&INDEX($P165:$P171,Tablas!A$1)))`  *(cached: None)*
+- `AM154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!B$1)="",COUNTIF(AN154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!B$1)="","",$F154&INDEX($P165:$P171,Tablas!B$1)))`  *(cached: None)*
+- `AN154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!C$1)="",COUNTIF(AO154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!C$1)="","",$F154&INDEX($P165:$P171,Tablas!C$1)))`  *(cached: None)*
+- `AO154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!D$1)="",COUNTIF(AP154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!D$1)="","",$F154&INDEX($P165:$P171,Tablas!D$1)))`  *(cached: None)*
+- `AP154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!E$1)="",COUNTIF(AQ154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!E$1)="","",$F154&INDEX($P165:$P171,Tablas!E$1)))`  *(cached: None)*
+- `AQ154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!F$1)="",COUNTIF(AR154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!F$1)="","",$F154&INDEX($P165:$P171,Tablas!F$1)))`  *(cached: None)*
+- `AR154` = `=IF(AND(ISNUMBER(MATCH($F154,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P165:$P171,Tablas!G$1)="",COUNTIF(AS154:$AS154,$F154)=0),$F154,IF(INDEX($P165:$P171,Tablas!G$1)="","",$F154&INDEX($P165:$P171,Tablas!G$1)))`  *(cached: None)*
+- `AT154` = `=SUM(IF($AL154:$AR154='Tablas Técnicas'!$L$10:$L$643,IF(D154="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K154="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K154="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P154,2))+AU154+AV154`  *(cached: 0)*
+- `AU154` = `=IFERROR(IF(V154=0,0,VALUE(MID(Q154,SEARCH("AGI",Q154)+4,1))),0)+IFERROR(IF(X154=0,0,VALUE(MID(Q154,SEARCH("CON",Q154)+4,1))),0)+IFERROR(IF(Z154=0,0,VALUE(MID(Q154,SEARCH("DES",Q154)+4,1))),0)+IFERROR(IF(AB154=0,0,VALUE(MID(Q154,SEARCH("FUE",Q154)+4,1))),0)+IFERROR(IF(AD154=0,0,VALUE(MID(Q154,SEARCH("POD",Q154)+4,1))),0)+IFERROR(IF(AF154=0,0,VALUE(MID(Q154,SEARCH("VOL",Q154)+4,1))),0)`  *(cached: 0)*
+- `AV154` = `=(COUNTIF(AL154:AR154,"*Estado añadido:*")-1)*COUNTIF(AL154:AR154,"*Estado añadido:*")`  *(cached: 0)*
+- `AX154` = `=IF(F154="","",F154&" ("&IF(AL154="","",SUBSTITUTE(AL154,F154,"")&", ")&IF(AM154="","",SUBSTITUTE(AM154,F154,"")&", ")&IF(AN154="","",SUBSTITUTE(AN154,F154,"")&", ")&IF(AO154="","",SUBSTITUTE(AO154,F154,"")&", ")&IF(AP154="","",SUBSTITUTE(AP154,F154,"")&", ")&IF(AQ154="","",SUBSTITUTE(AQ154,F154,"")&", ")&IF(AR154="","",SUBSTITUTE(AR154,F154,"")&", ")&IF(OR(K154="",K154="-"),"",K154&", "))`  *(cached: None)*
+- `AY154` = `=IFERROR(LEFT(AX154,LEN(AX154)-2)&"), ","")`  *(cached: None)*
+- `O155` = `=AS155&" / "&AT155`  *(cached: '0 / 0')*
+- `P155` = `=W155+Y155+AA155+AC155+AE155+AG155&" / "&IF(K155<>"Mantenido",0,SUM(IF($AL155:$AR155='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q155` = `=IFERROR(VLOOKUP(F155,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!A$1)="",COUNTIF(AM155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!A$1)="","",$F155&INDEX($V165:$V171,Tablas!A$1)))`  *(cached: None)*
+- `AM155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!B$1)="",COUNTIF(AN155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!B$1)="","",$F155&INDEX($V165:$V171,Tablas!B$1)))`  *(cached: None)*
+- `AN155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!C$1)="",COUNTIF(AO155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!C$1)="","",$F155&INDEX($V165:$V171,Tablas!C$1)))`  *(cached: None)*
+- `AO155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!D$1)="",COUNTIF(AP155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!D$1)="","",$F155&INDEX($V165:$V171,Tablas!D$1)))`  *(cached: None)*
+- `AP155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!E$1)="",COUNTIF(AQ155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!E$1)="","",$F155&INDEX($V165:$V171,Tablas!E$1)))`  *(cached: None)*
+- `AQ155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!F$1)="",COUNTIF(AR155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!F$1)="","",$F155&INDEX($V165:$V171,Tablas!F$1)))`  *(cached: None)*
+- `AR155` = `=IF(AND(ISNUMBER(MATCH($F155,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V165:$V171,Tablas!G$1)="",COUNTIF(AS155:$AS155,$F155)=0),$F155,IF(INDEX($V165:$V171,Tablas!G$1)="","",$F155&INDEX($V165:$V171,Tablas!G$1)))`  *(cached: None)*
+- `AT155` = `=SUM(IF($AL155:$AR155='Tablas Técnicas'!$L$10:$L$643,IF(D155="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K155="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K155="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P155,2))+AU155+AV155`  *(cached: 0)*
+- `AU155` = `=IFERROR(IF(V155=0,0,VALUE(MID(Q155,SEARCH("AGI",Q155)+4,1))),0)+IFERROR(IF(X155=0,0,VALUE(MID(Q155,SEARCH("CON",Q155)+4,1))),0)+IFERROR(IF(Z155=0,0,VALUE(MID(Q155,SEARCH("DES",Q155)+4,1))),0)+IFERROR(IF(AB155=0,0,VALUE(MID(Q155,SEARCH("FUE",Q155)+4,1))),0)+IFERROR(IF(AD155=0,0,VALUE(MID(Q155,SEARCH("POD",Q155)+4,1))),0)+IFERROR(IF(AF155=0,0,VALUE(MID(Q155,SEARCH("VOL",Q155)+4,1))),0)`  *(cached: 0)*
+- `AV155` = `=(COUNTIF(AL155:AR155,"*Estado añadido:*")-1)*COUNTIF(AL155:AR155,"*Estado añadido:*")`  *(cached: 0)*
+- `AX155` = `=IF(F155="","",F155&" ("&IF(AL155="","",SUBSTITUTE(AL155,F155,"")&", ")&IF(AM155="","",SUBSTITUTE(AM155,F155,"")&", ")&IF(AN155="","",SUBSTITUTE(AN155,F155,"")&", ")&IF(AO155="","",SUBSTITUTE(AO155,F155,"")&", ")&IF(AP155="","",SUBSTITUTE(AP155,F155,"")&", ")&IF(AQ155="","",SUBSTITUTE(AQ155,F155,"")&", ")&IF(AR155="","",SUBSTITUTE(AR155,F155,"")&", ")&IF(OR(K155="",K155="-"),"",K155&", "))`  *(cached: None)*
+- `AY155` = `=IFERROR(LEFT(AX155,LEN(AX155)-2)&"), ","")`  *(cached: None)*
+- `O156` = `=AS156&" / "&AT156`  *(cached: '0 / 0')*
+- `P156` = `=W156+Y156+AA156+AC156+AE156+AG156&" / "&IF(K156<>"Mantenido",0,SUM(IF($AL156:$AR156='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q156` = `=IFERROR(VLOOKUP(F156,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!A$1)="",COUNTIF(AM156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!A$1)="","",$F156&INDEX($AB165:$AB171,Tablas!A$1)))`  *(cached: None)*
+- `AM156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!B$1)="",COUNTIF(AN156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!B$1)="","",$F156&INDEX($AB165:$AB171,Tablas!B$1)))`  *(cached: None)*
+- `AN156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!C$1)="",COUNTIF(AO156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!C$1)="","",$F156&INDEX($AB165:$AB171,Tablas!C$1)))`  *(cached: None)*
+- `AO156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!D$1)="",COUNTIF(AP156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!D$1)="","",$F156&INDEX($AB165:$AB171,Tablas!D$1)))`  *(cached: None)*
+- `AP156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!E$1)="",COUNTIF(AQ156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!E$1)="","",$F156&INDEX($AB165:$AB171,Tablas!E$1)))`  *(cached: None)*
+- `AQ156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!F$1)="",COUNTIF(AR156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!F$1)="","",$F156&INDEX($AB165:$AB171,Tablas!F$1)))`  *(cached: None)*
+- `AR156` = `=IF(AND(ISNUMBER(MATCH($F156,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB165:$AB171,Tablas!G$1)="",COUNTIF(AS156:$AS156,$F156)=0),$F156,IF(INDEX($AB165:$AB171,Tablas!G$1)="","",$F156&INDEX($AB165:$AB171,Tablas!G$1)))`  *(cached: None)*
+- `AT156` = `=SUM(IF($AL156:$AR156='Tablas Técnicas'!$L$10:$L$643,IF(D156="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K156="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K156="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P156,2))+AU156+AV156`  *(cached: 0)*
+- `AU156` = `=IFERROR(IF(V156=0,0,VALUE(MID(Q156,SEARCH("AGI",Q156)+4,1))),0)+IFERROR(IF(X156=0,0,VALUE(MID(Q156,SEARCH("CON",Q156)+4,1))),0)+IFERROR(IF(Z156=0,0,VALUE(MID(Q156,SEARCH("DES",Q156)+4,1))),0)+IFERROR(IF(AB156=0,0,VALUE(MID(Q156,SEARCH("FUE",Q156)+4,1))),0)+IFERROR(IF(AD156=0,0,VALUE(MID(Q156,SEARCH("POD",Q156)+4,1))),0)+IFERROR(IF(AF156=0,0,VALUE(MID(Q156,SEARCH("VOL",Q156)+4,1))),0)`  *(cached: 0)*
+- `AV156` = `=(COUNTIF(AL156:AR156,"*Estado añadido:*")-1)*COUNTIF(AL156:AR156,"*Estado añadido:*")`  *(cached: 0)*
+- `AX156` = `=IF(F156="","",F156&" ("&IF(AL156="","",SUBSTITUTE(AL156,F156,"")&", ")&IF(AM156="","",SUBSTITUTE(AM156,F156,"")&", ")&IF(AN156="","",SUBSTITUTE(AN156,F156,"")&", ")&IF(AO156="","",SUBSTITUTE(AO156,F156,"")&", ")&IF(AP156="","",SUBSTITUTE(AP156,F156,"")&", ")&IF(AQ156="","",SUBSTITUTE(AQ156,F156,"")&", ")&IF(AR156="","",SUBSTITUTE(AR156,F156,"")&", ")&IF(OR(K156="",K156="-"),"",K156&", "))`  *(cached: None)*
+- `AY156` = `=IFERROR(LEFT(AX156,LEN(AX156)-2)&"), ","")`  *(cached: None)*
+- `N157` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F157&K157,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S157` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F157&K157,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U157` = `=IFERROR("("&VLOOKUP(F157,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD157` = `="Ki sin repartir: "&AL165-AL166&IF(AM165=0,""," ("&AM165-AM166&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY157` = `=IF(F157="","",F157&IF(K157="",""," ("&IF(F157="Atadura Elemental",O157&IF(Q157="","",", "&Q157),K157)&")")&", ")`  *(cached: None)*
+- `N158` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F158&K158,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S158` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F158&K158,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U158` = `=IFERROR("("&VLOOKUP(F158,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V158` = `="Mod. "&V150`  *(cached: 'Mod. AGI')*
+- `X158` = `="Mod. "&X150`  *(cached: 'Mod. CON')*
+- `Z158` = `="Mod. "&Z150`  *(cached: 'Mod. DES')*
+- `AB158` = `="Mod. "&AB150`  *(cached: 'Mod. FUE')*
+- `AD158` = `="Mod. "&AD150`  *(cached: 'Mod. POD')*
+- `AF158` = `="Mod. "&AF150`  *(cached: 'Mod. VOL')*
+- `AY158` = `=IF(F158="","",F158&IF(K158="",""," ("&IF(F158="Atadura Elemental",O158&IF(Q158="","",", "&Q158),K158)&")")&", ")`  *(cached: None)*
+- `N159` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F159&K159,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S159` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F159&K159,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U159` = `=IFERROR("("&VLOOKUP(F159,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY159` = `=IF(F159="","",F159&IF(K159="",""," ("&IF(F159="Atadura Elemental",O159&IF(Q159="","",", "&Q159),K159)&")")&", ")`  *(cached: None)*
+- `D161` = `=IF(F152="","",F152)`  *(cached: None)*
+- `J161` = `=IF(F153="","",F153)`  *(cached: None)*
+- `P161` = `=IF(F154="","",F154)`  *(cached: None)*
+- `V161` = `=IF(F155="","",F155)`  *(cached: None)*
+- `AB161` = `=IF(F156="","",F156)`  *(cached: None)*
+- `E162` = `=IFERROR(VLOOKUP(D161,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I162` = `=IFERROR(VLOOKUP(D161,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K162` = `=IFERROR(VLOOKUP(J161,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O162` = `=IFERROR(VLOOKUP(J161,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q162` = `=IFERROR(VLOOKUP(P161,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U162` = `=IFERROR(VLOOKUP(P161,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W162` = `=IFERROR(VLOOKUP(V161,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA162` = `=IFERROR(VLOOKUP(V161,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC162` = `=IFERROR(VLOOKUP(AB161,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG162` = `=IFERROR(VLOOKUP(AB161,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I163` = `=IFERROR(IF(D161="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D165,'Tablas Técnicas'!$O$100:$O$105,1,0))),D165,"Variable"),VLOOKUP(D161,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O163` = `=IFERROR(IF(J161="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J165,'Tablas Técnicas'!$O$100:$O$105,1,0))),J165,"Variable"),VLOOKUP(J161,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U163` = `=IFERROR(IF(P161="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P165,'Tablas Técnicas'!$O$100:$O$105,1,0))),P165,"Variable"),VLOOKUP(P161,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA163` = `=IFERROR(IF(V161="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V165,'Tablas Técnicas'!$O$100:$O$105,1,0))),V165,"Variable"),VLOOKUP(V161,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG163` = `=IFERROR(IF(AB161="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB165,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB165,"Variable"),VLOOKUP(AB161,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK164` = `=IF(V150="","",IF(SUM(V152:V156)=0,"",V150&" "&SUM(V152:V156)+V159&IF(SUM(W152:W156)=0,""," ("&SUM(W152:W156)&")")&", "))`  *(cached: None)*
+- `AL164` = `=IF(X150="","",IF(SUM(X152:X156)=0,"",X150&" "&SUM(X152:X156)+X159&IF(SUM(Y152:Y156)=0,""," ("&SUM(Y152:Y156)&")")&", "))`  *(cached: None)*
+- `AM164` = `=IF(Z150="","",IF(SUM(Z152:Z156)=0,"",Z150&" "&SUM(Z152:Z156)+Z159&IF(SUM(AA152:AA156)=0,""," ("&SUM(AA152:AA156)&")")&", "))`  *(cached: None)*
+- `AN164` = `=IF(AB150="","",IF(SUM(AB152:AB156)=0,"",AB150&" "&SUM(AB152:AB156)+AB159&IF(SUM(AC152:AC156)=0,""," ("&SUM(AC152:AC156)&")")&", "))`  *(cached: None)*
+- `AO164` = `=IF(AD150="","",IF(SUM(AD152:AD156)=0,"",AD150&" "&SUM(AD152:AD156)+AD159&IF(SUM(AE152:AE156)=0,""," ("&SUM(AE152:AE156)&")")&", "))`  *(cached: None)*
+- `AP164` = `=IF(AF150="","",IF(SUM(AF152:AF156)=0,"",AF150&" "&SUM(AF152:AF156)+AF159&IF(SUM(AG152:AG156)=0,""," ("&SUM(AG152:AG156)&")")&", "))`  *(cached: None)*
+- `I165` = `=IF(OR(D161="",D165=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D165),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O165` = `=IF(OR(J161="",J165=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J165),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U165` = `=IF(OR(P161="",P165=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P165),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA165` = `=IF(OR(V161="",V165=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V165),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG165` = `=IF(OR(AB161="",AB165=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB165),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL165` = `=MAX(0,SUM(AT152:AT156)+ABS($AC157*2/5))+IF(AM174,0,Y157)+IF(S148="Sí",3*P148,0)`  *(cached: 0)*
+- `AM165` = `=IF(ISNUMBER(SEARCH("Mantenido",K152&K153&K154&K155&K156)),MAX(0,SUM(VALUE(RIGHT($P152:$P156,2)))),0)`  *(cached: 0)*
+- `I166` = `=IF(OR(D161="",D166=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D166),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O166` = `=IF(OR(J161="",J166=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J166),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U166` = `=IF(OR(P161="",P166=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P166),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA166` = `=IF(OR(V161="",V166=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V166),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG166` = `=IF(OR(AB161="",AB166=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB166),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I167` = `=IF(OR(D161="",D167=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D167),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O167` = `=IF(OR(J161="",J167=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J167),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U167` = `=IF(OR(P161="",P167=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P167),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA167` = `=IF(OR(V161="",V167=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V167),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG167` = `=IF(OR(AB161="",AB167=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB167),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I168` = `=IF(OR(D161="",D168=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D168),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O168` = `=IF(OR(J161="",J168=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J168),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U168` = `=IF(OR(P161="",P168=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P168),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA168` = `=IF(OR(V161="",V168=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V168),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG168` = `=IF(OR(AB161="",AB168=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB168),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I169` = `=IF(OR(D161="",D169=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D169),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O169` = `=IF(OR(J161="",J169=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J169),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U169` = `=IF(OR(P161="",P169=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P169),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA169` = `=IF(OR(V161="",V169=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V169),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG169` = `=IF(OR(AB161="",AB169=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB169),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I170` = `=IF(OR(D161="",D170=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D170),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O170` = `=IF(OR(J161="",J170=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J170),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U170` = `=IF(OR(P161="",P170=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P170),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA170` = `=IF(OR(V161="",V170=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V170),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG170` = `=IF(OR(AB161="",AB170=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB170),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I171` = `=IF(OR(D161="",D171=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D171),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O171` = `=IF(OR(J161="",J171=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J171),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U171` = `=IF(OR(P161="",P171=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P171),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA171` = `=IF(OR(V161="",V171=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V171),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG171` = `=IF(OR(AB161="",AB171=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB161),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB171),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM171` = `=AND(COUNTIF(K152:M156,"Mantenido"),OR(COUNTIF(K152:M156,"Sostenimiento Menor"),COUNTIF(K152:M156,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM172` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K152)),OR(P148=1,MAX(I165:I171)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K153)),OR(P148=1,MAX(O165:O171)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K154)),OR(P148=1,MAX(U165:U171)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K155)),OR(P148=1,MAX(AA165:AA171)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K156)),OR(P148=1,MAX(AG165:AG171)=3)))`  *(cached: False)*
+- `AM173` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F157:J159,1,0)),5,IF(I163="",1,SUMPRODUCT(--NOT($O157:$R159=""),--(ISNUMBER(SEARCH($O157:$R159,I163)))))+IF(O163="",1,SUMPRODUCT(--NOT($O157:$R159=""),--(ISNUMBER(SEARCH($O157:$R159,O163)))))+IF(U163="",1,SUMPRODUCT(--NOT($O157:$R159=""),--(ISNUMBER(SEARCH($O157:$R159,U163)))))+IF(AA163="",1,SUMPRODUCT(--NOT($O157:$R159=""),--(ISNUMBER(SEARCH($O157:$R159,AA163)))))+IF(AG163="",1,SUMPRODUCT(--NOT($O157:$R159=""),--(ISNUMBER(SEARCH($O157:$R159,AG163)))))))<5`  *(cached: False)*
+- `AM176` = `=COUNTIF(D152:E156,"Primario")>1`  *(cached: False)*
+- `AM177` = `=SUM(V159:AG159)<>Y157+ABS(AC157)*2/5+IF(S148="Sí",3*P148,0)`  *(cached: False)*
+- `D179` = `=IF(AM169,"Exceso de CM. ","")&IF(AM170,"Efectos o desventajas de nivel excesivo. ","")&IF(AM171,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM172,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM173,"Efectos no compatibles con la atadura elemental. ","")&IF(AM174,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM175,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM176,"Solo un efecto puede ser Primario. ","")&IF(AM177,"La modificación de costes de Ki es incorrecta. ","")&IF(AM178,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM179,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM179` = `=ABS(SUM(N157:N159))>(SUM(N152:N156)-10*Y157+AC157+IF(S148="Sí",10*P148,0)+IF(COUNTIF(K152:M156,"Mantenido")>0,P148*10)+MAX(IF(COUNTIF(K152:M156,"Sostenimiento Menor")>0,P148*20)+IF(COUNTIF(K152:M156,"Sostenimiento Mayor")>0,P148*30)))/2`  *(cached: False)*
+- `D180` = `=IFERROR(VLOOKUP(D161,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J180` = `=IFERROR(VLOOKUP(J161,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P180` = `=IFERROR(VLOOKUP(P161,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V180` = `=IFERROR(VLOOKUP(V161,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB180` = `=IFERROR(VLOOKUP(AB161,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `B183`..`B213` (x31: B183, B184, B185, B186, B187, B188, B189, B190...) = `=1+B148`  *(cached: 6)*
+- `C183` = `="Técnica "&B183`  *(cached: 'Técnica 6')*
+- `U183` = `=MAX(IF(P183=3,60,IF(P183=2,40,20)),MIN(SUM(N187:N194)-10*Y192+AC192+IF(S183="Sí",10*P183,0)+IF(COUNTIF(K187:M191,"Mantenido")>0,P183*10)+MAX(IF(COUNTIF(K187:M191,"Sostenimiento Menor")>0,P183*20)+IF(COUNTIF(K187:M191,"Sostenimiento Mayor")>0,P183*30))))`  *(cached: 20)*
+- `X183` = `=IFERROR(LEFT(AK199&AL199&AM199&AN199&AO199&AP199,LEN(AK199&AL199&AM199&AN199&AO199&AP199)-2),"")`  *(cached: None)*
+- `O187` = `=AS187&" / "&AT187`  *(cached: '0 / 0')*
+- `P187` = `=W187+Y187+AA187+AC187+AE187+AG187&" / "&IF(K187<>"Mantenido",0,SUM(IF($AL187:$AR187='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q187` = `=IFERROR(VLOOKUP(F187,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!A$1)="",COUNTIF(AM187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!A$1)="","",$F187&INDEX($D200:$D206,Tablas!A$1)))`  *(cached: None)*
+- `AM187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!B$1)="",COUNTIF(AN187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!B$1)="","",$F187&INDEX($D200:$D206,Tablas!B$1)))`  *(cached: None)*
+- `AN187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!C$1)="",COUNTIF(AO187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!C$1)="","",$F187&INDEX($D200:$D206,Tablas!C$1)))`  *(cached: None)*
+- `AO187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!D$1)="",COUNTIF(AP187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!D$1)="","",$F187&INDEX($D200:$D206,Tablas!D$1)))`  *(cached: None)*
+- `AP187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!E$1)="",COUNTIF(AQ187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!E$1)="","",$F187&INDEX($D200:$D206,Tablas!E$1)))`  *(cached: None)*
+- `AQ187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!F$1)="",COUNTIF(AR187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!F$1)="","",$F187&INDEX($D200:$D206,Tablas!F$1)))`  *(cached: None)*
+- `AR187` = `=IF(AND(ISNUMBER(MATCH($F187,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D200:$D206,Tablas!G$1)="",COUNTIF(AS187:$AS187,$F187)=0),$F187,IF(INDEX($D200:$D206,Tablas!G$1)="","",$F187&INDEX($D200:$D206,Tablas!G$1)))`  *(cached: None)*
+- `AT187` = `=SUM(IF($AL187:$AR187='Tablas Técnicas'!$L$10:$L$643,IF(D187="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K187="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K187="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P187,2))+AU187+AV187`  *(cached: 0)*
+- `AU187` = `=IFERROR(IF(V187=0,0,VALUE(MID(Q187,SEARCH("AGI",Q187)+4,1))),0)+IFERROR(IF(X187=0,0,VALUE(MID(Q187,SEARCH("CON",Q187)+4,1))),0)+IFERROR(IF(Z187=0,0,VALUE(MID(Q187,SEARCH("DES",Q187)+4,1))),0)+IFERROR(IF(AB187=0,0,VALUE(MID(Q187,SEARCH("FUE",Q187)+4,1))),0)+IFERROR(IF(AD187=0,0,VALUE(MID(Q187,SEARCH("POD",Q187)+4,1))),0)+IFERROR(IF(AF187=0,0,VALUE(MID(Q187,SEARCH("VOL",Q187)+4,1))),0)`  *(cached: 0)*
+- `AV187` = `=(COUNTIF(AL187:AR187,"*Estado añadido:*")-1)*COUNTIF(AL187:AR187,"*Estado añadido:*")`  *(cached: 0)*
+- `AX187` = `=IF(F187="","",F187&" ("&IF(AL187="","",SUBSTITUTE(AL187,F187,"")&", ")&IF(AM187="","",SUBSTITUTE(AM187,F187,"")&", ")&IF(AN187="","",SUBSTITUTE(AN187,F187,"")&", ")&IF(AO187="","",SUBSTITUTE(AO187,F187,"")&", ")&IF(AP187="","",SUBSTITUTE(AP187,F187,"")&", ")&IF(AQ187="","",SUBSTITUTE(AQ187,F187,"")&", ")&IF(AR187="","",SUBSTITUTE(AR187,F187,"")&", ")&IF(OR(K187="",K187="-"),"",K187&", "))`  *(cached: None)*
+- `AY187` = `=IFERROR(LEFT(AX187,LEN(AX187)-2)&"), ","")`  *(cached: None)*
+- `O188` = `=AS188&" / "&AT188`  *(cached: '0 / 0')*
+- `P188` = `=W188+Y188+AA188+AC188+AE188+AG188&" / "&IF(K188<>"Mantenido",0,SUM(IF($AL188:$AR188='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q188` = `=IFERROR(VLOOKUP(F188,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!A$1)="",COUNTIF(AM188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!A$1)="","",$F188&INDEX($J200:$J206,Tablas!A$1)))`  *(cached: None)*
+- `AM188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!B$1)="",COUNTIF(AN188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!B$1)="","",$F188&INDEX($J200:$J206,Tablas!B$1)))`  *(cached: None)*
+- `AN188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!C$1)="",COUNTIF(AO188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!C$1)="","",$F188&INDEX($J200:$J206,Tablas!C$1)))`  *(cached: None)*
+- `AO188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!D$1)="",COUNTIF(AP188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!D$1)="","",$F188&INDEX($J200:$J206,Tablas!D$1)))`  *(cached: None)*
+- `AP188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!E$1)="",COUNTIF(AQ188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!E$1)="","",$F188&INDEX($J200:$J206,Tablas!E$1)))`  *(cached: None)*
+- `AQ188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!F$1)="",COUNTIF(AR188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!F$1)="","",$F188&INDEX($J200:$J206,Tablas!F$1)))`  *(cached: None)*
+- `AR188` = `=IF(AND(ISNUMBER(MATCH($F188,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J200:$J206,Tablas!G$1)="",COUNTIF(AS188:$AS188,$F188)=0),$F188,IF(INDEX($J200:$J206,Tablas!G$1)="","",$F188&INDEX($J200:$J206,Tablas!G$1)))`  *(cached: None)*
+- `AT188` = `=SUM(IF($AL188:$AR188='Tablas Técnicas'!$L$10:$L$643,IF(D188="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K188="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K188="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P188,2))+AU188+AV188`  *(cached: 0)*
+- `AU188` = `=IFERROR(IF(V188=0,0,VALUE(MID(Q188,SEARCH("AGI",Q188)+4,1))),0)+IFERROR(IF(X188=0,0,VALUE(MID(Q188,SEARCH("CON",Q188)+4,1))),0)+IFERROR(IF(Z188=0,0,VALUE(MID(Q188,SEARCH("DES",Q188)+4,1))),0)+IFERROR(IF(AB188=0,0,VALUE(MID(Q188,SEARCH("FUE",Q188)+4,1))),0)+IFERROR(IF(AD188=0,0,VALUE(MID(Q188,SEARCH("POD",Q188)+4,1))),0)+IFERROR(IF(AF188=0,0,VALUE(MID(Q188,SEARCH("VOL",Q188)+4,1))),0)`  *(cached: 0)*
+- `AV188` = `=(COUNTIF(AL188:AR188,"*Estado añadido:*")-1)*COUNTIF(AL188:AR188,"*Estado añadido:*")`  *(cached: 0)*
+- `AX188` = `=IF(F188="","",F188&" ("&IF(AL188="","",SUBSTITUTE(AL188,F188,"")&", ")&IF(AM188="","",SUBSTITUTE(AM188,F188,"")&", ")&IF(AN188="","",SUBSTITUTE(AN188,F188,"")&", ")&IF(AO188="","",SUBSTITUTE(AO188,F188,"")&", ")&IF(AP188="","",SUBSTITUTE(AP188,F188,"")&", ")&IF(AQ188="","",SUBSTITUTE(AQ188,F188,"")&", ")&IF(AR188="","",SUBSTITUTE(AR188,F188,"")&", ")&IF(OR(K188="",K188="-"),"",K188&", "))`  *(cached: None)*
+- `AY188` = `=IFERROR(LEFT(AX188,LEN(AX188)-2)&"), ","")`  *(cached: None)*
+- `O189` = `=AS189&" / "&AT189`  *(cached: '0 / 0')*
+- `P189` = `=W189+Y189+AA189+AC189+AE189+AG189&" / "&IF(K189<>"Mantenido",0,SUM(IF($AL189:$AR189='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q189` = `=IFERROR(VLOOKUP(F189,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!A$1)="",COUNTIF(AM189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!A$1)="","",$F189&INDEX($P200:$P206,Tablas!A$1)))`  *(cached: None)*
+- `AM189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!B$1)="",COUNTIF(AN189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!B$1)="","",$F189&INDEX($P200:$P206,Tablas!B$1)))`  *(cached: None)*
+- `AN189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!C$1)="",COUNTIF(AO189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!C$1)="","",$F189&INDEX($P200:$P206,Tablas!C$1)))`  *(cached: None)*
+- `AO189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!D$1)="",COUNTIF(AP189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!D$1)="","",$F189&INDEX($P200:$P206,Tablas!D$1)))`  *(cached: None)*
+- `AP189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!E$1)="",COUNTIF(AQ189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!E$1)="","",$F189&INDEX($P200:$P206,Tablas!E$1)))`  *(cached: None)*
+- `AQ189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!F$1)="",COUNTIF(AR189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!F$1)="","",$F189&INDEX($P200:$P206,Tablas!F$1)))`  *(cached: None)*
+- `AR189` = `=IF(AND(ISNUMBER(MATCH($F189,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P200:$P206,Tablas!G$1)="",COUNTIF(AS189:$AS189,$F189)=0),$F189,IF(INDEX($P200:$P206,Tablas!G$1)="","",$F189&INDEX($P200:$P206,Tablas!G$1)))`  *(cached: None)*
+- `AT189` = `=SUM(IF($AL189:$AR189='Tablas Técnicas'!$L$10:$L$643,IF(D189="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K189="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K189="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P189,2))+AU189+AV189`  *(cached: 0)*
+- `AU189` = `=IFERROR(IF(V189=0,0,VALUE(MID(Q189,SEARCH("AGI",Q189)+4,1))),0)+IFERROR(IF(X189=0,0,VALUE(MID(Q189,SEARCH("CON",Q189)+4,1))),0)+IFERROR(IF(Z189=0,0,VALUE(MID(Q189,SEARCH("DES",Q189)+4,1))),0)+IFERROR(IF(AB189=0,0,VALUE(MID(Q189,SEARCH("FUE",Q189)+4,1))),0)+IFERROR(IF(AD189=0,0,VALUE(MID(Q189,SEARCH("POD",Q189)+4,1))),0)+IFERROR(IF(AF189=0,0,VALUE(MID(Q189,SEARCH("VOL",Q189)+4,1))),0)`  *(cached: 0)*
+- `AV189` = `=(COUNTIF(AL189:AR189,"*Estado añadido:*")-1)*COUNTIF(AL189:AR189,"*Estado añadido:*")`  *(cached: 0)*
+- `AX189` = `=IF(F189="","",F189&" ("&IF(AL189="","",SUBSTITUTE(AL189,F189,"")&", ")&IF(AM189="","",SUBSTITUTE(AM189,F189,"")&", ")&IF(AN189="","",SUBSTITUTE(AN189,F189,"")&", ")&IF(AO189="","",SUBSTITUTE(AO189,F189,"")&", ")&IF(AP189="","",SUBSTITUTE(AP189,F189,"")&", ")&IF(AQ189="","",SUBSTITUTE(AQ189,F189,"")&", ")&IF(AR189="","",SUBSTITUTE(AR189,F189,"")&", ")&IF(OR(K189="",K189="-"),"",K189&", "))`  *(cached: None)*
+- `AY189` = `=IFERROR(LEFT(AX189,LEN(AX189)-2)&"), ","")`  *(cached: None)*
+- `O190` = `=AS190&" / "&AT190`  *(cached: '0 / 0')*
+- `P190` = `=W190+Y190+AA190+AC190+AE190+AG190&" / "&IF(K190<>"Mantenido",0,SUM(IF($AL190:$AR190='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q190` = `=IFERROR(VLOOKUP(F190,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!A$1)="",COUNTIF(AM190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!A$1)="","",$F190&INDEX($V200:$V206,Tablas!A$1)))`  *(cached: None)*
+- `AM190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!B$1)="",COUNTIF(AN190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!B$1)="","",$F190&INDEX($V200:$V206,Tablas!B$1)))`  *(cached: None)*
+- `AN190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!C$1)="",COUNTIF(AO190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!C$1)="","",$F190&INDEX($V200:$V206,Tablas!C$1)))`  *(cached: None)*
+- `AO190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!D$1)="",COUNTIF(AP190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!D$1)="","",$F190&INDEX($V200:$V206,Tablas!D$1)))`  *(cached: None)*
+- `AP190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!E$1)="",COUNTIF(AQ190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!E$1)="","",$F190&INDEX($V200:$V206,Tablas!E$1)))`  *(cached: None)*
+- `AQ190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!F$1)="",COUNTIF(AR190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!F$1)="","",$F190&INDEX($V200:$V206,Tablas!F$1)))`  *(cached: None)*
+- `AR190` = `=IF(AND(ISNUMBER(MATCH($F190,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V200:$V206,Tablas!G$1)="",COUNTIF(AS190:$AS190,$F190)=0),$F190,IF(INDEX($V200:$V206,Tablas!G$1)="","",$F190&INDEX($V200:$V206,Tablas!G$1)))`  *(cached: None)*
+- `AT190` = `=SUM(IF($AL190:$AR190='Tablas Técnicas'!$L$10:$L$643,IF(D190="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K190="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K190="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P190,2))+AU190+AV190`  *(cached: 0)*
+- `AU190` = `=IFERROR(IF(V190=0,0,VALUE(MID(Q190,SEARCH("AGI",Q190)+4,1))),0)+IFERROR(IF(X190=0,0,VALUE(MID(Q190,SEARCH("CON",Q190)+4,1))),0)+IFERROR(IF(Z190=0,0,VALUE(MID(Q190,SEARCH("DES",Q190)+4,1))),0)+IFERROR(IF(AB190=0,0,VALUE(MID(Q190,SEARCH("FUE",Q190)+4,1))),0)+IFERROR(IF(AD190=0,0,VALUE(MID(Q190,SEARCH("POD",Q190)+4,1))),0)+IFERROR(IF(AF190=0,0,VALUE(MID(Q190,SEARCH("VOL",Q190)+4,1))),0)`  *(cached: 0)*
+- `AV190` = `=(COUNTIF(AL190:AR190,"*Estado añadido:*")-1)*COUNTIF(AL190:AR190,"*Estado añadido:*")`  *(cached: 0)*
+- `AX190` = `=IF(F190="","",F190&" ("&IF(AL190="","",SUBSTITUTE(AL190,F190,"")&", ")&IF(AM190="","",SUBSTITUTE(AM190,F190,"")&", ")&IF(AN190="","",SUBSTITUTE(AN190,F190,"")&", ")&IF(AO190="","",SUBSTITUTE(AO190,F190,"")&", ")&IF(AP190="","",SUBSTITUTE(AP190,F190,"")&", ")&IF(AQ190="","",SUBSTITUTE(AQ190,F190,"")&", ")&IF(AR190="","",SUBSTITUTE(AR190,F190,"")&", ")&IF(OR(K190="",K190="-"),"",K190&", "))`  *(cached: None)*
+- `AY190` = `=IFERROR(LEFT(AX190,LEN(AX190)-2)&"), ","")`  *(cached: None)*
+- `O191` = `=AS191&" / "&AT191`  *(cached: '0 / 0')*
+- `P191` = `=W191+Y191+AA191+AC191+AE191+AG191&" / "&IF(K191<>"Mantenido",0,SUM(IF($AL191:$AR191='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q191` = `=IFERROR(VLOOKUP(F191,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!A$1)="",COUNTIF(AM191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!A$1)="","",$F191&INDEX($AB200:$AB206,Tablas!A$1)))`  *(cached: None)*
+- `AM191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!B$1)="",COUNTIF(AN191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!B$1)="","",$F191&INDEX($AB200:$AB206,Tablas!B$1)))`  *(cached: None)*
+- `AN191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!C$1)="",COUNTIF(AO191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!C$1)="","",$F191&INDEX($AB200:$AB206,Tablas!C$1)))`  *(cached: None)*
+- `AO191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!D$1)="",COUNTIF(AP191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!D$1)="","",$F191&INDEX($AB200:$AB206,Tablas!D$1)))`  *(cached: None)*
+- `AP191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!E$1)="",COUNTIF(AQ191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!E$1)="","",$F191&INDEX($AB200:$AB206,Tablas!E$1)))`  *(cached: None)*
+- `AQ191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!F$1)="",COUNTIF(AR191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!F$1)="","",$F191&INDEX($AB200:$AB206,Tablas!F$1)))`  *(cached: None)*
+- `AR191` = `=IF(AND(ISNUMBER(MATCH($F191,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB200:$AB206,Tablas!G$1)="",COUNTIF(AS191:$AS191,$F191)=0),$F191,IF(INDEX($AB200:$AB206,Tablas!G$1)="","",$F191&INDEX($AB200:$AB206,Tablas!G$1)))`  *(cached: None)*
+- `AT191` = `=SUM(IF($AL191:$AR191='Tablas Técnicas'!$L$10:$L$643,IF(D191="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K191="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K191="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P191,2))+AU191+AV191`  *(cached: 0)*
+- `AU191` = `=IFERROR(IF(V191=0,0,VALUE(MID(Q191,SEARCH("AGI",Q191)+4,1))),0)+IFERROR(IF(X191=0,0,VALUE(MID(Q191,SEARCH("CON",Q191)+4,1))),0)+IFERROR(IF(Z191=0,0,VALUE(MID(Q191,SEARCH("DES",Q191)+4,1))),0)+IFERROR(IF(AB191=0,0,VALUE(MID(Q191,SEARCH("FUE",Q191)+4,1))),0)+IFERROR(IF(AD191=0,0,VALUE(MID(Q191,SEARCH("POD",Q191)+4,1))),0)+IFERROR(IF(AF191=0,0,VALUE(MID(Q191,SEARCH("VOL",Q191)+4,1))),0)`  *(cached: 0)*
+- `AV191` = `=(COUNTIF(AL191:AR191,"*Estado añadido:*")-1)*COUNTIF(AL191:AR191,"*Estado añadido:*")`  *(cached: 0)*
+- `AX191` = `=IF(F191="","",F191&" ("&IF(AL191="","",SUBSTITUTE(AL191,F191,"")&", ")&IF(AM191="","",SUBSTITUTE(AM191,F191,"")&", ")&IF(AN191="","",SUBSTITUTE(AN191,F191,"")&", ")&IF(AO191="","",SUBSTITUTE(AO191,F191,"")&", ")&IF(AP191="","",SUBSTITUTE(AP191,F191,"")&", ")&IF(AQ191="","",SUBSTITUTE(AQ191,F191,"")&", ")&IF(AR191="","",SUBSTITUTE(AR191,F191,"")&", ")&IF(OR(K191="",K191="-"),"",K191&", "))`  *(cached: None)*
+- `AY191` = `=IFERROR(LEFT(AX191,LEN(AX191)-2)&"), ","")`  *(cached: None)*
+- `N192` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F192&K192,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S192` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F192&K192,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U192` = `=IFERROR("("&VLOOKUP(F192,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD192` = `="Ki sin repartir: "&AL200-AL201&IF(AM200=0,""," ("&AM200-AM201&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY192` = `=IF(F192="","",F192&IF(K192="",""," ("&IF(F192="Atadura Elemental",O192&IF(Q192="","",", "&Q192),K192)&")")&", ")`  *(cached: None)*
+- `N193` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F193&K193,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S193` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F193&K193,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U193` = `=IFERROR("("&VLOOKUP(F193,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V193` = `="Mod. "&V185`  *(cached: 'Mod. AGI')*
+- `X193` = `="Mod. "&X185`  *(cached: 'Mod. CON')*
+- `Z193` = `="Mod. "&Z185`  *(cached: 'Mod. DES')*
+- `AB193` = `="Mod. "&AB185`  *(cached: 'Mod. FUE')*
+- `AD193` = `="Mod. "&AD185`  *(cached: 'Mod. POD')*
+- `AF193` = `="Mod. "&AF185`  *(cached: 'Mod. VOL')*
+- `AY193` = `=IF(F193="","",F193&IF(K193="",""," ("&IF(F193="Atadura Elemental",O193&IF(Q193="","",", "&Q193),K193)&")")&", ")`  *(cached: None)*
+- `N194` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F194&K194,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S194` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F194&K194,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U194` = `=IFERROR("("&VLOOKUP(F194,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY194` = `=IF(F194="","",F194&IF(K194="",""," ("&IF(F194="Atadura Elemental",O194&IF(Q194="","",", "&Q194),K194)&")")&", ")`  *(cached: None)*
+- `D196` = `=IF(F187="","",F187)`  *(cached: None)*
+- `J196` = `=IF(F188="","",F188)`  *(cached: None)*
+- `P196` = `=IF(F189="","",F189)`  *(cached: None)*
+- `V196` = `=IF(F190="","",F190)`  *(cached: None)*
+- `AB196` = `=IF(F191="","",F191)`  *(cached: None)*
+- `E197` = `=IFERROR(VLOOKUP(D196,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I197` = `=IFERROR(VLOOKUP(D196,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K197` = `=IFERROR(VLOOKUP(J196,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O197` = `=IFERROR(VLOOKUP(J196,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q197` = `=IFERROR(VLOOKUP(P196,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U197` = `=IFERROR(VLOOKUP(P196,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W197` = `=IFERROR(VLOOKUP(V196,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA197` = `=IFERROR(VLOOKUP(V196,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC197` = `=IFERROR(VLOOKUP(AB196,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG197` = `=IFERROR(VLOOKUP(AB196,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I198` = `=IFERROR(IF(D196="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D200,'Tablas Técnicas'!$O$100:$O$105,1,0))),D200,"Variable"),VLOOKUP(D196,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O198` = `=IFERROR(IF(J196="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J200,'Tablas Técnicas'!$O$100:$O$105,1,0))),J200,"Variable"),VLOOKUP(J196,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U198` = `=IFERROR(IF(P196="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P200,'Tablas Técnicas'!$O$100:$O$105,1,0))),P200,"Variable"),VLOOKUP(P196,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA198` = `=IFERROR(IF(V196="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V200,'Tablas Técnicas'!$O$100:$O$105,1,0))),V200,"Variable"),VLOOKUP(V196,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG198` = `=IFERROR(IF(AB196="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB200,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB200,"Variable"),VLOOKUP(AB196,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK199` = `=IF(V185="","",IF(SUM(V187:V191)=0,"",V185&" "&SUM(V187:V191)+V194&IF(SUM(W187:W191)=0,""," ("&SUM(W187:W191)&")")&", "))`  *(cached: None)*
+- `AL199` = `=IF(X185="","",IF(SUM(X187:X191)=0,"",X185&" "&SUM(X187:X191)+X194&IF(SUM(Y187:Y191)=0,""," ("&SUM(Y187:Y191)&")")&", "))`  *(cached: None)*
+- `AM199` = `=IF(Z185="","",IF(SUM(Z187:Z191)=0,"",Z185&" "&SUM(Z187:Z191)+Z194&IF(SUM(AA187:AA191)=0,""," ("&SUM(AA187:AA191)&")")&", "))`  *(cached: None)*
+- `AN199` = `=IF(AB185="","",IF(SUM(AB187:AB191)=0,"",AB185&" "&SUM(AB187:AB191)+AB194&IF(SUM(AC187:AC191)=0,""," ("&SUM(AC187:AC191)&")")&", "))`  *(cached: None)*
+- `AO199` = `=IF(AD185="","",IF(SUM(AD187:AD191)=0,"",AD185&" "&SUM(AD187:AD191)+AD194&IF(SUM(AE187:AE191)=0,""," ("&SUM(AE187:AE191)&")")&", "))`  *(cached: None)*
+- `AP199` = `=IF(AF185="","",IF(SUM(AF187:AF191)=0,"",AF185&" "&SUM(AF187:AF191)+AF194&IF(SUM(AG187:AG191)=0,""," ("&SUM(AG187:AG191)&")")&", "))`  *(cached: None)*
+- `I200` = `=IF(OR(D196="",D200=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D200),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O200` = `=IF(OR(J196="",J200=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J200),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U200` = `=IF(OR(P196="",P200=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P200),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA200` = `=IF(OR(V196="",V200=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V200),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG200` = `=IF(OR(AB196="",AB200=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB200),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL200` = `=MAX(0,SUM(AT187:AT191)+ABS($AC192*2/5))+IF(AM209,0,Y192)+IF(S183="Sí",3*P183,0)`  *(cached: 0)*
+- `AM200` = `=IF(ISNUMBER(SEARCH("Mantenido",K187&K188&K189&K190&K191)),MAX(0,SUM(VALUE(RIGHT($P187:$P191,2)))),0)`  *(cached: 0)*
+- `I201` = `=IF(OR(D196="",D201=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D201),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O201` = `=IF(OR(J196="",J201=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J201),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U201` = `=IF(OR(P196="",P201=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P201),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA201` = `=IF(OR(V196="",V201=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V201),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG201` = `=IF(OR(AB196="",AB201=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB201),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I202` = `=IF(OR(D196="",D202=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D202),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O202` = `=IF(OR(J196="",J202=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J202),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U202` = `=IF(OR(P196="",P202=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P202),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA202` = `=IF(OR(V196="",V202=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V202),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG202` = `=IF(OR(AB196="",AB202=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB202),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I203` = `=IF(OR(D196="",D203=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D203),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O203` = `=IF(OR(J196="",J203=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J203),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U203` = `=IF(OR(P196="",P203=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P203),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA203` = `=IF(OR(V196="",V203=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V203),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG203` = `=IF(OR(AB196="",AB203=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB203),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I204` = `=IF(OR(D196="",D204=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D204),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O204` = `=IF(OR(J196="",J204=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J204),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U204` = `=IF(OR(P196="",P204=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P204),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA204` = `=IF(OR(V196="",V204=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V204),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG204` = `=IF(OR(AB196="",AB204=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB204),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I205` = `=IF(OR(D196="",D205=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D205),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O205` = `=IF(OR(J196="",J205=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J205),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U205` = `=IF(OR(P196="",P205=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P205),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA205` = `=IF(OR(V196="",V205=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V205),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG205` = `=IF(OR(AB196="",AB205=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB205),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I206` = `=IF(OR(D196="",D206=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D206),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O206` = `=IF(OR(J196="",J206=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J206),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U206` = `=IF(OR(P196="",P206=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P206),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA206` = `=IF(OR(V196="",V206=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V206),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG206` = `=IF(OR(AB196="",AB206=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB196),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB206),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM206` = `=AND(COUNTIF(K187:M191,"Mantenido"),OR(COUNTIF(K187:M191,"Sostenimiento Menor"),COUNTIF(K187:M191,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM207` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K187)),OR(P183=1,MAX(I200:I206)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K188)),OR(P183=1,MAX(O200:O206)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K189)),OR(P183=1,MAX(U200:U206)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K190)),OR(P183=1,MAX(AA200:AA206)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K191)),OR(P183=1,MAX(AG200:AG206)=3)))`  *(cached: False)*
+- `AM208` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F192:J194,1,0)),5,IF(I198="",1,SUMPRODUCT(--NOT($O192:$R194=""),--(ISNUMBER(SEARCH($O192:$R194,I198)))))+IF(O198="",1,SUMPRODUCT(--NOT($O192:$R194=""),--(ISNUMBER(SEARCH($O192:$R194,O198)))))+IF(U198="",1,SUMPRODUCT(--NOT($O192:$R194=""),--(ISNUMBER(SEARCH($O192:$R194,U198)))))+IF(AA198="",1,SUMPRODUCT(--NOT($O192:$R194=""),--(ISNUMBER(SEARCH($O192:$R194,AA198)))))+IF(AG198="",1,SUMPRODUCT(--NOT($O192:$R194=""),--(ISNUMBER(SEARCH($O192:$R194,AG198)))))))<5`  *(cached: False)*
+- `AM211` = `=COUNTIF(D187:E191,"Primario")>1`  *(cached: False)*
+- `AM212` = `=SUM(V194:AG194)<>Y192+ABS(AC192)*2/5+IF(S183="Sí",3*P183,0)`  *(cached: False)*
+- `D214` = `=IF(AM204,"Exceso de CM. ","")&IF(AM205,"Efectos o desventajas de nivel excesivo. ","")&IF(AM206,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM207,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM208,"Efectos no compatibles con la atadura elemental. ","")&IF(AM209,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM210,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM211,"Solo un efecto puede ser Primario. ","")&IF(AM212,"La modificación de costes de Ki es incorrecta. ","")&IF(AM213,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM214,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM214` = `=ABS(SUM(N192:N194))>(SUM(N187:N191)-10*Y192+AC192+IF(S183="Sí",10*P183,0)+IF(COUNTIF(K187:M191,"Mantenido")>0,P183*10)+MAX(IF(COUNTIF(K187:M191,"Sostenimiento Menor")>0,P183*20)+IF(COUNTIF(K187:M191,"Sostenimiento Mayor")>0,P183*30)))/2`  *(cached: False)*
+- `D215` = `=IFERROR(VLOOKUP(D196,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J215` = `=IFERROR(VLOOKUP(J196,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P215` = `=IFERROR(VLOOKUP(P196,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V215` = `=IFERROR(VLOOKUP(V196,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB215` = `=IFERROR(VLOOKUP(AB196,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C217` = `="Técnica "&B217`  *(cached: 'Técnica 7')*
+- `U217` = `=MAX(IF(P217=3,60,IF(P217=2,40,20)),MIN(SUM(N221:N228)-10*Y226+AC226+IF(S217="Sí",10*P217,0)+IF(COUNTIF(K221:M225,"Mantenido")>0,P217*10)+MAX(IF(COUNTIF(K221:M225,"Sostenimiento Menor")>0,P217*20)+IF(COUNTIF(K221:M225,"Sostenimiento Mayor")>0,P217*30))))`  *(cached: 20)*
+- `X217` = `=IFERROR(LEFT(AK233&AL233&AM233&AN233&AO233&AP233,LEN(AK233&AL233&AM233&AN233&AO233&AP233)-2),"")`  *(cached: None)*
+- `O221` = `=AS221&" / "&AT221`  *(cached: '0 / 0')*
+- `P221` = `=W221+Y221+AA221+AC221+AE221+AG221&" / "&IF(K221<>"Mantenido",0,SUM(IF($AL221:$AR221='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q221` = `=IFERROR(VLOOKUP(F221,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!A$1)="",COUNTIF(AM221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!A$1)="","",$F221&INDEX($D234:$D240,Tablas!A$1)))`  *(cached: None)*
+- `AM221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!B$1)="",COUNTIF(AN221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!B$1)="","",$F221&INDEX($D234:$D240,Tablas!B$1)))`  *(cached: None)*
+- `AN221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!C$1)="",COUNTIF(AO221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!C$1)="","",$F221&INDEX($D234:$D240,Tablas!C$1)))`  *(cached: None)*
+- `AO221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!D$1)="",COUNTIF(AP221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!D$1)="","",$F221&INDEX($D234:$D240,Tablas!D$1)))`  *(cached: None)*
+- `AP221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!E$1)="",COUNTIF(AQ221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!E$1)="","",$F221&INDEX($D234:$D240,Tablas!E$1)))`  *(cached: None)*
+- `AQ221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!F$1)="",COUNTIF(AR221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!F$1)="","",$F221&INDEX($D234:$D240,Tablas!F$1)))`  *(cached: None)*
+- `AR221` = `=IF(AND(ISNUMBER(MATCH($F221,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D234:$D240,Tablas!G$1)="",COUNTIF(AS221:$AS221,$F221)=0),$F221,IF(INDEX($D234:$D240,Tablas!G$1)="","",$F221&INDEX($D234:$D240,Tablas!G$1)))`  *(cached: None)*
+- `AT221` = `=SUM(IF($AL221:$AR221='Tablas Técnicas'!$L$10:$L$643,IF(D221="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K221="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K221="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P221,2))+AU221+AV221`  *(cached: 0)*
+- `AU221` = `=IFERROR(IF(V221=0,0,VALUE(MID(Q221,SEARCH("AGI",Q221)+4,1))),0)+IFERROR(IF(X221=0,0,VALUE(MID(Q221,SEARCH("CON",Q221)+4,1))),0)+IFERROR(IF(Z221=0,0,VALUE(MID(Q221,SEARCH("DES",Q221)+4,1))),0)+IFERROR(IF(AB221=0,0,VALUE(MID(Q221,SEARCH("FUE",Q221)+4,1))),0)+IFERROR(IF(AD221=0,0,VALUE(MID(Q221,SEARCH("POD",Q221)+4,1))),0)+IFERROR(IF(AF221=0,0,VALUE(MID(Q221,SEARCH("VOL",Q221)+4,1))),0)`  *(cached: 0)*
+- `AV221` = `=(COUNTIF(AL221:AR221,"*Estado añadido:*")-1)*COUNTIF(AL221:AR221,"*Estado añadido:*")`  *(cached: 0)*
+- `AX221` = `=IF(F221="","",F221&" ("&IF(AL221="","",SUBSTITUTE(AL221,F221,"")&", ")&IF(AM221="","",SUBSTITUTE(AM221,F221,"")&", ")&IF(AN221="","",SUBSTITUTE(AN221,F221,"")&", ")&IF(AO221="","",SUBSTITUTE(AO221,F221,"")&", ")&IF(AP221="","",SUBSTITUTE(AP221,F221,"")&", ")&IF(AQ221="","",SUBSTITUTE(AQ221,F221,"")&", ")&IF(AR221="","",SUBSTITUTE(AR221,F221,"")&", ")&IF(OR(K221="",K221="-"),"",K221&", "))`  *(cached: None)*
+- `AY221` = `=IFERROR(LEFT(AX221,LEN(AX221)-2)&"), ","")`  *(cached: None)*
+- `O222` = `=AS222&" / "&AT222`  *(cached: '0 / 0')*
+- `P222` = `=W222+Y222+AA222+AC222+AE222+AG222&" / "&IF(K222<>"Mantenido",0,SUM(IF($AL222:$AR222='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q222` = `=IFERROR(VLOOKUP(F222,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!A$1)="",COUNTIF(AM222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!A$1)="","",$F222&INDEX($J234:$J240,Tablas!A$1)))`  *(cached: None)*
+- `AM222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!B$1)="",COUNTIF(AN222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!B$1)="","",$F222&INDEX($J234:$J240,Tablas!B$1)))`  *(cached: None)*
+- `AN222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!C$1)="",COUNTIF(AO222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!C$1)="","",$F222&INDEX($J234:$J240,Tablas!C$1)))`  *(cached: None)*
+- `AO222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!D$1)="",COUNTIF(AP222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!D$1)="","",$F222&INDEX($J234:$J240,Tablas!D$1)))`  *(cached: None)*
+- `AP222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!E$1)="",COUNTIF(AQ222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!E$1)="","",$F222&INDEX($J234:$J240,Tablas!E$1)))`  *(cached: None)*
+- `AQ222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!F$1)="",COUNTIF(AR222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!F$1)="","",$F222&INDEX($J234:$J240,Tablas!F$1)))`  *(cached: None)*
+- `AR222` = `=IF(AND(ISNUMBER(MATCH($F222,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J234:$J240,Tablas!G$1)="",COUNTIF(AS222:$AS222,$F222)=0),$F222,IF(INDEX($J234:$J240,Tablas!G$1)="","",$F222&INDEX($J234:$J240,Tablas!G$1)))`  *(cached: None)*
+- `AT222` = `=SUM(IF($AL222:$AR222='Tablas Técnicas'!$L$10:$L$643,IF(D222="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K222="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K222="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P222,2))+AU222+AV222`  *(cached: 0)*
+- `AU222` = `=IFERROR(IF(V222=0,0,VALUE(MID(Q222,SEARCH("AGI",Q222)+4,1))),0)+IFERROR(IF(X222=0,0,VALUE(MID(Q222,SEARCH("CON",Q222)+4,1))),0)+IFERROR(IF(Z222=0,0,VALUE(MID(Q222,SEARCH("DES",Q222)+4,1))),0)+IFERROR(IF(AB222=0,0,VALUE(MID(Q222,SEARCH("FUE",Q222)+4,1))),0)+IFERROR(IF(AD222=0,0,VALUE(MID(Q222,SEARCH("POD",Q222)+4,1))),0)+IFERROR(IF(AF222=0,0,VALUE(MID(Q222,SEARCH("VOL",Q222)+4,1))),0)`  *(cached: 0)*
+- `AV222` = `=(COUNTIF(AL222:AR222,"*Estado añadido:*")-1)*COUNTIF(AL222:AR222,"*Estado añadido:*")`  *(cached: 0)*
+- `AX222` = `=IF(F222="","",F222&" ("&IF(AL222="","",SUBSTITUTE(AL222,F222,"")&", ")&IF(AM222="","",SUBSTITUTE(AM222,F222,"")&", ")&IF(AN222="","",SUBSTITUTE(AN222,F222,"")&", ")&IF(AO222="","",SUBSTITUTE(AO222,F222,"")&", ")&IF(AP222="","",SUBSTITUTE(AP222,F222,"")&", ")&IF(AQ222="","",SUBSTITUTE(AQ222,F222,"")&", ")&IF(AR222="","",SUBSTITUTE(AR222,F222,"")&", ")&IF(OR(K222="",K222="-"),"",K222&", "))`  *(cached: None)*
+- `AY222` = `=IFERROR(LEFT(AX222,LEN(AX222)-2)&"), ","")`  *(cached: None)*
+- `O223` = `=AS223&" / "&AT223`  *(cached: '0 / 0')*
+- `P223` = `=W223+Y223+AA223+AC223+AE223+AG223&" / "&IF(K223<>"Mantenido",0,SUM(IF($AL223:$AR223='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q223` = `=IFERROR(VLOOKUP(F223,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!A$1)="",COUNTIF(AM223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!A$1)="","",$F223&INDEX($P234:$P240,Tablas!A$1)))`  *(cached: None)*
+- `AM223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!B$1)="",COUNTIF(AN223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!B$1)="","",$F223&INDEX($P234:$P240,Tablas!B$1)))`  *(cached: None)*
+- `AN223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!C$1)="",COUNTIF(AO223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!C$1)="","",$F223&INDEX($P234:$P240,Tablas!C$1)))`  *(cached: None)*
+- `AO223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!D$1)="",COUNTIF(AP223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!D$1)="","",$F223&INDEX($P234:$P240,Tablas!D$1)))`  *(cached: None)*
+- `AP223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!E$1)="",COUNTIF(AQ223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!E$1)="","",$F223&INDEX($P234:$P240,Tablas!E$1)))`  *(cached: None)*
+- `AQ223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!F$1)="",COUNTIF(AR223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!F$1)="","",$F223&INDEX($P234:$P240,Tablas!F$1)))`  *(cached: None)*
+- `AR223` = `=IF(AND(ISNUMBER(MATCH($F223,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P234:$P240,Tablas!G$1)="",COUNTIF(AS223:$AS223,$F223)=0),$F223,IF(INDEX($P234:$P240,Tablas!G$1)="","",$F223&INDEX($P234:$P240,Tablas!G$1)))`  *(cached: None)*
+- `AT223` = `=SUM(IF($AL223:$AR223='Tablas Técnicas'!$L$10:$L$643,IF(D223="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K223="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K223="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P223,2))+AU223+AV223`  *(cached: 0)*
+- `AU223` = `=IFERROR(IF(V223=0,0,VALUE(MID(Q223,SEARCH("AGI",Q223)+4,1))),0)+IFERROR(IF(X223=0,0,VALUE(MID(Q223,SEARCH("CON",Q223)+4,1))),0)+IFERROR(IF(Z223=0,0,VALUE(MID(Q223,SEARCH("DES",Q223)+4,1))),0)+IFERROR(IF(AB223=0,0,VALUE(MID(Q223,SEARCH("FUE",Q223)+4,1))),0)+IFERROR(IF(AD223=0,0,VALUE(MID(Q223,SEARCH("POD",Q223)+4,1))),0)+IFERROR(IF(AF223=0,0,VALUE(MID(Q223,SEARCH("VOL",Q223)+4,1))),0)`  *(cached: 0)*
+- `AV223` = `=(COUNTIF(AL223:AR223,"*Estado añadido:*")-1)*COUNTIF(AL223:AR223,"*Estado añadido:*")`  *(cached: 0)*
+- `AX223` = `=IF(F223="","",F223&" ("&IF(AL223="","",SUBSTITUTE(AL223,F223,"")&", ")&IF(AM223="","",SUBSTITUTE(AM223,F223,"")&", ")&IF(AN223="","",SUBSTITUTE(AN223,F223,"")&", ")&IF(AO223="","",SUBSTITUTE(AO223,F223,"")&", ")&IF(AP223="","",SUBSTITUTE(AP223,F223,"")&", ")&IF(AQ223="","",SUBSTITUTE(AQ223,F223,"")&", ")&IF(AR223="","",SUBSTITUTE(AR223,F223,"")&", ")&IF(OR(K223="",K223="-"),"",K223&", "))`  *(cached: None)*
+- `AY223` = `=IFERROR(LEFT(AX223,LEN(AX223)-2)&"), ","")`  *(cached: None)*
+- `O224` = `=AS224&" / "&AT224`  *(cached: '0 / 0')*
+- `P224` = `=W224+Y224+AA224+AC224+AE224+AG224&" / "&IF(K224<>"Mantenido",0,SUM(IF($AL224:$AR224='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q224` = `=IFERROR(VLOOKUP(F224,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!A$1)="",COUNTIF(AM224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!A$1)="","",$F224&INDEX($V234:$V240,Tablas!A$1)))`  *(cached: None)*
+- `AM224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!B$1)="",COUNTIF(AN224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!B$1)="","",$F224&INDEX($V234:$V240,Tablas!B$1)))`  *(cached: None)*
+- `AN224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!C$1)="",COUNTIF(AO224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!C$1)="","",$F224&INDEX($V234:$V240,Tablas!C$1)))`  *(cached: None)*
+- `AO224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!D$1)="",COUNTIF(AP224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!D$1)="","",$F224&INDEX($V234:$V240,Tablas!D$1)))`  *(cached: None)*
+- `AP224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!E$1)="",COUNTIF(AQ224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!E$1)="","",$F224&INDEX($V234:$V240,Tablas!E$1)))`  *(cached: None)*
+- `AQ224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!F$1)="",COUNTIF(AR224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!F$1)="","",$F224&INDEX($V234:$V240,Tablas!F$1)))`  *(cached: None)*
+- `AR224` = `=IF(AND(ISNUMBER(MATCH($F224,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V234:$V240,Tablas!G$1)="",COUNTIF(AS224:$AS224,$F224)=0),$F224,IF(INDEX($V234:$V240,Tablas!G$1)="","",$F224&INDEX($V234:$V240,Tablas!G$1)))`  *(cached: None)*
+- `AT224` = `=SUM(IF($AL224:$AR224='Tablas Técnicas'!$L$10:$L$643,IF(D224="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K224="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K224="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P224,2))+AU224+AV224`  *(cached: 0)*
+- `AU224` = `=IFERROR(IF(V224=0,0,VALUE(MID(Q224,SEARCH("AGI",Q224)+4,1))),0)+IFERROR(IF(X224=0,0,VALUE(MID(Q224,SEARCH("CON",Q224)+4,1))),0)+IFERROR(IF(Z224=0,0,VALUE(MID(Q224,SEARCH("DES",Q224)+4,1))),0)+IFERROR(IF(AB224=0,0,VALUE(MID(Q224,SEARCH("FUE",Q224)+4,1))),0)+IFERROR(IF(AD224=0,0,VALUE(MID(Q224,SEARCH("POD",Q224)+4,1))),0)+IFERROR(IF(AF224=0,0,VALUE(MID(Q224,SEARCH("VOL",Q224)+4,1))),0)`  *(cached: 0)*
+- `AV224` = `=(COUNTIF(AL224:AR224,"*Estado añadido:*")-1)*COUNTIF(AL224:AR224,"*Estado añadido:*")`  *(cached: 0)*
+- `AX224` = `=IF(F224="","",F224&" ("&IF(AL224="","",SUBSTITUTE(AL224,F224,"")&", ")&IF(AM224="","",SUBSTITUTE(AM224,F224,"")&", ")&IF(AN224="","",SUBSTITUTE(AN224,F224,"")&", ")&IF(AO224="","",SUBSTITUTE(AO224,F224,"")&", ")&IF(AP224="","",SUBSTITUTE(AP224,F224,"")&", ")&IF(AQ224="","",SUBSTITUTE(AQ224,F224,"")&", ")&IF(AR224="","",SUBSTITUTE(AR224,F224,"")&", ")&IF(OR(K224="",K224="-"),"",K224&", "))`  *(cached: None)*
+- `AY224` = `=IFERROR(LEFT(AX224,LEN(AX224)-2)&"), ","")`  *(cached: None)*
+- `O225` = `=AS225&" / "&AT225`  *(cached: '0 / 0')*
+- `P225` = `=W225+Y225+AA225+AC225+AE225+AG225&" / "&IF(K225<>"Mantenido",0,SUM(IF($AL225:$AR225='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q225` = `=IFERROR(VLOOKUP(F225,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!A$1)="",COUNTIF(AM225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!A$1)="","",$F225&INDEX($AB234:$AB240,Tablas!A$1)))`  *(cached: None)*
+- `AM225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!B$1)="",COUNTIF(AN225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!B$1)="","",$F225&INDEX($AB234:$AB240,Tablas!B$1)))`  *(cached: None)*
+- `AN225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!C$1)="",COUNTIF(AO225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!C$1)="","",$F225&INDEX($AB234:$AB240,Tablas!C$1)))`  *(cached: None)*
+- `AO225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!D$1)="",COUNTIF(AP225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!D$1)="","",$F225&INDEX($AB234:$AB240,Tablas!D$1)))`  *(cached: None)*
+- `AP225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!E$1)="",COUNTIF(AQ225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!E$1)="","",$F225&INDEX($AB234:$AB240,Tablas!E$1)))`  *(cached: None)*
+- `AQ225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!F$1)="",COUNTIF(AR225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!F$1)="","",$F225&INDEX($AB234:$AB240,Tablas!F$1)))`  *(cached: None)*
+- `AR225` = `=IF(AND(ISNUMBER(MATCH($F225,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB234:$AB240,Tablas!G$1)="",COUNTIF(AS225:$AS225,$F225)=0),$F225,IF(INDEX($AB234:$AB240,Tablas!G$1)="","",$F225&INDEX($AB234:$AB240,Tablas!G$1)))`  *(cached: None)*
+- `AT225` = `=SUM(IF($AL225:$AR225='Tablas Técnicas'!$L$10:$L$643,IF(D225="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K225="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K225="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P225,2))+AU225+AV225`  *(cached: 0)*
+- `AU225` = `=IFERROR(IF(V225=0,0,VALUE(MID(Q225,SEARCH("AGI",Q225)+4,1))),0)+IFERROR(IF(X225=0,0,VALUE(MID(Q225,SEARCH("CON",Q225)+4,1))),0)+IFERROR(IF(Z225=0,0,VALUE(MID(Q225,SEARCH("DES",Q225)+4,1))),0)+IFERROR(IF(AB225=0,0,VALUE(MID(Q225,SEARCH("FUE",Q225)+4,1))),0)+IFERROR(IF(AD225=0,0,VALUE(MID(Q225,SEARCH("POD",Q225)+4,1))),0)+IFERROR(IF(AF225=0,0,VALUE(MID(Q225,SEARCH("VOL",Q225)+4,1))),0)`  *(cached: 0)*
+- `AV225` = `=(COUNTIF(AL225:AR225,"*Estado añadido:*")-1)*COUNTIF(AL225:AR225,"*Estado añadido:*")`  *(cached: 0)*
+- `AX225` = `=IF(F225="","",F225&" ("&IF(AL225="","",SUBSTITUTE(AL225,F225,"")&", ")&IF(AM225="","",SUBSTITUTE(AM225,F225,"")&", ")&IF(AN225="","",SUBSTITUTE(AN225,F225,"")&", ")&IF(AO225="","",SUBSTITUTE(AO225,F225,"")&", ")&IF(AP225="","",SUBSTITUTE(AP225,F225,"")&", ")&IF(AQ225="","",SUBSTITUTE(AQ225,F225,"")&", ")&IF(AR225="","",SUBSTITUTE(AR225,F225,"")&", ")&IF(OR(K225="",K225="-"),"",K225&", "))`  *(cached: None)*
+- `AY225` = `=IFERROR(LEFT(AX225,LEN(AX225)-2)&"), ","")`  *(cached: None)*
+- `N226` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F226&K226,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S226` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F226&K226,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U226` = `=IFERROR("("&VLOOKUP(F226,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD226` = `="Ki sin repartir: "&AL234-AL235&IF(AM234=0,""," ("&AM234-AM235&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY226` = `=IF(F226="","",F226&IF(K226="",""," ("&IF(F226="Atadura Elemental",O226&IF(Q226="","",", "&Q226),K226)&")")&", ")`  *(cached: None)*
+- `N227` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F227&K227,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S227` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F227&K227,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U227` = `=IFERROR("("&VLOOKUP(F227,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V227` = `="Mod. "&V219`  *(cached: 'Mod. AGI')*
+- `X227` = `="Mod. "&X219`  *(cached: 'Mod. CON')*
+- `Z227` = `="Mod. "&Z219`  *(cached: 'Mod. DES')*
+- `AB227` = `="Mod. "&AB219`  *(cached: 'Mod. FUE')*
+- `AD227` = `="Mod. "&AD219`  *(cached: 'Mod. POD')*
+- `AF227` = `="Mod. "&AF219`  *(cached: 'Mod. VOL')*
+- `AY227` = `=IF(F227="","",F227&IF(K227="",""," ("&IF(F227="Atadura Elemental",O227&IF(Q227="","",", "&Q227),K227)&")")&", ")`  *(cached: None)*
+- `N228` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F228&K228,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S228` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F228&K228,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U228` = `=IFERROR("("&VLOOKUP(F228,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY228` = `=IF(F228="","",F228&IF(K228="",""," ("&IF(F228="Atadura Elemental",O228&IF(Q228="","",", "&Q228),K228)&")")&", ")`  *(cached: None)*
+- `D230` = `=IF(F221="","",F221)`  *(cached: None)*
+- `J230` = `=IF(F222="","",F222)`  *(cached: None)*
+- `P230` = `=IF(F223="","",F223)`  *(cached: None)*
+- `V230` = `=IF(F224="","",F224)`  *(cached: None)*
+- `AB230` = `=IF(F225="","",F225)`  *(cached: None)*
+- `E231` = `=IFERROR(VLOOKUP(D230,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I231` = `=IFERROR(VLOOKUP(D230,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K231` = `=IFERROR(VLOOKUP(J230,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O231` = `=IFERROR(VLOOKUP(J230,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q231` = `=IFERROR(VLOOKUP(P230,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U231` = `=IFERROR(VLOOKUP(P230,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W231` = `=IFERROR(VLOOKUP(V230,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA231` = `=IFERROR(VLOOKUP(V230,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC231` = `=IFERROR(VLOOKUP(AB230,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG231` = `=IFERROR(VLOOKUP(AB230,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I232` = `=IFERROR(IF(D230="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D234,'Tablas Técnicas'!$O$100:$O$105,1,0))),D234,"Variable"),VLOOKUP(D230,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O232` = `=IFERROR(IF(J230="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J234,'Tablas Técnicas'!$O$100:$O$105,1,0))),J234,"Variable"),VLOOKUP(J230,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U232` = `=IFERROR(IF(P230="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P234,'Tablas Técnicas'!$O$100:$O$105,1,0))),P234,"Variable"),VLOOKUP(P230,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA232` = `=IFERROR(IF(V230="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V234,'Tablas Técnicas'!$O$100:$O$105,1,0))),V234,"Variable"),VLOOKUP(V230,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG232` = `=IFERROR(IF(AB230="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB234,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB234,"Variable"),VLOOKUP(AB230,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK233` = `=IF(V219="","",IF(SUM(V221:V225)=0,"",V219&" "&SUM(V221:V225)+V228&IF(SUM(W221:W225)=0,""," ("&SUM(W221:W225)&")")&", "))`  *(cached: None)*
+- `AL233` = `=IF(X219="","",IF(SUM(X221:X225)=0,"",X219&" "&SUM(X221:X225)+X228&IF(SUM(Y221:Y225)=0,""," ("&SUM(Y221:Y225)&")")&", "))`  *(cached: None)*
+- `AM233` = `=IF(Z219="","",IF(SUM(Z221:Z225)=0,"",Z219&" "&SUM(Z221:Z225)+Z228&IF(SUM(AA221:AA225)=0,""," ("&SUM(AA221:AA225)&")")&", "))`  *(cached: None)*
+- `AN233` = `=IF(AB219="","",IF(SUM(AB221:AB225)=0,"",AB219&" "&SUM(AB221:AB225)+AB228&IF(SUM(AC221:AC225)=0,""," ("&SUM(AC221:AC225)&")")&", "))`  *(cached: None)*
+- `AO233` = `=IF(AD219="","",IF(SUM(AD221:AD225)=0,"",AD219&" "&SUM(AD221:AD225)+AD228&IF(SUM(AE221:AE225)=0,""," ("&SUM(AE221:AE225)&")")&", "))`  *(cached: None)*
+- `AP233` = `=IF(AF219="","",IF(SUM(AF221:AF225)=0,"",AF219&" "&SUM(AF221:AF225)+AF228&IF(SUM(AG221:AG225)=0,""," ("&SUM(AG221:AG225)&")")&", "))`  *(cached: None)*
+- `I234` = `=IF(OR(D230="",D234=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D234),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O234` = `=IF(OR(J230="",J234=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J234),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U234` = `=IF(OR(P230="",P234=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P234),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA234` = `=IF(OR(V230="",V234=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V234),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG234` = `=IF(OR(AB230="",AB234=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB234),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL234` = `=MAX(0,SUM(AT221:AT225)+ABS($AC226*2/5))+IF(AM243,0,Y226)+IF(S217="Sí",3*P217,0)`  *(cached: 0)*
+- `AM234` = `=IF(ISNUMBER(SEARCH("Mantenido",K221&K222&K223&K224&K225)),MAX(0,SUM(VALUE(RIGHT($P221:$P225,2)))),0)`  *(cached: 0)*
+- `I235` = `=IF(OR(D230="",D235=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D235),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O235` = `=IF(OR(J230="",J235=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J235),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U235` = `=IF(OR(P230="",P235=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P235),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA235` = `=IF(OR(V230="",V235=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V235),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG235` = `=IF(OR(AB230="",AB235=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB235),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I236` = `=IF(OR(D230="",D236=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D236),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O236` = `=IF(OR(J230="",J236=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J236),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U236` = `=IF(OR(P230="",P236=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P236),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA236` = `=IF(OR(V230="",V236=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V236),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG236` = `=IF(OR(AB230="",AB236=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB236),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I237` = `=IF(OR(D230="",D237=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D237),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O237` = `=IF(OR(J230="",J237=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J237),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U237` = `=IF(OR(P230="",P237=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P237),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA237` = `=IF(OR(V230="",V237=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V237),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG237` = `=IF(OR(AB230="",AB237=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB237),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I238` = `=IF(OR(D230="",D238=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D238),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O238` = `=IF(OR(J230="",J238=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J238),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U238` = `=IF(OR(P230="",P238=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P238),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA238` = `=IF(OR(V230="",V238=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V238),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG238` = `=IF(OR(AB230="",AB238=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB238),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I239` = `=IF(OR(D230="",D239=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D239),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O239` = `=IF(OR(J230="",J239=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J239),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U239` = `=IF(OR(P230="",P239=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P239),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA239` = `=IF(OR(V230="",V239=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V239),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG239` = `=IF(OR(AB230="",AB239=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB239),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I240` = `=IF(OR(D230="",D240=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D240),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O240` = `=IF(OR(J230="",J240=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J240),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U240` = `=IF(OR(P230="",P240=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P240),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA240` = `=IF(OR(V230="",V240=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V240),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG240` = `=IF(OR(AB230="",AB240=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB230),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB240),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM240` = `=AND(COUNTIF(K221:M225,"Mantenido"),OR(COUNTIF(K221:M225,"Sostenimiento Menor"),COUNTIF(K221:M225,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM241` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K221)),OR(P217=1,MAX(I234:I240)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K222)),OR(P217=1,MAX(O234:O240)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K223)),OR(P217=1,MAX(U234:U240)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K224)),OR(P217=1,MAX(AA234:AA240)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K225)),OR(P217=1,MAX(AG234:AG240)=3)))`  *(cached: False)*
+- `AM242` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F226:J228,1,0)),5,IF(I232="",1,SUMPRODUCT(--NOT($O226:$R228=""),--(ISNUMBER(SEARCH($O226:$R228,I232)))))+IF(O232="",1,SUMPRODUCT(--NOT($O226:$R228=""),--(ISNUMBER(SEARCH($O226:$R228,O232)))))+IF(U232="",1,SUMPRODUCT(--NOT($O226:$R228=""),--(ISNUMBER(SEARCH($O226:$R228,U232)))))+IF(AA232="",1,SUMPRODUCT(--NOT($O226:$R228=""),--(ISNUMBER(SEARCH($O226:$R228,AA232)))))+IF(AG232="",1,SUMPRODUCT(--NOT($O226:$R228=""),--(ISNUMBER(SEARCH($O226:$R228,AG232)))))))<5`  *(cached: False)*
+- `AM245` = `=COUNTIF(D221:E225,"Primario")>1`  *(cached: False)*
+- `AM246` = `=SUM(V228:AG228)<>Y226+ABS(AC226)*2/5+IF(S217="Sí",3*P217,0)`  *(cached: False)*
+- `D248` = `=IF(AM238,"Exceso de CM. ","")&IF(AM239,"Efectos o desventajas de nivel excesivo. ","")&IF(AM240,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM241,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM242,"Efectos no compatibles con la atadura elemental. ","")&IF(AM243,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM244,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM245,"Solo un efecto puede ser Primario. ","")&IF(AM246,"La modificación de costes de Ki es incorrecta. ","")&IF(AM247,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM248,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM248` = `=ABS(SUM(N226:N228))>(SUM(N221:N225)-10*Y226+AC226+IF(S217="Sí",10*P217,0)+IF(COUNTIF(K221:M225,"Mantenido")>0,P217*10)+MAX(IF(COUNTIF(K221:M225,"Sostenimiento Menor")>0,P217*20)+IF(COUNTIF(K221:M225,"Sostenimiento Mayor")>0,P217*30)))/2`  *(cached: False)*
+- `D249` = `=IFERROR(VLOOKUP(D230,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J249` = `=IFERROR(VLOOKUP(J230,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P249` = `=IFERROR(VLOOKUP(P230,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V249` = `=IFERROR(VLOOKUP(V230,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB249` = `=IFERROR(VLOOKUP(AB230,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C251` = `="Técnica "&B251`  *(cached: 'Técnica 8')*
+- `U251` = `=MAX(IF(P251=3,60,IF(P251=2,40,20)),MIN(SUM(N255:N262)-10*Y260+AC260+IF(S251="Sí",10*P251,0)+IF(COUNTIF(K255:M259,"Mantenido")>0,P251*10)+MAX(IF(COUNTIF(K255:M259,"Sostenimiento Menor")>0,P251*20)+IF(COUNTIF(K255:M259,"Sostenimiento Mayor")>0,P251*30))))`  *(cached: 20)*
+- `X251` = `=IFERROR(LEFT(AK267&AL267&AM267&AN267&AO267&AP267,LEN(AK267&AL267&AM267&AN267&AO267&AP267)-2),"")`  *(cached: None)*
+- `O255` = `=AS255&" / "&AT255`  *(cached: '0 / 0')*
+- `P255` = `=W255+Y255+AA255+AC255+AE255+AG255&" / "&IF(K255<>"Mantenido",0,SUM(IF($AL255:$AR255='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q255` = `=IFERROR(VLOOKUP(F255,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!A$1)="",COUNTIF(AM255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!A$1)="","",$F255&INDEX($D268:$D274,Tablas!A$1)))`  *(cached: None)*
+- `AM255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!B$1)="",COUNTIF(AN255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!B$1)="","",$F255&INDEX($D268:$D274,Tablas!B$1)))`  *(cached: None)*
+- `AN255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!C$1)="",COUNTIF(AO255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!C$1)="","",$F255&INDEX($D268:$D274,Tablas!C$1)))`  *(cached: None)*
+- `AO255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!D$1)="",COUNTIF(AP255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!D$1)="","",$F255&INDEX($D268:$D274,Tablas!D$1)))`  *(cached: None)*
+- `AP255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!E$1)="",COUNTIF(AQ255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!E$1)="","",$F255&INDEX($D268:$D274,Tablas!E$1)))`  *(cached: None)*
+- `AQ255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!F$1)="",COUNTIF(AR255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!F$1)="","",$F255&INDEX($D268:$D274,Tablas!F$1)))`  *(cached: None)*
+- `AR255` = `=IF(AND(ISNUMBER(MATCH($F255,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D268:$D274,Tablas!G$1)="",COUNTIF(AS255:$AS255,$F255)=0),$F255,IF(INDEX($D268:$D274,Tablas!G$1)="","",$F255&INDEX($D268:$D274,Tablas!G$1)))`  *(cached: None)*
+- `AT255` = `=SUM(IF($AL255:$AR255='Tablas Técnicas'!$L$10:$L$643,IF(D255="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K255="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K255="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P255,2))+AU255+AV255`  *(cached: 0)*
+- `AU255` = `=IFERROR(IF(V255=0,0,VALUE(MID(Q255,SEARCH("AGI",Q255)+4,1))),0)+IFERROR(IF(X255=0,0,VALUE(MID(Q255,SEARCH("CON",Q255)+4,1))),0)+IFERROR(IF(Z255=0,0,VALUE(MID(Q255,SEARCH("DES",Q255)+4,1))),0)+IFERROR(IF(AB255=0,0,VALUE(MID(Q255,SEARCH("FUE",Q255)+4,1))),0)+IFERROR(IF(AD255=0,0,VALUE(MID(Q255,SEARCH("POD",Q255)+4,1))),0)+IFERROR(IF(AF255=0,0,VALUE(MID(Q255,SEARCH("VOL",Q255)+4,1))),0)`  *(cached: 0)*
+- `AV255` = `=(COUNTIF(AL255:AR255,"*Estado añadido:*")-1)*COUNTIF(AL255:AR255,"*Estado añadido:*")`  *(cached: 0)*
+- `AX255` = `=IF(F255="","",F255&" ("&IF(AL255="","",SUBSTITUTE(AL255,F255,"")&", ")&IF(AM255="","",SUBSTITUTE(AM255,F255,"")&", ")&IF(AN255="","",SUBSTITUTE(AN255,F255,"")&", ")&IF(AO255="","",SUBSTITUTE(AO255,F255,"")&", ")&IF(AP255="","",SUBSTITUTE(AP255,F255,"")&", ")&IF(AQ255="","",SUBSTITUTE(AQ255,F255,"")&", ")&IF(AR255="","",SUBSTITUTE(AR255,F255,"")&", ")&IF(OR(K255="",K255="-"),"",K255&", "))`  *(cached: None)*
+- `AY255` = `=IFERROR(LEFT(AX255,LEN(AX255)-2)&"), ","")`  *(cached: None)*
+- `O256` = `=AS256&" / "&AT256`  *(cached: '0 / 0')*
+- `P256` = `=W256+Y256+AA256+AC256+AE256+AG256&" / "&IF(K256<>"Mantenido",0,SUM(IF($AL256:$AR256='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q256` = `=IFERROR(VLOOKUP(F256,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!A$1)="",COUNTIF(AM256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!A$1)="","",$F256&INDEX($J268:$J274,Tablas!A$1)))`  *(cached: None)*
+- `AM256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!B$1)="",COUNTIF(AN256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!B$1)="","",$F256&INDEX($J268:$J274,Tablas!B$1)))`  *(cached: None)*
+- `AN256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!C$1)="",COUNTIF(AO256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!C$1)="","",$F256&INDEX($J268:$J274,Tablas!C$1)))`  *(cached: None)*
+- `AO256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!D$1)="",COUNTIF(AP256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!D$1)="","",$F256&INDEX($J268:$J274,Tablas!D$1)))`  *(cached: None)*
+- `AP256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!E$1)="",COUNTIF(AQ256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!E$1)="","",$F256&INDEX($J268:$J274,Tablas!E$1)))`  *(cached: None)*
+- `AQ256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!F$1)="",COUNTIF(AR256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!F$1)="","",$F256&INDEX($J268:$J274,Tablas!F$1)))`  *(cached: None)*
+- `AR256` = `=IF(AND(ISNUMBER(MATCH($F256,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J268:$J274,Tablas!G$1)="",COUNTIF(AS256:$AS256,$F256)=0),$F256,IF(INDEX($J268:$J274,Tablas!G$1)="","",$F256&INDEX($J268:$J274,Tablas!G$1)))`  *(cached: None)*
+- `AT256` = `=SUM(IF($AL256:$AR256='Tablas Técnicas'!$L$10:$L$643,IF(D256="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K256="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K256="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P256,2))+AU256+AV256`  *(cached: 0)*
+- `AU256` = `=IFERROR(IF(V256=0,0,VALUE(MID(Q256,SEARCH("AGI",Q256)+4,1))),0)+IFERROR(IF(X256=0,0,VALUE(MID(Q256,SEARCH("CON",Q256)+4,1))),0)+IFERROR(IF(Z256=0,0,VALUE(MID(Q256,SEARCH("DES",Q256)+4,1))),0)+IFERROR(IF(AB256=0,0,VALUE(MID(Q256,SEARCH("FUE",Q256)+4,1))),0)+IFERROR(IF(AD256=0,0,VALUE(MID(Q256,SEARCH("POD",Q256)+4,1))),0)+IFERROR(IF(AF256=0,0,VALUE(MID(Q256,SEARCH("VOL",Q256)+4,1))),0)`  *(cached: 0)*
+- `AV256` = `=(COUNTIF(AL256:AR256,"*Estado añadido:*")-1)*COUNTIF(AL256:AR256,"*Estado añadido:*")`  *(cached: 0)*
+- `AX256` = `=IF(F256="","",F256&" ("&IF(AL256="","",SUBSTITUTE(AL256,F256,"")&", ")&IF(AM256="","",SUBSTITUTE(AM256,F256,"")&", ")&IF(AN256="","",SUBSTITUTE(AN256,F256,"")&", ")&IF(AO256="","",SUBSTITUTE(AO256,F256,"")&", ")&IF(AP256="","",SUBSTITUTE(AP256,F256,"")&", ")&IF(AQ256="","",SUBSTITUTE(AQ256,F256,"")&", ")&IF(AR256="","",SUBSTITUTE(AR256,F256,"")&", ")&IF(OR(K256="",K256="-"),"",K256&", "))`  *(cached: None)*
+- `AY256` = `=IFERROR(LEFT(AX256,LEN(AX256)-2)&"), ","")`  *(cached: None)*
+- `O257` = `=AS257&" / "&AT257`  *(cached: '0 / 0')*
+- `P257` = `=W257+Y257+AA257+AC257+AE257+AG257&" / "&IF(K257<>"Mantenido",0,SUM(IF($AL257:$AR257='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q257` = `=IFERROR(VLOOKUP(F257,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!A$1)="",COUNTIF(AM257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!A$1)="","",$F257&INDEX($P268:$P274,Tablas!A$1)))`  *(cached: None)*
+- `AM257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!B$1)="",COUNTIF(AN257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!B$1)="","",$F257&INDEX($P268:$P274,Tablas!B$1)))`  *(cached: None)*
+- `AN257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!C$1)="",COUNTIF(AO257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!C$1)="","",$F257&INDEX($P268:$P274,Tablas!C$1)))`  *(cached: None)*
+- `AO257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!D$1)="",COUNTIF(AP257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!D$1)="","",$F257&INDEX($P268:$P274,Tablas!D$1)))`  *(cached: None)*
+- `AP257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!E$1)="",COUNTIF(AQ257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!E$1)="","",$F257&INDEX($P268:$P274,Tablas!E$1)))`  *(cached: None)*
+- `AQ257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!F$1)="",COUNTIF(AR257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!F$1)="","",$F257&INDEX($P268:$P274,Tablas!F$1)))`  *(cached: None)*
+- `AR257` = `=IF(AND(ISNUMBER(MATCH($F257,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P268:$P274,Tablas!G$1)="",COUNTIF(AS257:$AS257,$F257)=0),$F257,IF(INDEX($P268:$P274,Tablas!G$1)="","",$F257&INDEX($P268:$P274,Tablas!G$1)))`  *(cached: None)*
+- `AT257` = `=SUM(IF($AL257:$AR257='Tablas Técnicas'!$L$10:$L$643,IF(D257="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K257="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K257="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P257,2))+AU257+AV257`  *(cached: 0)*
+- `AU257` = `=IFERROR(IF(V257=0,0,VALUE(MID(Q257,SEARCH("AGI",Q257)+4,1))),0)+IFERROR(IF(X257=0,0,VALUE(MID(Q257,SEARCH("CON",Q257)+4,1))),0)+IFERROR(IF(Z257=0,0,VALUE(MID(Q257,SEARCH("DES",Q257)+4,1))),0)+IFERROR(IF(AB257=0,0,VALUE(MID(Q257,SEARCH("FUE",Q257)+4,1))),0)+IFERROR(IF(AD257=0,0,VALUE(MID(Q257,SEARCH("POD",Q257)+4,1))),0)+IFERROR(IF(AF257=0,0,VALUE(MID(Q257,SEARCH("VOL",Q257)+4,1))),0)`  *(cached: 0)*
+- `AV257` = `=(COUNTIF(AL257:AR257,"*Estado añadido:*")-1)*COUNTIF(AL257:AR257,"*Estado añadido:*")`  *(cached: 0)*
+- `AX257` = `=IF(F257="","",F257&" ("&IF(AL257="","",SUBSTITUTE(AL257,F257,"")&", ")&IF(AM257="","",SUBSTITUTE(AM257,F257,"")&", ")&IF(AN257="","",SUBSTITUTE(AN257,F257,"")&", ")&IF(AO257="","",SUBSTITUTE(AO257,F257,"")&", ")&IF(AP257="","",SUBSTITUTE(AP257,F257,"")&", ")&IF(AQ257="","",SUBSTITUTE(AQ257,F257,"")&", ")&IF(AR257="","",SUBSTITUTE(AR257,F257,"")&", ")&IF(OR(K257="",K257="-"),"",K257&", "))`  *(cached: None)*
+- `AY257` = `=IFERROR(LEFT(AX257,LEN(AX257)-2)&"), ","")`  *(cached: None)*
+- `O258` = `=AS258&" / "&AT258`  *(cached: '0 / 0')*
+- `P258` = `=W258+Y258+AA258+AC258+AE258+AG258&" / "&IF(K258<>"Mantenido",0,SUM(IF($AL258:$AR258='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q258` = `=IFERROR(VLOOKUP(F258,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!A$1)="",COUNTIF(AM258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!A$1)="","",$F258&INDEX($V268:$V274,Tablas!A$1)))`  *(cached: None)*
+- `AM258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!B$1)="",COUNTIF(AN258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!B$1)="","",$F258&INDEX($V268:$V274,Tablas!B$1)))`  *(cached: None)*
+- `AN258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!C$1)="",COUNTIF(AO258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!C$1)="","",$F258&INDEX($V268:$V274,Tablas!C$1)))`  *(cached: None)*
+- `AO258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!D$1)="",COUNTIF(AP258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!D$1)="","",$F258&INDEX($V268:$V274,Tablas!D$1)))`  *(cached: None)*
+- `AP258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!E$1)="",COUNTIF(AQ258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!E$1)="","",$F258&INDEX($V268:$V274,Tablas!E$1)))`  *(cached: None)*
+- `AQ258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!F$1)="",COUNTIF(AR258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!F$1)="","",$F258&INDEX($V268:$V274,Tablas!F$1)))`  *(cached: None)*
+- `AR258` = `=IF(AND(ISNUMBER(MATCH($F258,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V268:$V274,Tablas!G$1)="",COUNTIF(AS258:$AS258,$F258)=0),$F258,IF(INDEX($V268:$V274,Tablas!G$1)="","",$F258&INDEX($V268:$V274,Tablas!G$1)))`  *(cached: None)*
+- `AT258` = `=SUM(IF($AL258:$AR258='Tablas Técnicas'!$L$10:$L$643,IF(D258="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K258="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K258="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P258,2))+AU258+AV258`  *(cached: 0)*
+- `AU258` = `=IFERROR(IF(V258=0,0,VALUE(MID(Q258,SEARCH("AGI",Q258)+4,1))),0)+IFERROR(IF(X258=0,0,VALUE(MID(Q258,SEARCH("CON",Q258)+4,1))),0)+IFERROR(IF(Z258=0,0,VALUE(MID(Q258,SEARCH("DES",Q258)+4,1))),0)+IFERROR(IF(AB258=0,0,VALUE(MID(Q258,SEARCH("FUE",Q258)+4,1))),0)+IFERROR(IF(AD258=0,0,VALUE(MID(Q258,SEARCH("POD",Q258)+4,1))),0)+IFERROR(IF(AF258=0,0,VALUE(MID(Q258,SEARCH("VOL",Q258)+4,1))),0)`  *(cached: 0)*
+- `AV258` = `=(COUNTIF(AL258:AR258,"*Estado añadido:*")-1)*COUNTIF(AL258:AR258,"*Estado añadido:*")`  *(cached: 0)*
+- `AX258` = `=IF(F258="","",F258&" ("&IF(AL258="","",SUBSTITUTE(AL258,F258,"")&", ")&IF(AM258="","",SUBSTITUTE(AM258,F258,"")&", ")&IF(AN258="","",SUBSTITUTE(AN258,F258,"")&", ")&IF(AO258="","",SUBSTITUTE(AO258,F258,"")&", ")&IF(AP258="","",SUBSTITUTE(AP258,F258,"")&", ")&IF(AQ258="","",SUBSTITUTE(AQ258,F258,"")&", ")&IF(AR258="","",SUBSTITUTE(AR258,F258,"")&", ")&IF(OR(K258="",K258="-"),"",K258&", "))`  *(cached: None)*
+- `AY258` = `=IFERROR(LEFT(AX258,LEN(AX258)-2)&"), ","")`  *(cached: None)*
+- `O259` = `=AS259&" / "&AT259`  *(cached: '0 / 0')*
+- `P259` = `=W259+Y259+AA259+AC259+AE259+AG259&" / "&IF(K259<>"Mantenido",0,SUM(IF($AL259:$AR259='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q259` = `=IFERROR(VLOOKUP(F259,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!A$1)="",COUNTIF(AM259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!A$1)="","",$F259&INDEX($AB268:$AB274,Tablas!A$1)))`  *(cached: None)*
+- `AM259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!B$1)="",COUNTIF(AN259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!B$1)="","",$F259&INDEX($AB268:$AB274,Tablas!B$1)))`  *(cached: None)*
+- `AN259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!C$1)="",COUNTIF(AO259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!C$1)="","",$F259&INDEX($AB268:$AB274,Tablas!C$1)))`  *(cached: None)*
+- `AO259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!D$1)="",COUNTIF(AP259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!D$1)="","",$F259&INDEX($AB268:$AB274,Tablas!D$1)))`  *(cached: None)*
+- `AP259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!E$1)="",COUNTIF(AQ259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!E$1)="","",$F259&INDEX($AB268:$AB274,Tablas!E$1)))`  *(cached: None)*
+- `AQ259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!F$1)="",COUNTIF(AR259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!F$1)="","",$F259&INDEX($AB268:$AB274,Tablas!F$1)))`  *(cached: None)*
+- `AR259` = `=IF(AND(ISNUMBER(MATCH($F259,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB268:$AB274,Tablas!G$1)="",COUNTIF(AS259:$AS259,$F259)=0),$F259,IF(INDEX($AB268:$AB274,Tablas!G$1)="","",$F259&INDEX($AB268:$AB274,Tablas!G$1)))`  *(cached: None)*
+- `AT259` = `=SUM(IF($AL259:$AR259='Tablas Técnicas'!$L$10:$L$643,IF(D259="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K259="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K259="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P259,2))+AU259+AV259`  *(cached: 0)*
+- `AU259` = `=IFERROR(IF(V259=0,0,VALUE(MID(Q259,SEARCH("AGI",Q259)+4,1))),0)+IFERROR(IF(X259=0,0,VALUE(MID(Q259,SEARCH("CON",Q259)+4,1))),0)+IFERROR(IF(Z259=0,0,VALUE(MID(Q259,SEARCH("DES",Q259)+4,1))),0)+IFERROR(IF(AB259=0,0,VALUE(MID(Q259,SEARCH("FUE",Q259)+4,1))),0)+IFERROR(IF(AD259=0,0,VALUE(MID(Q259,SEARCH("POD",Q259)+4,1))),0)+IFERROR(IF(AF259=0,0,VALUE(MID(Q259,SEARCH("VOL",Q259)+4,1))),0)`  *(cached: 0)*
+- `AV259` = `=(COUNTIF(AL259:AR259,"*Estado añadido:*")-1)*COUNTIF(AL259:AR259,"*Estado añadido:*")`  *(cached: 0)*
+- `AX259` = `=IF(F259="","",F259&" ("&IF(AL259="","",SUBSTITUTE(AL259,F259,"")&", ")&IF(AM259="","",SUBSTITUTE(AM259,F259,"")&", ")&IF(AN259="","",SUBSTITUTE(AN259,F259,"")&", ")&IF(AO259="","",SUBSTITUTE(AO259,F259,"")&", ")&IF(AP259="","",SUBSTITUTE(AP259,F259,"")&", ")&IF(AQ259="","",SUBSTITUTE(AQ259,F259,"")&", ")&IF(AR259="","",SUBSTITUTE(AR259,F259,"")&", ")&IF(OR(K259="",K259="-"),"",K259&", "))`  *(cached: None)*
+- `AY259` = `=IFERROR(LEFT(AX259,LEN(AX259)-2)&"), ","")`  *(cached: None)*
+- `N260` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F260&K260,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S260` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F260&K260,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U260` = `=IFERROR("("&VLOOKUP(F260,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD260` = `="Ki sin repartir: "&AL268-AL269&IF(AM268=0,""," ("&AM268-AM269&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY260` = `=IF(F260="","",F260&IF(K260="",""," ("&IF(F260="Atadura Elemental",O260&IF(Q260="","",", "&Q260),K260)&")")&", ")`  *(cached: None)*
+- `N261` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F261&K261,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S261` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F261&K261,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U261` = `=IFERROR("("&VLOOKUP(F261,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V261` = `="Mod. "&V253`  *(cached: 'Mod. AGI')*
+- `X261` = `="Mod. "&X253`  *(cached: 'Mod. CON')*
+- `Z261` = `="Mod. "&Z253`  *(cached: 'Mod. DES')*
+- `AB261` = `="Mod. "&AB253`  *(cached: 'Mod. FUE')*
+- `AD261` = `="Mod. "&AD253`  *(cached: 'Mod. POD')*
+- `AF261` = `="Mod. "&AF253`  *(cached: 'Mod. VOL')*
+- `AY261` = `=IF(F261="","",F261&IF(K261="",""," ("&IF(F261="Atadura Elemental",O261&IF(Q261="","",", "&Q261),K261)&")")&", ")`  *(cached: None)*
+- `N262` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F262&K262,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S262` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F262&K262,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U262` = `=IFERROR("("&VLOOKUP(F262,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY262` = `=IF(F262="","",F262&IF(K262="",""," ("&IF(F262="Atadura Elemental",O262&IF(Q262="","",", "&Q262),K262)&")")&", ")`  *(cached: None)*
+- `D264` = `=IF(F255="","",F255)`  *(cached: None)*
+- `J264` = `=IF(F256="","",F256)`  *(cached: None)*
+- `P264` = `=IF(F257="","",F257)`  *(cached: None)*
+- `V264` = `=IF(F258="","",F258)`  *(cached: None)*
+- `AB264` = `=IF(F259="","",F259)`  *(cached: None)*
+- `E265` = `=IFERROR(VLOOKUP(D264,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I265` = `=IFERROR(VLOOKUP(D264,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K265` = `=IFERROR(VLOOKUP(J264,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O265` = `=IFERROR(VLOOKUP(J264,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q265` = `=IFERROR(VLOOKUP(P264,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U265` = `=IFERROR(VLOOKUP(P264,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W265` = `=IFERROR(VLOOKUP(V264,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA265` = `=IFERROR(VLOOKUP(V264,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC265` = `=IFERROR(VLOOKUP(AB264,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG265` = `=IFERROR(VLOOKUP(AB264,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I266` = `=IFERROR(IF(D264="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D268,'Tablas Técnicas'!$O$100:$O$105,1,0))),D268,"Variable"),VLOOKUP(D264,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O266` = `=IFERROR(IF(J264="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J268,'Tablas Técnicas'!$O$100:$O$105,1,0))),J268,"Variable"),VLOOKUP(J264,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U266` = `=IFERROR(IF(P264="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P268,'Tablas Técnicas'!$O$100:$O$105,1,0))),P268,"Variable"),VLOOKUP(P264,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA266` = `=IFERROR(IF(V264="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V268,'Tablas Técnicas'!$O$100:$O$105,1,0))),V268,"Variable"),VLOOKUP(V264,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG266` = `=IFERROR(IF(AB264="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB268,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB268,"Variable"),VLOOKUP(AB264,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK267` = `=IF(V253="","",IF(SUM(V255:V259)=0,"",V253&" "&SUM(V255:V259)+V262&IF(SUM(W255:W259)=0,""," ("&SUM(W255:W259)&")")&", "))`  *(cached: None)*
+- `AL267` = `=IF(X253="","",IF(SUM(X255:X259)=0,"",X253&" "&SUM(X255:X259)+X262&IF(SUM(Y255:Y259)=0,""," ("&SUM(Y255:Y259)&")")&", "))`  *(cached: None)*
+- `AM267` = `=IF(Z253="","",IF(SUM(Z255:Z259)=0,"",Z253&" "&SUM(Z255:Z259)+Z262&IF(SUM(AA255:AA259)=0,""," ("&SUM(AA255:AA259)&")")&", "))`  *(cached: None)*
+- `AN267` = `=IF(AB253="","",IF(SUM(AB255:AB259)=0,"",AB253&" "&SUM(AB255:AB259)+AB262&IF(SUM(AC255:AC259)=0,""," ("&SUM(AC255:AC259)&")")&", "))`  *(cached: None)*
+- `AO267` = `=IF(AD253="","",IF(SUM(AD255:AD259)=0,"",AD253&" "&SUM(AD255:AD259)+AD262&IF(SUM(AE255:AE259)=0,""," ("&SUM(AE255:AE259)&")")&", "))`  *(cached: None)*
+- `AP267` = `=IF(AF253="","",IF(SUM(AF255:AF259)=0,"",AF253&" "&SUM(AF255:AF259)+AF262&IF(SUM(AG255:AG259)=0,""," ("&SUM(AG255:AG259)&")")&", "))`  *(cached: None)*
+- `I268` = `=IF(OR(D264="",D268=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D268),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O268` = `=IF(OR(J264="",J268=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J268),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U268` = `=IF(OR(P264="",P268=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P268),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA268` = `=IF(OR(V264="",V268=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V268),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG268` = `=IF(OR(AB264="",AB268=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB268),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL268` = `=MAX(0,SUM(AT255:AT259)+ABS($AC260*2/5))+IF(AM277,0,Y260)+IF(S251="Sí",3*P251,0)`  *(cached: 0)*
+- `AM268` = `=IF(ISNUMBER(SEARCH("Mantenido",K255&K256&K257&K258&K259)),MAX(0,SUM(VALUE(RIGHT($P255:$P259,2)))),0)`  *(cached: 0)*
+- `I269` = `=IF(OR(D264="",D269=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D269),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O269` = `=IF(OR(J264="",J269=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J269),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U269` = `=IF(OR(P264="",P269=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P269),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA269` = `=IF(OR(V264="",V269=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V269),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG269` = `=IF(OR(AB264="",AB269=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB269),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I270` = `=IF(OR(D264="",D270=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D270),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O270` = `=IF(OR(J264="",J270=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J270),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U270` = `=IF(OR(P264="",P270=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P270),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA270` = `=IF(OR(V264="",V270=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V270),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG270` = `=IF(OR(AB264="",AB270=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB270),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I271` = `=IF(OR(D264="",D271=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D271),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O271` = `=IF(OR(J264="",J271=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J271),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U271` = `=IF(OR(P264="",P271=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P271),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA271` = `=IF(OR(V264="",V271=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V271),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG271` = `=IF(OR(AB264="",AB271=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB271),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I272` = `=IF(OR(D264="",D272=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D272),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O272` = `=IF(OR(J264="",J272=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J272),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U272` = `=IF(OR(P264="",P272=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P272),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA272` = `=IF(OR(V264="",V272=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V272),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG272` = `=IF(OR(AB264="",AB272=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB272),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I273` = `=IF(OR(D264="",D273=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D273),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O273` = `=IF(OR(J264="",J273=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J273),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U273` = `=IF(OR(P264="",P273=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P273),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA273` = `=IF(OR(V264="",V273=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V273),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG273` = `=IF(OR(AB264="",AB273=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB273),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I274` = `=IF(OR(D264="",D274=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D274),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O274` = `=IF(OR(J264="",J274=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J274),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U274` = `=IF(OR(P264="",P274=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P274),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA274` = `=IF(OR(V264="",V274=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V274),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG274` = `=IF(OR(AB264="",AB274=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB264),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB274),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM274` = `=AND(COUNTIF(K255:M259,"Mantenido"),OR(COUNTIF(K255:M259,"Sostenimiento Menor"),COUNTIF(K255:M259,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM275` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K255)),OR(P251=1,MAX(I268:I274)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K256)),OR(P251=1,MAX(O268:O274)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K257)),OR(P251=1,MAX(U268:U274)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K258)),OR(P251=1,MAX(AA268:AA274)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K259)),OR(P251=1,MAX(AG268:AG274)=3)))`  *(cached: False)*
+- `AM276` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F260:J262,1,0)),5,IF(I266="",1,SUMPRODUCT(--NOT($O260:$R262=""),--(ISNUMBER(SEARCH($O260:$R262,I266)))))+IF(O266="",1,SUMPRODUCT(--NOT($O260:$R262=""),--(ISNUMBER(SEARCH($O260:$R262,O266)))))+IF(U266="",1,SUMPRODUCT(--NOT($O260:$R262=""),--(ISNUMBER(SEARCH($O260:$R262,U266)))))+IF(AA266="",1,SUMPRODUCT(--NOT($O260:$R262=""),--(ISNUMBER(SEARCH($O260:$R262,AA266)))))+IF(AG266="",1,SUMPRODUCT(--NOT($O260:$R262=""),--(ISNUMBER(SEARCH($O260:$R262,AG266)))))))<5`  *(cached: False)*
+- `AM279` = `=COUNTIF(D255:E259,"Primario")>1`  *(cached: False)*
+- `AM280` = `=SUM(V262:AG262)<>Y260+ABS(AC260)*2/5+IF(S251="Sí",3*P251,0)`  *(cached: False)*
+- `D282` = `=IF(AM272,"Exceso de CM. ","")&IF(AM273,"Efectos o desventajas de nivel excesivo. ","")&IF(AM274,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM275,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM276,"Efectos no compatibles con la atadura elemental. ","")&IF(AM277,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM278,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM279,"Solo un efecto puede ser Primario. ","")&IF(AM280,"La modificación de costes de Ki es incorrecta. ","")&IF(AM281,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM282,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM282` = `=ABS(SUM(N260:N262))>(SUM(N255:N259)-10*Y260+AC260+IF(S251="Sí",10*P251,0)+IF(COUNTIF(K255:M259,"Mantenido")>0,P251*10)+MAX(IF(COUNTIF(K255:M259,"Sostenimiento Menor")>0,P251*20)+IF(COUNTIF(K255:M259,"Sostenimiento Mayor")>0,P251*30)))/2`  *(cached: False)*
+- `D283` = `=IFERROR(VLOOKUP(D264,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J283` = `=IFERROR(VLOOKUP(J264,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P283` = `=IFERROR(VLOOKUP(P264,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V283` = `=IFERROR(VLOOKUP(V264,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB283` = `=IFERROR(VLOOKUP(AB264,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C285` = `="Técnica "&B285`  *(cached: 'Técnica 9')*
+- `U285` = `=MAX(IF(P285=3,60,IF(P285=2,40,20)),MIN(SUM(N289:N296)-10*Y294+AC294+IF(S285="Sí",10*P285,0)+IF(COUNTIF(K289:M293,"Mantenido")>0,P285*10)+MAX(IF(COUNTIF(K289:M293,"Sostenimiento Menor")>0,P285*20)+IF(COUNTIF(K289:M293,"Sostenimiento Mayor")>0,P285*30))))`  *(cached: 20)*
+- `X285` = `=IFERROR(LEFT(AK301&AL301&AM301&AN301&AO301&AP301,LEN(AK301&AL301&AM301&AN301&AO301&AP301)-2),"")`  *(cached: None)*
+- `O289` = `=AS289&" / "&AT289`  *(cached: '0 / 0')*
+- `P289` = `=W289+Y289+AA289+AC289+AE289+AG289&" / "&IF(K289<>"Mantenido",0,SUM(IF($AL289:$AR289='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q289` = `=IFERROR(VLOOKUP(F289,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!A$1)="",COUNTIF(AM289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!A$1)="","",$F289&INDEX($D302:$D308,Tablas!A$1)))`  *(cached: None)*
+- `AM289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!B$1)="",COUNTIF(AN289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!B$1)="","",$F289&INDEX($D302:$D308,Tablas!B$1)))`  *(cached: None)*
+- `AN289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!C$1)="",COUNTIF(AO289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!C$1)="","",$F289&INDEX($D302:$D308,Tablas!C$1)))`  *(cached: None)*
+- `AO289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!D$1)="",COUNTIF(AP289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!D$1)="","",$F289&INDEX($D302:$D308,Tablas!D$1)))`  *(cached: None)*
+- `AP289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!E$1)="",COUNTIF(AQ289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!E$1)="","",$F289&INDEX($D302:$D308,Tablas!E$1)))`  *(cached: None)*
+- `AQ289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!F$1)="",COUNTIF(AR289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!F$1)="","",$F289&INDEX($D302:$D308,Tablas!F$1)))`  *(cached: None)*
+- `AR289` = `=IF(AND(ISNUMBER(MATCH($F289,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D302:$D308,Tablas!G$1)="",COUNTIF(AS289:$AS289,$F289)=0),$F289,IF(INDEX($D302:$D308,Tablas!G$1)="","",$F289&INDEX($D302:$D308,Tablas!G$1)))`  *(cached: None)*
+- `AT289` = `=SUM(IF($AL289:$AR289='Tablas Técnicas'!$L$10:$L$643,IF(D289="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K289="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K289="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P289,2))+AU289+AV289`  *(cached: 0)*
+- `AU289` = `=IFERROR(IF(V289=0,0,VALUE(MID(Q289,SEARCH("AGI",Q289)+4,1))),0)+IFERROR(IF(X289=0,0,VALUE(MID(Q289,SEARCH("CON",Q289)+4,1))),0)+IFERROR(IF(Z289=0,0,VALUE(MID(Q289,SEARCH("DES",Q289)+4,1))),0)+IFERROR(IF(AB289=0,0,VALUE(MID(Q289,SEARCH("FUE",Q289)+4,1))),0)+IFERROR(IF(AD289=0,0,VALUE(MID(Q289,SEARCH("POD",Q289)+4,1))),0)+IFERROR(IF(AF289=0,0,VALUE(MID(Q289,SEARCH("VOL",Q289)+4,1))),0)`  *(cached: 0)*
+- `AV289` = `=(COUNTIF(AL289:AR289,"*Estado añadido:*")-1)*COUNTIF(AL289:AR289,"*Estado añadido:*")`  *(cached: 0)*
+- `AX289` = `=IF(F289="","",F289&" ("&IF(AL289="","",SUBSTITUTE(AL289,F289,"")&", ")&IF(AM289="","",SUBSTITUTE(AM289,F289,"")&", ")&IF(AN289="","",SUBSTITUTE(AN289,F289,"")&", ")&IF(AO289="","",SUBSTITUTE(AO289,F289,"")&", ")&IF(AP289="","",SUBSTITUTE(AP289,F289,"")&", ")&IF(AQ289="","",SUBSTITUTE(AQ289,F289,"")&", ")&IF(AR289="","",SUBSTITUTE(AR289,F289,"")&", ")&IF(OR(K289="",K289="-"),"",K289&", "))`  *(cached: None)*
+- `AY289` = `=IFERROR(LEFT(AX289,LEN(AX289)-2)&"), ","")`  *(cached: None)*
+- `O290` = `=AS290&" / "&AT290`  *(cached: '0 / 0')*
+- `P290` = `=W290+Y290+AA290+AC290+AE290+AG290&" / "&IF(K290<>"Mantenido",0,SUM(IF($AL290:$AR290='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q290` = `=IFERROR(VLOOKUP(F290,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!A$1)="",COUNTIF(AM290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!A$1)="","",$F290&INDEX($J302:$J308,Tablas!A$1)))`  *(cached: None)*
+- `AM290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!B$1)="",COUNTIF(AN290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!B$1)="","",$F290&INDEX($J302:$J308,Tablas!B$1)))`  *(cached: None)*
+- `AN290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!C$1)="",COUNTIF(AO290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!C$1)="","",$F290&INDEX($J302:$J308,Tablas!C$1)))`  *(cached: None)*
+- `AO290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!D$1)="",COUNTIF(AP290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!D$1)="","",$F290&INDEX($J302:$J308,Tablas!D$1)))`  *(cached: None)*
+- `AP290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!E$1)="",COUNTIF(AQ290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!E$1)="","",$F290&INDEX($J302:$J308,Tablas!E$1)))`  *(cached: None)*
+- `AQ290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!F$1)="",COUNTIF(AR290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!F$1)="","",$F290&INDEX($J302:$J308,Tablas!F$1)))`  *(cached: None)*
+- `AR290` = `=IF(AND(ISNUMBER(MATCH($F290,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J302:$J308,Tablas!G$1)="",COUNTIF(AS290:$AS290,$F290)=0),$F290,IF(INDEX($J302:$J308,Tablas!G$1)="","",$F290&INDEX($J302:$J308,Tablas!G$1)))`  *(cached: None)*
+- `AT290` = `=SUM(IF($AL290:$AR290='Tablas Técnicas'!$L$10:$L$643,IF(D290="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K290="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K290="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P290,2))+AU290+AV290`  *(cached: 0)*
+- `AU290` = `=IFERROR(IF(V290=0,0,VALUE(MID(Q290,SEARCH("AGI",Q290)+4,1))),0)+IFERROR(IF(X290=0,0,VALUE(MID(Q290,SEARCH("CON",Q290)+4,1))),0)+IFERROR(IF(Z290=0,0,VALUE(MID(Q290,SEARCH("DES",Q290)+4,1))),0)+IFERROR(IF(AB290=0,0,VALUE(MID(Q290,SEARCH("FUE",Q290)+4,1))),0)+IFERROR(IF(AD290=0,0,VALUE(MID(Q290,SEARCH("POD",Q290)+4,1))),0)+IFERROR(IF(AF290=0,0,VALUE(MID(Q290,SEARCH("VOL",Q290)+4,1))),0)`  *(cached: 0)*
+- `AV290` = `=(COUNTIF(AL290:AR290,"*Estado añadido:*")-1)*COUNTIF(AL290:AR290,"*Estado añadido:*")`  *(cached: 0)*
+- `AX290` = `=IF(F290="","",F290&" ("&IF(AL290="","",SUBSTITUTE(AL290,F290,"")&", ")&IF(AM290="","",SUBSTITUTE(AM290,F290,"")&", ")&IF(AN290="","",SUBSTITUTE(AN290,F290,"")&", ")&IF(AO290="","",SUBSTITUTE(AO290,F290,"")&", ")&IF(AP290="","",SUBSTITUTE(AP290,F290,"")&", ")&IF(AQ290="","",SUBSTITUTE(AQ290,F290,"")&", ")&IF(AR290="","",SUBSTITUTE(AR290,F290,"")&", ")&IF(OR(K290="",K290="-"),"",K290&", "))`  *(cached: None)*
+- `AY290` = `=IFERROR(LEFT(AX290,LEN(AX290)-2)&"), ","")`  *(cached: None)*
+- `O291` = `=AS291&" / "&AT291`  *(cached: '0 / 0')*
+- `P291` = `=W291+Y291+AA291+AC291+AE291+AG291&" / "&IF(K291<>"Mantenido",0,SUM(IF($AL291:$AR291='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q291` = `=IFERROR(VLOOKUP(F291,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!A$1)="",COUNTIF(AM291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!A$1)="","",$F291&INDEX($P302:$P308,Tablas!A$1)))`  *(cached: None)*
+- `AM291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!B$1)="",COUNTIF(AN291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!B$1)="","",$F291&INDEX($P302:$P308,Tablas!B$1)))`  *(cached: None)*
+- `AN291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!C$1)="",COUNTIF(AO291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!C$1)="","",$F291&INDEX($P302:$P308,Tablas!C$1)))`  *(cached: None)*
+- `AO291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!D$1)="",COUNTIF(AP291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!D$1)="","",$F291&INDEX($P302:$P308,Tablas!D$1)))`  *(cached: None)*
+- `AP291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!E$1)="",COUNTIF(AQ291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!E$1)="","",$F291&INDEX($P302:$P308,Tablas!E$1)))`  *(cached: None)*
+- `AQ291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!F$1)="",COUNTIF(AR291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!F$1)="","",$F291&INDEX($P302:$P308,Tablas!F$1)))`  *(cached: None)*
+- `AR291` = `=IF(AND(ISNUMBER(MATCH($F291,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P302:$P308,Tablas!G$1)="",COUNTIF(AS291:$AS291,$F291)=0),$F291,IF(INDEX($P302:$P308,Tablas!G$1)="","",$F291&INDEX($P302:$P308,Tablas!G$1)))`  *(cached: None)*
+- `AT291` = `=SUM(IF($AL291:$AR291='Tablas Técnicas'!$L$10:$L$643,IF(D291="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K291="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K291="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P291,2))+AU291+AV291`  *(cached: 0)*
+- `AU291` = `=IFERROR(IF(V291=0,0,VALUE(MID(Q291,SEARCH("AGI",Q291)+4,1))),0)+IFERROR(IF(X291=0,0,VALUE(MID(Q291,SEARCH("CON",Q291)+4,1))),0)+IFERROR(IF(Z291=0,0,VALUE(MID(Q291,SEARCH("DES",Q291)+4,1))),0)+IFERROR(IF(AB291=0,0,VALUE(MID(Q291,SEARCH("FUE",Q291)+4,1))),0)+IFERROR(IF(AD291=0,0,VALUE(MID(Q291,SEARCH("POD",Q291)+4,1))),0)+IFERROR(IF(AF291=0,0,VALUE(MID(Q291,SEARCH("VOL",Q291)+4,1))),0)`  *(cached: 0)*
+- `AV291` = `=(COUNTIF(AL291:AR291,"*Estado añadido:*")-1)*COUNTIF(AL291:AR291,"*Estado añadido:*")`  *(cached: 0)*
+- `AX291` = `=IF(F291="","",F291&" ("&IF(AL291="","",SUBSTITUTE(AL291,F291,"")&", ")&IF(AM291="","",SUBSTITUTE(AM291,F291,"")&", ")&IF(AN291="","",SUBSTITUTE(AN291,F291,"")&", ")&IF(AO291="","",SUBSTITUTE(AO291,F291,"")&", ")&IF(AP291="","",SUBSTITUTE(AP291,F291,"")&", ")&IF(AQ291="","",SUBSTITUTE(AQ291,F291,"")&", ")&IF(AR291="","",SUBSTITUTE(AR291,F291,"")&", ")&IF(OR(K291="",K291="-"),"",K291&", "))`  *(cached: None)*
+- `AY291` = `=IFERROR(LEFT(AX291,LEN(AX291)-2)&"), ","")`  *(cached: None)*
+- `O292` = `=AS292&" / "&AT292`  *(cached: '0 / 0')*
+- `P292` = `=W292+Y292+AA292+AC292+AE292+AG292&" / "&IF(K292<>"Mantenido",0,SUM(IF($AL292:$AR292='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q292` = `=IFERROR(VLOOKUP(F292,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!A$1)="",COUNTIF(AM292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!A$1)="","",$F292&INDEX($V302:$V308,Tablas!A$1)))`  *(cached: None)*
+- `AM292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!B$1)="",COUNTIF(AN292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!B$1)="","",$F292&INDEX($V302:$V308,Tablas!B$1)))`  *(cached: None)*
+- `AN292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!C$1)="",COUNTIF(AO292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!C$1)="","",$F292&INDEX($V302:$V308,Tablas!C$1)))`  *(cached: None)*
+- `AO292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!D$1)="",COUNTIF(AP292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!D$1)="","",$F292&INDEX($V302:$V308,Tablas!D$1)))`  *(cached: None)*
+- `AP292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!E$1)="",COUNTIF(AQ292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!E$1)="","",$F292&INDEX($V302:$V308,Tablas!E$1)))`  *(cached: None)*
+- `AQ292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!F$1)="",COUNTIF(AR292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!F$1)="","",$F292&INDEX($V302:$V308,Tablas!F$1)))`  *(cached: None)*
+- `AR292` = `=IF(AND(ISNUMBER(MATCH($F292,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V302:$V308,Tablas!G$1)="",COUNTIF(AS292:$AS292,$F292)=0),$F292,IF(INDEX($V302:$V308,Tablas!G$1)="","",$F292&INDEX($V302:$V308,Tablas!G$1)))`  *(cached: None)*
+- `AT292` = `=SUM(IF($AL292:$AR292='Tablas Técnicas'!$L$10:$L$643,IF(D292="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K292="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K292="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P292,2))+AU292+AV292`  *(cached: 0)*
+- `AU292` = `=IFERROR(IF(V292=0,0,VALUE(MID(Q292,SEARCH("AGI",Q292)+4,1))),0)+IFERROR(IF(X292=0,0,VALUE(MID(Q292,SEARCH("CON",Q292)+4,1))),0)+IFERROR(IF(Z292=0,0,VALUE(MID(Q292,SEARCH("DES",Q292)+4,1))),0)+IFERROR(IF(AB292=0,0,VALUE(MID(Q292,SEARCH("FUE",Q292)+4,1))),0)+IFERROR(IF(AD292=0,0,VALUE(MID(Q292,SEARCH("POD",Q292)+4,1))),0)+IFERROR(IF(AF292=0,0,VALUE(MID(Q292,SEARCH("VOL",Q292)+4,1))),0)`  *(cached: 0)*
+- `AV292` = `=(COUNTIF(AL292:AR292,"*Estado añadido:*")-1)*COUNTIF(AL292:AR292,"*Estado añadido:*")`  *(cached: 0)*
+- `AX292` = `=IF(F292="","",F292&" ("&IF(AL292="","",SUBSTITUTE(AL292,F292,"")&", ")&IF(AM292="","",SUBSTITUTE(AM292,F292,"")&", ")&IF(AN292="","",SUBSTITUTE(AN292,F292,"")&", ")&IF(AO292="","",SUBSTITUTE(AO292,F292,"")&", ")&IF(AP292="","",SUBSTITUTE(AP292,F292,"")&", ")&IF(AQ292="","",SUBSTITUTE(AQ292,F292,"")&", ")&IF(AR292="","",SUBSTITUTE(AR292,F292,"")&", ")&IF(OR(K292="",K292="-"),"",K292&", "))`  *(cached: None)*
+- `AY292` = `=IFERROR(LEFT(AX292,LEN(AX292)-2)&"), ","")`  *(cached: None)*
+- `O293` = `=AS293&" / "&AT293`  *(cached: '0 / 0')*
+- `P293` = `=W293+Y293+AA293+AC293+AE293+AG293&" / "&IF(K293<>"Mantenido",0,SUM(IF($AL293:$AR293='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q293` = `=IFERROR(VLOOKUP(F293,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!A$1)="",COUNTIF(AM293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!A$1)="","",$F293&INDEX($AB302:$AB308,Tablas!A$1)))`  *(cached: None)*
+- `AM293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!B$1)="",COUNTIF(AN293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!B$1)="","",$F293&INDEX($AB302:$AB308,Tablas!B$1)))`  *(cached: None)*
+- `AN293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!C$1)="",COUNTIF(AO293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!C$1)="","",$F293&INDEX($AB302:$AB308,Tablas!C$1)))`  *(cached: None)*
+- `AO293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!D$1)="",COUNTIF(AP293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!D$1)="","",$F293&INDEX($AB302:$AB308,Tablas!D$1)))`  *(cached: None)*
+- `AP293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!E$1)="",COUNTIF(AQ293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!E$1)="","",$F293&INDEX($AB302:$AB308,Tablas!E$1)))`  *(cached: None)*
+- `AQ293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!F$1)="",COUNTIF(AR293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!F$1)="","",$F293&INDEX($AB302:$AB308,Tablas!F$1)))`  *(cached: None)*
+- `AR293` = `=IF(AND(ISNUMBER(MATCH($F293,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB302:$AB308,Tablas!G$1)="",COUNTIF(AS293:$AS293,$F293)=0),$F293,IF(INDEX($AB302:$AB308,Tablas!G$1)="","",$F293&INDEX($AB302:$AB308,Tablas!G$1)))`  *(cached: None)*
+- `AT293` = `=SUM(IF($AL293:$AR293='Tablas Técnicas'!$L$10:$L$643,IF(D293="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K293="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K293="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P293,2))+AU293+AV293`  *(cached: 0)*
+- `AU293` = `=IFERROR(IF(V293=0,0,VALUE(MID(Q293,SEARCH("AGI",Q293)+4,1))),0)+IFERROR(IF(X293=0,0,VALUE(MID(Q293,SEARCH("CON",Q293)+4,1))),0)+IFERROR(IF(Z293=0,0,VALUE(MID(Q293,SEARCH("DES",Q293)+4,1))),0)+IFERROR(IF(AB293=0,0,VALUE(MID(Q293,SEARCH("FUE",Q293)+4,1))),0)+IFERROR(IF(AD293=0,0,VALUE(MID(Q293,SEARCH("POD",Q293)+4,1))),0)+IFERROR(IF(AF293=0,0,VALUE(MID(Q293,SEARCH("VOL",Q293)+4,1))),0)`  *(cached: 0)*
+- `AV293` = `=(COUNTIF(AL293:AR293,"*Estado añadido:*")-1)*COUNTIF(AL293:AR293,"*Estado añadido:*")`  *(cached: 0)*
+- `AX293` = `=IF(F293="","",F293&" ("&IF(AL293="","",SUBSTITUTE(AL293,F293,"")&", ")&IF(AM293="","",SUBSTITUTE(AM293,F293,"")&", ")&IF(AN293="","",SUBSTITUTE(AN293,F293,"")&", ")&IF(AO293="","",SUBSTITUTE(AO293,F293,"")&", ")&IF(AP293="","",SUBSTITUTE(AP293,F293,"")&", ")&IF(AQ293="","",SUBSTITUTE(AQ293,F293,"")&", ")&IF(AR293="","",SUBSTITUTE(AR293,F293,"")&", ")&IF(OR(K293="",K293="-"),"",K293&", "))`  *(cached: None)*
+- `AY293` = `=IFERROR(LEFT(AX293,LEN(AX293)-2)&"), ","")`  *(cached: None)*
+- `N294` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F294&K294,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S294` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F294&K294,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U294` = `=IFERROR("("&VLOOKUP(F294,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD294` = `="Ki sin repartir: "&AL302-AL303&IF(AM302=0,""," ("&AM302-AM303&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY294` = `=IF(F294="","",F294&IF(K294="",""," ("&IF(F294="Atadura Elemental",O294&IF(Q294="","",", "&Q294),K294)&")")&", ")`  *(cached: None)*
+- `N295` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F295&K295,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S295` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F295&K295,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U295` = `=IFERROR("("&VLOOKUP(F295,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V295` = `="Mod. "&V287`  *(cached: 'Mod. AGI')*
+- `X295` = `="Mod. "&X287`  *(cached: 'Mod. CON')*
+- `Z295` = `="Mod. "&Z287`  *(cached: 'Mod. DES')*
+- `AB295` = `="Mod. "&AB287`  *(cached: 'Mod. FUE')*
+- `AD295` = `="Mod. "&AD287`  *(cached: 'Mod. POD')*
+- `AF295` = `="Mod. "&AF287`  *(cached: 'Mod. VOL')*
+- `AY295` = `=IF(F295="","",F295&IF(K295="",""," ("&IF(F295="Atadura Elemental",O295&IF(Q295="","",", "&Q295),K295)&")")&", ")`  *(cached: None)*
+- `N296` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F296&K296,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S296` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F296&K296,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U296` = `=IFERROR("("&VLOOKUP(F296,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY296` = `=IF(F296="","",F296&IF(K296="",""," ("&IF(F296="Atadura Elemental",O296&IF(Q296="","",", "&Q296),K296)&")")&", ")`  *(cached: None)*
+- `D298` = `=IF(F289="","",F289)`  *(cached: None)*
+- `J298` = `=IF(F290="","",F290)`  *(cached: None)*
+- `P298` = `=IF(F291="","",F291)`  *(cached: None)*
+- `V298` = `=IF(F292="","",F292)`  *(cached: None)*
+- `AB298` = `=IF(F293="","",F293)`  *(cached: None)*
+- `E299` = `=IFERROR(VLOOKUP(D298,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I299` = `=IFERROR(VLOOKUP(D298,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K299` = `=IFERROR(VLOOKUP(J298,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O299` = `=IFERROR(VLOOKUP(J298,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q299` = `=IFERROR(VLOOKUP(P298,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U299` = `=IFERROR(VLOOKUP(P298,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W299` = `=IFERROR(VLOOKUP(V298,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA299` = `=IFERROR(VLOOKUP(V298,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC299` = `=IFERROR(VLOOKUP(AB298,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG299` = `=IFERROR(VLOOKUP(AB298,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I300` = `=IFERROR(IF(D298="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D302,'Tablas Técnicas'!$O$100:$O$105,1,0))),D302,"Variable"),VLOOKUP(D298,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O300` = `=IFERROR(IF(J298="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J302,'Tablas Técnicas'!$O$100:$O$105,1,0))),J302,"Variable"),VLOOKUP(J298,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U300` = `=IFERROR(IF(P298="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P302,'Tablas Técnicas'!$O$100:$O$105,1,0))),P302,"Variable"),VLOOKUP(P298,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA300` = `=IFERROR(IF(V298="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V302,'Tablas Técnicas'!$O$100:$O$105,1,0))),V302,"Variable"),VLOOKUP(V298,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG300` = `=IFERROR(IF(AB298="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB302,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB302,"Variable"),VLOOKUP(AB298,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK301` = `=IF(V287="","",IF(SUM(V289:V293)=0,"",V287&" "&SUM(V289:V293)+V296&IF(SUM(W289:W293)=0,""," ("&SUM(W289:W293)&")")&", "))`  *(cached: None)*
+- `AL301` = `=IF(X287="","",IF(SUM(X289:X293)=0,"",X287&" "&SUM(X289:X293)+X296&IF(SUM(Y289:Y293)=0,""," ("&SUM(Y289:Y293)&")")&", "))`  *(cached: None)*
+- `AM301` = `=IF(Z287="","",IF(SUM(Z289:Z293)=0,"",Z287&" "&SUM(Z289:Z293)+Z296&IF(SUM(AA289:AA293)=0,""," ("&SUM(AA289:AA293)&")")&", "))`  *(cached: None)*
+- `AN301` = `=IF(AB287="","",IF(SUM(AB289:AB293)=0,"",AB287&" "&SUM(AB289:AB293)+AB296&IF(SUM(AC289:AC293)=0,""," ("&SUM(AC289:AC293)&")")&", "))`  *(cached: None)*
+- `AO301` = `=IF(AD287="","",IF(SUM(AD289:AD293)=0,"",AD287&" "&SUM(AD289:AD293)+AD296&IF(SUM(AE289:AE293)=0,""," ("&SUM(AE289:AE293)&")")&", "))`  *(cached: None)*
+- `AP301` = `=IF(AF287="","",IF(SUM(AF289:AF293)=0,"",AF287&" "&SUM(AF289:AF293)+AF296&IF(SUM(AG289:AG293)=0,""," ("&SUM(AG289:AG293)&")")&", "))`  *(cached: None)*
+- `I302` = `=IF(OR(D298="",D302=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D302),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O302` = `=IF(OR(J298="",J302=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J302),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U302` = `=IF(OR(P298="",P302=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P302),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA302` = `=IF(OR(V298="",V302=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V302),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG302` = `=IF(OR(AB298="",AB302=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB302),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL302` = `=MAX(0,SUM(AT289:AT293)+ABS($AC294*2/5))+IF(AM311,0,Y294)+IF(S285="Sí",3*P285,0)`  *(cached: 0)*
+- `AM302` = `=IF(ISNUMBER(SEARCH("Mantenido",K289&K290&K291&K292&K293)),MAX(0,SUM(VALUE(RIGHT($P289:$P293,2)))),0)`  *(cached: 0)*
+- `I303` = `=IF(OR(D298="",D303=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D303),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O303` = `=IF(OR(J298="",J303=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J303),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U303` = `=IF(OR(P298="",P303=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P303),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA303` = `=IF(OR(V298="",V303=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V303),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG303` = `=IF(OR(AB298="",AB303=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB303),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I304` = `=IF(OR(D298="",D304=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D304),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O304` = `=IF(OR(J298="",J304=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J304),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U304` = `=IF(OR(P298="",P304=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P304),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA304` = `=IF(OR(V298="",V304=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V304),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG304` = `=IF(OR(AB298="",AB304=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB304),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I305` = `=IF(OR(D298="",D305=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D305),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O305` = `=IF(OR(J298="",J305=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J305),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U305` = `=IF(OR(P298="",P305=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P305),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA305` = `=IF(OR(V298="",V305=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V305),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG305` = `=IF(OR(AB298="",AB305=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB305),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I306` = `=IF(OR(D298="",D306=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D306),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O306` = `=IF(OR(J298="",J306=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J306),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U306` = `=IF(OR(P298="",P306=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P306),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA306` = `=IF(OR(V298="",V306=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V306),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG306` = `=IF(OR(AB298="",AB306=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB306),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I307` = `=IF(OR(D298="",D307=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D307),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O307` = `=IF(OR(J298="",J307=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J307),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U307` = `=IF(OR(P298="",P307=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P307),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA307` = `=IF(OR(V298="",V307=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V307),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG307` = `=IF(OR(AB298="",AB307=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB307),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I308` = `=IF(OR(D298="",D308=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D308),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O308` = `=IF(OR(J298="",J308=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J308),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U308` = `=IF(OR(P298="",P308=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P308),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA308` = `=IF(OR(V298="",V308=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V308),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG308` = `=IF(OR(AB298="",AB308=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB298),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB308),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM308` = `=AND(COUNTIF(K289:M293,"Mantenido"),OR(COUNTIF(K289:M293,"Sostenimiento Menor"),COUNTIF(K289:M293,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM309` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K289)),OR(P285=1,MAX(I302:I308)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K290)),OR(P285=1,MAX(O302:O308)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K291)),OR(P285=1,MAX(U302:U308)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K292)),OR(P285=1,MAX(AA302:AA308)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K293)),OR(P285=1,MAX(AG302:AG308)=3)))`  *(cached: False)*
+- `AM310` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F294:J296,1,0)),5,IF(I300="",1,SUMPRODUCT(--NOT($O294:$R296=""),--(ISNUMBER(SEARCH($O294:$R296,I300)))))+IF(O300="",1,SUMPRODUCT(--NOT($O294:$R296=""),--(ISNUMBER(SEARCH($O294:$R296,O300)))))+IF(U300="",1,SUMPRODUCT(--NOT($O294:$R296=""),--(ISNUMBER(SEARCH($O294:$R296,U300)))))+IF(AA300="",1,SUMPRODUCT(--NOT($O294:$R296=""),--(ISNUMBER(SEARCH($O294:$R296,AA300)))))+IF(AG300="",1,SUMPRODUCT(--NOT($O294:$R296=""),--(ISNUMBER(SEARCH($O294:$R296,AG300)))))))<5`  *(cached: False)*
+- `AM313` = `=COUNTIF(D289:E293,"Primario")>1`  *(cached: False)*
+- `AM314` = `=SUM(V296:AG296)<>Y294+ABS(AC294)*2/5+IF(S285="Sí",3*P285,0)`  *(cached: False)*
+- `D316` = `=IF(AM306,"Exceso de CM. ","")&IF(AM307,"Efectos o desventajas de nivel excesivo. ","")&IF(AM308,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM309,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM310,"Efectos no compatibles con la atadura elemental. ","")&IF(AM311,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM312,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM313,"Solo un efecto puede ser Primario. ","")&IF(AM314,"La modificación de costes de Ki es incorrecta. ","")&IF(AM315,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM316,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM316` = `=ABS(SUM(N294:N296))>(SUM(N289:N293)-10*Y294+AC294+IF(S285="Sí",10*P285,0)+IF(COUNTIF(K289:M293,"Mantenido")>0,P285*10)+MAX(IF(COUNTIF(K289:M293,"Sostenimiento Menor")>0,P285*20)+IF(COUNTIF(K289:M293,"Sostenimiento Mayor")>0,P285*30)))/2`  *(cached: False)*
+- `D317` = `=IFERROR(VLOOKUP(D298,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J317` = `=IFERROR(VLOOKUP(J298,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P317` = `=IFERROR(VLOOKUP(P298,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V317` = `=IFERROR(VLOOKUP(V298,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB317` = `=IFERROR(VLOOKUP(AB298,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `C319` = `="Técnica "&B319`  *(cached: 'Técnica 10')*
+- `U319` = `=MAX(IF(P319=3,60,IF(P319=2,40,20)),MIN(SUM(N323:N330)-10*Y328+AC328+IF(S319="Sí",10*P319,0)+IF(COUNTIF(K323:M327,"Mantenido")>0,P319*10)+MAX(IF(COUNTIF(K323:M327,"Sostenimiento Menor")>0,P319*20)+IF(COUNTIF(K323:M327,"Sostenimiento Mayor")>0,P319*30))))`  *(cached: 20)*
+- `X319` = `=IFERROR(LEFT(AK335&AL335&AM335&AN335&AO335&AP335,LEN(AK335&AL335&AM335&AN335&AO335&AP335)-2),"")`  *(cached: None)*
+- `O323` = `=AS323&" / "&AT323`  *(cached: '0 / 0')*
+- `P323` = `=W323+Y323+AA323+AC323+AE323+AG323&" / "&IF(K323<>"Mantenido",0,SUM(IF($AL323:$AR323='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q323` = `=IFERROR(VLOOKUP(F323,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!A$1)="",COUNTIF(AM323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!A$1)="","",$F323&INDEX($D336:$D342,Tablas!A$1)))`  *(cached: None)*
+- `AM323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!B$1)="",COUNTIF(AN323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!B$1)="","",$F323&INDEX($D336:$D342,Tablas!B$1)))`  *(cached: None)*
+- `AN323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!C$1)="",COUNTIF(AO323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!C$1)="","",$F323&INDEX($D336:$D342,Tablas!C$1)))`  *(cached: None)*
+- `AO323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!D$1)="",COUNTIF(AP323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!D$1)="","",$F323&INDEX($D336:$D342,Tablas!D$1)))`  *(cached: None)*
+- `AP323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!E$1)="",COUNTIF(AQ323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!E$1)="","",$F323&INDEX($D336:$D342,Tablas!E$1)))`  *(cached: None)*
+- `AQ323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!F$1)="",COUNTIF(AR323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!F$1)="","",$F323&INDEX($D336:$D342,Tablas!F$1)))`  *(cached: None)*
+- `AR323` = `=IF(AND(ISNUMBER(MATCH($F323,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($D336:$D342,Tablas!G$1)="",COUNTIF(AS323:$AS323,$F323)=0),$F323,IF(INDEX($D336:$D342,Tablas!G$1)="","",$F323&INDEX($D336:$D342,Tablas!G$1)))`  *(cached: None)*
+- `AT323` = `=SUM(IF($AL323:$AR323='Tablas Técnicas'!$L$10:$L$643,IF(D323="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K323="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K323="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P323,2))+AU323+AV323`  *(cached: 0)*
+- `AU323` = `=IFERROR(IF(V323=0,0,VALUE(MID(Q323,SEARCH("AGI",Q323)+4,1))),0)+IFERROR(IF(X323=0,0,VALUE(MID(Q323,SEARCH("CON",Q323)+4,1))),0)+IFERROR(IF(Z323=0,0,VALUE(MID(Q323,SEARCH("DES",Q323)+4,1))),0)+IFERROR(IF(AB323=0,0,VALUE(MID(Q323,SEARCH("FUE",Q323)+4,1))),0)+IFERROR(IF(AD323=0,0,VALUE(MID(Q323,SEARCH("POD",Q323)+4,1))),0)+IFERROR(IF(AF323=0,0,VALUE(MID(Q323,SEARCH("VOL",Q323)+4,1))),0)`  *(cached: 0)*
+- `AV323` = `=(COUNTIF(AL323:AR323,"*Estado añadido:*")-1)*COUNTIF(AL323:AR323,"*Estado añadido:*")`  *(cached: 0)*
+- `AX323` = `=IF(F323="","",F323&" ("&IF(AL323="","",SUBSTITUTE(AL323,F323,"")&", ")&IF(AM323="","",SUBSTITUTE(AM323,F323,"")&", ")&IF(AN323="","",SUBSTITUTE(AN323,F323,"")&", ")&IF(AO323="","",SUBSTITUTE(AO323,F323,"")&", ")&IF(AP323="","",SUBSTITUTE(AP323,F323,"")&", ")&IF(AQ323="","",SUBSTITUTE(AQ323,F323,"")&", ")&IF(AR323="","",SUBSTITUTE(AR323,F323,"")&", ")&IF(OR(K323="",K323="-"),"",K323&", "))`  *(cached: None)*
+- `AY323` = `=IFERROR(LEFT(AX323,LEN(AX323)-2)&"), ","")`  *(cached: None)*
+- `O324` = `=AS324&" / "&AT324`  *(cached: '0 / 0')*
+- `P324` = `=W324+Y324+AA324+AC324+AE324+AG324&" / "&IF(K324<>"Mantenido",0,SUM(IF($AL324:$AR324='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q324` = `=IFERROR(VLOOKUP(F324,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!A$1)="",COUNTIF(AM324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!A$1)="","",$F324&INDEX($J336:$J342,Tablas!A$1)))`  *(cached: None)*
+- `AM324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!B$1)="",COUNTIF(AN324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!B$1)="","",$F324&INDEX($J336:$J342,Tablas!B$1)))`  *(cached: None)*
+- `AN324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!C$1)="",COUNTIF(AO324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!C$1)="","",$F324&INDEX($J336:$J342,Tablas!C$1)))`  *(cached: None)*
+- `AO324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!D$1)="",COUNTIF(AP324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!D$1)="","",$F324&INDEX($J336:$J342,Tablas!D$1)))`  *(cached: None)*
+- `AP324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!E$1)="",COUNTIF(AQ324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!E$1)="","",$F324&INDEX($J336:$J342,Tablas!E$1)))`  *(cached: None)*
+- `AQ324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!F$1)="",COUNTIF(AR324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!F$1)="","",$F324&INDEX($J336:$J342,Tablas!F$1)))`  *(cached: None)*
+- `AR324` = `=IF(AND(ISNUMBER(MATCH($F324,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($J336:$J342,Tablas!G$1)="",COUNTIF(AS324:$AS324,$F324)=0),$F324,IF(INDEX($J336:$J342,Tablas!G$1)="","",$F324&INDEX($J336:$J342,Tablas!G$1)))`  *(cached: None)*
+- `AT324` = `=SUM(IF($AL324:$AR324='Tablas Técnicas'!$L$10:$L$643,IF(D324="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K324="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K324="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P324,2))+AU324+AV324`  *(cached: 0)*
+- `AU324` = `=IFERROR(IF(V324=0,0,VALUE(MID(Q324,SEARCH("AGI",Q324)+4,1))),0)+IFERROR(IF(X324=0,0,VALUE(MID(Q324,SEARCH("CON",Q324)+4,1))),0)+IFERROR(IF(Z324=0,0,VALUE(MID(Q324,SEARCH("DES",Q324)+4,1))),0)+IFERROR(IF(AB324=0,0,VALUE(MID(Q324,SEARCH("FUE",Q324)+4,1))),0)+IFERROR(IF(AD324=0,0,VALUE(MID(Q324,SEARCH("POD",Q324)+4,1))),0)+IFERROR(IF(AF324=0,0,VALUE(MID(Q324,SEARCH("VOL",Q324)+4,1))),0)`  *(cached: 0)*
+- `AV324` = `=(COUNTIF(AL324:AR324,"*Estado añadido:*")-1)*COUNTIF(AL324:AR324,"*Estado añadido:*")`  *(cached: 0)*
+- `AX324` = `=IF(F324="","",F324&" ("&IF(AL324="","",SUBSTITUTE(AL324,F324,"")&", ")&IF(AM324="","",SUBSTITUTE(AM324,F324,"")&", ")&IF(AN324="","",SUBSTITUTE(AN324,F324,"")&", ")&IF(AO324="","",SUBSTITUTE(AO324,F324,"")&", ")&IF(AP324="","",SUBSTITUTE(AP324,F324,"")&", ")&IF(AQ324="","",SUBSTITUTE(AQ324,F324,"")&", ")&IF(AR324="","",SUBSTITUTE(AR324,F324,"")&", ")&IF(OR(K324="",K324="-"),"",K324&", "))`  *(cached: None)*
+- `AY324` = `=IFERROR(LEFT(AX324,LEN(AX324)-2)&"), ","")`  *(cached: None)*
+- `O325` = `=AS325&" / "&AT325`  *(cached: '0 / 0')*
+- `P325` = `=W325+Y325+AA325+AC325+AE325+AG325&" / "&IF(K325<>"Mantenido",0,SUM(IF($AL325:$AR325='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q325` = `=IFERROR(VLOOKUP(F325,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!A$1)="",COUNTIF(AM325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!A$1)="","",$F325&INDEX($P336:$P342,Tablas!A$1)))`  *(cached: None)*
+- `AM325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!B$1)="",COUNTIF(AN325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!B$1)="","",$F325&INDEX($P336:$P342,Tablas!B$1)))`  *(cached: None)*
+- `AN325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!C$1)="",COUNTIF(AO325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!C$1)="","",$F325&INDEX($P336:$P342,Tablas!C$1)))`  *(cached: None)*
+- `AO325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!D$1)="",COUNTIF(AP325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!D$1)="","",$F325&INDEX($P336:$P342,Tablas!D$1)))`  *(cached: None)*
+- `AP325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!E$1)="",COUNTIF(AQ325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!E$1)="","",$F325&INDEX($P336:$P342,Tablas!E$1)))`  *(cached: None)*
+- `AQ325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!F$1)="",COUNTIF(AR325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!F$1)="","",$F325&INDEX($P336:$P342,Tablas!F$1)))`  *(cached: None)*
+- `AR325` = `=IF(AND(ISNUMBER(MATCH($F325,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($P336:$P342,Tablas!G$1)="",COUNTIF(AS325:$AS325,$F325)=0),$F325,IF(INDEX($P336:$P342,Tablas!G$1)="","",$F325&INDEX($P336:$P342,Tablas!G$1)))`  *(cached: None)*
+- `AT325` = `=SUM(IF($AL325:$AR325='Tablas Técnicas'!$L$10:$L$643,IF(D325="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K325="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K325="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P325,2))+AU325+AV325`  *(cached: 0)*
+- `AU325` = `=IFERROR(IF(V325=0,0,VALUE(MID(Q325,SEARCH("AGI",Q325)+4,1))),0)+IFERROR(IF(X325=0,0,VALUE(MID(Q325,SEARCH("CON",Q325)+4,1))),0)+IFERROR(IF(Z325=0,0,VALUE(MID(Q325,SEARCH("DES",Q325)+4,1))),0)+IFERROR(IF(AB325=0,0,VALUE(MID(Q325,SEARCH("FUE",Q325)+4,1))),0)+IFERROR(IF(AD325=0,0,VALUE(MID(Q325,SEARCH("POD",Q325)+4,1))),0)+IFERROR(IF(AF325=0,0,VALUE(MID(Q325,SEARCH("VOL",Q325)+4,1))),0)`  *(cached: 0)*
+- `AV325` = `=(COUNTIF(AL325:AR325,"*Estado añadido:*")-1)*COUNTIF(AL325:AR325,"*Estado añadido:*")`  *(cached: 0)*
+- `AX325` = `=IF(F325="","",F325&" ("&IF(AL325="","",SUBSTITUTE(AL325,F325,"")&", ")&IF(AM325="","",SUBSTITUTE(AM325,F325,"")&", ")&IF(AN325="","",SUBSTITUTE(AN325,F325,"")&", ")&IF(AO325="","",SUBSTITUTE(AO325,F325,"")&", ")&IF(AP325="","",SUBSTITUTE(AP325,F325,"")&", ")&IF(AQ325="","",SUBSTITUTE(AQ325,F325,"")&", ")&IF(AR325="","",SUBSTITUTE(AR325,F325,"")&", ")&IF(OR(K325="",K325="-"),"",K325&", "))`  *(cached: None)*
+- `AY325` = `=IFERROR(LEFT(AX325,LEN(AX325)-2)&"), ","")`  *(cached: None)*
+- `O326` = `=AS326&" / "&AT326`  *(cached: '0 / 0')*
+- `P326` = `=W326+Y326+AA326+AC326+AE326+AG326&" / "&IF(K326<>"Mantenido",0,SUM(IF($AL326:$AR326='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q326` = `=IFERROR(VLOOKUP(F326,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!A$1)="",COUNTIF(AM326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!A$1)="","",$F326&INDEX($V336:$V342,Tablas!A$1)))`  *(cached: None)*
+- `AM326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!B$1)="",COUNTIF(AN326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!B$1)="","",$F326&INDEX($V336:$V342,Tablas!B$1)))`  *(cached: None)*
+- `AN326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!C$1)="",COUNTIF(AO326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!C$1)="","",$F326&INDEX($V336:$V342,Tablas!C$1)))`  *(cached: None)*
+- `AO326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!D$1)="",COUNTIF(AP326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!D$1)="","",$F326&INDEX($V336:$V342,Tablas!D$1)))`  *(cached: None)*
+- `AP326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!E$1)="",COUNTIF(AQ326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!E$1)="","",$F326&INDEX($V336:$V342,Tablas!E$1)))`  *(cached: None)*
+- `AQ326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!F$1)="",COUNTIF(AR326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!F$1)="","",$F326&INDEX($V336:$V342,Tablas!F$1)))`  *(cached: None)*
+- `AR326` = `=IF(AND(ISNUMBER(MATCH($F326,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($V336:$V342,Tablas!G$1)="",COUNTIF(AS326:$AS326,$F326)=0),$F326,IF(INDEX($V336:$V342,Tablas!G$1)="","",$F326&INDEX($V336:$V342,Tablas!G$1)))`  *(cached: None)*
+- `AT326` = `=SUM(IF($AL326:$AR326='Tablas Técnicas'!$L$10:$L$643,IF(D326="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K326="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K326="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P326,2))+AU326+AV326`  *(cached: 0)*
+- `AU326` = `=IFERROR(IF(V326=0,0,VALUE(MID(Q326,SEARCH("AGI",Q326)+4,1))),0)+IFERROR(IF(X326=0,0,VALUE(MID(Q326,SEARCH("CON",Q326)+4,1))),0)+IFERROR(IF(Z326=0,0,VALUE(MID(Q326,SEARCH("DES",Q326)+4,1))),0)+IFERROR(IF(AB326=0,0,VALUE(MID(Q326,SEARCH("FUE",Q326)+4,1))),0)+IFERROR(IF(AD326=0,0,VALUE(MID(Q326,SEARCH("POD",Q326)+4,1))),0)+IFERROR(IF(AF326=0,0,VALUE(MID(Q326,SEARCH("VOL",Q326)+4,1))),0)`  *(cached: 0)*
+- `AV326` = `=(COUNTIF(AL326:AR326,"*Estado añadido:*")-1)*COUNTIF(AL326:AR326,"*Estado añadido:*")`  *(cached: 0)*
+- `AX326` = `=IF(F326="","",F326&" ("&IF(AL326="","",SUBSTITUTE(AL326,F326,"")&", ")&IF(AM326="","",SUBSTITUTE(AM326,F326,"")&", ")&IF(AN326="","",SUBSTITUTE(AN326,F326,"")&", ")&IF(AO326="","",SUBSTITUTE(AO326,F326,"")&", ")&IF(AP326="","",SUBSTITUTE(AP326,F326,"")&", ")&IF(AQ326="","",SUBSTITUTE(AQ326,F326,"")&", ")&IF(AR326="","",SUBSTITUTE(AR326,F326,"")&", ")&IF(OR(K326="",K326="-"),"",K326&", "))`  *(cached: None)*
+- `AY326` = `=IFERROR(LEFT(AX326,LEN(AX326)-2)&"), ","")`  *(cached: None)*
+- `O327` = `=AS327&" / "&AT327`  *(cached: '0 / 0')*
+- `P327` = `=W327+Y327+AA327+AC327+AE327+AG327&" / "&IF(K327<>"Mantenido",0,SUM(IF($AL327:$AR327='Tablas Técnicas'!$L$10:$L$643,'Tablas Técnicas'!$H$10:$H$643,0)))`  *(cached: '0 / 0')*
+- `Q327` = `=IFERROR(VLOOKUP(F327,'Tablas Técnicas'!$O$9:$T$88,5,FALSE),"")`  *(cached: None)*
+- `AL327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!A$1)="",COUNTIF(AM327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!A$1)="","",$F327&INDEX($AB336:$AB342,Tablas!A$1)))`  *(cached: None)*
+- `AM327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!B$1)="",COUNTIF(AN327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!B$1)="","",$F327&INDEX($AB336:$AB342,Tablas!B$1)))`  *(cached: None)*
+- `AN327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!C$1)="",COUNTIF(AO327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!C$1)="","",$F327&INDEX($AB336:$AB342,Tablas!C$1)))`  *(cached: None)*
+- `AO327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!D$1)="",COUNTIF(AP327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!D$1)="","",$F327&INDEX($AB336:$AB342,Tablas!D$1)))`  *(cached: None)*
+- `AP327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!E$1)="",COUNTIF(AQ327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!E$1)="","",$F327&INDEX($AB336:$AB342,Tablas!E$1)))`  *(cached: None)*
+- `AQ327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!F$1)="",COUNTIF(AR327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!F$1)="","",$F327&INDEX($AB336:$AB342,Tablas!F$1)))`  *(cached: None)*
+- `AR327` = `=IF(AND(ISNUMBER(MATCH($F327,'Tablas Técnicas'!$L$10:$L$643,0)),INDEX($AB336:$AB342,Tablas!G$1)="",COUNTIF(AS327:$AS327,$F327)=0),$F327,IF(INDEX($AB336:$AB342,Tablas!G$1)="","",$F327&INDEX($AB336:$AB342,Tablas!G$1)))`  *(cached: None)*
+- `AT327` = `=SUM(IF($AL327:$AR327='Tablas Técnicas'!$L$10:$L$643,IF(D327="Primario",'Tablas Técnicas'!$E$10:$E$643,'Tablas Técnicas'!$F$10:$F$643)+IF(K327="Sostenimiento menor",'Tablas Técnicas'!$I$10:$I$643,IF(K327="sostenimiento mayor",'Tablas Técnicas'!$J$10:$J$643,0)),0),0)+VALUE(RIGHT(P327,2))+AU327+AV327`  *(cached: 0)*
+- `AU327` = `=IFERROR(IF(V327=0,0,VALUE(MID(Q327,SEARCH("AGI",Q327)+4,1))),0)+IFERROR(IF(X327=0,0,VALUE(MID(Q327,SEARCH("CON",Q327)+4,1))),0)+IFERROR(IF(Z327=0,0,VALUE(MID(Q327,SEARCH("DES",Q327)+4,1))),0)+IFERROR(IF(AB327=0,0,VALUE(MID(Q327,SEARCH("FUE",Q327)+4,1))),0)+IFERROR(IF(AD327=0,0,VALUE(MID(Q327,SEARCH("POD",Q327)+4,1))),0)+IFERROR(IF(AF327=0,0,VALUE(MID(Q327,SEARCH("VOL",Q327)+4,1))),0)`  *(cached: 0)*
+- `AV327` = `=(COUNTIF(AL327:AR327,"*Estado añadido:*")-1)*COUNTIF(AL327:AR327,"*Estado añadido:*")`  *(cached: 0)*
+- `AX327` = `=IF(F327="","",F327&" ("&IF(AL327="","",SUBSTITUTE(AL327,F327,"")&", ")&IF(AM327="","",SUBSTITUTE(AM327,F327,"")&", ")&IF(AN327="","",SUBSTITUTE(AN327,F327,"")&", ")&IF(AO327="","",SUBSTITUTE(AO327,F327,"")&", ")&IF(AP327="","",SUBSTITUTE(AP327,F327,"")&", ")&IF(AQ327="","",SUBSTITUTE(AQ327,F327,"")&", ")&IF(AR327="","",SUBSTITUTE(AR327,F327,"")&", ")&IF(OR(K327="",K327="-"),"",K327&", "))`  *(cached: None)*
+- `AY327` = `=IFERROR(LEFT(AX327,LEN(AX327)-2)&"), ","")`  *(cached: None)*
+- `N328` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F328&K328,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S328` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F328&K328,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U328` = `=IFERROR("("&VLOOKUP(F328,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AD328` = `="Ki sin repartir: "&AL336-AL337&IF(AM336=0,""," ("&AM336-AM337&")")`  *(cached: 'Ki sin repartir: 0')*
+- `AY328` = `=IF(F328="","",F328&IF(K328="",""," ("&IF(F328="Atadura Elemental",O328&IF(Q328="","",", "&Q328),K328)&")")&", ")`  *(cached: None)*
+- `N329` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F329&K329,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S329` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F329&K329,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U329` = `=IFERROR("("&VLOOKUP(F329,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `V329` = `="Mod. "&V321`  *(cached: 'Mod. AGI')*
+- `X329` = `="Mod. "&X321`  *(cached: 'Mod. CON')*
+- `Z329` = `="Mod. "&Z321`  *(cached: 'Mod. DES')*
+- `AB329` = `="Mod. "&AB321`  *(cached: 'Mod. FUE')*
+- `AD329` = `="Mod. "&AD321`  *(cached: 'Mod. POD')*
+- `AF329` = `="Mod. "&AF321`  *(cached: 'Mod. VOL')*
+- `AY329` = `=IF(F329="","",F329&IF(K329="",""," ("&IF(F329="Atadura Elemental",O329&IF(Q329="","",", "&Q329),K329)&")")&", ")`  *(cached: None)*
+- `N330` = `=IFERROR(INDEX('Tablas Técnicas'!$Q$200:$Q$301,MATCH(F330&K330,'Tablas Técnicas'!$S$200:$S$301,0)),"")`  *(cached: None)*
+- `S330` = `=IFERROR("Nivel: "&MAX(1,INDEX('Tablas Técnicas'!$R$200:$R$301,MATCH(F330&K330,'Tablas Técnicas'!$S$200:$S$301,0))),"")`  *(cached: None)*
+- `U330` = `=IFERROR("("&VLOOKUP(F330,'Tablas Técnicas'!$O$165:$Q$192,3,FALSE)&")","")`  *(cached: None)*
+- `AY330` = `=IF(F330="","",F330&IF(K330="",""," ("&IF(F330="Atadura Elemental",O330&IF(Q330="","",", "&Q330),K330)&")")&", ")`  *(cached: None)*
+- `D332` = `=IF(F323="","",F323)`  *(cached: None)*
+- `J332` = `=IF(F324="","",F324)`  *(cached: None)*
+- `P332` = `=IF(F325="","",F325)`  *(cached: None)*
+- `V332` = `=IF(F326="","",F326)`  *(cached: None)*
+- `AB332` = `=IF(F327="","",F327)`  *(cached: None)*
+- `E333` = `=IFERROR(VLOOKUP(D332,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `I333` = `=IFERROR(VLOOKUP(D332,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `K333` = `=IFERROR(VLOOKUP(J332,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `O333` = `=IFERROR(VLOOKUP(J332,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `Q333` = `=IFERROR(VLOOKUP(P332,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `U333` = `=IFERROR(VLOOKUP(P332,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `W333` = `=IFERROR(VLOOKUP(V332,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AA333` = `=IFERROR(VLOOKUP(V332,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `AC333` = `=IFERROR(VLOOKUP(AB332,'Tablas Técnicas'!$O$9:$T$88,3,FALSE),"")`  *(cached: None)*
+- `AG333` = `=IFERROR(VLOOKUP(AB332,'Tablas Técnicas'!$O$9:$T$88,4,FALSE),"")`  *(cached: None)*
+- `I334` = `=IFERROR(IF(D332="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(D336,'Tablas Técnicas'!$O$100:$O$105,1,0))),D336,"Variable"),VLOOKUP(D332,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `O334` = `=IFERROR(IF(J332="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(J336,'Tablas Técnicas'!$O$100:$O$105,1,0))),J336,"Variable"),VLOOKUP(J332,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `U334` = `=IFERROR(IF(P332="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(P336,'Tablas Técnicas'!$O$100:$O$105,1,0))),P336,"Variable"),VLOOKUP(P332,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AA334` = `=IFERROR(IF(V332="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(V336,'Tablas Técnicas'!$O$100:$O$105,1,0))),V336,"Variable"),VLOOKUP(V332,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AG334` = `=IFERROR(IF(AB332="Ataque Elemental",IF(NOT(ISNA(VLOOKUP(AB336,'Tablas Técnicas'!$O$100:$O$105,1,0))),AB336,"Variable"),VLOOKUP(AB332,'Tablas Técnicas'!$O$9:$W$88,9,FALSE)),"")`  *(cached: None)*
+- `AK335` = `=IF(V321="","",IF(SUM(V323:V327)=0,"",V321&" "&SUM(V323:V327)+V330&IF(SUM(W323:W327)=0,""," ("&SUM(W323:W327)&")")&", "))`  *(cached: None)*
+- `AL335` = `=IF(X321="","",IF(SUM(X323:X327)=0,"",X321&" "&SUM(X323:X327)+X330&IF(SUM(Y323:Y327)=0,""," ("&SUM(Y323:Y327)&")")&", "))`  *(cached: None)*
+- `AM335` = `=IF(Z321="","",IF(SUM(Z323:Z327)=0,"",Z321&" "&SUM(Z323:Z327)+Z330&IF(SUM(AA323:AA327)=0,""," ("&SUM(AA323:AA327)&")")&", "))`  *(cached: None)*
+- `AN335` = `=IF(AB321="","",IF(SUM(AB323:AB327)=0,"",AB321&" "&SUM(AB323:AB327)+AB330&IF(SUM(AC323:AC327)=0,""," ("&SUM(AC323:AC327)&")")&", "))`  *(cached: None)*
+- `AO335` = `=IF(AD321="","",IF(SUM(AD323:AD327)=0,"",AD321&" "&SUM(AD323:AD327)+AD330&IF(SUM(AE323:AE327)=0,""," ("&SUM(AE323:AE327)&")")&", "))`  *(cached: None)*
+- `AP335` = `=IF(AF321="","",IF(SUM(AF323:AF327)=0,"",AF321&" "&SUM(AF323:AF327)+AF330&IF(SUM(AG323:AG327)=0,""," ("&SUM(AG323:AG327)&")")&", "))`  *(cached: None)*
+- `I336` = `=IF(OR(D332="",D336=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D336),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O336` = `=IF(OR(J332="",J336=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J336),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U336` = `=IF(OR(P332="",P336=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P336),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA336` = `=IF(OR(V332="",V336=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V336),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG336` = `=IF(OR(AB332="",AB336=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB336),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AL336` = `=MAX(0,SUM(AT323:AT327)+ABS($AC328*2/5))+IF(AM345,0,Y328)+IF(S319="Sí",3*P319,0)`  *(cached: 0)*
+- `AM336` = `=IF(ISNUMBER(SEARCH("Mantenido",K323&K324&K325&K326&K327)),MAX(0,SUM(VALUE(RIGHT($P323:$P327,2)))),0)`  *(cached: 0)*
+- `I337` = `=IF(OR(D332="",D337=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D337),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O337` = `=IF(OR(J332="",J337=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J337),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U337` = `=IF(OR(P332="",P337=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P337),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA337` = `=IF(OR(V332="",V337=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V337),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG337` = `=IF(OR(AB332="",AB337=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB337),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I338` = `=IF(OR(D332="",D338=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D338),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O338` = `=IF(OR(J332="",J338=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J338),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U338` = `=IF(OR(P332="",P338=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P338),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA338` = `=IF(OR(V332="",V338=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V338),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG338` = `=IF(OR(AB332="",AB338=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB338),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I339` = `=IF(OR(D332="",D339=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D339),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O339` = `=IF(OR(J332="",J339=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J339),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U339` = `=IF(OR(P332="",P339=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P339),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA339` = `=IF(OR(V332="",V339=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V339),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG339` = `=IF(OR(AB332="",AB339=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB339),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I340` = `=IF(OR(D332="",D340=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D340),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O340` = `=IF(OR(J332="",J340=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J340),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U340` = `=IF(OR(P332="",P340=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P340),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA340` = `=IF(OR(V332="",V340=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V340),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG340` = `=IF(OR(AB332="",AB340=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB340),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I341` = `=IF(OR(D332="",D341=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D341),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O341` = `=IF(OR(J332="",J341=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J341),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U341` = `=IF(OR(P332="",P341=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P341),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA341` = `=IF(OR(V332="",V341=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V341),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG341` = `=IF(OR(AB332="",AB341=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB341),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `I342` = `=IF(OR(D332="",D342=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=D332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=D342),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `O342` = `=IF(OR(J332="",J342=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=J332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=J342),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `U342` = `=IF(OR(P332="",P342=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=P332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=P342),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AA342` = `=IF(OR(V332="",V342=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=V332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=V342),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AG342` = `=IF(OR(AB332="",AB342=""),"",MAX(1,SUMPRODUCT(--(INDEX('Tablas Técnicas'!$C$10:$L$643,,1)=AB332),--(INDEX('Tablas Técnicas'!$C$10:$L$643,,2)=AB342),INDEX('Tablas Técnicas'!$C$10:$L$643,,9))))`  *(cached: None)*
+- `AM342` = `=AND(COUNTIF(K323:M327,"Mantenido"),OR(COUNTIF(K323:M327,"Sostenimiento Menor"),COUNTIF(K323:M327,"Sostenimiento Mayor")))`  *(cached: False)*
+- `AM343` = `=OR(AND(ISNUMBER(SEARCH("Sostenimiento",K323)),OR(P319=1,MAX(I336:I342)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K324)),OR(P319=1,MAX(O336:O342)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K325)),OR(P319=1,MAX(U336:U342)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K326)),OR(P319=1,MAX(AA336:AA342)=3)),AND(ISNUMBER(SEARCH("Sostenimiento",K327)),OR(P319=1,MAX(AG336:AG342)=3)))`  *(cached: False)*
+- `AM344` = `=(IF(ISNA(VLOOKUP("Atadura elemental",F328:J330,1,0)),5,IF(I334="",1,SUMPRODUCT(--NOT($O328:$R330=""),--(ISNUMBER(SEARCH($O328:$R330,I334)))))+IF(O334="",1,SUMPRODUCT(--NOT($O328:$R330=""),--(ISNUMBER(SEARCH($O328:$R330,O334)))))+IF(U334="",1,SUMPRODUCT(--NOT($O328:$R330=""),--(ISNUMBER(SEARCH($O328:$R330,U334)))))+IF(AA334="",1,SUMPRODUCT(--NOT($O328:$R330=""),--(ISNUMBER(SEARCH($O328:$R330,AA334)))))+IF(AG334="",1,SUMPRODUCT(--NOT($O328:$R330=""),--(ISNUMBER(SEARCH($O328:$R330,AG334)))))))<5`  *(cached: False)*
+- `AM347` = `=COUNTIF(D323:E327,"Primario")>1`  *(cached: False)*
+- `AM348` = `=SUM(V330:AG330)<>Y328+ABS(AC328)*2/5+IF(S319="Sí",3*P319,0)`  *(cached: False)*
+- `D350` = `=IF(AM340,"Exceso de CM. ","")&IF(AM341,"Efectos o desventajas de nivel excesivo. ","")&IF(AM342,"No puede haber efectos mantenidos y sostenidos en la misma técnica. ","")&IF(AM343,"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. ","")&IF(AM344,"Efectos no compatibles con la atadura elemental. ","")&IF(AM345,"Para reducir el coste de Ki la técnica debe depender de 3+ características. ","")&IF(AM346,"No se puede reducir el coste original de una característica por debajo de la mitad. ","")&IF(AM347,"Solo un efecto puede ser Primario. ","")&IF(AM348,"La modificación de costes de Ki es incorrecta. ","")&IF(AM349,"Puntos de Ki empleados y necesarios no coinciden. ","")&IF(AM350,"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. ","")`  *(cached: None)*
+- `AM350` = `=ABS(SUM(N328:N330))>(SUM(N323:N327)-10*Y328+AC328+IF(S319="Sí",10*P319,0)+IF(COUNTIF(K323:M327,"Mantenido")>0,P319*10)+MAX(IF(COUNTIF(K323:M327,"Sostenimiento Menor")>0,P319*20)+IF(COUNTIF(K323:M327,"Sostenimiento Mayor")>0,P319*30)))/2`  *(cached: False)*
+- `D351` = `=IFERROR(VLOOKUP(D332,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `J351` = `=IFERROR(VLOOKUP(J332,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `P351` = `=IFERROR(VLOOKUP(P332,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `V351` = `=IFERROR(VLOOKUP(V332,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*
+- `AB351` = `=IFERROR(VLOOKUP(AB332,'Tablas Técnicas'!$O$9:$T$88,2,FALSE),"")`  *(cached: None)*

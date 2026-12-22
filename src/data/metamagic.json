@@ -1,0 +1,478 @@
+[
+  {
+    "fila": 10,
+    "col": 9,
+    "nombre": "Incremento destructivo",
+    "costeNivel": 10,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 10,
+    "col": 27,
+    "nombre": "Concentración mística",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 11,
+    "col": 6,
+    "nombre": "Escudos potenciados",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 11,
+    "col": 12,
+    "nombre": "Eliminar protección",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 11,
+    "col": 24,
+    "nombre": "Conjuro especializado Nv 30",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 11,
+    "col": 30,
+    "nombre": "Conjuro especializado Nv 30",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 15,
+    "col": 9,
+    "nombre": "Erudición defensiva",
+    "costeNivel": 10,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 15,
+    "col": 18,
+    "nombre": "Eliminar protección",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 15,
+    "col": 27,
+    "nombre": "Distancia incrementada",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 20,
+    "col": 3,
+    "nombre": "Eliminar protección",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 20,
+    "col": 6,
+    "nombre": "Área potenciada",
+    "costeNivel": 10,
+    "nivelArquetipo": 4
+  },
+  {
+    "fila": 20,
+    "col": 9,
+    "nombre": "Erudición ofensiva",
+    "costeNivel": 10,
+    "nivelArquetipo": 2
+  },
+  {
+    "fila": 20,
+    "col": 12,
+    "nombre": "Precisión mística",
+    "costeNivel": 5,
+    "nivelArquetipo": 4
+  },
+  {
+    "fila": 20,
+    "col": 15,
+    "nombre": "Incremento destructivo",
+    "costeNivel": 10,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 20,
+    "col": 18,
+    "nombre": "Erudición ofensiva",
+    "costeNivel": 5,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 20,
+    "col": 21,
+    "nombre": "Distancia incrementada",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 20,
+    "col": 24,
+    "nombre": "Conjuro especializado Nv 60",
+    "costeNivel": 5,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 20,
+    "col": 27,
+    "nombre": "Maximización de conjuros",
+    "costeNivel": 5,
+    "nivelArquetipo": 2
+  },
+  {
+    "fila": 20,
+    "col": 30,
+    "nombre": "Romper resistencias",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 20,
+    "col": 33,
+    "nombre": "Conjuro especializado Nv 60",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 25,
+    "col": 9,
+    "nombre": "Precisión mística",
+    "costeNivel": 10,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 25,
+    "col": 18,
+    "nombre": "Conjuro especializado Nv 50",
+    "costeNivel": 5,
+    "nivelArquetipo": 2
+  },
+  {
+    "fila": 25,
+    "col": 27,
+    "nombre": "Conjuro especializado Nv 80",
+    "costeNivel": 5,
+    "nivelArquetipo": 8
+  },
+  {
+    "fila": 26,
+    "col": 6,
+    "nombre": "Erudición defensiva",
+    "costeNivel": 10,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 26,
+    "col": 12,
+    "nombre": "Área potenciada",
+    "costeNivel": 10,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 26,
+    "col": 24,
+    "nombre": "Doble conjuro",
+    "costeNivel": 20,
+    "nivelArquetipo": 7
+  },
+  {
+    "fila": 26,
+    "col": 30,
+    "nombre": "Enlazar conjuros",
+    "costeNivel": 25,
+    "nivelArquetipo": 8
+  },
+  {
+    "fila": 28,
+    "col": 3,
+    "nombre": "Escudos potenciados",
+    "costeNivel": 5,
+    "nivelArquetipo": 4
+  },
+  {
+    "fila": 28,
+    "col": 33,
+    "nombre": "Romper resistencias",
+    "costeNivel": 5,
+    "nivelArquetipo": 4
+  },
+  {
+    "fila": 30,
+    "col": 9,
+    "nombre": "Erudición ofensiva",
+    "costeNivel": 10,
+    "nivelArquetipo": 7
+  },
+  {
+    "fila": 30,
+    "col": 27,
+    "nombre": "Conjuro innato superior",
+    "costeNivel": 20,
+    "nivelArquetipo": 9
+  },
+  {
+    "fila": 33,
+    "col": 6,
+    "nombre": "Doble daño",
+    "costeNivel": 10,
+    "nivelArquetipo": 10
+  },
+  {
+    "fila": 33,
+    "col": 24,
+    "nombre": "Alta Magia",
+    "costeNivel": 10,
+    "nivelArquetipo": 10
+  },
+  {
+    "fila": 35,
+    "col": 3,
+    "nombre": "Erudición defensiva",
+    "costeNivel": 5,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 35,
+    "col": 33,
+    "nombre": "Conjuro especializado Nv 70",
+    "costeNivel": 5,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 37,
+    "col": 12,
+    "nombre": "Mantenimiento añadido",
+    "costeNivel": 10,
+    "nivelArquetipo": 10
+  },
+  {
+    "fila": 37,
+    "col": 30,
+    "nombre": "Zeón ilimitado",
+    "costeNivel": 10,
+    "nivelArquetipo": 10
+  },
+  {
+    "fila": 40,
+    "col": 9,
+    "nombre": "Doble conjuro innato",
+    "costeNivel": 20,
+    "nivelArquetipo": 7
+  },
+  {
+    "fila": 40,
+    "col": 27,
+    "nombre": "Avatar",
+    "costeNivel": 20,
+    "nivelArquetipo": 9
+  },
+  {
+    "fila": 42,
+    "col": 3,
+    "nombre": "Forzar velocidad",
+    "costeNivel": 5,
+    "nivelArquetipo": 2
+  },
+  {
+    "fila": 42,
+    "col": 33,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 44,
+    "col": 6,
+    "nombre": "Control del espacio",
+    "costeNivel": 10,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 44,
+    "col": 12,
+    "nombre": "Bucle existencial",
+    "costeNivel": 25,
+    "nivelArquetipo": 9
+  },
+  {
+    "fila": 44,
+    "col": 24,
+    "nombre": "Regeneración zeónica avanzada",
+    "costeNivel": 5,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 44,
+    "col": 30,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 10,
+    "nivelArquetipo": 10
+  },
+  {
+    "fila": 45,
+    "col": 9,
+    "nombre": "Bucle existencial",
+    "costeNivel": 15,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 45,
+    "col": 18,
+    "nombre": "Forzar velocidad",
+    "costeNivel": 5,
+    "nivelArquetipo": 2
+  },
+  {
+    "fila": 45,
+    "col": 27,
+    "nombre": "Elevación",
+    "costeNivel": 5,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 50,
+    "col": 3,
+    "nombre": "Sentir la magia",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 6,
+    "nombre": "Transmisión de magia",
+    "costeNivel": 10,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 9,
+    "nombre": "Magia vital",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 12,
+    "nombre": "Aguante al daño sobrenatural",
+    "costeNivel": 10,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 15,
+    "nombre": "Magia oculta",
+    "costeNivel": 5,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 50,
+    "col": 18,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 5,
+    "nivelArquetipo": 4
+  },
+  {
+    "fila": 50,
+    "col": 21,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 24,
+    "nombre": "Magia combinada",
+    "costeNivel": 5,
+    "nivelArquetipo": 6
+  },
+  {
+    "fila": 50,
+    "col": 27,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 30,
+    "nombre": "Efectos persistentes",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 50,
+    "col": 33,
+    "nombre": "Explotación de la energía física",
+    "costeNivel": 5,
+    "nivelArquetipo": 3
+  },
+  {
+    "fila": 55,
+    "col": 9,
+    "nombre": "Control de la energía",
+    "costeNivel": 10,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 55,
+    "col": 18,
+    "nombre": "Regeneración zeónica avanzada",
+    "costeNivel": 5,
+    "nivelArquetipo": 5
+  },
+  {
+    "fila": 55,
+    "col": 27,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 59,
+    "col": 6,
+    "nombre": "Seguridad defensiva",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 59,
+    "col": 12,
+    "nombre": "Forzar velocidad",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 59,
+    "col": 24,
+    "nombre": "Regeneración zeónica avanzada",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 59,
+    "col": 30,
+    "nombre": "Explotación de la energía física",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 60,
+    "col": 9,
+    "nombre": "Magia vital",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  },
+  {
+    "fila": 60,
+    "col": 27,
+    "nombre": "Proyección mágica determinada",
+    "costeNivel": 5,
+    "nivelArquetipo": null
+  }
+]

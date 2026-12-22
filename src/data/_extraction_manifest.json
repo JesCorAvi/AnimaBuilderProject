@@ -1,0 +1,220 @@
+{
+  "sourceFile": "referencia/Ficha Anima v8.7.0.xlsm",
+  "files": {
+    "core_tables.json": {
+      "bytes": 54720,
+      "tables": {
+        "Tabla_BonoStats": 20,
+        "Tabla_Fuerza": 20,
+        "Tabla_AlcanceFUE": 20,
+        "Tabla_Acum": 20,
+        "Tabla_Regen": 28,
+        "Tabla_TipoMovimiento": 20,
+        "Tabla_ValoresBase": 20,
+        "Tabla_NumAcciones": 8,
+        "Tabla_LímiteSecundarias": 4,
+        "Tabla_Dificultades": 13,
+        "Tabla_Gnosis": 11,
+        "Tabla_Cordura": 10,
+        "Tabla_Fama": 8,
+        "Tabla_Idiomas": 20,
+        "Tabla_CreaciónSeres": 8,
+        "Tabla_ExpTotal": 31,
+        "Tabla_ExpNecesaria": 31,
+        "Regiones": 57,
+        "Tabla_Cercanía_Dragón": 6,
+        "Tabla_ArmaDistinta": 4,
+        "Tabla_ArmasEnormes": 3,
+        "Tabla_EquipoArtesMarciales": 5,
+        "Tabla_CaracterísticasGéminis": 8,
+        "Tabla_TablasArmas": 6,
+        "Tabla_ArmasArquetípicas": 16,
+        "Tabla_Tipologías": 12,
+        "Tabla_TablasSobrenat": 3,
+        "Tabla_Límites": 7,
+        "Tabla_ElementosKiCrit": 6
+      }
+    },
+    "races.json": {
+      "bytes": 12398,
+      "tables": {
+        "Tabla_Razas": 21
+      }
+    },
+    "categories.json": {
+      "bytes": 55514,
+      "tables": {
+        "Tabla_Categorías": 22
+      }
+    },
+    "secondary_skills.json": {
+      "bytes": 8223,
+      "tables": {
+        "Habilidades_Secundarias": 56
+      }
+    },
+    "cultural_roots.json": {
+      "bytes": 31368,
+      "tables": {
+        "Tabla_RaicesCulturales": 52
+      }
+    },
+    "advantages.json": {
+      "bytes": 64350,
+      "tables": {
+        "Tabla_Ventajas_rows": 314,
+        "Tabla_LegadosSangre": 23
+      }
+    },
+    "equipment.json": {
+      "bytes": 130674,
+      "tables": {
+        "Tabla_Armaduras": 53,
+        "Tabla_Yelmos": 10,
+        "Tabla_ArmasyEscudos": 183,
+        "Tabla_Municiones": 24
+      }
+    },
+    "combat_arts.json": {
+      "bytes": 77601,
+      "tables": {
+        "Tabla_ArtesMarciales": 90,
+        "Tabla_AM_Armas": 31,
+        "Tabla_Tabla_Estilos": 22,
+        "Tabla_ArsMagnus": 62
+      }
+    },
+    "ki_techniques.json": {
+      "bytes": 260486,
+      "tables": {
+        "TablasTécnicas_Efectos": 560,
+        "TablasTécnicas_Defs": 70,
+        "TablasTécnicas_Desventajas": 75,
+        "TablasTécnicas_DesventajasDefs": 28
+      }
+    },
+    "magic.json": {
+      "bytes": 806483,
+      "tables": {
+        "Tabla_VíasOpuestas": 11,
+        "Tabla_NivelMagia": 20,
+        "Tabla_NumeroConjurosLA": 20,
+        "Tabla_MagiaInnata": 10,
+        "Tabla_MagiaNatural_DifBase": 5,
+        "Tabla_Conjuros": 675,
+        "Invocaciones": 175
+      }
+    },
+    "metamagic.json": {
+      "bytes": 8515,
+      "tables": {
+        "Metamagia_nodos": 68
+      }
+    },
+    "sheele.json": {
+      "bytes": 25362,
+      "tables": {
+        "Sheele_Tipos": 8,
+        "Sheele_EscalaZeon": 9,
+        "Sheele_Mejoras": 107
+      }
+    },
+    "psychic.json": {
+      "bytes": 98852,
+      "tables": {
+        "Tabla_DisciplinasPsi": 13,
+        "Tabla_PotPsi": 20,
+        "Tabla_PotPsitporCV": 10,
+        "Tabla_PatronesM": 16,
+        "Tabla_PoderesPsi": 139
+      }
+    },
+    "creatures.json": {
+      "bytes": 125781,
+      "tables": {
+        "Tabla_HabEsenciales": 207,
+        "Tabla_PodCriatura": 507
+      }
+    },
+    "elan.json": {
+      "bytes": 80146,
+      "tables": {
+        "Tabla_Elan_rows": 200,
+        "Tabla_Elan_deidades": 15,
+        "Tabla_ModElan_rows": 98,
+        "Tabla_ModElan_deidades": 14
+      }
+    }
+  },
+  "tableCounts": {
+    "Tabla_BonoStats": 20,
+    "Tabla_Fuerza": 20,
+    "Tabla_AlcanceFUE": 20,
+    "Tabla_Acum": 20,
+    "Tabla_Regen": 28,
+    "Tabla_TipoMovimiento": 20,
+    "Tabla_ValoresBase": 20,
+    "Tabla_NumAcciones": 8,
+    "Tabla_LímiteSecundarias": 4,
+    "Tabla_Dificultades": 13,
+    "Tabla_Gnosis": 11,
+    "Tabla_Cordura": 10,
+    "Tabla_Fama": 8,
+    "Tabla_Idiomas": 20,
+    "Tabla_CreaciónSeres": 8,
+    "Tabla_ExpTotal": 31,
+    "Tabla_ExpNecesaria": 31,
+    "Regiones": 57,
+    "Tabla_Cercanía_Dragón": 6,
+    "Tabla_ArmaDistinta": 4,
+    "Tabla_ArmasEnormes": 3,
+    "Tabla_EquipoArtesMarciales": 5,
+    "Tabla_CaracterísticasGéminis": 8,
+    "Tabla_TablasArmas": 6,
+    "Tabla_ArmasArquetípicas": 16,
+    "Tabla_Tipologías": 12,
+    "Tabla_TablasSobrenat": 3,
+    "Tabla_Límites": 7,
+    "Tabla_ElementosKiCrit": 6,
+    "Tabla_Razas": 21,
+    "Tabla_Categorías": 22,
+    "Habilidades_Secundarias": 56,
+    "Tabla_RaicesCulturales": 52,
+    "Tabla_Ventajas_rows": 314,
+    "Tabla_LegadosSangre": 23,
+    "Tabla_Armaduras": 53,
+    "Tabla_Yelmos": 10,
+    "Tabla_ArmasyEscudos": 183,
+    "Tabla_Municiones": 24,
+    "Tabla_ArtesMarciales": 90,
+    "Tabla_AM_Armas": 31,
+    "Tabla_Tabla_Estilos": 22,
+    "Tabla_ArsMagnus": 62,
+    "TablasTécnicas_Efectos": 560,
+    "TablasTécnicas_Defs": 70,
+    "TablasTécnicas_Desventajas": 75,
+    "TablasTécnicas_DesventajasDefs": 28,
+    "Tabla_VíasOpuestas": 11,
+    "Tabla_NivelMagia": 20,
+    "Tabla_NumeroConjurosLA": 20,
+    "Tabla_MagiaInnata": 10,
+    "Tabla_MagiaNatural_DifBase": 5,
+    "Tabla_Conjuros": 675,
+    "Invocaciones": 175,
+    "Metamagia_nodos": 68,
+    "Sheele_Tipos": 8,
+    "Sheele_EscalaZeon": 9,
+    "Sheele_Mejoras": 107,
+    "Tabla_DisciplinasPsi": 13,
+    "Tabla_PotPsi": 20,
+    "Tabla_PotPsitporCV": 10,
+    "Tabla_PatronesM": 16,
+    "Tabla_PoderesPsi": 139,
+    "Tabla_HabEsenciales": 207,
+    "Tabla_PodCriatura": 507,
+    "Tabla_Elan_rows": 200,
+    "Tabla_Elan_deidades": 15,
+    "Tabla_ModElan_rows": 98,
+    "Tabla_ModElan_deidades": 14
+  }
+}

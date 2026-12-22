@@ -1,0 +1,5230 @@
+{
+  "habilidadesEsenciales": [
+    {
+      "fila": 1250,
+      "nombre": "Resistencia al cansancio",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1251,
+      "nombre": "Don",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": "2"
+    },
+    {
+      "fila": 1252,
+      "nombre": "Acceso a 1 disciplina psíquica",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 15,
+      "implementada": ""
+    },
+    {
+      "fila": 1253,
+      "nombre": "Acceso a disciplinas psíquicas",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": ""
+    },
+    {
+      "fila": 1254,
+      "nombre": "Sentido agudizado Gusto",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1255,
+      "nombre": "Sentido agudizado Oído",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1256,
+      "nombre": "Sentido agudizado Olfato",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1257,
+      "nombre": "Sentido agudizado Tacto",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1258,
+      "nombre": "Sentido agudizado Vista",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1259,
+      "nombre": "Afinidad",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1260,
+      "nombre": "Car. físicas sobrehumanas",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1261,
+      "nombre": "Car. anímicas sobrehumanas",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1262,
+      "nombre": "Car. físicas sobrenaturales",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1263,
+      "nombre": "Car. anímicas sobrenaturales",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1264,
+      "nombre": "Car. físicas divinas",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 80,
+      "implementada": "1"
+    },
+    {
+      "fila": 1265,
+      "nombre": "Car. anímicas divinas",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 35,
+      "coste": 80,
+      "implementada": "1"
+    },
+    {
+      "fila": 1266,
+      "nombre": "Característica incrementada AGI +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1267,
+      "nombre": "Característica incrementada AGI +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1268,
+      "nombre": "Característica incrementada AGI +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1269,
+      "nombre": "Característica incrementada AGI +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1270,
+      "nombre": "Característica incrementada AGI +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1271,
+      "nombre": "Característica incrementada CON +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1272,
+      "nombre": "Característica incrementada CON +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1273,
+      "nombre": "Característica incrementada CON +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1274,
+      "nombre": "Característica incrementada CON +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1275,
+      "nombre": "Característica incrementada CON +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1276,
+      "nombre": "Característica incrementada DES +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1277,
+      "nombre": "Característica incrementada DES +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1278,
+      "nombre": "Característica incrementada DES +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1279,
+      "nombre": "Característica incrementada DES +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1280,
+      "nombre": "Característica incrementada DES +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1281,
+      "nombre": "Característica incrementada FUE +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1282,
+      "nombre": "Característica incrementada FUE +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1283,
+      "nombre": "Característica incrementada FUE +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1284,
+      "nombre": "Característica incrementada FUE +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1285,
+      "nombre": "Característica incrementada FUE +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1286,
+      "nombre": "Característica incrementada INT +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1287,
+      "nombre": "Característica incrementada INT +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1288,
+      "nombre": "Característica incrementada INT +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1289,
+      "nombre": "Característica incrementada INT +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": "1"
+    },
+    {
+      "fila": 1290,
+      "nombre": "Característica incrementada INT +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": "1"
+    },
+    {
+      "fila": 1291,
+      "nombre": "Característica incrementada PER +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1292,
+      "nombre": "Característica incrementada PER +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1293,
+      "nombre": "Característica incrementada PER +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1294,
+      "nombre": "Característica incrementada PER +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1295,
+      "nombre": "Característica incrementada PER +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1296,
+      "nombre": "Característica incrementada POD +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1297,
+      "nombre": "Característica incrementada POD +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1298,
+      "nombre": "Característica incrementada POD +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1299,
+      "nombre": "Característica incrementada POD +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1300,
+      "nombre": "Característica incrementada POD +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1301,
+      "nombre": "Característica incrementada VOL +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1302,
+      "nombre": "Característica incrementada VOL +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1303,
+      "nombre": "Característica incrementada VOL +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 60,
+      "implementada": "1"
+    },
+    {
+      "fila": 1304,
+      "nombre": "Característica incrementada VOL +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 120,
+      "implementada": ""
+    },
+    {
+      "fila": 1305,
+      "nombre": "Característica incrementada VOL +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 180,
+      "implementada": ""
+    },
+    {
+      "fila": 1306,
+      "nombre": "Tamaño no natural +1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1307,
+      "nombre": "Tamaño no natural +2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1308,
+      "nombre": "Tamaño no natural +3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1309,
+      "nombre": "Tamaño no natural +4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1310,
+      "nombre": "Tamaño no natural +5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1311,
+      "nombre": "Tamaño no natural -1",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1312,
+      "nombre": "Tamaño no natural -2",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1313,
+      "nombre": "Tamaño no natural -3",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1314,
+      "nombre": "Tamaño no natural -4",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1315,
+      "nombre": "Tamaño no natural -5",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1316,
+      "nombre": "Ambidiestro",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1317,
+      "nombre": "Inhumanidad",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": "2"
+    },
+    {
+      "fila": 1318,
+      "nombre": "Zen",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 20,
+      "implementada": "2"
+    },
+    {
+      "fila": 1319,
+      "nombre": "Respiración acuática",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1320,
+      "nombre": "Sin inconsciencia",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1321,
+      "nombre": "Incansable",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1322,
+      "nombre": "No respira",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1323,
+      "nombre": "No se alimenta",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1324,
+      "nombre": "No duerme",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1325,
+      "nombre": "Inmune a venenos naturales",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1326,
+      "nombre": "Inm. a enfermedades naturales",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1327,
+      "nombre": "Inm. a fenómenos climáticos",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1328,
+      "nombre": "Exención física",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 50,
+      "implementada": "2"
+    },
+    {
+      "fila": 1329,
+      "nombre": "Inm. a elemento: mitad daño",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1330,
+      "nombre": "Inm. a elemento: completa",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 30,
+      "implementada": ""
+    },
+    {
+      "fila": 1331,
+      "nombre": "Inmunidad psicológica",
+      "categoria": "VENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1333,
+      "nombre": "Recuperación superior de magia",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1334,
+      "nombre": "Con. Natural de vía Luz 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1335,
+      "nombre": "Con. Natural de vía Luz 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1336,
+      "nombre": "Con. Natural de vía Luz 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1337,
+      "nombre": "Con. Natural de vía Luz 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1338,
+      "nombre": "Con. Natural de vía Luz 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1339,
+      "nombre": "Con. Natural de vía Oscuridad 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1340,
+      "nombre": "Con. Natural de vía Oscuridad 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1341,
+      "nombre": "Con. Natural de vía Oscuridad 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1342,
+      "nombre": "Con. Natural de vía Oscuridad 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1343,
+      "nombre": "Con. Natural de vía Oscuridad 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1344,
+      "nombre": "Con. Natural de vía Fuego 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1345,
+      "nombre": "Con. Natural de vía Fuego 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1346,
+      "nombre": "Con. Natural de vía Fuego 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1347,
+      "nombre": "Con. Natural de vía Fuego 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1348,
+      "nombre": "Con. Natural de vía Fuego 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1349,
+      "nombre": "Con. Natural de vía Agua 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1350,
+      "nombre": "Con. Natural de vía Agua 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1351,
+      "nombre": "Con. Natural de vía Agua 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1352,
+      "nombre": "Con. Natural de vía Agua 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1353,
+      "nombre": "Con. Natural de vía Agua 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1354,
+      "nombre": "Con. Natural de vía Aire 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1355,
+      "nombre": "Con. Natural de vía Aire 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1356,
+      "nombre": "Con. Natural de vía Aire 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1357,
+      "nombre": "Con. Natural de vía Aire 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1358,
+      "nombre": "Con. Natural de vía Aire 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1359,
+      "nombre": "Con. Natural de vía Tierra 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1360,
+      "nombre": "Con. Natural de vía Tierra 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1361,
+      "nombre": "Con. Natural de vía Tierra 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1362,
+      "nombre": "Con. Natural de vía Tierra 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1363,
+      "nombre": "Con. Natural de vía Tierra 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1364,
+      "nombre": "Con. Natural de vía Creación 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1365,
+      "nombre": "Con. Natural de vía Creación 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1366,
+      "nombre": "Con. Natural de vía Creación 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1367,
+      "nombre": "Con. Natural de vía Creación 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1368,
+      "nombre": "Con. Natural de vía Creación 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1369,
+      "nombre": "Con. Natural de vía Destrucción 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1370,
+      "nombre": "Con. Natural de vía Destrucción 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1371,
+      "nombre": "Con. Natural de vía Destrucción 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1372,
+      "nombre": "Con. Natural de vía Destrucción 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1373,
+      "nombre": "Con. Natural de vía Destrucción 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1374,
+      "nombre": "Con. Natural de vía Esencia 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1375,
+      "nombre": "Con. Natural de vía Esencia 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1376,
+      "nombre": "Con. Natural de vía Esencia 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1377,
+      "nombre": "Con. Natural de vía Esencia 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1378,
+      "nombre": "Con. Natural de vía Esencia 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1379,
+      "nombre": "Con. Natural de vía Ilusión 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1380,
+      "nombre": "Con. Natural de vía Ilusión 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1381,
+      "nombre": "Con. Natural de vía Ilusión 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1382,
+      "nombre": "Con. Natural de vía Ilusión 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1383,
+      "nombre": "Con. Natural de vía Ilusión 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1384,
+      "nombre": "Con. Natural de vía Nigromancia 20",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1385,
+      "nombre": "Con. Natural de vía Nigromancia 40",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1386,
+      "nombre": "Con. Natural de vía Nigromancia 60",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1387,
+      "nombre": "Con. Natural de vía Nigromancia 80",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 25,
+      "coste": 40,
+      "implementada": "1"
+    },
+    {
+      "fila": 1388,
+      "nombre": "Con. Natural de vía Nigromancia 90",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 30,
+      "coste": 50,
+      "implementada": "1"
+    },
+    {
+      "fila": 1389,
+      "nombre": "Inutilidad somática",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1390,
+      "nombre": "Inutilidad oral",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1391,
+      "nombre": "Magia innata mejorada",
+      "categoria": "VENTAJAS MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1393,
+      "nombre": "Mantenimiento añadido",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": ""
+    },
+    {
+      "fila": 1394,
+      "nombre": "Resistencia a la fatiga psíquica",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": ""
+    },
+    {
+      "fila": 1395,
+      "nombre": "Recuperación rápida de CVs",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1396,
+      "nombre": "Concentración extrema",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1397,
+      "nombre": "Calibre",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1398,
+      "nombre": "Des. psíquico Piroquinesis",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1399,
+      "nombre": "Des. psíquico Crioquinesis",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1400,
+      "nombre": "Des. psíquico Telequinesis",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1401,
+      "nombre": "Des. psíquico Telepatía",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1402,
+      "nombre": "Des. psíquico Energía",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1403,
+      "nombre": "Des. psíquico Incremento Físico",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1404,
+      "nombre": "Des. psíquico Sentiente",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1405,
+      "nombre": "Des. psíquico Telemetría",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1406,
+      "nombre": "Des. psíquico Causalidad",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1407,
+      "nombre": "Des. psíquico Electromagnetismo",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1408,
+      "nombre": "Des. psíquico Teletransporte",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1409,
+      "nombre": "Des. psíquico Luz",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1410,
+      "nombre": "Des. psíquico Hipersensibilidad",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1411,
+      "nombre": "Concentración pasiva",
+      "categoria": "VENTAJAS PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 30,
+      "implementada": ""
+    },
+    {
+      "fila": 1413,
+      "nombre": "Vicio racial",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1414,
+      "nombre": "Miembros atrofiados",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1415,
+      "nombre": "Miedo racial",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1416,
+      "nombre": "Terror racial",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1417,
+      "nombre": "Carencia de un sentido",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1418,
+      "nombre": "Ciego",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1419,
+      "nombre": "Necesidad física",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1420,
+      "nombre": "Necesidad extrema",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1421,
+      "nombre": "Vul. a elemento +50% daño",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1422,
+      "nombre": "Vul. a elemento doble daño",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1423,
+      "nombre": "Vulnerable a tipo de ataque",
+      "categoria": "DESVENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1425,
+      "nombre": "Obligación oral",
+      "categoria": "DESV. MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1426,
+      "nombre": "Obligación somática",
+      "categoria": "DESV. MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1427,
+      "nombre": "Lenta recuperación magia",
+      "categoria": "DESV. MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1428,
+      "nombre": "Magia estanca",
+      "categoria": "DESV. MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -30,
+      "implementada": "1"
+    },
+    {
+      "fila": 1429,
+      "nombre": "Extenuación mágica",
+      "categoria": "DESV. MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1430,
+      "nombre": "Brujería / Magia atada a acción",
+      "categoria": "DESV. MÁGICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1432,
+      "nombre": "Sin concentración",
+      "categoria": "DESV. PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -10,
+      "implementada": "1"
+    },
+    {
+      "fila": 1433,
+      "nombre": "Extenuación psíquica",
+      "categoria": "DESV. PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -10,
+      "implementada": ""
+    },
+    {
+      "fila": 1434,
+      "nombre": "Consumición física",
+      "categoria": "DESV. PSÍQUICAS ESENCIALES",
+      "gnosis": 5,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1436,
+      "nombre": "Sentido del peligro",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 40,
+      "implementada": ""
+    },
+    {
+      "fila": 1437,
+      "nombre": "Recuperación de Ki",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 20,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1438,
+      "nombre": "Potencial enfrentado",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1439,
+      "nombre": "Al límite",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1440,
+      "nombre": "Superviviente",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 10,
+      "implementada": ""
+    },
+    {
+      "fila": 1441,
+      "nombre": "Magia opuesta",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1442,
+      "nombre": "Poder natural",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1443,
+      "nombre": "Ambivalencia psíquica",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 15,
+      "coste": 30,
+      "implementada": ""
+    },
+    {
+      "fila": 1444,
+      "nombre": "Modificador psíquico incrementado",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 10,
+      "coste": 20,
+      "implementada": ""
+    },
+    {
+      "fila": 1445,
+      "nombre": "Poder innato",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 5,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1446,
+      "nombre": "Inmune al dolor",
+      "categoria": "[CN] VENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": 20,
+      "implementada": "1"
+    },
+    {
+      "fila": 1448,
+      "nombre": "Vulnerable al daño",
+      "categoria": "[CN] DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -30,
+      "implementada": ""
+    },
+    {
+      "fila": 1449,
+      "nombre": "Punto vulnerable adicional",
+      "categoria": "[CN] DESVENTAJAS ESENCIALES",
+      "gnosis": 0,
+      "coste": -20,
+      "implementada": ""
+    },
+    {
+      "fila": 1451,
+      "nombre": "Habilidad #1",
+      "categoria": "H.ESENCIALESPERSONALIZADAS",
+      "gnosis": 0,
+      "coste": 0,
+      "implementada": ""
+    },
+    {
+      "fila": 1452,
+      "nombre": "Habilidad #2",
+      "categoria": "H.ESENCIALESPERSONALIZADAS",
+      "gnosis": 0,
+      "coste": 0,
+      "implementada": ""
+    },
+    {
+      "fila": 1453,
+      "nombre": "Habilidad #3",
+      "categoria": "H.ESENCIALESPERSONALIZADAS",
+      "gnosis": 0,
+      "coste": 0,
+      "implementada": ""
+    },
+    {
+      "fila": 1454,
+      "nombre": "Habilidad #4",
+      "categoria": "H.ESENCIALESPERSONALIZADAS",
+      "gnosis": 0,
+      "coste": 0,
+      "implementada": ""
+    },
+    {
+      "fila": 1455,
+      "nombre": "Habilidad #5",
+      "categoria": "H.ESENCIALESPERSONALIZADAS",
+      "gnosis": 0,
+      "coste": 0,
+      "implementada": ""
+    }
+  ],
+  "poderesCriatura": [
+    {
+      "fila": 1250,
+      "nombre": "Armas naturales",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1251,
+      "nombre": "Ataque adicional -60 Ataque",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1252,
+      "nombre": "Ataque adicional -50 Ataque",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1253,
+      "nombre": "Ataque adicional -40 Ataque",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 40
+    },
+    {
+      "fila": 1254,
+      "nombre": "Ataque adicional -30 Ataque",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 50
+    },
+    {
+      "fila": 1255,
+      "nombre": "Ataque adicional -20 Ataque",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 60
+    },
+    {
+      "fila": 1256,
+      "nombre": "Ataque adicional -10 Ataque",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 80
+    },
+    {
+      "fila": 1257,
+      "nombre": "Ataque adicional Completo",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 100
+    },
+    {
+      "fila": 1258,
+      "nombre": "Daño incrementado +10 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1259,
+      "nombre": "Daño incrementado +20 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1260,
+      "nombre": "Daño incrementado +30 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1261,
+      "nombre": "Daño incrementado +40 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 40
+    },
+    {
+      "fila": 1262,
+      "nombre": "Daño incrementado +50 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 50
+    },
+    {
+      "fila": 1263,
+      "nombre": "Daño incrementado +60 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 60
+    },
+    {
+      "fila": 1264,
+      "nombre": "Daño incrementado +80 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1265,
+      "nombre": "Daño incrementado +100 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1266,
+      "nombre": "Daño incrementado +120 al Daño",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 120
+    },
+    {
+      "fila": 1267,
+      "nombre": "Reacción incrementada +10 al Turno",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1268,
+      "nombre": "Reacción incrementada +20 al Turno",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1269,
+      "nombre": "Reacción incrementada +30 al Turno",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1270,
+      "nombre": "Daña energía",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1271,
+      "nombre": "Modificador de armadura -1 TA Defensora",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1272,
+      "nombre": "Modificador de armadura -2 TA Defensora",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 15
+    },
+    {
+      "fila": 1273,
+      "nombre": "Modificador de armadura -3 TA Defensora",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 20
+    },
+    {
+      "fila": 1274,
+      "nombre": "Modificador de armadura -4 TA Defensora",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 25
+    },
+    {
+      "fila": 1275,
+      "nombre": "Modificador de armadura -5 TA Defensora",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 30
+    },
+    {
+      "fila": 1276,
+      "nombre": "Ataque especial Distancia hasta 25m",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1277,
+      "nombre": "Ataque especial Distancia hasta 50m",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1278,
+      "nombre": "Ataque especial Distancia hasta 100m",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1279,
+      "nombre": "Ataque especial Distancia hasta 250m",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1280,
+      "nombre": "Ataque especial Distancia hasta 500m",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 50
+    },
+    {
+      "fila": 1281,
+      "nombre": "Ataque especial Distancia hasta 1km",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1282,
+      "nombre": "Ataque especial Distancia hasta 10 km",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 35,
+      "coste": 70
+    },
+    {
+      "fila": 1283,
+      "nombre": "Ataque especial Cualquier distancia visible",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 40,
+      "coste": 80
+    },
+    {
+      "fila": 1284,
+      "nombre": "Ataque especial Daño Base 40",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1285,
+      "nombre": "Ataque especial Daño Base 50",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 15
+    },
+    {
+      "fila": 1286,
+      "nombre": "Ataque especial Daño Base 60",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1287,
+      "nombre": "Ataque especial Daño Base 80",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 25
+    },
+    {
+      "fila": 1288,
+      "nombre": "Ataque especial Daño Base 100",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1289,
+      "nombre": "Ataque especial Daño Base 120",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 50
+    },
+    {
+      "fila": 1290,
+      "nombre": "Ataque especial Daño Base 150",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1291,
+      "nombre": "Ataque especial Daño Base 200",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1292,
+      "nombre": "Ataque especial Daño Base 250",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 100
+    },
+    {
+      "fila": 1293,
+      "nombre": "Ataque especial 1m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1294,
+      "nombre": "Ataque especial 3m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1295,
+      "nombre": "Ataque especial 5m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1296,
+      "nombre": "Ataque especial 10m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1297,
+      "nombre": "Ataque especial 25m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 50
+    },
+    {
+      "fila": 1298,
+      "nombre": "Ataque especial 50m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1299,
+      "nombre": "Ataque especial 100m de radio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 35,
+      "coste": 80
+    },
+    {
+      "fila": 1300,
+      "nombre": "Ataque especial Uso adicional",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 5
+    },
+    {
+      "fila": 1301,
+      "nombre": "Ataque especial Sin límite",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1302,
+      "nombre": "Ataque especial Preparación 1 turno",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": -10
+    },
+    {
+      "fila": 1303,
+      "nombre": "Ataque especial Preparación 2 turnos",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": -20
+    },
+    {
+      "fila": 1304,
+      "nombre": "Ataque especial Preparación 3 turnos",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": -30
+    },
+    {
+      "fila": 1305,
+      "nombre": "Ataque especial Preparación 5 turnos",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": -40
+    },
+    {
+      "fila": 1306,
+      "nombre": "Ataque especial Preparación 10 turnos",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": -50
+    },
+    {
+      "fila": 1307,
+      "nombre": "Ataque venenoso Veneno de Nv 10",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1308,
+      "nombre": "Ataque venenoso Veneno de Nv 20",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1309,
+      "nombre": "Ataque venenoso Veneno de Nv 30",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1310,
+      "nombre": "Ataque venenoso Veneno de Nv 40",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 40
+    },
+    {
+      "fila": 1311,
+      "nombre": "Ataque venenoso Veneno de Nv 50",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 50
+    },
+    {
+      "fila": 1312,
+      "nombre": "Ataque venenoso Veneno de Nv 60",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 60
+    },
+    {
+      "fila": 1313,
+      "nombre": "Ataque venenoso Veneno de Nv 70",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 80
+    },
+    {
+      "fila": 1314,
+      "nombre": "Ataque venenoso Veneno de Nv 80",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 100
+    },
+    {
+      "fila": 1315,
+      "nombre": "Ataque venenoso Veneno de Nv 90",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 140
+    },
+    {
+      "fila": 1316,
+      "nombre": "Ataque venenoso Veneno de Nv 100",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 180
+    },
+    {
+      "fila": 1317,
+      "nombre": "Efecto místico añadido RM o RF 40",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1318,
+      "nombre": "Efecto místico añadido RM o RF 60",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1319,
+      "nombre": "Efecto místico añadido RM o RF 80",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1320,
+      "nombre": "Efecto místico añadido RM o RF 100",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 50
+    },
+    {
+      "fila": 1321,
+      "nombre": "Efecto místico añadido RM o RF 120",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1322,
+      "nombre": "Efecto místico añadido RM o RF 140",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1323,
+      "nombre": "Efecto místico añadido RM o RF 160",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 100
+    },
+    {
+      "fila": 1324,
+      "nombre": "Efecto místico añadido RM o RF 180",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 35,
+      "coste": 120
+    },
+    {
+      "fila": 1325,
+      "nombre": "Efecto místico añadido RM o RF 200",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 40,
+      "coste": 140
+    },
+    {
+      "fila": 1326,
+      "nombre": "Efecto místico añadido Miedo",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1327,
+      "nombre": "Efecto místico añadido Terror",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1328,
+      "nombre": "Efecto místico añadido Dolor",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1329,
+      "nombre": "Efecto místico añadido Dolor extremo",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1330,
+      "nombre": "Efecto místico añadido Debilidad",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 50
+    },
+    {
+      "fila": 1331,
+      "nombre": "Efecto místico añadido Paralización parcial",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1332,
+      "nombre": "Efecto místico añadido Paralización completa",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1333,
+      "nombre": "Efecto místico añadido Ira",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1334,
+      "nombre": "Efecto místico añadido Ceguera",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 50
+    },
+    {
+      "fila": 1335,
+      "nombre": "Efecto místico añadido Sordera",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1336,
+      "nombre": "Efecto místico añadido Mudez",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1337,
+      "nombre": "Efecto místico añadido Fascinación",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1338,
+      "nombre": "Efecto místico añadido Daño simple",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1339,
+      "nombre": "Efecto místico añadido Daño doble",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1340,
+      "nombre": "Efecto místico añadido Inconsciencia",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1341,
+      "nombre": "Efecto místico añadido Dominio",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 120
+    },
+    {
+      "fila": 1342,
+      "nombre": "Efecto místico añadido Muerte",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 140
+    },
+    {
+      "fila": 1343,
+      "nombre": "Efecto místico añadido Locura",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1344,
+      "nombre": "Efecto místico añadido Vejez",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1345,
+      "nombre": "Efecto místico añadido Petrificación",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 120
+    },
+    {
+      "fila": 1346,
+      "nombre": "Efecto místico añadido Pen a toda acción",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1347,
+      "nombre": "Efecto místico añadido Dest de características",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 120
+    },
+    {
+      "fila": 1348,
+      "nombre": "Efecto místico añadido Posesión",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 120
+    },
+    {
+      "fila": 1349,
+      "nombre": "Efecto místico añadido Drenaje (Mitad)",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1350,
+      "nombre": "Efecto místico añadido Drenaje (Completo)",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 15,
+      "coste": 50
+    },
+    {
+      "fila": 1351,
+      "nombre": "Efecto místico añadido Drenaje (Doble)",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1352,
+      "nombre": "Efecto místico añadido Efecto adicional",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1353,
+      "nombre": "Efecto místico añadido Efecto condicionado",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1354,
+      "nombre": "Crítico incrementado +10 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1355,
+      "nombre": "Crítico incrementado +20 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1356,
+      "nombre": "Crítico incrementado +30 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1357,
+      "nombre": "Crítico incrementado +40 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 40
+    },
+    {
+      "fila": 1358,
+      "nombre": "Crítico incrementado +50 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 5,
+      "coste": 50
+    },
+    {
+      "fila": 1359,
+      "nombre": "Crítico incrementado +60 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 60
+    },
+    {
+      "fila": 1360,
+      "nombre": "Crítico incrementado +70 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 70
+    },
+    {
+      "fila": 1361,
+      "nombre": "Crítico incrementado +80 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 80
+    },
+    {
+      "fila": 1362,
+      "nombre": "Crítico incrementado +90 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 30,
+      "coste": 90
+    },
+    {
+      "fila": 1363,
+      "nombre": "Crítico incrementado +100 al Crítico",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 40,
+      "coste": 100
+    },
+    {
+      "fila": 1364,
+      "nombre": "Presa especial Presa 6",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1365,
+      "nombre": "Presa especial Presa 8",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1366,
+      "nombre": "Presa especial Presa 10",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1367,
+      "nombre": "Presa especial Presa 12",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 40
+    },
+    {
+      "fila": 1368,
+      "nombre": "Presa especial Presa 14",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1369,
+      "nombre": "Presa especial Presa 16",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1370,
+      "nombre": "Ataque sobrenatural",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1371,
+      "nombre": "Ataque elemental Fuego",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1372,
+      "nombre": "Ataque elemental Aire",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1373,
+      "nombre": "Ataque elemental Agua",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1374,
+      "nombre": "Ataque elemental Tierra",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1375,
+      "nombre": "Ataque elemental Luz",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1376,
+      "nombre": "Ataque elemental Oscuridad",
+      "categoria": "HABILIDADES OFENSIVAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1378,
+      "nombre": "Desplazamiento especial Movimiento acuático",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1379,
+      "nombre": "Desplazamiento especial Movimiento libre",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1380,
+      "nombre": "Desplazamiento especial Movimiento sin peso",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 15,
+      "coste": 10
+    },
+    {
+      "fila": 1381,
+      "nombre": "Desplazamiento especial Movimiento subterráneo",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1382,
+      "nombre": "Desplazamiento especial Movimiento subterráneo superior",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1383,
+      "nombre": "Desplazamiento especial Movimiento libre por la naturaleza",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1384,
+      "nombre": "Transporte automático 20 m",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1385,
+      "nombre": "Transporte automático 50 m",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1386,
+      "nombre": "Transporte automático 100 m",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1387,
+      "nombre": "Transporte automático 250 m",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 15,
+      "coste": 60
+    },
+    {
+      "fila": 1388,
+      "nombre": "Transporte automático 500 m",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1389,
+      "nombre": "Transporte automático 1 km",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1390,
+      "nombre": "Transporte automático 5 km",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 25,
+      "coste": 120
+    },
+    {
+      "fila": 1391,
+      "nombre": "Transporte automático 25 km",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 30,
+      "coste": 140
+    },
+    {
+      "fila": 1392,
+      "nombre": "Transporte automático 100 km",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 35,
+      "coste": 160
+    },
+    {
+      "fila": 1393,
+      "nombre": "Transporte automático Puerta",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 35,
+      "coste": 200
+    },
+    {
+      "fila": 1394,
+      "nombre": "Transporte automático Uso adicional",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1395,
+      "nombre": "Transporte automático Sin límite",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 35,
+      "coste": 100
+    },
+    {
+      "fila": 1396,
+      "nombre": "Transporte automático Preparación 1 turno",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": -10
+    },
+    {
+      "fila": 1397,
+      "nombre": "Transporte automático Preparación 5 turnos",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1398,
+      "nombre": "Transporte automático Preparación 10 turnos",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": -50
+    },
+    {
+      "fila": 1399,
+      "nombre": "Transporte automático Medio o elemento concreto",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1400,
+      "nombre": "Tipo de Movimiento +1",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1401,
+      "nombre": "Tipo de Movimiento +2",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1402,
+      "nombre": "Tipo de Movimiento +3",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1403,
+      "nombre": "Tipo de Movimiento +4",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1404,
+      "nombre": "Vuelo natural Tipo 6",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 40
+    },
+    {
+      "fila": 1405,
+      "nombre": "Vuelo natural Tipo 8",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 60
+    },
+    {
+      "fila": 1406,
+      "nombre": "Vuelo natural Tipo 10",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 80
+    },
+    {
+      "fila": 1407,
+      "nombre": "Vuelo natural Tipo 12",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 0,
+      "coste": 100
+    },
+    {
+      "fila": 1408,
+      "nombre": "Vuelo natural Tipo 14",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 120
+    },
+    {
+      "fila": 1409,
+      "nombre": "Vuelo místico Tipo 4",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1410,
+      "nombre": "Vuelo místico Tipo 6",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1411,
+      "nombre": "Vuelo místico Tipo 8",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1412,
+      "nombre": "Vuelo místico Tipo 10",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1413,
+      "nombre": "Vuelo místico Tipo 12",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1414,
+      "nombre": "Vuelo místico Tipo 14",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 30,
+      "coste": 120
+    },
+    {
+      "fila": 1415,
+      "nombre": "Vuelo místico Tipo 16",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 35,
+      "coste": 140
+    },
+    {
+      "fila": 1416,
+      "nombre": "Vuelo místico Vuelo condicionado",
+      "categoria": "DESPLAZAMIENTOS Y TRANSPORTES",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1418,
+      "nombre": "Resistencia física mejorada +10",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1419,
+      "nombre": "Resistencia física mejorada +20",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1420,
+      "nombre": "Resistencia física mejorada +30",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1421,
+      "nombre": "Resistencia física mejorada +40",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1422,
+      "nombre": "Resistencia física mejorada +50",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 30,
+      "coste": 50
+    },
+    {
+      "fila": 1423,
+      "nombre": "Resistencia física mejorada Única (RF)",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1424,
+      "nombre": "Resistencia física mejorada Única (RE)",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1425,
+      "nombre": "Resistencia física mejorada Única (RV)",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1426,
+      "nombre": "Resistencia mística mejorada +10 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1427,
+      "nombre": "Resistencia mística mejorada +20 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 15,
+      "coste": 20
+    },
+    {
+      "fila": 1428,
+      "nombre": "Resistencia mística mejorada +30 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1429,
+      "nombre": "Resistencia mística mejorada +40 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 25,
+      "coste": 40
+    },
+    {
+      "fila": 1430,
+      "nombre": "Resistencia mística mejorada +50 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 35,
+      "coste": 50
+    },
+    {
+      "fila": 1431,
+      "nombre": "Pen a la Resistencia mística -10 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -10
+    },
+    {
+      "fila": 1432,
+      "nombre": "Pen a la Resistencia mística -20 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -15
+    },
+    {
+      "fila": 1433,
+      "nombre": "Pen a la Resistencia mística -30 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1434,
+      "nombre": "Pen a la Resistencia mística -40 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": -25
+    },
+    {
+      "fila": 1435,
+      "nombre": "Pen a la Resistencia mística -50 RP",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": -30
+    },
+    {
+      "fila": 1436,
+      "nombre": "Resistencia mística mejorada +10 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1437,
+      "nombre": "Resistencia mística mejorada +20 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 15,
+      "coste": 20
+    },
+    {
+      "fila": 1438,
+      "nombre": "Resistencia mística mejorada +30 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1439,
+      "nombre": "Resistencia mística mejorada +40 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 25,
+      "coste": 40
+    },
+    {
+      "fila": 1440,
+      "nombre": "Resistencia mística mejorada +50 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 35,
+      "coste": 50
+    },
+    {
+      "fila": 1441,
+      "nombre": "Pen a la Resistencia mística -10 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -10
+    },
+    {
+      "fila": 1442,
+      "nombre": "Pen a la Resistencia mística -20 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -15
+    },
+    {
+      "fila": 1443,
+      "nombre": "Pen a la Resistencia mística -30 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1444,
+      "nombre": "Pen a la Resistencia mística -40 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": -25
+    },
+    {
+      "fila": 1445,
+      "nombre": "Pen a la Resistencia mística -50 RM",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": -30
+    },
+    {
+      "fila": 1446,
+      "nombre": "Regeneración Tipo 2",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1447,
+      "nombre": "Regeneración Tipo 4",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1448,
+      "nombre": "Regeneración Tipo 6",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1449,
+      "nombre": "Regeneración Tipo 8",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 5,
+      "coste": 40
+    },
+    {
+      "fila": 1450,
+      "nombre": "Regeneración Tipo 10",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": 60
+    },
+    {
+      "fila": 1451,
+      "nombre": "Regeneración Tipo 12",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 15,
+      "coste": 100
+    },
+    {
+      "fila": 1452,
+      "nombre": "Regeneración Tipo 14",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 20,
+      "coste": 140
+    },
+    {
+      "fila": 1453,
+      "nombre": "Regeneración Tipo 16",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 25,
+      "coste": 160
+    },
+    {
+      "fila": 1454,
+      "nombre": "Regeneración Tipo 18",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 35,
+      "coste": 180
+    },
+    {
+      "fila": 1455,
+      "nombre": "Regeneración Tipo 19",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 45,
+      "coste": 200
+    },
+    {
+      "fila": 1456,
+      "nombre": "Regeneración Tipo 20",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 50,
+      "coste": 220
+    },
+    {
+      "fila": 1457,
+      "nombre": "Regeneración Excepto ataque o condición",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1458,
+      "nombre": "Regeneración Sólo contra ataque o condición",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -40
+    },
+    {
+      "fila": 1459,
+      "nombre": "Degeneración Regeneración 0",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1460,
+      "nombre": "Degeneración -10 PVs/día",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -40
+    },
+    {
+      "fila": 1461,
+      "nombre": "Degeneración -25 PVs/día",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -45
+    },
+    {
+      "fila": 1462,
+      "nombre": "Degeneración -50 PVs/día",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -50
+    },
+    {
+      "fila": 1463,
+      "nombre": "Degeneración -100 PVs/día",
+      "categoria": "RESISTENCIAS Y REGENERACIONES",
+      "gnosis": 10,
+      "coste": -60
+    },
+    {
+      "fila": 1465,
+      "nombre": "Inmunidad física: Con cualquier Presencia",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1466,
+      "nombre": "Inmunidad física: Presencia inferior a 80",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1467,
+      "nombre": "Inmunidad física: Presencia inferior a 100",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1468,
+      "nombre": "Inmunidad física: Presencia inferior a 120",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1469,
+      "nombre": "Inmunidad física: Presencia inferior a 140",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 30,
+      "coste": 140
+    },
+    {
+      "fila": 1470,
+      "nombre": "Inmunidad física: Presencia inferior a 160",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 35,
+      "coste": 180
+    },
+    {
+      "fila": 1471,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 60",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1472,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 80",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1473,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 100",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": 50
+    },
+    {
+      "fila": 1474,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 150",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": 75
+    },
+    {
+      "fila": 1475,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 200",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1476,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 250",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 30,
+      "coste": 125
+    },
+    {
+      "fila": 1477,
+      "nombre": "Inmunidad mágica: Valor zeónico inferior a 300",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 35,
+      "coste": 150
+    },
+    {
+      "fila": 1478,
+      "nombre": "Inmunidad psíquica: Potencial Muy Difícil",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": 60
+    },
+    {
+      "fila": 1479,
+      "nombre": "Inmunidad psíquica: Potencial Absurdo",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1480,
+      "nombre": "Inmunidad psíquica: Potencial Casi Imposible",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 25,
+      "coste": 120
+    },
+    {
+      "fila": 1481,
+      "nombre": "Inmunidad psíquica: Potencial Imposible",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 30,
+      "coste": 140
+    },
+    {
+      "fila": 1482,
+      "nombre": "Inmunidad Condición",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": -30
+    },
+    {
+      "fila": 1483,
+      "nombre": "Vulnerabilidad extrema Un elemento concreto",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": -20
+    },
+    {
+      "fila": 1484,
+      "nombre": "Vulnerabilidad extrema Un objeto determinado",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": -10
+    },
+    {
+      "fila": 1485,
+      "nombre": "Vulnerabilidad extrema Una palabra o sonido",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": -10
+    },
+    {
+      "fila": 1486,
+      "nombre": "Vulnerabilidad extrema Un material genérico",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": -20
+    },
+    {
+      "fila": 1487,
+      "nombre": "Vulnerabilidad extrema Un material raro",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 15,
+      "coste": -10
+    },
+    {
+      "fila": 1488,
+      "nombre": "Vulnerabilidad extrema Un lugar determinado",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -10
+    },
+    {
+      "fila": 1489,
+      "nombre": "Vulnerabilidad extrema Condición determinada",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 25,
+      "coste": -10
+    },
+    {
+      "fila": 1490,
+      "nombre": "Vulnerabilidad extrema Daño equivalente al Nv fracaso",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -10
+    },
+    {
+      "fila": 1491,
+      "nombre": "Vulnerabilidad extrema Pen equivalente al Nv fracaso",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -10
+    },
+    {
+      "fila": 1492,
+      "nombre": "Vulnerabilidad extrema Inconsciencia",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -20
+    },
+    {
+      "fila": 1493,
+      "nombre": "Vulnerabilidad extrema Paralización completa",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -15
+    },
+    {
+      "fila": 1494,
+      "nombre": "Vulnerabilidad extrema Debilidad",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -10
+    },
+    {
+      "fila": 1495,
+      "nombre": "Vulnerabilidad extrema Muerte",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -30
+    },
+    {
+      "fila": 1496,
+      "nombre": "Vulnerabilidad extrema RM o RF 140",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -10
+    },
+    {
+      "fila": 1497,
+      "nombre": "Vulnerabilidad extrema RM o RF 160",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -15
+    },
+    {
+      "fila": 1498,
+      "nombre": "Vulnerabilidad extrema RM o RF 180",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -20
+    },
+    {
+      "fila": 1499,
+      "nombre": "Vulnerabilidad extrema RM o RF 200",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 20,
+      "coste": -25
+    },
+    {
+      "fila": 1500,
+      "nombre": "Barrera de daño 40",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 0,
+      "coste": 5
+    },
+    {
+      "fila": 1501,
+      "nombre": "Barrera de daño 60",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1502,
+      "nombre": "Barrera de daño 80",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 5,
+      "coste": 15
+    },
+    {
+      "fila": 1503,
+      "nombre": "Barrera de daño 100",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1504,
+      "nombre": "Barrera de daño 120",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 10,
+      "coste": 25
+    },
+    {
+      "fila": 1505,
+      "nombre": "Barrera de daño 140",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1506,
+      "nombre": "Barrera de daño 160",
+      "categoria": "INMUNIDADES ESPECIALES",
+      "gnosis": 10,
+      "coste": 40
+    },
+    {
+      "fila": 1508,
+      "nombre": "Armadura física TA 1",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1509,
+      "nombre": "Armadura física TA 2",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1510,
+      "nombre": "Armadura física TA 3",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1511,
+      "nombre": "Armadura física TA 4",
+      "categoria": "ARMADURAS",
+      "gnosis": 5,
+      "coste": 40
+    },
+    {
+      "fila": 1512,
+      "nombre": "Armadura física TA 5",
+      "categoria": "ARMADURAS",
+      "gnosis": 10,
+      "coste": 50
+    },
+    {
+      "fila": 1513,
+      "nombre": "Armadura física TA 6",
+      "categoria": "ARMADURAS",
+      "gnosis": 15,
+      "coste": 60
+    },
+    {
+      "fila": 1514,
+      "nombre": "Armadura física TA 7",
+      "categoria": "ARMADURAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1515,
+      "nombre": "Armadura física TA 8",
+      "categoria": "ARMADURAS",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1516,
+      "nombre": "Armadura física TA 9",
+      "categoria": "ARMADURAS",
+      "gnosis": 30,
+      "coste": 120
+    },
+    {
+      "fila": 1517,
+      "nombre": "Armadura física TA 10",
+      "categoria": "ARMADURAS",
+      "gnosis": 35,
+      "coste": 140
+    },
+    {
+      "fila": 1518,
+      "nombre": "Armadura física TA 12",
+      "categoria": "ARMADURAS",
+      "gnosis": 40,
+      "coste": 180
+    },
+    {
+      "fila": 1519,
+      "nombre": "Armadura física Limitada FIL",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1520,
+      "nombre": "Armadura física Limitada CON",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1521,
+      "nombre": "Armadura física Limitada PEN",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1522,
+      "nombre": "Armadura física Limitada CAL",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1523,
+      "nombre": "Armadura física Limitada ELE",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1524,
+      "nombre": "Armadura física Limitada FRI",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1525,
+      "nombre": "Armadura física Abierta",
+      "categoria": "ARMADURAS",
+      "gnosis": 0,
+      "coste": -10
+    },
+    {
+      "fila": 1526,
+      "nombre": "Armadura mística TA 1",
+      "categoria": "ARMADURAS",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1527,
+      "nombre": "Armadura mística TA 2",
+      "categoria": "ARMADURAS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1528,
+      "nombre": "Armadura mística TA 3",
+      "categoria": "ARMADURAS",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1529,
+      "nombre": "Armadura mística TA 4",
+      "categoria": "ARMADURAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1530,
+      "nombre": "Armadura mística TA 5",
+      "categoria": "ARMADURAS",
+      "gnosis": 25,
+      "coste": 50
+    },
+    {
+      "fila": 1531,
+      "nombre": "Armadura mística TA 6",
+      "categoria": "ARMADURAS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1532,
+      "nombre": "Armadura mística TA 7",
+      "categoria": "ARMADURAS",
+      "gnosis": 35,
+      "coste": 70
+    },
+    {
+      "fila": 1533,
+      "nombre": "Armadura mística TA 8",
+      "categoria": "ARMADURAS",
+      "gnosis": 40,
+      "coste": 80
+    },
+    {
+      "fila": 1535,
+      "nombre": "Habilidades espirituales Interacción con el mundo",
+      "categoria": "ÁNIMAS",
+      "gnosis": 30,
+      "coste": 30
+    },
+    {
+      "fila": 1536,
+      "nombre": "Habilidades espirituales Manifestación",
+      "categoria": "ÁNIMAS",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1537,
+      "nombre": "Habilidades espirituales Encarnación",
+      "categoria": "ÁNIMAS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1539,
+      "nombre": "Forma Forma inmaterial",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1540,
+      "nombre": "Forma Forma elemental",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1541,
+      "nombre": "Forma Forma espectral",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1542,
+      "nombre": "Forma Forma física a voluntad",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 10
+    },
+    {
+      "fila": 1543,
+      "nombre": "Forma Forma mayor",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 20
+    },
+    {
+      "fila": 1544,
+      "nombre": "Forma Condición",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": -20
+    },
+    {
+      "fila": 1545,
+      "nombre": "Magia Innata Conjuro innato (Variable)",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1546,
+      "nombre": "Magia Innata Un uso adicional",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": 5
+    },
+    {
+      "fila": 1547,
+      "nombre": "Magia Innata Sin límite",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 100
+    },
+    {
+      "fila": 1548,
+      "nombre": "Magia Innata Condicionado",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1549,
+      "nombre": "Magia Innata Preparación 1 turno",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -10
+    },
+    {
+      "fila": 1550,
+      "nombre": "Magia Innata Preparación 2 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1551,
+      "nombre": "Magia Innata Preparación 3 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1552,
+      "nombre": "Magia Innata Preparación 5 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -40
+    },
+    {
+      "fila": 1553,
+      "nombre": "Magia Innata Preparación 10 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -50
+    },
+    {
+      "fila": 1554,
+      "nombre": "Psíquica innata Poder innato (Variable)",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1555,
+      "nombre": "Psíquica innata Un uso adicional",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": 5
+    },
+    {
+      "fila": 1556,
+      "nombre": "Psíquica innata Sin límite",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1557,
+      "nombre": "Psíquica Innata Condicionado",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1558,
+      "nombre": "Psíquica Innata Preparación 1 turno",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -10
+    },
+    {
+      "fila": 1559,
+      "nombre": "Psíquica Innata Preparación 2 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1560,
+      "nombre": "Psíquica Innata Preparación 3 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -30
+    },
+    {
+      "fila": 1561,
+      "nombre": "Psíquica Innata Preparación 5 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -40
+    },
+    {
+      "fila": 1562,
+      "nombre": "Psíquica Innata Preparación 10 turnos",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": -50
+    },
+    {
+      "fila": 1563,
+      "nombre": "Metamorfismo Básico",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1564,
+      "nombre": "Metamorfismo Medio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1565,
+      "nombre": "Metamorfismo Avanzado",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1566,
+      "nombre": "Metamorfismo Condicionado",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": -20
+    },
+    {
+      "fila": 1567,
+      "nombre": "Indetecciones +50 a la Resistencia",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1568,
+      "nombre": "Indetecciones +100 a la Resistencia",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1569,
+      "nombre": "Indetecciones +150 a la Resistencia",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1570,
+      "nombre": "Indetecciones +200 a la Resistencia",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1571,
+      "nombre": "Indetecciones Camuflaje camaleónico",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": 50
+    },
+    {
+      "fila": 1572,
+      "nombre": "Indetecciones Invisibilidad Espiritual",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1573,
+      "nombre": "Indetecciones Invisibilidad",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1574,
+      "nombre": "Indetecciones Invisibilidad Completa",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 150
+    },
+    {
+      "fila": 1575,
+      "nombre": "Indetecciones Indetección ante un sentido",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 10,
+      "coste": 50
+    },
+    {
+      "fila": 1576,
+      "nombre": "Indetecciones Sólo en determinadas situaciones",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": -30
+    },
+    {
+      "fila": 1577,
+      "nombre": "Aura 1m de radio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1578,
+      "nombre": "Aura 5m de radio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1579,
+      "nombre": "Aura 10m de radio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1580,
+      "nombre": "Aura 25m de radio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1581,
+      "nombre": "Aura 50m de radio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 120
+    },
+    {
+      "fila": 1582,
+      "nombre": "Aura 100m de radio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 35,
+      "coste": 140
+    },
+    {
+      "fila": 1583,
+      "nombre": "Aura RM o RF 40",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1584,
+      "nombre": "Aura RM o RF 60",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1585,
+      "nombre": "Aura RM o RF 80",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 40
+    },
+    {
+      "fila": 1586,
+      "nombre": "Aura RM o RF 100",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 50
+    },
+    {
+      "fila": 1587,
+      "nombre": "Aura RM o RF 120",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1588,
+      "nombre": "Aura RM o RF 140",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 35,
+      "coste": 80
+    },
+    {
+      "fila": 1589,
+      "nombre": "Aura Miedo",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1590,
+      "nombre": "Aura Terror",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 80
+    },
+    {
+      "fila": 1591,
+      "nombre": "Aura Dolor",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1592,
+      "nombre": "Aura Dolor extremo",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1593,
+      "nombre": "Aura Debilidad",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1594,
+      "nombre": "Aura Paralización parcial",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1595,
+      "nombre": "Aura Paralización completa",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 120
+    },
+    {
+      "fila": 1596,
+      "nombre": "Aura Ira",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1597,
+      "nombre": "Aura Ceguera",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1598,
+      "nombre": "Aura Sordera",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1599,
+      "nombre": "Aura Mudez",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1600,
+      "nombre": "Aura Fascinación",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1601,
+      "nombre": "Aura Daño simple",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1602,
+      "nombre": "Aura Daño doble",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 100
+    },
+    {
+      "fila": 1603,
+      "nombre": "Aura Inconsciencia",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 120
+    },
+    {
+      "fila": 1604,
+      "nombre": "Aura Dominio",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 140
+    },
+    {
+      "fila": 1605,
+      "nombre": "Aura Muerte",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 35,
+      "coste": 160
+    },
+    {
+      "fila": 1606,
+      "nombre": "Aura Locura",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1607,
+      "nombre": "Aura Vejez",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1608,
+      "nombre": "Aura Petrificación",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 30,
+      "coste": 140
+    },
+    {
+      "fila": 1609,
+      "nombre": "Aura Penalización a toda acción",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 100
+    },
+    {
+      "fila": 1610,
+      "nombre": "Aura Efecto adicional",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": 10
+    },
+    {
+      "fila": 1611,
+      "nombre": "Aura Condición adicional",
+      "categoria": "HABILIDADES SOBRENATURALES INNATAS",
+      "gnosis": 20,
+      "coste": -30
+    },
+    {
+      "fila": 1613,
+      "nombre": "Visión especial Visión nocturna",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1614,
+      "nombre": "Visión especial Visión nocturna completa",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1615,
+      "nombre": "Visión especial Visión extrasensorial",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1616,
+      "nombre": "Visión especial Ver magia",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1617,
+      "nombre": "Visión especial Ver matrices",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1618,
+      "nombre": "Visión especial Ver espíritus",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1619,
+      "nombre": "Visión especial Ver lo sobrenatural",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1620,
+      "nombre": "Detección sobrenatural 5m",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1621,
+      "nombre": "Detección sobrenatural 10m",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1622,
+      "nombre": "Detección sobrenatural 25m",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1623,
+      "nombre": "Detección sobrenatural 50m",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1624,
+      "nombre": "Detección sobrenatural 100m",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 20,
+      "coste": 50
+    },
+    {
+      "fila": 1625,
+      "nombre": "Detección sobrenatural 500m",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1626,
+      "nombre": "Detección sobrenatural 1km",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1627,
+      "nombre": "Detección sobrenatural RM 100",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1628,
+      "nombre": "Detección sobrenatural RM 140",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1629,
+      "nombre": "Detección sobrenatural RM 180",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1630,
+      "nombre": "Detección sobrenatural RM 220",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1631,
+      "nombre": "Detección sobrenatural RM 260",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 25,
+      "coste": 120
+    },
+    {
+      "fila": 1632,
+      "nombre": "Detección sobrenatural Detección de vida",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1633,
+      "nombre": "Detección sobrenatural Algo determinado",
+      "categoria": "PERCEPCIONES ESPECIALES",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1635,
+      "nombre": "Ataque adicional independiente",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1636,
+      "nombre": "Ataque retardado 1 turno",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1637,
+      "nombre": "Ataque retardado 3 turnos",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1638,
+      "nombre": "Ataque retardado 5 turnos",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 30
+    },
+    {
+      "fila": 1639,
+      "nombre": "Ataque retardado 20 turnos (1 min)",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 40
+    },
+    {
+      "fila": 1640,
+      "nombre": "Ataque camuflado Advertir 120 / Buscar 40",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1641,
+      "nombre": "Ataque camuflado Advertir 140 / Buscar 80",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1642,
+      "nombre": "Ataque camuflado Advertir 180 / Buscar 120",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1643,
+      "nombre": "Ataque camuflado Advertir 240 / Buscar 140",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 60
+    },
+    {
+      "fila": 1644,
+      "nombre": "Ataque camuflado Advertir 280 / Buscar 180",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 80
+    },
+    {
+      "fila": 1645,
+      "nombre": "Ataque mantenido 1 turno adicional",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 50
+    },
+    {
+      "fila": 1646,
+      "nombre": "Ataque mantenido 2 turnos adicionales",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 60
+    },
+    {
+      "fila": 1647,
+      "nombre": "Ataque mantenido 3 turnos adicionales",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1648,
+      "nombre": "Ataque mantenido 4 turnos adicionales",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 100
+    },
+    {
+      "fila": 1649,
+      "nombre": "Ataque mantenido 5 turnos adicionales",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 120
+    },
+    {
+      "fila": 1650,
+      "nombre": "Imparable -80 Defensa / -20 Ataque",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1651,
+      "nombre": "Imparable -60 Defensa / -10 Ataque",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 40
+    },
+    {
+      "fila": 1652,
+      "nombre": "Imparable -40 Defensa",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1653,
+      "nombre": "Reflejar ataques Ataque a distancia",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1654,
+      "nombre": "Reflejar ataques Ataque cuerpo a cuerpo",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1655,
+      "nombre": "Reflejar ataques Elección de blanco",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 20
+    },
+    {
+      "fila": 1656,
+      "nombre": "Reflejar ataques Contrataque limitado",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 40
+    },
+    {
+      "fila": 1657,
+      "nombre": "Arma natural a distancia",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1658,
+      "nombre": "Arma natural a distancia Munición avanzada",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1659,
+      "nombre": "Arma natural a distancia Munición ilimitada",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1660,
+      "nombre": "Arma natural a distancia Larga distancia",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1661,
+      "nombre": "Arma natural a distancia Disparo",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1662,
+      "nombre": "Impactos de Fuerza",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 50
+    },
+    {
+      "fila": 1663,
+      "nombre": "Ataque automático condicionado Ataque -60",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1664,
+      "nombre": "Ataque automático condicionado Ataque -40",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1665,
+      "nombre": "Ataque automático condicionado Ataque -20",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1666,
+      "nombre": "Ataque automático condicionado Ataque Pleno",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 40
+    },
+    {
+      "fila": 1667,
+      "nombre": "Ataque automático condicionado Daño menor",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1668,
+      "nombre": "Ataque automático condicionado Daño mayor",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1669,
+      "nombre": "Ataque automático condicionado Crítico",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1670,
+      "nombre": "Ataque automático condicionado Muerte",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1671,
+      "nombre": "Ataque automático condicionado Compleja",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1672,
+      "nombre": "Ataque automático condicionado Simple",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1673,
+      "nombre": "Rotura +5",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1674,
+      "nombre": "Rotura +10",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1675,
+      "nombre": "Rotura +15",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1676,
+      "nombre": "Rotura +20",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1677,
+      "nombre": "Rotura +25",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 35,
+      "coste": 80
+    },
+    {
+      "fila": 1678,
+      "nombre": "Crítico Automático",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 100
+    },
+    {
+      "fila": 1679,
+      "nombre": "Acumular ataque Daño hasta 50",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 10
+    },
+    {
+      "fila": 1680,
+      "nombre": "Acumular ataque Daño hasta 100",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 20
+    },
+    {
+      "fila": 1681,
+      "nombre": "Acumular ataque Habilidad hasta 50",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 20
+    },
+    {
+      "fila": 1682,
+      "nombre": "Acumular ataque Habilidad hasta 100",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 40
+    },
+    {
+      "fila": 1683,
+      "nombre": "Acumular ataque Acumulación rápida",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 10
+    },
+    {
+      "fila": 1684,
+      "nombre": "Acumular ataque Acumulación dual",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 10
+    },
+    {
+      "fila": 1685,
+      "nombre": "Acumular ataque Acumulación múltiple",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 20
+    },
+    {
+      "fila": 1686,
+      "nombre": "Ataques múltiples aleatorios D5",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 120
+    },
+    {
+      "fila": 1687,
+      "nombre": "Ataques múltiples aleatorios D10",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 220
+    },
+    {
+      "fila": 1688,
+      "nombre": "Ataques múltiples aleatorios Ataque -80",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1689,
+      "nombre": "Ataques múltiples aleatorios Ataque -60",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1690,
+      "nombre": "Ataques múltiples aleatorios Ataque -40",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 50
+    },
+    {
+      "fila": 1691,
+      "nombre": "Ataques múltiples aleatorios Ataque -20",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1692,
+      "nombre": "Ataques múltiples aleatorios Ataque pleno",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 80
+    },
+    {
+      "fila": 1693,
+      "nombre": "Carga Natural",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1694,
+      "nombre": "Reducción de daño Daño -10",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1695,
+      "nombre": "Reducción de daño Daño -20",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 50
+    },
+    {
+      "fila": 1696,
+      "nombre": "Reducción de daño Daño -30",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1697,
+      "nombre": "Reducción de daño Daño -40",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 30,
+      "coste": 110
+    },
+    {
+      "fila": 1698,
+      "nombre": "Reducción de daño Daño -50",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 35,
+      "coste": 140
+    },
+    {
+      "fila": 1699,
+      "nombre": "Reducción de daño Limitado",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": -15
+    },
+    {
+      "fila": 1700,
+      "nombre": "Estilo Defensivo",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1701,
+      "nombre": "Escudo Rodela",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 0,
+      "coste": 10
+    },
+    {
+      "fila": 1702,
+      "nombre": "Escudo Escudo medio",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1703,
+      "nombre": "Escudo Escudo corporal",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 0,
+      "coste": 30
+    },
+    {
+      "fila": 1704,
+      "nombre": "Escudo Escudo místico 500",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1705,
+      "nombre": "Escudo Escudo místico 1000",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1706,
+      "nombre": "Escudo Escudo místico 1500",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 20,
+      "coste": 60
+    },
+    {
+      "fila": 1707,
+      "nombre": "Escudo Escudo místico 2000",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 80
+    },
+    {
+      "fila": 1708,
+      "nombre": "Escudo Escudo místico irrompible",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 35,
+      "coste": 120
+    },
+    {
+      "fila": 1709,
+      "nombre": "Ataque especial incrementado Ataque +10",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 10
+    },
+    {
+      "fila": 1710,
+      "nombre": "Ataque especial incrementado Ataque +20",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1711,
+      "nombre": "Ataque especial incrementado Ataque +30",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 10,
+      "coste": 30
+    },
+    {
+      "fila": 1712,
+      "nombre": "Ataque especial incrementado Ataque +40",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 15,
+      "coste": 40
+    },
+    {
+      "fila": 1713,
+      "nombre": "Ataque especial incrementado Ataque +50",
+      "categoria": "[CN] PODERES DE COMBATE",
+      "gnosis": 25,
+      "coste": 50
+    },
+    {
+      "fila": 1715,
+      "nombre": "Sentidos especiales Visión radial",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 5,
+      "coste": 20
+    },
+    {
+      "fila": 1716,
+      "nombre": "Sentidos especiales Visión gnóstica",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1717,
+      "nombre": "Sentidos especiales Ojos de la realidad",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 15,
+      "coste": 10
+    },
+    {
+      "fila": 1718,
+      "nombre": "Planear",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 0,
+      "coste": 20
+    },
+    {
+      "fila": 1719,
+      "nombre": "Efecto permanente Un blanco",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 15,
+      "coste": 30
+    },
+    {
+      "fila": 1720,
+      "nombre": "Efecto permanente Cualquier blanco",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1721,
+      "nombre": "Transformación Por Daño",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 20,
+      "coste": 40
+    },
+    {
+      "fila": 1722,
+      "nombre": "Transformación Voluntaria",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 25,
+      "coste": 60
+    },
+    {
+      "fila": 1723,
+      "nombre": "Transformación Invulnerable",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 30,
+      "coste": 50
+    },
+    {
+      "fila": 1724,
+      "nombre": "Transformación Crisálida",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 20,
+      "coste": -20
+    },
+    {
+      "fila": 1725,
+      "nombre": "Transformación Daño transferido",
+      "categoria": "[CN] PODERES VARIOS",
+      "gnosis": 20,
+      "coste": -20
+    },
+    {
+      "fila": 1727,
+      "nombre": "Maestría sobrenatural Añadido +1",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 10,
+      "coste": 20
+    },
+    {
+      "fila": 1728,
+      "nombre": "Maestría sobrenatural Añadido +2",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 20,
+      "coste": 30
+    },
+    {
+      "fila": 1729,
+      "nombre": "Maestría sobrenatural Añadido +3",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 25,
+      "coste": 40
+    },
+    {
+      "fila": 1730,
+      "nombre": "Maestría sobrenatural Añadido +4",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 30,
+      "coste": 60
+    },
+    {
+      "fila": 1731,
+      "nombre": "Maestría sobrenatural Añadido +5",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 35,
+      "coste": 80
+    },
+    {
+      "fila": 1732,
+      "nombre": "Maestría sobrenatural Magia menor",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 10,
+      "coste": -20
+    },
+    {
+      "fila": 1733,
+      "nombre": "Magia natural Conjuro de efecto",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 30,
+      "coste": 100
+    },
+    {
+      "fila": 1734,
+      "nombre": "Magia natural Todos",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 35,
+      "coste": 150
+    },
+    {
+      "fila": 1735,
+      "nombre": "Mente Sistemática",
+      "categoria": "[CN] PODERES MAGICOS Y PSIQUICOS",
+      "gnosis": 30,
+      "coste": 150
+    },
+    {
+      "fila": 1737,
+      "nombre": "Inmunidad Crítica",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 35,
+      "coste": 40
+    },
+    {
+      "fila": 1738,
+      "nombre": "Existencia compacta Gigantesco",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 35,
+      "coste": 40
+    },
+    {
+      "fila": 1739,
+      "nombre": "Existencia compacta Colosal",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 40,
+      "coste": 60
+    },
+    {
+      "fila": 1740,
+      "nombre": "Espacio cerrado Espacio temporal",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 35,
+      "coste": 40
+    },
+    {
+      "fila": 1741,
+      "nombre": "Espacio cerrado Espacio contínuo",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 35,
+      "coste": 40
+    },
+    {
+      "fila": 1742,
+      "nombre": "Espacio cerrado Zona mayor",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 40,
+      "coste": 20
+    },
+    {
+      "fila": 1743,
+      "nombre": "Barrera existencial",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 35,
+      "coste": 50
+    },
+    {
+      "fila": 1744,
+      "nombre": "Daño existencial",
+      "categoria": "[CN] PODERES DIVINOS",
+      "gnosis": 30,
+      "coste": 40
+    },
+    {
+      "fila": 1746,
+      "nombre": "Poder #1",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1747,
+      "nombre": "Poder #2",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1748,
+      "nombre": "Poder #3",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1749,
+      "nombre": "Poder #4",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1750,
+      "nombre": "Poder #5",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1751,
+      "nombre": "Poder #6",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1752,
+      "nombre": "Poder #7",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1753,
+      "nombre": "Poder #8",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1754,
+      "nombre": "Poder #9",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    },
+    {
+      "fila": 1755,
+      "nombre": "Poder #10",
+      "categoria": "PODERES PERSONALIZADOS",
+      "gnosis": 0,
+      "coste": 0
+    }
+  ],
+  "listaPoderesCriatura": [
+    "> HABILIDADES OFENSIVAS",
+    "Armas naturales",
+    "Ataque adicional",
+    "Ataque elemental",
+    "Ataque especial",
+    "Ataque sobrenatural",
+    "Ataque venenoso",
+    "Crítico incrementado",
+    "Daña Energía",
+    "Daño incrementado",
+    "Efecto místico añadido",
+    "Modificador de armadura",
+    "Presa especial",
+    "Reacción incrementada",
+    "> DESPLAZAMIENTOS Y TRANSPORTES",
+    "Desplazamiento especial",
+    "Transporte automático",
+    "Tipo de movimiento",
+    "Vuelo natural",
+    "Vuelo místico",
+    "> RESISTENCIAS Y REGENERACIONES",
+    "Resistencia física mejorada",
+    "Resistencia mística mejorada",
+    "Pen a la Resistencia mística",
+    "Regeneración",
+    "Degeneración",
+    "> INMUNIDADES ESPECIALES",
+    "Inmunidad",
+    "Vulnerabilidad extrema",
+    "Barrera de daño",
+    "> ARMADURAS",
+    "Armadura física",
+    "Armadura mística",
+    "> ÁNIMAS",
+    "Habilidades Espirituales",
+    "> HABILIDADES SOBRENATURALES INNATAS",
+    "Aura",
+    "Forma",
+    "Indetecciones",
+    "Magia Innata",
+    "Psíquica innata",
+    "Metamorfismo",
+    ">PERCEPCIONES ESPECIALES",
+    "Detección sobrenatural",
+    "Visión especial",
+    "> [CN] PODERES DE COMBATE",
+    "Acumular ataque",
+    "Arma natural a distancia",
+    "Ataque automático condicionado",
+    "Ataque adicional independiente",
+    "Ataque camuflado",
+    "Ataque especial incrementado",
+    "Ataque mantenido",
+    "Ataque retardado",
+    "Ataques múltiples aleatorios",
+    "Carga natural",
+    "Crítico automático",
+    "Escudo",
+    "Estilo defensivo",
+    "Impactos de fuerza",
+    "Imparable",
+    "Reducción de daño",
+    "Reflejar ataques",
+    "Rotura",
+    "> [CN] PODERES VARIOS",
+    "Efecto permanente",
+    "Planear",
+    "Sentidos especiales",
+    "Transformación",
+    "> [CN] PODERES MAGICOS Y PSIQUICOS",
+    "Maestría sobrenatural",
+    "Magia natural",
+    "Mente Sistemática",
+    "> [CN] PODERES DIVINOS",
+    "Barrera existencial",
+    "Daño existencial",
+    "Espacio cerrado",
+    "Existencia compacta",
+    "Inmunidad Crítica",
+    "> PODERES PERSONALIZADOS",
+    "Poder #1",
+    "Poder #2",
+    "Poder #3",
+    "Poder #4",
+    "Poder #5",
+    "Poder #6",
+    "Poder #7",
+    "Poder #8",
+    "Poder #9",
+    "Poder #10"
+  ],
+  "listaHabilidadesEsenciales": [
+    "> VENTAJAS ESENCIALES",
+    "Acceso a 1 disciplina psíquica",
+    "Acceso a disciplinas psíquicas",
+    "Afinidad",
+    "Ambidiestro",
+    "Car. anímicas divinas",
+    "Car. anímicas sobrehumanas",
+    "Car. anímicas sobrenaturales",
+    "Car. físicas divinas",
+    "Car. físicas sobrehumanas",
+    "Car. físicas sobrenaturales",
+    "Característica Incrementada",
+    "Don",
+    "Exención física",
+    "Incansable",
+    "Inhumanidad",
+    "Inm. a elemento: completa",
+    "Inm. a elemento: mitad daño",
+    "Inm. a enfermedades naturales",
+    "Inm. a fenómenos climáticos",
+    "Inmune a venenos naturales",
+    "Inmunidad psicológica",
+    "No duerme",
+    "No respira",
+    "No se alimenta",
+    "Resistencia al cansancio",
+    "Respiración acuática",
+    "Sentido agudizado",
+    "Sin inconsciencia",
+    "Tamaño no natural",
+    "Zen",
+    "> VENTAJAS MÁGICAS ESENCIALES",
+    "Con. Natural de vía",
+    "Inutilidad oral",
+    "Inutilidad somática",
+    "Magia innata mejorada",
+    "Recuperación superior de magia",
+    "> VENTAJAS PSÍQUICAS ESENCIALES",
+    "Calibre",
+    "Concentración extrema",
+    "Concentración pasiva",
+    "Des. Psíquico",
+    "Mantenimiento añadido",
+    "Recuperación rápida de CVs",
+    "Resistencia a la fatiga psíquica",
+    "> DESVENTAJAS ESENCIALES",
+    "Carencia de un sentido",
+    "Ciego",
+    "Miedo racial",
+    "Miembros atrofiados",
+    "Necesidad extrema",
+    "Necesidad física",
+    "Terror racial",
+    "Vicio racial",
+    "Vul. a elemento",
+    "Vulnerable a tipo de ataque",
+    "> DESV. MÁGICAS ESENCIALES",
+    "Brujería / Magia atada a acción",
+    "Extenuación mágica",
+    "Lenta recuperación magia",
+    "Magia estanca",
+    "Obligación oral",
+    "Obligación somática",
+    "> DESV. PSÍQUICAS ESENCIALES",
+    "Consumición física",
+    "Extenuación psíquica",
+    "Sin concentración",
+    "> [CN] VENTAJAS ESENCIALES",
+    "Al límite",
+    "Ambivalencia psíquica",
+    "Inmune al dolor",
+    "Magia opuesta",
+    "Modificador psíquico incrementado",
+    "Poder innato",
+    "Poder natural",
+    "Potencial enfrentado",
+    "Recuperación de Ki",
+    "Sentido del peligro",
+    "Superviviente",
+    "> [CN] DESVENTAJAS ESENCIALES",
+    "Vulnerable al daño",
+    "Punto vulnerable adicional",
+    "> H. ESENCIALES PERSONALIZADAS",
+    "Habilidad #1",
+    "Habilidad #2",
+    "Habilidad #3",
+    "Habilidad #4",
+    "Habilidad #5"
+  ]
+}

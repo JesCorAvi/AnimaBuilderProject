@@ -1,0 +1,266 @@
+# Formula Spec — `Ki` (290 formulas, 264 unique patterns)
+
+- `L4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AE4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `L5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `P5`..`AI5` (x2: P5, AI5) = `=Principal!$O$6`  *(cached: '0')*
+- `AE5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `P10` = `=IF(Q10=0,40,"-")`  *(cached: '-')*
+- `R10` = `=P10="-"`  *(cached: True)*
+- `R11` = `=P11="-"`  *(cached: '0')*
+- `Z11` = `=IF(ISBLANK(X11), "0", "1")`  *(cached: '0')*
+- `D12` = `=PDs!$AA36`  *(cached: 0)*
+- `E12`..`E22` (x6: E12, E14, E16, E18, E20, E22) = `=IF(Tablas!$G$379,D12,CEILING(Ki!D12/2,1))`  *(cached: 0)*
+- `F12` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0,$I$10<>"No"),"-",PDs!$AA$30)`  *(cached: '-')*
+- `P12` = `=IF(Q12=0,30,"-")`  *(cached: '-')*
+- `R12` = `=P12="-"`  *(cached: True)*
+- `Z12` = `=IF(ISBLANK(Y11), "0", "1")`  *(cached: '0')*
+- `AK12` = `=_xlfn.TEXTJOIN("|", TRUE, AA12:AJ12)`  *(cached: None)*
+- `P13` = `=IF(Q13=0,20,"-")`  *(cached: 20)*
+- `R13` = `=P13="-"`  *(cached: False)*
+- `Z13` = `=IF(ISBLANK(X13), "0", "1")`  *(cached: '0')*
+- `AK13` = `=_xlfn.TEXTJOIN("|", TRUE, AA13:AJ13)`  *(cached: None)*
+- `D14` = `=PDs!$AA37`  *(cached: 0)*
+- `F14` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0,$I$10<>"No"),"-",PDs!$AA$31)`  *(cached: '-')*
+- `P14` = `=IF(Q14=0,10,"-")`  *(cached: 10)*
+- `R14` = `=P14="-"`  *(cached: False)*
+- `Z14` = `=IF(ISBLANK(Y13), "0", "1")`  *(cached: '0')*
+- `AK14` = `=_xlfn.TEXTJOIN("|", TRUE, AA14:AJ14)`  *(cached: None)*
+- `P15` = `=IF(Q15=0,40,"-")`  *(cached: 40)*
+- `R15` = `=P15="-"`  *(cached: False)*
+- `Z15` = `=IF(ISBLANK(X15), "0", "1")`  *(cached: '0')*
+- `AK15` = `=_xlfn.TEXTJOIN("|", TRUE, AA15:AJ15)`  *(cached: None)*
+- `D16` = `=PDs!$AA38`  *(cached: 0)*
+- `F16` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0,$I$10<>"No"),"-",PDs!$AA$32)`  *(cached: '-')*
+- `P16` = `=IF(Q16=0,10,"-")`  *(cached: 10)*
+- `R16` = `=P16="-"`  *(cached: False)*
+- `Z16` = `=IF(ISBLANK(Y15), "0", "1")`  *(cached: '0')*
+- `AK16` = `=_xlfn.TEXTJOIN("|", TRUE, AA16:AJ16)`  *(cached: None)*
+- `P17` = `=IF(Q17=0,30,"-")`  *(cached: 30)*
+- `R17` = `=P17="-"`  *(cached: False)*
+- `Z17` = `=IF(ISBLANK(X17), "0", "1")`  *(cached: '0')*
+- `AK17` = `=_xlfn.TEXTJOIN("|", TRUE, AA17:AJ17)`  *(cached: None)*
+- `D18` = `=PDs!$AA39`  *(cached: 0)*
+- `F18` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0,$I$10<>"No"),"-",PDs!$AA$33)`  *(cached: '-')*
+- `P18` = `=IF(Q18=0,20,"-")`  *(cached: 20)*
+- `R18` = `=P18="-"`  *(cached: False)*
+- `Z18` = `=IF(ISBLANK(Y17), "0", "1")`  *(cached: '0')*
+- `AK18` = `=_xlfn.TEXTJOIN("|", TRUE, AA18:AJ18)`  *(cached: None)*
+- `P19` = `=IF(Q19=0,30,"-")`  *(cached: 30)*
+- `R19` = `=P19="-"`  *(cached: False)*
+- `Z19` = `=IF(ISBLANK(X19), "0", "1")`  *(cached: '0')*
+- `AK19` = `=_xlfn.TEXTJOIN("|", TRUE, AA19:AJ19)`  *(cached: None)*
+- `D20` = `=PDs!$AA40`  *(cached: 0)*
+- `F20` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0,$I$10<>"No"),"-",PDs!$AA$34)`  *(cached: '-')*
+- `P20` = `=IF(Q20=0,30,"-")`  *(cached: 30)*
+- `R20` = `=P20="-"`  *(cached: False)*
+- `Z20` = `=IF(ISBLANK(Y19), "0", "1")`  *(cached: '0')*
+- `AK20` = `=_xlfn.TEXTJOIN("|", TRUE, AA20:AJ20)`  *(cached: None)*
+- `P21` = `=IF(Q21=0,40,"-")`  *(cached: 40)*
+- `R21` = `=P21="-"`  *(cached: False)*
+- `AK21` = `=_xlfn.TEXTJOIN(";", TRUE, AK12:AK20)`  *(cached: None)*
+- `D22` = `=PDs!$AA41`  *(cached: 0)*
+- `F22` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0,$I$10<>"No"),"-",PDs!$AA$35)`  *(cached: '-')*
+- `P22` = `=IF(Q22=0,30,"-")`  *(cached: 30)*
+- `R22` = `=P22="-"`  *(cached: False)*
+- `AK22` = `=_xlfn.TEXTJOIN(", ", TRUE, Y22:AJ22)`  *(cached: None)*
+- `P23` = `=IF(Q23=0,40,"-")`  *(cached: 40)*
+- `R23` = `=P23="-"`  *(cached: False)*
+- `D24`..`E24` (x2: D24, E24) = `=D12+D14+D16+D18+D20+D22`  *(cached: 0)*
+- `F24` = `=IF(OR(Tablas!$G$382>0,Tablas!$H$1445>0),((PDs!W34*6)+(PDs!V30+PDs!V31+PDs!V32+PDs!V33+PDs!V34+PDs!V35)),SUM(PDs!$AA$30:$AA$35))`  *(cached: 0)*
+- `G24` = `=IF(I10<>"no","Con Unificación del Ki no se unifican las acumulaciones","")`  *(cached: 'Con Unificación del Ki no se unifican las acumulaciones')*
+- `P24` = `=IF(Q24=0,20,"-")`  *(cached: 20)*
+- `R24` = `=P24="-"`  *(cached: False)*
+- `P25` = `=IF(Q25=0,50,"-")`  *(cached: 50)*
+- `R25` = `=P25="-"`  *(cached: False)*
+- `U25`..`U63` (x20: U25, U27, U29, U31, U33, U35, U37, U39...) = `=IF(V26=0,0,1)`  *(cached: 0)*
+- `P26` = `=IF(Q26=0,20,"-")`  *(cached: 20)*
+- `R26` = `=P26="-"`  *(cached: False)*
+- `AM26` = `=IF(V26="","",V26&" ("&V27&"), ")&IF(V34="","",V34&" ("&V35&"), ")&IF(V42="","",V42&" ("&V43&"), ")&IF(V50="","",V50&" ("&V51&"), ")&IF(V58="","",V58&" ("&V59&"), ")&IF(AD26="","",AD26&" ("&AD27&"), ")&IF(AD34="","",AD34&" ("&AD35&"), ")&IF(AD42="","",AD42&" ("&AD43&"), ")&IF(AD50="","",AD50&" ("&AD51&"), ")&IF(AD58="","",AD58&" ("&AD59&"), ")`  *(cached: None)*
+- `AN26` = `=IFERROR(LEFT(AM26,LEN(AM26)-2),"")`  *(cached: None)*
+- `P27` = `=IF(Q27=0,10,"-")`  *(cached: 10)*
+- `R27` = `=P27="-"`  *(cached: False)*
+- `V27` = `=IF(V26="","",VLOOKUP(V26,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AA27` = `=IF(V26="","",VLOOKUP(V26,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AB27` = `=IF(V26="",0,VLOOKUP(V26,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `AD27` = `=IF(AD26="","",VLOOKUP(AD26,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AI27` = `=IF(AD26="","",VLOOKUP(AD26,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AJ27` = `=IF(AD26="",0,VLOOKUP(AD26,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `G28` = `=Tablas!H1011`  *(cached: 0)*
+- `P28` = `=IF(Q28=0,20,"-")`  *(cached: 20)*
+- `R28` = `=P28="-"`  *(cached: False)*
+- `V28` = `=IFERROR(VLOOKUP(V26,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `AD28` = `=IFERROR(VLOOKUP(AD26,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `C29` = `=CM_final`  *(cached: 0)*
+- `E29` = `=SUM(Q10:Q64)+SUM(I43:I64)+IF(I40="",0,I40)+IF(I41="",0,I41)+SUM(PDs!$AA$81:$AA$85)+IF(X11=0,0,30)+IF(X13=0,0,30)+IF(X15=0,0,30)+IF(X17=0,0,30)+IF(X19=0,0,30)+IF(Y11=0,0,60)+IF(Y13=0,0,60)+IF(Y15=0,0,60)+IF(Y17=0,0,60)+IF(Y19=0,0,60)+IF(H28=0,0,5)+IF(H29=0,0,5)+IF(H30=0,0,10)+IF(H31=0,0,10)+IF(H32=0,0,15)+IF(H33=0,0,15)+IF(H34=0,0,20)+IF(H35=0,0,20)+IF(H36=0,0,25)+IF(H37=0,0,25)+AB27+AB35+AB43+AB51+AB59+AJ27+AJ35+AJ43+AJ51+AJ59+AB67+AJ67`  *(cached: 70)*
+- `P29` = `=IF(Q29=0,10,"-")`  *(cached: 10)*
+- `R29` = `=P29="-"`  *(cached: False)*
+- `P30` = `=IF(Q30=0,20,"-")`  *(cached: 20)*
+- `R30` = `=P30="-"`  *(cached: False)*
+- `C31` = `=IF(E29>C29,"Exceso de CM",IF(Tablas!$X$21,IF(E29>C29*VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,4,FALSE),"Exceso de CM inicial",""),""))`  *(cached: 'Exceso de CM')*
+- `P31` = `=IF(Q31=0,20,"-")`  *(cached: 20)*
+- `R31` = `=P31="-"`  *(cached: False)*
+- `V31` = `=IFERROR(IF(VLOOKUP(V26,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(V26,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `AD31` = `=IFERROR(IF(VLOOKUP(AD26,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(AD26,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `P32` = `=IF(Q32=0,10,"-")`  *(cached: 10)*
+- `R32` = `=P32="-"`  *(cached: False)*
+- `P33` = `=IF(Q33=0,10,"-")`  *(cached: 10)*
+- `R33` = `=P33="-"`  *(cached: False)*
+- `P34` = `=IF(Q34=0,10,"-")`  *(cached: 10)*
+- `R34` = `=P34="-"`  *(cached: False)*
+- `F35` = `=IF(Ki!P13="-",TRUNC((Ki!C29+Advertir_final)/2+E35+Tablas!$CD$225+IF(Tablas!$G$386>0,10*PDs!$R$17,0),0),"-")`  *(cached: '-')*
+- `P35` = `=IF(Q35=0,10,"-")`  *(cached: 10)*
+- `R35` = `=P35="-"`  *(cached: False)*
+- `V35` = `=IF(V34="","",VLOOKUP(V34,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AA35` = `=IF(V34="","",VLOOKUP(V34,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AB35` = `=IF(V34="",0,VLOOKUP(V34,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `AD35` = `=IF(AD34="","",VLOOKUP(AD34,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AI35` = `=IF(AD34="","",VLOOKUP(AD34,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AJ35` = `=IF(AD34="",0,VLOOKUP(AD34,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `F36` = `=IF(OcultacióndelKi,TRUNC((Ocultarse_final+Ki!$C$29)/2+E36+IF(Raza="D'Anjayni",50,0)+IF(Nephilim="Nephilim D'Anjayni",30,0)+Tablas!$CE$225+IF(Tablas!$G$381>0,10*PDs!$R$17,0),0),"-")`  *(cached: '-')*
+- `P36` = `=IF(Q36=0,10,"-")`  *(cached: 10)*
+- `R36` = `=P36="-"`  *(cached: False)*
+- `V36` = `=IFERROR(VLOOKUP(V34,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `AD36` = `=IFERROR(VLOOKUP(AD34,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `P37` = `=IF(Q37=0,10,"-")`  *(cached: 10)*
+- `R37` = `=P37="-"`  *(cached: False)*
+- `H38` = `=_xlfn.TEXTJOIN(",", TRUE, H28:I37)`  *(cached: None)*
+- `P38` = `=IF(Q38=0,10,"-")`  *(cached: 10)*
+- `R38` = `=P38="-"`  *(cached: False)*
+- `I39` = `=IF(Tablas!$G$387>0,2,1)-IF(Ki!C40="",0,1)-IF(Ki!C41="",0,1)`  *(cached: 1)*
+- `M39` = `="Alcance incrementado"`  *(cached: 'Alcance incrementado')*
+- `P39` = `=IF(Q39=0,10,"-")`  *(cached: 10)*
+- `R39` = `=P39="-"`  *(cached: False)*
+- `V39` = `=IFERROR(IF(VLOOKUP(V34,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(V34,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `AD39` = `=IFERROR(IF(VLOOKUP(AD34,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(AD34,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `I40` = `=IF(C40=0,"",VLOOKUP(C40,Tablas!$D$1065:$M$1071,2))`  *(cached: None)*
+- `P40` = `=IF(Q40=0,10,"-")`  *(cached: 10)*
+- `R40` = `=P40="-"`  *(cached: False)*
+- `I41` = `=IF(C41=0,"",VLOOKUP(C41,Tablas!$D$1065:$M$1071,2))`  *(cached: None)*
+- `P41` = `=IF(Q41=0,20,"-")`  *(cached: 20)*
+- `R41` = `=P41="-"`  *(cached: False)*
+- `P42` = `=IF(Q42=0,30,"-")`  *(cached: 30)*
+- `R42` = `=P42="-"`  *(cached: False)*
+- `H43` = `=IF(I43=0,70,"-")`  *(cached: 70)*
+- `P43` = `=IF(Q43=0,10,"-")`  *(cached: 10)*
+- `R43` = `=P43="-"`  *(cached: False)*
+- `V43` = `=IF(V42="","",VLOOKUP(V42,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AA43` = `=IF(V42="","",VLOOKUP(V42,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AB43` = `=IF(V42="",0,VLOOKUP(V42,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `AD43` = `=IF(AD42="","",VLOOKUP(AD42,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AI43` = `=IF(AD42="","",VLOOKUP(AD42,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AJ43` = `=IF(AD42="",0,VLOOKUP(AD42,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `P44` = `=IF(Q44=0,10,"-")`  *(cached: 10)*
+- `R44` = `=P44="-"`  *(cached: False)*
+- `V44` = `=IFERROR(VLOOKUP(V42,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `AD44` = `=IFERROR(VLOOKUP(AD42,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `B45` = `=H45="-"`  *(cached: False)*
+- `H45` = `=IF(I45=0,20,"-")`  *(cached: 20)*
+- `P45` = `=IF(Q45=0,10,"-")`  *(cached: 10)*
+- `R45` = `=P45="-"`  *(cached: False)*
+- `B46` = `=H46="-"`  *(cached: False)*
+- `H46` = `=IF(I46=0,30,"-")`  *(cached: 30)*
+- `P46` = `=IF(Q46=0,10,"-")`  *(cached: 10)*
+- `R46` = `=P46="-"`  *(cached: False)*
+- `B47` = `=H47="-"`  *(cached: False)*
+- `H47` = `=IF(I47=0,30,"-")`  *(cached: 30)*
+- `P47` = `=IF(Q47=0,10,"-")`  *(cached: 10)*
+- `R47` = `=P47="-"`  *(cached: False)*
+- `V47` = `=IFERROR(IF(VLOOKUP(V42,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(V42,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `AD47` = `=IFERROR(IF(VLOOKUP(AD42,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(AD42,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `B48` = `=H48="-"`  *(cached: False)*
+- `H48` = `=IF(I48=0,20,"-")`  *(cached: 20)*
+- `P48` = `=IF(Q48=0,10,"-")`  *(cached: 10)*
+- `R48` = `=P48="-"`  *(cached: False)*
+- `B49` = `=H49="-"`  *(cached: False)*
+- `H49` = `=IF(I49=0,30,"-")`  *(cached: 30)*
+- `P49` = `=IF(Q49=0,10,"-")`  *(cached: 10)*
+- `R49` = `=P49="-"`  *(cached: False)*
+- `B50` = `=H50="-"`  *(cached: False)*
+- `H50` = `=IF(I50=0,20,"-")`  *(cached: 20)*
+- `P50` = `=IF(AND(Q50=0,NOT(Raza="D'Anjayni"),NOT(Nephilim="Nephilim D'Anjayni")),10,"-")`  *(cached: 10)*
+- `R50` = `=P50="-"`  *(cached: False)*
+- `B51` = `=H51="-"`  *(cached: False)*
+- `H51` = `=IF(I51=0,30,"-")`  *(cached: 30)*
+- `P51` = `=IF(Q51=0,10,"-")`  *(cached: 10)*
+- `R51` = `=P51="-"`  *(cached: False)*
+- `V51` = `=IF(V50="","",VLOOKUP(V50,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AA51` = `=IF(V50="","",VLOOKUP(V50,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AB51` = `=IF(V50="",0,VLOOKUP(V50,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `AD51` = `=IF(AD50="","",VLOOKUP(AD50,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AI51` = `=IF(AD50="","",VLOOKUP(AD50,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AJ51` = `=IF(AD50="",0,VLOOKUP(AD50,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `B52` = `=H52="-"`  *(cached: False)*
+- `H52` = `=IF(I52=0,20,"-")`  *(cached: 20)*
+- `P52` = `=IF(Q52=0,10,"-")`  *(cached: 10)*
+- `R52` = `=P52="-"`  *(cached: False)*
+- `V52` = `=IFERROR(VLOOKUP(V50,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `AD52` = `=IFERROR(VLOOKUP(AD50,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `B53` = `=H53="-"`  *(cached: False)*
+- `H53` = `=IF(I53=0,30,"-")`  *(cached: 30)*
+- `P53` = `=IF(Q53=0,10,"-")`  *(cached: 10)*
+- `R53` = `=P53="-"`  *(cached: False)*
+- `B54` = `=H54="-"`  *(cached: False)*
+- `H54` = `=IF(I54=0,30,"-")`  *(cached: 30)*
+- `P54` = `=IF(Q54=0,20,"-")`  *(cached: 20)*
+- `R54` = `=P54="-"`  *(cached: False)*
+- `B55` = `=H55="-"`  *(cached: False)*
+- `H55` = `=IF(I55=0,30,"-")`  *(cached: 30)*
+- `P55` = `=IF(Q55=0,20,"-")`  *(cached: 20)*
+- `R55` = `=P55="-"`  *(cached: False)*
+- `V55` = `=IFERROR(IF(VLOOKUP(V50,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(V50,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `AD55` = `=IFERROR(IF(VLOOKUP(AD50,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(AD50,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `B56` = `=H56="-"`  *(cached: False)*
+- `H56` = `=IF(I56=0,10,"-")`  *(cached: 10)*
+- `P56` = `=IF(Q56=0,20,"-")`  *(cached: 20)*
+- `R56` = `=P56="-"`  *(cached: False)*
+- `B57` = `=H57="-"`  *(cached: False)*
+- `H57` = `=IF(I57=0,10,"-")`  *(cached: 10)*
+- `P57` = `=IF(Q57=0,20,"-")`  *(cached: 20)*
+- `R57` = `=P57="-"`  *(cached: False)*
+- `B58` = `=H58="-"`  *(cached: False)*
+- `H58` = `=IF(I58=0,20,"-")`  *(cached: 20)*
+- `P58` = `=IF(Q58=0,20,"-")`  *(cached: 20)*
+- `R58` = `=P58="-"`  *(cached: False)*
+- `B59` = `=H59="-"`  *(cached: False)*
+- `H59` = `=IF(I59=0,20,"-")`  *(cached: 20)*
+- `P59` = `=IF(Q59=0,10,"-")`  *(cached: 10)*
+- `R59` = `=P59="-"`  *(cached: False)*
+- `V59` = `=IF(V58="","",VLOOKUP(V58,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AA59` = `=IF(V58="","",VLOOKUP(V58,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AB59` = `=IF(V58="",0,VLOOKUP(V58,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `AD59` = `=IF(AD58="","",VLOOKUP(AD58,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AI59` = `=IF(AD58="","",VLOOKUP(AD58,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AJ59` = `=IF(AD58="",0,VLOOKUP(AD58,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `B60` = `=H60="-"`  *(cached: False)*
+- `H60` = `=IF(I60=0,40,"-")`  *(cached: 40)*
+- `P60` = `=IF(Q60=0,20,"-")`  *(cached: 20)*
+- `R60` = `=P60="-"`  *(cached: False)*
+- `V60` = `=IFERROR(VLOOKUP(V58,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `AD60` = `=IFERROR(VLOOKUP(AD58,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `B61` = `=H61="-"`  *(cached: False)*
+- `H61` = `=IF(I61=0,30,"-")`  *(cached: 30)*
+- `P61` = `=IF(Q61=0,20,"-")`  *(cached: 20)*
+- `R61` = `=P61="-"`  *(cached: False)*
+- `B62` = `=H62="-"`  *(cached: False)*
+- `H62` = `=IF(I62=0,10,"-")`  *(cached: 10)*
+- `P62` = `=IF(Q62=0,50,"-")`  *(cached: 50)*
+- `R62` = `=P62="-"`  *(cached: False)*
+- `B63` = `=IF(COUNTIF(HabilidadesEsenciales_Adquiridas,"Inhumanidad")+COUNTIF(Principal!V30:AE35,"Inhumanidad")>0,1,0)`  *(cached: 0)*
+- `H63` = `=IF(I63=0,20,"-")`  *(cached: 20)*
+- `P63` = `=IF(Q63=0,30,"-")`  *(cached: 30)*
+- `V63` = `=IFERROR(IF(VLOOKUP(V58,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(V58,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `AD63` = `=IFERROR(IF(VLOOKUP(AD58,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(AD58,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `B64` = `=IF(COUNTIF(HabilidadesEsenciales_Adquiridas,"Zen")+COUNTIF(Principal!V30:AE35,"Zen")>0,1,0)`  *(cached: 0)*
+- `H64` = `=IF(I64=0,40,"-")`  *(cached: 40)*
+- `P64` = `=IF(Q64=0,50,"-")`  *(cached: 50)*
+- `V67` = `=IF(V66="","",VLOOKUP(V66,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AA67` = `=IF(V66="","",VLOOKUP(V66,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AB67` = `=IF(V66="",0,VLOOKUP(V66,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `AD67` = `=IF(AD66="","",VLOOKUP(AD66,'Tablas Técnicas'!$C$655:$H$854,6,FALSE))`  *(cached: None)*
+- `AI67` = `=IF(AD66="","",VLOOKUP(AD66,'Tablas Técnicas'!$C$655:$E$854,3,FALSE))`  *(cached: None)*
+- `AJ67` = `=IF(AD66="",0,VLOOKUP(AD66,'Tablas Técnicas'!$C$655:$K$854,5,FALSE))`  *(cached: 0)*
+- `V68` = `=IFERROR(VLOOKUP(V66,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `AD68` = `=IFERROR(VLOOKUP(AD66,'Tablas Técnicas'!$C$655:$I$854,7,FALSE),"")`  *(cached: None)*
+- `V71` = `=IFERROR(IF(VLOOKUP(V66,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(V66,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*
+- `AD71` = `=IFERROR(IF(VLOOKUP(AD66,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)="","",VLOOKUP(AD66,'Tablas Técnicas'!$C$655:$J$854,8,FALSE)),"")`  *(cached: None)*

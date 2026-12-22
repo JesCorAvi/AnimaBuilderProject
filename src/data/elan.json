@@ -1,0 +1,2447 @@
+{
+  "deidades": [
+    {
+      "nombre": "Mikael",
+      "dones": [
+        {
+          "fila": 1765,
+          "nombre": "Luz de esperanza",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ se convierte en un foco de esperanza para los demás."
+        },
+        {
+          "fila": 1766,
+          "nombre": "Extirpar enfermedades",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite extripar cualquier enfermedad de nivel igual o inferior a 0."
+        },
+        {
+          "fila": 1767,
+          "nombre": "Mantener en el mundo",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Permite sacar a cualquiera de el estado \"Entre la vida y la muerte\"."
+        },
+        {
+          "fila": 1768,
+          "nombre": "Resistencia celestial",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Otorga un bonificador especial a todas las resistencias de 0."
+        },
+        {
+          "fila": 1769,
+          "nombre": "Exorcizar el mal",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Permite desconvocar a un ser sobrenatural maligno si no supera un control de RM de 0."
+        },
+        {
+          "fila": 1770,
+          "nombre": "Aura",
+          "elanMin": 50,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Extiende el bono a las resistencias de Resistencia Celestial en un radio de 0 metros."
+        },
+        {
+          "fila": 1771,
+          "nombre": "Milagro",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite recrear cualquier milagro menor producido por Cristo o sus Santos."
+        },
+        {
+          "fila": 1772,
+          "nombre": "Deshacer estados negativos",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite anular cualquier estado perjudicial."
+        },
+        {
+          "fila": 1773,
+          "nombre": "Salvador",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Reduce un nivel de dificultad cualquier acción que tenga como fin salvar una vida, u otorga un +40 a controles enfrentados."
+        },
+        {
+          "fila": 1774,
+          "nombre": "Ayuda celestial",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Puede invocar una vez al mes un ángel de Mikael, habitualmente una Doncella de Luz. Puede invocar antes de un mes si sacrifica un punto de Elan."
+        },
+        {
+          "fila": 1775,
+          "nombre": "Levántate y anda",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Permite devolver la vida a coste de 1 punto de Elan por cada mes que haya pasado desde haber recibido El Llamamiento."
+        },
+        {
+          "fila": 1776,
+          "nombre": "Y al tercer día resucitó",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede regresar de entre los muertos, recreandose con todas sus facultades intactas, mientras tenga algo que hacer en el mundo."
+        }
+      ]
+    },
+    {
+      "nombre": "Zemial",
+      "dones": [
+        {
+          "fila": 1778,
+          "nombre": "Asalto espiritual",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Permite dañar energía como si tuviese la habilidad del Ki Extensión del aura al arma."
+        },
+        {
+          "fila": 1779,
+          "nombre": "Ansia demencial",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ puede entrar en un estado de ira obteniendo un bono de +10 a cualquier acción ofensiva encaminada a matar a alguien."
+        },
+        {
+          "fila": 1780,
+          "nombre": "Daño incrementado",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Incrementa el daño base de sus ataques en 0."
+        },
+        {
+          "fila": 1781,
+          "nombre": "Daño anímico",
+          "elanMin": 40,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Las heridas que cause sólo pueden ser sanadas mediante conjuros o habilidades místicas."
+        },
+        {
+          "fila": 1782,
+          "nombre": "Destructor",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Desintegra cualquier objeto que toque cuya presencia sea inferior a 10."
+        },
+        {
+          "fila": 1783,
+          "nombre": "Señor de la destrucción (Tacto)",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "A quien toque debe superar un control de RM o RF contra 80, o sufrir una pérdida de puntos de vida equivalente a su nivel de fracaso."
+        },
+        {
+          "fila": 1784,
+          "nombre": "Presencia exterminadora",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Cualquier cosa que se halle a pocos metros de él muere o se debilita lentamente; las plantas se marchitan a su paso, las personas enferman, etc."
+        },
+        {
+          "fila": 1785,
+          "nombre": "Señor de la destrucción (Vista)",
+          "elanMin": 60,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "A quien mire debe superar un control de RM o RF contra 60, o sufrir una pérdida de puntos de vida equivalente a su nivel de fracaso."
+        },
+        {
+          "fila": 1786,
+          "nombre": "Señor de la destrucción (Aura)",
+          "elanMin": 70,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Quien se encuentre a menos de 10 metros debe superar un control de RM o RF contra 40, o sufrir una pérdida de puntos de vida equivalente a su nivel de fracaso."
+        },
+        {
+          "fila": 1787,
+          "nombre": "Asalto destructor",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ obtiene la capacidad de dañar a cualquier clase de criatura, sin importar su poder, presencia sobrenatural o inmunidades especiales."
+        },
+        {
+          "fila": 1788,
+          "nombre": "La sangre de la locura",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Su sangre actúa como un  veneno sobrenatural de nivel 80, con efecto instantáneo y una RV de 140. Quien falle la resistencia obtiene 50 de Elan de Zemial pero pierde la cordura."
+        },
+        {
+          "fila": 1789,
+          "nombre": "Portador de catástrofes",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ trae consigo todo tipo de cataclismos naturales y catástrofes que acarrearán siempre terribles consecuencias."
+        }
+      ]
+    },
+    {
+      "nombre": "Uriel",
+      "dones": [
+        {
+          "fila": 1791,
+          "nombre": "Instinto de libertad",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ tiene una enorme facilidad para encontrar la salida de cualquier lugar donde se encuentre."
+        },
+        {
+          "fila": 1792,
+          "nombre": "Inadvertido",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ puede pasar desapercibido entre la gente normal si lo desea, llamando muy poco la atención."
+        },
+        {
+          "fila": 1793,
+          "nombre": "Espíritu indomable",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ añade un bono especial a sus controles de Resistencias contra cualquier clase de dominación de +0."
+        },
+        {
+          "fila": 1794,
+          "nombre": "Alma libre",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Las personas con las que se relacione el PJ descubrirán un renovado deseo de ser libres y actuar conforme les dicten sus impulsos."
+        },
+        {
+          "fila": 1795,
+          "nombre": "Visionario",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ empieza a tener visiones sobre posibles acontecimientos del futuro. Cuanto mayor sea su nivel de Elan, las visiones se tornarán más claras y acertadas."
+        },
+        {
+          "fila": 1796,
+          "nombre": "Medio de transporte",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Siempre que lo necesite, el PJ puede recurrir a un transporte para viajar de un lugar a otro, que aparecerá como por arte de magia."
+        },
+        {
+          "fila": 1797,
+          "nombre": "Romper las cadenas",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite obligar una vez por individuo a liberar los esclavos que tenga bajo su control si no supera una RM de 0."
+        },
+        {
+          "fila": 1798,
+          "nombre": "Ojos del futuro",
+          "elanMin": 60,
+          "requisito": "0",
+          "coste": 20,
+          "descripcion": "Obtiene un bono de +30 en un control enfrentado que puede usarse 1 vez al día. Se puede utilizar para eliminar una sorpresa pero cuenta como dos usos."
+        },
+        {
+          "fila": 1799,
+          "nombre": "Paso libre",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ puede atravesar cualquier barrera física como si no existiera, aunque no permite ignorar muros o barreras sobrenaturales."
+        },
+        {
+          "fila": 1800,
+          "nombre": "Comunión con Uriel",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene un punto adicional en las características de Poder, Voluntad y Destreza."
+        },
+        {
+          "fila": 1801,
+          "nombre": "Esencia sobrenatural (Uriel)",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene Gnosis 30 y todas las ventajas que ello supone."
+        },
+        {
+          "fila": 1802,
+          "nombre": "Una segunda oportunidad",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Siempre que fracase un control de Resistencia que lo someta a un estado negativo, el PJ es capaz de repetir la tirada una segunda vez."
+        },
+        {
+          "fila": 1803,
+          "nombre": "El viajero",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Una vez por asalto, como acción activa el PJ puede transportarse de inmediato hasta el sitio que quiera, ignorando cualquier protección o barrera que haya en medio."
+        }
+      ]
+    },
+    {
+      "nombre": "Jedah",
+      "dones": [
+        {
+          "fila": 1805,
+          "nombre": "Don de la política",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Otorga un bono especial a Persuasión y Liderazgo de +0."
+        },
+        {
+          "fila": 1806,
+          "nombre": "Dominación incrementada",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Aplica un bono especial a su habilidad de convocatoria Dominación de +0. Este don no funciona contra seres basados en luz."
+        },
+        {
+          "fila": 1807,
+          "nombre": "Sombra",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "De un modo sobrenatural, el PJ obtiene la capacidad de alterar la apariencia de su sombra, dándole el aspecto o forma que desee."
+        },
+        {
+          "fila": 1808,
+          "nombre": "Afinidad oscura",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ obtiene afinidad hacia todos los seres sobrenaturales oscuros, quienes lo reconocerán como uno de los suyos."
+        },
+        {
+          "fila": 1809,
+          "nombre": "El poder del conocimiento",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Obtiene un bono especial en todas las habilidades secundarias intelecuales de +0."
+        },
+        {
+          "fila": 1810,
+          "nombre": "El dominador (Habla)",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Todo aquel que le escuche hablar durante más de cinco asaltos debe de realizar un control de RM o RP contra 60, o será controlado."
+        },
+        {
+          "fila": 1811,
+          "nombre": "Cadena de mando",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite conferir parte de su poder a un solo subordinado, quien actúa como si tuviese -20 puntos de Elan."
+        },
+        {
+          "fila": 1812,
+          "nombre": "Señor de las sombras",
+          "elanMin": 65,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "Permite invocar y mantener el control sobre hasta 0 criaturas oscuras. Si alguna de ellas es destruida debe esperar un día para que aparezca otra."
+        },
+        {
+          "fila": 1813,
+          "nombre": "Poder oscuro",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ obtiene un punto adicional en las características de Poder, Voluntad e Inteligencia."
+        },
+        {
+          "fila": 1814,
+          "nombre": "El dominador (Vista)",
+          "elanMin": 70,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Todo aquel a quien mire a los ojos durante más de dos asaltos debe de realizar un control de RM o RP contra 40, o será controlado."
+        },
+        {
+          "fila": 1815,
+          "nombre": "Esencia sobrenatural (Jedah)",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ obtiene Gnosis 30 y todas las ventajas que ello supone."
+        },
+        {
+          "fila": 1816,
+          "nombre": "El dominador (Aura)",
+          "elanMin": 90,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Todo aquel que se encuentre a menos de 10 metros del PJ debe de realizar un control de RM o RP contra 20, o será controlado."
+        },
+        {
+          "fila": 1817,
+          "nombre": "Maestro de marionetas",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ proyecta su consciencia sobre sus subordinados, siendo consciente de lo que piensan o sienten en todo momento y pudiendo tomar decisiones por ellos cuando lo desee."
+        }
+      ]
+    },
+    {
+      "nombre": "Gabriel",
+      "dones": [
+        {
+          "fila": 1819,
+          "nombre": "Aptitud artística",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Otorga un bono especial a sus habilidades secundarias Arte y Música de +0."
+        },
+        {
+          "fila": 1820,
+          "nombre": "Gracia",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ tiene la capacidad de resultar hermoso a los ojos de los demás, sin que por ello altere su apariencia."
+        },
+        {
+          "fila": 1821,
+          "nombre": "Empatía positiva",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Intensifica todos los sentimientos positivos de aquellos individuos con quienes se relacione abiertamente."
+        },
+        {
+          "fila": 1822,
+          "nombre": "Pacificador",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ crea un estado de armonía que apacigua pequeñas disputas y rencillas."
+        },
+        {
+          "fila": 1823,
+          "nombre": "Inmunidad psicológica",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ se vuelve inmune a cualquier estado psicológico negativo, como miedo, rabia o tristeza. Si se le inducen sobrenaturalmente suma +0 a su RM."
+        },
+        {
+          "fila": 1824,
+          "nombre": "Percepción de sentimientos",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite sentir cualquier clase de emoción positiva que se encuentre en los alrededores. Cuanto mayor sea su nivel de Elan, la percepción será más exacta y su radio mayor."
+        },
+        {
+          "fila": 1825,
+          "nombre": "Imbuir sentimientos",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Permite inducir un sentimiento positivo si el objetivo no supera una RM contra 0."
+        },
+        {
+          "fila": 1826,
+          "nombre": "Lazo",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ enlaza su vida con otro individuo, con quien puede compartir Resistencias, superar los controles de \"Entre la vida y la muerte\" y comunicarse solamente cruzando la mirada."
+        },
+        {
+          "fila": 1827,
+          "nombre": "Auxilio",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Por muy mal que se tornen los acontecimientos para el PJ, siempre que lo necesite encontrará a otra persona dispuesta a ayudarle en todo lo que pueda."
+        },
+        {
+          "fila": 1828,
+          "nombre": "Canto de la paz",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "La canción se oye en un radio de 0 metros. Quien la escuche por más de medio minuto deberá superar una RM contra 0 o dejará de luchar. Cada nivel de dificultad por encima de Dificil en Música incrementa en 10 la RM."
+        },
+        {
+          "fila": 1829,
+          "nombre": "Protección",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Todo ser capaz de albergar sentimientos se ve obligado a realizar una RM contra 0 o, de lo contrario, se sentirá incapaz de perjudicarle."
+        },
+        {
+          "fila": 1830,
+          "nombre": "Paraíso",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Aquellos en presencia del PJ con presencia inferior a la suya no podrán causar daños a otros, ni tampoco verse afectados por pasiones o emociones oscuras. Los seres negativos deberán marcharse o ser purificados en seres benignos."
+        }
+      ]
+    },
+    {
+      "nombre": "Noah",
+      "dones": [
+        {
+          "fila": 1832,
+          "nombre": "En las manos apropiadas",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ posee una suerte excepcional para encontrar siempre el equipamiento que necesita en cada circunstancia."
+        },
+        {
+          "fila": 1833,
+          "nombre": "Espíritu de superación",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Todo aquel que se relaciona habitualmente con el PJ empezará a sentir ganas de mejorar y de superarse a sí mismo."
+        },
+        {
+          "fila": 1834,
+          "nombre": "Resistente",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ obtiene un bono a su RF de +0."
+        },
+        {
+          "fila": 1835,
+          "nombre": "Inhumano",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Permite alcanzar la dificultad de Inhumano en aquellos campos en los que el PJ exceda o sean su especialidad."
+        },
+        {
+          "fila": 1836,
+          "nombre": "Ignorar penalizadores",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede anular, automáticamente, una cantidad de negativos a la acción de -0."
+        },
+        {
+          "fila": 1837,
+          "nombre": "Potencia oscura",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ obtiene 0 puntos que puede gastar como bonos a las tiradas siempre y cuando no sean más de 30 en una sola acción. Se recuperan a un índice de 5 por día."
+        },
+        {
+          "fila": 1838,
+          "nombre": "Dote",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Cualquier objeto que emplee el PJ se considera automáticamente de calidad +10."
+        },
+        {
+          "fila": 1839,
+          "nombre": "Mejorar ante los retos",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Cada vez que el PJ se encuentre ante un reto de dificultad excesiva para él, obtiene un bono de +10 a su ataque y defensa si se trata de un combate, mientras que si lo que emplea es una habilidad secundaria, consigue un +20."
+        },
+        {
+          "fila": 1840,
+          "nombre": "Aura de guerra",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "En un radio de 0 metros todos los subordinados al PJ reciben un bono de +10 a su ataque y defensa, siempre que no superen al PJ."
+        },
+        {
+          "fila": 1841,
+          "nombre": "Avatar oscuro",
+          "elanMin": 80,
+          "requisito": "0",
+          "coste": 20,
+          "descripcion": "El PJ obtiene armas naturales, un bono de +30 a toda acción así como un +3 a sus características y Zen durante 0 asaltos. Una vez se acabe el tiempo recibe un penalizador de -30 durante tantos días como asaltos lo haya usado."
+        },
+        {
+          "fila": 1842,
+          "nombre": "La sombra de la guerra",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ enaltece el instinto bélico de todas las personas cercanas por lo que, a su paso, estallan pequeñas rencillas o comienzan batallas a gran escala."
+        },
+        {
+          "fila": 1843,
+          "nombre": "El vencedor",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene automáticamente cualquier habilidad, primaria o secundaria, que posean los individuos a los que venza si es superior a la suya."
+        }
+      ]
+    },
+    {
+      "nombre": "Rafael",
+      "dones": [
+        {
+          "fila": 1845,
+          "nombre": "Conocimiento de la naturaleza",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Herbolaria de +0."
+        },
+        {
+          "fila": 1846,
+          "nombre": "Conocimiento Animal",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Animales de +0."
+        },
+        {
+          "fila": 1847,
+          "nombre": "Curación",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Puede curar una cantidad de 0 PVs, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra 0 o recibir un daño equivalente al nivel de fracaso."
+        },
+        {
+          "fila": 1848,
+          "nombre": "Manto de fertilidad",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "La mera presencia del PJ intensifica el crecimiento de los animales y la vegetación del área, con efectos menores sobre seres humanos y razas similares."
+        },
+        {
+          "fila": 1849,
+          "nombre": "Eliminar venenos naturales",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite extripar cualquier veneno de nivel igual o inferior a 0."
+        },
+        {
+          "fila": 1850,
+          "nombre": "Tótem",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Recibe un \"Totem\", un ser natural con +3 a INT que puede compartir sentidos y comunicarse mentalmente. Sube de nivel junto al PJ usando sus PDs como un Ser Espiritual de Gnosis 25. Puede resucitar sacrificando 10 puntos de Elan."
+        },
+        {
+          "fila": 1851,
+          "nombre": "Curación expandida",
+          "elanMin": 50,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "Puede curar una cantidad de 0 PV al día, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra 0 o recibir un daño equivalente al nivel de fracaso."
+        },
+        {
+          "fila": 1852,
+          "nombre": "Los ojos de la naturaleza",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede unir sus sentidos con un animal, obteniendo la capacidad de ver y oír a través de él. Este poder puede usarse 0 veces al día."
+        },
+        {
+          "fila": 1853,
+          "nombre": "Invocar animales",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede invocar una vez al día hasta 0 seres si son pequeños, o 0 si son grandes. Sólo es posible invocar animales de una determinada especie."
+        },
+        {
+          "fila": 1854,
+          "nombre": "Transformación animal",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede transformarse en un animal natural, obteniendo todas las características y habilidades físicas de este, si son mayores a las suyas. Puede elegir hasta 0 especies distintas."
+        },
+        {
+          "fila": 1855,
+          "nombre": "Invocación incrementada",
+          "elanMin": 80,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "El PJ puede elegir invocar 0 razas adicionales o, en su defecto, multiplicar por diez el número de la especie por la que optó originariamente."
+        },
+        {
+          "fila": 1856,
+          "nombre": "Curación ilimitada",
+          "elanMin": 90,
+          "requisito": "0",
+          "coste": 20,
+          "descripcion": "Puede curar una cantidad de PV ilimitada al día, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra 0 o recibir un daño equivalente al nivel de fracaso."
+        },
+        {
+          "fila": 1857,
+          "nombre": "Conciencia de la naturaleza",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ es consciente de todo lo que ocurre en el interior de bosques, selvas y forestas, además de percibir los sentimientos de todos los animales y plantas del mundo, comunicándose con ellos sin importar la distancia."
+        }
+      ]
+    },
+    {
+      "nombre": "Erebus",
+      "dones": [
+        {
+          "fila": 1859,
+          "nombre": "Conocimiento sobrenatural",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Ocultismo de +0."
+        },
+        {
+          "fila": 1860,
+          "nombre": "Presencia tenebrosa",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Intimidar de +0."
+        },
+        {
+          "fila": 1861,
+          "nombre": "El camino de las pesadillas",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Permite controlar si los durmientes que se encuentren en las cercanías tendrán sueños oscuros y terribles o a la inversa, permite evitar que tengan malos sueños."
+        },
+        {
+          "fila": 1862,
+          "nombre": "Susurros oníricos",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite al PJ comunicarse con otras personas conocidas mientras duermen, transmitiendo mensajes oníricos directamente al subconsciente de los soñadores."
+        },
+        {
+          "fila": 1863,
+          "nombre": "Místico nato",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Cada día el PJ dispondrá de 0 puntos de Zeon para lanzar cualquier hechizo de libre acceso que desee. El nivel máximo de los sortilegios es 0 aunque el grado que puedan alcanzar seguirá dependiendo de su Inteligencia."
+        },
+        {
+          "fila": 1864,
+          "nombre": "Influjo sobrenatural",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene dos puntos adicionales en las características de Poder o Voluntad (Seleccionar en Personalización)."
+        },
+        {
+          "fila": 1865,
+          "nombre": "Caminante de los sueños",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede introducirse en los sueños de los demás si se pone en contacto con el soñador. En algunas ocasiones podrá introducirse en la Vigilia, dependiendo de lo frágil que sea la membrana."
+        },
+        {
+          "fila": 1866,
+          "nombre": "Los miedos cardinales",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "El objetivo realiza 3 controles de RM o RP contra 140. 1: Cegado, Terror y fobia a la oscuridad. 2: Terror, Dolor Intenso y fobia al daño. 3: Muerte. Superados tres veces el 1 y el 2, y dos veces el 3, el objetivo se vuelve inmune."
+        },
+        {
+          "fila": 1867,
+          "nombre": "Potenciación sobrenatural",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Todo conjuro, disciplina psíquica o poder equivalente que obligue a un antagonista a superar un control de Resistencia, incrementa en 20 puntos la dificultad de la tirada."
+        },
+        {
+          "fila": 1868,
+          "nombre": "Nux, el miedo absoluto",
+          "elanMin": 90,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Una vez por persona, el PJ puede obligar a superar una RM o RP contra 140 o ser destruido completamente en cuerpo y alma. Aunque supere la tirada sufrirá el estado de Miedo durante horas."
+        },
+        {
+          "fila": 1869,
+          "nombre": "Demiurgo",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede observar y controlar los sueños de cualquier durmiente, obtiene Gnosis 45 cuando se encuentre en la Vigilia y obtiene cinco puntos de características a repartir entre su INT, POD y VOL (Seleccionar en Personalización)."
+        }
+      ]
+    },
+    {
+      "nombre": "Azrael",
+      "dones": [
+        {
+          "fila": 1871,
+          "nombre": "Líder",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Liderazgo de +0."
+        },
+        {
+          "fila": 1872,
+          "nombre": "El valor de los héroes",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Frialdad de +0."
+        },
+        {
+          "fila": 1873,
+          "nombre": "Exaltación del espíritu",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ enaltece el sentido de la justicia de quienes se relacionen habitualmente con él."
+        },
+        {
+          "fila": 1874,
+          "nombre": "Sentido de la justicia",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite sentir si a su alrededor se está cometiendo algún acto injusto o malvado, aunque no da una información exacta de qué es o quién lo está perpetrando. Cuanto mayor sea su nivel de Elan, tendrá mayor alcance y precisión."
+        },
+        {
+          "fila": 1875,
+          "nombre": "Espíritu sagrado",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ obtiene un estatus equivalente a un elemental de luz pura. Si se realiza sobre el PJ algún tipo de detección sobrenatural, de él emanará una potente aura benigna."
+        },
+        {
+          "fila": 1876,
+          "nombre": "Aura de poder",
+          "elanMin": 60,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "En un radio de 0 metros todo ser de naturaleza negativa está obligado a superar automáticamente, cada cinco asaltos, un control de RM o RF contra 0 o sufrirá un daño equivalente a la mitad de su nivel de fracaso por turno."
+        },
+        {
+          "fila": 1877,
+          "nombre": "Inmunidad",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ ignora cualquier habilidad mística o psíquica que le obligue a realizar un control de Resistencia inferior a 40."
+        },
+        {
+          "fila": 1878,
+          "nombre": "Destructor del mal",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Dobla cualquier daño que produzca el PJ, personalmente, a una criatura oscura o naturalmente maligna."
+        },
+        {
+          "fila": 1879,
+          "nombre": "Bendecido",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "El PJ recibe un bono de +10 siempre que realice una accion realmente justa o al intentar acabar con una criatura maligna. Si gasta un punto de Elan de modo permanente, aumenta hasta +30."
+        },
+        {
+          "fila": 1880,
+          "nombre": "Guerrero de Azrael",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene un punto adicional en las características de Fuerza y Destreza."
+        },
+        {
+          "fila": 1881,
+          "nombre": "Consagrar",
+          "elanMin": 90,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "El PJ bendice contra criaturas oscuras o malignas, durante 0 horas o permanente sacrificando 1 punto de Elan, un arma (+50% al daño base, no se apila a Destructor del Mal) o un lugar (impide el paso si se fracasa un control de RM 140)."
+        },
+        {
+          "fila": 1882,
+          "nombre": "Yihad",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede declarar la Yihad para destruir o proteger algo. Todo ser que ostente un elevado sentido de la justicia seguirá al PJ y se volverá inmune a Miedo y Terror, pudiendo luchar sin penalizadores incluso entre la vida y la muerte."
+        }
+      ]
+    },
+    {
+      "nombre": "Abbadon",
+      "dones": [
+        {
+          "fila": 1884,
+          "nombre": "Empatía oscura",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Intensifica los sentimientos oscuros de todos los individuos con quienes se relacione el PJ."
+        },
+        {
+          "fila": 1885,
+          "nombre": "Los ojos de la maldad",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Otorga la capacidad sobrenatural de percibir la maldad que se oculta en el interior de las personas. Cuanto mayor sea el nivel de Elan, esta habilidad será más precisa."
+        },
+        {
+          "fila": 1886,
+          "nombre": "Señor de los pecados",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ aviva el pecado capital que más profundamente se halle arraigado en el interior de un individuo, si este no supera un control de RM o RP contra 0."
+        },
+        {
+          "fila": 1887,
+          "nombre": "Ser oscuro",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ obtiene un estatus equivalente a un elemental oscuro, rebosante de pura maldad. Si es objeto de algún tipo de detección sobrenatural, de él emanará una potente aura maléfica."
+        },
+        {
+          "fila": 1888,
+          "nombre": "Corruptor de almas",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ puede obligar a alguien a superar un control de RM contra 60 o se converitrá en una criatura maligna y retorcida. Los efectos son pasajeros salvo si fracasa por más de 40 puntos."
+        },
+        {
+          "fila": 1889,
+          "nombre": "Encarnación demoníaca",
+          "elanMin": 60,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "El PJ recibe 0 PDs para gastar en cualquier poder sobrenatural como si tuviera Gnosis 25."
+        },
+        {
+          "fila": 1890,
+          "nombre": "Destructor de lo sagrado",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Dobla cualquier daño que produzca el PJ, personalmente, a una criatura luminosa o naturalmente benigna."
+        },
+        {
+          "fila": 1891,
+          "nombre": "Don de la malignidad",
+          "elanMin": 80,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "El PJ empieza a atraer a su alrededor a decenas de personas o criaturas de naturaleza negativa, que se sentirán seducidas por su presencia."
+        },
+        {
+          "fila": 1892,
+          "nombre": "Invocación demoníaca",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Una vez al mes, más una adicional por cada punto de Elan sacrificado, el PJ puede invocar a un demonio de Abbadon que no tiene porqué obedecerle."
+        },
+        {
+          "fila": 1893,
+          "nombre": "Devorador de almas",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ puede devorar almas malignas con las que tuviese un pacto, al morir. Por cada punto de POD del alma, recupera 20 PVs o de Zeon. Si están al máximo, obtiene un +1 durante un día a una característica por cada 5 de POD, (max 15)."
+        },
+        {
+          "fila": 1894,
+          "nombre": "La semilla del diablo",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ otorga parte de su poder a otros seres malignos, convirtiéndolos en un Ser Entre Mundos o Espiritual con un Gnosis entre 20 y 30, además de proporcionar hasta 200 PDs adicionales para adquirir poderes y habilidades esenciales."
+        }
+      ]
+    },
+    {
+      "nombre": "Barakiel",
+      "dones": [
+        {
+          "fila": 1896,
+          "nombre": "Estética",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Estilo de +0."
+        },
+        {
+          "fila": 1897,
+          "nombre": "Atrayente",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene la capacidad excepcional de llamar la atención allí donde vaya, atrayendo el interés de todas las personas con las que se relacione."
+        },
+        {
+          "fila": 1898,
+          "nombre": "Saber de la ciencia",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Ciencia de +0."
+        },
+        {
+          "fila": 1899,
+          "nombre": "Percibir imperfecciones",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Concede la capacidad de percibir de manera acentuada las imperfecciones en la conducta y en el físico de los demás."
+        },
+        {
+          "fila": 1900,
+          "nombre": "Sentir el orden",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ siente cualquier alteración caótica o sobrenatural que suceda a su alrededor o en las personas que se encuentren cerca. Cuanto mayor sea su nivel de Elan, mayor será el alcance de esta habilidad."
+        },
+        {
+          "fila": 1901,
+          "nombre": "Cuerpo perfecto",
+          "elanMin": 50,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "El PJ puede alcanzar la dificultad de Inhumano en sus controles y deja de sufrir los efectos del cansancio (equivalente a la Habilidad esencial Incansable). Además, no recibe ningún penalizador provocado por el envejecimiento."
+        },
+        {
+          "fila": 1902,
+          "nombre": "Belleza perfecta",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ suma un punto a su Apariencia cada semana hasta llegar a 10."
+        },
+        {
+          "fila": 1903,
+          "nombre": "Aura de orden",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Todo comienza a volverse ordenado alrededor del PJ  y los sucesos inusuales son cada vez menos frecuentes. Los individuos con Gnosis inferior a 10 con los que se relacione empiezan a volverse más organizados respetuosos con la ley."
+        },
+        {
+          "fila": 1904,
+          "nombre": "La esencia de Barakiel",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 20,
+          "descripcion": "Todas las debilidades o desventajas del PJ empezarán a desaparecer a un ritmo de una por mes, hasta ignorarlas completamente."
+        },
+        {
+          "fila": 1905,
+          "nombre": "Incapaz de errar",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ deja de pifiar incluso si obtiene un resultado de 1, 2 o 3 con los dados."
+        },
+        {
+          "fila": 1906,
+          "nombre": "Divinidad en cuerpo y alma",
+          "elanMin": 80,
+          "requisito": "0",
+          "coste": 20,
+          "descripcion": "Las características del PJ aumentan a un ritmo de un punto al mes hasta alcanzar una base natural de diez, a la que se suman los modificadores o penalizadores naturales de cada raza."
+        },
+        {
+          "fila": 1907,
+          "nombre": "Inmortalidad",
+          "elanMin": 90,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "El PJ deja de envejecer inmediatamente y se vuelve inmune a cualquier enfermedad o veneno natural."
+        },
+        {
+          "fila": 1908,
+          "nombre": "Perfección absoluta",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ deja de lanzar los dados para realizar sus controles, suma automáticamente 100 a todas sus tiradas de habilidad o Resistencia, y obtiene un 10 en los de características."
+        }
+      ]
+    },
+    {
+      "nombre": "Eriol",
+      "dones": [
+        {
+          "fila": 1910,
+          "nombre": "Otorgar fortuna y desgracia",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ tiene la capacidad de infliur en la suerte de otras personas y dependiendo del nivel de Elan que posea, su duración e intensidad pueden modularse."
+        },
+        {
+          "fila": 1911,
+          "nombre": "Alterar la ley de la casualidad",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Baja 0 grados el resultado necesario para obtener una Tirada Abierta, a la vez que amplía en 0 el de la Pifia. El PJ decide, antes de tirar los dados, si quiere hacer uso de esta capacidad o no."
+        },
+        {
+          "fila": 1912,
+          "nombre": "Sentir el caos",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ siente sobrenaturalmente las alteraciones de la realidad que ocurran a su alrededor. Cuanto mayor sea el Elan del PJ, más amplio será el alcance de esta habilidad."
+        },
+        {
+          "fila": 1913,
+          "nombre": "Robar la suerte",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ tiene el poder de robar la fortuna de otros individuos, obteniendo temporalmente la buena suerte de los demás si estos no superan un control de RM contra 0."
+        },
+        {
+          "fila": 1914,
+          "nombre": "Conjurar la providencia",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene la capacidad de repetir una de sus tiradas de dados y quedarse con este nuevo resultado, aunque este sea inferior al primero. Puede usarse 0 veces por sesión de juego."
+        },
+        {
+          "fila": 1915,
+          "nombre": "Estigma del caos",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ obtiene 0 PDs con los que podrá elegir cualquier poder sobrenatural como si tuviera Gnosis 25."
+        },
+        {
+          "fila": 1916,
+          "nombre": "Aura de caos",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Cuando el PJ permanece en un lugar prolongadamente, comienzan a acontecer todo tipo de hechos inusuales y estrambóticos. Esto también se aplica sobre seres que tengan Gnosis inferior a 10."
+        },
+        {
+          "fila": 1917,
+          "nombre": "Alterar el destino",
+          "elanMin": 70,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "Como en \"Conjurar la providencia\" pero además el PJ también puede repetir las tiradas realizadas por otros individuos. Obligar a un tercero a lanzar de nuevo los dados consume dos usos en lugar de uno."
+        },
+        {
+          "fila": 1918,
+          "nombre": "Forzar la suerte",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ puede provocar que una de sus tiradas sea automáticamente abierta sin importar el resultado obtenido. Puede usarse 0 veces por sesión de juego."
+        },
+        {
+          "fila": 1919,
+          "nombre": "Truncar el sino",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Una vez al día el PJ puede obligar a un ser a superar un control de RM contra 0 o pifiar en la siguiente tirada de dados sin importar cual sea su valor. El valor de la tirada será su nivel de pifia."
+        },
+        {
+          "fila": 1920,
+          "nombre": "Señor del caos",
+          "elanMin": 100,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "El PJ controla todo lo que sucede a su alrededor por causa de la suerte y la casualidad, por raro o inusual que parezca."
+        }
+      ]
+    },
+    {
+      "nombre": "Edamiel",
+      "dones": [
+        {
+          "fila": 1922,
+          "nombre": "Deseable",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ incita la libido de todas aquellas personas que se encuentren en su presencia, despertando en ellas el deseo."
+        },
+        {
+          "fila": 1923,
+          "nombre": "Amplificador del placer",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Otorga la capacidad de incrementar el placer de las personas con las que mantenga algún tipo de relación, acrecentando enormemente su sensibilidad."
+        },
+        {
+          "fila": 1924,
+          "nombre": "La voz del placer",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Persuasión (Seducción) de +0."
+        },
+        {
+          "fila": 1925,
+          "nombre": "Sentir el deseo",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite al PJ ser extremadamente perceptivo a las pasiones y deseos de las personas."
+        },
+        {
+          "fila": 1926,
+          "nombre": "Inmunidad psicológica",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ se vuelve inmune a los efectos de cualquier estado psicológico. Si se le inducen sobrenaturalmente aplica un bono de +0 a su RM."
+        },
+        {
+          "fila": 1927,
+          "nombre": "Arrancar los sentimientos",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ puede despojar de una emoción a un indivíduo que lo desee, quien no volverá a percibir ese sentimiento."
+        },
+        {
+          "fila": 1928,
+          "nombre": "Pasividad",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Si algún ser mira o habla con el PJ y no supera un control de RM contra 0, será incapaz de ejecutar ninguna acción activa o desplazarse mientras el se encuentre en su presencia. Puede repetir el control si recibe un ataque o sufre daño."
+        },
+        {
+          "fila": 1929,
+          "nombre": "Anulación",
+          "elanMin": 70,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "El PJ puede revocar una acción activa realizada por otro individuo durante ese mismo asalto si este no supera una RM contra 140. Puede usarse 0 veces por semana."
+        },
+        {
+          "fila": 1930,
+          "nombre": "Transición hacia el vacío",
+          "elanMin": 80,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "El PJ se vuelve incapaz de morir excepto contra armas o ataques sobrenaturales con presencia superior a 160."
+        },
+        {
+          "fila": 1931,
+          "nombre": "Vórtice",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 25,
+          "descripcion": "Durante 5 asaltos el PJ lanza innatamente el conjuro \"Vacío\" de nivel 90 de la vía de Destrucción en grado base pero, al contrario de lo que indica el sortilegio, el PJ no será tragado por la apertura. Puede usarse 0 veces al día."
+        },
+        {
+          "fila": 1932,
+          "nombre": "El paso de la nada",
+          "elanMin": 100,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Allí donde se diriga el PJ, el lugar irá perdiendo poco a poco su creatividad e imaginación, degradándose todo hasta que, en último lugar, todos se convierten solo en carcasas vacías, carentes incluso de alma."
+        }
+      ]
+    },
+    {
+      "nombre": "Meseguis",
+      "dones": [
+        {
+          "fila": 1934,
+          "nombre": "La serenidad de la melancolía",
+          "elanMin": 10,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Obtiene un bonificador especial a las habilidades secundarias Frialdad y Resistir el dolor de +0."
+        },
+        {
+          "fila": 1935,
+          "nombre": "Camino de la venganza",
+          "elanMin": 20,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "El PJ tiene un don innato que le permite presentir la mejor dirección a tomar para llevar a cabo su venganza."
+        },
+        {
+          "fila": 1936,
+          "nombre": "Ojos de la pesadumbre",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite sentir la tristeza y el odio que reside en las personas. Cuanto mayor sea el nivel de Elan, más precisa será esta habilidad."
+        },
+        {
+          "fila": 1937,
+          "nombre": "Lágrimas por los demás",
+          "elanMin": 30,
+          "requisito": "1",
+          "coste": 5,
+          "descripcion": "Otorga la capacidad de influir en los demás, permitiendo hacerles más llevadera su pena y su tristeza, aunque sin extirparlas completamente. Cuanto más sufrimiento elimine, mayor pesadumbre sentirá el propio PJ."
+        },
+        {
+          "fila": 1938,
+          "nombre": "Transmitir el dolor",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite al PJ transmitir sus propios sentimientos de dolor y pesadumbre a un tercero si este no supera una RM o RP contra 0."
+        },
+        {
+          "fila": 1939,
+          "nombre": "Espíritu de la venganza",
+          "elanMin": 40,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "La naturaleza del PJ se extiende como un aura, influyendo en las personas con las que conviva durante un tiempo prolongado."
+        },
+        {
+          "fila": 1940,
+          "nombre": "La voz de los muertos",
+          "elanMin": 50,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Permite comunicarse con almas que hayan fallecido llenas de dolor y sufrimiento si no han recibido el llamamiento o no son espectros de la Vigilia. En función del nivel de Elan, el PJ puede solo escuchar sus súplicas o incluso conversar."
+        },
+        {
+          "fila": 1941,
+          "nombre": "Vengador oscuro",
+          "elanMin": 60,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "El PJ obtiene un bono especial de +10 a toda acción que esté encaminada a realizar su venganza."
+        },
+        {
+          "fila": 1942,
+          "nombre": "La voz del dolor",
+          "elanMin": 60,
+          "requisito": "0",
+          "coste": 15,
+          "descripcion": "El PJ es capaz de obligar a cualquier oyente a superar un control automático de RM contra 60 o se verá sometido a Dolor. Si fracasa el control por más de 40 puntos, el penalizador aplicable será el de Dolor extremo."
+        },
+        {
+          "fila": 1943,
+          "nombre": "Más allá de la muerte",
+          "elanMin": 70,
+          "requisito": "1",
+          "coste": 10,
+          "descripcion": "Si el PJ muere, volverá a la vida con 300 PDs extra para adquirir poderes y habilidades esenciales como si tuviera Gnosis 30, aunque perderá un punto de Elan por día. Cuando llegue a 0 o cumpla su venganza, morirá finalmente."
+        },
+        {
+          "fila": 1944,
+          "nombre": "Ejecutor oscuro",
+          "elanMin": 80,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "Aumenta el bono de \"Vengador oscuro\" hasta +20."
+        },
+        {
+          "fila": 1945,
+          "nombre": "Espejo oscuro",
+          "elanMin": 90,
+          "requisito": "1",
+          "coste": 15,
+          "descripcion": "Una vez por individuo (mientras no pase un largo tiempo) el PJ puede obligar a superar un control de RM o RP contra 140. Si falla por menos de 40 quedará paralizado. Si el fracaso es mayor perderá su alma."
+        },
+        {
+          "fila": 1946,
+          "nombre": "Comunión con los caídos",
+          "elanMin": 100,
+          "requisito": "0",
+          "coste": 10,
+          "descripcion": "El PJ puede obtener cualquier poder o habilidad que tuviesen los espíritus que odiasen intesamente a su enemigo en vida, o manifestarlos como alma en pena. Este efecto solo se aplica contra ese enemigo y mientras dure el combate."
+        }
+      ]
+    },
+    {
+      "nombre": "Elan Personalizado",
+      "dones": [
+        {
+          "fila": 1948,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1949,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1950,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1951,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1952,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1953,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1954,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1955,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1956,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1957,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1958,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1959,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1960,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1961,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1962,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        },
+        {
+          "fila": 1963,
+          "nombre": "Poder no definido",
+          "elanMin": 0,
+          "requisito": "-",
+          "coste": 0,
+          "descripcion": "0"
+        }
+      ]
+    }
+  ],
+  "modificadores": [
+    {
+      "deidad": "Mikael",
+      "menor50": [
+        {
+          "evento": "Devolver la esperanza a un individuo",
+          "valor": 1
+        },
+        {
+          "evento": "Devolver la esperanza a un gran número de personas",
+          "valor": 5
+        },
+        {
+          "evento": "Salvar la vida a alguien",
+          "valor": 3
+        },
+        {
+          "evento": "Ayudar realmente a alguien necesitado",
+          "valor": 3
+        },
+        {
+          "evento": "Deshacer un mal menor",
+          "valor": 1
+        },
+        {
+          "evento": "Deshacer un mal mayor",
+          "valor": 5
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Ayudar a alguien a costa de perjudicarse uno mismo",
+          "valor": 1
+        },
+        {
+          "evento": "Deshacer un mal mayor",
+          "valor": 3
+        },
+        {
+          "evento": "Arriesgar la vida por salvar a alguien",
+          "valor": 1
+        },
+        {
+          "evento": "Devolver las ganas de vivir a alguien que las ha perdido",
+          "valor": 1
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Perder la esperanza",
+          "valor": -5
+        },
+        {
+          "evento": "Ignorar a alguien realmente necesitado",
+          "valor": -3
+        },
+        {
+          "evento": "Realizar un acto realmente maligno",
+          "valor": -10
+        }
+      ]
+    },
+    {
+      "deidad": "Zemial",
+      "menor50": [
+        {
+          "evento": "Matar a una persona sin razón alguna",
+          "valor": 1
+        },
+        {
+          "evento": "Matar a una gran multitud sin razón",
+          "valor": 5
+        },
+        {
+          "evento": "Incitar a la gente a matar sin motivo",
+          "valor": 2
+        },
+        {
+          "evento": "Perder la cordura (si Elan > 10)",
+          "valor": 5
+        },
+        {
+          "evento": "Volver a alguien loco",
+          "valor": 1
+        },
+        {
+          "evento": "Actuar de un modo autodestructivo",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Exterminar una raza",
+          "valor": 5
+        },
+        {
+          "evento": "Provocar una gran masacre sin motivo",
+          "valor": 2
+        },
+        {
+          "evento": "Destruir una nación o principado",
+          "valor": 3
+        },
+        {
+          "evento": "Buscar la muerte",
+          "valor": 1
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Salvar una vida conscientemente",
+          "valor": -3
+        },
+        {
+          "evento": "Detener una masacre",
+          "valor": -5
+        },
+        {
+          "evento": "Mostrar preocupación por el bienestar propio",
+          "valor": -2
+        }
+      ]
+    },
+    {
+      "deidad": "Uriel",
+      "menor50": [
+        {
+          "evento": "Liberar a una persona subyugada",
+          "valor": 2
+        },
+        {
+          "evento": "Liberar a un grupo de personas subyugadas",
+          "valor": 5
+        },
+        {
+          "evento": "Actuar libremente y sin ataduras",
+          "valor": 2
+        },
+        {
+          "evento": "Acabar con leyes tiranas",
+          "valor": 2
+        },
+        {
+          "evento": "Rebelarse contra la opresión",
+          "valor": 1
+        },
+        {
+          "evento": "Mostrar a la gente el valor de la libertad",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Liberar a un pueblo de un tirano",
+          "valor": 3
+        },
+        {
+          "evento": "Incitar a la rebelión contra la opresión",
+          "valor": 2
+        },
+        {
+          "evento": "Vivir en completa y absoluta libertad",
+          "valor": 1
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Obedecer órdenes injustas",
+          "valor": -1
+        },
+        {
+          "evento": "Obedecer leyes tiranas",
+          "valor": -2
+        },
+        {
+          "evento": "Atarse a algo eternamente",
+          "valor": -1
+        },
+        {
+          "evento": "Ser esclavizado por alguien",
+          "valor": -2
+        },
+        {
+          "evento": "Esclavizar o subyugar a alguien",
+          "valor": -10
+        }
+      ]
+    },
+    {
+      "deidad": "Jedah",
+      "menor50": [
+        {
+          "evento": "Manipular a los demás para lograr algo",
+          "valor": 1
+        },
+        {
+          "evento": "Obtener un importante puesto político",
+          "valor": 3
+        },
+        {
+          "evento": "Acatar equilibradamente las órdenes de su señor",
+          "valor": 2
+        },
+        {
+          "evento": "Imponer orden y estabilidad en la sociedad",
+          "valor": 3
+        },
+        {
+          "evento": "Superar una situación imposible",
+          "valor": 3
+        },
+        {
+          "evento": "Promover el estudio y el conocimiento",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Controlar a un elevado número de personas",
+          "valor": 1
+        },
+        {
+          "evento": "Obtener un elevado poder personal",
+          "valor": 3
+        },
+        {
+          "evento": "Manipular a la sociedad desde las sombras",
+          "valor": 3
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Obedecer a alguien débil o necio",
+          "valor": -2
+        },
+        {
+          "evento": "Ser controlado como un títere sin saberlo",
+          "valor": -3
+        },
+        {
+          "evento": "Comportarse de un modo estúpido o irracional",
+          "valor": -2
+        },
+        {
+          "evento": "Ser humillado o perder el orgullo",
+          "valor": -4
+        }
+      ]
+    },
+    {
+      "deidad": "Gabriel",
+      "menor50": [
+        {
+          "evento": "Amar a los demás y preocuparse por ellos",
+          "valor": 3
+        },
+        {
+          "evento": "Detener un conflicto",
+          "valor": 1
+        },
+        {
+          "evento": "Salvar la vida a alguien",
+          "valor": 2
+        },
+        {
+          "evento": "Promover los sentimientos positivos de las personas",
+          "valor": 3
+        },
+        {
+          "evento": "Crear arte",
+          "valor": 1
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Detener una guerra",
+          "valor": 3
+        },
+        {
+          "evento": "Crear una obra maestra del arte",
+          "valor": 2
+        },
+        {
+          "evento": "Encontrar alguien especial a quien amar",
+          "valor": 1
+        },
+        {
+          "evento": "Proteger toda vida",
+          "valor": 2
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Iniciar un conflicto",
+          "valor": -2
+        },
+        {
+          "evento": "Odiar a alguien",
+          "valor": -3
+        },
+        {
+          "evento": "Dejarse dominar por sentimientos oscuros",
+          "valor": -2
+        },
+        {
+          "evento": "Destruir las cosas hermosas",
+          "valor": -1
+        },
+        {
+          "evento": "Tomar una vida innecesariamente",
+          "valor": -5
+        }
+      ]
+    },
+    {
+      "deidad": "Noah",
+      "menor50": [
+        {
+          "evento": "Actuar de un modo muy competitivo",
+          "valor": 2
+        },
+        {
+          "evento": "Superar un reto muy complejo",
+          "valor": 3
+        },
+        {
+          "evento": "Dedicar la vida al combate",
+          "valor": 3
+        },
+        {
+          "evento": "Imbuir a otros el instinto de superación",
+          "valor": 3
+        },
+        {
+          "evento": "Lograr superarse a uno mismo",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Vencer un combate realmente complejo",
+          "valor": 1
+        },
+        {
+          "evento": "Incitar una guerra",
+          "valor": 2
+        },
+        {
+          "evento": "Crear una obra maestra o fijar un récord insuperable",
+          "valor": 4
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Ignorar un reto por temor al fracaso",
+          "valor": -2
+        },
+        {
+          "evento": "Ser derrotado por un enemigo igual o inferior",
+          "valor": -5
+        },
+        {
+          "evento": "Perder la voluntad de superación",
+          "valor": -10
+        },
+        {
+          "evento": "Abusar del poder neciamente",
+          "valor": -2
+        }
+      ]
+    },
+    {
+      "deidad": "Rafael",
+      "menor50": [
+        {
+          "evento": "Salvar la vida a una persona o animal",
+          "valor": 1
+        },
+        {
+          "evento": "Salvar la vida a un gran número de personas o animales",
+          "valor": 5
+        },
+        {
+          "evento": "Proteger la naturaleza",
+          "valor": 3
+        },
+        {
+          "evento": "Destruir a una criatura no muerta",
+          "valor": 1
+        },
+        {
+          "evento": "Extender o plantar bosques, selvas o forestas",
+          "valor": 5
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Velar por los intereses de plantas y animales",
+          "valor": 2
+        },
+        {
+          "evento": "Salvar la vida a un gran número de personas o animales",
+          "valor": 1
+        },
+        {
+          "evento": "Extender o plantar grandes bosques, selvas o forestas",
+          "valor": 2
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Quitar una vida injustificadamente o sin razón",
+          "valor": -5
+        },
+        {
+          "evento": "Dañar innecesariamente la naturaleza",
+          "valor": -3
+        },
+        {
+          "evento": "Alterar sobrenaturalmente la naturaleza o la vida",
+          "valor": -10
+        }
+      ]
+    },
+    {
+      "deidad": "Erebus",
+      "menor50": [
+        {
+          "evento": "Adentrarse en el mundo de lo oculto y lo sobrenatural",
+          "valor": 2
+        },
+        {
+          "evento": "Alcanzar la maestría en un campo sobrenatural",
+          "valor": 3
+        },
+        {
+          "evento": "Enfrentarse al terror y poder superarlo",
+          "valor": 2
+        },
+        {
+          "evento": "Sentir fascinación por el miedo y todo lo que representa",
+          "valor": 3
+        },
+        {
+          "evento": "Ser un soñador que viva en la fantasía",
+          "valor": 2
+        },
+        {
+          "evento": "Dominar el significado de los sueños",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Vivir entre la realidad y la fantasía",
+          "valor": 2
+        },
+        {
+          "evento": "Dedicar la vida al dominio de las artes ocultas",
+          "valor": 2
+        },
+        {
+          "evento": "Aprender a dominar los propios miedos",
+          "valor": 2
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "No tener sueños ni deseos",
+          "valor": -3
+        },
+        {
+          "evento": "Despreciar la oportunidad de avanzar en lo oculto",
+          "valor": -2
+        }
+      ]
+    },
+    {
+      "deidad": "Azrael",
+      "menor50": [
+        {
+          "evento": "Proteger a los inocentes",
+          "valor": 3
+        },
+        {
+          "evento": "Acabar con una entidad maligna / oscura",
+          "valor": 2
+        },
+        {
+          "evento": "Acabar con un gran número de seres malignos / oscuros",
+          "valor": 5
+        },
+        {
+          "evento": "Detener un acto malvado",
+          "valor": 2
+        },
+        {
+          "evento": "Defender la justicia",
+          "valor": 2
+        },
+        {
+          "evento": "Detener / destruir a un agente de los Shajads",
+          "valor": 3
+        },
+        {
+          "evento": "Convertirse en un héroe",
+          "valor": 5
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Realizar un acto heroico de gran importancia",
+          "valor": 1
+        },
+        {
+          "evento": "Acabar con una criatura maligna de gran poder",
+          "valor": 2
+        },
+        {
+          "evento": "Salvar a un gran número de inocentes",
+          "valor": 2
+        },
+        {
+          "evento": "Detener un plan de los Shajads",
+          "valor": 3
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Cometer un acto maligno",
+          "valor": -2
+        },
+        {
+          "evento": "Acabar con la vida de un inocente",
+          "valor": -8
+        },
+        {
+          "evento": "Colaborar con las fuerzas de la oscuridad",
+          "valor": -2
+        }
+      ]
+    },
+    {
+      "deidad": "Abbadon",
+      "menor50": [
+        {
+          "evento": "Dejarse dominar por sentimientos oscuros",
+          "valor": 1
+        },
+        {
+          "evento": "Cometer un acto realmente maligno",
+          "valor": 4
+        },
+        {
+          "evento": "Extender el mal entre un gran número de personas",
+          "valor": 3
+        },
+        {
+          "evento": "Crear cultos de adoración al diablo o a un dios del mal",
+          "valor": 2
+        },
+        {
+          "evento": "Inducir a otros a pecar",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Corromper el corazón de una persona pura",
+          "valor": 2
+        },
+        {
+          "evento": "Producir un mal mayor para el mundo",
+          "valor": 3
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Ayudar a otros sin beneficio propio",
+          "valor": -1
+        },
+        {
+          "evento": "Realizar un acto realmente benigno",
+          "valor": -6
+        }
+      ]
+    },
+    {
+      "deidad": "Barakiel",
+      "menor50": [
+        {
+          "evento": "Recibir alabanzas y admiración por sus actos",
+          "valor": 1
+        },
+        {
+          "evento": "Rendir culto a una encarnación divina de Barakiel",
+          "valor": 2
+        },
+        {
+          "evento": "Promover la ley y el orden",
+          "valor": 2
+        },
+        {
+          "evento": "Deshacer una situación caótica",
+          "valor": 3
+        },
+        {
+          "evento": "Realizar un importante avance para la ciencia",
+          "valor": 5
+        },
+        {
+          "evento": "Mostar públicamente habilidades extraordinarias",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Ser considerado un dios por otras personas",
+          "valor": 2
+        },
+        {
+          "evento": "Inducir a una sociedad al orden y la ley",
+          "valor": 3
+        },
+        {
+          "evento": "Mostrar a otros el verdadero significado de la perfeccion",
+          "valor": 1
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Mostrar debilidad externamente",
+          "valor": -2
+        },
+        {
+          "evento": "Actuar de manera aleatoria o caótica",
+          "valor": -2
+        },
+        {
+          "evento": "Romper las leyes establecidas",
+          "valor": -5
+        },
+        {
+          "evento": "Fracasar objetivamente en algo importante",
+          "valor": -10
+        }
+      ]
+    },
+    {
+      "deidad": "Eriol",
+      "menor50": [
+        {
+          "evento": "Ignorar la ley y el orden",
+          "valor": 2
+        },
+        {
+          "evento": "Promover las situaciones caóticas",
+          "valor": 2
+        },
+        {
+          "evento": "Dejar un acontecimiento importante al arbitrio del azar",
+          "valor": 5
+        },
+        {
+          "evento": "Mostrar a otros la importancia de la suerte",
+          "valor": 1
+        },
+        {
+          "evento": "Comportarse de un modo anárquico",
+          "valor": 2
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Controlar parcialmente la Ley de la Casualidad",
+          "valor": 2
+        },
+        {
+          "evento": "Desatar caos en el mundo",
+          "valor": 2
+        },
+        {
+          "evento": "Guiarse completamente en la vida por el azar",
+          "valor": 1
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Actuar de manera ordenada",
+          "valor": -2
+        },
+        {
+          "evento": "Seguir órdenes o leyes establecidas",
+          "valor": -3
+        },
+        {
+          "evento": "Despreciar la suerte",
+          "valor": -2
+        }
+      ]
+    },
+    {
+      "deidad": "Edamiel",
+      "menor50": [
+        {
+          "evento": "Actuar de un modo apático",
+          "valor": 3
+        },
+        {
+          "evento": "Dejarse llevar por los placeres de la carne",
+          "valor": 3
+        },
+        {
+          "evento": "Arrastrar a alguien al mundo del deseo y el placer",
+          "valor": 2
+        },
+        {
+          "evento": "Borrar algo completamente de la existencia",
+          "valor": 5
+        },
+        {
+          "evento": "Anular las emociones de un individuo mediante el placer",
+          "valor": 4
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Destruir una gran cantidad de materia o almas",
+          "valor": 2
+        },
+        {
+          "evento": "Arrastrar al deseo a una población o cultura",
+          "valor": 3
+        },
+        {
+          "evento": "Anular las emociones de alguien haciéndole abrazar la nada",
+          "valor": 1
+        },
+        {
+          "evento": "Arrastrar a la apatía a una población o cultura",
+          "valor": 4
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Tomar decisiones que fomenten la actividad de la gente",
+          "valor": -2
+        },
+        {
+          "evento": "Reprimir los deseos carnales propios o de los demás",
+          "valor": -2
+        }
+      ]
+    },
+    {
+      "deidad": "Meseguis",
+      "menor50": [
+        {
+          "evento": "Estar consumido por el dolor o la pena",
+          "valor": 8
+        },
+        {
+          "evento": "Dedicar su vida por completo a la venganza",
+          "valor": 8
+        },
+        {
+          "evento": "Elan Personalizado",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        }
+      ],
+      "mayor50": [
+        {
+          "evento": "Ayudar a alguien débil a llevar a cabo una venganza",
+          "valor": 2
+        },
+        {
+          "evento": "Fomentar el sentimiento de venganza de los demás",
+          "valor": 1
+        },
+        {
+          "evento": "Consumar la venganza a la que ha dedicado su vida",
+          "valor": 4
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        }
+      ],
+      "penalizadores": [
+        {
+          "evento": "Perdonar a alguien",
+          "valor": -3
+        },
+        {
+          "evento": "Producir dolor o sufrimiento sin razón",
+          "valor": -4
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        },
+        {
+          "evento": "0",
+          "valor": 0
+        }
+      ]
+    }
+  ],
+  "listaLuzYOscuridad": [
+    "Mikael",
+    "Zemial",
+    "Uriel",
+    "Jedah",
+    "Gabriel",
+    "Noah",
+    "Rafael",
+    "Erebus",
+    "Azrael",
+    "Abbadon",
+    "Barakiel",
+    "Eriol",
+    "Edamiel",
+    "Meseguis"
+  ]
+}

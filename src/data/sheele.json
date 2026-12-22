@@ -1,0 +1,921 @@
+{
+  "tipos": [
+    {
+      "tipo": "Aire",
+      "nombrePorDefecto": "Haley",
+      "stats": {
+        "AGI": 8,
+        "CON": 2,
+        "DES": 8,
+        "FUE": 2,
+        "INT": 8,
+        "PER": 6,
+        "POD": 8,
+        "VOL": 6
+      }
+    },
+    {
+      "tipo": "Agua",
+      "nombrePorDefecto": "Corale",
+      "stats": {
+        "AGI": 8,
+        "CON": 3,
+        "DES": 6,
+        "FUE": 3,
+        "INT": 8,
+        "PER": 6,
+        "POD": 8,
+        "VOL": 6
+      }
+    },
+    {
+      "tipo": "Fuego",
+      "nombrePorDefecto": "Faren",
+      "stats": {
+        "AGI": 6,
+        "CON": 4,
+        "DES": 5,
+        "FUE": 4,
+        "INT": 7,
+        "PER": 5,
+        "POD": 8,
+        "VOL": 5
+      }
+    },
+    {
+      "tipo": "Tierra",
+      "nombrePorDefecto": "Emerald",
+      "stats": {
+        "AGI": 6,
+        "CON": 5,
+        "DES": 6,
+        "FUE": 6,
+        "INT": 6,
+        "PER": 6,
+        "POD": 8,
+        "VOL": 6
+      }
+    },
+    {
+      "tipo": "Luz",
+      "nombrePorDefecto": "Shina",
+      "stats": {
+        "AGI": 5,
+        "CON": 2,
+        "DES": 6,
+        "FUE": 2,
+        "INT": 9,
+        "PER": 7,
+        "POD": 9,
+        "VOL": 8
+      }
+    },
+    {
+      "tipo": "Oscuridad",
+      "nombrePorDefecto": "Xianne",
+      "stats": {
+        "AGI": 5,
+        "CON": 2,
+        "DES": 6,
+        "FUE": 2,
+        "INT": 9,
+        "PER": 7,
+        "POD": 9,
+        "VOL": 8
+      }
+    },
+    {
+      "tipo": "Naturaleza",
+      "nombrePorDefecto": "Quinn",
+      "stats": {
+        "AGI": 7,
+        "CON": 3,
+        "DES": 6,
+        "FUE": 4,
+        "INT": 7,
+        "PER": 8,
+        "POD": 8,
+        "VOL": 6
+      }
+    },
+    {
+      "tipo": "Ilusión",
+      "nombrePorDefecto": "Mesmeria",
+      "stats": {
+        "AGI": 6,
+        "CON": 2,
+        "DES": 8,
+        "FUE": 2,
+        "INT": 9,
+        "PER": 10,
+        "POD": 8,
+        "VOL": 7
+      }
+    }
+  ],
+  "vinculadaOpciones": [
+    "No",
+    "Sí",
+    "Sí (Familiar)"
+  ],
+  "escalaZeon": [
+    {
+      "controlar": 0,
+      "zeonMaximo": 20
+    },
+    {
+      "controlar": 50,
+      "zeonMaximo": 30
+    },
+    {
+      "controlar": 100,
+      "zeonMaximo": 40
+    },
+    {
+      "controlar": 150,
+      "zeonMaximo": 50
+    },
+    {
+      "controlar": 200,
+      "zeonMaximo": 60
+    },
+    {
+      "controlar": 250,
+      "zeonMaximo": 70
+    },
+    {
+      "controlar": 300,
+      "zeonMaximo": 80
+    },
+    {
+      "controlar": 350,
+      "zeonMaximo": 90
+    },
+    {
+      "controlar": 400,
+      "zeonMaximo": 100
+    }
+  ],
+  "mejoras": [
+    {
+      "fila": 92,
+      "nombre": "Naturaleza espiritual",
+      "grupo": "ESOTÉRICAS",
+      "enCuadroPoderes": true,
+      "descripcion": "A voluntad. Intangibilidad e invisibilidad."
+    },
+    {
+      "fila": 93,
+      "nombre": "Sentidos Vinculados",
+      "grupo": "ESOTÉRICAS",
+      "enCuadroPoderes": true,
+      "descripcion": "El Señor de la Sheele puede ver, oír y hablar a través de ella."
+    },
+    {
+      "fila": 94,
+      "nombre": "Desvinculado Esp.",
+      "grupo": "ESOTÉRICAS",
+      "enCuadroPoderes": true,
+      "descripcion": "No hay límite de distancia entre la Sheele y su señor."
+    },
+    {
+      "fila": 95,
+      "nombre": "Vinculación de Vida",
+      "grupo": "ESOTÉRICAS",
+      "enCuadroPoderes": true,
+      "descripcion": "La Sheele y su señor pueden transferirse el daño recibido."
+    },
+    {
+      "fila": 96,
+      "nombre": "Elementalismo",
+      "grupo": "ESOTÉRICAS",
+      "enCuadroPoderes": true,
+      "descripcion": "+50 RM contra conjuros de su vía. Inmunidad al elemento para ella y su señor si está en contacto"
+    },
+    {
+      "fila": 98,
+      "nombre": "Forma de Alma",
+      "grupo": "FORMA DE ALMA",
+      "enCuadroPoderes": false,
+      "descripcion": "Ver manual."
+    },
+    {
+      "fila": 99,
+      "nombre": "Transformación mejorada",
+      "grupo": "FORMA DE ALMA",
+      "enCuadroPoderes": false,
+      "descripcion": "Mantenimiento de forma de alma -10 Zeon (mínimo 10)"
+    },
+    {
+      "fila": 100,
+      "nombre": "Poderes Mejorados",
+      "grupo": "FORMA DE ALMA",
+      "enCuadroPoderes": false,
+      "descripcion": "Gnosis 30 para elegir poderes (no permite Alta magia)"
+    },
+    {
+      "fila": 101,
+      "nombre": "Forma Mayor",
+      "grupo": "FORMA DE ALMA",
+      "enCuadroPoderes": false,
+      "descripcion": "+1 nivel en Forma de Alma. Se puede coger hasta 3 veces."
+    },
+    {
+      "fila": 103,
+      "nombre": "Proyección Mejorada",
+      "grupo": "MAGIA",
+      "enCuadroPoderes": false,
+      "descripcion": "+20 proyección mágica. Sin límite (a partir de Proyección 200 da la mitad)"
+    },
+    {
+      "fila": 104,
+      "nombre": "Conjuros Mejorados",
+      "grupo": "MAGIA",
+      "enCuadroPoderes": false,
+      "descripcion": "+10 Nivel de vía. A partir de Nivel 50 solo da +5"
+    },
+    {
+      "fila": 105,
+      "nombre": "Acumulación Mejorada",
+      "grupo": "MAGIA",
+      "enCuadroPoderes": false,
+      "descripcion": "+5 ACT para la Sheele"
+    },
+    {
+      "fila": 107,
+      "nombre": "Aguante Mejorado",
+      "grupo": "POTENCIACIÓN",
+      "enCuadroPoderes": false,
+      "descripcion": "Los puntos de vida se incrementan a Presencia·4 (100)"
+    },
+    {
+      "fila": 108,
+      "nombre": "Potenciación Mejorada",
+      "grupo": "POTENCIACIÓN",
+      "enCuadroPoderes": false,
+      "descripcion": "+25 al zeon máximo de potenciación mística, hasta un máximo de 150"
+    },
+    {
+      "fila": 109,
+      "nombre": "Por tipo",
+      "grupo": "POTENCIACIÓN",
+      "enCuadroPoderes": false,
+      "descripcion": ""
+    },
+    {
+      "fila": 111,
+      "nombre": "Trueno del Alma",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "Ataque en ELE. Afecta a sobrenaturales. Afecta a 5m de la línea de ataque."
+    },
+    {
+      "fila": 112,
+      "nombre": "Vendaval Afilado",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "Ataque FIL. Área 25m. Aquellos en contacto directo no son afectados"
+    },
+    {
+      "fila": 113,
+      "nombre": "Velocidad Absoluta",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "5 asaltos. +50 turno y dobla el ACT concedido. Después sufre -50 ata (10/asalto)"
+    },
+    {
+      "fila": 114,
+      "nombre": "Mano de Aire",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "Puede mover objetos de no más de 20kg. Puede atacar con ellos."
+    },
+    {
+      "fila": 115,
+      "nombre": "Teletransporte",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "Transporte hasta 100m. Necesita esperar 5 asaltos entre salto y salto."
+    },
+    {
+      "fila": 116,
+      "nombre": "Vuelo Mejorado",
+      "grupo": "AIRE",
+      "enCuadroPoderes": false,
+      "descripcion": "Tipo de Vuelo Místico 14"
+    },
+    {
+      "fila": 117,
+      "nombre": "Proyectiles Potenciados",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "+2 FUE al alcance y +10 al daño de proyectiles de quien esté en contacto con ella."
+    },
+    {
+      "fila": 118,
+      "nombre": "Hab. Mejoradas (Aire)",
+      "grupo": "AIRE",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 119,
+      "nombre": "Forma eléctrica",
+      "grupo": "AIRE",
+      "enCuadroPoderes": true,
+      "descripcion": "Inmune a ataques físicos. Aquel en contacto RF 60 o sufre [Nv de fracaso] daño."
+    },
+    {
+      "fila": 120,
+      "nombre": "Reacción Veloz",
+      "grupo": "AIRE",
+      "enCuadroPoderes": false,
+      "descripcion": "+50 turno"
+    },
+    {
+      "fila": 122,
+      "nombre": "Agujas de hielo",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "FRI y PEN. Si se mantiene hace un ataque automático al inicio del turno. Ver."
+    },
+    {
+      "fila": 123,
+      "nombre": "Ola de Poder",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "CON. Área 25m. Impacto FUE 8. Aquellos en contacto son inmunes."
+    },
+    {
+      "fila": 124,
+      "nombre": "Defensa Absoluta",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "Declarar antes de iniciativa. +50 Proyección Defensiva este asalto."
+    },
+    {
+      "fila": 125,
+      "nombre": "Cristal de la Aurora",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "50m. RM o RF 60- 5*[TA FRI]. Parálisis parcial (completa si se falla por 40+)"
+    },
+    {
+      "fila": 126,
+      "nombre": "Pantalla de Cristal",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "Escudo sobrenatural de 500"
+    },
+    {
+      "fila": 127,
+      "nombre": "Mov. Acuático Mejorado",
+      "grupo": "AGUA",
+      "enCuadroPoderes": false,
+      "descripcion": "Tipo de Movimiento 15 en agua."
+    },
+    {
+      "fila": 128,
+      "nombre": "Potenciación Defensiva",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "Aquel en contacto suma el bono de AGI de la Sheele a la defensa."
+    },
+    {
+      "fila": 129,
+      "nombre": "Hab. Mejoradas (Agua)",
+      "grupo": "AGUA",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 130,
+      "nombre": "Forma de Cristal",
+      "grupo": "AGUA",
+      "enCuadroPoderes": true,
+      "descripcion": "Inmune a Luz y Oscuridad este asalto."
+    },
+    {
+      "fila": 131,
+      "nombre": "Regeneración",
+      "grupo": "AGUA",
+      "enCuadroPoderes": false,
+      "descripcion": "Recupera 10 PV/ asalto independientemente de su Regeneración."
+    },
+    {
+      "fila": 133,
+      "nombre": "Fenix",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "CAL. Afecta sobrenaturales. RF [daño*2], [Nv de fracaso] daño adicional."
+    },
+    {
+      "fila": 134,
+      "nombre": "Ignición del Alma",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "50m. Tira 1d100+ 60 en 'Tabla 76: En llamas' (Core p.234)"
+    },
+    {
+      "fila": 135,
+      "nombre": "Sheol",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "5 asaltos. +30 al daño y Proy. Mágica Ofensiva. -50 PV al activar."
+    },
+    {
+      "fila": 136,
+      "nombre": "Llamas de Ghehena",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "CAL. Área 6*[# ataques sucesivos] m. Daño 25+10*[# ataques sucesivos]"
+    },
+    {
+      "fila": 137,
+      "nombre": "Ignis",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "La Sheele controla el fuego de hasta 8 intensidades. Puede atacar con él."
+    },
+    {
+      "fila": 138,
+      "nombre": "Hab. Mejoradas (Fuego)",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 139,
+      "nombre": "Armas Igneas",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "En contacto: Obtiene crítico secundario CAL, y +10 daño."
+    },
+    {
+      "fila": 140,
+      "nombre": "Forma de fuego",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "A voluntad, solo vulnerable a energía o frío. En contacto: RF 60 o [Nv de fracaso] daño."
+    },
+    {
+      "fila": 141,
+      "nombre": "Poder Destructivo",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": true,
+      "descripcion": "+20 al daño de sus conjuros ofensivos."
+    },
+    {
+      "fila": 142,
+      "nombre": "Fogosidad",
+      "grupo": "FUEGO",
+      "enCuadroPoderes": false,
+      "descripcion": "+2 Fue, +2 Agi, +2 Des"
+    },
+    {
+      "fila": 144,
+      "nombre": "Meteoro",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "Área 10m. Tras su activación tarda un turno en llegar al blanco."
+    },
+    {
+      "fila": 145,
+      "nombre": "Gravedad Absoluta",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "Área 25m. RM 60: -50 turno y x0.5 movimiento. En contacto: Inmune."
+    },
+    {
+      "fila": 146,
+      "nombre": "Indestructible",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "5 asaltos. Solo podrá ser dañada por medio de resistencias. 1min enfriamiento."
+    },
+    {
+      "fila": 147,
+      "nombre": "Rotura de Gaïa",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "Area 50m. Construcciones e individuos sobre el suelo control de AGI 4 o derribados"
+    },
+    {
+      "fila": 148,
+      "nombre": "Aguante",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": false,
+      "descripcion": "+250 PV"
+    },
+    {
+      "fila": 149,
+      "nombre": "Potenciación Física",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "En contacto: +2 FUE, inhumanidad en FUE."
+    },
+    {
+      "fila": 150,
+      "nombre": "Furia de la Tierra",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "100m. Si >0%, Control FUE 16-[TA CON]: 10*[Nv de fracaso] daño (*5 si Acumulación)"
+    },
+    {
+      "fila": 151,
+      "nombre": "Hab. Mejoradas (Tierra)",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 152,
+      "nombre": "Movimiento de Tierra",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "Movimiento subterráneo de Tipo 8"
+    },
+    {
+      "fila": 153,
+      "nombre": "Aguante de Diamante",
+      "grupo": "TIERRA",
+      "enCuadroPoderes": true,
+      "descripcion": "Barrera de daño 120 y TA 6 contra todo ataque no basado en energía."
+    },
+    {
+      "fila": 155,
+      "nombre": "Esferas de Luz",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "Crea 8 proyectiles durante 6 asaltos. Máximo 4 ataques/ turno. Ataca en ENE."
+    },
+    {
+      "fila": 156,
+      "nombre": "Fulgor Final",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "ENE. +15 Proy. cada asalto que lo prepare, máximo 8."
+    },
+    {
+      "fila": 157,
+      "nombre": "Ascensión",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "5 asaltos. +20 a toda acción y al ACT transferible. Después, -50 ata (10/ asalto)"
+    },
+    {
+      "fila": 158,
+      "nombre": "Luz de Vida",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "Cura 25 PV o elimina penalizadores por el mismo valor. 1 uso/ persona/ día."
+    },
+    {
+      "fila": 159,
+      "nombre": "Guardián de los Sueños",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "Evita las pesadillas. En la vigilia tiene un nivel superior para sus poderes."
+    },
+    {
+      "fila": 160,
+      "nombre": "Detección",
+      "grupo": "LUZ",
+      "enCuadroPoderes": false,
+      "descripcion": "+100 Advertir y Buscar."
+    },
+    {
+      "fila": 161,
+      "nombre": "Aura",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "En contacto: +20 a todas las resistencias."
+    },
+    {
+      "fila": 162,
+      "nombre": "Hab. Mejoradas (Luz)",
+      "grupo": "LUZ",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 163,
+      "nombre": "Forma de luz",
+      "grupo": "LUZ",
+      "enCuadroPoderes": true,
+      "descripcion": "A voluntad. Inmune a ataques físicos. Puede cegar a quien la mire, RM 60. Ver"
+    },
+    {
+      "fila": 164,
+      "nombre": "Resistencia",
+      "grupo": "LUZ",
+      "enCuadroPoderes": false,
+      "descripcion": "+50 a todas sus resistencias."
+    },
+    {
+      "fila": 166,
+      "nombre": "Maestra de las Sombras",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": false,
+      "descripcion": "+100 Sigilo y Ocultación."
+    },
+    {
+      "fila": 167,
+      "nombre": "Obscuritas Delta",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "RM [daño]: Penalizador a toda acción de [Nv de fracaso]."
+    },
+    {
+      "fila": 168,
+      "nombre": "Alas de Sombra",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "Defensa. RM 60: -50 a toda acción que se recupera a 10/asalto"
+    },
+    {
+      "fila": 169,
+      "nombre": "Forma de Oscuridad",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "A voluntad. Inmunidad a ataques físicos. Puede crear un domo de oscuridad 5 asaltos."
+    },
+    {
+      "fila": 170,
+      "nombre": "Ruina de Almas",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "Automático 50m. RM 50: -20 a toda acción."
+    },
+    {
+      "fila": 171,
+      "nombre": "Ascensión Oscura",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "5 asaltos. +20 ATA y al ACT trasferible. Al finalizar, -50 ATA (-10/asalto)"
+    },
+    {
+      "fila": 172,
+      "nombre": "Señora de Pesadillas",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "Objetivo durmiendo. RM 60 o malos sueños. En la Vigilia es más potente. Ver"
+    },
+    {
+      "fila": 173,
+      "nombre": "Ensombrecer",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "En contacto: +40 Sigilo y Ocultarse. Obtiene Ocultación del Ki."
+    },
+    {
+      "fila": 174,
+      "nombre": "Hab. Mejoradas (Osc.)",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 175,
+      "nombre": "Demonio",
+      "grupo": "OSCURIDAD",
+      "enCuadroPoderes": true,
+      "descripcion": "Puede atacar y defender usando su proyección. Daño base [Presencia]+[Bono Fue]"
+    },
+    {
+      "fila": 177,
+      "nombre": "Lazos de Vida",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "Presa de FUE 8. Se puede mantener pagando el coste de zeon."
+    },
+    {
+      "fila": 178,
+      "nombre": "Escudo del Alma",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "Escudo sobrenatural 250 PV, que dura máximo 6 asaltos."
+    },
+    {
+      "fila": 179,
+      "nombre": "Exaltación",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "5 asaltos. +20 Nivel de magia y +1 Grado de conjuros. 5 turnos enfriamiento."
+    },
+    {
+      "fila": 180,
+      "nombre": "Polvo de Vida",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "Cura 50 PV. 1 uso/ persona/ día."
+    },
+    {
+      "fila": 181,
+      "nombre": "Ola de Poder",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "Area 20m, ENE a criaturas con alma. Anímico. En contacto: Inmune"
+    },
+    {
+      "fila": 182,
+      "nombre": "Influencia Mejorada",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "+20 a la RM de sus conjuros."
+    },
+    {
+      "fila": 183,
+      "nombre": "Alma",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "En contacto: +4 Regeneración y Ver espíritus."
+    },
+    {
+      "fila": 184,
+      "nombre": "Hab. Mejoradas (Nat.)",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 185,
+      "nombre": "Forma Natural",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": true,
+      "descripcion": "Puede convertirse en animal o planta adoptando sus habilidades. Ver."
+    },
+    {
+      "fila": 186,
+      "nombre": "Defensora",
+      "grupo": "NATURALEZA",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a Proyección mágica defensiva."
+    },
+    {
+      "fila": 188,
+      "nombre": "Hipnos Ragna",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "Ataque fantasmal. Afecta a seres sobrenaturales. Daño no real."
+    },
+    {
+      "fila": 189,
+      "nombre": "Espejo de Geminis",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "5 Asaltos. Se divide en dos. Ambas se benefician del ACT. Ver."
+    },
+    {
+      "fila": 190,
+      "nombre": "Salto de Espejo",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "Puede saltar entre espejos separados hasta 10km. 1 turno enfriamiento."
+    },
+    {
+      "fila": 191,
+      "nombre": "Alas de la Confusión",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "Área 25m. RM 60: -[fracaso] Hab. PER y -0.5*[fracaso] ata. En contacto: Inmune"
+    },
+    {
+      "fila": 192,
+      "nombre": "Fantasía o Realidad",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "Puede repetir una de sus tiradas cada día."
+    },
+    {
+      "fila": 193,
+      "nombre": "Maestra Ilusionista",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "+20 RM de sus conjuros."
+    },
+    {
+      "fila": 194,
+      "nombre": "Mil Ilusiones",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "Defensa. Crea 8 copias. Se desvanece 1/ turno y 1/ defensa. Ver."
+    },
+    {
+      "fila": 195,
+      "nombre": "Dualidad",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "En contacto: \"Destello de Ilusión\" en el primer ataque de cada adversario."
+    },
+    {
+      "fila": 196,
+      "nombre": "Hab. Mejoradas (Ilusión)",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": false,
+      "descripcion": "+40 a todas sus Habilidades secundarias. +20 si se escoge repetidamente."
+    },
+    {
+      "fila": 197,
+      "nombre": "Cuerpo de Ilusión",
+      "grupo": "ILUSIÓN",
+      "enCuadroPoderes": true,
+      "descripcion": "A voluntad. Solo vulnerable a destrucción de sortilegios (Base, valor zeonico 50)"
+    }
+  ],
+  "poderesBase": [
+    {
+      "tipo": "Aire",
+      "poderes": [
+        "Vuelo Místico 10",
+        "Movimiento Defensivo"
+      ],
+      "descripciones": {
+        "Vuelo Místico 10": "Puede volar con Tipo de Movimiento 10",
+        "Movimiento Defensivo": "Usa su Proyección Mágica como Esquiva."
+      }
+    },
+    {
+      "tipo": "Agua",
+      "poderes": [
+        "Vuelo Místico 4",
+        "Movimiento Acuático"
+      ],
+      "descripciones": {
+        "Vuelo Místico 4": "Puede volar con Tipo de Movimiento 4",
+        "Movimiento Acuático": "Puede moverse por el agua con Tipo de Movimiento 10",
+        "Respiración Acuática": "La Sheele puede respirar bajo el agua",
+        "Resistencia Física": "Cualquier daño que no sea de carácter sobrenatural hace la mitad de daño a la Sheele."
+      }
+    },
+    {
+      "tipo": "Fuego",
+      "poderes": [
+        "Vuelo Místico 6",
+        "Control de Llamas"
+      ],
+      "descripciones": {
+        "Vuelo Místico 6": "Puede volar con Tipo de Movimiento 6",
+        "Control de Llamas": "Controlar llamas de intensidades no superiores a 4. Puede atacar con ellas."
+      }
+    },
+    {
+      "tipo": "Tierra",
+      "poderes": [
+        "Vuelo Místico 4",
+        "Resistencia"
+      ],
+      "descripciones": {
+        "Vuelo Místico 4": "Puede volar con Tipo de Movimiento 4",
+        "Resistencia": "Barrera de daño 60."
+      }
+    },
+    {
+      "tipo": "Luz",
+      "poderes": [
+        "Vuelo  Místico 6",
+        "Visión de Luz"
+      ],
+      "descripciones": {
+        "Vuelo  Místico 6": "Puede volar con Tipo de Movimiento 6",
+        "Visión de Luz": "Mientras esté en una zona iluminada, siente todo lo que le rodea (visión extrasensorial).",
+        "Luminosa": "A voluntad puede emitir una tenue luz que ilumina 5m de radio."
+      }
+    },
+    {
+      "tipo": "Oscuridad",
+      "poderes": [
+        "Vuelo Místico 8",
+        "Visión oscura"
+      ],
+      "descripciones": {
+        "Vuelo Místico 8": "Puede volar con Tipo de Movimiento 8",
+        "Visión oscura": "Ve con normalidad en completa oscuridad.",
+        "Invisible en la Sombra": "Mientras esté a la sombra y no se mueva deprisa, es invisible salvo para quien ve espíritus."
+      }
+    },
+    {
+      "tipo": "Naturaleza",
+      "poderes": [
+        "Vuelo Místico 6",
+        "Naturaleza Sanadora"
+      ],
+      "descripciones": {
+        "Vuelo Místico 6": "Puede volar con Tipo de Movimiento 6",
+        "Naturaleza Sanadora": "Recupera 5 PV/ asalto, independientemente de lo que diga su tipo de regeneración."
+      }
+    },
+    {
+      "tipo": "Ilusión",
+      "poderes": [
+        "Vuelo Místico 6",
+        "La que Todo lo Ve"
+      ],
+      "descripciones": {
+        "Vuelo Místico 6": "Puede volar con Tipo de Movimiento 6",
+        "La que Todo lo Ve": "Ve magia y seres espirituales.",
+        "Destellos de Ilusión": "-30 a los ataques físicos contra ella. Sin efecto sobre ataques a sus resistencias."
+      }
+    }
+  ]
+}

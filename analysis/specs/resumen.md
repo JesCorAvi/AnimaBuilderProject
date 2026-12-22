@@ -1,0 +1,103 @@
+# Formula Spec — `Resumen` (101 formulas, 101 unique patterns)
+
+- `M3` = `=IF(General!$F$22=0,"",General!$F$22)`  *(cached: None)*
+- `Y3` = `=IF(General!P24<>"","Retrato - Apariencia "&General!P24,"Retrato")`  *(cached: 'Retrato')*
+- `AU3` = `=OR(AP13="Sí",COUNTIF(AU4:AU14,TRUE)>0)`  *(cached: True)*
+- `AU4` = `=AND(AP13="Sí",NotasPrincipal<>"")`  *(cached: False)*
+- `AU5` = `=AND(AP13="Sí",NotasPoderes<>"")`  *(cached: False)*
+- `AU6` = `=AND(AP13="Sí",NotasPDs<>"")`  *(cached: False)*
+- `AU7` = `=AND(AP13="Sí",NotasEquipoCombate<>"")`  *(cached: False)*
+- `AU8` = `=AND(AP13="Sí",NotasCapacidadesCombate<>"")`  *(cached: False)*
+- `AU9` = `=AND(AP13="Sí",NotasKi<>"")`  *(cached: False)*
+- `AU10` = `=AND(AP13="Sí",NotasMisticos<>"")`  *(cached: False)*
+- `F11` = `=(PDs!S7+PDs!S9+PDs!S11+PDs!S13+PDs!S15)&IF(Principal!AA27=0,""," + "&Principal!AA27)`  *(cached: '0')*
+- `L11` = `=Principal!K7`  *(cached: 'Natural 10')*
+- `AU11` = `=AND(AP13="Sí",NotasSheele<>"")`  *(cached: False)*
+- `E12` = `="   "&Principal!N11`  *(cached: '   20')*
+- `L12` = `=IF(LEN(PDs!E11)<=AT20,PDs!E11,"… /"&RIGHT(PDs!E11,AT20-FIND("/",RIGHT(PDs!E11,AT20))))`  *(cached: None)*
+- `AU12` = `=AND(AP13="Sí",NotasPsiquicos<>"")`  *(cached: False)*
+- `F13` = `=FUE`  *(cached: 0)*
+- `J13` = `=DES`  *(cached: 0)*
+- `N13` = `=AGI`  *(cached: 0)*
+- `R13` = `=CON`  *(cached: 0)*
+- `AU13` = `=AND(AP13="Sí",NotasPersonalizacion<>"")`  *(cached: False)*
+- `F14` = `=POD`  *(cached: 0)*
+- `J14` = `=INT`  *(cached: 0)*
+- `N14` = `=VOL`  *(cached: 0)*
+- `R14` = `=PER`  *(cached: 0)*
+- `AU14` = `=AND(AP15="Sí",COUNTIF(Principal!$D$68:$E$77,"*")>0)`  *(cached: False)*
+- `H15` = `=Presencia_final`  *(cached: 20)*
+- `AU15` = `=AS13="Sí"`  *(cached: False)*
+- `F16` = `=Principal!J58`  *(cached: 20)*
+- `J16` = `=Principal!J61`  *(cached: 20)*
+- `N16` = `=Principal!J62`  *(cached: 20)*
+- `R16` = `=Principal!J60`  *(cached: 20)*
+- `V16` = `=Principal!J59`  *(cached: 20)*
+- `AU16` = `=AS11="Sí"`  *(cached: False)*
+- `AU17` = `=AS15="Sí"`  *(cached: False)*
+- `AU18` = `=AP13="Sí"`  *(cached: True)*
+- `H19` = `=Combate!$AV48&Combate!$AW48&Combate!$AX48&Combate!$AY48&Combate!$AZ48&Combate!$BA48&Combate!$BB48&Combate!$BC48&Combate!$BD48&Combate!$BE48&Combate!$BF48&Combate!$BG48`  *(cached: '40 Desarmado')*
+- `H22` = `=Combate!$AV49&Combate!$AW49&Combate!$AX49&Combate!$AY49&Combate!$AZ49&Combate!$BA49&Combate!$BB49&Combate!$BC49&Combate!$BD49&Combate!$BE49&Combate!$BF49&Combate!$BG49`  *(cached: '0 Desarmado')*
+- `H25` = `=Combate!$AV50&Combate!$AW50&Combate!$AX50&Combate!$AY50&Combate!$AZ50&Combate!$BA50&Combate!$BB50&Combate!$BC50&Combate!$BD50&Combate!$BE50&Combate!$BF50&Combate!$BG50`  *(cached: '0 Desarmado (Parada)')*
+- `H28` = `=Combate!$AV51&Combate!$AW51&Combate!$AX51&Combate!$AY51&Combate!$AZ51&Combate!$BA51&Combate!$BB51&Combate!$BC51&Combate!$BD51&Combate!$BE51&Combate!$BF51&Combate!$BG51`  *(cached: '5 Desarmado (CON)')*
+- `AT29` = `=IF(LEN(PDs!E11)<=AT20,PDs!E11,"… /"&RIGHT(PDs!E11,AT20-FIND("/",RIGHT(PDs!E11,AT20))))`  *(cached: None)*
+- `H31` = `=IF(Combate!C12=0,"",Combate!C12&IF(Combate!H12<=0,""," +"&Combate!H12))&IF(OR(Combate!C12=0,Combate!C13=0),""," + ")&IF(Combate!C13=0,"",Combate!C13&IF(Combate!H13<=0,""," +"&Combate!H13))&IF(OR(AND(Combate!C12=0,Combate!C13=0),Combate!C14=0),""," + ")&IF(Combate!C14=0,"",Combate!C14&IF(Combate!H14<=0,""," +"&Combate!H14))&IF(Combate!H18="",""," + "&Combate!H18)&IF(Combate!C15="",""," (Yelmo: "&Combate!C15&IF(Combate!H15<=0,""," +"&Combate!H15)&")")`  *(cached: None)*
+- `H32` = `=Combate!I16&IF(Combate!$C$15="",""," ("&Combate!I15&")")`  *(cached: '0')*
+- `L32` = `=Combate!J16&IF(Combate!$C$15="",""," ("&Combate!J15&")")`  *(cached: '0')*
+- `P32` = `=Combate!K16&IF(Combate!$C$15="",""," ("&Combate!K15&")")`  *(cached: '0')*
+- `T32` = `=Combate!L16&IF(Combate!$C$15="",""," ("&Combate!L15&")")`  *(cached: '0')*
+- `X32` = `=Combate!M16&IF(Combate!$C$15="",""," ("&Combate!M15&")")`  *(cached: '0')*
+- `AB32` = `=Combate!N16&IF(Combate!$C$15="",""," ("&Combate!N15&")")`  *(cached: '0')*
+- `AF32` = `=Combate!O16&IF(Combate!$C$15="",""," ("&Combate!O15&")")`  *(cached: '0')*
+- `I35` = `="("&Ki!F24&")"`  *(cached: '(0)')*
+- `M35` = `=Ki!F18`  *(cached: '-')*
+- `Q35` = `=Ki!F16`  *(cached: '-')*
+- `U35` = `=Ki!F12`  *(cached: '-')*
+- `Y35` = `=Ki!F14`  *(cached: '-')*
+- `AC35` = `=Ki!F20`  *(cached: '-')*
+- `AG35` = `=Ki!F22`  *(cached: '-')*
+- `I37` = `="("&Ki!D24&")"`  *(cached: '(0)')*
+- `M37` = `=Ki!D18`  *(cached: 0)*
+- `Q37` = `=Ki!D16`  *(cached: 0)*
+- `U37` = `=Ki!D12`  *(cached: 0)*
+- `Y37` = `=Ki!D14`  *(cached: 0)*
+- `AC37` = `=Ki!D20`  *(cached: 0)*
+- `AG37` = `=Ki!D22`  *(cached: 0)*
+- `H39` = `=IFERROR(RIGHT(AT39,LEN(AT39)-2),"")`  *(cached: 'Uso del Ki, Control del Ki')*
+- `AT39` = `=Tablas!C1971&Tablas!C1972&Tablas!C1973&Tablas!C1974&Tablas!C1975&Tablas!C1976&Tablas!C1977&Tablas!C1978&Tablas!C1979&Tablas!C1980&Tablas!C1981&Tablas!C1982&Tablas!C1983&Tablas!C1984&Tablas!C1985&Tablas!C1986&Tablas!C1987&Tablas!C1988&Tablas!C1989&Tablas!C1990&Tablas!C1991&Tablas!C1992&Tablas!C1993&Tablas!C1994&Tablas!C1995&Tablas!C1996&Tablas!C1997&Tablas!C1998&Tablas!C1999&Tablas!C2000&Tablas!C2001&Tablas!C2002&Tablas!C2003&Tablas!C2004&Tablas!C2005&Tablas!C2006&Tablas!C2007&Tablas!C2008&Tablas!C2009&Tablas!C2010&Tablas!C2011&Tablas!C2012&Tablas!C2013&Tablas!C2014&Tablas!C2015&Tablas!C2016&Tablas!C2017&Tablas!C2018&Tablas!C2019&Tablas!C2020&Tablas!C2021&Tablas!C2022&Tablas!C2023&Tablas!C2024&Tablas!C2025&Tablas!C2026&Tablas!C2027&Tablas!C2028&Tablas!C2029&Tablas!C2030&Tablas!C2031&Tablas!C2032&Tablas!C2033&Tablas!C2034&Tablas!C2035&Tablas!C2036&Tablas!C2037&Tablas!C2038&Tablas!C2039&Tablas!C2040&Tablas!C2041&Tablas!C2042&Tablas!C2043&Tablas!C2044&Tablas!C2045&Tablas!C2046&Tablas!C2047&Tablas!C2048`  *(cached: ', Uso del Ki, Control del Ki')*
+- `AT40` = `=IFERROR(RIGHT(AT39,LEN(AT39)-2),"")`  *(cached: 'Uso del Ki, Control del Ki')*
+- `G43` = `=Ki!AN26`  *(cached: None)*
+- `J48` = `=IF(Místicos!P12=Místicos!Q12,Místicos!P12,Místicos!P12&" Ofensiva"&", "&Místicos!Q12&" Defensiva")&IF(OR(Místicos!BA11,Místicos!BB11,Místicos!BC11),". "&Místicos!AT10,"")`  *(cached: '0')*
+- `V48` = `=IF(AND(Místicos!AT10="Onmyodo",SUM(Místicos!$AW$62:$AW$72)>0),Místicos!K18-SUM(Místicos!$AW$62:$AW$72)&" ("&Místicos!K18&")",Místicos!K18)`  *(cached: 0)*
+- `AD48` = `=IF(Místicos!J12<>Místicos!I12,Místicos!J12&" ("&Místicos!I12&")",Místicos!J12)`  *(cached: 0)*
+- `F50` = `=Tablas!H1100`  *(cached: 0)*
+- `S50` = `=Místicos!M26`  *(cached: 0)*
+- `X50` = `=Místicos!M27`  *(cached: 0)*
+- `AB50` = `=Místicos!M28`  *(cached: 0)*
+- `AH50` = `=Místicos!M29`  *(cached: 0)*
+- `G52` = `=IFERROR(MID(Tablas!G2013,3,LEN(Tablas!G2013)),"")`  *(cached: None)*
+- `H60` = `=Psíquicos!I16`  *(cached: 0)*
+- `O60` = `=Psíquicos!M13`  *(cached: 0)*
+- `X60` = `=IFERROR(RIGHT(AT60,LEN(AT60)-2),"")`  *(cached: None)*
+- `AT60` = `=IF(Psíquicos!C39="","",", "&Psíquicos!C39)&IF(Psíquicos!C41="","",", "&Psíquicos!C41)&IF(Psíquicos!C43="","",", "&Psíquicos!C43)&IF(Psíquicos!C45="","",", "&Psíquicos!C45)&IF(Psíquicos!C47="","",", "&Psíquicos!C47)&IF(Psíquicos!C49="","",", "&Psíquicos!C49)`  *(cached: None)*
+- `J62` = `=Psíquicos!H11`  *(cached: 0)*
+- `AT62` = `=IFERROR(RIGHT(AT60,LEN(AT60)-2),"")`  *(cached: None)*
+- `K64` = `=IF(Psíquicos!P12=Psíquicos!Q12,Psíquicos!P12,Psíquicos!P12&" Ofensiva"&", "&Psíquicos!Q12&" Defensiva")`  *(cached: 0)*
+- `K66` = `=IF(Psíquicos!C25=0,"",Psíquicos!C25)&IF(Psíquicos!C27=0,"",", "&Psíquicos!C27)&IF(Psíquicos!C29=0,"",", "&Psíquicos!C29)&IF(Psíquicos!C31=0,"",", "&Psíquicos!C31)&IF(Psíquicos!C33=0,"",", "&Psíquicos!C33)&IF(Psíquicos!C35=0,"",", "&Psíquicos!C35)`  *(cached: None)*
+- `J68` = `=IFERROR(MID(Psíquicos!AR15,3,LEN(Psíquicos!AR15)),"")`  *(cached: None)*
+- `K73` = `=IFERROR(RIGHT(Tablas!G2004,LEN(Tablas!G2004)-2),"")`  *(cached: None)*
+- `K76` = `=Tablas!$G$2063`  *(cached: None)*
+- `G79` = `=IFERROR(RIGHT(AT79,LEN(AT79)-2),"")`  *(cached: None)*
+- `AT79` = `=IF(Elan!C11="","",", "&Elan!C11&" "&IF(Elan!G11="",0,Elan!G11)&" ("&LEFT(Elan!AL28,LEN(Elan!AL28)-2)&")")&IF(Elan!U11="","",", "&Elan!U11&" "&IF(Elan!Y11="",0,Elan!Y11)&" ("&LEFT(Elan!AL29,LEN(Elan!AL29)-2)&")")&IF(Principal!Y26="","",", "&Principal!Y26)&IF(Personalización!$AB$63="Sí",", "&LEFT(Personalización!$AN$64,LEN(Personalización!$AN$64)-2),"")`  *(cached: None)*
+- `AT81` = `=IFERROR(RIGHT(AT79,LEN(AT79)-2),"")`  *(cached: None)*
+- `K84` = `=IFERROR(RIGHT(AT87,LEN(AT87)-2),"")`  *(cached: None)*
+- `G87` = `=Tablas!J2100`  *(cached: None)*
+- `AT87` = `=IF(Principal!AT42="","",", "&Principal!AT42)&IF(Principal!AT43="","",", "&Principal!AT43)&IF(Principal!AT44="","",", "&Principal!AT44)&IF(Principal!AT45="","",", "&Principal!AT45)&IF(Principal!AT46="","",", "&Principal!AT46)&IF(Principal!AT47="","",", "&Principal!AT47)&IF(Principal!AT48="","",", "&Principal!AT48)&IF(Principal!AT49="","",", "&Principal!AT49)&IF(Principal!AT50="","",", "&Principal!AT50)&IF(Principal!AT51="","",", "&Principal!AT51)&IF(Principal!AT52="","",", "&Principal!AT52)&IF(Principal!AT53="","",", "&Principal!AT53)`  *(cached: None)*
+- `G93` = `=Tamaño&", "&Principal!L6`  *(cached: '1, Medio')*
+- `S93` = `=Tablas!T65`  *(cached: '1 (< 1 m / asalto)')*
+- `H95` = `=IF(Cansancio=0,"Incansable",Cansancio)`  *(cached: 'Incansable')*
+- `Q95` = `=Regeneración&IF(Regeneración=0," Ninguna"," ("&Principal!K11&" y pen: "&Principal!K12&")")`  *(cached: '0 Ninguna')*
+- `AG95` = `="  "&Principal!J32`  *(cached: '  1')*
+- `D98` = `=IF(AN99=AT100,Tablas!N2029,Tablas!K2029)`  *(cached: None)*
+- `D112` = `=IF(AU14,NotasIdiomasTitulo&": "&NotasIdiomas&CHAR(10)&CHAR(10),"")&IF(AU4,NotasPrincipalTitulo&":"&CHAR(10)&NotasPrincipal&CHAR(10)&CHAR(10),"")&IF(AU5,NotasPoderesTitulo&":"&CHAR(10)&NotasPoderes&CHAR(10)&CHAR(10),"")&IF(AU6,NotasPDsTitulo&":"&CHAR(10)&NotasPDs&CHAR(10)&CHAR(10),"")&IF(AU7,NotasEquipoCombateTitulo&":"&CHAR(10)&NotasEquipoCombate&CHAR(10)&CHAR(10),"")&IF(AU8,NotasCapacidadesCombateTitulo&":"&CHAR(10)&NotasCapacidadesCombate&CHAR(10)&CHAR(10),"")&IF(AU9,NotasKiTitulo&":"&CHAR(10)&NotasKi&CHAR(10)&CHAR(10),"")&IF(AU10,NotasMisticosTitulo&":"&CHAR(10)&NotasMisticos&CHAR(10)&CHAR(10),"")&IF(AU11,NotasSheeleTitulo&":"&CHAR(10)&NotasSheele&CHAR(10)&CHAR(10),"")&IF(AU12,NotasPsiquicosTitulo&":"&CHAR(10)&NotasPsiquicos&CHAR(10)&CHAR(10),"")&IF(AU13,NotasPersonalizacionTitulo&":"&CHAR(10)&NotasPersonalizacion&CHAR(10)&CHAR(10),"")`  *(cached: None)*
+- `AK186` = `=Version`  *(cached: 'Ficha Excel. Versión 8.7.0')*

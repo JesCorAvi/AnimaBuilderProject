@@ -1,0 +1,1459 @@
+{
+  "habilidades": [
+    "Acrobacias",
+    "Atletismo",
+    "Montar",
+    "Nadar",
+    "Trepar",
+    "Saltar",
+    "Pilotar",
+    "Estilo",
+    "Intimidar",
+    "Liderazgo",
+    "Persuasión",
+    "Comercio",
+    "Callejeo",
+    "Etiqueta",
+    "Advertir",
+    "Buscar",
+    "Rastrear",
+    "Animales",
+    "Ciencia",
+    "Ley",
+    "Herbolaria",
+    "Historia",
+    "Tactica",
+    "Medicina",
+    "Memorizar",
+    "Navegación",
+    "Ocultismo",
+    "Tasación",
+    "V. Mágica",
+    "Frialdad",
+    "P. Fuerza",
+    "Res. Dolor",
+    "Cerrajería",
+    "Disfraz",
+    "Ocultarse",
+    "Robo",
+    "Sigilo",
+    "Trampería",
+    "Venenos",
+    "Arte",
+    "Baile",
+    "Forja",
+    "Runas",
+    "Alquimia",
+    "Animismo",
+    "Música",
+    "T. Manos",
+    "Caligrafía ritual",
+    "Orfebrería",
+    "Confección",
+    "Conf. marionetas"
+  ],
+  "raices": [
+    {
+      "clave": "AbelMedia / Baja",
+      "region": "Abel",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 30,
+        "Montar": 20,
+        "Nadar": 20,
+        "Persuasión": 20,
+        "Advertir": 30,
+        "T. Manos": 20
+      }
+    },
+    {
+      "clave": "AbelBurgués",
+      "region": "Abel",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 20,
+        "Estilo": 20,
+        "Persuasión": 30,
+        "Tasación": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "AbelNobleza",
+      "region": "Abel",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Liderazgo": 40,
+        "Persuasión": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "IlmoraMedia / Baja",
+      "region": "Ilmora",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Ciencia": 20,
+        "Herbolaria": 20,
+        "Historia": 20,
+        "Medicina": 20,
+        "Memorizar": 20,
+        "Arte": 20
+      }
+    },
+    {
+      "clave": "IlmoraNobleza",
+      "region": "Ilmora",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Estilo": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Ciencia": 20,
+        "Herbolaria": 20,
+        "Memorizar": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "HeleniaMedia / Baja",
+      "region": "Helenia",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 40,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Herbolaria": 20
+      }
+    },
+    {
+      "clave": "HeleniaNómada",
+      "region": "Helenia",
+      "claseSocial": "Nómada",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 40,
+        "Trepar": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 40
+      }
+    },
+    {
+      "clave": "HeleniaNobleza",
+      "region": "Helenia",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 40,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Liderazgo": 20,
+        "Advertir": 20,
+        "Animales": 20
+      }
+    },
+    {
+      "clave": "DalabornMedia / Baja",
+      "region": "Dalaborn",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Frialdad": 20,
+        "P. Fuerza": 20,
+        "Forja": 20
+      }
+    },
+    {
+      "clave": "DalabornNobleza",
+      "region": "Dalaborn",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Intimidar": 20,
+        "Liderazgo": 40,
+        "Advertir": 20,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "AlberiaMedia / Baja",
+      "region": "Alberia",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Sigilo": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "AlberiaNobleza",
+      "region": "Alberia",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Liderazgo": 30,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Música": 30
+      }
+    },
+    {
+      "clave": "GalgadosMedia / Baja / Nobleza",
+      "region": "Galgados",
+      "claseSocial": "Media / Baja / Nobleza",
+      "bonos": {
+        "Acrobacias": 10,
+        "Atletismo": 30,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "ArlanMedia / Baja",
+      "region": "Arlan",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Montar": 10,
+        "Nadar": 20,
+        "Persuasión": 40,
+        "Navegación": 30,
+        "Tasación": 40
+      }
+    },
+    {
+      "clave": "ArlanBurgués",
+      "region": "Arlan",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 20,
+        "Estilo": 10,
+        "Persuasión": 40,
+        "Navegación": 10,
+        "Tasación": 40
+      }
+    },
+    {
+      "clave": "KanonMedia / Baja",
+      "region": "Kanon",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 30,
+        "Advertir": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Navegación": 30
+      }
+    },
+    {
+      "clave": "KanonNobleza",
+      "region": "Kanon",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Navegación": 40
+      }
+    },
+    {
+      "clave": "TogariniMedia / Baja",
+      "region": "Togarini",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Trepar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Frialdad": 20,
+        "T. Manos": 20
+      }
+    },
+    {
+      "clave": "TogariniBurgués",
+      "region": "Togarini",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Persuasión": 20,
+        "Tasación": 40,
+        "Frialdad": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "TogariniNobleza",
+      "region": "Togarini",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Intimidar": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Frialdad": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "RemoBaja / Media",
+      "region": "Remo",
+      "claseSocial": "Baja / Media",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Saltar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Ocultarse": 20,
+        "Robo": 20,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "RemoBurgués / Nobleza",
+      "region": "Remo",
+      "claseSocial": "Burgués / Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 20,
+        "Intimidar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Tasación": 20,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "BellafonteMedia / Baja",
+      "region": "Bellafonte",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 30,
+        "Nadar": 10,
+        "Advertir": 20,
+        "Frialdad": 20,
+        "P. Fuerza": 20
+      }
+    },
+    {
+      "clave": "BellafonteNobleza",
+      "region": "Bellafonte",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 30,
+        "Liderazgo": 40,
+        "Advertir": 10,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "GoldarCampesino / Desterrado",
+      "region": "Goldar",
+      "claseSocial": "Campesino / Desterrado",
+      "bonos": {
+        "Atletismo": 30,
+        "Montar": 20,
+        "Nadar": 20,
+        "Advertir": 20,
+        "Rastrear": 30,
+        "Animales": 10,
+        "Herbolaria": 10,
+        "Ocultarse": 20
+      }
+    },
+    {
+      "clave": "GoldarNorteño",
+      "region": "Goldar",
+      "claseSocial": "Norteño",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 10,
+        "P. Fuerza": 30
+      }
+    },
+    {
+      "clave": "GoldarErling / Skalmo / Escaldo Honorable",
+      "region": "Goldar",
+      "claseSocial": "Erling / Skalmo / Escaldo Honorable",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 20,
+        "Liderazgo": 20,
+        "Advertir": 20,
+        "Animales": 20
+      }
+    },
+    {
+      "clave": "HaufmanNorteño",
+      "region": "Haufman",
+      "claseSocial": "Norteño",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Frialdad": 20,
+        "P. Fuerza": 20,
+        "Res. Dolor": 20
+      }
+    },
+    {
+      "clave": "HaufmanSaerinmir",
+      "region": "Haufman",
+      "claseSocial": "Saerinmir",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Navegación": 20,
+        "Frialdad": 20,
+        "Res. Dolor": 20
+      }
+    },
+    {
+      "clave": "HaufmanNoble",
+      "region": "Haufman",
+      "claseSocial": "Noble",
+      "bonos": {
+        "Atletismo": 20,
+        "Intimidar": 20,
+        "Liderazgo": 40,
+        "Advertir": 20,
+        "Frialdad": 20,
+        "Res. Dolor": 20
+      }
+    },
+    {
+      "clave": "HendellCampesino",
+      "region": "Hendell",
+      "claseSocial": "Campesino",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 30,
+        "Herbolaria": 30
+      }
+    },
+    {
+      "clave": "HendellNorteño",
+      "region": "Hendell",
+      "claseSocial": "Norteño",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "P. Fuerza": 20
+      }
+    },
+    {
+      "clave": "HendellLochgjest",
+      "region": "Hendell",
+      "claseSocial": "Lochgjest",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Memorizar": 20,
+        "Res. Dolor": 20,
+        "Ocultarse": 20,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "HendellPrimera Casta",
+      "region": "Hendell",
+      "claseSocial": "Primera Casta",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Intimidar": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Tasación": 20
+      }
+    },
+    {
+      "clave": "MothMedia / Baja",
+      "region": "Moth",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Montar": 20,
+        "Trepar": 20,
+        "Advertir": 30,
+        "Rastrear": 20,
+        "Herbolaria": 30,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "MothZigeuner",
+      "region": "Moth",
+      "claseSocial": "Zigeuner",
+      "bonos": {
+        "Montar": 20,
+        "Trepar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Animales": 10,
+        "Herbolaria": 10,
+        "Tasación": 20
+      }
+    },
+    {
+      "clave": "MothNobleza",
+      "region": "Moth",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Intimidar": 20,
+        "Liderazgo": 30,
+        "Advertir": 20,
+        "Herbolaria": 20,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "DwänholfMedia / Pobre",
+      "region": "Dwänholf",
+      "claseSocial": "Media / Pobre",
+      "bonos": {
+        "Nadar": 20,
+        "Intimidar": 30,
+        "Persuasión": 10,
+        "Advertir": 30,
+        "Navegación": 20,
+        "Ocultarse": 20,
+        "Robo": 20,
+        "Sigilo": 10
+      }
+    },
+    {
+      "clave": "DwänholfAdinerada",
+      "region": "Dwänholf",
+      "claseSocial": "Adinerada",
+      "bonos": {
+        "Nadar": 20,
+        "Intimidar": 20,
+        "Liderazgo": 20,
+        "Persuasión": 40,
+        "Advertir": 20,
+        "Tasación": 30,
+        "Robo": 10
+      }
+    },
+    {
+      "clave": "GabrielMedia / Indigente",
+      "region": "Gabriel",
+      "claseSocial": "Media / Indigente",
+      "bonos": {
+        "Acrobacias": 20,
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "P. Fuerza": 20
+      }
+    },
+    {
+      "clave": "GabrielBurgués",
+      "region": "Gabriel",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Persuasión": 40,
+        "Historia": 20,
+        "Tasación": 20,
+        "Baile": 30
+      }
+    },
+    {
+      "clave": "GabrielNobleza",
+      "region": "Gabriel",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 40,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Historia": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "Phaion Eien SeimonMedia / Baja",
+      "region": "Phaion Eien Seimon",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 20,
+        "Persuasión": 30,
+        "Advertir": 20,
+        "Navegación": 20,
+        "P. Fuerza": 10
+      }
+    },
+    {
+      "clave": "Phaion Eien SeimonBurgués / Nobleza",
+      "region": "Phaion Eien Seimon",
+      "claseSocial": "Burgués / Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Liderazgo": 20,
+        "Persuasión": 30,
+        "Tasación": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "El DominioMedia / Baja",
+      "region": "El Dominio",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Nadar": 20,
+        "Persuasión": 20,
+        "Advertir": 20
+      }
+    },
+    {
+      "clave": "El DominioNobleza / Clero",
+      "region": "El Dominio",
+      "claseSocial": "Nobleza / Clero",
+      "bonos": {
+        "Liderazgo": 20,
+        "Persuasión": 40
+      }
+    },
+    {
+      "clave": "ArgosMedia / Baja",
+      "region": "Argos",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 10,
+        "Res. Dolor": 20
+      }
+    },
+    {
+      "clave": "ArgosNobleza",
+      "region": "Argos",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Liderazgo": 40,
+        "Advertir": 20,
+        "Frialdad": 10
+      }
+    },
+    {
+      "clave": "KushistánMedia / Baja",
+      "region": "Kushistán",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 30,
+        "Animales": 20,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "KushistánBurgués / Nobleza",
+      "region": "Kushistán",
+      "claseSocial": "Burgués / Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Liderazgo": 20,
+        "Persuasión": 30,
+        "Tasación": 30
+      }
+    },
+    {
+      "clave": "EstigiaMedia / Baja",
+      "region": "Estigia",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Advertir": 30,
+        "Rastrear": 20,
+        "Tasación": 10,
+        "Arte": 10,
+        "Forja": 30
+      }
+    },
+    {
+      "clave": "EstigiaBurócrata / Burgués / Nobleza",
+      "region": "Estigia",
+      "claseSocial": "Burócrata / Burgués / Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 30,
+        "Intimidar": 10,
+        "Liderazgo": 20,
+        "Advertir": 10,
+        "Arte": 10
+      }
+    },
+    {
+      "clave": "SalazarNómadas",
+      "region": "Salazar",
+      "claseSocial": "Nómadas",
+      "bonos": {
+        "Atletismo": 30,
+        "Montar": 20,
+        "Advertir": 20,
+        "Buscar": 20,
+        "Rastrear": 30,
+        "Animales": 10,
+        "Ocultarse": 10,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "NanweMiembro de tribu",
+      "region": "Nanwe",
+      "claseSocial": "Miembro de tribu",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Ocultarse": 20,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "NanweMedia / Burgués",
+      "region": "Nanwe",
+      "claseSocial": "Media / Burgués",
+      "bonos": {
+        "Nadar": 20,
+        "Trepar": 10,
+        "Persuasión": 20,
+        "Advertir": 30,
+        "Rastrear": 30,
+        "Animales": 30,
+        "Ocultarse": 10,
+        "Sigilo": 10
+      }
+    },
+    {
+      "clave": "LucrecioMedia / Baja",
+      "region": "Lucrecio",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Ciencia": 20,
+        "Herbolaria": 20,
+        "Historia": 20,
+        "Memorizar": 20
+      }
+    },
+    {
+      "clave": "LucrecioAlta / Burguesía",
+      "region": "Lucrecio",
+      "claseSocial": "Alta / Burguesía",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Ciencia": 20,
+        "Historia": 20,
+        "Memorizar": 20
+      }
+    },
+    {
+      "clave": "KashmirHabitante de la sabana",
+      "region": "Kashmir",
+      "claseSocial": "Habitante de la sabana",
+      "bonos": {
+        "Atletismo": 40,
+        "Nadar": 10,
+        "Advertir": 20,
+        "Rastrear": 30,
+        "Animales": 20,
+        "Herbolaria": 10,
+        "Ocultarse": 10,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "BahoCasta de los sabios",
+      "region": "Baho",
+      "claseSocial": "Casta de los sabios",
+      "bonos": {
+        "Nadar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Animales": 10,
+        "Ciencia": 30,
+        "Historia": 10,
+        "Memorizar": 20,
+        "Arte": 30
+      }
+    },
+    {
+      "clave": "BahoCasta de los guerreros",
+      "region": "Baho",
+      "claseSocial": "Casta de los guerreros",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Intimidar": 30,
+        "Advertir": 10,
+        "Frialdad": 20,
+        "P. Fuerza": 20,
+        "Res. Dolor": 20
+      }
+    },
+    {
+      "clave": "LannetBaja",
+      "region": "Lannet",
+      "claseSocial": "Baja",
+      "bonos": {
+        "Atletismo": 30,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Animales": 10,
+        "Herbolaria": 20,
+        "P. Fuerza": 20
+      }
+    },
+    {
+      "clave": "LannetBurgués / Samurái (cortesano)",
+      "region": "Lannet",
+      "claseSocial": "Burgués / Samurái (cortesano)",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Estilo": 40,
+        "Persuasión": 20,
+        "Arte": 20,
+        "Música": 20
+      }
+    },
+    {
+      "clave": "LannetSamurái (guerrero)",
+      "region": "Lannet",
+      "claseSocial": "Samurái (guerrero)",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 20,
+        "Estilo": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "ShivatMedia / Baja",
+      "region": "Shivat",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Acrobacias": 20,
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Estilo": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Herbolaria": 20
+      }
+    },
+    {
+      "clave": "ShivatNobleza / Burguesía / Burócrata",
+      "region": "Shivat",
+      "claseSocial": "Nobleza / Burguesía / Burócrata",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 30,
+        "Persuasión": 40,
+        "Advertir": 20,
+        "Historia": 20,
+        "Ocultismo": 10,
+        "Baile": 10
+      }
+    },
+    {
+      "clave": "ManterraMedia /  Baja",
+      "region": "Manterra",
+      "claseSocial": "Media /  Baja",
+      "bonos": {
+        "Atletismo": 30,
+        "Montar": 30,
+        "Nadar": 20,
+        "Persuasión": 20,
+        "Animales": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ManterraNativo",
+      "region": "Manterra",
+      "claseSocial": "Nativo",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Saltar": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "ManterraBurgués",
+      "region": "Manterra",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 20,
+        "Estilo": 20,
+        "Persuasión": 30,
+        "Tasación": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ManterraNobleza",
+      "region": "Manterra",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Liderazgo": 30,
+        "Persuasión": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "CoriniaBárbaro",
+      "region": "Corinia",
+      "claseSocial": "Bárbaro",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Intimidar": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Frialdad": 20,
+        "P. Fuerza": 20,
+        "Res. Dolor": 20
+      }
+    },
+    {
+      "clave": "CoriniaColono",
+      "region": "Corinia",
+      "claseSocial": "Colono",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Trepar": 20,
+        "Saltar": 20,
+        "Advertir": 20,
+        "Animales": 30,
+        "Herbolaria": 30
+      }
+    },
+    {
+      "clave": "CoriniaPrivilegiado",
+      "region": "Corinia",
+      "claseSocial": "Privilegiado",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Estilo": 20,
+        "Intimidar": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Tasación": 20,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "ArabalMedia / Baja",
+      "region": "Arabal",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Nadar": 30,
+        "Persuasión": 20,
+        "Navegación": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ArabalBurgués",
+      "region": "Arabal",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 30,
+        "Persuasión": 20,
+        "Navegación": 30,
+        "Tasación": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ArabalNobleza",
+      "region": "Arabal",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 30,
+        "Estilo": 10,
+        "Liderazgo": 20,
+        "Persuasión": 10,
+        "Navegación": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "PristinaMedia / Baja",
+      "region": "Pristina",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Sigilo": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "PristinaAdinerada",
+      "region": "Pristina",
+      "claseSocial": "Adinerada",
+      "bonos": {
+        "Atletismo": 20,
+        "Montar": 20,
+        "Persuasión": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Tasación": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "YgdramarPlebeyo",
+      "region": "Ygdramar",
+      "claseSocial": "Plebeyo",
+      "bonos": {
+        "Atletismo": 30,
+        "Trepar": 20,
+        "Saltar": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Herbolaria": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "YgdramarCaballero",
+      "region": "Ygdramar",
+      "claseSocial": "Caballero",
+      "bonos": {
+        "Atletismo": 30,
+        "Montar": 30,
+        "Estilo": 20,
+        "Intimidar": 20,
+        "Liderazgo": 20,
+        "Advertir": 20,
+        "Frialdad": 20
+      }
+    },
+    {
+      "clave": "YgdramarNobleza",
+      "region": "Ygdramar",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 30,
+        "Intimidar": 20,
+        "Liderazgo": 30,
+        "Persuasión": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ElciaBaja",
+      "region": "Elcia",
+      "claseSocial": "Baja",
+      "bonos": {
+        "Atletismo": 30,
+        "Persuasión": 20,
+        "Ocultismo": 20,
+        "Frialdad": 30,
+        "Sigilo": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ElciaGremio",
+      "region": "Elcia",
+      "claseSocial": "Gremio",
+      "bonos": {
+        "Atletismo": 30,
+        "Persuasión": 20,
+        "Ocultismo": 20,
+        "Frialdad": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ElciaBurgués",
+      "region": "Elcia",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Persuasión": 20,
+        "Ocultismo": 20,
+        "Tasación": 20,
+        "Frialdad": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ElciaNobleza gremial",
+      "region": "Elcia",
+      "claseSocial": "Nobleza gremial",
+      "bonos": {
+        "Montar": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Ocultismo": 20,
+        "Frialdad": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "EspheriaMedia / Baja",
+      "region": "Espheria",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Advertir": 30,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "EspheriaBurgués",
+      "region": "Espheria",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 20,
+        "Estilo": 20,
+        "Persuasión": 30,
+        "Tasación": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "ItziMedia / Baja",
+      "region": "Itzi",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Herbolaria": 20,
+        "Ocultarse": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "ItziAlta",
+      "region": "Itzi",
+      "claseSocial": "Alta",
+      "bonos": {
+        "Atletismo": 20,
+        "Liderazgo": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Ocultismo": 20,
+        "Ocultarse": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "DafneMedia / Baja",
+      "region": "Dafne",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Estilo": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Baile": 20,
+        "Música": 20,
+        "T. Manos": 20
+      }
+    },
+    {
+      "clave": "DafneBurgués",
+      "region": "Dafne",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Estilo": 20,
+        "Persuasión": 30,
+        "Advertir": 20,
+        "Tasación": 30,
+        "Baile": 20,
+        "Música": 20
+      }
+    },
+    {
+      "clave": "DafneNobleza",
+      "region": "Dafne",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 30,
+        "Liderazgo": 30,
+        "Persuasión": 20,
+        "Baile": 20,
+        "Música": 20
+      }
+    },
+    {
+      "clave": "BekentNómada",
+      "region": "Bekent",
+      "claseSocial": "Nómada",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Ocultarse": 20,
+        "Sigilo": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "BekentPrivilegiado",
+      "region": "Bekent",
+      "claseSocial": "Privilegiado",
+      "bonos": {
+        "Atletismo": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Ocultarse": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "HeinleinMedia / Baja",
+      "region": "Heinlein",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Rastrear": 20,
+        "Animales": 20,
+        "Ocultismo": 20,
+        "Ocultarse": 20,
+        "Trampería": 20
+      }
+    },
+    {
+      "clave": "HeinleinBurgués",
+      "region": "Heinlein",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Atletismo": 20,
+        "Liderazgo": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Ocultismo": 20,
+        "Tasación": 20,
+        "Ocultarse": 20
+      }
+    },
+    {
+      "clave": "HeinleinNobleza",
+      "region": "Heinlein",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Atletismo": 20,
+        "Liderazgo": 30,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Ocultismo": 20,
+        "Frialdad": 30
+      }
+    },
+    {
+      "clave": "DravenorSoldado / Refugiado",
+      "region": "Dravenor",
+      "claseSocial": "Soldado / Refugiado",
+      "bonos": {
+        "Atletismo": 20,
+        "Trepar": 20,
+        "Advertir": 20,
+        "Medicina": 20,
+        "Frialdad": 20,
+        "Ocultarse": 20,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "TheresiaMedia / Baja",
+      "region": "Theresia",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 20,
+        "Nadar": 20,
+        "Trepar": 20,
+        "Saltar": 20,
+        "Persuasión": 20,
+        "Advertir": 20,
+        "Animales": 20,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "TheresiaBurgués",
+      "region": "Theresia",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Montar": 20,
+        "Nadar": 20,
+        "Estilo": 20,
+        "Persuasión": 30,
+        "Advertir": 20,
+        "Tasación": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "TheresiaNobleza",
+      "region": "Theresia",
+      "claseSocial": "Nobleza",
+      "bonos": {
+        "Montar": 20,
+        "Estilo": 20,
+        "Liderazgo": 30,
+        "Persuasión": 20,
+        "Ocultismo": 30,
+        "Baile": 20
+      }
+    },
+    {
+      "clave": "DeloranMedia / Baja",
+      "region": "Deloran",
+      "claseSocial": "Media / Baja",
+      "bonos": {
+        "Atletismo": 30,
+        "Trepar": 20,
+        "Saltar": 20,
+        "Advertir": 20,
+        "Ocultismo": 20,
+        "Frialdad": 30,
+        "Sigilo": 20
+      }
+    },
+    {
+      "clave": "DeloranBurgués",
+      "region": "Deloran",
+      "claseSocial": "Burgués",
+      "bonos": {
+        "Atletismo": 20,
+        "Persuasión": 30,
+        "Advertir": 20,
+        "Ocultismo": 20,
+        "Tasación": 20,
+        "Frialdad": 30,
+        "Sigilo": 20
+      }
+    }
+  ]
+}

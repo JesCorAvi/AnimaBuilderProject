@@ -1,0 +1,690 @@
+# Formula Spec — `Combate` (844 formulas, 688 unique patterns)
+
+- `M4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AL4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `M5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `Q5`..`AP5` (x2: Q5, AP5) = `=Principal!$O$6`  *(cached: '0')*
+- `U5` = `=IF(Arma_Desarrollada="","Ninguna",Arma_Desarrollada)`  *(cached: 'Desarmado')*
+- `AL5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `AU5` = `=IF(OR(Principal!$P$16="",Principal!$P$16>4),0,IF(Principal!$P$16=0,-120,-10*2^(4-Principal!$P$16)))`  *(cached: 0)*
+- `AV5` = `=IF(OR(Incansable,Ki!H59="-"),0,IF(Tablas!$G$533>0,IF(OR(Tablas!$G$334>0,Ki!$P$57="-"),1,2),IF(AND(Tablas!$G$334>0,Ki!$P$57="-"),1/3,IF(OR(Tablas!$G$334>0,Ki!$P$57="-"),1/2,1))))`  *(cached: 1)*
+- `AW5` = `=TRUNC(AU5*AV5)`  *(cached: 0)*
+- `AY5` = `=IF(AND(Tablas!G535>0,Principal!P11<>"",Principal!$P$11<AY6/3),-30,0)`  *(cached: 0)*
+- `AY6` = `=20+Principal!AQ12*10+IF(Principal!AQ12<1,0,VLOOKUP(Principal!AQ12,Tablas!$C$14:$D$33,2))+PDs!V188+IF(Acumulacion="Sí",PDs!T188*(PDs!K188+PDs!M188+PDs!O188+PDs!Q188+PDs!S188),PDs!T188*Principal!AQ12)+PDs!X188`  *(cached: 20)*
+- `AY9`..`BE9` (x7: AY9, AZ9, BA9, BB9, BC9, BD9, BE9) = `=IF(AY12>AY13,AY12+TRUNC(AY13/2),AY13+TRUNC(AY12/2))+TRUNC(AY14/2)`  *(cached: 0)*
+- `AY10` = `=IF(AY17>LARGE(IF($AX$17:$AX$27="Natural",AY$17:AY$27,0),1),AY17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",AY$17:AY$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",AY$17:AY$27,0),1)+TRUNC(AY17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",AY$17:AY$27,0),2)/2)`  *(cached: 0)*
+- `AZ10` = `=IF(AZ17>LARGE(IF($AX$17:$AX$27="Natural",AZ$17:AZ$27,0),1),AZ17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",AZ$17:AZ$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",AZ$17:AZ$27,0),1)+TRUNC(AZ17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",AZ$17:AZ$27,0),2)/2)`  *(cached: 0)*
+- `BA10` = `=IF(BA17>LARGE(IF($AX$17:$AX$27="Natural",BA$17:BA$27,0),1),BA17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BA$17:BA$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",BA$17:BA$27,0),1)+TRUNC(BA17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BA$17:BA$27,0),2)/2)`  *(cached: 0)*
+- `BB10` = `=IF(BB17>LARGE(IF($AX$17:$AX$27="Natural",BB$17:BB$27,0),1),BB17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BB$17:BB$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",BB$17:BB$27,0),1)+TRUNC(BB17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BB$17:BB$27,0),2)/2)`  *(cached: 0)*
+- `BC10` = `=IF(BC17>LARGE(IF($AX$17:$AX$27="Natural",BC$17:BC$27,0),1),BC17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BC$17:BC$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",BC$17:BC$27,0),1)+TRUNC(BC17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BC$17:BC$27,0),2)/2)`  *(cached: 0)*
+- `BD10` = `=IF(BD17>LARGE(IF($AX$17:$AX$27="Natural",BD$17:BD$27,0),1),BD17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BD$17:BD$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",BD$17:BD$27,0),1)+TRUNC(BD17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BD$17:BD$27,0),2)/2)`  *(cached: 0)*
+- `BE10` = `=IF(BE17>LARGE(IF($AX$17:$AX$27="Natural",BE$17:BE$27,0),1),BE17+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BE$17:BE$27,0),1)/2),LARGE(IF($AX$17:$AX$27="Natural",BE$17:BE$27,0),1)+TRUNC(BE17/2))+TRUNC(LARGE(IF($AX$17:$AX$27="Natural",BE$17:BE$27,0),2)/2)`  *(cached: 0)*
+- `AH11` = `=IF(PDs!$E43=0,"",PDs!$E43)`  *(cached: None)*
+- `AL11` = `=IF(PDs!$AD43=0,"",PDs!$V43&" ")&IF(PDs!$AD43=0,"",IF(PDs!$Y43=0,"",PDs!$Y43))`  *(cached: ' ')*
+- `F12` = `=IF(C12=0,"",VLOOKUP(C12,Tabla_Armaduras,7,FALSE))`  *(cached: None)*
+- `I12`..`I14` (x3: I12, I13, I14) = `=IF(C12=0,0,H12/5+VLOOKUP($C12,Tabla_Armaduras,9,FALSE))`  *(cached: 0)*
+- `J12`..`J14` (x3: J12, J13, J14) = `=IF(C12=0,0,H12/5+VLOOKUP($C12,Tabla_Armaduras,10,FALSE))`  *(cached: 0)*
+- `K12`..`K14` (x3: K12, K13, K14) = `=IF(C12=0,0,H12/5+VLOOKUP($C12,Tabla_Armaduras,11,FALSE))`  *(cached: 0)*
+- `L12`..`L14` (x3: L12, L13, L14) = `=IF(C12=0,0,H12/5+VLOOKUP($C12,Tabla_Armaduras,12,FALSE))`  *(cached: 0)*
+- `M12`..`M14` (x3: M12, M13, M14) = `=IF(C12=0,0,H12/5+VLOOKUP($C12,Tabla_Armaduras,13,FALSE))`  *(cached: 0)*
+- `N12`..`N14` (x3: N12, N13, N14) = `=IF(C12=0,0,H12/5+VLOOKUP($C12,Tabla_Armaduras,14,FALSE))`  *(cached: 0)*
+- `O12` = `=IF(C12=0,0,IF(S12="Sí",H12/5,0)+VLOOKUP($C12,Tabla_Armaduras,15,FALSE))`  *(cached: 0)*
+- `P12`..`P14` (x3: P12, P13, P14) = `=IF(C12=0,0,IF(Extensióndelauraalarma,10,0)+H12+VLOOKUP(C12,Tabla_Armaduras,5,FALSE))`  *(cached: 0)*
+- `Q12`..`Q14` (x3: Q12, Q13, Q14) = `=IF(C12=0,0,H12*10+VLOOKUP(C12,Tabla_Armaduras,6,FALSE))`  *(cached: 0)*
+- `R12`..`R14` (x3: R12, R13, R14) = `=IF(C12=0,0,MAX(VLOOKUP(C12,Tabla_Armaduras,4,FALSE)-H12/5,0))`  *(cached: 0)*
+- `W12`..`W16` (x3: W12, W14, W16) = `=CEILING(U12/10,1)*V12/10`  *(cached: 0)*
+- `AH12` = `=IF(PDs!$E44=0,"",PDs!$E44)`  *(cached: None)*
+- `AL12` = `=IF(PDs!$AD44=0,"",PDs!$V44&" ")&IF(PDs!$AD44=0,"",IF(PDs!$Y44=0,"",PDs!$Y44))`  *(cached: ' ')*
+- `AY12` = `=LARGE(IF($AX$18:$AX$27="Dura",AY$18:AY$27,0),1)`  *(cached: 0)*
+- `AZ12` = `=LARGE(IF($AX$18:$AX$27="Dura",AZ$18:AZ$27,0),1)`  *(cached: 0)*
+- `BA12` = `=LARGE(IF($AX$18:$AX$27="Dura",BA$18:BA$27,0),1)`  *(cached: 0)*
+- `BB12` = `=LARGE(IF($AX$18:$AX$27="Dura",BB$18:BB$27,0),1)`  *(cached: 0)*
+- `BC12` = `=LARGE(IF($AX$18:$AX$27="Dura",BC$18:BC$27,0),1)`  *(cached: 0)*
+- `BD12` = `=LARGE(IF($AX$18:$AX$27="Dura",BD$18:BD$27,0),1)`  *(cached: 0)*
+- `BE12` = `=LARGE(IF($AX$18:$AX$27="Dura",BE$18:BE$27,0),1)`  *(cached: 0)*
+- `F13` = `=IF(C13=0,"",VLOOKUP(C13,Tabla_Armaduras,7,FALSE))`  *(cached: None)*
+- `O13` = `=IF(C13=0,0,IF(S13="Sí",H13/5,0)+VLOOKUP($C13,Tabla_Armaduras,15,FALSE))`  *(cached: 0)*
+- `AH13` = `=IF(PDs!$E45=0,"",PDs!$E45)`  *(cached: None)*
+- `AL13` = `=IF(PDs!$AD45=0,"",PDs!$V45&" ")&IF(PDs!$AD45=0,"",IF(PDs!$Y45=0,"",PDs!$Y45))`  *(cached: ' ')*
+- `AY13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",AY$18:AY$27,0),1)`  *(cached: 0)*
+- `AZ13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",AZ$18:AZ$27,0),1)`  *(cached: 0)*
+- `BA13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BA$18:BA$27,0),1)`  *(cached: 0)*
+- `BB13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BB$18:BB$27,0),1)`  *(cached: 0)*
+- `BC13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BC$18:BC$27,0),1)`  *(cached: 0)*
+- `BD13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BD$18:BD$27,0),1)`  *(cached: 0)*
+- `BE13` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BE$18:BE$27,0),1)`  *(cached: 0)*
+- `F14` = `=IF(C14=0,"",VLOOKUP(C14,Tabla_Armaduras,7,FALSE))`  *(cached: None)*
+- `O14` = `=IF(C14=0,0,IF(S14="Sí",H14/5,0)+VLOOKUP($C14,Tabla_Armaduras,15,FALSE))`  *(cached: 0)*
+- `AH14` = `=IF(PDs!$E46=0,"",PDs!$E46)`  *(cached: None)*
+- `AL14` = `=IF(PDs!$AD46=0,"",PDs!$V46&" ")&IF(PDs!$AD46=0,"",IF(PDs!$Y46=0,"",PDs!$Y46))`  *(cached: ' ')*
+- `AY14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",AY$18:AY$27,0),2)`  *(cached: 0)*
+- `AZ14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",AZ$18:AZ$27,0),2)`  *(cached: 0)*
+- `BA14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BA$18:BA$27,0),2)`  *(cached: 0)*
+- `BB14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BB$18:BB$27,0),2)`  *(cached: 0)*
+- `BC14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BC$18:BC$27,0),2)`  *(cached: 0)*
+- `BD14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BD$18:BD$27,0),2)`  *(cached: 0)*
+- `BE14` = `=LARGE(IF($AX$18:$AX$27<>"Dura",BE$18:BE$27,0),2)`  *(cached: 0)*
+- `I15`..`O15` (x7: I15, J15, K15, L15, M15, N15, O15) = `=AY10`  *(cached: 0)*
+- `P15` = `=IF(C15=0,0,IF(Extensióndelauraalarma,10,0)+H15+VLOOKUP(C15,Tabla_Yelmos,4,FALSE))`  *(cached: 0)*
+- `Q15` = `=IF(C15=0,0,H15*10+VLOOKUP(C15,Tabla_Yelmos,5,FALSE))`  *(cached: 0)*
+- `AD15` = `=AW5+AD14+AY5`  *(cached: 0)*
+- `AF15` = `=S16+AF14`  *(cached: 0)*
+- `AH15` = `=IF(PDs!$E47=0,"",PDs!$E47)`  *(cached: None)*
+- `AL15` = `=IF(PDs!$AD47=0,"",PDs!$V47&" ")&IF(PDs!$AD47=0,"",IF(PDs!$Y47=0,"",PDs!$Y47))`  *(cached: ' ')*
+- `E16` = `=MAX(0,R12+R13+R14-MAX(0,TRUNC((LlevarArmadura_final-H16)/50,0)))`  *(cached: 0)*
+- `H16` = `=SUM(BF17:BF20)`  *(cached: 0)*
+- `I16`..`O16` (x7: I16, J16, K16, L16, M16, N16, O16) = `=AY$9`  *(cached: 0)*
+- `S16` = `=IF(H16=0,0,MIN(LlevarArmadura_final-H16,0))`  *(cached: 0)*
+- `AH16` = `=IF(PDs!$E48=0,"",PDs!$E48)`  *(cached: None)*
+- `AL16` = `=IF(PDs!$AD48=0,"",PDs!$V48&" ")&IF(PDs!$AD48=0,"",IF(PDs!$Y48=0,"",PDs!$Y48))`  *(cached: ' ')*
+- `AY16`..`BE16` (x7: AY16, AZ16, BA16, BB16, BC16, BD16, BE16) = `=I11`  *(cached: 'FIL')*
+- `H17` = `=SUM(BG18:BG20)`  *(cached: 0)*
+- `S17` = `=MIN(MAX(LlevarArmadura_final-H16,0)+H17,0)+MAX(MIN(-20*IF(OR(C12=0,AX18="Natural"),0,1)-20*IF(OR(C13=0,AX19="Natural"),0,1)-20*IF(OR(C14=0,AX20="Natural"),0,1)+20,0),-40)`  *(cached: 0)*
+- `AT17` = `=HA_final-PDs!$X$25-IF(C20="Desarmado",IF(C21="Conocida",0,60),0)+MIN(PDs!$X$25+F24,50)+BonoMaestro_HA-IF(Tablas!$H$526<>0,IF(Arma_Desarrollada="Desarmado",0,30),0)`  *(cached: 0)*
+- `AY17`..`BD17` (x6: AY17, AZ17, BA17, BB17, BC17, BD17) = `=IF($C15=0,0,$H15/5+VLOOKUP($C15,Tabla_Yelmos,Tablas!H$1,FALSE))`  *(cached: 0)*
+- `BE17` = `=IF($C15=0,0,IF(S15="Sí",$H15/5,0)+VLOOKUP($C15,Tabla_Yelmos,Tablas!N$1,FALSE))`  *(cached: 0)*
+- `BF17` = `=IFERROR(MAX(0,VLOOKUP(C15,Tabla_Yelmos,2,FALSE)-H15),0)`  *(cached: 0)*
+- `C18` = `=IF(COUNTIF(AY21:BE27,">0")>0,"Armaduras especiales aplicadas:","")`  *(cached: None)*
+- `H18` = `=BF23&BG23&BF24&BG24&BF25&BG25&BF26&BG26&BF27`  *(cached: None)*
+- `AX18`..`AX20` (x3: AX18, AX19, AX20) = `=IF(C12=0,0,VLOOKUP($C12,Tabla_Armaduras,8,FALSE))`  *(cached: 0)*
+- `AY18`..`BE18` (x7: AY18, AZ18, BA18, BB18, BC18, BD18, BE18) = `=I$12`  *(cached: 0)*
+- `BF18`..`BF20` (x3: BF18, BF19, BF20) = `=IFERROR(MAX(0,VLOOKUP(C12,Tabla_Armaduras,2,FALSE)-H12),0)`  *(cached: 0)*
+- `BG18`..`BG20` (x3: BG18, BG19, BG20) = `=IFERROR(MIN(0,VLOOKUP(C12,Tabla_Armaduras,3,FALSE)+H12),0)`  *(cached: 0)*
+- `AB19` = `=IF(PDs!$E49="","",PDs!$E49&IF(AND(PDs!AD49=1,PDs!M49/PDs!L49+PDs!O49/PDs!N49+PDs!Q49/PDs!P49+PDs!S49/PDs!R49+PDs!U49/PDs!T49>1)," ("&PDs!M49/PDs!L49+PDs!O49/PDs!N49+PDs!Q49/PDs!P49+PDs!S49/PDs!R49+PDs!U49/PDs!T49&")",""))`  *(cached: None)*
+- `AH19` = `=IF(PDs!$V49=0,"",PDs!$V49)`  *(cached: None)*
+- `AT19` = `=HP_final-PDs!$X$26-IF(C20="Desarmado",IF(C21="Conocida",0,60),0)+MIN(PDs!$X$26+H24,50)+BonoMaestro_HD-IF(Tablas!$H$526<>0,IF(Arma_Desarrollada="Desarmado",0,30),0)`  *(cached: 0)*
+- `AY19`..`BE19` (x7: AY19, AZ19, BA19, BB19, BC19, BD19, BE19) = `=I$13`  *(cached: 0)*
+- `C20` = `=IF(COUNTA(PDs!$E$59:$E$77)>0,"Artes Marciales","Desarmado")`  *(cached: 'Desarmado')*
+- `AB20` = `=IF(PDs!$E50="","",PDs!$E50&IF(AND(PDs!AD50=1,PDs!M50/PDs!L50+PDs!O50/PDs!N50+PDs!Q50/PDs!P50+PDs!S50/PDs!R50+PDs!U50/PDs!T50>1)," ("&PDs!M50/PDs!L50+PDs!O50/PDs!N50+PDs!Q50/PDs!P50+PDs!S50/PDs!R50+PDs!U50/PDs!T50&")",""))`  *(cached: None)*
+- `AH20` = `=IF(PDs!$V50=0,"",PDs!$V50)`  *(cached: None)*
+- `AY20`..`BE20` (x7: AY20, AZ20, BA20, BB20, BC20, BD20, BE20) = `=I$14`  *(cached: 0)*
+- `C21` = `=IF(C20="Artes Marciales","Conocida",VLOOKUP(C20,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: 'Conocida')*
+- `E21` = `=IF(OR(Tablas!$O$940>0,Tablas!$P$940>0),"B.Maestro: "&IF(Tablas!$O$940>0,Tablas!$O$940&"HA","")&IF(AND(Tablas!$O$940>0,Tablas!$P$940>0),", ","")&IF(Tablas!$P$940,Tablas!$P$940&"HD",""),"")`  *(cached: None)*
+- `H21` = `=Turno_Nat_final+Combate!D24+Personalización!Y7+IFERROR(VLOOKUP(E20,Tabla_EquipoArtesMarciales,3,FALSE),0)+MIN(0,I23)`  *(cached: 40)*
+- `I21` = `=MAX(HA_SinArmas+Personalización!Y8+IFERROR(VLOOKUP(E20,Tabla_EquipoArtesMarciales,4,FALSE),0))`  *(cached: 0)*
+- `J21` = `=MAX(HP_SinArmas_final,HE_SinArmas_final)`  *(cached: 0)*
+- `K21` = `=IF(HP_SinArmas>=HE_SinArmas,"Par","Esq")`  *(cached: 'Par')*
+- `L21` = `=MAX(0,IF(C20="Desarmado",VLOOKUP(Tamaño,Tabla_CreaciónSeres,7,TRUE)+Bono_Fue,ArtesM_Daño)+L24+Personalización!Y10)`  *(cached: 5)*
+- `N21` = `=IF(AU64,AU63,"")&IF(AV65,", ","")&IF(AV64,AV63,"")&IF(AW65,", ","")&IF(AW64,AW63,"")&IF(AX65,", ","")&IF(AX64,AX63,"")&IF(AY65,", ","")&IF(AY64,AY63,"")&IF(AZ65,", ","")&IF(AZ64,AZ63,"")`  *(cached: None)*
+- `AB21` = `=IF(PDs!$E51="","",PDs!$E51&IF(AND(PDs!AD51=1,PDs!M51/PDs!L51+PDs!O51/PDs!N51+PDs!Q51/PDs!P51+PDs!S51/PDs!R51+PDs!U51/PDs!T51>1)," ("&PDs!M51/PDs!L51+PDs!O51/PDs!N51+PDs!Q51/PDs!P51+PDs!S51/PDs!R51+PDs!U51/PDs!T51&")",""))`  *(cached: None)*
+- `AH21` = `=IF(PDs!$V51=0,"",PDs!$V51)`  *(cached: None)*
+- `AT21` = `=HE_final-PDs!$X$27+MIN(PDs!$X$27+J24,50)+BonoMaestro_HD`  *(cached: 0)*
+- `AY21`..`BD21` (x6: AY21, AZ21, BA21, BB21, BC21, BD21) = `=2*Tablas!$G$329`  *(cached: 0)*
+- `BE21` = `=4*Tablas!G330`  *(cached: 0)*
+- `AB22` = `=IF(PDs!$E52="","",PDs!$E52&IF(AND(PDs!AD52=1,PDs!M52/PDs!L52+PDs!O52/PDs!N52+PDs!Q52/PDs!P52+PDs!S52/PDs!R52+PDs!U52/PDs!T52>1)," ("&PDs!M52/PDs!L52+PDs!O52/PDs!N52+PDs!Q52/PDs!P52+PDs!S52/PDs!R52+PDs!U52/PDs!T52&")",""))`  *(cached: None)*
+- `AH22` = `=IF(PDs!$V52=0,"",PDs!$V52)`  *(cached: None)*
+- `AY22` = `=Tablas!S$1508`  *(cached: 0)*
+- `AZ22` = `=Tablas!S$1509`  *(cached: 0)*
+- `BA22` = `=Tablas!S$1510`  *(cached: 0)*
+- `BB22` = `=Tablas!S$1511`  *(cached: 0)*
+- `BC22` = `=Tablas!S$1512`  *(cached: 0)*
+- `BD22` = `=Tablas!S$1513`  *(cached: 0)*
+- `BE22` = `=Tablas!S$1514`  *(cached: 0)*
+- `E23` = `=MAX(0,MAX(CON,DES)+IF(Extensióndelauraalarma,10,0)+IF($E$20="Armas Naturales",VLOOKUP(Tamaño,Tabla_CreaciónSeres,10),0)+IF(Tabla_Desvío,DES,0)+Tablas!$L$940)`  *(cached: 0)*
+- `F23` = `=IF(FUE=0,0,-2+VLOOKUP(FUE,Tabla_Fuerza,2)+IF(Extensióndelauraalarma,5,0)+IF($E$20="Armas Naturales",VLOOKUP(Tamaño,Tabla_CreaciónSeres,9),0)+IF(Ojos_de_la_Muerte,5,0)+Tablas!$M$940)`  *(cached: 0)*
+- `G23` = `=Presencia_final*IF(OR(Extrusióndepresencia,Extrusióndevacío),2,1)`  *(cached: 20)*
+- `H23` = `=IF(AND(E20<>"Sin equipo",E20<>""),"Calidad:","")`  *(cached: None)*
+- `J23` = `=IF(OR(I23=0,E20=""),"","TA defensor:")`  *(cached: None)*
+- `L23` = `=IF(J23="TA defensor:",I23/(-5),"")`  *(cached: None)*
+- `AB23` = `=IF(PDs!$E53="","",PDs!$E53&IF(AND(PDs!AD53=1,PDs!M53/PDs!L53+PDs!O53/PDs!N53+PDs!Q53/PDs!P53+PDs!S53/PDs!R53+PDs!U53/PDs!T53>1)," ("&PDs!M53/PDs!L53+PDs!O53/PDs!N53+PDs!Q53/PDs!P53+PDs!S53/PDs!R53+PDs!U53/PDs!T53&")",""))`  *(cached: None)*
+- `AH23` = `=IF(PDs!$V53=0,"",PDs!$V53)`  *(cached: None)*
+- `AT23` = `=MAX(HP_SinArmas,HE_SinArmas)`  *(cached: 0)*
+- `AY23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `AZ23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `BA23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `BB23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `BC23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `BD23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `BE23` = `=IF(Acumulacion="Sí",VLOOKUP(Tamaño,Tabla_CreaciónSeres,6),0)`  *(cached: 0)*
+- `BF23` = `=IF(COUNTIF(AY21:BE23,">0")>0,"Armadura natural","")`  *(cached: None)*
+- `BG23` = `=IF(AND(BF23<>"",COUNTIF(BF24:BF27,"?*")>0),", ","")`  *(cached: None)*
+- `D24` = `=Tablas!$K$940`  *(cached: 0)*
+- `F24` = `=MIN(Tablas!$H$940,50)`  *(cached: 0)*
+- `H24` = `=MIN(Tablas!$J$940,50)`  *(cached: 0)*
+- `J24` = `=MIN(Tablas!$I$940,50)`  *(cached: 0)*
+- `L24` = `=IF(Extensióndelauraalarma,10,0)+IF(DañoIncrementado,10,0)+IF($C$20="Artes Marciales",Tablas!F940,0)+Tablas!$K$1780+IFERROR(VLOOKUP(E20,Tabla_EquipoArtesMarciales,2,FALSE)+I23*2,0)`  *(cached: 0)*
+- `N24` = `=IF(AU59,AU58,"")&IF(AV60,", ","")&IF(AV59,AV58,"")&IF(AW60,", ","")&IF(AW59,AW58,"")&IF(AX60,", ","")&IF(AX59,AX58,"")&IF(AX58="CON"," (+10 Daño armas CON)","")`  *(cached: None)*
+- `AB24` = `=IF(PDs!$E54="","",PDs!$E54&IF(AND(PDs!AD54=1,PDs!M54/PDs!L54+PDs!O54/PDs!N54+PDs!Q54/PDs!P54+PDs!S54/PDs!R54+PDs!U54/PDs!T54>1)," ("&PDs!M54/PDs!L54+PDs!O54/PDs!N54+PDs!Q54/PDs!P54+PDs!S54/PDs!R54+PDs!U54/PDs!T54&")",""))`  *(cached: None)*
+- `AH24` = `=IF(PDs!$V54=0,"",PDs!$V54)`  *(cached: None)*
+- `AY24`..`BE24` (x7: AY24, AZ24, BA24, BB24, BC24, BD24, BE24) = `=MAX(3*Tablas!$Y$928,6*Tablas!$Y$929)`  *(cached: 0)*
+- `BF24` = `=IF(COUNTIF(AY24:BE24,">0")>0,"Rex frame","")`  *(cached: None)*
+- `BG24` = `=IF(AND(BF24<>"",COUNTIF(BF25:BF27,"?*")>0),", ","")`  *(cached: None)*
+- `AB25` = `=IF(PDs!$E55="","",PDs!$E55&IF(AND(PDs!AD55=1,PDs!M55/PDs!L55+PDs!O55/PDs!N55+PDs!Q55/PDs!P55+PDs!S55/PDs!R55+PDs!U55/PDs!T55>1)," ("&PDs!M55/PDs!L55+PDs!O55/PDs!N55+PDs!Q55/PDs!P55+PDs!S55/PDs!R55+PDs!U55/PDs!T55&")",""))`  *(cached: None)*
+- `AH25` = `=IF(PDs!$V55=0,"",PDs!$V55)`  *(cached: None)*
+- `AT25` = `=HP_SinArmas+Personalización!Y9+IFERROR(VLOOKUP(E20,Tabla_EquipoArtesMarciales,4,FALSE),0)`  *(cached: 0)*
+- `AY25`..`BD25` (x6: AY25, AZ25, BA25, BB25, BC25, BD25) = `='Tablas psiquica'!$AH$23`  *(cached: 0)*
+- `BF25` = `=IF(COUNTIF(AY25:BE25,">0")>0,"Armadura telequinética","")`  *(cached: None)*
+- `BG25` = `=IF(AND(BF25<>"",COUNTIF(BF26:BF27,"?*")>0),", ","")`  *(cached: None)*
+- `AB26` = `=IF(PDs!$E56="","",PDs!$E56&IF(AND(PDs!AD56=1,PDs!M56/PDs!L56+PDs!O56/PDs!N56+PDs!Q56/PDs!P56+PDs!S56/PDs!R56+PDs!U56/PDs!T56>1)," ("&PDs!M56/PDs!L56+PDs!O56/PDs!N56+PDs!Q56/PDs!P56+PDs!S56/PDs!R56+PDs!U56/PDs!T56&")",""))`  *(cached: None)*
+- `AH26` = `=IF(PDs!$V56=0,"",PDs!$V56)`  *(cached: None)*
+- `AY26` = `=IF(Nephilim="Nephilim Turak",1)+IF(Raza="Turak",IF(COUNTIF(Cercanía_Dragón,"Escamas de metal")>0,3,2),0)`  *(cached: 0)*
+- `AZ26` = `=IF(Nephilim="Nephilim Turak",1)+IF(Raza="Turak",IF(COUNTIF(Cercanía_Dragón,"Escamas de metal")>0,3,2),0)`  *(cached: 0)*
+- `BA26` = `=IF(Nephilim="Nephilim Turak",1)+IF(Raza="Turak",IF(COUNTIF(Cercanía_Dragón,"Escamas de metal")>0,3,2),0)`  *(cached: 0)*
+- `BB26` = `=IF(Nephilim="Nephilim Turak",1)+IF(Raza="Turak",IF(COUNTIF(Cercanía_Dragón,"Escamas de metal")>0,3,2),0)`  *(cached: 0)*
+- `BF26` = `=IF(COUNTIF(AY26:BE26,">0")>0,"Armadura Turak","")`  *(cached: None)*
+- `BG26` = `=IF(AND(BF26<>"",COUNTIF(BF27,"?*")>0),", ","")`  *(cached: None)*
+- `D27` = `=E28&IF(COUNTIF($R$22:$T$25,C27&" "&E28)>0,IFERROR(" y"&MID(VLOOKUP(C27&" "&E28,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(C27&" "&E28,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `O27` = `=P28&IF(COUNTIF($R$22:$T$25,N27&" "&P28)>0,IFERROR(" y"&MID(VLOOKUP(N27&" "&P28,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(N27&" "&P28,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `AB27` = `=IF(PDs!$E57="","",PDs!$E57&IF(AND(PDs!AD57=1,PDs!M57/PDs!L57+PDs!O57/PDs!N57+PDs!Q57/PDs!P57+PDs!S57/PDs!R57+PDs!U57/PDs!T57>1)," ("&PDs!M57/PDs!L57+PDs!O57/PDs!N57+PDs!Q57/PDs!P57+PDs!S57/PDs!R57+PDs!U57/PDs!T57&")",""))`  *(cached: None)*
+- `AH27` = `=IF(PDs!$V57=0,"",PDs!$V57)`  *(cached: None)*
+- `AT27` = `=HE_SinArmas+Personalización!Y9+IFERROR(VLOOKUP(E20,Tabla_EquipoArtesMarciales,4,FALSE),0)`  *(cached: 0)*
+- `BE27` = `=MAX(IF(ArmaduradeEnergia,2,0),IF(ArmaduraArcana,4,0))`  *(cached: 0)*
+- `BF27` = `=IF(BE27>0,"Armadura de Energía por Ki","")`  *(cached: None)*
+- `M28`..`X42` (x6: M28, X28, M35, X35, M42, X42) = `=IF(C28=INDEX(Lista_ManosArma,2),Lista_A2Manos,Lista_A1Mano)`  *(cached: 'Tablas!$AF$639:$AF$758')*
+- `AB28` = `=IF(PDs!$E58="","",PDs!$E58&IF(AND(PDs!AD58=1,PDs!M58/PDs!L58+PDs!O58/PDs!N58+PDs!Q58/PDs!P58+PDs!S58/PDs!R58+PDs!U58/PDs!T58>1)," ("&PDs!M58/PDs!L58+PDs!O58/PDs!N58+PDs!Q58/PDs!P58+PDs!S58/PDs!R58+PDs!U58/PDs!T58&")",""))`  *(cached: None)*
+- `AH28` = `=IF(PDs!$V58=0,"",PDs!$V58)`  *(cached: None)*
+- `AW28` = `=INDEX(Tabla_Combate,$AT$43,LEFT(C27,LEN(C27)-1))`  *(cached: '#N/A')*
+- `AX28` = `=INDEX(Tabla_Combate,$AT$44,LEFT(C41,LEN(C41)-1))`  *(cached: '#N/A')*
+- `C29` = `=IF(E28=0,"",VLOOKUP(E28,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `H29`..`S59` (x10: H29, S29, H36, S36, H43, S43, H50, S50...) = `=IFERROR(INDEX(Tabla_Combate,$AT$41,LEFT(C27,LEN(C27)-1)),0)`  *(cached: 0)*
+- `I29`..`T59` (x10: I29, T29, I36, T36, I43, T43, I50, T50...) = `=IFERROR(INDEX(Tabla_Combate,$AT$42,LEFT(C27,LEN(C27)-1)),0)`  *(cached: 0)*
+- `J29` = `=IF(K29="-",0,IF(K29="Par",INDEX(Tabla_Combate,$AT$43,LEFT(C27,LEN(C27)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(C27,LEN(C27)-1))))`  *(cached: 0)*
+- `K29` = `=IF(IFERROR(VLOOKUP(INDEX(Tabla_Combate,$AT$30,LEFT(C27,LEN(C27)-1)),Tablas!$AI$829:$AU$838,12,0),FALSE),"-",IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(C27,LEN(C27)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(C27,LEN(C27)-1)),"Par","Esq"),"-"))`  *(cached: '-')*
+- `L29`..`W59` (x10: L29, W29, L36, W36, L43, W43, L50, W50...) = `=IFERROR(INDEX(Tabla_Combate,$AT$46,LEFT(C27,LEN(C27)-1)),0)`  *(cached: 0)*
+- `N29` = `=IF(P28=0,"",VLOOKUP(P28,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `U29` = `=IF(V29="-",0,IF(V29="Par",INDEX(Tabla_Combate,$AT$43,LEFT(N27,LEN(N27)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(N27,LEN(N27)-1))))`  *(cached: 0)*
+- `V29` = `=IF(IFERROR(VLOOKUP(INDEX(Tabla_Combate,$AT$30,LEFT(N27,LEN(N27)-1)),Tablas!$AI$829:$AU$838,12,0),FALSE),"-",IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(N27,LEN(N27)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(N27,LEN(N27)-1)),"Par","Esq"),"-"))`  *(cached: '-')*
+- `AW30` = `=E28`  *(cached: 0)*
+- `AX30` = `=P28`  *(cached: 0)*
+- `AY30` = `=E35`  *(cached: 0)*
+- `AZ30` = `=P35`  *(cached: 0)*
+- `BA30` = `=E42`  *(cached: 0)*
+- `BB30` = `=P42`  *(cached: 0)*
+- `BC30` = `=E49`  *(cached: 0)*
+- `BD30` = `=P49`  *(cached: 0)*
+- `BE30` = `=E58`  *(cached: 0)*
+- `BF30` = `=P58`  *(cached: 0)*
+- `C31` = `=IF(E28=0,"",VLOOKUP(E28,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `D31` = `=IF(E28=0,"",VLOOKUP(E28,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `E31` = `=IFERROR(IF(E28=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+J31*2+VLOOKUP(E28,Tabla_ArmasyEscudos,10,FALSE)+IF(F29=0,0,VLOOKUP(F29,Tabla_ArmasEnormes,6,FALSE)))+IF(Tabla_Desvío,DES,0)),"-")`  *(cached: None)*
+- `F31` = `=IF(E28=0,"",IF(Extensióndelauraalarma,5,0)+J31*2/5+VLOOKUP(E28,Tabla_ArmasyEscudos,11,FALSE)+IF(F29=0,0,VLOOKUP(F29,Tabla_ArmasEnormes,7,FALSE))+IF(FUE=0,0,VLOOKUP(FUE,Tabla_Fuerza,2))+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `G31` = `=IFERROR(IF(E28=0,"",IF(E28="Ophiucos",0,MAX(IF(OR(ISNUMBER(FIND("Virgo",E28)),ISNUMBER(FIND("Umbra",E28))),0,J31)*10,0))+VLOOKUP(E28,Tabla_ArmasyEscudos,12,FALSE)),"-")`  *(cached: None)*
+- `K31` = `=IFERROR(IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(E28,Tabla_ArmasyEscudos,8,0))),"Turno esp: ","Turno base: ")&VLOOKUP(E28,Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(F29,Tabla_ArmasEnormes,3,FALSE),-40,0),0),"")`  *(cached: None)*
+- `N31` = `=IF(P28=0,"",VLOOKUP(P28,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `O31` = `=IF(P28=0,"",VLOOKUP(P28,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `P31` = `=IFERROR(IF(P28=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+U31*2+VLOOKUP(P28,Tabla_ArmasyEscudos,10,FALSE)+IF(Q29=0,0,VLOOKUP(Q29,Tabla_ArmasEnormes,6,FALSE)))+IF(Tabla_Desvío,DES,0)),"-")`  *(cached: None)*
+- `Q31` = `=IF(P28=0,"",IF(Extensióndelauraalarma,5,0)+U31*2/5+VLOOKUP(P28,Tabla_ArmasyEscudos,11,FALSE)+IF(Q29=0,0,VLOOKUP(Q29,Tabla_ArmasEnormes,7,FALSE))+IF(FUE=0,0,VLOOKUP(FUE,Tabla_Fuerza,2))+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `R31` = `=IFERROR(IF(P28=0,"",IF(P28="Ophiucos",0,MAX(IF(OR(ISNUMBER(FIND("Virgo",P28)),ISNUMBER(FIND("Umbra",P28))),0,U31)*10,0))+VLOOKUP(P28,Tabla_ArmasyEscudos,12,FALSE)),"-")`  *(cached: None)*
+- `V31` = `=IFERROR(IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(P28,Tabla_ArmasyEscudos,8,0))),"Turno esp: ","Turno base: ")&VLOOKUP(P28,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(Q29,Tabla_ArmasEnormes,3,FALSE),IF(OR(Q29="Enorme",Q29="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `AB31` = `=IF(PDs!$AD59=0,"",PDs!$AD59)`  *(cached: None)*
+- `AF31` = `=IFERROR(VLOOKUP(AB31,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ31` = `=IF(AB31="",0,VLOOKUP(AB31,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW31` = `=J31`  *(cached: 0)*
+- `AX31` = `=U31`  *(cached: 0)*
+- `AY31` = `=J38`  *(cached: 0)*
+- `AZ31` = `=U38`  *(cached: 0)*
+- `BA31` = `=J45`  *(cached: 0)*
+- `BB31` = `=U45`  *(cached: 0)*
+- `BC31` = `=J52`  *(cached: 0)*
+- `BD31` = `=U52`  *(cached: 0)*
+- `BE31` = `=J61`  *(cached: 0)*
+- `BF31` = `=U61`  *(cached: 0)*
+- `C32` = `=IF(E28=0,"",E33)`  *(cached: None)*
+- `J32` = `=IF(F29=0,IF(J31<=0,"","TA defensor: -"&J31/5),IF(Tamaño<VLOOKUP(F29,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(J31<=0,"","TA defensor: -"&J31/5)))`  *(cached: None)*
+- `K32` = `=IFERROR("FUE min: "&VLOOKUP(E28,Tabla_ArmasyEscudos,IF(C28="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(F29,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `N32` = `=IF(P28=0,"",P33)`  *(cached: None)*
+- `U32` = `=IF(Q29=0,IF(U31<=0,"","TA defensor: -"&U31/5),IF(Tamaño<VLOOKUP(Q29,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(U31<=0,"","TA defensor: -"&U31/5)))`  *(cached: None)*
+- `V32` = `=IFERROR("FUE min: "&VLOOKUP(P28,Tabla_ArmasyEscudos,IF(N28="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(Q29,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `AB32` = `=IF(PDs!$AD60=0,"",PDs!$AD60)`  *(cached: None)*
+- `AF32` = `=IFERROR(VLOOKUP(AB32,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ32` = `=IF(AB32="",0,VLOOKUP(AB32,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW32` = `=C29`  *(cached: None)*
+- `AX32` = `=N29`  *(cached: None)*
+- `AY32` = `=C36`  *(cached: None)*
+- `AZ32` = `=N36`  *(cached: None)*
+- `BA32` = `=C43`  *(cached: None)*
+- `BB32` = `=N43`  *(cached: None)*
+- `BC32` = `=C51`  *(cached: None)*
+- `BD32` = `=N51`  *(cached: None)*
+- `BE32` = `=C60`  *(cached: None)*
+- `BF32` = `=N60`  *(cached: None)*
+- `C33`..`N47` (x6: C33, N33, C40, N40, C47, N47) = `=VLOOKUP(E28,Tabla_ArmasyEscudos,19,FALSE)`  *(cached: '#N/A')*
+- `D33` = `=IF(ISNUMBER(SEARCH("XXX",C33)),SUBSTITUTE(C33,"XXX",MAX(0,VLOOKUP(E28,Tabla_ArmasyEscudos,17,FALSE)+IF(FUE<3,-30,VLOOKUP(FUE,Tabla_AlcanceFUE,2)))),SUBSTITUTE(SUBSTITUTE(C33,"Arma natural a distancia disparada",F33),"Arma natural a distancia",F33))`  *(cached: '#N/A')*
+- `E33` = `=SUBSTITUTE(IF(VLOOKUP(E28,Tabla_ArmasyEscudos,17,FALSE)<>"-",D33,C33),"(FUE "&G33&")","(FUE "&G33+J31/5&")")`  *(cached: '#N/A')*
+- `F33` = `=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,"Armas naturales"),Tablas!$P$256>0,Raza="Jayán",Raza="Daimah",AND(Raza="Tuan Dalyr",Personalización!$AQ$28>-1),Nephilim="Nephilim Turak",Raza="Turak",AND(Raza="Ebudan",SueAman="Conseguido"))),"Armas naturales cuerpo a cuerpo no disponibles","")`  *(cached: 'Armas naturales cuerpo a cuerpo no disponibles')*
+- `G33` = `=IFERROR(MID(C33,SEARCH("(FUE ",C33)+5,SEARCH(")",C33,SEARCH("(FUE ",C33))-SEARCH("(FUE ",C33)-5),0)`  *(cached: 0)*
+- `O33` = `=IF(ISNUMBER(SEARCH("XXX",N33)),SUBSTITUTE(N33,"XXX",MAX(0,VLOOKUP(P28,Tabla_ArmasyEscudos,17,FALSE)+IF(FUE<3,-30,VLOOKUP(FUE,Tabla_AlcanceFUE,2)))),SUBSTITUTE(SUBSTITUTE(N33,"Arma natural a distancia disparada",Q33),"Arma natural a distancia",Q33))`  *(cached: '#N/A')*
+- `P33` = `=SUBSTITUTE(IF(VLOOKUP(P28,Tabla_ArmasyEscudos,17,FALSE)<>"-",O33,N33),"(FUE "&R33&")","(FUE "&R33+U31/5&")")`  *(cached: '#N/A')*
+- `Q33` = `=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,"Armas naturales"),Tablas!$P$256>0,Raza="Jayán",Raza="Daimah",AND(Raza="Tuan Dalyr",Personalización!$AQ$28>-1),Nephilim="Nephilim Turak",Raza="Turak",AND(Raza="Ebudan",SueAman="Conseguido"))),"Armas naturales cuerpo a cuerpo no disponibles","")`  *(cached: 'Armas naturales cuerpo a cuerpo no disponibles')*
+- `R33` = `=IFERROR(MID(N33,SEARCH("(FUE ",N33)+5,SEARCH(")",N33,SEARCH("(FUE ",N33))-SEARCH("(FUE ",N33)-5),0)`  *(cached: 0)*
+- `AB33` = `=IF(PDs!$AD61=0,"",PDs!$AD61)`  *(cached: None)*
+- `AF33` = `=IFERROR(VLOOKUP(AB33,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ33` = `=IF(AB33="",0,VLOOKUP(AB33,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW33` = `=F29`  *(cached: 'Normal')*
+- `AX33` = `=Q29`  *(cached: 'Normal')*
+- `AY33` = `=F36`  *(cached: 'Normal')*
+- `AZ33` = `=Q36`  *(cached: 'Normal')*
+- `BA33` = `=F43`  *(cached: 'Normal')*
+- `BB33` = `=Q43`  *(cached: 'Normal')*
+- `BC33` = `=F51`  *(cached: 'Normal')*
+- `BD33` = `=Q51`  *(cached: 'Normal')*
+- `BE33` = `=F60`  *(cached: 'Normal')*
+- `BF33` = `=Q60`  *(cached: 'Normal')*
+- `D34` = `=E35&IF(COUNTIF($R$22:$T$25,C34&" "&E35)>0,IFERROR(" y"&MID(VLOOKUP(C34&" "&E35,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(C34&" "&E35,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `O34` = `=P35&IF(COUNTIF($R$22:$T$25,N34&" "&P35)>0,IFERROR(" y"&MID(VLOOKUP(N34&" "&P35,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(N34&" "&P35,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `AB34` = `=IF(PDs!$AD62=0,"",PDs!$AD62)`  *(cached: None)*
+- `AF34` = `=IFERROR(VLOOKUP(AB34,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ34` = `=IF(AB34="",0,VLOOKUP(AB34,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `BC34` = `=E50`  *(cached: 0)*
+- `BD34` = `=P50`  *(cached: 0)*
+- `BE34` = `=E59`  *(cached: 0)*
+- `BF34` = `=P59`  *(cached: 0)*
+- `AB35` = `=IF(PDs!$AD63=0,"",PDs!$AD63)`  *(cached: None)*
+- `AF35` = `=IFERROR(VLOOKUP(AB35,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ35` = `=IF(AB35="",0,VLOOKUP(AB35,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `BC35` = `=J53`  *(cached: 0)*
+- `BD35` = `=U53`  *(cached: 0)*
+- `BE35` = `=J62`  *(cached: 0)*
+- `BF35` = `=U62`  *(cached: 0)*
+- `C36` = `=IF(E35=0,"",VLOOKUP(E35,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `J36` = `=IF(K36="-",0,IF(K36="Par",INDEX(Tabla_Combate,$AT$43,LEFT(C34,LEN(C34)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(C34,LEN(C34)-1))))`  *(cached: 0)*
+- `K36` = `=IF(IFERROR(VLOOKUP(INDEX(Tabla_Combate,$AT$30,LEFT(C34,LEN(C34)-1)),Tablas!$AI$829:$AU$838,12,0),FALSE),"-",IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(C34,LEN(C34)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(C34,LEN(C34)-1)),"Par","Esq"),"-"))`  *(cached: '-')*
+- `N36` = `=IF(P35=0,"",VLOOKUP(P35,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `U36` = `=IF(V36="-",0,IF(V36="Par",INDEX(Tabla_Combate,$AT$43,LEFT(N34,LEN(N34)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(N34,LEN(N34)-1))))`  *(cached: 0)*
+- `V36` = `=IF(IFERROR(VLOOKUP(INDEX(Tabla_Combate,$AT$30,LEFT(N34,LEN(N34)-1)),Tablas!$AI$829:$AU$838,12,0),FALSE),"-",IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(N34,LEN(N34)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(N34,LEN(N34)-1)),"Par","Esq"),"-"))`  *(cached: '-')*
+- `AB36` = `=IF(PDs!$AD64=0,"",PDs!$AD64)`  *(cached: None)*
+- `AF36` = `=IFERROR(VLOOKUP(AB36,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ36` = `=IF(AB36="",0,VLOOKUP(AB36,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW36` = `=IF($C31="","","("&$C31&IF(AND($C31<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($D31="-",""," / "&$D31)&")")`  *(cached: None)*
+- `AX36` = `=IF($N31="","","("&$N31&IF(AND($N31<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($O31="-",""," / "&$O31)&")")`  *(cached: None)*
+- `AY36` = `=IF($C38="","","("&$C38&IF(AND($C38<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($D38="-",""," / "&$D38)&")")`  *(cached: None)*
+- `AZ36` = `=IF($N38="","","("&$N38&IF(AND($N38<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($O38="-",""," / "&$O38)&")")`  *(cached: None)*
+- `BA36` = `=IF($C45="","","("&$C45&IF(AND($C45<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($D45="-",""," / "&$D45)&")")`  *(cached: None)*
+- `BB36` = `=IF($N45="","","("&$N45&IF(AND($N45<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($O45="-",""," / "&$O45)&")")`  *(cached: None)*
+- `BC36` = `=IF($C53="","","("&$C53&IF(AND($C53<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($D53="-",""," / "&$D53)&")")`  *(cached: None)*
+- `BD36` = `=IF($N53="","","("&$N53&IF(AND($N53<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($O53="-",""," / "&$O53)&")")`  *(cached: None)*
+- `BE36` = `=IF($C62="","","("&$C62&IF(AND($C62<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($D62="-",""," / "&$D62)&")")`  *(cached: None)*
+- `BF36` = `=IF($N62="","","("&$N62&IF(AND($N62<>"ENE",OR(Extrusióndevacío,Tablas!$R$1370)),", ENE","")&IF($O62="-",""," / "&$O62)&")")`  *(cached: None)*
+- `AB37` = `=IF(PDs!$AD65=0,"",PDs!$AD65)`  *(cached: None)*
+- `AF37` = `=IFERROR(VLOOKUP(AB37,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ37` = `=IF(AB37="",0,VLOOKUP(AB37,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW37` = `=C28`  *(cached: 'A una mano')*
+- `AX37` = `=N28`  *(cached: 'A una mano')*
+- `AY37` = `=C35`  *(cached: 'A una mano')*
+- `AZ37` = `=N35`  *(cached: 'A una mano')*
+- `BA37` = `=C42`  *(cached: 'A una mano')*
+- `BB37` = `=N42`  *(cached: 'A una mano')*
+- `BC37` = `=C49`  *(cached: 'A una mano')*
+- `BD37` = `=N49`  *(cached: 'A una mano')*
+- `BE37` = `=C58`  *(cached: 'A dos manos')*
+- `BF37` = `=N58`  *(cached: 'A dos manos')*
+- `C38` = `=IF(E35=0,"",VLOOKUP(E35,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `D38` = `=IF(E35=0,"",VLOOKUP(E35,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `E38` = `=IFERROR(IF(E35=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+J38*2+VLOOKUP(E35,Tabla_ArmasyEscudos,10,FALSE)+IF(F36=0,0,VLOOKUP(F36,Tabla_ArmasEnormes,6,FALSE)))+IF(Tabla_Desvío,DES,0)),"-")`  *(cached: None)*
+- `F38` = `=IF(E35=0,"",IF(Extensióndelauraalarma,5,0)+J38*2/5+VLOOKUP(E35,Tabla_ArmasyEscudos,11,FALSE)+IF(F36=0,0,VLOOKUP(F36,Tabla_ArmasEnormes,7,FALSE))+IF(FUE=0,0,VLOOKUP(FUE,Tabla_Fuerza,2))+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `G38` = `=IFERROR(IF(E35=0,"",IF(E35="Ophiucos",0,MAX(IF(OR(ISNUMBER(FIND("Virgo",E35)),ISNUMBER(FIND("Umbra",E35))),0,J38)*10,0))+VLOOKUP(E35,Tabla_ArmasyEscudos,12,FALSE)),"-")`  *(cached: None)*
+- `K38` = `=IFERROR(IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(E35,Tabla_ArmasyEscudos,8,0))),"Turno esp: ","Turno base: ")&VLOOKUP(E35,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(F36,Tabla_ArmasEnormes,3,FALSE),IF(OR(F36="Enorme",F36="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `N38` = `=IF(P35=0,"",VLOOKUP(P35,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `O38` = `=IF(P35=0,"",VLOOKUP(P35,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `P38` = `=IFERROR(IF(P35=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+U38*2+VLOOKUP(P35,Tabla_ArmasyEscudos,10,FALSE)+IF(Q36=0,0,VLOOKUP(Q36,Tabla_ArmasEnormes,6,FALSE)))+IF(Tabla_Desvío,DES,0)),"-")`  *(cached: None)*
+- `Q38` = `=IF(P35=0,"",IF(Extensióndelauraalarma,5,0)+U38*2/5+VLOOKUP(P35,Tabla_ArmasyEscudos,11,FALSE)+IF(Q36=0,0,VLOOKUP(Q36,Tabla_ArmasEnormes,7,FALSE))+IF(FUE=0,0,VLOOKUP(FUE,Tabla_Fuerza,2))+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `R38` = `=IFERROR(IF(P35=0,"",IF(P35="Ophiucos",0,MAX(IF(OR(ISNUMBER(FIND("Virgo",P35)),ISNUMBER(FIND("Umbra",P35))),0,U38)*10,0))+VLOOKUP(P35,Tabla_ArmasyEscudos,12,FALSE)),"-")`  *(cached: None)*
+- `V38` = `=IFERROR(IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(P35,Tabla_ArmasyEscudos,8,0))),"Turno esp: ","Turno base: ")&VLOOKUP(P35,Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(Q36,Tabla_ArmasEnormes,3,FALSE),-40,0),0),"")`  *(cached: None)*
+- `AB38` = `=IF(PDs!$AD66=0,"",PDs!$AD66)`  *(cached: None)*
+- `AF38` = `=IFERROR(VLOOKUP(AB38,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ38` = `=IF(AB38="",0,VLOOKUP(AB38,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW38` = `=IF(COUNTIF($R$22:$T$25,Tablas!A$1&". "&AW30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!A$1&". "&AW30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `AX38` = `=IF(COUNTIF($R$22:$T$25,Tablas!B$1&". "&AX30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!B$1&". "&AX30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `AY38` = `=IF(COUNTIF($R$22:$T$25,Tablas!C$1&". "&AY30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!C$1&". "&AY30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `AZ38` = `=IF(COUNTIF($R$22:$T$25,Tablas!D$1&". "&AZ30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!D$1&". "&AZ30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `BA38` = `=IF(COUNTIF($R$22:$T$25,Tablas!E$1&". "&BA30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!E$1&". "&BA30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `BB38` = `=IF(COUNTIF($R$22:$T$25,Tablas!F$1&". "&BB30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!F$1&". "&BB30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `BC38` = `=IF(COUNTIF($R$22:$T$25,Tablas!G$1&". "&BC30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!G$1&". "&BC30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `BD38` = `=IF(COUNTIF($R$22:$T$25,Tablas!H$1&". "&BD30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!H$1&". "&BD30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `BE38` = `=IF(COUNTIF($R$22:$T$25,Tablas!I$1&". "&BE30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!I$1&". "&BE30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `BF38` = `=IF(COUNTIF($R$22:$T$25,Tablas!J$1&". "&BF30)>0,"Hábil",IF(COUNTIF($U$22:$W$25,Tablas!J$1&". "&BF30)>0,"Torpe","Única"))`  *(cached: 'Única')*
+- `C39` = `=IF(E35=0,"",E40)`  *(cached: None)*
+- `J39` = `=IF(F36=0,IF(J38<=0,"","TA defensor: -"&J38/5),IF(Tamaño<VLOOKUP(F36,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(J38<=0,"","TA defensor: -"&J38/5)))`  *(cached: None)*
+- `K39` = `=IFERROR("FUE min: "&VLOOKUP(E35,Tabla_ArmasyEscudos,IF(C35="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(F36,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `N39` = `=IF(P35=0,"",P40)`  *(cached: None)*
+- `U39` = `=IF(Q36=0,IF(U38<=0,"","TA defensor: -"&U38/5),IF(Tamaño<VLOOKUP(Q36,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(U38<=0,"","TA defensor: -"&U38/5)))`  *(cached: None)*
+- `V39` = `=IFERROR("FUE min: "&VLOOKUP(P35,Tabla_ArmasyEscudos,IF(N35="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(Q36,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `AB39` = `=IF(PDs!$AD67=0,"",PDs!$AD67)`  *(cached: None)*
+- `AF39` = `=IFERROR(VLOOKUP(AB39,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ39` = `=IF(AB39="",0,VLOOKUP(AB39,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW39` = `=IFERROR(LEFT(VLOOKUP(Tablas!A$1&". "&AW$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!A$1&". "&AW$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `AX39` = `=IFERROR(LEFT(VLOOKUP(Tablas!B$1&". "&AX$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!B$1&". "&AX$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `AY39` = `=IFERROR(LEFT(VLOOKUP(Tablas!C$1&". "&AY$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!C$1&". "&AY$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `AZ39` = `=IFERROR(LEFT(VLOOKUP(Tablas!D$1&". "&AZ$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!D$1&". "&AZ$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `BA39` = `=IFERROR(LEFT(VLOOKUP(Tablas!E$1&". "&BA$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!E$1&". "&BA$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `BB39` = `=IFERROR(LEFT(VLOOKUP(Tablas!F$1&". "&BB$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!F$1&". "&BB$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `BC39` = `=IFERROR(LEFT(VLOOKUP(Tablas!G$1&". "&BC$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!G$1&". "&BC$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `BD39` = `=IFERROR(LEFT(VLOOKUP(Tablas!H$1&". "&BD$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!H$1&". "&BD$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `BE39` = `=IFERROR(LEFT(VLOOKUP(Tablas!I$1&". "&BE$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!I$1&". "&BE$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `BF39` = `=IFERROR(LEFT(VLOOKUP(Tablas!J$1&". "&BF$30,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(Tablas!J$1&". "&BF$30,$R$22:$W$25,4,FALSE))-1),"-")`  *(cached: '-')*
+- `D40` = `=IF(ISNUMBER(SEARCH("XXX",C40)),SUBSTITUTE(C40,"XXX",MAX(0,VLOOKUP(E35,Tabla_ArmasyEscudos,17,FALSE)+IF(FUE<3,-30,VLOOKUP(FUE,Tabla_AlcanceFUE,2)))),SUBSTITUTE(SUBSTITUTE(C40,"Arma natural a distancia disparada",F40),"Arma natural a distancia",F40))`  *(cached: '#N/A')*
+- `E40` = `=SUBSTITUTE(IF(VLOOKUP(E35,Tabla_ArmasyEscudos,17,FALSE)<>"-",D40,C40),"(FUE "&G40&")","(FUE "&G40+J38/5&")")`  *(cached: '#N/A')*
+- `F40` = `=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,"Armas naturales"),Tablas!$P$256>0,Raza="Jayán",Raza="Daimah",AND(Raza="Tuan Dalyr",Personalización!$AQ$28>-1),Nephilim="Nephilim Turak",Raza="Turak",AND(Raza="Ebudan",SueAman="Conseguido"))),"Armas naturales cuerpo a cuerpo no disponibles","")`  *(cached: 'Armas naturales cuerpo a cuerpo no disponibles')*
+- `G40` = `=IFERROR(MID(C40,SEARCH("(FUE ",C40)+5,SEARCH(")",C40,SEARCH("(FUE ",C40))-SEARCH("(FUE ",C40)-5),0)`  *(cached: 0)*
+- `O40` = `=IF(ISNUMBER(SEARCH("XXX",N40)),SUBSTITUTE(N40,"XXX",MAX(0,VLOOKUP(P35,Tabla_ArmasyEscudos,17,FALSE)+IF(FUE<3,-30,VLOOKUP(FUE,Tabla_AlcanceFUE,2)))),SUBSTITUTE(SUBSTITUTE(N40,"Arma natural a distancia disparada",Q40),"Arma natural a distancia",Q40))`  *(cached: '#N/A')*
+- `P40` = `=SUBSTITUTE(IF(VLOOKUP(P35,Tabla_ArmasyEscudos,17,FALSE)<>"-",O40,N40),"(FUE "&R40&")","(FUE "&R40+U38/5&")")`  *(cached: '#N/A')*
+- `Q40` = `=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,"Armas naturales"),Tablas!$P$256>0,Raza="Jayán",Raza="Daimah",AND(Raza="Tuan Dalyr",Personalización!$AQ$28>-1),Nephilim="Nephilim Turak",Raza="Turak",AND(Raza="Ebudan",SueAman="Conseguido"))),"Armas naturales cuerpo a cuerpo no disponibles","")`  *(cached: 'Armas naturales cuerpo a cuerpo no disponibles')*
+- `R40` = `=IFERROR(MID(N40,SEARCH("(FUE ",N40)+5,SEARCH(")",N40,SEARCH("(FUE ",N40))-SEARCH("(FUE ",N40)-5),0)`  *(cached: 0)*
+- `AB40` = `=IF(PDs!$AD68=0,"",PDs!$AD68)`  *(cached: None)*
+- `AF40` = `=IFERROR(VLOOKUP(AB40,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ40` = `=IF(AB40="",0,VLOOKUP(AB40,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(AW30,Tabla_ArmasyEscudos,8,0))),0,-20)+AW$31+VLOOKUP(AW$30,Tabla_ArmasyEscudos,3,FALSE)+IF(AW$33=0,0,IF(Tamaño<VLOOKUP(AW$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AW29),6,1),IF(ISEVEN(AW29),AW29-1,AW29))`  *(cached: '#N/A')*
+- `AX40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(AX30,Tabla_ArmasyEscudos,8,0))),0,-20)+AX$31+VLOOKUP(AX$30,Tabla_ArmasyEscudos,3,FALSE)+IF(AX$33=0,0,IF(Tamaño<VLOOKUP(AX$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AX29),6,1),IF(ISEVEN(AX29),AX29-1,AX29))`  *(cached: '#N/A')*
+- `AY40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(AY30,Tabla_ArmasyEscudos,8,0))),0,-20)+AY$31+VLOOKUP(AY$30,Tabla_ArmasyEscudos,3,FALSE)+IF(AY$33=0,0,IF(Tamaño<VLOOKUP(AY$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AY29),6,1),IF(ISEVEN(AY29),AY29-1,AY29))`  *(cached: '#N/A')*
+- `AZ40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(AZ30,Tabla_ArmasyEscudos,8,0))),0,-20)+AZ$31+VLOOKUP(AZ$30,Tabla_ArmasyEscudos,3,FALSE)+IF(AZ$33=0,0,IF(Tamaño<VLOOKUP(AZ$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AZ29),6,1),IF(ISEVEN(AZ29),AZ29-1,AZ29))`  *(cached: '#N/A')*
+- `BA40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(BA30,Tabla_ArmasyEscudos,8,0))),0,-20)+BA$31+VLOOKUP(BA$30,Tabla_ArmasyEscudos,3,FALSE)+IF(BA$33=0,0,IF(Tamaño<VLOOKUP(BA$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BA29),6,1),IF(ISEVEN(BA29),BA29-1,BA29))`  *(cached: '#N/A')*
+- `BB40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(BB30,Tabla_ArmasyEscudos,8,0))),0,-20)+BB$31+VLOOKUP(BB$30,Tabla_ArmasyEscudos,3,FALSE)+IF(BB$33=0,0,IF(Tamaño<VLOOKUP(BB$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BB29),6,1),IF(ISEVEN(BB29),BB29-1,BB29))`  *(cached: '#N/A')*
+- `BC40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(BC30,Tabla_ArmasyEscudos,8,0))),0,-20)+BC$31+VLOOKUP(BC$30,Tabla_ArmasyEscudos,3,FALSE)+IF(BC$33=0,0,IF(Tamaño<VLOOKUP(BC$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BC29),6,1),IF(ISEVEN(BC29),BC29-1,BC29))`  *(cached: '#N/A')*
+- `BD40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(BD30,Tabla_ArmasyEscudos,8,0))),0,-20)+BD$31+VLOOKUP(BD$30,Tabla_ArmasyEscudos,3,FALSE)+IF(BD$33=0,0,IF(Tamaño<VLOOKUP(BD$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BD29),6,1),IF(ISEVEN(BD29),BD29-1,BD29))`  *(cached: '#N/A')*
+- `BE40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(BE30,Tabla_ArmasyEscudos,8,0))),0,-20)+BE$31+VLOOKUP(BE$30,Tabla_ArmasyEscudos,3,FALSE)+IF(BE$33=0,0,IF(Tamaño<VLOOKUP(BE$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BE29),6,1),IF(ISEVEN(BE29),BE29-1,BE29))`  *(cached: '#N/A')*
+- `BF40` = `=Turno_Nat_final+IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(BF30,Tabla_ArmasyEscudos,8,0))),0,-20)+BF$31+VLOOKUP(BF$30,Tabla_ArmasyEscudos,3,FALSE)+IF(BF$33=0,0,IF(Tamaño<VLOOKUP(BF$33,Tabla_ArmasEnormes,3,FALSE),-40,0))+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BF29),6,1),IF(ISEVEN(BF29),BF29-1,BF29))`  *(cached: '#N/A')*
+- `D41` = `=E42&IF(COUNTIF($R$22:$T$25,C41&" "&E42)>0,IFERROR(" y"&MID(VLOOKUP(C41&" "&E42,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(C41&" "&E42,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `O41` = `=P42&IF(COUNTIF($R$22:$T$25,N41&" "&P42)>0,IFERROR(" y"&MID(VLOOKUP(N41&" "&P42,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(N41&" "&P42,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `AB41` = `=IF(PDs!$AD69=0,"",PDs!$AD69)`  *(cached: None)*
+- `AF41` = `=IFERROR(VLOOKUP(AB41,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ41` = `=IF(AB41="",0,VLOOKUP(AB41,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW41` = `=IF(AW39="-",IF(AW38="Torpe","X",AW40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,AW39),Tabla_ArmasyEscudos,8,0))),AW40+VLOOKUP(INDEX(Tabla_Combate,1,AW39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,AW39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(AW40,INDEX(Tabla_Combate,$AT$40,AW39))+IF(OR(AW30=INDEX(Tabla_Combate,1,AW39),VLOOKUP(AW30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,AW39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(AW30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `AX41` = `=IF(AX39="-",IF(AX38="Torpe","X",AX40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,AX39),Tabla_ArmasyEscudos,8,0))),AX40+VLOOKUP(INDEX(Tabla_Combate,1,AX39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,AX39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(AX40,INDEX(Tabla_Combate,$AT$40,AX39))+IF(OR(AX30=INDEX(Tabla_Combate,1,AX39),VLOOKUP(AX30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,AX39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(AX30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `AY41` = `=IF(AY39="-",IF(AY38="Torpe","X",AY40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,AY39),Tabla_ArmasyEscudos,8,0))),AY40+VLOOKUP(INDEX(Tabla_Combate,1,AY39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,AY39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(AY40,INDEX(Tabla_Combate,$AT$40,AY39))+IF(OR(AY30=INDEX(Tabla_Combate,1,AY39),VLOOKUP(AY30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,AY39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(AY30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `AZ41` = `=IF(AZ39="-",IF(AZ38="Torpe","X",AZ40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,AZ39),Tabla_ArmasyEscudos,8,0))),AZ40+VLOOKUP(INDEX(Tabla_Combate,1,AZ39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,AZ39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(AZ40,INDEX(Tabla_Combate,$AT$40,AZ39))+IF(OR(AZ30=INDEX(Tabla_Combate,1,AZ39),VLOOKUP(AZ30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,AZ39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(AZ30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `BA41` = `=IF(BA39="-",IF(BA38="Torpe","X",BA40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,BA39),Tabla_ArmasyEscudos,8,0))),BA40+VLOOKUP(INDEX(Tabla_Combate,1,BA39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,BA39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(BA40,INDEX(Tabla_Combate,$AT$40,BA39))+IF(OR(BA30=INDEX(Tabla_Combate,1,BA39),VLOOKUP(BA30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,BA39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(BA30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `BB41` = `=IF(BB39="-",IF(BB38="Torpe","X",BB40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,BB39),Tabla_ArmasyEscudos,8,0))),BB40+VLOOKUP(INDEX(Tabla_Combate,1,BB39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,BB39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(BB40,INDEX(Tabla_Combate,$AT$40,BB39))+IF(OR(BB30=INDEX(Tabla_Combate,1,BB39),VLOOKUP(BB30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,BB39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(BB30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `BC41` = `=IF(BC39="-",IF(BC38="Torpe","X",BC40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,BC39),Tabla_ArmasyEscudos,8,0))),BC40+VLOOKUP(INDEX(Tabla_Combate,1,BC39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,BC39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(BC40,INDEX(Tabla_Combate,$AT$40,BC39))+IF(OR(BC30=INDEX(Tabla_Combate,1,BC39),VLOOKUP(BC30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,BC39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(BC30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `BD41` = `=IF(BD39="-",IF(BD38="Torpe","X",BD40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,BD39),Tabla_ArmasyEscudos,8,0))),BD40+VLOOKUP(INDEX(Tabla_Combate,1,BD39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,BD39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(BD40,INDEX(Tabla_Combate,$AT$40,BD39))+IF(OR(BD30=INDEX(Tabla_Combate,1,BD39),VLOOKUP(BD30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,BD39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(BD30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `BE41` = `=IF(BE39="-",IF(BE38="Torpe","X",BE40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,BE39),Tabla_ArmasyEscudos,8,0))),BE40+VLOOKUP(INDEX(Tabla_Combate,1,BE39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,BE39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(BE40,INDEX(Tabla_Combate,$AT$40,BE39))+IF(OR(BE30=INDEX(Tabla_Combate,1,BE39),VLOOKUP(BE30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,BE39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(BE30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `BF41` = `=IF(BF39="-",IF(BF38="Torpe","X",BF40),IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(INDEX(Tabla_Combate,1,BF39),Tabla_ArmasyEscudos,8,0))),BF40+VLOOKUP(INDEX(Tabla_Combate,1,BF39),Tabla_ArmasyEscudos,3,FALSE)+IFERROR(IF(Tamaño<VLOOKUP(INDEX(Tabla_Combate,4,BF39),Tabla_ArmasEnormes,3,FALSE),-40,0),0),MIN(BF40,INDEX(Tabla_Combate,$AT$40,BF39))+IF(OR(BF30=INDEX(Tabla_Combate,1,BF39),VLOOKUP(BF30,Tabla_ArmasyEscudos,21,FALSE)=VLOOKUP(INDEX(Tabla_Combate,1,BF39),Tabla_ArmasyEscudos,21,FALSE)),IF(VLOOKUP(BF30,Tabla_ArmasyEscudos,3,FALSE)>=0,-10,-20),0)))`  *(cached: '#N/A')*
+- `AB42` = `=IF(PDs!$AD70=0,"",PDs!$AD70)`  *(cached: None)*
+- `AF42` = `=IFERROR(VLOOKUP(AB42,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ42` = `=IF(AB42="",0,VLOOKUP(AB42,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(AW30,ArmasAM)),ArmasAM_HA))+VLOOKUP(AW32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",AW30)),0,AW31)+MIN(0,10*(FUE-VLOOKUP(AW30,Tabla_ArmasyEscudos,IF(AW37="A dos manos",5,4),FALSE)-IF(AW33=0,0,VLOOKUP(AW33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(AW30=Arma_Desarrollada,0,-30),0)+IF(AW38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(AW30="Lanza",AW30="Vara"),AW37="A una mano"),-10,0)+IFERROR(VLOOKUP(AW30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AW$29),7,2),IF(ISEVEN(AW$29),AW$29-1,AW$29))`  *(cached: '#N/A')*
+- `AX42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(AX30,ArmasAM)),ArmasAM_HA))+VLOOKUP(AX32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",AX30)),0,AX31)+MIN(0,10*(FUE-VLOOKUP(AX30,Tabla_ArmasyEscudos,IF(AX37="A dos manos",5,4),FALSE)-IF(AX33=0,0,VLOOKUP(AX33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(AX30=Arma_Desarrollada,0,-30),0)+IF(AX38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(AX30="Lanza",AX30="Vara"),AX37="A una mano"),-10,0)+IFERROR(VLOOKUP(AX30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AX$29),7,2),IF(ISEVEN(AX$29),AX$29-1,AX$29))`  *(cached: '#N/A')*
+- `AY42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(AY30,ArmasAM)),ArmasAM_HA))+VLOOKUP(AY32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",AY30)),0,AY31)+MIN(0,10*(FUE-VLOOKUP(AY30,Tabla_ArmasyEscudos,IF(AY37="A dos manos",5,4),FALSE)-IF(AY33=0,0,VLOOKUP(AY33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(AY30=Arma_Desarrollada,0,-30),0)+IF(AY38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(AY30="Lanza",AY30="Vara"),AY37="A una mano"),-10,0)+IFERROR(VLOOKUP(AY30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AY$29),7,2),IF(ISEVEN(AY$29),AY$29-1,AY$29))`  *(cached: '#N/A')*
+- `AZ42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(AZ30,ArmasAM)),ArmasAM_HA))+VLOOKUP(AZ32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",AZ30)),0,AZ31)+MIN(0,10*(FUE-VLOOKUP(AZ30,Tabla_ArmasyEscudos,IF(AZ37="A dos manos",5,4),FALSE)-IF(AZ33=0,0,VLOOKUP(AZ33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(AZ30=Arma_Desarrollada,0,-30),0)+IF(AZ38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(AZ30="Lanza",AZ30="Vara"),AZ37="A una mano"),-10,0)+IFERROR(VLOOKUP(AZ30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AZ$29),7,2),IF(ISEVEN(AZ$29),AZ$29-1,AZ$29))`  *(cached: '#N/A')*
+- `BA42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(BA30,ArmasAM)),ArmasAM_HA))+VLOOKUP(BA32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",BA30)),0,BA31)+MIN(0,10*(FUE-VLOOKUP(BA30,Tabla_ArmasyEscudos,IF(BA37="A dos manos",5,4),FALSE)-IF(BA33=0,0,VLOOKUP(BA33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(BA30=Arma_Desarrollada,0,-30),0)+IF(BA38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(BA30="Lanza",BA30="Vara"),BA37="A una mano"),-10,0)+IFERROR(VLOOKUP(BA30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BA$29),7,2),IF(ISEVEN(BA$29),BA$29-1,BA$29))`  *(cached: '#N/A')*
+- `BB42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(BB30,ArmasAM)),ArmasAM_HA))+VLOOKUP(BB32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",BB30)),0,BB31)+MIN(0,10*(FUE-VLOOKUP(BB30,Tabla_ArmasyEscudos,IF(BB37="A dos manos",5,4),FALSE)-IF(BB33=0,0,VLOOKUP(BB33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(BB30=Arma_Desarrollada,0,-30),0)+IF(BB38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(BB30="Lanza",BB30="Vara"),BB37="A una mano"),-10,0)+IFERROR(VLOOKUP(BB30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BB$29),7,2),IF(ISEVEN(BB$29),BB$29-1,BB$29))`  *(cached: '#N/A')*
+- `BC42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(BC30,ArmasAM)),ArmasAM_HA))+VLOOKUP(BC32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",BC30)),0,BC31)+MIN(0,10*(FUE-VLOOKUP(BC30,Tabla_ArmasyEscudos,IF(BC37="A dos manos",5,4),FALSE)-IF(BC33=0,0,VLOOKUP(BC33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(BC30=Arma_Desarrollada,0,-30),0)+IF(BC38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(BC30="Lanza",BC30="Vara"),BC37="A una mano"),-10,0)+IFERROR(VLOOKUP(BC30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BC$29),7,2),IF(ISEVEN(BC$29),BC$29-1,BC$29))`  *(cached: '#N/A')*
+- `BD42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(BD30,ArmasAM)),ArmasAM_HA))+VLOOKUP(BD32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",BD30)),0,BD31)+MIN(0,10*(FUE-VLOOKUP(BD30,Tabla_ArmasyEscudos,IF(BD37="A dos manos",5,4),FALSE)-IF(BD33=0,0,VLOOKUP(BD33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(BD30=Arma_Desarrollada,0,-30),0)+IF(BD38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(BD30="Lanza",BD30="Vara"),BD37="A una mano"),-10,0)+IFERROR(VLOOKUP(BD30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BD$29),7,2),IF(ISEVEN(BD$29),BD$29-1,BD$29))`  *(cached: '#N/A')*
+- `BE42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(BE30,ArmasAM)),ArmasAM_HA))+VLOOKUP(BE32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",BE30)),0,BE31)+MIN(0,10*(FUE-VLOOKUP(BE30,Tabla_ArmasyEscudos,IF(BE37="A dos manos",5,4),FALSE)-IF(BE33=0,0,VLOOKUP(BE33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(BE30=Arma_Desarrollada,0,-30),0)+IF(BE38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(BE30="Lanza",BE30="Vara"),BE37="A una mano"),-10,0)+IFERROR(VLOOKUP(BE30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BE$29),7,2),IF(ISEVEN(BE$29),BE$29-1,BE$29))`  *(cached: '#N/A')*
+- `BF42` = `=HA_final-PDs!$X$25+MIN(50,PDs!$X$25+SUMPRODUCT(--ISNUMBER(SEARCH(BF30,ArmasAM)),ArmasAM_HA))+VLOOKUP(BF32,Tabla_ArmaDistinta,2)+IF(ISNUMBER(FIND("Virgo",BF30)),0,BF31)+MIN(0,10*(FUE-VLOOKUP(BF30,Tabla_ArmasyEscudos,IF(BF37="A dos manos",5,4),FALSE)-IF(BF33=0,0,VLOOKUP(BF33,Tabla_ArmasEnormes,4,FALSE))))+IF(Tablas!$H$526<0,IF(BF30=Arma_Desarrollada,0,-30),0)+IF(BF38="Torpe",IF(OR(Tablas!$H$1316>0,Tablas!$G$280>0),-10,-40),0)+IF(AND(OR(BF30="Lanza",BF30="Vara"),BF37="A una mano"),-10,0)+IFERROR(VLOOKUP(BF30,Tablas!$AI$829:$AR$838,5,0),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BF$29),7,2),IF(ISEVEN(BF$29),BF$29-1,BF$29))`  *(cached: '#N/A')*
+- `C43` = `=IF(E42=0,"",VLOOKUP(E42,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `J43` = `=IF(K43="-",0,IF(K43="Par",INDEX(Tabla_Combate,$AT$43,LEFT(C41,LEN(C41)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(C41,LEN(C41)-1))))`  *(cached: 0)*
+- `K43` = `=IF(IFERROR(VLOOKUP(INDEX(Tabla_Combate,$AT$30,LEFT(C41,LEN(C41)-1)),Tablas!$AI$829:$AU$838,12,0),FALSE),"-",IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(C41,LEN(C41)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(C41,LEN(C41)-1)),"Par","Esq"),"-"))`  *(cached: '-')*
+- `N43` = `=IF(P42=0,"",VLOOKUP(P42,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `U43` = `=IF(V43="-",0,IF(V43="Par",INDEX(Tabla_Combate,$AT$43,LEFT(N41,LEN(N41)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(N41,LEN(N41)-1))))`  *(cached: 0)*
+- `V43` = `=IF(IFERROR(VLOOKUP(INDEX(Tabla_Combate,$AT$30,LEFT(N41,LEN(N41)-1)),Tablas!$AI$829:$AU$838,12,0),FALSE),"-",IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(N41,LEN(N41)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(N41,LEN(N41)-1)),"Par","Esq"),"-"))`  *(cached: '-')*
+- `AB43` = `=IF(PDs!$AD71=0,"",PDs!$AD71)`  *(cached: None)*
+- `AF43` = `=IFERROR(VLOOKUP(AB43,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ43` = `=IF(AB43="",0,VLOOKUP(AB43,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(AW30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",AW30)),0,AW31)+VLOOKUP(AW30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(AW32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(AW30,Tabla_ArmasyEscudos,IF(AW37="A dos manos",5,4),FALSE)-IF(AW33=0,0,VLOOKUP(AW33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(AW30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AW$29),8,3),IF(ISEVEN(AW$29),AW$29-1,AW$29))`  *(cached: '#N/A')*
+- `AX43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(AX30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",AX30)),0,AX31)+VLOOKUP(AX30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(AX32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(AX30,Tabla_ArmasyEscudos,IF(AX37="A dos manos",5,4),FALSE)-IF(AX33=0,0,VLOOKUP(AX33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(AX30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AX$29),8,3),IF(ISEVEN(AX$29),AX$29-1,AX$29))`  *(cached: '#N/A')*
+- `AY43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(AY30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",AY30)),0,AY31)+VLOOKUP(AY30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(AY32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(AY30,Tabla_ArmasyEscudos,IF(AY37="A dos manos",5,4),FALSE)-IF(AY33=0,0,VLOOKUP(AY33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(AY30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AY$29),8,3),IF(ISEVEN(AY$29),AY$29-1,AY$29))`  *(cached: '#N/A')*
+- `AZ43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(AZ30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",AZ30)),0,AZ31)+VLOOKUP(AZ30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(AZ32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(AZ30,Tabla_ArmasyEscudos,IF(AZ37="A dos manos",5,4),FALSE)-IF(AZ33=0,0,VLOOKUP(AZ33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(AZ30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AZ$29),8,3),IF(ISEVEN(AZ$29),AZ$29-1,AZ$29))`  *(cached: '#N/A')*
+- `BA43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(BA30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",BA30)),0,BA31)+VLOOKUP(BA30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(BA32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(BA30,Tabla_ArmasyEscudos,IF(BA37="A dos manos",5,4),FALSE)-IF(BA33=0,0,VLOOKUP(BA33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(BA30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BA$29),8,3),IF(ISEVEN(BA$29),BA$29-1,BA$29))`  *(cached: '#N/A')*
+- `BB43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(BB30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",BB30)),0,BB31)+VLOOKUP(BB30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(BB32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(BB30,Tabla_ArmasyEscudos,IF(BB37="A dos manos",5,4),FALSE)-IF(BB33=0,0,VLOOKUP(BB33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(BB30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BB$29),8,3),IF(ISEVEN(BB$29),BB$29-1,BB$29))`  *(cached: '#N/A')*
+- `BC43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(BC30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",BC30)),0,BC31)+VLOOKUP(BC30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(BC32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(BC30,Tabla_ArmasyEscudos,IF(BC37="A dos manos",5,4),FALSE)-IF(BC33=0,0,VLOOKUP(BC33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(BC30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BC$29),8,3),IF(ISEVEN(BC$29),BC$29-1,BC$29))`  *(cached: '#N/A')*
+- `BD43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(BD30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",BD30)),0,BD31)+VLOOKUP(BD30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(BD32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(BD30,Tabla_ArmasyEscudos,IF(BD37="A dos manos",5,4),FALSE)-IF(BD33=0,0,VLOOKUP(BD33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(BD30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BD$29),8,3),IF(ISEVEN(BD$29),BD$29-1,BD$29))`  *(cached: '#N/A')*
+- `BE43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(BE30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",BE30)),0,BE31)+VLOOKUP(BE30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(BE32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(BE30,Tabla_ArmasyEscudos,IF(BE37="A dos manos",5,4),FALSE)-IF(BE33=0,0,VLOOKUP(BE33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(BE30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BE$29),8,3),IF(ISEVEN(BE$29),BE$29-1,BE$29))`  *(cached: '#N/A')*
+- `BF43` = `=HP_final-PDs!$X$26+MIN(50,PDs!$X$26+SUMPRODUCT(--ISNUMBER(SEARCH(BF30,ArmasAM)),ArmasAM_HP))+IF(ISNUMBER(FIND("Virgo",BF30)),0,BF31)+VLOOKUP(BF30,Tabla_ArmasyEscudos,13,FALSE)+VLOOKUP(BF32,Tabla_ArmaDistinta,2)+MIN(0,10*(FUE-VLOOKUP(BF30,Tabla_ArmasyEscudos,IF(BF37="A dos manos",5,4),FALSE)-IF(BF33=0,0,VLOOKUP(BF33,Tabla_ArmasEnormes,4,FALSE))))-IF(Tablas!$H$526<0,IF(BF30=Arma_Desarrollada,0,30),0)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BF$29),8,3),IF(ISEVEN(BF$29),BF$29-1,BF$29))`  *(cached: '#N/A')*
+- `AB44` = `=IF(PDs!$AD72=0,"",PDs!$AD72)`  *(cached: None)*
+- `AF44` = `=IFERROR(VLOOKUP(AB44,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ44` = `=IF(AB44="",0,VLOOKUP(AB44,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW44`..`BF44` (x10: AW44, AX44, AY44, AZ44, BA44, BB44, BC44, BD44...) = `=HE_final-PDs!$X$27+MIN(50,PDs!$X$27+SUMPRODUCT(--ISNUMBER(SEARCH(AW30,ArmasAM)),ArmasAM_HE))+VLOOKUP(AW30,Tabla_ArmasyEscudos,14,FALSE)+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AW$29),8,3),IF(ISEVEN(AW$29),AW$29-1,AW$29))`  *(cached: '#N/A')*
+- `C45` = `=IF(E42=0,"",VLOOKUP(E42,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `D45` = `=IF(E42=0,"",VLOOKUP(E42,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `E45` = `=IFERROR(IF(E42=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+J45*2+VLOOKUP(E42,Tabla_ArmasyEscudos,10,FALSE)+IF(F43=0,0,VLOOKUP(F43,Tabla_ArmasEnormes,6,FALSE)))+IF(Tabla_Desvío,DES,0)),"-")`  *(cached: None)*
+- `F45` = `=IF(E42=0,"",IF(Extensióndelauraalarma,5,0)+J45*2/5+VLOOKUP(E42,Tabla_ArmasyEscudos,11,FALSE)+IF(F43=0,0,VLOOKUP(F43,Tabla_ArmasEnormes,7,FALSE))+IF(FUE=0,0,VLOOKUP(FUE,Tabla_Fuerza,2))+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `G45` = `=IFERROR(IF(E42=0,"",IF(E42="Ophiucos",0,MAX(IF(OR(ISNUMBER(FIND("Virgo",E42)),ISNUMBER(FIND("Umbra",E42))),0,J45)*10,0))+VLOOKUP(E42,Tabla_ArmasyEscudos,12,FALSE)),"-")`  *(cached: None)*
+- `K45` = `=IFERROR(IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(E42,Tabla_ArmasyEscudos,8,0))),"Turno esp: ","Turno base: ")&VLOOKUP(E42,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(F43,Tabla_ArmasEnormes,3,FALSE),IF(OR(F43="Enorme",F43="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `N45` = `=IF(P42=0,"",VLOOKUP(P42,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `O45` = `=IF(P42=0,"",VLOOKUP(P42,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `P45` = `=IFERROR(IF(P42=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+U45*2+VLOOKUP(P42,Tabla_ArmasyEscudos,10,FALSE)+IF(Q43=0,0,VLOOKUP(Q43,Tabla_ArmasEnormes,6,FALSE)))+IF(Tabla_Desvío,DES,0)),"-")`  *(cached: None)*
+- `Q45` = `=IF(P42=0,"",IF(Extensióndelauraalarma,5,0)+U45*2/5+VLOOKUP(P42,Tabla_ArmasyEscudos,11,FALSE)+IF(Q43=0,0,VLOOKUP(Q43,Tabla_ArmasEnormes,7,FALSE))+IF(FUE=0,0,VLOOKUP(FUE,Tabla_Fuerza,2))+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `R45` = `=IFERROR(IF(P42=0,"",IF(P42="Ophiucos",0,MAX(IF(OR(ISNUMBER(FIND("Virgo",P42)),ISNUMBER(FIND("Umbra",P42))),0,U45)*10,0))+VLOOKUP(P42,Tabla_ArmasyEscudos,12,FALSE)),"-")`  *(cached: None)*
+- `V45` = `=IFERROR(IF(ISNUMBER(SEARCH("Escudo",VLOOKUP(P42,Tabla_ArmasyEscudos,8,0))),"Turno esp: ","Turno base: ")&VLOOKUP(P42,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(Q43,Tabla_ArmasEnormes,3,FALSE),IF(OR(Q43="Enorme",Q43="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `AB45` = `=IF(PDs!$AD73=0,"",PDs!$AD73)`  *(cached: None)*
+- `AF45` = `=IFERROR(VLOOKUP(AB45,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ45` = `=IF(AB45="",0,VLOOKUP(AB45,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW45`..`BF45` (x10: AW45, AX45, AY45, AZ45, BA45, BB45, BC45, BD45...) = `=VLOOKUP(AW30,Tabla_ArmasyEscudos,18,FALSE)`  *(cached: '#N/A')*
+- `C46` = `=IF(E42=0,"",E47)`  *(cached: None)*
+- `J46` = `=IF(F43=0,IF(J45<=0,"","TA defensor: -"&J45/5),IF(Tamaño<VLOOKUP(F43,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(J45<=0,"","TA defensor: -"&J45/5)))`  *(cached: None)*
+- `K46` = `=IFERROR("FUE min: "&VLOOKUP(E42,Tabla_ArmasyEscudos,IF(C42="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(F43,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `N46` = `=IF(P42=0,"",P47)`  *(cached: None)*
+- `U46` = `=IF(Q43=0,IF(U45<=0,"","TA defensor: -"&U45/5),IF(Tamaño<VLOOKUP(Q43,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(U45<=0,"","TA defensor: -"&U45/5)))`  *(cached: None)*
+- `V46` = `=IFERROR("FUE min: "&VLOOKUP(P42,Tabla_ArmasyEscudos,IF(N42="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(Q43,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `AB46` = `=IF(PDs!$AD74=0,"",PDs!$AD74)`  *(cached: None)*
+- `AF46` = `=IFERROR(VLOOKUP(AB46,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ46` = `=IF(AB46="",0,VLOOKUP(AB46,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW46` = `=FLOOR((VLOOKUP(AW30,Tabla_ArmasyEscudos,2,FALSE)+IF(AW34="-",0,VLOOKUP(AW34,Tabla_ArmasyEscudos,2,FALSE)))*IF(AW33=0,1,VLOOKUP(AW33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(AW34="-",VLOOKUP(AW30,Tabla_ArmasyEscudos,22,FALSE)*IF(AW37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",AW30)),0,AW31),IF(AW45=0,VLOOKUP(AW30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(AW45+AW31/5,Tabla_BonoStats,2,FALSE))+2*AW35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AW$29),9,4),IF(ISEVEN(AW$29),AW$29-1,AW$29))`  *(cached: '#N/A')*
+- `AX46` = `=FLOOR((VLOOKUP(AX30,Tabla_ArmasyEscudos,2,FALSE)+IF(AX34="-",0,VLOOKUP(AX34,Tabla_ArmasyEscudos,2,FALSE)))*IF(AX33=0,1,VLOOKUP(AX33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(AX34="-",VLOOKUP(AX30,Tabla_ArmasyEscudos,22,FALSE)*IF(AX37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",AX30)),0,AX31),IF(AX45=0,VLOOKUP(AX30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(AX45+AX31/5,Tabla_BonoStats,2,FALSE))+2*AX35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AX$29),9,4),IF(ISEVEN(AX$29),AX$29-1,AX$29))`  *(cached: '#N/A')*
+- `AY46` = `=FLOOR((VLOOKUP(AY30,Tabla_ArmasyEscudos,2,FALSE)+IF(AY34="-",0,VLOOKUP(AY34,Tabla_ArmasyEscudos,2,FALSE)))*IF(AY33=0,1,VLOOKUP(AY33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(AY34="-",VLOOKUP(AY30,Tabla_ArmasyEscudos,22,FALSE)*IF(AY37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",AY30)),0,AY31),IF(AY45=0,VLOOKUP(AY30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(AY45+AY31/5,Tabla_BonoStats,2,FALSE))+2*AY35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AY$29),9,4),IF(ISEVEN(AY$29),AY$29-1,AY$29))`  *(cached: '#N/A')*
+- `AZ46` = `=FLOOR((VLOOKUP(AZ30,Tabla_ArmasyEscudos,2,FALSE)+IF(AZ34="-",0,VLOOKUP(AZ34,Tabla_ArmasyEscudos,2,FALSE)))*IF(AZ33=0,1,VLOOKUP(AZ33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(AZ34="-",VLOOKUP(AZ30,Tabla_ArmasyEscudos,22,FALSE)*IF(AZ37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",AZ30)),0,AZ31),IF(AZ45=0,VLOOKUP(AZ30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(AZ45+AZ31/5,Tabla_BonoStats,2,FALSE))+2*AZ35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(AZ$29),9,4),IF(ISEVEN(AZ$29),AZ$29-1,AZ$29))`  *(cached: '#N/A')*
+- `BA46` = `=FLOOR((VLOOKUP(BA30,Tabla_ArmasyEscudos,2,FALSE)+IF(BA34="-",0,VLOOKUP(BA34,Tabla_ArmasyEscudos,2,FALSE)))*IF(BA33=0,1,VLOOKUP(BA33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(BA34="-",VLOOKUP(BA30,Tabla_ArmasyEscudos,22,FALSE)*IF(BA37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",BA30)),0,BA31),IF(BA45=0,VLOOKUP(BA30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(BA45+BA31/5,Tabla_BonoStats,2,FALSE))+2*BA35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BA$29),9,4),IF(ISEVEN(BA$29),BA$29-1,BA$29))`  *(cached: '#N/A')*
+- `BB46` = `=FLOOR((VLOOKUP(BB30,Tabla_ArmasyEscudos,2,FALSE)+IF(BB34="-",0,VLOOKUP(BB34,Tabla_ArmasyEscudos,2,FALSE)))*IF(BB33=0,1,VLOOKUP(BB33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(BB34="-",VLOOKUP(BB30,Tabla_ArmasyEscudos,22,FALSE)*IF(BB37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",BB30)),0,BB31),IF(BB45=0,VLOOKUP(BB30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(BB45+BB31/5,Tabla_BonoStats,2,FALSE))+2*BB35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BB$29),9,4),IF(ISEVEN(BB$29),BB$29-1,BB$29))`  *(cached: '#N/A')*
+- `BC46` = `=FLOOR((VLOOKUP(BC30,Tabla_ArmasyEscudos,2,FALSE)+IF(BC34="-",0,VLOOKUP(BC34,Tabla_ArmasyEscudos,2,FALSE)))*IF(BC33=0,1,VLOOKUP(BC33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(BC34="-",VLOOKUP(BC30,Tabla_ArmasyEscudos,22,FALSE)*IF(BC37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",BC30)),0,BC31),IF(BC45=0,VLOOKUP(BC30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(BC45+BC31/5,Tabla_BonoStats,2,FALSE))+2*BC35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BC$29),9,4),IF(ISEVEN(BC$29),BC$29-1,BC$29))`  *(cached: '#N/A')*
+- `BD46` = `=FLOOR((VLOOKUP(BD30,Tabla_ArmasyEscudos,2,FALSE)+IF(BD34="-",0,VLOOKUP(BD34,Tabla_ArmasyEscudos,2,FALSE)))*IF(BD33=0,1,VLOOKUP(BD33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(BD34="-",VLOOKUP(BD30,Tabla_ArmasyEscudos,22,FALSE)*IF(BD37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",BD30)),0,BD31),IF(BD45=0,VLOOKUP(BD30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(BD45+BD31/5,Tabla_BonoStats,2,FALSE))+2*BD35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BD$29),9,4),IF(ISEVEN(BD$29),BD$29-1,BD$29))`  *(cached: '#N/A')*
+- `BE46` = `=FLOOR((VLOOKUP(BE30,Tabla_ArmasyEscudos,2,FALSE)+IF(BE34="-",0,VLOOKUP(BE34,Tabla_ArmasyEscudos,2,FALSE)))*IF(BE33=0,1,VLOOKUP(BE33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(BE34="-",VLOOKUP(BE30,Tabla_ArmasyEscudos,22,FALSE)*IF(BE37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",BE30)),0,BE31),IF(BE45=0,VLOOKUP(BE30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(BE45+BE31/5,Tabla_BonoStats,2,FALSE))+2*BE35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BE$29),9,4),IF(ISEVEN(BE$29),BE$29-1,BE$29))`  *(cached: '#N/A')*
+- `BF46` = `=FLOOR((VLOOKUP(BF30,Tabla_ArmasyEscudos,2,FALSE)+IF(BF34="-",0,VLOOKUP(BF34,Tabla_ArmasyEscudos,2,FALSE)))*IF(BF33=0,1,VLOOKUP(BF33,Tabla_ArmasEnormes,5,FALSE)),5)+IF(BF34="-",VLOOKUP(BF30,Tabla_ArmasyEscudos,22,FALSE)*IF(BF37="A dos manos",2,1)+2*IF(ISNUMBER(FIND("Virgo",BF30)),0,BF31),IF(BF45=0,VLOOKUP(BF30,Tabla_ArmasyEscudos,22,FALSE),VLOOKUP(BF45+BF31/5,Tabla_BonoStats,2,FALSE))+2*BF35)+IF(DañoIncrementado,10,0)+IF(Extensióndelauraalarma,10,0)+Tablas!$K$1780+INDEX(Personalización!$AA$7:$AJ$15,IF(ISEVEN(BF$29),9,4),IF(ISEVEN(BF$29),BF$29-1,BF$29))`  *(cached: '#N/A')*
+- `D47` = `=IF(ISNUMBER(SEARCH("XXX",C47)),SUBSTITUTE(C47,"XXX",MAX(0,VLOOKUP(E42,Tabla_ArmasyEscudos,17,FALSE)+IF(FUE<3,-30,VLOOKUP(FUE,Tabla_AlcanceFUE,2)))),SUBSTITUTE(SUBSTITUTE(C47,"Arma natural a distancia disparada",F47),"Arma natural a distancia",F47))`  *(cached: '#N/A')*
+- `E47` = `=SUBSTITUTE(IF(VLOOKUP(E42,Tabla_ArmasyEscudos,17,FALSE)<>"-",D47,C47),"(FUE "&G47&")","(FUE "&G47+J45/5&")")`  *(cached: '#N/A')*
+- `F47` = `=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,"Armas naturales"),Tablas!$P$256>0,Raza="Jayán",Raza="Daimah",AND(Raza="Tuan Dalyr",Personalización!$AQ$28>-1),Nephilim="Nephilim Turak",Raza="Turak",AND(Raza="Ebudan",SueAman="Conseguido"))),"Armas naturales cuerpo a cuerpo no disponibles","")`  *(cached: 'Armas naturales cuerpo a cuerpo no disponibles')*
+- `G47` = `=IFERROR(MID(C47,SEARCH("(FUE ",C47)+5,SEARCH(")",C47,SEARCH("(FUE ",C47))-SEARCH("(FUE ",C47)-5),0)`  *(cached: 0)*
+- `O47` = `=IF(ISNUMBER(SEARCH("XXX",N47)),SUBSTITUTE(N47,"XXX",MAX(0,VLOOKUP(P42,Tabla_ArmasyEscudos,17,FALSE)+IF(FUE<3,-30,VLOOKUP(FUE,Tabla_AlcanceFUE,2)))),SUBSTITUTE(SUBSTITUTE(N47,"Arma natural a distancia disparada",Q47),"Arma natural a distancia",Q47))`  *(cached: '#N/A')*
+- `P47` = `=SUBSTITUTE(IF(VLOOKUP(P42,Tabla_ArmasyEscudos,17,FALSE)<>"-",O47,N47),"(FUE "&R47&")","(FUE "&R47+U45/5&")")`  *(cached: '#N/A')*
+- `Q47` = `=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,"Armas naturales"),Tablas!$P$256>0,Raza="Jayán",Raza="Daimah",AND(Raza="Tuan Dalyr",Personalización!$AQ$28>-1),Nephilim="Nephilim Turak",Raza="Turak",AND(Raza="Ebudan",SueAman="Conseguido"))),"Armas naturales cuerpo a cuerpo no disponibles","")`  *(cached: 'Armas naturales cuerpo a cuerpo no disponibles')*
+- `R47` = `=IFERROR(MID(N47,SEARCH("(FUE ",N47)+5,SEARCH(")",N47,SEARCH("(FUE ",N47))-SEARCH("(FUE ",N47)-5),0)`  *(cached: 0)*
+- `AB47` = `=IF(PDs!$AD75=0,"",PDs!$AD75)`  *(cached: None)*
+- `AF47` = `=IFERROR(VLOOKUP(AB47,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ47` = `=IF(AB47="",0,VLOOKUP(AB47,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AW47` = `=AW29&". "&IF(AW30=0,"",AW30)`  *(cached: '1. ')*
+- `AX47` = `=AX29&". "&IF(AX30=0,"",AX30)`  *(cached: '2. ')*
+- `AY47` = `=AY29&". "&IF(AY30=0,"",AY30)`  *(cached: '3. ')*
+- `AZ47` = `=AZ29&". "&IF(AZ30=0,"",AZ30)`  *(cached: '4. ')*
+- `BA47` = `=BA29&". "&IF(BA30=0,"",BA30)`  *(cached: '5. ')*
+- `BB47` = `=BB29&". "&IF(BB30=0,"",BB30)`  *(cached: '6. ')*
+- `BC47` = `=BC29&". "&IF(BC30=0,"",BC30)`  *(cached: '7. ')*
+- `BD47` = `=BD29&". "&IF(BD30=0,"",BD30)`  *(cached: '8. ')*
+- `BE47` = `=BE29&". "&IF(BE30=0,"",BE30)`  *(cached: '9. ')*
+- `BF47` = `=BF29&". "&IF(BF30=0,"",BF30)`  *(cached: '10. ')*
+- `D48` = `=E49&IF(COUNTIF($R$22:$T$25,C48&" "&E49)>0,IFERROR(" y"&MID(VLOOKUP(C48&" "&E49,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(C48&" "&E49,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `O48` = `=P49&IF(COUNTIF($R$22:$T$25,N48&" "&P49)>0,IFERROR(" y"&MID(VLOOKUP(N48&" "&P49,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(N48&" "&P49,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `AB48` = `=IF(PDs!$AD76=0,"",PDs!$AD76)`  *(cached: None)*
+- `AF48` = `=IFERROR(VLOOKUP(AB48,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ48` = `=IF(AB48="",0,VLOOKUP(AB48,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AV48` = `=Turno_SinArmas_final&" "&IF(AND(Resumen!$AN$29="No",C20="Desarmado"),"Natural",$C$20)`  *(cached: '40 Desarmado')*
+- `AW48` = `=IFERROR(IF(AW$38="Torpe","",IF(COUNTIF($AV48:AV48,"")=Tablas!A$1,"",", ")&AW41&" "&AW$30&IF(AW$31<=0,""," +"&AW$31)&IF(AW$39="-",""," y "&INDEX(Tabla_Combate,1,AW$39)&IF(INDEX(Tabla_Combate,2,AW$39)<=0,""," +"&INDEX(Tabla_Combate,2,AW$39)))),"")`  *(cached: None)*
+- `AX48` = `=IFERROR(IF(AX$38="Torpe","",IF(COUNTIF($AV48:AW48,"")=Tablas!B$1,"",", ")&AX41&" "&AX$30&IF(AX$31<=0,""," +"&AX$31)&IF(AX$39="-",""," y "&INDEX(Tabla_Combate,1,AX$39)&IF(INDEX(Tabla_Combate,2,AX$39)<=0,""," +"&INDEX(Tabla_Combate,2,AX$39)))),"")`  *(cached: None)*
+- `AY48` = `=IFERROR(IF(AY$38="Torpe","",IF(COUNTIF($AV48:AX48,"")=Tablas!C$1,"",", ")&AY41&" "&AY$30&IF(AY$31<=0,""," +"&AY$31)&IF(AY$39="-",""," y "&INDEX(Tabla_Combate,1,AY$39)&IF(INDEX(Tabla_Combate,2,AY$39)<=0,""," +"&INDEX(Tabla_Combate,2,AY$39)))),"")`  *(cached: None)*
+- `AZ48` = `=IFERROR(IF(AZ$38="Torpe","",IF(COUNTIF($AV48:AY48,"")=Tablas!D$1,"",", ")&AZ41&" "&AZ$30&IF(AZ$31<=0,""," +"&AZ$31)&IF(AZ$39="-",""," y "&INDEX(Tabla_Combate,1,AZ$39)&IF(INDEX(Tabla_Combate,2,AZ$39)<=0,""," +"&INDEX(Tabla_Combate,2,AZ$39)))),"")`  *(cached: None)*
+- `BA48` = `=IFERROR(IF(BA$38="Torpe","",IF(COUNTIF($AV48:AZ48,"")=Tablas!E$1,"",", ")&BA41&" "&BA$30&IF(BA$31<=0,""," +"&BA$31)&IF(BA$39="-",""," y "&INDEX(Tabla_Combate,1,BA$39)&IF(INDEX(Tabla_Combate,2,BA$39)<=0,""," +"&INDEX(Tabla_Combate,2,BA$39)))),"")`  *(cached: None)*
+- `BB48` = `=IFERROR(IF(BB$38="Torpe","",IF(COUNTIF($AV48:BA48,"")=Tablas!F$1,"",", ")&BB41&" "&BB$30&IF(BB$31<=0,""," +"&BB$31)&IF(BB$39="-",""," y "&INDEX(Tabla_Combate,1,BB$39)&IF(INDEX(Tabla_Combate,2,BB$39)<=0,""," +"&INDEX(Tabla_Combate,2,BB$39)))),"")`  *(cached: None)*
+- `BC48` = `=IFERROR(IF(BC$38="Torpe","",IF(COUNTIF($AV48:BB48,"")=Tablas!G$1,"",", ")&BC41&" "&BC$30&IF(BC$31<=0,""," +"&BC$31)&IF(BC$39="-",""," y "&INDEX(Tabla_Combate,1,BC$39)&IF(INDEX(Tabla_Combate,2,BC$39)<=0,""," +"&INDEX(Tabla_Combate,2,BC$39)))),"")`  *(cached: None)*
+- `BD48` = `=IFERROR(IF(BD$38="Torpe","",IF(COUNTIF($AV48:BC48,"")=Tablas!H$1,"",", ")&BD41&" "&BD$30&IF(BD$31<=0,""," +"&BD$31)&IF(BD$39="-",""," y "&INDEX(Tabla_Combate,1,BD$39)&IF(INDEX(Tabla_Combate,2,BD$39)<=0,""," +"&INDEX(Tabla_Combate,2,BD$39)))),"")`  *(cached: None)*
+- `BE48` = `=IFERROR(IF(BE$38="Torpe","",IF(COUNTIF($AV48:BD48,"")=Tablas!I$1,"",", ")&BE41&" "&BE$30&IF(BE$31<=0,""," +"&BE$31)&IF(BE$39="-",""," y "&INDEX(Tabla_Combate,1,BE$39)&IF(INDEX(Tabla_Combate,2,BE$39)<=0,""," +"&INDEX(Tabla_Combate,2,BE$39)))),"")`  *(cached: None)*
+- `BF48` = `=IFERROR(IF(BF$38="Torpe","",IF(COUNTIF($AV48:BE48,"")=Tablas!J$1,"",", ")&BF41&" "&BF$30&IF(BF$31<=0,""," +"&BF$31)&IF(BF$39="-",""," y "&INDEX(Tabla_Combate,1,BF$39)&IF(INDEX(Tabla_Combate,2,BF$39)<=0,""," +"&INDEX(Tabla_Combate,2,BF$39)))),"")`  *(cached: None)*
+- `BG48` = `=IF(Personalización!AT3<>"",IF(COUNTIF(Combate!AV48:BF48,"?*")>0,", ","")&IF(Personalización!AT3="","",Personalización!AT3),"")`  *(cached: None)*
+- `M49`..`X58` (x4: M49, X49, M58, X58) = `=IF(C49=INDEX(Lista_ManosArma,2),Lista_ProyA2manos,Lista_ProyA1Mano)`  *(cached: 'Tablas!$AP$639:$AP$654')*
+- `AB49` = `=IF(PDs!$AD77=0,"",PDs!$AD77)`  *(cached: None)*
+- `AF49` = `=IFERROR(VLOOKUP(AB49,Tabla_ArtesMarciales,11,FALSE),"")`  *(cached: None)*
+- `AQ49` = `=IF(AB49="",0,VLOOKUP(AB49,Tablas!$D$850:$G$939,4,FALSE))`  *(cached: 0)*
+- `AV49` = `=IF(AND(Resumen!$AN$29="No",C20="Desarmado"),"",HA_SinArmas_final&" "&$C$20)`  *(cached: '0 Desarmado')*
+- `AW49` = `=IFERROR(IF(AW$38="Torpe","",IF(COUNTIF($AV49:AV49,"")=Tablas!A$1,"",", ")&AW42&" "&AW$30&IF(AW$31<=0,""," +"&AW$31)&IF(AW$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,AW$39)&" "&INDEX(Tabla_Combate,1,AW$39)&IF(INDEX(Tabla_Combate,2,AW$39)<=0,""," +"&INDEX(Tabla_Combate,2,AW$39)))),"")`  *(cached: None)*
+- `AX49` = `=IFERROR(IF(AX$38="Torpe","",IF(COUNTIF($AV49:AW49,"")=Tablas!B$1,"",", ")&AX42&" "&AX$30&IF(AX$31<=0,""," +"&AX$31)&IF(AX$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,AX$39)&" "&INDEX(Tabla_Combate,1,AX$39)&IF(INDEX(Tabla_Combate,2,AX$39)<=0,""," +"&INDEX(Tabla_Combate,2,AX$39)))),"")`  *(cached: None)*
+- `AY49` = `=IFERROR(IF(AY$38="Torpe","",IF(COUNTIF($AV49:AX49,"")=Tablas!C$1,"",", ")&AY42&" "&AY$30&IF(AY$31<=0,""," +"&AY$31)&IF(AY$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,AY$39)&" "&INDEX(Tabla_Combate,1,AY$39)&IF(INDEX(Tabla_Combate,2,AY$39)<=0,""," +"&INDEX(Tabla_Combate,2,AY$39)))),"")`  *(cached: None)*
+- `AZ49` = `=IFERROR(IF(AZ$38="Torpe","",IF(COUNTIF($AV49:AY49,"")=Tablas!D$1,"",", ")&AZ42&" "&AZ$30&IF(AZ$31<=0,""," +"&AZ$31)&IF(AZ$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,AZ$39)&" "&INDEX(Tabla_Combate,1,AZ$39)&IF(INDEX(Tabla_Combate,2,AZ$39)<=0,""," +"&INDEX(Tabla_Combate,2,AZ$39)))),"")`  *(cached: None)*
+- `BA49` = `=IFERROR(IF(BA$38="Torpe","",IF(COUNTIF($AV49:AZ49,"")=Tablas!E$1,"",", ")&BA42&" "&BA$30&IF(BA$31<=0,""," +"&BA$31)&IF(BA$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,BA$39)&" "&INDEX(Tabla_Combate,1,BA$39)&IF(INDEX(Tabla_Combate,2,BA$39)<=0,""," +"&INDEX(Tabla_Combate,2,BA$39)))),"")`  *(cached: None)*
+- `BB49` = `=IFERROR(IF(BB$38="Torpe","",IF(COUNTIF($AV49:BA49,"")=Tablas!F$1,"",", ")&BB42&" "&BB$30&IF(BB$31<=0,""," +"&BB$31)&IF(BB$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,BB$39)&" "&INDEX(Tabla_Combate,1,BB$39)&IF(INDEX(Tabla_Combate,2,BB$39)<=0,""," +"&INDEX(Tabla_Combate,2,BB$39)))),"")`  *(cached: None)*
+- `BC49` = `=IFERROR(IF(BC$38="Torpe","",IF(COUNTIF($AV49:BB49,"")=Tablas!G$1,"",", ")&BC42&" "&BC$30&IF(BC$31<=0,""," +"&BC$31)&IF(BC$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,BC$39)&" "&INDEX(Tabla_Combate,1,BC$39)&IF(INDEX(Tabla_Combate,2,BC$39)<=0,""," +"&INDEX(Tabla_Combate,2,BC$39)))),"")`  *(cached: None)*
+- `BD49` = `=IFERROR(IF(BD$38="Torpe","",IF(COUNTIF($AV49:BC49,"")=Tablas!H$1,"",", ")&BD42&" "&BD$30&IF(BD$31<=0,""," +"&BD$31)&IF(BD$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,BD$39)&" "&INDEX(Tabla_Combate,1,BD$39)&IF(INDEX(Tabla_Combate,2,BD$39)<=0,""," +"&INDEX(Tabla_Combate,2,BD$39)))),"")`  *(cached: None)*
+- `BE49` = `=IFERROR(IF(BE$38="Torpe","",IF(COUNTIF($AV49:BD49,"")=Tablas!I$1,"",", ")&BE42&" "&BE$30&IF(BE$31<=0,""," +"&BE$31)&IF(BE$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,BE$39)&" "&INDEX(Tabla_Combate,1,BE$39)&IF(INDEX(Tabla_Combate,2,BE$39)<=0,""," +"&INDEX(Tabla_Combate,2,BE$39)))),"")`  *(cached: None)*
+- `BF49` = `=IFERROR(IF(BF$38="Torpe","",IF(COUNTIF($AV49:BE49,"")=Tablas!J$1,"",", ")&BF42&" "&BF$30&IF(BF$31<=0,""," +"&BF$31)&IF(BF$39="-",""," y "&INDEX(Tabla_Combate,$AT$42,BF$39)&" "&INDEX(Tabla_Combate,1,BF$39)&IF(INDEX(Tabla_Combate,2,BF$39)<=0,""," +"&INDEX(Tabla_Combate,2,BF$39)))),"")`  *(cached: None)*
+- `BG49` = `=IF(Personalización!AT4<>"",IF(COUNTIF(Combate!AV49:BF49,"?*")>0,", ","")&IF(Personalización!AT4="","",Personalización!AT4),"")`  *(cached: None)*
+- `J50` = `=IF(K50="-",0,IF(K50="Par",INDEX(Tabla_Combate,$AT$43,LEFT(C48,LEN(C48)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(C48,LEN(C48)-1))))`  *(cached: 0)*
+- `K50` = `=IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(C48,LEN(C48)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(C48,LEN(C48)-1)),"Par","Esq"),"-")`  *(cached: '-')*
+- `U50` = `=IF(V50="-",0,IF(V50="Par",INDEX(Tabla_Combate,$AT$43,LEFT(N48,LEN(N48)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(N48,LEN(N48)-1))))`  *(cached: 0)*
+- `V50` = `=IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(N48,LEN(N48)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(N48,LEN(N48)-1)),"Par","Esq"),"-")`  *(cached: '-')*
+- `AB50` = `=IF(PDs!$E78=0,"",PDs!$E78)`  *(cached: None)*
+- `AH50` = `=IF($AB50="","",IF(PDs!$V78="FALTAN REQUISITOS",PDs!$V78,VLOOKUP(AB50,Tabla_AM_Armas,5,FALSE)))`  *(cached: None)*
+- `AV50` = `=IF(AV$52="Par",AV$53,IF(AV$52="Esq",AV$54&AW54&AX54&AY54&AZ54&BA54&BB54&BC54&BD54&BE54&BF54&IF(COUNTIF(AW54:BF54,"")=10,"",")"),""))`  *(cached: '0 Desarmado (Parada)')*
+- `AW50` = `=IF(AW$52="Par",IF(COUNTIF($AV$53:AV$53,AW$53)>0,"",AW$53),"")`  *(cached: None)*
+- `AX50` = `=IF(AX$52="Par",IF(COUNTIF($AV$53:AW$53,AX$53)>0,"",AX$53),"")`  *(cached: None)*
+- `AY50` = `=IF(AY$52="Par",IF(COUNTIF($AV$53:AX$53,AY$53)>0,"",AY$53),"")`  *(cached: None)*
+- `AZ50` = `=IF(AZ$52="Par",IF(COUNTIF($AV$53:AY$53,AZ$53)>0,"",AZ$53),"")`  *(cached: None)*
+- `BA50` = `=IF(BA$52="Par",IF(COUNTIF($AV$53:AZ$53,BA$53)>0,"",BA$53),"")`  *(cached: None)*
+- `BB50` = `=IF(BB$52="Par",IF(COUNTIF($AV$53:BA$53,BB$53)>0,"",BB$53),"")`  *(cached: None)*
+- `BC50` = `=IF(BC$52="Par",IF(COUNTIF($AV$53:BB$53,BC$53)>0,"",BC$53),"")`  *(cached: None)*
+- `BD50` = `=IF(BD$52="Par",IF(COUNTIF($AV$53:BC$53,BD$53)>0,"",BD$53),"")`  *(cached: None)*
+- `BE50` = `=IF(BE$52="Par",IF(COUNTIF($AV$53:BD$53,BE$53)>0,"",BE$53),"")`  *(cached: None)*
+- `BF50` = `=IF(BF$52="Par",IF(COUNTIF($AV$53:BE$53,BF$53)>0,"",BF$53),"")`  *(cached: None)*
+- `BG50` = `=IF(Personalización!AT5<>"",IF(COUNTIF(Combate!AV50:BF50,"?*")>0,", ","")&IF(Personalización!AT5="","",Personalización!AT5),"")`  *(cached: None)*
+- `C51` = `=IF(E49=0,"",VLOOKUP(E49,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `N51` = `=IF(P49=0,"",VLOOKUP(P49,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `AB51` = `=IF(PDs!$E79=0,"",PDs!$E79)`  *(cached: None)*
+- `AH51` = `=IF($AB51="","",IF(PDs!$V79="FALTAN REQUISITOS",PDs!$V79,VLOOKUP(AB51,Tabla_AM_Armas,5,FALSE)))`  *(cached: None)*
+- `AV51` = `=IF(AND(Resumen!$AN$29="No",C20="Desarmado"),"",L21&" "&$C$20&" ("&C23&IF(N21="","",", "&N21)&IF(N24="",""," / "&N24)&")")`  *(cached: '5 Desarmado (CON)')*
+- `AW51` = `=IFERROR(IF(AW$38="Torpe","",IF(COUNTIF($AV51:AV51,"")=Tablas!A$1,"",", ")&AW46&" "&AW$30&IF(AW$31<=0,""," +"&AW$31)&" "&AW36&IF(AW$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,AW$39)&" "&INDEX(Tabla_Combate,1,AW$39)&IF(INDEX(Tabla_Combate,2,AW$39)<=0,""," +"&INDEX(Tabla_Combate,2,AW$39))&" "&INDEX(Tabla_Combate,7,AW$39))),"")`  *(cached: None)*
+- `AX51` = `=IFERROR(IF(AX$38="Torpe","",IF(COUNTIF($AV51:AW51,"")=Tablas!B$1,"",", ")&AX46&" "&AX$30&IF(AX$31<=0,""," +"&AX$31)&" "&AX36&IF(AX$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,AX$39)&" "&INDEX(Tabla_Combate,1,AX$39)&IF(INDEX(Tabla_Combate,2,AX$39)<=0,""," +"&INDEX(Tabla_Combate,2,AX$39))&" "&INDEX(Tabla_Combate,7,AX$39))),"")`  *(cached: None)*
+- `AY51` = `=IFERROR(IF(AY$38="Torpe","",IF(COUNTIF($AV51:AX51,"")=Tablas!C$1,"",", ")&AY46&" "&AY$30&IF(AY$31<=0,""," +"&AY$31)&" "&AY36&IF(AY$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,AY$39)&" "&INDEX(Tabla_Combate,1,AY$39)&IF(INDEX(Tabla_Combate,2,AY$39)<=0,""," +"&INDEX(Tabla_Combate,2,AY$39))&" "&INDEX(Tabla_Combate,7,AY$39))),"")`  *(cached: None)*
+- `AZ51` = `=IFERROR(IF(AZ$38="Torpe","",IF(COUNTIF($AV51:AY51,"")=Tablas!D$1,"",", ")&AZ46&" "&AZ$30&IF(AZ$31<=0,""," +"&AZ$31)&" "&AZ36&IF(AZ$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,AZ$39)&" "&INDEX(Tabla_Combate,1,AZ$39)&IF(INDEX(Tabla_Combate,2,AZ$39)<=0,""," +"&INDEX(Tabla_Combate,2,AZ$39))&" "&INDEX(Tabla_Combate,7,AZ$39))),"")`  *(cached: None)*
+- `BA51` = `=IFERROR(IF(BA$38="Torpe","",IF(COUNTIF($AV51:AZ51,"")=Tablas!E$1,"",", ")&BA46&" "&BA$30&IF(BA$31<=0,""," +"&BA$31)&" "&BA36&IF(BA$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,BA$39)&" "&INDEX(Tabla_Combate,1,BA$39)&IF(INDEX(Tabla_Combate,2,BA$39)<=0,""," +"&INDEX(Tabla_Combate,2,BA$39))&" "&INDEX(Tabla_Combate,7,BA$39))),"")`  *(cached: None)*
+- `BB51` = `=IFERROR(IF(BB$38="Torpe","",IF(COUNTIF($AV51:BA51,"")=Tablas!F$1,"",", ")&BB46&" "&BB$30&IF(BB$31<=0,""," +"&BB$31)&" "&BB36&IF(BB$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,BB$39)&" "&INDEX(Tabla_Combate,1,BB$39)&IF(INDEX(Tabla_Combate,2,BB$39)<=0,""," +"&INDEX(Tabla_Combate,2,BB$39))&" "&INDEX(Tabla_Combate,7,BB$39))),"")`  *(cached: None)*
+- `BC51` = `=IFERROR(IF(BC$38="Torpe","",IF(COUNTIF($AV51:BB51,"")=Tablas!G$1,"",", ")&BC46&" "&BC$30&IF(BC$31<=0,""," +"&BC$31)&" "&BC36&IF(BC$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,BC$39)&" "&INDEX(Tabla_Combate,1,BC$39)&IF(INDEX(Tabla_Combate,2,BC$39)<=0,""," +"&INDEX(Tabla_Combate,2,BC$39))&" "&INDEX(Tabla_Combate,7,BC$39))),"")`  *(cached: None)*
+- `BD51` = `=IFERROR(IF(BD$38="Torpe","",IF(COUNTIF($AV51:BC51,"")=Tablas!H$1,"",", ")&BD46&" "&BD$30&IF(BD$31<=0,""," +"&BD$31)&" "&BD36&IF(BD$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,BD$39)&" "&INDEX(Tabla_Combate,1,BD$39)&IF(INDEX(Tabla_Combate,2,BD$39)<=0,""," +"&INDEX(Tabla_Combate,2,BD$39))&" "&INDEX(Tabla_Combate,7,BD$39))),"")`  *(cached: None)*
+- `BE51` = `=IFERROR(IF(BE$38="Torpe","",IF(COUNTIF($AV51:BD51,"")=Tablas!I$1,"",", ")&BE46&" "&BE$30&IF(BE$31<=0,""," +"&BE$31)&" "&BE36&IF(BE$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,BE$39)&" "&INDEX(Tabla_Combate,1,BE$39)&IF(INDEX(Tabla_Combate,2,BE$39)<=0,""," +"&INDEX(Tabla_Combate,2,BE$39))&" "&INDEX(Tabla_Combate,7,BE$39))),"")`  *(cached: None)*
+- `BF51` = `=IFERROR(IF(BF$38="Torpe","",IF(COUNTIF($AV51:BE51,"")=Tablas!J$1,"",", ")&BF46&" "&BF$30&IF(BF$31<=0,""," +"&BF$31)&" "&BF36&IF(BF$39="-",""," y "&INDEX(Tabla_Combate,$AT$46,BF$39)&" "&INDEX(Tabla_Combate,1,BF$39)&IF(INDEX(Tabla_Combate,2,BF$39)<=0,""," +"&INDEX(Tabla_Combate,2,BF$39))&" "&INDEX(Tabla_Combate,7,BF$39))),"")`  *(cached: None)*
+- `BG51` = `=IF(Personalización!AT6<>"",IF(COUNTIF(Combate!AV51:BF51,"?*")>0,", ","")&IF(Personalización!AT6="","",Personalización!AT6),"")`  *(cached: None)*
+- `K52` = `=IF(Tablas!$G$507>0,"-50 a puntería","")`  *(cached: None)*
+- `V52` = `=IF(Tablas!$G$507>0,"-50 a puntería","")`  *(cached: None)*
+- `AB52` = `=IF(PDs!$E80=0,"",PDs!$E80)`  *(cached: None)*
+- `AH52` = `=IF($AB52="","",IF(PDs!$V80="FALTAN REQUISITOS",PDs!$V80,VLOOKUP(AB52,Tabla_AM_Armas,5,FALSE)))`  *(cached: None)*
+- `AV52` = `=Par_Esq`  *(cached: 'Par')*
+- `AW52` = `=$K$29`  *(cached: '-')*
+- `AX52` = `=$V$29`  *(cached: '-')*
+- `AY52` = `=$K$36`  *(cached: '-')*
+- `AZ52` = `=$V$36`  *(cached: '-')*
+- `BA52` = `=$K$43`  *(cached: '-')*
+- `BB52` = `=$V$43`  *(cached: '-')*
+- `BC52` = `=$K$50`  *(cached: '-')*
+- `BD52` = `=$V$50`  *(cached: '-')*
+- `BE52` = `=$K$59`  *(cached: '-')*
+- `BF52` = `=$V$59`  *(cached: '-')*
+- `C53` = `=IF(E50=0,"",VLOOKUP(E50,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `D53` = `=IF(E50=0,"",VLOOKUP(E50,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `E53` = `=IF(E49=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+J52*2+VLOOKUP(E49,Tabla_ArmasyEscudos,10,FALSE)+IF(F51=0,0,VLOOKUP(F51,Tabla_ArmasEnormes,6,FALSE))+IF(Tabla_Desvío,DES,0)))&IF(E50=0,"","/"&MAX(0,IF(Extensióndelauraalarma,10,0)+J53*2+VLOOKUP(E50,Tabla_ArmasyEscudos,10,FALSE)+IF(F51=0,0,VLOOKUP(F51,Tabla_ArmasEnormes,6,FALSE))))`  *(cached: None)*
+- `F53` = `=IF(E50=0,"",IF(Extensióndelauraalarma,5,0)+J53*2/5+VLOOKUP(E50,Tabla_ArmasyEscudos,11,FALSE)+IF(F51=0,0,VLOOKUP(F51,Tabla_ArmasEnormes,7,FALSE))+IFERROR(VLOOKUP(IF(F56=0,FUE,F56+TRUNC(J52/5,0)),Tabla_Fuerza,2),0)+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `G53` = `=IFERROR(IF(E49=0,"",MAX(J52*10,0)+VLOOKUP(E49,Tabla_ArmasyEscudos,12,FALSE)),"-")&IF(OR(E50=0,E49="Armas naturales"),"","/"&IFERROR(MAX(J53*10,0)+VLOOKUP(E50,Tabla_ArmasyEscudos,12,FALSE),"-"))`  *(cached: None)*
+- `K53` = `=IF(F51=0,IF(J53<=0,"","TA defensor: -"&J53/5),IF(Tamaño<VLOOKUP(F51,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(J53<=0,"","TA defensor: -"&J53/5)))`  *(cached: None)*
+- `N53` = `=IF(P50=0,"",VLOOKUP(P50,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `O53` = `=IF(P50=0,"",VLOOKUP(P50,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `P53` = `=IF(P49=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+U52*2+VLOOKUP(P49,Tabla_ArmasyEscudos,10,FALSE)+IF(Q51=0,0,VLOOKUP(Q51,Tabla_ArmasEnormes,6,FALSE))+IF(Tabla_Desvío,DES,0)))&IF(P50=0,"","/"&MAX(0,IF(Extensióndelauraalarma,10,0)+U53*2+VLOOKUP(P50,Tabla_ArmasyEscudos,10,FALSE)+IF(Q51=0,0,VLOOKUP(Q51,Tabla_ArmasEnormes,6,FALSE))))`  *(cached: None)*
+- `Q53` = `=IF(P50=0,"",IF(Extensióndelauraalarma,5,0)+U53*2/5+VLOOKUP(P50,Tabla_ArmasyEscudos,11,FALSE)+IF(Q51=0,0,VLOOKUP(Q51,Tabla_ArmasEnormes,7,FALSE))+IFERROR(VLOOKUP(IF(Q56=0,FUE,Q56+TRUNC(U52/5,0)),Tabla_Fuerza,2),0)+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `R53` = `=IFERROR(IF(P49=0,"",MAX(U52*10,0)+VLOOKUP(P49,Tabla_ArmasyEscudos,12,FALSE)),"-")&IF(OR(P50=0,P49="Armas naturales"),"","/"&IFERROR(MAX(U53*10,0)+VLOOKUP(P50,Tabla_ArmasyEscudos,12,FALSE),"-"))`  *(cached: None)*
+- `V53` = `=IF(Q51=0,IF(U53<=0,"","TA defensor: -"&U53/5),IF(Tamaño<VLOOKUP(Q51,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(U53<=0,"","TA defensor: -"&U53/5)))`  *(cached: None)*
+- `AV53` = `=IF(AND(Resumen!$AN$29="No",C20="Desarmado"),"",HD_SinArmas_final&" "&IF(C20="Artes Marciales","Artes Marciales (Parada)","Desarmado (Parada)"))`  *(cached: '0 Desarmado (Parada)')*
+- `AW53` = `=IFERROR(IF(AW$38="Torpe","",IF(COUNTIF($AV49:AV49,"")=Tablas!A$1,"",", ")&AW43&" "&AW$30&IF(AW$31<=0,""," +"&AW$31)&IF(AW$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,AW$39)&" "&INDEX(Tabla_Combate,1,AW$39)&IF(INDEX(Tabla_Combate,2,AW$39)<=0,""," +"&INDEX(Tabla_Combate,2,AW$39)))),"")`  *(cached: None)*
+- `AX53` = `=IFERROR(IF(AX$38="Torpe","",IF(COUNTIF($AV49:AW49,"")=Tablas!B$1,"",", ")&AX43&" "&AX$30&IF(AX$31<=0,""," +"&AX$31)&IF(AX$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,AX$39)&" "&INDEX(Tabla_Combate,1,AX$39)&IF(INDEX(Tabla_Combate,2,AX$39)<=0,""," +"&INDEX(Tabla_Combate,2,AX$39)))),"")`  *(cached: None)*
+- `AY53` = `=IFERROR(IF(AY$38="Torpe","",IF(COUNTIF($AV49:AX49,"")=Tablas!C$1,"",", ")&AY43&" "&AY$30&IF(AY$31<=0,""," +"&AY$31)&IF(AY$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,AY$39)&" "&INDEX(Tabla_Combate,1,AY$39)&IF(INDEX(Tabla_Combate,2,AY$39)<=0,""," +"&INDEX(Tabla_Combate,2,AY$39)))),"")`  *(cached: None)*
+- `AZ53` = `=IFERROR(IF(AZ$38="Torpe","",IF(COUNTIF($AV49:AY49,"")=Tablas!D$1,"",", ")&AZ43&" "&AZ$30&IF(AZ$31<=0,""," +"&AZ$31)&IF(AZ$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,AZ$39)&" "&INDEX(Tabla_Combate,1,AZ$39)&IF(INDEX(Tabla_Combate,2,AZ$39)<=0,""," +"&INDEX(Tabla_Combate,2,AZ$39)))),"")`  *(cached: None)*
+- `BA53` = `=IFERROR(IF(BA$38="Torpe","",IF(COUNTIF($AV49:AZ49,"")=Tablas!E$1,"",", ")&BA43&" "&BA$30&IF(BA$31<=0,""," +"&BA$31)&IF(BA$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,BA$39)&" "&INDEX(Tabla_Combate,1,BA$39)&IF(INDEX(Tabla_Combate,2,BA$39)<=0,""," +"&INDEX(Tabla_Combate,2,BA$39)))),"")`  *(cached: None)*
+- `BB53` = `=IFERROR(IF(BB$38="Torpe","",IF(COUNTIF($AV49:BA49,"")=Tablas!F$1,"",", ")&BB43&" "&BB$30&IF(BB$31<=0,""," +"&BB$31)&IF(BB$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,BB$39)&" "&INDEX(Tabla_Combate,1,BB$39)&IF(INDEX(Tabla_Combate,2,BB$39)<=0,""," +"&INDEX(Tabla_Combate,2,BB$39)))),"")`  *(cached: None)*
+- `BC53` = `=IFERROR(IF(BC$38="Torpe","",IF(COUNTIF($AV49:BB49,"")=Tablas!G$1,"",", ")&BC43&" "&BC$30&IF(BC$31<=0,""," +"&BC$31)&IF(BC$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,BC$39)&" "&INDEX(Tabla_Combate,1,BC$39)&IF(INDEX(Tabla_Combate,2,BC$39)<=0,""," +"&INDEX(Tabla_Combate,2,BC$39)))),"")`  *(cached: None)*
+- `BD53` = `=IFERROR(IF(BD$38="Torpe","",IF(COUNTIF($AV49:BC49,"")=Tablas!H$1,"",", ")&BD43&" "&BD$30&IF(BD$31<=0,""," +"&BD$31)&IF(BD$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,BD$39)&" "&INDEX(Tabla_Combate,1,BD$39)&IF(INDEX(Tabla_Combate,2,BD$39)<=0,""," +"&INDEX(Tabla_Combate,2,BD$39)))),"")`  *(cached: None)*
+- `BE53` = `=IFERROR(IF(BE$38="Torpe","",IF(COUNTIF($AV49:BD49,"")=Tablas!I$1,"",", ")&BE43&" "&BE$30&IF(BE$31<=0,""," +"&BE$31)&IF(BE$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,BE$39)&" "&INDEX(Tabla_Combate,1,BE$39)&IF(INDEX(Tabla_Combate,2,BE$39)<=0,""," +"&INDEX(Tabla_Combate,2,BE$39)))),"")`  *(cached: None)*
+- `BF53` = `=IFERROR(IF(BF$38="Torpe","",IF(COUNTIF($AV49:BE49,"")=Tablas!J$1,"",", ")&BF43&" "&BF$30&IF(BF$31<=0,""," +"&BF$31)&IF(BF$39="-",""," y "&INDEX(Tabla_Combate,$AT$43,BF$39)&" "&INDEX(Tabla_Combate,1,BF$39)&IF(INDEX(Tabla_Combate,2,BF$39)<=0,""," +"&INDEX(Tabla_Combate,2,BF$39)))),"")`  *(cached: None)*
+- `E54` = `=IF(E49=0,"",IF(E49="Armas naturales",D56,C56))`  *(cached: None)*
+- `K54` = `=IFERROR("Turno base: "&VLOOKUP(E49,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(F51,Tabla_ArmasEnormes,3,FALSE),IF(OR(F51="Enorme",F51="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `P54` = `=IF(P49=0,"",IF(P49="Armas naturales",O56,N56))`  *(cached: None)*
+- `V54` = `=IFERROR("Turno base: "&VLOOKUP(P49,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(Q51,Tabla_ArmasEnormes,3,FALSE),IF(OR(Q51="Enorme",Q51="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `AV54` = `=HE_final&" Esquiva"&IF(HE_SinArmas_final=HE_final,""," ("&HE_SinArmas_final&IF(C20="Artes Marciales"," con Artes Marciales"," Desarmado")&")")`  *(cached: '0 Esquiva')*
+- `AW54` = `=IFERROR(IF(AW$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:AV$54))))=0," (",", ")&AW$44&" con "&AW$30&IF(AW$31<=0,""," +"&AW$31)),"")`  *(cached: None)*
+- `AX54` = `=IFERROR(IF(AX$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:AW$54))))=0," (",", ")&AX$44&" con "&AX$30&IF(AX$31<=0,""," +"&AX$31)),"")`  *(cached: None)*
+- `AY54` = `=IFERROR(IF(AY$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:AX$54))))=0," (",", ")&AY$44&" con "&AY$30&IF(AY$31<=0,""," +"&AY$31)),"")`  *(cached: None)*
+- `AZ54` = `=IFERROR(IF(AZ$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:AY$54))))=0," (",", ")&AZ$44&" con "&AZ$30&IF(AZ$31<=0,""," +"&AZ$31)),"")`  *(cached: None)*
+- `BA54` = `=IFERROR(IF(BA$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:AZ$54))))=0," (",", ")&BA$44&" con "&BA$30&IF(BA$31<=0,""," +"&BA$31)),"")`  *(cached: None)*
+- `BB54` = `=IFERROR(IF(BB$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:BA$54))))=0," (",", ")&BB$44&" con "&BB$30&IF(BB$31<=0,""," +"&BB$31)),"")`  *(cached: None)*
+- `BC54` = `=IFERROR(IF(BC$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:BB$54))))=0," (",", ")&BC$44&" con "&BC$30&IF(BC$31<=0,""," +"&BC$31)),"")`  *(cached: None)*
+- `BD54` = `=IFERROR(IF(BD$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:BC$54))))=0," (",", ")&BD$44&" con "&BD$30&IF(BD$31<=0,""," +"&BD$31)),"")`  *(cached: None)*
+- `BE54` = `=IFERROR(IF(BE$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:BD$54))))=0," (",", ")&BE$44&" con "&BE$30&IF(BE$31<=0,""," +"&BE$31)),"")`  *(cached: None)*
+- `BF54` = `=IFERROR(IF(BF$44=HE_final,"",IF(SUMPRODUCT(--(ISNUMBER(SEARCH("(",$AV$54:BE$54))))=0," (",", ")&BF$44&" con "&BF$30&IF(BF$31<=0,""," +"&BF$31)),"")`  *(cached: None)*
+- `C55` = `=IF(E49=0,"",MAX(VLOOKUP(E49,Tabla_ArmasyEscudos,17,FALSE)+IF(F56=0,IF(FUE<3,-30,VLOOKUP(MIN(IF(Zen_IP,20,IF(Inhumanidad_IP,13,10)),E56,FUE),Tabla_AlcanceFUE,2)),VLOOKUP(MIN(E56,F56+TRUNC(J52/5,0)),Tabla_AlcanceFUE,2)),0)*IF(AlcanceIncrementado,2,1))`  *(cached: None)*
+- `D55` = `=IF(E49=0,"",VLOOKUP(E49,Tabla_ArmasyEscudos,16,FALSE))`  *(cached: None)*
+- `E55` = `=IF(E50=0,"",VLOOKUP(E50,Tabla_ArmasyEscudos,19,FALSE))`  *(cached: None)*
+- `K55` = `=IFERROR("FUE min: "&VLOOKUP(E49,Tabla_ArmasyEscudos,IF(C49="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(F51,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `N55` = `=IF(P49=0,"",MAX(VLOOKUP(P49,Tabla_ArmasyEscudos,17,FALSE)+IF(Q56=0,IF(FUE<3,-30,VLOOKUP(MIN(IF(Zen_IP,20,IF(Inhumanidad_IP,13,10)),P56,FUE),Tabla_AlcanceFUE,2)),VLOOKUP(MIN(P56,Q56+TRUNC(U52/5,0)),Tabla_AlcanceFUE,2)),0)*IF(AlcanceIncrementado,2,1))`  *(cached: None)*
+- `O55` = `=IF(P49=0,"",VLOOKUP(P49,Tabla_ArmasyEscudos,16,FALSE))`  *(cached: None)*
+- `P55` = `=IF(P50=0,"",VLOOKUP(P50,Tabla_ArmasyEscudos,19,FALSE))`  *(cached: None)*
+- `V55` = `=IFERROR("FUE min: "&VLOOKUP(P49,Tabla_ArmasyEscudos,IF(N49="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(Q51,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `AB55` = `=IF(PDs!E81=0,"",PDs!E81)`  *(cached: None)*
+- `AH55` = `=IF(AB55="","",VLOOKUP(AB55,Tabla_ArsMagnus,6,FALSE))`  *(cached: None)*
+- `C56`..`N65` (x4: C56, N56, C65, N65) = `=VLOOKUP(E49,Tabla_ArmasyEscudos,19,FALSE)`  *(cached: '#N/A')*
+- `D56` = `=IF(Tablas!$R$1657>0,C56,"Armas naturales a distancia no disponibles")`  *(cached: 'Armas naturales a distancia no disponibles')*
+- `E56`..`P65` (x4: E56, P56, E65, P65) = `=IF(J52<0,10,IF(J52>20,20,INDEX(Tablas!$L$23:$L$33,MATCH(J52,Tablas!$N$23:$N$33,0))))`  *(cached: 10)*
+- `F56` = `=INDEX($AW$45:$BF$45,1,SUBSTITUTE(C48,".",""))`  *(cached: '#N/A')*
+- `O56` = `=IF(Tablas!$R$1657>0,N56,"Armas naturales a distancia no disponibles")`  *(cached: 'Armas naturales a distancia no disponibles')*
+- `Q56` = `=INDEX($AW$45:$BF$45,1,SUBSTITUTE(N48,".",""))`  *(cached: '#N/A')*
+- `D57` = `=E58&IF(COUNTIF($R$22:$T$25,C57&" "&E58)>0,IFERROR(" y"&MID(VLOOKUP(C57&" "&E58,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(C57&" "&E58,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `O57` = `=P58&IF(COUNTIF($R$22:$T$25,N57&" "&P58)>0,IFERROR(" y"&MID(VLOOKUP(N57&" "&P58,$R$22:$W$25,4,FALSE),SEARCH(".",VLOOKUP(N57&" "&P58,$R$22:$W$25,4,FALSE))+1,100),""),"")`  *(cached: None)*
+- `AB57` = `=IF(PDs!E82=0,"",PDs!E82)`  *(cached: None)*
+- `AH57` = `=IF(AB57="","",VLOOKUP(AB57,Tabla_ArsMagnus,6,FALSE))`  *(cached: None)*
+- `AU58` = `=IF(COUNTIF(Ki!$Y$22:$AJ$22,"Fuego")>0,"CAL","-")`  *(cached: '-')*
+- `AV58` = `=IF(COUNTIF(Ki!$Y$22:$AJ$22,"Aire")>0,"ELE","-")`  *(cached: '-')*
+- `AW58` = `=IF(COUNTIF(Ki!$Y$22:$AJ$22,"Agua")>0,"FRI","-")`  *(cached: '-')*
+- `AX58` = `=IF(COUNTIF(Ki!$Y$22:$AJ$22,"Tierra")>0,"CON","-")`  *(cached: '-')*
+- `J59` = `=IF(K59="-",0,IF(K59="Par",INDEX(Tabla_Combate,$AT$43,LEFT(C57,LEN(C57)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(C57,LEN(C57)-1))))`  *(cached: 0)*
+- `K59` = `=IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(C57,LEN(C57)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(C57,LEN(C57)-1)),"Par","Esq"),"-")`  *(cached: '-')*
+- `U59` = `=IF(V59="-",0,IF(V59="Par",INDEX(Tabla_Combate,$AT$43,LEFT(N57,LEN(N57)-1)),INDEX(Tabla_Combate,$AT$44,LEFT(N57,LEN(N57)-1))))`  *(cached: 0)*
+- `V59` = `=IFERROR(IF(INDEX(Tabla_Combate,$AT$43,LEFT(N57,LEN(N57)-1))>INDEX(Tabla_Combate,$AT$44,LEFT(N57,LEN(N57)-1)),"Par","Esq"),"-")`  *(cached: '-')*
+- `AB59` = `=IF(PDs!E83=0,"",PDs!E83)`  *(cached: None)*
+- `AH59` = `=IF(AB59="","",VLOOKUP(AB59,Tabla_ArsMagnus,6,FALSE))`  *(cached: None)*
+- `AU59` = `=AU58<>"-"`  *(cached: False)*
+- `AV59` = `=AV58<>"-"`  *(cached: False)*
+- `AW59` = `=AW58<>"-"`  *(cached: False)*
+- `AX59` = `=AX58<>"-"`  *(cached: False)*
+- `C60` = `=IF(E58=0,"",VLOOKUP(E58,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `N60` = `=IF(P58=0,"",VLOOKUP(P58,Tabla_ArmasyEscudos,9,FALSE))`  *(cached: None)*
+- `AV60`..`AV65` (x2: AV60, AV65) = `=AND(AV59,AU59)`  *(cached: False)*
+- `AW60`..`AW65` (x2: AW60, AW65) = `=AND(AW59,OR(AU59,AV59))`  *(cached: False)*
+- `AX60` = `=AND(AX59,OR(AV59,AW59,AU59))`  *(cached: False)*
+- `K61` = `=IF(Tablas!$G$507>0,"-50 a puntería","")`  *(cached: None)*
+- `V61` = `=IF(Tablas!$G$507>0,"-50 a puntería","")`  *(cached: None)*
+- `AB61` = `=IF(PDs!E84=0,"",PDs!E84)`  *(cached: None)*
+- `AH61` = `=IF(AB61="","",VLOOKUP(AB61,Tabla_ArsMagnus,6,FALSE))`  *(cached: None)*
+- `C62` = `=IF(E59=0,"",VLOOKUP(E59,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `D62` = `=IF(E59=0,"",VLOOKUP(E59,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `E62` = `=IF(E58=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+J61*2+VLOOKUP(E58,Tabla_ArmasyEscudos,10,FALSE)+IF(F60=0,0,VLOOKUP(F60,Tabla_ArmasEnormes,6,FALSE))+IF(Tabla_Desvío,DES,0)))&IF(E59=0,"","/"&MAX(0,IF(Extensióndelauraalarma,10,0)+J62*2+VLOOKUP(E59,Tabla_ArmasyEscudos,10,FALSE)+IF(F60=0,0,VLOOKUP(F60,Tabla_ArmasEnormes,6,FALSE))))`  *(cached: None)*
+- `F62` = `=IF(E59=0,"",IF(Extensióndelauraalarma,5,0)+J62*2/5+VLOOKUP(E59,Tabla_ArmasyEscudos,11,FALSE)+IF(F60=0,0,VLOOKUP(F60,Tabla_ArmasEnormes,7,FALSE))+IFERROR(VLOOKUP(IF(F65=0,FUE,F65+TRUNC(J61/5,0)),Tabla_Fuerza,2),0)+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `G62` = `=IFERROR(IF(E58=0,"",MAX(J61*10,0)+VLOOKUP(E58,Tabla_ArmasyEscudos,12,FALSE)),"-")&IF(OR(E59=0,E58="Armas naturales"),"","/"&IFERROR(MAX(J62*10,0)+VLOOKUP(E59,Tabla_ArmasyEscudos,12,FALSE),"-"))`  *(cached: None)*
+- `K62` = `=IF(F60=0,IF(J62<=0,"","TA defensor: -"&J62/5),IF(Tamaño<VLOOKUP(F60,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(J62<=0,"","TA defensor: -"&J62/5)))`  *(cached: None)*
+- `N62` = `=IF(P59=0,"",VLOOKUP(P59,Tabla_ArmasyEscudos,6,FALSE))`  *(cached: None)*
+- `O62` = `=IF(P59=0,"",VLOOKUP(P59,Tabla_ArmasyEscudos,7,FALSE))`  *(cached: None)*
+- `P62` = `=IF(P58=0,"",MAX(0,IF(Extensióndelauraalarma,10,0)+U61*2+VLOOKUP(P58,Tabla_ArmasyEscudos,10,FALSE)+IF(Q60=0,0,VLOOKUP(Q60,Tabla_ArmasEnormes,6,FALSE))+IF(Tabla_Desvío,DES,0)))&IF(P59=0,"","/"&MAX(0,IF(Extensióndelauraalarma,10,0)+U62*2+VLOOKUP(P59,Tabla_ArmasyEscudos,10,FALSE)+IF(Q60=0,0,VLOOKUP(Q60,Tabla_ArmasEnormes,6,FALSE))))`  *(cached: None)*
+- `Q62` = `=IF(P59=0,"",IF(Extensióndelauraalarma,5,0)+U62*2/5+VLOOKUP(P59,Tabla_ArmasyEscudos,11,FALSE)+IF(Q60=0,0,VLOOKUP(Q60,Tabla_ArmasEnormes,7,FALSE))+IFERROR(VLOOKUP(IF(Q65=0,FUE,Q65+TRUNC(U61/5,0)),Tabla_Fuerza,2),0)+IF(Ojos_de_la_Muerte,5,0))`  *(cached: None)*
+- `R62` = `=IFERROR(IF(P58=0,"",MAX(U61*10,0)+VLOOKUP(P58,Tabla_ArmasyEscudos,12,FALSE)),"-")&IF(OR(P59=0,P58="Armas naturales"),"","/"&IFERROR(MAX(U62*10,0)+VLOOKUP(P59,Tabla_ArmasyEscudos,12,FALSE),"-"))`  *(cached: None)*
+- `V62` = `=IF(Q60=0,IF(U62<=0,"","TA defensor: -"&U62/5),IF(Tamaño<VLOOKUP(Q60,Tabla_ArmasEnormes,2,FALSE),"Tam. excesivo",IF(U62<=0,"","TA defensor: -"&U62/5)))`  *(cached: None)*
+- `E63` = `=IF(E58=0,"",IF(E58="Armas naturales",D65,C65))`  *(cached: None)*
+- `K63` = `=IFERROR("Turno base: "&VLOOKUP(E58,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(F60,Tabla_ArmasEnormes,3,FALSE),IF(OR(F60="Enorme",F60="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `P63` = `=IF(P58=0,"",IF(P58="Armas naturales",O65,N65))`  *(cached: None)*
+- `V63` = `=IFERROR("Turno base: "&VLOOKUP(P58,Tabla_ArmasyEscudos,3,FALSE)+IF(Tamaño<VLOOKUP(Q60,Tabla_ArmasEnormes,3,FALSE),IF(OR(Q60="Enorme",Q60="Gigante"),-40,0),0),"")`  *(cached: None)*
+- `AB63` = `=IF(PDs!E85=0,"",PDs!E85)`  *(cached: None)*
+- `AH63` = `=IF(AB63="","",VLOOKUP(AB63,Tabla_ArsMagnus,6,FALSE))`  *(cached: None)*
+- `AU63` = `=IF(OR(Tablas!Y874,Tablas!Y908),"PEN","-")`  *(cached: '-')*
+- `AV63` = `=IF(OR(Tablas!Y908,Tablas!R1372>0),"FIL","-")`  *(cached: '-')*
+- `AW63` = `=IF(OR(Tablas!Y938,Tablas!Y939,Extrusióndevacío,Tablas!R1370),"ENE","-")`  *(cached: '-')*
+- `AX63` = `=IF(Tablas!R1371>0,"CAL","-")`  *(cached: '-')*
+- `AY63` = `=IF(Tablas!R1373>0,"FRI","-")`  *(cached: '-')*
+- `AZ63` = `=IF(OR(Tablas!R1372>0,Tablas!R1373>0),"CON","-")`  *(cached: '-')*
+- `C64` = `=IF(E58=0,"",MAX(VLOOKUP(E58,Tabla_ArmasyEscudos,17,FALSE)+IF(F65=0,IF(FUE<3,-30,VLOOKUP(MIN(IF(Zen_IP,20,IF(Inhumanidad_IP,13,10)),E65,FUE),Tabla_AlcanceFUE,2)),VLOOKUP(MIN(E65,F65+TRUNC(J61/5,0)),Tabla_AlcanceFUE,2)),0)*IF(AlcanceIncrementado,2,1))`  *(cached: None)*
+- `D64` = `=IF(E58=0,"",VLOOKUP(E58,Tabla_ArmasyEscudos,16,FALSE))`  *(cached: None)*
+- `E64` = `=IF(E59=0,"",VLOOKUP(E59,Tabla_ArmasyEscudos,19,FALSE))`  *(cached: None)*
+- `K64` = `=IFERROR("FUE min: "&VLOOKUP(E58,Tabla_ArmasyEscudos,IF(C58="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(F60,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `N64` = `=IF(P58=0,"",MAX(VLOOKUP(P58,Tabla_ArmasyEscudos,17,FALSE)+IF(Q65=0,IF(FUE<3,-30,VLOOKUP(MIN(IF(Zen_IP,20,IF(Inhumanidad_IP,13,10)),P65,FUE),Tabla_AlcanceFUE,2)),VLOOKUP(MIN(P65,Q65+TRUNC(U61/5,0)),Tabla_AlcanceFUE,2)),0)*IF(AlcanceIncrementado,2,1))`  *(cached: None)*
+- `O64` = `=IF(P58=0,"",VLOOKUP(P58,Tabla_ArmasyEscudos,16,FALSE))`  *(cached: None)*
+- `P64` = `=IF(P59=0,"",VLOOKUP(P59,Tabla_ArmasyEscudos,19,FALSE))`  *(cached: None)*
+- `V64` = `=IFERROR("FUE min: "&VLOOKUP(P58,Tabla_ArmasyEscudos,IF(N58="A dos manos",5,4),FALSE)+IFERROR(VLOOKUP(Q60,Tabla_ArmasEnormes,4,FALSE),0),"")`  *(cached: None)*
+- `AU64` = `=AU63<>"-"`  *(cached: False)*
+- `AV64` = `=AV63<>"-"`  *(cached: False)*
+- `AW64` = `=AW63<>"-"`  *(cached: False)*
+- `AX64` = `=AX63<>"-"`  *(cached: False)*
+- `AY64` = `=AY63<>"-"`  *(cached: False)*
+- `AZ64` = `=AZ63<>"-"`  *(cached: False)*
+- `D65` = `=IF(Tablas!$R$1657>0,C65,"Armas naturales a distancia no disponibles")`  *(cached: 'Armas naturales a distancia no disponibles')*
+- `F65` = `=INDEX($AW$45:$BF$45,1,SUBSTITUTE(C57,".",""))`  *(cached: '#N/A')*
+- `O65` = `=IF(Tablas!$R$1657>0,N65,"Armas naturales a distancia no disponibles")`  *(cached: 'Armas naturales a distancia no disponibles')*
+- `Q65` = `=INDEX($AW$45:$BF$45,1,SUBSTITUTE(N57,".",""))`  *(cached: '#N/A')*
+- `AX65` = `=AND(AX64,OR(AU64,AV64,AW64))`  *(cached: False)*
+- `AY65` = `=AND(AY64,OR(AU64,AV64,AW64,AX64))`  *(cached: False)*
+- `AZ65` = `=AND(AZ64,OR(AU64,AV64,AW64,AX64,AY64))`  *(cached: False)*

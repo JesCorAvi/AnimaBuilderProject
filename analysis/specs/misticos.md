@@ -1,0 +1,671 @@
+# Formula Spec — `Místicos` (827 formulas, 669 unique patterns)
+
+- `BA3` = `=IF(VLOOKUP(AE12,ViasMayores,2,FALSE)="Mayor",IF(VLOOKUP(AE12,$C$15:$F$25,3,FALSE)="",NivelesLA_ViaMayorNoSubvía,""),IF(VLOOKUP(AE12,$C$15:$F$25,3,FALSE)="",NivelesLA_ViaMenorNosubvía,NivelesLA_ViaMenorSubvía))`  *(cached: '#N/A')*
+- `L4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AF4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `L5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `P5`..`AJ5` (x2: P5, AJ5) = `=Principal!$O$6`  *(cached: '0')*
+- `AF5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `BA6` = `=IF(Y12<>"",Y12&", ","")&IF(Y13<>"",Y13&", ","")&IF(Y14<>"",Y14&", ","")&IF(Y15<>"",Y15&", ","")&IF(Y16<>"",Y16&", ","")&IF(Y17<>"",Y17&", ","")&IF(Y18<>"",Y18&", ","")&IF(Y19<>"",Y19&", ","")&IF(Y20<>"",Y20&", ","")&IF(Y21<>"",Y21&", ","")&IF(Y22<>"",Y22&", ","")&IF(Y23<>"",Y23&", ","")&IF(Y24<>"",Y24&", ","")&IF(Y25<>"",Y25&", ","")&IF(Y26<>"",Y26&", ","")&IF(Y27<>"",Y27&", ","")&IF(Y28<>"",Y28&", ","")&IF(Y29<>"",Y29&", ","")&IF(Y30<>"",Y30&", ","")&IF(Y31<>"",Y31&", ","")&IF(Y32<>"",Y32&", ","")&IF(Y33<>"",Y33&", ","")&IF(Y34<>"",Y34&", ","")&IF(Y35<>"",Y35&", ","")&IF(Y36<>"",Y36&", ","")&IF(Y37<>"",Y37&", ","")&IF(Y38<>"",Y38&", ","")&IF(Y39<>"",Y39&", ","")&IF(Y40<>"",Y40&", ","")&IF(Y41<>"",Y41&", ","")&IF(Y42<>"",Y42&", ","")&IF(Y43<>"",Y43&", ","")&IF(Y44<>"",Y44&", ","")&IF(Y45<>"",Y45&", ","")&IF(Y46<>"",Y46&", ","")&IF(Y47<>"",Y47&", ","")&IF(Y48<>"",Y48&", ","")&IF(Y49<>"",Y49&", ","")&IF(Y50<>"",Y50&", ","")`  *(cached: None)*
+- `J9` = `=J12+H61`  *(cached: 0)*
+- `AK10` = `=IF(Tablas!G550>0,0,SUM(I15:I25))-COUNTA(Místicos!AG12:AJ50)`  *(cached: 0)*
+- `BA11` = `=$AP$44="Onmyodo"`  *(cached: False)*
+- `BB11` = `=$AP$44="Vodoun"`  *(cached: False)*
+- `BC11` = `=$AP$44="Shamanica"`  *(cached: False)*
+- `C12` = `=NiveldeMagia_final`  *(cached: 0)*
+- `E12` = `=SUM(G15:G25)+G12+H26`  *(cached: 0)*
+- `G12` = `=Metamagia!$T$37`  *(cached: 0)*
+- `I12` = `=((Múltiploderegeneración_final-PDs!$Z$94-PDs!$Z$95)+(Múltiploderegeneración_final-PDs!Z94-PDs!Z95)*Tablas!$G$406+2*(Múltiploderegeneración_final-PDs!$Z$94-PDs!$Z$95)*Tablas!$G$407+3*(Múltiploderegeneración_final-PDs!$Z$94-PDs!$Z$95)*Tablas!$G$408+(Múltiploderegeneración_final-PDs!$Z$94-PDs!$Z$95)*Tablas!$H$1333+L21)*(IF(OR(Tablas!$G$548>0,Tablas!$H$1427>0),0.5,IF(OR(Tablas!$G$549>0,Tablas!$H$1428>0),0,1)))+PDs!$Z$94+PDs!$Z$95`  *(cached: 0)*
+- `J12` = `=I12-H61`  *(cached: 0)*
+- `L12` = `=ACT_final+L21`  *(cached: 0)*
+- `O12` = `=Turno_Nat_final`  *(cached: 40)*
+- `P12` = `=IF(OR(PDs!E102="Proyección Mágica como ataque",PDs!E103="Proyección Mágica como ataque"),PDs!V25+ProyecciónMágica_final-PDs!V96,ProyecciónMágica_final+Q14)`  *(cached: 0)*
+- `Q12` = `=IF(OR(PDs!E102="Proyección Mágica como defensa",PDs!E103="Proyección Mágica como defensa"),MAX(PDs!V26,PDs!V27)+ProyecciónMágica_final-PDs!V96,ProyecciónMágica_final-Q14)`  *(cached: 0)*
+- `S12` = `=_xlfn.TEXTJOIN("|", TRUE,Y12:AC12)`  *(cached: None)*
+- `T12` = `="Conjuros"&IF(W12="","","_"&SUBSTITUTE(W12," ",""))`  *(cached: 'Conjuros')*
+- `V12` = `=IF(AC12="",0,VLOOKUP(AC12,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC12` = `=IF(Místicos!Y12=0,"",VLOOKUP(Místicos!Y12,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AD12`..`AD50` (x39: AD12, AD13, AD14, AD15, AD16, AD17, AD18, AD19...) = `=AE12&AK12`  *(cached: None)*
+- `AL12`..`AL50` (x39: AL12, AL13, AL14, AL15, AL16, AL17, AL18, AL19...) = `=IF(Místicos!AG12=0,0,VLOOKUP(Místicos!AG12,Tabla_Conjuros,3,FALSE)-10)`  *(cached: 0)*
+- `AM12` = `=IF(OR(AK12=0,AK12>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK12/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AN12`..`AN50` (x39: AN12, AN13, AN14, AN15, AN16, AN17, AN18, AN19...) = `=AE12&COUNTIF($AE$12:AF12,AE12)`  *(cached: '0')*
+- `AO12`..`AO50` (x39: AO12, AO13, AO14, AO15, AO16, AO17, AO18, AO19...) = `=ISNUMBER(SEARCH(AE12,VLOOKUP(AG12,'Tablas Magia'!$D$6:$AA$680,24,FALSE)))`  *(cached: False)*
+- `S13` = `=_xlfn.TEXTJOIN("|", TRUE,Y13:AC13)`  *(cached: None)*
+- `T13` = `="Conjuros"&IF(W13="","","_"&SUBSTITUTE(W13," ",""))`  *(cached: 'Conjuros')*
+- `V13` = `=IF(AC13="",0,VLOOKUP(AC13,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC13` = `=IF(Místicos!Y13=0,"",VLOOKUP(Místicos!Y13,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM13` = `=IF(OR(AK13=0,AK13>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK13/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `L14` = `=VLOOKUP($L$12,Tabla_MagiaInnata,2)`  *(cached: 0)*
+- `S14` = `=_xlfn.TEXTJOIN("|", TRUE,Y14:AC14)`  *(cached: None)*
+- `T14` = `="Conjuros"&IF(W14="","","_"&SUBSTITUTE(W14," ",""))`  *(cached: 'Conjuros')*
+- `V14` = `=IF(AC14="",0,VLOOKUP(AC14,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC14` = `=IF(Místicos!Y14=0,"",VLOOKUP(Místicos!Y14,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM14` = `=IF(OR(AK14=0,AK14>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK14/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H15` = `=IF(C15="",0,MIN(100,G15/VLOOKUP(C15,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C15,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I15` = `=IF(H15>3,VLOOKUP(H15,Tabla_NumeroConjurosLA,IF(VLOOKUP(C15,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E15=0,0,TRUNC((H15+6)/10)),0)`  *(cached: 0)*
+- `J15` = `=IF(OR(Tablas!G427>0,Tablas!G428>0,Tablas!G429>0,Tablas!G430>0,Tablas!G431>0,Tablas!G432>0,Tablas!G433>0,Tablas!G434>0,Tablas!G435>0,Tablas!G436>0,Tablas!G437>0,Tablas!G438>0),"+20 a la ACT: Des. elemental",IF(AND(Tablas!H1251>0,OR(TipoDeCriatura="Entre mundos, Elemental",TipoDeCriatura="Ánima, Elemental")),"+20 a la ACT: Ser elemental",""))`  *(cached: None)*
+- `S15` = `=_xlfn.TEXTJOIN("|", TRUE,Y15:AC15)`  *(cached: None)*
+- `T15` = `="Conjuros"&IF(W15="","","_"&SUBSTITUTE(W15," ",""))`  *(cached: 'Conjuros')*
+- `V15` = `=IF(AC15="",0,VLOOKUP(AC15,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC15` = `=IF(Místicos!Y15=0,"",VLOOKUP(Místicos!Y15,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM15` = `=IF(OR(AK15=0,AK15>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK15/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H16` = `=IF(C16="",0,MIN(100,G16/VLOOKUP(C16,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C16,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I16` = `=IF(H16>3,VLOOKUP(H16,Tabla_NumeroConjurosLA,IF(VLOOKUP(C16,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E16=0,0,TRUNC((H16+6)/10)),0)`  *(cached: 0)*
+- `S16` = `=_xlfn.TEXTJOIN("|", TRUE,Y16:AC16)`  *(cached: None)*
+- `T16` = `="Conjuros"&IF(W16="","","_"&SUBSTITUTE(W16," ",""))`  *(cached: 'Conjuros')*
+- `V16` = `=IF(AC16="",0,VLOOKUP(AC16,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC16` = `=IF(Místicos!Y16=0,"",VLOOKUP(Místicos!Y16,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM16` = `=IF(OR(AK16=0,AK16>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK16/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AQ16` = `=VLOOKUP(AP16,Tabla_MagiaNatural_DifBase,2,FALSE)+IF(NOT($AT$10="Magia Natural"),4,0)+IF($AS$32="",0,IF(ISNUMBER(SEARCH("(",$AS$32)),-4,-2))`  *(cached: 18)*
+- `H17` = `=IF(C17="",0,MIN(100,G17/VLOOKUP(C17,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C17,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I17` = `=IF(H17>3,VLOOKUP(H17,Tabla_NumeroConjurosLA,IF(VLOOKUP(C17,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E17=0,0,TRUNC((H17+6)/10)),0)`  *(cached: 0)*
+- `S17` = `=_xlfn.TEXTJOIN("|", TRUE,Y17:AC17)`  *(cached: None)*
+- `T17` = `="Conjuros"&IF(W17="","","_"&SUBSTITUTE(W17," ",""))`  *(cached: 'Conjuros')*
+- `V17` = `=IF(AC17="",0,VLOOKUP(AC17,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC17` = `=IF(Místicos!Y17=0,"",VLOOKUP(Místicos!Y17,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM17` = `=IF(OR(AK17=0,AK17>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK17/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AQ17` = `=VLOOKUP(AP17,Tabla_MagiaNatural_DifBase,2,FALSE)+IF(NOT($AT$10="Magia Natural"),4,0)+IF($AS$32="",0,IF(ISNUMBER(SEARCH("(",$AS$32)),-4,-2))`  *(cached: 22)*
+- `H18` = `=IF(C18="",0,MIN(100,G18/VLOOKUP(C18,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C18,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I18` = `=IF(H18>3,VLOOKUP(H18,Tabla_NumeroConjurosLA,IF(VLOOKUP(C18,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E18=0,0,TRUNC((H18+6)/10)),0)`  *(cached: 0)*
+- `K18` = `=Zeón_final+L20`  *(cached: 0)*
+- `S18` = `=_xlfn.TEXTJOIN("|", TRUE,Y18:AC18)`  *(cached: None)*
+- `T18` = `="Conjuros"&IF(W18="","","_"&SUBSTITUTE(W18," ",""))`  *(cached: 'Conjuros')*
+- `V18` = `=IF(AC18="",0,VLOOKUP(AC18,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC18` = `=IF(Místicos!Y18=0,"",VLOOKUP(Místicos!Y18,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM18` = `=IF(OR(AK18=0,AK18>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK18/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AQ18` = `=VLOOKUP(AP18,Tabla_MagiaNatural_DifBase,2,FALSE)+IF(NOT($AT$10="Magia Natural"),4,0)+IF($AS$32="",0,IF(ISNUMBER(SEARCH("(",$AS$32)),-4,-2))`  *(cached: 28)*
+- `H19` = `=IF(C19="",0,MIN(100,G19/VLOOKUP(C19,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C19,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I19` = `=IF(H19>3,VLOOKUP(H19,Tabla_NumeroConjurosLA,IF(VLOOKUP(C19,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E19=0,0,TRUNC((H19+6)/10)),0)`  *(cached: 0)*
+- `S19` = `=_xlfn.TEXTJOIN("|", TRUE,Y19:AC19)`  *(cached: None)*
+- `T19` = `="Conjuros"&IF(W19="","","_"&SUBSTITUTE(W19," ",""))`  *(cached: 'Conjuros')*
+- `V19` = `=IF(AC19="",0,VLOOKUP(AC19,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC19` = `=IF(Místicos!Y19=0,"",VLOOKUP(Místicos!Y19,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM19` = `=IF(OR(AK19=0,AK19>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK19/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AQ19` = `=VLOOKUP(AP19,Tabla_MagiaNatural_DifBase,2,FALSE)+IF(NOT($AT$10="Magia Natural"),4,0)+IF($AS$32="",0,IF(ISNUMBER(SEARCH("(",$AS$32)),-4,-2))`  *(cached: 34)*
+- `H20` = `=IF(C20="",0,MIN(100,G20/VLOOKUP(C20,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C20,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I20` = `=IF(H20>3,VLOOKUP(H20,Tabla_NumeroConjurosLA,IF(VLOOKUP(C20,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E20=0,0,TRUNC((H20+6)/10)),0)`  *(cached: 0)*
+- `S20` = `=_xlfn.TEXTJOIN("|", TRUE,Y20:AC20)`  *(cached: None)*
+- `T20` = `="Conjuros"&IF(W20="","","_"&SUBSTITUTE(W20," ",""))`  *(cached: 'Conjuros')*
+- `V20` = `=IF(AC20="",0,VLOOKUP(AC20,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC20` = `=IF(Místicos!Y20=0,"",VLOOKUP(Místicos!Y20,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM20` = `=IF(OR(AK20=0,AK20>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK20/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AQ20` = `=VLOOKUP(AP20,Tabla_MagiaNatural_DifBase,2,FALSE)+IF(NOT($AT$10="Magia Natural"),4,0)+IF($AS$32="",0,IF(ISNUMBER(SEARCH("(",$AS$32)),-4,-2))`  *(cached: 40)*
+- `H21` = `=IF(C21="",0,MIN(100,G21/VLOOKUP(C21,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C21,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I21` = `=IF(H21>3,VLOOKUP(H21,Tabla_NumeroConjurosLA,IF(VLOOKUP(C21,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E21=0,0,TRUNC((H21+6)/10)),0)`  *(cached: 0)*
+- `S21` = `=_xlfn.TEXTJOIN("|", TRUE,Y21:AC21)`  *(cached: None)*
+- `T21` = `="Conjuros"&IF(W21="","","_"&SUBSTITUTE(W21," ",""))`  *(cached: 'Conjuros')*
+- `V21` = `=IF(AC21="",0,VLOOKUP(AC21,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC21` = `=IF(Místicos!Y21=0,"",VLOOKUP(Místicos!Y21,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM21` = `=IF(OR(AK21=0,AK21>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK21/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H22` = `=IF(C22="",0,MIN(100,G22/VLOOKUP(C22,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C22,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I22` = `=IF(H22>3,VLOOKUP(H22,Tabla_NumeroConjurosLA,IF(VLOOKUP(C22,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E22=0,0,TRUNC((H22+6)/10)),0)`  *(cached: 0)*
+- `J22` = `=IF(AT10="Onmyodo","Zeon invertido en ofudas: "&SUM(AW62:AW72),"")`  *(cached: None)*
+- `S22` = `=_xlfn.TEXTJOIN("|", TRUE,Y22:AC22)`  *(cached: None)*
+- `T22` = `="Conjuros"&IF(W22="","","_"&SUBSTITUTE(W22," ",""))`  *(cached: 'Conjuros')*
+- `V22` = `=IF(AC22="",0,VLOOKUP(AC22,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC22` = `=IF(Místicos!Y22=0,"",VLOOKUP(Místicos!Y22,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM22` = `=IF(OR(AK22=0,AK22>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK22/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H23` = `=IF(C23="",0,MIN(100,G23/VLOOKUP(C23,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C23,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I23` = `=IF(H23>3,VLOOKUP(H23,Tabla_NumeroConjurosLA,IF(VLOOKUP(C23,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E23=0,0,TRUNC((H23+6)/10)),0)`  *(cached: 0)*
+- `S23` = `=_xlfn.TEXTJOIN("|", TRUE,Y23:AC23)`  *(cached: None)*
+- `T23` = `="Conjuros"&IF(W23="","","_"&SUBSTITUTE(W23," ",""))`  *(cached: 'Conjuros')*
+- `V23` = `=IF(AC23="",0,VLOOKUP(AC23,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC23` = `=IF(Místicos!Y23=0,"",VLOOKUP(Místicos!Y23,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM23` = `=IF(OR(AK23=0,AK23>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK23/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H24` = `=IF(C24="",0,MIN(100,G24/VLOOKUP(C24,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C24,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I24` = `=IF(H24>3,VLOOKUP(H24,Tabla_NumeroConjurosLA,IF(VLOOKUP(C24,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E24=0,0,TRUNC((H24+6)/10)),0)`  *(cached: 0)*
+- `S24` = `=_xlfn.TEXTJOIN("|", TRUE,Y24:AC24)`  *(cached: None)*
+- `T24` = `="Conjuros"&IF(W24="","","_"&SUBSTITUTE(W24," ",""))`  *(cached: 'Conjuros')*
+- `V24` = `=IF(AC24="",0,VLOOKUP(AC24,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC24` = `=IF(Místicos!Y24=0,"",VLOOKUP(Místicos!Y24,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM24` = `=IF(OR(AK24=0,AK24>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK24/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H25` = `=IF(C25="",0,MIN(100,G25/VLOOKUP(C25,Tabla_VíasOpuestas,7,FALSE)+VLOOKUP(C25,Tabla_VíasOpuestas,5,FALSE)))`  *(cached: 0)*
+- `I25` = `=IF(H25>3,VLOOKUP(H25,Tabla_NumeroConjurosLA,IF(VLOOKUP(C25,ViasMayores,2,FALSE)="Mayor",2,3))-IF(Místicos!E25=0,0,TRUNC((H25+6)/10)),0)`  *(cached: 0)*
+- `Q25` = `=IF(P26="Invocador","No","Nv. "&PDs!R17+Tablas!G395+2*Tablas!G396+3*Tablas!G397)`  *(cached: 'Nv. 0')*
+- `S25` = `=_xlfn.TEXTJOIN("|", TRUE,Y25:AC25)`  *(cached: None)*
+- `T25` = `="Conjuros"&IF(W25="","","_"&SUBSTITUTE(W25," ",""))`  *(cached: 'Conjuros')*
+- `V25` = `=IF(AC25="",0,VLOOKUP(AC25,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC25` = `=IF(Místicos!Y25=0,"",VLOOKUP(Místicos!Y25,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM25` = `=IF(OR(AK25=0,AK25>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK25/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `H26` = `=SUM(V12:V50)`  *(cached: 0)*
+- `M26` = `=Convocar_final+L26`  *(cached: 0)*
+- `S26` = `=_xlfn.TEXTJOIN("|", TRUE,Y26:AC26)`  *(cached: None)*
+- `T26` = `="Conjuros"&IF(W26="","","_"&SUBSTITUTE(W26," ",""))`  *(cached: 'Conjuros')*
+- `V26` = `=IF(AC26="",0,VLOOKUP(AC26,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC26` = `=IF(Místicos!Y26=0,"",VLOOKUP(Místicos!Y26,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM26` = `=IF(OR(AK26=0,AK26>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK26/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `E27` = `=Tablas!$R$1099`  *(cached: None)*
+- `M27` = `=Controlar_final+L27`  *(cached: 0)*
+- `N27` = `=IF(P26=0,"",IF(P26="Invocador","Invocador: No puede convocar criaturas","Elementalismo: +30 sobre seres afines, -30 sobre el resto, -60 sobre opuestos"))`  *(cached: None)*
+- `S27` = `=_xlfn.TEXTJOIN("|", TRUE,Y27:AC27)`  *(cached: None)*
+- `T27` = `="Conjuros"&IF(W27="","","_"&SUBSTITUTE(W27," ",""))`  *(cached: 'Conjuros')*
+- `V27` = `=IF(AC27="",0,VLOOKUP(AC27,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC27` = `=IF(Místicos!Y27=0,"",VLOOKUP(Místicos!Y27,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM27` = `=IF(OR(AK27=0,AK27>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK27/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `M28` = `=Atar_final+L28`  *(cached: 0)*
+- `S28` = `=_xlfn.TEXTJOIN("|", TRUE,Y28:AC28)`  *(cached: None)*
+- `T28` = `="Conjuros"&IF(W28="","","_"&SUBSTITUTE(W28," ",""))`  *(cached: 'Conjuros')*
+- `V28` = `=IF(AC28="",0,VLOOKUP(AC28,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC28` = `=IF(Místicos!Y28=0,"",VLOOKUP(Místicos!Y28,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM28` = `=IF(OR(AK28=0,AK28>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK28/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `C29` = `=IF(AND(AT10="Shamanica",COUNTIF(C15:D25,"Nigromancia")>0),"Vía cerrada a Shamanica",IF(E12>C12,"Exceso de Nivel de Magia",IF(Tablas!X21,IF(E12>C12*VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,3,FALSE),"Exceso de Nivel de Magia inicial",IF(OR(H15>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H16>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H17>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H18>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H19>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H20>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H21>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H22>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H23>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H24>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE),H25>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,2,FALSE)),"Exceso de Nivel de Vía inicial","")),"")))`  *(cached: None)*
+- `M29` = `=Desconvocar_final+L29`  *(cached: 0)*
+- `S29` = `=_xlfn.TEXTJOIN("|", TRUE,Y29:AC29)`  *(cached: None)*
+- `T29` = `="Conjuros"&IF(W29="","","_"&SUBSTITUTE(W29," ",""))`  *(cached: 'Conjuros')*
+- `V29` = `=IF(AC29="",0,VLOOKUP(AC29,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC29` = `=IF(Místicos!Y29=0,"",VLOOKUP(Místicos!Y29,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM29` = `=IF(OR(AK29=0,AK29>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK29/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `S30` = `=_xlfn.TEXTJOIN("|", TRUE,Y30:AC30)`  *(cached: None)*
+- `T30` = `="Conjuros"&IF(W30="","","_"&SUBSTITUTE(W30," ",""))`  *(cached: 'Conjuros')*
+- `V30` = `=IF(AC30="",0,VLOOKUP(AC30,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC30` = `=IF(Místicos!Y30=0,"",VLOOKUP(Místicos!Y30,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM30` = `=IF(OR(AK30=0,AK30>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK30/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `S31` = `=_xlfn.TEXTJOIN("|", TRUE,Y31:AC31)`  *(cached: None)*
+- `T31` = `="Conjuros"&IF(W31="","","_"&SUBSTITUTE(W31," ",""))`  *(cached: 'Conjuros')*
+- `V31` = `=IF(AC31="",0,VLOOKUP(AC31,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC31` = `=IF(Místicos!Y31=0,"",VLOOKUP(Místicos!Y31,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM31` = `=IF(OR(AK31=0,AK31>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK31/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `S32` = `=_xlfn.TEXTJOIN("|", TRUE,Y32:AC32)`  *(cached: None)*
+- `T32` = `="Conjuros"&IF(W32="","","_"&SUBSTITUTE(W32," ",""))`  *(cached: 'Conjuros')*
+- `V32` = `=IF(AC32="",0,VLOOKUP(AC32,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC32` = `=IF(Místicos!Y32=0,"",VLOOKUP(Místicos!Y32,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM32` = `=IF(OR(AK32=0,AK32>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK32/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AQ32` = `=Presencia_final*2+Bono_Des`  *(cached: 40)*
+- `I33` = `=_xlfn.TEXTJOIN("|", TRUE,C33:H33)`  *(cached: None)*
+- `P33` = `=IF(J33=0,"",VLOOKUP(J33,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q33` = `=IF(J33=0,"",VLOOKUP(J33,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S33` = `=_xlfn.TEXTJOIN("|", TRUE,Y33:AC33)`  *(cached: None)*
+- `T33` = `="Conjuros"&IF(W33="","","_"&SUBSTITUTE(W33," ",""))`  *(cached: 'Conjuros')*
+- `V33` = `=IF(AC33="",0,VLOOKUP(AC33,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC33` = `=IF(Místicos!Y33=0,"",VLOOKUP(Místicos!Y33,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM33` = `=IF(OR(AK33=0,AK33>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK33/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `I34` = `=_xlfn.TEXTJOIN("|", TRUE,C34:H34)`  *(cached: None)*
+- `P34` = `=IF(J34=0,"",VLOOKUP(J34,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q34` = `=IF(J34=0,"",VLOOKUP(J34,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S34` = `=_xlfn.TEXTJOIN("|", TRUE,Y34:AC34)`  *(cached: None)*
+- `T34` = `="Conjuros"&IF(W34="","","_"&SUBSTITUTE(W34," ",""))`  *(cached: 'Conjuros')*
+- `V34` = `=IF(AC34="",0,VLOOKUP(AC34,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC34` = `=IF(Místicos!Y34=0,"",VLOOKUP(Místicos!Y34,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM34` = `=IF(OR(AK34=0,AK34>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK34/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA34` = `=ISNUMBER(FIND("inhumanidad",LOWER(C33)))`  *(cached: False)*
+- `BB34` = `=IF(BA34,OR(ISNUMBER(FIND("intermedio",LOWER(C33))),ISNUMBER(FIND("avanzado",LOWER(C33)))))`  *(cached: False)*
+- `BC34` = `=IF(BA34,ISNUMBER(FIND("arcano",LOWER(C33))))`  *(cached: False)*
+- `BD34` = `=IF(BA34,AND(ISNUMBER(FIND("base",LOWER(C33))),OR(ISNUMBER(FIND("movimiento",LOWER(C33))),ISNUMBER(FIND("mov",LOWER(C33))),ISNUMBER(FIND("tm",LOWER(C33))))))`  *(cached: False)*
+- `BE34` = `=IF(BB34,AND(ISNUMBER(FIND("avanzado",LOWER(C33))),OR(ISNUMBER(FIND("movimiento",LOWER(C33))),ISNUMBER(FIND("mov",LOWER(C33))),ISNUMBER(FIND("tm",LOWER(C33))))))`  *(cached: False)*
+- `BF34` = `=IF(BA34,AND(ISNUMBER(FIND("base",LOWER(C33))),OR(ISNUMBER(FIND("fue",LOWER(C33))),ISNUMBER(FIND("peso",LOWER(C33))),ISNUMBER(FIND("ip",LOWER(C33))))))`  *(cached: False)*
+- `BG34` = `=IF(BB34,AND(ISNUMBER(FIND("avanzado",LOWER(C33))),OR(ISNUMBER(FIND("fue",LOWER(C33))),ISNUMBER(FIND("peso",LOWER(C33))),ISNUMBER(FIND("ip",LOWER(C33))))))`  *(cached: False)*
+- `I35` = `=_xlfn.TEXTJOIN("|", TRUE,C35:H35)`  *(cached: None)*
+- `P35` = `=IF(J35=0,"",VLOOKUP(J35,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q35` = `=IF(J35=0,"",VLOOKUP(J35,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S35` = `=_xlfn.TEXTJOIN("|", TRUE,Y35:AC35)`  *(cached: None)*
+- `T35` = `="Conjuros"&IF(W35="","","_"&SUBSTITUTE(W35," ",""))`  *(cached: 'Conjuros')*
+- `V35` = `=IF(AC35="",0,VLOOKUP(AC35,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC35` = `=IF(Místicos!Y35=0,"",VLOOKUP(Místicos!Y35,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM35` = `=IF(OR(AK35=0,AK35>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK35/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA35` = `=ISNUMBER(FIND("inhumanidad",LOWER(C34)))`  *(cached: False)*
+- `BB35` = `=IF(BA35,OR(ISNUMBER(FIND("intermedio",LOWER(C34))),ISNUMBER(FIND("avanzado",LOWER(C34)))))`  *(cached: False)*
+- `BC35` = `=IF(BA35,ISNUMBER(FIND("arcano",LOWER(C34))))`  *(cached: False)*
+- `BD35` = `=IF(BA35,AND(ISNUMBER(FIND("base",LOWER(C34))),OR(ISNUMBER(FIND("movimiento",LOWER(C34))),ISNUMBER(FIND("mov",LOWER(C34))),ISNUMBER(FIND("tm",LOWER(C34))))))`  *(cached: False)*
+- `BE35` = `=IF(BB35,AND(ISNUMBER(FIND("avanzado",LOWER(C34))),OR(ISNUMBER(FIND("movimiento",LOWER(C34))),ISNUMBER(FIND("mov",LOWER(C34))),ISNUMBER(FIND("tm",LOWER(C34))))))`  *(cached: False)*
+- `BF35` = `=IF(BA35,AND(ISNUMBER(FIND("base",LOWER(C34))),OR(ISNUMBER(FIND("fue",LOWER(C34))),ISNUMBER(FIND("peso",LOWER(C34))),ISNUMBER(FIND("ip",LOWER(C34))))))`  *(cached: False)*
+- `BG35` = `=IF(BB35,AND(ISNUMBER(FIND("avanzado",LOWER(C34))),OR(ISNUMBER(FIND("fue",LOWER(C34))),ISNUMBER(FIND("peso",LOWER(C34))),ISNUMBER(FIND("ip",LOWER(C34))))))`  *(cached: False)*
+- `I36` = `=_xlfn.TEXTJOIN("|", TRUE,C36:H36)`  *(cached: None)*
+- `P36` = `=IF(J36=0,"",VLOOKUP(J36,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q36` = `=IF(J36=0,"",VLOOKUP(J36,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S36` = `=_xlfn.TEXTJOIN("|", TRUE,Y36:AC36)`  *(cached: None)*
+- `T36` = `="Conjuros"&IF(W36="","","_"&SUBSTITUTE(W36," ",""))`  *(cached: 'Conjuros')*
+- `V36` = `=IF(AC36="",0,VLOOKUP(AC36,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC36` = `=IF(Místicos!Y36=0,"",VLOOKUP(Místicos!Y36,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM36` = `=IF(OR(AK36=0,AK36>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK36/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA36` = `=ISNUMBER(FIND("inhumanidad",LOWER(C35)))`  *(cached: False)*
+- `BB36` = `=IF(BA36,OR(ISNUMBER(FIND("intermedio",LOWER(C35))),ISNUMBER(FIND("avanzado",LOWER(C35)))))`  *(cached: False)*
+- `BC36` = `=IF(BA36,ISNUMBER(FIND("arcano",LOWER(C35))))`  *(cached: False)*
+- `BD36` = `=IF(BA36,AND(ISNUMBER(FIND("base",LOWER(C35))),OR(ISNUMBER(FIND("movimiento",LOWER(C35))),ISNUMBER(FIND("mov",LOWER(C35))),ISNUMBER(FIND("tm",LOWER(C35))))))`  *(cached: False)*
+- `BE36` = `=IF(BB36,AND(ISNUMBER(FIND("avanzado",LOWER(C35))),OR(ISNUMBER(FIND("movimiento",LOWER(C35))),ISNUMBER(FIND("mov",LOWER(C35))),ISNUMBER(FIND("tm",LOWER(C35))))))`  *(cached: False)*
+- `BF36` = `=IF(BA36,AND(ISNUMBER(FIND("base",LOWER(C35))),OR(ISNUMBER(FIND("fue",LOWER(C35))),ISNUMBER(FIND("peso",LOWER(C35))),ISNUMBER(FIND("ip",LOWER(C35))))))`  *(cached: False)*
+- `BG36` = `=IF(BB36,AND(ISNUMBER(FIND("avanzado",LOWER(C35))),OR(ISNUMBER(FIND("fue",LOWER(C35))),ISNUMBER(FIND("peso",LOWER(C35))),ISNUMBER(FIND("ip",LOWER(C35))))))`  *(cached: False)*
+- `I37` = `=_xlfn.TEXTJOIN("|", TRUE,C37:H37)`  *(cached: None)*
+- `P37` = `=IF(J37=0,"",VLOOKUP(J37,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q37` = `=IF(J37=0,"",VLOOKUP(J37,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S37` = `=_xlfn.TEXTJOIN("|", TRUE,Y37:AC37)`  *(cached: None)*
+- `T37` = `="Conjuros"&IF(W37="","","_"&SUBSTITUTE(W37," ",""))`  *(cached: 'Conjuros')*
+- `V37` = `=IF(AC37="",0,VLOOKUP(AC37,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC37` = `=IF(Místicos!Y37=0,"",VLOOKUP(Místicos!Y37,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM37` = `=IF(OR(AK37=0,AK37>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK37/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA37` = `=ISNUMBER(FIND("inhumanidad",LOWER(C36)))`  *(cached: False)*
+- `BB37` = `=IF(BA37,OR(ISNUMBER(FIND("intermedio",LOWER(C36))),ISNUMBER(FIND("avanzado",LOWER(C36)))))`  *(cached: False)*
+- `BC37` = `=IF(BA37,ISNUMBER(FIND("arcano",LOWER(C36))))`  *(cached: False)*
+- `BD37` = `=IF(BA37,AND(ISNUMBER(FIND("base",LOWER(C36))),OR(ISNUMBER(FIND("movimiento",LOWER(C36))),ISNUMBER(FIND("mov",LOWER(C36))),ISNUMBER(FIND("tm",LOWER(C36))))))`  *(cached: False)*
+- `BE37` = `=IF(BB37,AND(ISNUMBER(FIND("avanzado",LOWER(C36))),OR(ISNUMBER(FIND("movimiento",LOWER(C36))),ISNUMBER(FIND("mov",LOWER(C36))),ISNUMBER(FIND("tm",LOWER(C36))))))`  *(cached: False)*
+- `BF37` = `=IF(BA37,AND(ISNUMBER(FIND("base",LOWER(C36))),OR(ISNUMBER(FIND("fue",LOWER(C36))),ISNUMBER(FIND("peso",LOWER(C36))),ISNUMBER(FIND("ip",LOWER(C36))))))`  *(cached: False)*
+- `BG37` = `=IF(BB37,AND(ISNUMBER(FIND("avanzado",LOWER(C36))),OR(ISNUMBER(FIND("fue",LOWER(C36))),ISNUMBER(FIND("peso",LOWER(C36))),ISNUMBER(FIND("ip",LOWER(C36))))))`  *(cached: False)*
+- `I38` = `=_xlfn.TEXTJOIN("|", TRUE,C38:H38)`  *(cached: None)*
+- `P38` = `=IF(J38=0,"",VLOOKUP(J38,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q38` = `=IF(J38=0,"",VLOOKUP(J38,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S38` = `=_xlfn.TEXTJOIN("|", TRUE,Y38:AC38)`  *(cached: None)*
+- `T38` = `="Conjuros"&IF(W38="","","_"&SUBSTITUTE(W38," ",""))`  *(cached: 'Conjuros')*
+- `V38` = `=IF(AC38="",0,VLOOKUP(AC38,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC38` = `=IF(Místicos!Y38=0,"",VLOOKUP(Místicos!Y38,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM38` = `=IF(OR(AK38=0,AK38>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK38/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA38` = `=ISNUMBER(FIND("inhumanidad",LOWER(C37)))`  *(cached: False)*
+- `BB38` = `=IF(BA38,OR(ISNUMBER(FIND("intermedio",LOWER(C37))),ISNUMBER(FIND("avanzado",LOWER(C37)))))`  *(cached: False)*
+- `BC38` = `=IF(BA38,ISNUMBER(FIND("arcano",LOWER(C37))))`  *(cached: False)*
+- `BD38` = `=IF(BA38,AND(ISNUMBER(FIND("base",LOWER(C37))),OR(ISNUMBER(FIND("movimiento",LOWER(C37))),ISNUMBER(FIND("mov",LOWER(C37))),ISNUMBER(FIND("tm",LOWER(C37))))))`  *(cached: False)*
+- `BE38` = `=IF(BB38,AND(ISNUMBER(FIND("avanzado",LOWER(C37))),OR(ISNUMBER(FIND("movimiento",LOWER(C37))),ISNUMBER(FIND("mov",LOWER(C37))),ISNUMBER(FIND("tm",LOWER(C37))))))`  *(cached: False)*
+- `BF38` = `=IF(BA38,AND(ISNUMBER(FIND("base",LOWER(C37))),OR(ISNUMBER(FIND("fue",LOWER(C37))),ISNUMBER(FIND("peso",LOWER(C37))),ISNUMBER(FIND("ip",LOWER(C37))))))`  *(cached: False)*
+- `BG38` = `=IF(BB38,AND(ISNUMBER(FIND("avanzado",LOWER(C37))),OR(ISNUMBER(FIND("fue",LOWER(C37))),ISNUMBER(FIND("peso",LOWER(C37))),ISNUMBER(FIND("ip",LOWER(C37))))))`  *(cached: False)*
+- `I39` = `=_xlfn.TEXTJOIN("|", TRUE,C39:H39)`  *(cached: None)*
+- `P39` = `=IF(J39=0,"",VLOOKUP(J39,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q39` = `=IF(J39=0,"",VLOOKUP(J39,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S39` = `=_xlfn.TEXTJOIN("|", TRUE,Y39:AC39)`  *(cached: None)*
+- `T39` = `="Conjuros"&IF(W39="","","_"&SUBSTITUTE(W39," ",""))`  *(cached: 'Conjuros')*
+- `V39` = `=IF(AC39="",0,VLOOKUP(AC39,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC39` = `=IF(Místicos!Y39=0,"",VLOOKUP(Místicos!Y39,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM39` = `=IF(OR(AK39=0,AK39>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK39/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA39` = `=ISNUMBER(FIND("inhumanidad",LOWER(C38)))`  *(cached: False)*
+- `BB39` = `=IF(BA39,OR(ISNUMBER(FIND("intermedio",LOWER(C38))),ISNUMBER(FIND("avanzado",LOWER(C38)))))`  *(cached: False)*
+- `BC39` = `=IF(BA39,ISNUMBER(FIND("arcano",LOWER(C38))))`  *(cached: False)*
+- `BD39` = `=IF(BA39,AND(ISNUMBER(FIND("base",LOWER(C38))),OR(ISNUMBER(FIND("movimiento",LOWER(C38))),ISNUMBER(FIND("mov",LOWER(C38))),ISNUMBER(FIND("tm",LOWER(C38))))))`  *(cached: False)*
+- `BE39` = `=IF(BB39,AND(ISNUMBER(FIND("avanzado",LOWER(C38))),OR(ISNUMBER(FIND("movimiento",LOWER(C38))),ISNUMBER(FIND("mov",LOWER(C38))),ISNUMBER(FIND("tm",LOWER(C38))))))`  *(cached: False)*
+- `BF39` = `=IF(BA39,AND(ISNUMBER(FIND("base",LOWER(C38))),OR(ISNUMBER(FIND("fue",LOWER(C38))),ISNUMBER(FIND("peso",LOWER(C38))),ISNUMBER(FIND("ip",LOWER(C38))))))`  *(cached: False)*
+- `BG39` = `=IF(BB39,AND(ISNUMBER(FIND("avanzado",LOWER(C38))),OR(ISNUMBER(FIND("fue",LOWER(C38))),ISNUMBER(FIND("peso",LOWER(C38))),ISNUMBER(FIND("ip",LOWER(C38))))))`  *(cached: False)*
+- `I40` = `=_xlfn.TEXTJOIN("|", TRUE,C40:H40)`  *(cached: None)*
+- `P40` = `=IF(J40=0,"",VLOOKUP(J40,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q40` = `=IF(J40=0,"",VLOOKUP(J40,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S40` = `=_xlfn.TEXTJOIN("|", TRUE,Y40:AC40)`  *(cached: None)*
+- `T40` = `="Conjuros"&IF(W40="","","_"&SUBSTITUTE(W40," ",""))`  *(cached: 'Conjuros')*
+- `V40` = `=IF(AC40="",0,VLOOKUP(AC40,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC40` = `=IF(Místicos!Y40=0,"",VLOOKUP(Místicos!Y40,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM40` = `=IF(OR(AK40=0,AK40>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK40/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA40` = `=ISNUMBER(FIND("inhumanidad",LOWER(C39)))`  *(cached: False)*
+- `BB40` = `=IF(BA40,OR(ISNUMBER(FIND("intermedio",LOWER(C39))),ISNUMBER(FIND("avanzado",LOWER(C39)))))`  *(cached: False)*
+- `BC40` = `=IF(BA40,ISNUMBER(FIND("arcano",LOWER(C39))))`  *(cached: False)*
+- `BD40` = `=IF(BA40,AND(ISNUMBER(FIND("base",LOWER(C39))),OR(ISNUMBER(FIND("movimiento",LOWER(C39))),ISNUMBER(FIND("mov",LOWER(C39))),ISNUMBER(FIND("tm",LOWER(C39))))))`  *(cached: False)*
+- `BE40` = `=IF(BB40,AND(ISNUMBER(FIND("avanzado",LOWER(C39))),OR(ISNUMBER(FIND("movimiento",LOWER(C39))),ISNUMBER(FIND("mov",LOWER(C39))),ISNUMBER(FIND("tm",LOWER(C39))))))`  *(cached: False)*
+- `BF40` = `=IF(BA40,AND(ISNUMBER(FIND("base",LOWER(C39))),OR(ISNUMBER(FIND("fue",LOWER(C39))),ISNUMBER(FIND("peso",LOWER(C39))),ISNUMBER(FIND("ip",LOWER(C39))))))`  *(cached: False)*
+- `BG40` = `=IF(BB40,AND(ISNUMBER(FIND("avanzado",LOWER(C39))),OR(ISNUMBER(FIND("fue",LOWER(C39))),ISNUMBER(FIND("peso",LOWER(C39))),ISNUMBER(FIND("ip",LOWER(C39))))))`  *(cached: False)*
+- `I41` = `=_xlfn.TEXTJOIN("|", TRUE,C41:H41)`  *(cached: None)*
+- `P41` = `=IF(J41=0,"",VLOOKUP(J41,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q41` = `=IF(J41=0,"",VLOOKUP(J41,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S41` = `=_xlfn.TEXTJOIN("|", TRUE,Y41:AC41)`  *(cached: None)*
+- `T41` = `="Conjuros"&IF(W41="","","_"&SUBSTITUTE(W41," ",""))`  *(cached: 'Conjuros')*
+- `V41` = `=IF(AC41="",0,VLOOKUP(AC41,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC41` = `=IF(Místicos!Y41=0,"",VLOOKUP(Místicos!Y41,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM41` = `=IF(OR(AK41=0,AK41>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK41/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA41` = `=ISNUMBER(FIND("inhumanidad",LOWER(C40)))`  *(cached: False)*
+- `BB41` = `=IF(BA41,OR(ISNUMBER(FIND("intermedio",LOWER(C40))),ISNUMBER(FIND("avanzado",LOWER(C40)))))`  *(cached: False)*
+- `BC41` = `=IF(BA41,ISNUMBER(FIND("arcano",LOWER(C40))))`  *(cached: False)*
+- `BD41` = `=IF(BA41,AND(ISNUMBER(FIND("base",LOWER(C40))),OR(ISNUMBER(FIND("movimiento",LOWER(C40))),ISNUMBER(FIND("mov",LOWER(C40))),ISNUMBER(FIND("tm",LOWER(C40))))))`  *(cached: False)*
+- `BE41` = `=IF(BB41,AND(ISNUMBER(FIND("avanzado",LOWER(C40))),OR(ISNUMBER(FIND("movimiento",LOWER(C40))),ISNUMBER(FIND("mov",LOWER(C40))),ISNUMBER(FIND("tm",LOWER(C40))))))`  *(cached: False)*
+- `BF41` = `=IF(BA41,AND(ISNUMBER(FIND("base",LOWER(C40))),OR(ISNUMBER(FIND("fue",LOWER(C40))),ISNUMBER(FIND("peso",LOWER(C40))),ISNUMBER(FIND("ip",LOWER(C40))))))`  *(cached: False)*
+- `BG41` = `=IF(BB41,AND(ISNUMBER(FIND("avanzado",LOWER(C40))),OR(ISNUMBER(FIND("fue",LOWER(C40))),ISNUMBER(FIND("peso",LOWER(C40))),ISNUMBER(FIND("ip",LOWER(C40))))))`  *(cached: False)*
+- `I42` = `=_xlfn.TEXTJOIN("|", TRUE,C42:H42)`  *(cached: None)*
+- `P42` = `=IF(J42=0,"",VLOOKUP(J42,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q42` = `=IF(J42=0,"",VLOOKUP(J42,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S42` = `=_xlfn.TEXTJOIN("|", TRUE,Y42:AC42)`  *(cached: None)*
+- `T42` = `="Conjuros"&IF(W42="","","_"&SUBSTITUTE(W42," ",""))`  *(cached: 'Conjuros')*
+- `V42` = `=IF(AC42="",0,VLOOKUP(AC42,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC42` = `=IF(Místicos!Y42=0,"",VLOOKUP(Místicos!Y42,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM42` = `=IF(OR(AK42=0,AK42>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK42/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA42` = `=ISNUMBER(FIND("inhumanidad",LOWER(C41)))`  *(cached: False)*
+- `BB42` = `=IF(BA42,OR(ISNUMBER(FIND("intermedio",LOWER(C41))),ISNUMBER(FIND("avanzado",LOWER(C41)))))`  *(cached: False)*
+- `BC42` = `=IF(BA42,ISNUMBER(FIND("arcano",LOWER(C41))))`  *(cached: False)*
+- `BD42` = `=IF(BA42,AND(ISNUMBER(FIND("base",LOWER(C41))),OR(ISNUMBER(FIND("movimiento",LOWER(C41))),ISNUMBER(FIND("mov",LOWER(C41))),ISNUMBER(FIND("tm",LOWER(C41))))))`  *(cached: False)*
+- `BE42` = `=IF(BB42,AND(ISNUMBER(FIND("avanzado",LOWER(C41))),OR(ISNUMBER(FIND("movimiento",LOWER(C41))),ISNUMBER(FIND("mov",LOWER(C41))),ISNUMBER(FIND("tm",LOWER(C41))))))`  *(cached: False)*
+- `BF42` = `=IF(BA42,AND(ISNUMBER(FIND("base",LOWER(C41))),OR(ISNUMBER(FIND("fue",LOWER(C41))),ISNUMBER(FIND("peso",LOWER(C41))),ISNUMBER(FIND("ip",LOWER(C41))))))`  *(cached: False)*
+- `BG42` = `=IF(BB42,AND(ISNUMBER(FIND("avanzado",LOWER(C41))),OR(ISNUMBER(FIND("fue",LOWER(C41))),ISNUMBER(FIND("peso",LOWER(C41))),ISNUMBER(FIND("ip",LOWER(C41))))))`  *(cached: False)*
+- `I43` = `=_xlfn.TEXTJOIN("|", TRUE,C43:H43)`  *(cached: None)*
+- `P43` = `=IF(J43=0,"",VLOOKUP(J43,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q43` = `=IF(J43=0,"",VLOOKUP(J43,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S43` = `=_xlfn.TEXTJOIN("|", TRUE,Y43:AC43)`  *(cached: None)*
+- `T43` = `="Conjuros"&IF(W43="","","_"&SUBSTITUTE(W43," ",""))`  *(cached: 'Conjuros')*
+- `V43` = `=IF(AC43="",0,VLOOKUP(AC43,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC43` = `=IF(Místicos!Y43=0,"",VLOOKUP(Místicos!Y43,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM43` = `=IF(OR(AK43=0,AK43>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK43/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA43` = `=ISNUMBER(FIND("inhumanidad",LOWER(C42)))`  *(cached: False)*
+- `BB43` = `=IF(BA43,OR(ISNUMBER(FIND("intermedio",LOWER(C42))),ISNUMBER(FIND("avanzado",LOWER(C42)))))`  *(cached: False)*
+- `BC43` = `=IF(BA43,ISNUMBER(FIND("arcano",LOWER(C42))))`  *(cached: False)*
+- `BD43` = `=IF(BA43,AND(ISNUMBER(FIND("base",LOWER(C42))),OR(ISNUMBER(FIND("movimiento",LOWER(C42))),ISNUMBER(FIND("mov",LOWER(C42))),ISNUMBER(FIND("tm",LOWER(C42))))))`  *(cached: False)*
+- `BE43` = `=IF(BB43,AND(ISNUMBER(FIND("avanzado",LOWER(C42))),OR(ISNUMBER(FIND("movimiento",LOWER(C42))),ISNUMBER(FIND("mov",LOWER(C42))),ISNUMBER(FIND("tm",LOWER(C42))))))`  *(cached: False)*
+- `BF43` = `=IF(BA43,AND(ISNUMBER(FIND("base",LOWER(C42))),OR(ISNUMBER(FIND("fue",LOWER(C42))),ISNUMBER(FIND("peso",LOWER(C42))),ISNUMBER(FIND("ip",LOWER(C42))))))`  *(cached: False)*
+- `BG43` = `=IF(BB43,AND(ISNUMBER(FIND("avanzado",LOWER(C42))),OR(ISNUMBER(FIND("fue",LOWER(C42))),ISNUMBER(FIND("peso",LOWER(C42))),ISNUMBER(FIND("ip",LOWER(C42))))))`  *(cached: False)*
+- `I44` = `=_xlfn.TEXTJOIN("|", TRUE,C44:H44)`  *(cached: None)*
+- `P44` = `=IF(J44=0,"",VLOOKUP(J44,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q44` = `=IF(J44=0,"",VLOOKUP(J44,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S44` = `=_xlfn.TEXTJOIN("|", TRUE,Y44:AC44)`  *(cached: None)*
+- `T44` = `="Conjuros"&IF(W44="","","_"&SUBSTITUTE(W44," ",""))`  *(cached: 'Conjuros')*
+- `V44` = `=IF(AC44="",0,VLOOKUP(AC44,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC44` = `=IF(Místicos!Y44=0,"",VLOOKUP(Místicos!Y44,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM44` = `=IF(OR(AK44=0,AK44>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK44/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AP44` = `=IF(OR(AT10="General",AT10="Magia Natural"),"",AT10)`  *(cached: None)*
+- `BA44` = `=ISNUMBER(FIND("inhumanidad",LOWER(C43)))`  *(cached: False)*
+- `BB44` = `=IF(BA44,OR(ISNUMBER(FIND("intermedio",LOWER(C43))),ISNUMBER(FIND("avanzado",LOWER(C43)))))`  *(cached: False)*
+- `BC44` = `=IF(BA44,ISNUMBER(FIND("arcano",LOWER(C43))))`  *(cached: False)*
+- `BD44` = `=IF(BA44,AND(ISNUMBER(FIND("base",LOWER(C43))),OR(ISNUMBER(FIND("movimiento",LOWER(C43))),ISNUMBER(FIND("mov",LOWER(C43))),ISNUMBER(FIND("tm",LOWER(C43))))))`  *(cached: False)*
+- `BE44` = `=IF(BB44,AND(ISNUMBER(FIND("avanzado",LOWER(C43))),OR(ISNUMBER(FIND("movimiento",LOWER(C43))),ISNUMBER(FIND("mov",LOWER(C43))),ISNUMBER(FIND("tm",LOWER(C43))))))`  *(cached: False)*
+- `BF44` = `=IF(BA44,AND(ISNUMBER(FIND("base",LOWER(C43))),OR(ISNUMBER(FIND("fue",LOWER(C43))),ISNUMBER(FIND("peso",LOWER(C43))),ISNUMBER(FIND("ip",LOWER(C43))))))`  *(cached: False)*
+- `BG44` = `=IF(BB44,AND(ISNUMBER(FIND("avanzado",LOWER(C43))),OR(ISNUMBER(FIND("fue",LOWER(C43))),ISNUMBER(FIND("peso",LOWER(C43))),ISNUMBER(FIND("ip",LOWER(C43))))))`  *(cached: False)*
+- `I45` = `=_xlfn.TEXTJOIN("|", TRUE,C45:H45)`  *(cached: None)*
+- `P45` = `=IF(J45=0,"",VLOOKUP(J45,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q45` = `=IF(J45=0,"",VLOOKUP(J45,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S45` = `=_xlfn.TEXTJOIN("|", TRUE,Y45:AC45)`  *(cached: None)*
+- `T45` = `="Conjuros"&IF(W45="","","_"&SUBSTITUTE(W45," ",""))`  *(cached: 'Conjuros')*
+- `V45` = `=IF(AC45="",0,VLOOKUP(AC45,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC45` = `=IF(Místicos!Y45=0,"",VLOOKUP(Místicos!Y45,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM45` = `=IF(OR(AK45=0,AK45>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK45/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `BA45` = `=ISNUMBER(FIND("inhumanidad",LOWER(C44)))`  *(cached: False)*
+- `BB45` = `=IF(BA45,OR(ISNUMBER(FIND("intermedio",LOWER(C44))),ISNUMBER(FIND("avanzado",LOWER(C44)))))`  *(cached: False)*
+- `BC45` = `=IF(BA45,ISNUMBER(FIND("arcano",LOWER(C44))))`  *(cached: False)*
+- `BD45` = `=IF(BA45,AND(ISNUMBER(FIND("base",LOWER(C44))),OR(ISNUMBER(FIND("movimiento",LOWER(C44))),ISNUMBER(FIND("mov",LOWER(C44))),ISNUMBER(FIND("tm",LOWER(C44))))))`  *(cached: False)*
+- `BE45` = `=IF(BB45,AND(ISNUMBER(FIND("avanzado",LOWER(C44))),OR(ISNUMBER(FIND("movimiento",LOWER(C44))),ISNUMBER(FIND("mov",LOWER(C44))),ISNUMBER(FIND("tm",LOWER(C44))))))`  *(cached: False)*
+- `BF45` = `=IF(BA45,AND(ISNUMBER(FIND("base",LOWER(C44))),OR(ISNUMBER(FIND("fue",LOWER(C44))),ISNUMBER(FIND("peso",LOWER(C44))),ISNUMBER(FIND("ip",LOWER(C44))))))`  *(cached: False)*
+- `BG45` = `=IF(BB45,AND(ISNUMBER(FIND("avanzado",LOWER(C44))),OR(ISNUMBER(FIND("fue",LOWER(C44))),ISNUMBER(FIND("peso",LOWER(C44))),ISNUMBER(FIND("ip",LOWER(C44))))))`  *(cached: False)*
+- `I46` = `=_xlfn.TEXTJOIN("|", TRUE,C46:H46)`  *(cached: None)*
+- `P46` = `=IF(J46=0,"",VLOOKUP(J46,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q46` = `=IF(J46=0,"",VLOOKUP(J46,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S46` = `=_xlfn.TEXTJOIN("|", TRUE,Y46:AC46)`  *(cached: None)*
+- `T46` = `="Conjuros"&IF(W46="","","_"&SUBSTITUTE(W46," ",""))`  *(cached: 'Conjuros')*
+- `V46` = `=IF(AC46="",0,VLOOKUP(AC46,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC46` = `=IF(Místicos!Y46=0,"",VLOOKUP(Místicos!Y46,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM46` = `=IF(OR(AK46=0,AK46>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK46/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AR46` = `=IF($BA$11,"Caligrafía ritual",IF($BB$11,"Vínculos Físicos",IF($BC$11,"Zonas Espirituales","""")))`  *(cached: '"')*
+- `BA46` = `=ISNUMBER(FIND("inhumanidad",LOWER(C45)))`  *(cached: False)*
+- `BB46` = `=IF(BA46,OR(ISNUMBER(FIND("intermedio",LOWER(C45))),ISNUMBER(FIND("avanzado",LOWER(C45)))))`  *(cached: False)*
+- `BC46` = `=IF(BA46,ISNUMBER(FIND("arcano",LOWER(C45))))`  *(cached: False)*
+- `BD46` = `=IF(BA46,AND(ISNUMBER(FIND("base",LOWER(C45))),OR(ISNUMBER(FIND("movimiento",LOWER(C45))),ISNUMBER(FIND("mov",LOWER(C45))),ISNUMBER(FIND("tm",LOWER(C45))))))`  *(cached: False)*
+- `BE46` = `=IF(BB46,AND(ISNUMBER(FIND("avanzado",LOWER(C45))),OR(ISNUMBER(FIND("movimiento",LOWER(C45))),ISNUMBER(FIND("mov",LOWER(C45))),ISNUMBER(FIND("tm",LOWER(C45))))))`  *(cached: False)*
+- `BF46` = `=IF(BA46,AND(ISNUMBER(FIND("base",LOWER(C45))),OR(ISNUMBER(FIND("fue",LOWER(C45))),ISNUMBER(FIND("peso",LOWER(C45))),ISNUMBER(FIND("ip",LOWER(C45))))))`  *(cached: False)*
+- `BG46` = `=IF(BB46,AND(ISNUMBER(FIND("avanzado",LOWER(C45))),OR(ISNUMBER(FIND("fue",LOWER(C45))),ISNUMBER(FIND("peso",LOWER(C45))),ISNUMBER(FIND("ip",LOWER(C45))))))`  *(cached: False)*
+- `I47` = `=_xlfn.TEXTJOIN("|", TRUE,C47:H47)`  *(cached: None)*
+- `P47` = `=IF(J47=0,"",VLOOKUP(J47,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q47` = `=IF(J47=0,"",VLOOKUP(J47,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S47` = `=_xlfn.TEXTJOIN("|", TRUE,Y47:AC47)`  *(cached: None)*
+- `T47` = `="Conjuros"&IF(W47="","","_"&SUBSTITUTE(W47," ",""))`  *(cached: 'Conjuros')*
+- `V47` = `=IF(AC47="",0,VLOOKUP(AC47,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC47` = `=IF(Místicos!Y47=0,"",VLOOKUP(Místicos!Y47,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM47` = `=IF(OR(AK47=0,AK47>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK47/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AP47` = `=IF($BA$11,"Nv. Conjuro  Dif.",IF($BB$11,"",IF($BC$11,"Tipo de zona","""")))`  *(cached: '"')*
+- `AR47` = `=IF($BA$11,"Tiempo empleado en la preparación",IF($BB$11,"Objeto a consumir - Bono a RM",IF($BC$11,"Descripción","")))`  *(cached: None)*
+- `AV47` = `=IF($BA$11,"Bono",IF($BB$11,"",IF($BC$11,"Llamar espíritus","")))`  *(cached: None)*
+- `BA47` = `=ISNUMBER(FIND("inhumanidad",LOWER(C46)))`  *(cached: False)*
+- `BB47` = `=IF(BA47,OR(ISNUMBER(FIND("intermedio",LOWER(C46))),ISNUMBER(FIND("avanzado",LOWER(C46)))))`  *(cached: False)*
+- `BC47` = `=IF(BA47,ISNUMBER(FIND("arcano",LOWER(C46))))`  *(cached: False)*
+- `BD47` = `=IF(BA47,AND(ISNUMBER(FIND("base",LOWER(C46))),OR(ISNUMBER(FIND("movimiento",LOWER(C46))),ISNUMBER(FIND("mov",LOWER(C46))),ISNUMBER(FIND("tm",LOWER(C46))))))`  *(cached: False)*
+- `BE47` = `=IF(BB47,AND(ISNUMBER(FIND("avanzado",LOWER(C46))),OR(ISNUMBER(FIND("movimiento",LOWER(C46))),ISNUMBER(FIND("mov",LOWER(C46))),ISNUMBER(FIND("tm",LOWER(C46))))))`  *(cached: False)*
+- `BF47` = `=IF(BA47,AND(ISNUMBER(FIND("base",LOWER(C46))),OR(ISNUMBER(FIND("fue",LOWER(C46))),ISNUMBER(FIND("peso",LOWER(C46))),ISNUMBER(FIND("ip",LOWER(C46))))))`  *(cached: False)*
+- `BG47` = `=IF(BB47,AND(ISNUMBER(FIND("avanzado",LOWER(C46))),OR(ISNUMBER(FIND("fue",LOWER(C46))),ISNUMBER(FIND("peso",LOWER(C46))),ISNUMBER(FIND("ip",LOWER(C46))))))`  *(cached: False)*
+- `I48` = `=_xlfn.TEXTJOIN("|", TRUE,C48:H48)`  *(cached: None)*
+- `P48` = `=IF(J48=0,"",VLOOKUP(J48,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q48` = `=IF(J48=0,"",VLOOKUP(J48,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S48` = `=_xlfn.TEXTJOIN("|", TRUE,Y48:AC48)`  *(cached: None)*
+- `T48` = `="Conjuros"&IF(W48="","","_"&SUBSTITUTE(W48," ",""))`  *(cached: 'Conjuros')*
+- `V48` = `=IF(AC48="",0,VLOOKUP(AC48,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC48` = `=IF(Místicos!Y48=0,"",VLOOKUP(Místicos!Y48,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM48` = `=IF(OR(AK48=0,AK48>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK48/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AP48` = `=IF($BA$11,BA13,IF($BB$11,BB13,IF($BC$11,BC13,"")))`  *(cached: None)*
+- `AR48` = `=IF($BA$11,BD13,IF($BB$11,BE13,IF($BC$11,BF13,"")))`  *(cached: None)*
+- `AV48` = `=IF($BA$11,BG13,IF($BB$11,BH13,IF($BC$11,BI13,"")))`  *(cached: None)*
+- `BA48` = `=ISNUMBER(FIND("inhumanidad",LOWER(C47)))`  *(cached: False)*
+- `BB48` = `=IF(BA48,OR(ISNUMBER(FIND("intermedio",LOWER(C47))),ISNUMBER(FIND("avanzado",LOWER(C47)))))`  *(cached: False)*
+- `BC48` = `=IF(BA48,ISNUMBER(FIND("arcano",LOWER(C47))))`  *(cached: False)*
+- `BD48` = `=IF(BA48,AND(ISNUMBER(FIND("base",LOWER(C47))),OR(ISNUMBER(FIND("movimiento",LOWER(C47))),ISNUMBER(FIND("mov",LOWER(C47))),ISNUMBER(FIND("tm",LOWER(C47))))))`  *(cached: False)*
+- `BE48` = `=IF(BB48,AND(ISNUMBER(FIND("avanzado",LOWER(C47))),OR(ISNUMBER(FIND("movimiento",LOWER(C47))),ISNUMBER(FIND("mov",LOWER(C47))),ISNUMBER(FIND("tm",LOWER(C47))))))`  *(cached: False)*
+- `BF48` = `=IF(BA48,AND(ISNUMBER(FIND("base",LOWER(C47))),OR(ISNUMBER(FIND("fue",LOWER(C47))),ISNUMBER(FIND("peso",LOWER(C47))),ISNUMBER(FIND("ip",LOWER(C47))))))`  *(cached: False)*
+- `BG48` = `=IF(BB48,AND(ISNUMBER(FIND("avanzado",LOWER(C47))),OR(ISNUMBER(FIND("fue",LOWER(C47))),ISNUMBER(FIND("peso",LOWER(C47))),ISNUMBER(FIND("ip",LOWER(C47))))))`  *(cached: False)*
+- `I49` = `=_xlfn.TEXTJOIN("|", TRUE,C49:H49)`  *(cached: None)*
+- `P49` = `=IF(J49=0,"",VLOOKUP(J49,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q49` = `=IF(J49=0,"",VLOOKUP(J49,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S49` = `=_xlfn.TEXTJOIN("|", TRUE,Y49:AC49)`  *(cached: None)*
+- `T49` = `="Conjuros"&IF(W49="","","_"&SUBSTITUTE(W49," ",""))`  *(cached: 'Conjuros')*
+- `V49` = `=IF(AC49="",0,VLOOKUP(AC49,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC49` = `=IF(Místicos!Y49=0,"",VLOOKUP(Místicos!Y49,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM49` = `=IF(OR(AK49=0,AK49>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK49/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AP49` = `=IF($BA$11,BA14,IF($BB$11,BB14,IF($BC$11,BC14,"")))`  *(cached: None)*
+- `AR49` = `=IF($BA$11,BD14,IF($BB$11,BE14,IF($BC$11,BF14,"")))`  *(cached: None)*
+- `AV49` = `=IF($BA$11,BG14,IF($BB$11,BH14,IF($BC$11,BI14,"")))`  *(cached: None)*
+- `BA49` = `=ISNUMBER(FIND("inhumanidad",LOWER(C48)))`  *(cached: False)*
+- `BB49` = `=IF(BA49,OR(ISNUMBER(FIND("intermedio",LOWER(C48))),ISNUMBER(FIND("avanzado",LOWER(C48)))))`  *(cached: False)*
+- `BC49` = `=IF(BA49,ISNUMBER(FIND("arcano",LOWER(C48))))`  *(cached: False)*
+- `BD49` = `=IF(BA49,AND(ISNUMBER(FIND("base",LOWER(C48))),OR(ISNUMBER(FIND("movimiento",LOWER(C48))),ISNUMBER(FIND("mov",LOWER(C48))),ISNUMBER(FIND("tm",LOWER(C48))))))`  *(cached: False)*
+- `BE49` = `=IF(BB49,AND(ISNUMBER(FIND("avanzado",LOWER(C48))),OR(ISNUMBER(FIND("movimiento",LOWER(C48))),ISNUMBER(FIND("mov",LOWER(C48))),ISNUMBER(FIND("tm",LOWER(C48))))))`  *(cached: False)*
+- `BF49` = `=IF(BA49,AND(ISNUMBER(FIND("base",LOWER(C48))),OR(ISNUMBER(FIND("fue",LOWER(C48))),ISNUMBER(FIND("peso",LOWER(C48))),ISNUMBER(FIND("ip",LOWER(C48))))))`  *(cached: False)*
+- `BG49` = `=IF(BB49,AND(ISNUMBER(FIND("avanzado",LOWER(C48))),OR(ISNUMBER(FIND("fue",LOWER(C48))),ISNUMBER(FIND("peso",LOWER(C48))),ISNUMBER(FIND("ip",LOWER(C48))))))`  *(cached: False)*
+- `I50` = `=_xlfn.TEXTJOIN("|", TRUE,C50:H50)`  *(cached: None)*
+- `P50` = `=IF(J50=0,"",VLOOKUP(J50,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q50` = `=IF(J50=0,"",VLOOKUP(J50,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `S50` = `=_xlfn.TEXTJOIN("|", TRUE,Y50:AC50)`  *(cached: None)*
+- `T50` = `="Conjuros"&IF(W50="","","_"&SUBSTITUTE(W50," ",""))`  *(cached: 'Conjuros')*
+- `V50` = `=IF(AC50="",0,VLOOKUP(AC50,Tablas!$M$1076:$N$1085,2))`  *(cached: 0)*
+- `AC50` = `=IF(Místicos!Y50=0,"",VLOOKUP(Místicos!Y50,Tabla_Conjuros,3,FALSE))`  *(cached: None)*
+- `AM50` = `=IF(OR(AK50=0,AK50>90),"Conjuros_LibreAcceso","Conjuros_LibreAcceso"&(TRUNC(AK50/10)*10+10))`  *(cached: 'Conjuros_LibreAcceso')*
+- `AP50` = `=IF($BA$11,BA15,IF($BB$11,BB15,IF($BC$11,BC15,"")))`  *(cached: None)*
+- `AR50` = `=IF($BA$11,BD15,IF($BB$11,BE15,IF($BC$11,BF15,"")))`  *(cached: None)*
+- `AV50` = `=IF($BA$11,BG15,IF($BB$11,BH15,IF($BC$11,BI15,"")))`  *(cached: None)*
+- `BA50` = `=ISNUMBER(FIND("inhumanidad",LOWER(C49)))`  *(cached: False)*
+- `BB50` = `=IF(BA50,OR(ISNUMBER(FIND("intermedio",LOWER(C49))),ISNUMBER(FIND("avanzado",LOWER(C49)))))`  *(cached: False)*
+- `BC50` = `=IF(BA50,ISNUMBER(FIND("arcano",LOWER(C49))))`  *(cached: False)*
+- `BD50` = `=IF(BA50,AND(ISNUMBER(FIND("base",LOWER(C49))),OR(ISNUMBER(FIND("movimiento",LOWER(C49))),ISNUMBER(FIND("mov",LOWER(C49))),ISNUMBER(FIND("tm",LOWER(C49))))))`  *(cached: False)*
+- `BE50` = `=IF(BB50,AND(ISNUMBER(FIND("avanzado",LOWER(C49))),OR(ISNUMBER(FIND("movimiento",LOWER(C49))),ISNUMBER(FIND("mov",LOWER(C49))),ISNUMBER(FIND("tm",LOWER(C49))))))`  *(cached: False)*
+- `BF50` = `=IF(BA50,AND(ISNUMBER(FIND("base",LOWER(C49))),OR(ISNUMBER(FIND("fue",LOWER(C49))),ISNUMBER(FIND("peso",LOWER(C49))),ISNUMBER(FIND("ip",LOWER(C49))))))`  *(cached: False)*
+- `BG50` = `=IF(BB50,AND(ISNUMBER(FIND("avanzado",LOWER(C49))),OR(ISNUMBER(FIND("fue",LOWER(C49))),ISNUMBER(FIND("peso",LOWER(C49))),ISNUMBER(FIND("ip",LOWER(C49))))))`  *(cached: False)*
+- `I51` = `=_xlfn.TEXTJOIN("|", TRUE,C51:H51)`  *(cached: None)*
+- `P51` = `=IF(J51=0,"",VLOOKUP(J51,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q51` = `=IF(J51=0,"",VLOOKUP(J51,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `Y51` = `=_xlfn.TEXTJOIN(";", TRUE,S12:S50)`  *(cached: None)*
+- `AG51` = `=_xlfn.TEXTJOIN(", ", TRUE, AE12:AK50)`  *(cached: None)*
+- `AP51` = `=IF($BA$11,BA16,IF($BB$11,BB16,IF($BC$11,BC16,"")))`  *(cached: None)*
+- `AR51` = `=IF($BA$11,BD16,IF($BB$11,BE16,IF($BC$11,BF16,"")))`  *(cached: None)*
+- `AV51` = `=IF($BA$11,BG16,IF($BB$11,BH16,IF($BC$11,BI16,"")))`  *(cached: None)*
+- `BA51` = `=ISNUMBER(FIND("inhumanidad",LOWER(C50)))`  *(cached: False)*
+- `BB51` = `=IF(BA51,OR(ISNUMBER(FIND("intermedio",LOWER(C50))),ISNUMBER(FIND("avanzado",LOWER(C50)))))`  *(cached: False)*
+- `BC51` = `=IF(BA51,ISNUMBER(FIND("arcano",LOWER(C50))))`  *(cached: False)*
+- `BD51` = `=IF(BA51,AND(ISNUMBER(FIND("base",LOWER(C50))),OR(ISNUMBER(FIND("movimiento",LOWER(C50))),ISNUMBER(FIND("mov",LOWER(C50))),ISNUMBER(FIND("tm",LOWER(C50))))))`  *(cached: False)*
+- `BE51` = `=IF(BB51,AND(ISNUMBER(FIND("avanzado",LOWER(C50))),OR(ISNUMBER(FIND("movimiento",LOWER(C50))),ISNUMBER(FIND("mov",LOWER(C50))),ISNUMBER(FIND("tm",LOWER(C50))))))`  *(cached: False)*
+- `BF51` = `=IF(BA51,AND(ISNUMBER(FIND("base",LOWER(C50))),OR(ISNUMBER(FIND("fue",LOWER(C50))),ISNUMBER(FIND("peso",LOWER(C50))),ISNUMBER(FIND("ip",LOWER(C50))))))`  *(cached: False)*
+- `BG51` = `=IF(BB51,AND(ISNUMBER(FIND("avanzado",LOWER(C50))),OR(ISNUMBER(FIND("fue",LOWER(C50))),ISNUMBER(FIND("peso",LOWER(C50))),ISNUMBER(FIND("ip",LOWER(C50))))))`  *(cached: False)*
+- `I52` = `=_xlfn.TEXTJOIN("|", TRUE,C52:H52)`  *(cached: None)*
+- `P52` = `=IF(J52=0,"",VLOOKUP(J52,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q52` = `=IF(J52=0,"",VLOOKUP(J52,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `AP52` = `=IF($BA$11,BA17,IF($BB$11,BB17,IF($BC$11,BC17,"")))`  *(cached: None)*
+- `AR52` = `=IF($BA$11,BD17,IF($BB$11,BE17,IF($BC$11,BF17,"")))`  *(cached: None)*
+- `AV52` = `=IF($BA$11,BG17,IF($BB$11,BH17,IF($BC$11,BI17,"")))`  *(cached: None)*
+- `BA52` = `=ISNUMBER(FIND("inhumanidad",LOWER(C51)))`  *(cached: False)*
+- `BB52` = `=IF(BA52,OR(ISNUMBER(FIND("intermedio",LOWER(C51))),ISNUMBER(FIND("avanzado",LOWER(C51)))))`  *(cached: False)*
+- `BC52` = `=IF(BA52,ISNUMBER(FIND("arcano",LOWER(C51))))`  *(cached: False)*
+- `BD52` = `=IF(BA52,AND(ISNUMBER(FIND("base",LOWER(C51))),OR(ISNUMBER(FIND("movimiento",LOWER(C51))),ISNUMBER(FIND("mov",LOWER(C51))),ISNUMBER(FIND("tm",LOWER(C51))))))`  *(cached: False)*
+- `BE52` = `=IF(BB52,AND(ISNUMBER(FIND("avanzado",LOWER(C51))),OR(ISNUMBER(FIND("movimiento",LOWER(C51))),ISNUMBER(FIND("mov",LOWER(C51))),ISNUMBER(FIND("tm",LOWER(C51))))))`  *(cached: False)*
+- `BF52` = `=IF(BA52,AND(ISNUMBER(FIND("base",LOWER(C51))),OR(ISNUMBER(FIND("fue",LOWER(C51))),ISNUMBER(FIND("peso",LOWER(C51))),ISNUMBER(FIND("ip",LOWER(C51))))))`  *(cached: False)*
+- `BG52` = `=IF(BB52,AND(ISNUMBER(FIND("avanzado",LOWER(C51))),OR(ISNUMBER(FIND("fue",LOWER(C51))),ISNUMBER(FIND("peso",LOWER(C51))),ISNUMBER(FIND("ip",LOWER(C51))))))`  *(cached: False)*
+- `I53` = `=_xlfn.TEXTJOIN("|", TRUE,C53:H53)`  *(cached: None)*
+- `P53` = `=IF(J53=0,"",VLOOKUP(J53,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q53` = `=IF(J53=0,"",VLOOKUP(J53,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W53` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A1>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A1,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB53` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A1>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A1,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL53` = `=IF(ISNUMBER(FIND("Conjuro especializado",W53)),W53&":"&SUBSTITUTE(AB53,LEFT(AB53,FIND(":",AB53)),""),W53)`  *(cached: None)*
+- `AP53` = `=IF($BA$11,BA18,IF($BB$11,BB18,IF($BC$11,BC18,"")))`  *(cached: None)*
+- `AR53` = `=IF($BA$11,BD18,IF($BB$11,BE18,IF($BC$11,BF18,"")))`  *(cached: None)*
+- `AV53` = `=IF($BA$11,BG18,IF($BB$11,BH18,IF($BC$11,BI18,"")))`  *(cached: None)*
+- `BA53` = `=ISNUMBER(FIND("inhumanidad",LOWER(C52)))`  *(cached: False)*
+- `BB53` = `=IF(BA53,OR(ISNUMBER(FIND("intermedio",LOWER(C52))),ISNUMBER(FIND("avanzado",LOWER(C52)))))`  *(cached: False)*
+- `BC53` = `=IF(BA53,ISNUMBER(FIND("arcano",LOWER(C52))))`  *(cached: False)*
+- `BD53` = `=IF(BA53,AND(ISNUMBER(FIND("base",LOWER(C52))),OR(ISNUMBER(FIND("movimiento",LOWER(C52))),ISNUMBER(FIND("mov",LOWER(C52))),ISNUMBER(FIND("tm",LOWER(C52))))))`  *(cached: False)*
+- `BE53` = `=IF(BB53,AND(ISNUMBER(FIND("avanzado",LOWER(C52))),OR(ISNUMBER(FIND("movimiento",LOWER(C52))),ISNUMBER(FIND("mov",LOWER(C52))),ISNUMBER(FIND("tm",LOWER(C52))))))`  *(cached: False)*
+- `BF53` = `=IF(BA53,AND(ISNUMBER(FIND("base",LOWER(C52))),OR(ISNUMBER(FIND("fue",LOWER(C52))),ISNUMBER(FIND("peso",LOWER(C52))),ISNUMBER(FIND("ip",LOWER(C52))))))`  *(cached: False)*
+- `BG53` = `=IF(BB53,AND(ISNUMBER(FIND("avanzado",LOWER(C52))),OR(ISNUMBER(FIND("fue",LOWER(C52))),ISNUMBER(FIND("peso",LOWER(C52))),ISNUMBER(FIND("ip",LOWER(C52))))))`  *(cached: False)*
+- `I54` = `=_xlfn.TEXTJOIN("|", TRUE,C54:H54)`  *(cached: None)*
+- `P54` = `=IF(J54=0,"",VLOOKUP(J54,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q54` = `=IF(J54=0,"",VLOOKUP(J54,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W54` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A2>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A2,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB54` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A2>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A2,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL54` = `=IF(ISNUMBER(FIND("Conjuro especializado",W54)),W54&":"&SUBSTITUTE(AB54,LEFT(AB54,FIND(":",AB54)),""),W54)`  *(cached: None)*
+- `AP54` = `=IF($BA$11,BA19,IF($BB$11,BB19,IF($BC$11,BC19,"")))`  *(cached: None)*
+- `AR54` = `=IF($BA$11,BD19,IF($BB$11,BE19,IF($BC$11,BF19,"")))`  *(cached: None)*
+- `AV54` = `=IF($BA$11,BG19,IF($BB$11,BH19,IF($BC$11,BI19,"")))`  *(cached: None)*
+- `BA54` = `=ISNUMBER(FIND("inhumanidad",LOWER(C53)))`  *(cached: False)*
+- `BB54` = `=IF(BA54,OR(ISNUMBER(FIND("intermedio",LOWER(C53))),ISNUMBER(FIND("avanzado",LOWER(C53)))))`  *(cached: False)*
+- `BC54` = `=IF(BA54,ISNUMBER(FIND("arcano",LOWER(C53))))`  *(cached: False)*
+- `BD54` = `=IF(BA54,AND(ISNUMBER(FIND("base",LOWER(C53))),OR(ISNUMBER(FIND("movimiento",LOWER(C53))),ISNUMBER(FIND("mov",LOWER(C53))),ISNUMBER(FIND("tm",LOWER(C53))))))`  *(cached: False)*
+- `BE54` = `=IF(BB54,AND(ISNUMBER(FIND("avanzado",LOWER(C53))),OR(ISNUMBER(FIND("movimiento",LOWER(C53))),ISNUMBER(FIND("mov",LOWER(C53))),ISNUMBER(FIND("tm",LOWER(C53))))))`  *(cached: False)*
+- `BF54` = `=IF(BA54,AND(ISNUMBER(FIND("base",LOWER(C53))),OR(ISNUMBER(FIND("fue",LOWER(C53))),ISNUMBER(FIND("peso",LOWER(C53))),ISNUMBER(FIND("ip",LOWER(C53))))))`  *(cached: False)*
+- `BG54` = `=IF(BB54,AND(ISNUMBER(FIND("avanzado",LOWER(C53))),OR(ISNUMBER(FIND("fue",LOWER(C53))),ISNUMBER(FIND("peso",LOWER(C53))),ISNUMBER(FIND("ip",LOWER(C53))))))`  *(cached: False)*
+- `I55` = `=_xlfn.TEXTJOIN("|", TRUE,C55:H55)`  *(cached: None)*
+- `P55` = `=IF(J55=0,"",VLOOKUP(J55,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q55` = `=IF(J55=0,"",VLOOKUP(J55,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W55` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A3>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A3,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB55` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A3>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A3,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL55` = `=IF(ISNUMBER(FIND("Conjuro especializado",W55)),W55&":"&SUBSTITUTE(AB55,LEFT(AB55,FIND(":",AB55)),""),W55)`  *(cached: None)*
+- `AP55` = `=IF($BA$11,BA20,IF($BB$11,BB20,IF($BC$11,BC20,"")))`  *(cached: None)*
+- `AR55` = `=IF($BA$11,BD20,IF($BB$11,BE20,IF($BC$11,BF20,"")))`  *(cached: None)*
+- `AV55` = `=IF($BA$11,BG20,IF($BB$11,BH20,IF($BC$11,BI20,"")))`  *(cached: None)*
+- `BA55` = `=ISNUMBER(FIND("inhumanidad",LOWER(C54)))`  *(cached: False)*
+- `BB55` = `=IF(BA55,OR(ISNUMBER(FIND("intermedio",LOWER(C54))),ISNUMBER(FIND("avanzado",LOWER(C54)))))`  *(cached: False)*
+- `BC55` = `=IF(BA55,ISNUMBER(FIND("arcano",LOWER(C54))))`  *(cached: False)*
+- `BD55` = `=IF(BA55,AND(ISNUMBER(FIND("base",LOWER(C54))),OR(ISNUMBER(FIND("movimiento",LOWER(C54))),ISNUMBER(FIND("mov",LOWER(C54))),ISNUMBER(FIND("tm",LOWER(C54))))))`  *(cached: False)*
+- `BE55` = `=IF(BB55,AND(ISNUMBER(FIND("avanzado",LOWER(C54))),OR(ISNUMBER(FIND("movimiento",LOWER(C54))),ISNUMBER(FIND("mov",LOWER(C54))),ISNUMBER(FIND("tm",LOWER(C54))))))`  *(cached: False)*
+- `BF55` = `=IF(BA55,AND(ISNUMBER(FIND("base",LOWER(C54))),OR(ISNUMBER(FIND("fue",LOWER(C54))),ISNUMBER(FIND("peso",LOWER(C54))),ISNUMBER(FIND("ip",LOWER(C54))))))`  *(cached: False)*
+- `BG55` = `=IF(BB55,AND(ISNUMBER(FIND("avanzado",LOWER(C54))),OR(ISNUMBER(FIND("fue",LOWER(C54))),ISNUMBER(FIND("peso",LOWER(C54))),ISNUMBER(FIND("ip",LOWER(C54))))))`  *(cached: False)*
+- `I56` = `=_xlfn.TEXTJOIN("|", TRUE,C56:H56)`  *(cached: None)*
+- `P56` = `=IF(J56=0,"",VLOOKUP(J56,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q56` = `=IF(J56=0,"",VLOOKUP(J56,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W56` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A4>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A4,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB56` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A4>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A4,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL56` = `=IF(ISNUMBER(FIND("Conjuro especializado",W56)),W56&":"&SUBSTITUTE(AB56,LEFT(AB56,FIND(":",AB56)),""),W56)`  *(cached: None)*
+- `AP56` = `=IF($BA$11,BA21,IF($BB$11,BB21,IF($BC$11,BC21,"")))`  *(cached: None)*
+- `AR56` = `=IF($BA$11,BD21,IF($BB$11,BE21,IF($BC$11,BF21,"")))`  *(cached: None)*
+- `BA56` = `=ISNUMBER(FIND("inhumanidad",LOWER(C55)))`  *(cached: False)*
+- `BB56` = `=IF(BA56,OR(ISNUMBER(FIND("intermedio",LOWER(C55))),ISNUMBER(FIND("avanzado",LOWER(C55)))))`  *(cached: False)*
+- `BC56` = `=IF(BA56,ISNUMBER(FIND("arcano",LOWER(C55))))`  *(cached: False)*
+- `BD56` = `=IF(BA56,AND(ISNUMBER(FIND("base",LOWER(C55))),OR(ISNUMBER(FIND("movimiento",LOWER(C55))),ISNUMBER(FIND("mov",LOWER(C55))),ISNUMBER(FIND("tm",LOWER(C55))))))`  *(cached: False)*
+- `BE56` = `=IF(BB56,AND(ISNUMBER(FIND("avanzado",LOWER(C55))),OR(ISNUMBER(FIND("movimiento",LOWER(C55))),ISNUMBER(FIND("mov",LOWER(C55))),ISNUMBER(FIND("tm",LOWER(C55))))))`  *(cached: False)*
+- `BF56` = `=IF(BA56,AND(ISNUMBER(FIND("base",LOWER(C55))),OR(ISNUMBER(FIND("fue",LOWER(C55))),ISNUMBER(FIND("peso",LOWER(C55))),ISNUMBER(FIND("ip",LOWER(C55))))))`  *(cached: False)*
+- `BG56` = `=IF(BB56,AND(ISNUMBER(FIND("avanzado",LOWER(C55))),OR(ISNUMBER(FIND("fue",LOWER(C55))),ISNUMBER(FIND("peso",LOWER(C55))),ISNUMBER(FIND("ip",LOWER(C55))))))`  *(cached: False)*
+- `I57` = `=_xlfn.TEXTJOIN("|", TRUE,C57:H57)`  *(cached: None)*
+- `P57` = `=IF(J57=0,"",VLOOKUP(J57,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q57` = `=IF(J57=0,"",VLOOKUP(J57,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W57` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A5>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A5,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB57` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A5>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A5,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL57` = `=IF(ISNUMBER(FIND("Conjuro especializado",W57)),W57&":"&SUBSTITUTE(AB57,LEFT(AB57,FIND(":",AB57)),""),W57)`  *(cached: None)*
+- `AP57` = `=IF($BA$11,BA22,IF($BB$11,BB22,IF($BC$11,BC22,"")))`  *(cached: None)*
+- `AR57` = `=IF($BA$11,BD22,IF($BB$11,BE22,IF($BC$11,BF22,"")))`  *(cached: None)*
+- `BA57` = `=ISNUMBER(FIND("inhumanidad",LOWER(C56)))`  *(cached: False)*
+- `BB57` = `=IF(BA57,OR(ISNUMBER(FIND("intermedio",LOWER(C56))),ISNUMBER(FIND("avanzado",LOWER(C56)))))`  *(cached: False)*
+- `BC57` = `=IF(BA57,ISNUMBER(FIND("arcano",LOWER(C56))))`  *(cached: False)*
+- `BD57` = `=IF(BA57,AND(ISNUMBER(FIND("base",LOWER(C56))),OR(ISNUMBER(FIND("movimiento",LOWER(C56))),ISNUMBER(FIND("mov",LOWER(C56))),ISNUMBER(FIND("tm",LOWER(C56))))))`  *(cached: False)*
+- `BE57` = `=IF(BB57,AND(ISNUMBER(FIND("avanzado",LOWER(C56))),OR(ISNUMBER(FIND("movimiento",LOWER(C56))),ISNUMBER(FIND("mov",LOWER(C56))),ISNUMBER(FIND("tm",LOWER(C56))))))`  *(cached: False)*
+- `BF57` = `=IF(BA57,AND(ISNUMBER(FIND("base",LOWER(C56))),OR(ISNUMBER(FIND("fue",LOWER(C56))),ISNUMBER(FIND("peso",LOWER(C56))),ISNUMBER(FIND("ip",LOWER(C56))))))`  *(cached: False)*
+- `BG57` = `=IF(BB57,AND(ISNUMBER(FIND("avanzado",LOWER(C56))),OR(ISNUMBER(FIND("fue",LOWER(C56))),ISNUMBER(FIND("peso",LOWER(C56))),ISNUMBER(FIND("ip",LOWER(C56))))))`  *(cached: False)*
+- `I58` = `=_xlfn.TEXTJOIN("|", TRUE,C58:H58)`  *(cached: None)*
+- `P58` = `=IF(J58=0,"",VLOOKUP(J58,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q58` = `=IF(J58=0,"",VLOOKUP(J58,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W58` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A6>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A6,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB58` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A6>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A6,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL58` = `=IF(ISNUMBER(FIND("Conjuro especializado",W58)),W58&":"&SUBSTITUTE(AB58,LEFT(AB58,FIND(":",AB58)),""),W58)`  *(cached: None)*
+- `AP58` = `=IF($BA$11,BA23,IF($BB$11,BB23,IF($BC$11,BC23,"")))`  *(cached: None)*
+- `AR58` = `=IF($BA$11,BD23,IF($BB$11,BE23,IF($BC$11,BF23,"")))`  *(cached: None)*
+- `BA58` = `=ISNUMBER(FIND("inhumanidad",LOWER(C57)))`  *(cached: False)*
+- `BB58` = `=IF(BA58,OR(ISNUMBER(FIND("intermedio",LOWER(C57))),ISNUMBER(FIND("avanzado",LOWER(C57)))))`  *(cached: False)*
+- `BC58` = `=IF(BA58,ISNUMBER(FIND("arcano",LOWER(C57))))`  *(cached: False)*
+- `BD58` = `=IF(BA58,AND(ISNUMBER(FIND("base",LOWER(C57))),OR(ISNUMBER(FIND("movimiento",LOWER(C57))),ISNUMBER(FIND("mov",LOWER(C57))),ISNUMBER(FIND("tm",LOWER(C57))))))`  *(cached: False)*
+- `BE58` = `=IF(BB58,AND(ISNUMBER(FIND("avanzado",LOWER(C57))),OR(ISNUMBER(FIND("movimiento",LOWER(C57))),ISNUMBER(FIND("mov",LOWER(C57))),ISNUMBER(FIND("tm",LOWER(C57))))))`  *(cached: False)*
+- `BF58` = `=IF(BA58,AND(ISNUMBER(FIND("base",LOWER(C57))),OR(ISNUMBER(FIND("fue",LOWER(C57))),ISNUMBER(FIND("peso",LOWER(C57))),ISNUMBER(FIND("ip",LOWER(C57))))))`  *(cached: False)*
+- `BG58` = `=IF(BB58,AND(ISNUMBER(FIND("avanzado",LOWER(C57))),OR(ISNUMBER(FIND("fue",LOWER(C57))),ISNUMBER(FIND("peso",LOWER(C57))),ISNUMBER(FIND("ip",LOWER(C57))))))`  *(cached: False)*
+- `I59` = `=_xlfn.TEXTJOIN("|", TRUE,C59:H59)`  *(cached: None)*
+- `P59` = `=IF(J59=0,"",VLOOKUP(J59,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q59` = `=IF(J59=0,"",VLOOKUP(J59,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W59` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A7>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A7,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB59` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A7>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A7,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL59` = `=IF(ISNUMBER(FIND("Conjuro especializado",W59)),W59&":"&SUBSTITUTE(AB59,LEFT(AB59,FIND(":",AB59)),""),W59)`  *(cached: None)*
+- `BA59` = `=ISNUMBER(FIND("inhumanidad",LOWER(C58)))`  *(cached: False)*
+- `BB59` = `=IF(BA59,OR(ISNUMBER(FIND("intermedio",LOWER(C58))),ISNUMBER(FIND("avanzado",LOWER(C58)))))`  *(cached: False)*
+- `BC59` = `=IF(BA59,ISNUMBER(FIND("arcano",LOWER(C58))))`  *(cached: False)*
+- `BD59` = `=IF(BA59,AND(ISNUMBER(FIND("base",LOWER(C58))),OR(ISNUMBER(FIND("movimiento",LOWER(C58))),ISNUMBER(FIND("mov",LOWER(C58))),ISNUMBER(FIND("tm",LOWER(C58))))))`  *(cached: False)*
+- `BE59` = `=IF(BB59,AND(ISNUMBER(FIND("avanzado",LOWER(C58))),OR(ISNUMBER(FIND("movimiento",LOWER(C58))),ISNUMBER(FIND("mov",LOWER(C58))),ISNUMBER(FIND("tm",LOWER(C58))))))`  *(cached: False)*
+- `BF59` = `=IF(BA59,AND(ISNUMBER(FIND("base",LOWER(C58))),OR(ISNUMBER(FIND("fue",LOWER(C58))),ISNUMBER(FIND("peso",LOWER(C58))),ISNUMBER(FIND("ip",LOWER(C58))))))`  *(cached: False)*
+- `BG59` = `=IF(BB59,AND(ISNUMBER(FIND("avanzado",LOWER(C58))),OR(ISNUMBER(FIND("fue",LOWER(C58))),ISNUMBER(FIND("peso",LOWER(C58))),ISNUMBER(FIND("ip",LOWER(C58))))))`  *(cached: False)*
+- `I60` = `=_xlfn.TEXTJOIN("|", TRUE,C60:H60)`  *(cached: None)*
+- `P60` = `=IF(J60=0,"",VLOOKUP(J60,Tablas!$AB$1065:$AD$1239,2,FALSE))`  *(cached: None)*
+- `Q60` = `=IF(J60=0,"",VLOOKUP(J60,Tablas!$AB$1065:$AD$1239,3,FALSE)*IF($P$26="Invocador",0.5,1))`  *(cached: None)*
+- `W60` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A8>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A8,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB60` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A8>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A8,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL60` = `=IF(ISNUMBER(FIND("Conjuro especializado",W60)),W60&":"&SUBSTITUTE(AB60,LEFT(AB60,FIND(":",AB60)),""),W60)`  *(cached: None)*
+- `BA60` = `=ISNUMBER(FIND("inhumanidad",LOWER(C59)))`  *(cached: False)*
+- `BB60` = `=IF(BA60,OR(ISNUMBER(FIND("intermedio",LOWER(C59))),ISNUMBER(FIND("avanzado",LOWER(C59)))))`  *(cached: False)*
+- `BC60` = `=IF(BA60,ISNUMBER(FIND("arcano",LOWER(C59))))`  *(cached: False)*
+- `BD60` = `=IF(BA60,AND(ISNUMBER(FIND("base",LOWER(C59))),OR(ISNUMBER(FIND("movimiento",LOWER(C59))),ISNUMBER(FIND("mov",LOWER(C59))),ISNUMBER(FIND("tm",LOWER(C59))))))`  *(cached: False)*
+- `BE60` = `=IF(BB60,AND(ISNUMBER(FIND("avanzado",LOWER(C59))),OR(ISNUMBER(FIND("movimiento",LOWER(C59))),ISNUMBER(FIND("mov",LOWER(C59))),ISNUMBER(FIND("tm",LOWER(C59))))))`  *(cached: False)*
+- `BF60` = `=IF(BA60,AND(ISNUMBER(FIND("base",LOWER(C59))),OR(ISNUMBER(FIND("fue",LOWER(C59))),ISNUMBER(FIND("peso",LOWER(C59))),ISNUMBER(FIND("ip",LOWER(C59))))))`  *(cached: False)*
+- `BG60` = `=IF(BB60,AND(ISNUMBER(FIND("avanzado",LOWER(C59))),OR(ISNUMBER(FIND("fue",LOWER(C59))),ISNUMBER(FIND("peso",LOWER(C59))),ISNUMBER(FIND("ip",LOWER(C59))))))`  *(cached: False)*
+- `H61` = `=SUM(H33:H60)+IF(Sheele!$O$5="No",0,Sheele!$I$5)`  *(cached: 0)*
+- `J61` = `=IF(Tablas!X21,IF(AND(22-COUNTBLANK(P33:P60)>VLOOKUP(Nivel_Sobrenatural,Tablas!$S$9:$X$12,6,FALSE)),"Número inicial de invocaciones excesivo. ","")&IF(P26="Invocador","Costes de las invocaciones ya reducidos",""),"")`  *(cached: None)*
+- `W61` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A9>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A9,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB61` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A9>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A9,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL61` = `=IF(ISNUMBER(FIND("Conjuro especializado",W61)),W61&":"&SUBSTITUTE(AB61,LEFT(AB61,FIND(":",AB61)),""),W61)`  *(cached: None)*
+- `BB61`..`BG61` (x6: BB61, BC61, BD61, BE61, BF61, BG61) = `=OR(BB34:BB60)`  *(cached: False)*
+- `I62` = `=_xlfn.TEXTJOIN(";", TRUE,I33:I60)`  *(cached: None)*
+- `J62` = `=_xlfn.TEXTJOIN(", ", TRUE,J33:O60)`  *(cached: None)*
+- `W62` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A10>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A10,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB62` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A10>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A10,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL62` = `=IF(ISNUMBER(FIND("Conjuro especializado",W62)),W62&":"&SUBSTITUTE(AB62,LEFT(AB62,FIND(":",AB62)),""),W62)`  *(cached: None)*
+- `AO62` = `="Conjuros"&IF(AP62="","","_"&SUBSTITUTE(AP62," ",""))`  *(cached: 'Conjuros')*
+- `AW62` = `=IF(AR62="",0,AV62*VLOOKUP(AR62,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `W63` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A11>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A11,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB63` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A11>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A11,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL63` = `=IF(ISNUMBER(FIND("Conjuro especializado",W63)),W63&":"&SUBSTITUTE(AB63,LEFT(AB63,FIND(":",AB63)),""),W63)`  *(cached: None)*
+- `AO63` = `="Conjuros"&IF(AP63="","","_"&SUBSTITUTE(AP63," ",""))`  *(cached: 'Conjuros')*
+- `AW63` = `=IF(AR63="",0,AV63*VLOOKUP(AR63,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `W64` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A12>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A12,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB64` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A12>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A12,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL64` = `=IF(ISNUMBER(FIND("Conjuro especializado",W64)),W64&":"&SUBSTITUTE(AB64,LEFT(AB64,FIND(":",AB64)),""),W64)`  *(cached: None)*
+- `AO64` = `="Conjuros"&IF(AP64="","","_"&SUBSTITUTE(AP64," ",""))`  *(cached: 'Conjuros')*
+- `AW64` = `=IF(AR64="",0,AV64*VLOOKUP(AR64,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `W65` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A13>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A13,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB65` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A13>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A13,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL65` = `=IF(ISNUMBER(FIND("Conjuro especializado",W65)),W65&":"&SUBSTITUTE(AB65,LEFT(AB65,FIND(":",AB65)),""),W65)`  *(cached: None)*
+- `AO65` = `="Conjuros"&IF(AP65="","","_"&SUBSTITUTE(AP65," ",""))`  *(cached: 'Conjuros')*
+- `AW65` = `=IF(AR65="",0,AV65*VLOOKUP(AR65,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `W66` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A14>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A14,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB66` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A14>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A14,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL66` = `=IF(ISNUMBER(FIND("Conjuro especializado",W66)),W66&":"&SUBSTITUTE(AB66,LEFT(AB66,FIND(":",AB66)),""),W66)`  *(cached: None)*
+- `AO66` = `="Conjuros"&IF(AP66="","","_"&SUBSTITUTE(AP66," ",""))`  *(cached: 'Conjuros')*
+- `AW66` = `=IF(AR66="",0,AV66*VLOOKUP(AR66,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M67` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>0,"Blancos hasta 100m. Zeón 10","Blancos hasta 100m")`  *(cached: 'Blancos hasta 100m')*
+- `W67` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A15>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A15,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB67` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A15>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A15,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL67` = `=IF(ISNUMBER(FIND("Conjuro especializado",W67)),W67&":"&SUBSTITUTE(AB67,LEFT(AB67,FIND(":",AB67)),""),W67)`  *(cached: None)*
+- `AO67` = `="Conjuros"&IF(AP67="","","_"&SUBSTITUTE(AP67," ",""))`  *(cached: 'Conjuros')*
+- `AW67` = `=IF(AR67="",0,AV67*VLOOKUP(AR67,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M68` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>1,"Blancos hasta 250m. Zeón 20","Blancos hasta 250m")`  *(cached: 'Blancos hasta 250m')*
+- `W68` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A16>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A16,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB68` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A16>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A16,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL68` = `=IF(ISNUMBER(FIND("Conjuro especializado",W68)),W68&":"&SUBSTITUTE(AB68,LEFT(AB68,FIND(":",AB68)),""),W68)`  *(cached: None)*
+- `AO68` = `="Conjuros"&IF(AP68="","","_"&SUBSTITUTE(AP68," ",""))`  *(cached: 'Conjuros')*
+- `AW68` = `=IF(AR68="",0,AV68*VLOOKUP(AR68,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M69` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>2,"Blancos hasta 500m. Zeón 40","Blancos hasta 500m")`  *(cached: 'Blancos hasta 500m')*
+- `W69` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A17>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A17,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB69` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A17>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A17,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL69` = `=IF(ISNUMBER(FIND("Conjuro especializado",W69)),W69&":"&SUBSTITUTE(AB69,LEFT(AB69,FIND(":",AB69)),""),W69)`  *(cached: None)*
+- `AO69` = `="Conjuros"&IF(AP69="","","_"&SUBSTITUTE(AP69," ",""))`  *(cached: 'Conjuros')*
+- `AW69` = `=IF(AR69="",0,AV69*VLOOKUP(AR69,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M70` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>3,"Hasta 1 km. Blanco localizado. Zeón 60","Hasta 1 km. Blanco localizado")`  *(cached: 'Hasta 1 km. Blanco localizado')*
+- `W70` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A18>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A18,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB70` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A18>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A18,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL70` = `=IF(ISNUMBER(FIND("Conjuro especializado",W70)),W70&":"&SUBSTITUTE(AB70,LEFT(AB70,FIND(":",AB70)),""),W70)`  *(cached: None)*
+- `AO70` = `="Conjuros"&IF(AP70="","","_"&SUBSTITUTE(AP70," ",""))`  *(cached: 'Conjuros')*
+- `AW70` = `=IF(AR70="",0,AV70*VLOOKUP(AR70,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M71` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>4,"Hasta 5 km. Blanco aprox. Zeón 80","Hasta 5 km. Blanco aproximado")`  *(cached: 'Hasta 5 km. Blanco aproximado')*
+- `W71` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A19>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A19,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB71` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A19>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A19,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL71` = `=IF(ISNUMBER(FIND("Conjuro especializado",W71)),W71&":"&SUBSTITUTE(AB71,LEFT(AB71,FIND(":",AB71)),""),W71)`  *(cached: None)*
+- `AO71` = `="Conjuros"&IF(AP71="","","_"&SUBSTITUTE(AP71," ",""))`  *(cached: 'Conjuros')*
+- `AW71` = `=IF(AR71="",0,AV71*VLOOKUP(AR71,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M72` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>5,"Zeón 100","-")`  *(cached: '-')*
+- `W72` = `=IF(SUM(Tablas!$P$1138:$S$1180)=0,"",IF(Tablas!A20>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A20,Tablas!$P$1138:$T$1180,2,FALSE)))`  *(cached: None)*
+- `AB72` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A20>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A20,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL72` = `=IF(ISNUMBER(FIND("Conjuro especializado",W72)),W72&":"&SUBSTITUTE(AB72,LEFT(AB72,FIND(":",AB72)),""),W72)`  *(cached: None)*
+- `AO72` = `="Conjuros"&IF(AP72="","","_"&SUBSTITUTE(AP72," ",""))`  *(cached: 'Conjuros')*
+- `AW72` = `=IF(AR72="",0,AV72*VLOOKUP(AR72,'Tablas Magia'!$D$6:$Z$680,11,FALSE)/2)`  *(cached: 0)*
+- `M73` = `=IF(Metamagia!$R$54+Metamagia!$U$54+Metamagia!$AA$54+Metamagia!$AA$59+Metamagia!$AA$64+Metamagia!$AD$48+Metamagia!$AG$46>6,"Zeón 200","-")`  *(cached: '-')*
+- `W73` = `=IF(W72<>"","Más (Ver Metamagia)","")`  *(cached: None)*
+- `AB73` = `=IF(SUM(Tablas!$P$1138:$P$1180)=0,"",IF(Tablas!A21>MAX(Tablas!$P$1138:$P$1180),"",VLOOKUP(Tablas!A21,Tablas!$P$1138:$T$1180,4,FALSE)))`  *(cached: None)*
+- `AL73` = `=IF(ISNUMBER(FIND("Conjuro especializado",W73)),W73&":"&SUBSTITUTE(AB73,LEFT(AB73,FIND(":",AB73)),""),W73)`  *(cached: None)*
+- `W74` = `=_xlfn.TEXTJOIN(";", TRUE,W53:AA73)`  *(cached: None)*

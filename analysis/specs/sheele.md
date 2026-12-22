@@ -1,0 +1,296 @@
+# Formula Spec — `Sheele` (321 formulas, 294 unique patterns)
+
+- `J3` = `="Sheele"&CHAR(10)&IFERROR(VLOOKUP(Sheele!M5,'Tablas Sheele'!C5:G12,5,FALSE),"")`  *(cached: 'Sheele\nHaley')*
+- `I4` = `=VALUE(PDs!R17)`  *(cached: 0)*
+- `I5` = `=ROUNDUP(IF(I4=0,5,10*I4)/2,0)`  *(cached: 3)*
+- `X5` = `=NOT(Q5="No (No oficial)")`  *(cached: True)*
+- `V6` = `="Mejoras_"&M5`  *(cached: 'Mejoras_Aire')*
+- `S8` = `=IF(VALUE($I$4)<2,0,5*($I$4-1)-SUMIF(R10:R65,">0"))`  *(cached: 0)*
+- `X8` = `=IFERROR(VLOOKUP("Hab. Mejoradas ("&SUBSTITUTE(SUBSTITUTE(M5,"Naturaleza","Nat."),"Oscuridad","Osc.")&")",'Tablas Sheele'!$C$110:$F$197,4,0),0)`  *(cached: 0)*
+- `E9`..`E16` (x8: E9, E10, E11, E12, E13, E14, E15, E16) = `=HLOOKUP($M$5,'Tablas Sheele'!$G$17:$N$25,'Tablas Sheele'!E18,)`  *(cached: 8)*
+- `G9` = `=E9+'Tablas Sheele'!D18+IF('Tablas Sheele'!F142>0,2,0)+F9`  *(cached: 8)*
+- `H9`..`H16` (x8: H9, H10, H11, H12, H13, H14, H15, H16) = `=IF(G9<1,0,VLOOKUP(G9,Tablas!$C$14:$D$33,2))`  *(cached: 10)*
+- `J9` = `=IF('Tablas Sheele'!F107>0, L27*4, L27*2)+IF('Tablas Sheele'!F148>0,250,0)`  *(cached: 50)*
+- `M9` = `=MATCH(J14,INDEX(Tabla_Regen,,2),0)`  *(cached: 1)*
+- `G10`..`G16` (x5: G10, G13, G14, G15, G16) = `=E10+'Tablas Sheele'!D19+F10`  *(cached: 2)*
+- `Q10` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B30,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B30,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V10)`  *(cached: 60)*
+- `S10` = `=IF(W10,IF(OR(X10<0,AND(Principal!Q22="-",$X$5)),"-",IF($X$5,MIN(Principal!Q22,X10),X10)),X10)`  *(cached: 60)*
+- `X10` = `=IF(AND(Q10="",R10=""),-30,IF(Q10="",0,Q10)+10*R10)`  *(cached: 60)*
+- `G11` = `=E11+'Tablas Sheele'!D20+IF('Tablas Sheele'!F142>0,2,0)+F11`  *(cached: 8)*
+- `Q11` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B31,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B31,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V11)`  *(cached: None)*
+- `S11` = `=IF(W11,IF(OR(X11<0,AND(Principal!Q23="-",$X$5)),"-",IF($X$5,MIN(Principal!Q23,X11),X11)),X11)`  *(cached: -30)*
+- `X11` = `=IF(AND(Q11="",R11=""),-30,IF(Q11="",0,Q11)+10*R11)`  *(cached: -30)*
+- `G12` = `=E12+'Tablas Sheele'!D21+IF('Tablas Sheele'!F142>0,2,0)+F12`  *(cached: 2)*
+- `Q12` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B32,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B32,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V12)`  *(cached: None)*
+- `S12` = `=IF(W12,IF(OR(X12<0,AND(Principal!Q24="-",$X$5)),"-",IF($X$5,MIN(Principal!Q24,X12),X12)),X12)`  *(cached: -30)*
+- `X12` = `=IF(AND(Q12="",R12=""),-30,IF(Q12="",0,Q12)+10*R12)`  *(cached: -30)*
+- `Q13` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B33,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B33,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V13)`  *(cached: None)*
+- `S13` = `=IF(W13,IF(OR(X13<0,AND(Principal!Q25="-",$X$5)),"-",IF($X$5,MIN(Principal!Q25,X13),X13)),X13)`  *(cached: -30)*
+- `X13` = `=IF(AND(Q13="",R13=""),-30,IF(Q13="",0,Q13)+10*R13)`  *(cached: -30)*
+- `J14` = `=MIN(20,VLOOKUP(G10,Tablas!C37:G65,2)+L16)`  *(cached: 0)*
+- `K14` = `=IF(M5='Tablas Sheele'!C11,"5 PV / asalto",IF('Tablas Sheele'!F131>0,"10 PV / asalto",INDEX(Tablas!I38:I65,M9)&INDEX(Tabla_Regen,M9,4)))`  *(cached: 'Ninguna')*
+- `Q14` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B34,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B34,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V14)`  *(cached: None)*
+- `S14` = `=IF(W14,IF(OR(X14<0,AND(Principal!Q26="-",$X$5)),"-",IF($X$5,MIN(Principal!Q26,X14),X14)),X14)`  *(cached: -30)*
+- `X14` = `=IF(AND(Q14="",R14=""),-30,IF(Q14="",0,Q14)+10*R14)`  *(cached: -30)*
+- `K15` = `=VLOOKUP(J14,Tablas!D38:G65,4)`  *(cached: 'Ninguna')*
+- `Q15` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B35,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B35,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V15)`  *(cached: None)*
+- `S15` = `=IF(W15,IF(OR(X15<0,AND(Principal!Q27="-",$X$5)),"-",IF($X$5,MIN(Principal!Q27,X15),X15)),X15)`  *(cached: -30)*
+- `X15` = `=IF(AND(Q15="",R15=""),-30,IF(Q15="",0,Q15)+10*R15)`  *(cached: -30)*
+- `Q16` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B36,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B36,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V16)`  *(cached: None)*
+- `S16` = `=IF(W16,IF(OR(X16<0,AND(Principal!Q28="-",$X$5)),"-",IF($X$5,MIN(Principal!Q28,X16),X16)),X16)`  *(cached: -30)*
+- `X16` = `=IF(AND(Q16="",R16=""),-30,IF(Q16="",0,Q16)+10*R16)`  *(cached: -30)*
+- `Q17` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B37,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B37,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V17)`  *(cached: None)*
+- `S17` = `=IF(W17,IF(OR(X17<0,AND(Principal!Q29="-",$X$5)),"-",IF($X$5,MIN(Principal!Q29,X17),X17)),X17)`  *(cached: -30)*
+- `X17` = `=IF(AND(Q17="",R17=""),-30,IF(Q17="",0,Q17)+10*R17)`  *(cached: -30)*
+- `Q18` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B38,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B38,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V18)`  *(cached: None)*
+- `S18` = `=IF(W18,IF(OR(X18<0,AND(Principal!Q30="-",$X$5)),"-",IF($X$5,MIN(Principal!Q30,X18),X18)),X18)`  *(cached: -30)*
+- `X18` = `=IF(AND(Q18="",R18=""),-30,IF(Q18="",0,Q18)+10*R18)`  *(cached: -30)*
+- `C19` = `=INDEX(Tabla_Regen,MATCH($J$14,INDEX(Tabla_Regen,,2),0),6)`  *(cached: None)*
+- `J19` = `=MIN(20,G9+L25)`  *(cached: 8)*
+- `Q19` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B39,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B39,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V19)`  *(cached: None)*
+- `S19` = `=IF(W19,IF(OR(X19<0,AND(Principal!Q31="-",$X$5)),"-",IF($X$5,MIN(Principal!Q31,X19),X19)),X19)`  *(cached: -30)*
+- `X19` = `=IF(AND(Q19="",R19=""),-30,IF(Q19="",0,Q19)+10*R19)`  *(cached: -30)*
+- `K20` = `=IF(J19<1,"",VLOOKUP(J19,Tabla_TipoMovimiento,2,FALSE))`  *(cached: '28 m / asalto')*
+- `Q20` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B40,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B40,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V20)`  *(cached: None)*
+- `S20` = `=IF(W20,IF(OR(X20<0,AND(Principal!Q32="-",$X$5)),"-",IF($X$5,MIN(Principal!Q32,X20),X20)),X20)`  *(cached: -30)*
+- `X20` = `=IF(AND(Q20="",R20=""),-30,IF(Q20="",0,Q20)+10*R20)`  *(cached: -30)*
+- `J21` = `=MIN(20,IF('Tablas Sheele'!F116>0,14,VLOOKUP(C69,'Tablas Sheele'!C203:M242,10,FALSE))+L25)`  *(cached: 10)*
+- `Q21` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B41,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B41,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V21)`  *(cached: None)*
+- `S21` = `=IF(W21,IF(OR(X21<0,AND(Principal!Q33="-",$X$5)),"-",IF($X$5,MIN(Principal!Q33,X21),X21)),X21)`  *(cached: -30)*
+- `X21` = `=IF(AND(Q21="",R21=""),-30,IF(Q21="",0,Q21)+10*R21)`  *(cached: -30)*
+- `H22` = `=IF(O5='Tablas Sheele'!L4,0,$I$4+IF($O$5='Tablas Sheele'!L6,2,0)+IF(Tablas!G392>0,2,0)-COUNTIF(C24:H35,"*")-SUM($F$36:$F$39,$H$36:$H$39))`  *(cached: 0)*
+- `K22` = `=IF(J21<1,"",VLOOKUP(J21,Tabla_TipoMovimiento,2,FALSE))`  *(cached: '35 m / asalto')*
+- `Q22` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B42,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B42,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V22)`  *(cached: None)*
+- `S22` = `=IF(W22,IF(OR(X22<0,AND(Principal!Q34="-",$X$5)),"-",IF($X$5,MIN(Principal!Q34,X22),X22)),X22)`  *(cached: -30)*
+- `X22` = `=IF(AND(Q22="",R22=""),-30,IF(Q22="",0,Q22)+10*R22)`  *(cached: -30)*
+- `J23` = `=IF('Tablas Sheele'!F127>0,MIN(20,15+L25),IF(M5='Tablas Sheele'!C6,MIN(20,10+L25),IF('Tablas Sheele'!F152>0,J19,"-")))`  *(cached: '-')*
+- `K23` = `=IF(M5='Tablas Sheele'!C6,"Acuático",IF('Tablas Sheele'!F152>0,"Subterráneo","Otros"))`  *(cached: 'Otros')*
+- `Q23` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B43,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B43,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V23)`  *(cached: None)*
+- `S23` = `=IF(W23,IF(OR(X23<0,AND(Principal!Q35="-",$X$5)),"-",IF($X$5,MIN(Principal!Q35,X23),X23)),X23)`  *(cached: -30)*
+- `X23` = `=IF(AND(Q23="",R23=""),-30,IF(Q23="",0,Q23)+10*R23)`  *(cached: -30)*
+- `K24` = `=IF(J23="-","-",VLOOKUP(J23,Tabla_TipoMovimiento,2,FALSE))`  *(cached: '-')*
+- `Q24` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B44,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B44,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V24)`  *(cached: 30)*
+- `S24` = `=IF(W24,IF(OR(X24<0,AND(Principal!Q36="-",$X$5)),"-",IF($X$5,MIN(Principal!Q36,X24),X24)),X24)`  *(cached: 30)*
+- `V24`..`V25` (x2: V24, V25) = `=IF('Tablas Sheele'!$F$160>0,100,0)`  *(cached: 0)*
+- `X24` = `=IF(AND(Q24="",R24=""),-30,IF(Q24="",0,Q24)+10*R24)`  *(cached: 30)*
+- `Q25` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B45,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B45,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V25)`  *(cached: 10)*
+- `S25` = `=IF(W25,IF(OR(X25<0,AND(Principal!Q37="-",$X$5)),"-",IF($X$5,MIN(Principal!Q37,X25),X25)),X25)`  *(cached: 10)*
+- `X25` = `=IF(AND(Q25="",R25=""),-30,IF(Q25="",0,Q25)+10*R25)`  *(cached: 10)*
+- `Q26` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B46,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B46,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V26)`  *(cached: None)*
+- `S26` = `=IF(W26,IF(OR(X26<0,AND(Principal!Q38="-",$X$5)),"-",IF($X$5,MIN(Principal!Q38,X26),X26)),X26)`  *(cached: -30)*
+- `X26` = `=IF(AND(Q26="",R26=""),-30,IF(Q26="",0,Q26)+10*R26)`  *(cached: -30)*
+- `L27` = `=25+5*I4`  *(cached: 25)*
+- `Q27` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B47,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B47,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V27)`  *(cached: None)*
+- `S27` = `=IF(W27,IF(OR(X27<0,AND(Principal!Q39="-",$X$5)),"-",IF($X$5,MIN(Principal!Q39,X27),X27)),X27)`  *(cached: -30)*
+- `X27` = `=IF(AND(Q27="",R27=""),-30,IF(Q27="",0,Q27)+10*R27)`  *(cached: -30)*
+- `L28`..`L32` (x5: L28, L29, L30, L31, L32) = `=Principal!J58-Principal!I58+IF('Tablas Sheele'!F$164>0,50,0)`  *(cached: 20)*
+- `O28` = `=IF($M$5='Tablas Sheele'!$C$8,"Ciencia (geología)","Ciencia")`  *(cached: 'Ciencia')*
+- `Q28` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B48,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B48,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V28)`  *(cached: None)*
+- `S28` = `=IF(W28,IF(OR(X28<0,AND(Principal!Q40="-",$X$5)),"-",IF($X$5,MIN(Principal!Q40,X28),X28)),X28)`  *(cached: '-')*
+- `X28` = `=IF(AND(Q28="",R28=""),-30,IF(Q28="",0,Q28)+10*R28)`  *(cached: -30)*
+- `Q29` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B49,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B49,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V29)`  *(cached: None)*
+- `S29` = `=IF(W29,IF(OR(X29<0,AND(Principal!Q41="-",$X$5)),"-",IF($X$5,MIN(Principal!Q41,X29),X29)),X29)`  *(cached: -30)*
+- `X29` = `=IF(AND(Q29="",R29=""),-30,IF(Q29="",0,Q29)+10*R29)`  *(cached: -30)*
+- `Q30` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B50,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B50,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V30)`  *(cached: None)*
+- `S30` = `=IF(W30,IF(OR(X30<0,AND(Principal!Q42="-",$X$5)),"-",IF($X$5,MIN(Principal!Q42,X30),X30)),X30)`  *(cached: -30)*
+- `X30` = `=IF(AND(Q30="",R30=""),-30,IF(Q30="",0,Q30)+10*R30)`  *(cached: -30)*
+- `Q31` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B51,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B51,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V31)`  *(cached: None)*
+- `S31` = `=IF(W31,IF(OR(X31<0,AND(Principal!Q43="-",$X$5)),"-",IF($X$5,MIN(Principal!Q43,X31),X31)),X31)`  *(cached: '-')*
+- `X31` = `=IF(AND(Q31="",R31=""),-30,IF(Q31="",0,Q31)+10*R31)`  *(cached: -30)*
+- `Q32` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B52,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B52,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V32)`  *(cached: None)*
+- `S32` = `=IF(W32,IF(OR(X32<0,AND(Principal!Q44="-",$X$5)),"-",IF($X$5,MIN(Principal!Q44,X32),X32)),X32)`  *(cached: -30)*
+- `X32` = `=IF(AND(Q32="",R32=""),-30,IF(Q32="",0,Q32)+10*R32)`  *(cached: -30)*
+- `Q33` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B53,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B53,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V33)`  *(cached: None)*
+- `S33` = `=IF(W33,IF(OR(X33<0,AND(Principal!Q45="-",$X$5)),"-",IF($X$5,MIN(Principal!Q45,X33),X33)),X33)`  *(cached: '-')*
+- `X33` = `=IF(AND(Q33="",R33=""),-30,IF(Q33="",0,Q33)+10*R33)`  *(cached: -30)*
+- `Q34` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B54,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B54,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V34)`  *(cached: None)*
+- `S34` = `=IF(W34,IF(OR(X34<0,AND(Principal!Q46="-",$X$5)),"-",IF($X$5,MIN(Principal!Q46,X34),X34)),X34)`  *(cached: -30)*
+- `X34` = `=IF(AND(Q34="",R34=""),-30,IF(Q34="",0,Q34)+10*R34)`  *(cached: -30)*
+- `Q35` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B55,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B55,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V35)`  *(cached: None)*
+- `S35` = `=IF(W35,IF(OR(X35<0,AND(Principal!Q47="-",$X$5)),"-",IF($X$5,MIN(Principal!Q47,X35),X35)),X35)`  *(cached: -30)*
+- `X35` = `=IF(AND(Q35="",R35=""),-30,IF(Q35="",0,Q35)+10*R35)`  *(cached: -30)*
+- `J36` = `=20+10*ROUNDDOWN(Controlar_final/50,0)+MIN(100,25*'Tablas Sheele'!F108)`  *(cached: 20)*
+- `Q36` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B56,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B56,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V36)`  *(cached: None)*
+- `S36` = `=IF(W36,IF(OR(X36<0,AND(Principal!Q48="-",$X$5)),"-",IF($X$5,MIN(Principal!Q48,X36),X36)),X36)`  *(cached: -30)*
+- `X36` = `=IF(AND(Q36="",R36=""),-30,IF(Q36="",0,Q36)+10*R36)`  *(cached: -30)*
+- `E37` = `=IF(OR($J$58="Ánima",$J$58="Ánima, Elemental",$J$58="No muerto, Espectro"),"-","CON")`  *(cached: 'CON')*
+- `Q37` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B57,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B57,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V37)`  *(cached: None)*
+- `S37` = `=IF(W37,IF(OR(X37<0,AND(Principal!Q49="-",$X$5)),"-",IF($X$5,MIN(Principal!Q49,X37),X37)),X37)`  *(cached: '-')*
+- `X37` = `=IF(AND(Q37="",R37=""),-30,IF(Q37="",0,Q37)+10*R37)`  *(cached: -30)*
+- `Q38` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B58,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B58,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V38)`  *(cached: 80)*
+- `S38` = `=IF(W38,IF(OR(X38<0,AND(Principal!Q50="-",$X$5)),"-",IF($X$5,MIN(Principal!Q50,X38),X38)),X38)`  *(cached: '-')*
+- `X38` = `=IF(AND(Q38="",R38=""),-30,IF(Q38="",0,Q38)+10*R38)`  *(cached: 80)*
+- `Q39` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B59,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B59,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V39)`  *(cached: None)*
+- `S39` = `=IF(W39,IF(OR(X39<0,AND(Principal!Q51="-",$X$5)),"-",IF($X$5,MIN(Principal!Q51,X39),X39)),X39)`  *(cached: -30)*
+- `X39` = `=IF(AND(Q39="",R39=""),-30,IF(Q39="",0,Q39)+10*R39)`  *(cached: -30)*
+- `Q40` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B60,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B60,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V40)`  *(cached: None)*
+- `S40` = `=IF(W40,IF(OR(X40<0,AND(Principal!Q52="-",$X$5)),"-",IF($X$5,MIN(Principal!Q52,X40),X40)),X40)`  *(cached: -30)*
+- `X40` = `=IF(AND(Q40="",R40=""),-30,IF(Q40="",0,Q40)+10*R40)`  *(cached: -30)*
+- `Q41` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B61,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B61,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V41)`  *(cached: None)*
+- `S41` = `=IF(W41,IF(OR(X41<0,AND(Principal!Q53="-",$X$5)),"-",IF($X$5,MIN(Principal!Q53,X41),X41)),X41)`  *(cached: -30)*
+- `X41` = `=IF(AND(Q41="",R41=""),-30,IF(Q41="",0,Q41)+10*R41)`  *(cached: -30)*
+- `Q42` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B62,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B62,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V42)`  *(cached: None)*
+- `S42` = `=IF(W42,IF(OR(X42<0,AND(Principal!Q54="-",$X$5)),"-",IF($X$5,MIN(Principal!Q54,X42),X42)),X42)`  *(cached: -30)*
+- `X42` = `=IF(AND(Q42="",R42=""),-30,IF(Q42="",0,Q42)+10*R42)`  *(cached: -30)*
+- `Q43` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B63,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B63,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V43)`  *(cached: None)*
+- `S43` = `=IF(W43,IF(OR(X43<0,AND(Principal!Q55="-",$X$5)),"-",IF($X$5,MIN(Principal!Q55,X43),X43)),X43)`  *(cached: -30)*
+- `X43` = `=IF(AND(Q43="",R43=""),-30,IF(Q43="",0,Q43)+10*R43)`  *(cached: -30)*
+- `Q44` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B64,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B64,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V44)`  *(cached: None)*
+- `S44` = `=IF(W44,IF(OR(X44<0,AND(Principal!Q56="-",$X$5)),"-",IF($X$5,MIN(Principal!Q56,X44),X44)),X44)`  *(cached: -30)*
+- `V44`..`V46` (x2: V44, V46) = `=IF('Tablas Sheele'!$F$166>0,100,0)`  *(cached: 0)*
+- `X44` = `=IF(AND(Q44="",R44=""),-30,IF(Q44="",0,Q44)+10*R44)`  *(cached: -30)*
+- `F45` = `=IF(L27*2+20*'Tablas Sheele'!F103>200, IF(L27*2>=200,L27*2+10*'Tablas Sheele'!F103,200+1/2*(20*'Tablas Sheele'!F103-(200-L27*2))),L27*2+20*'Tablas Sheele'!F103 )`  *(cached: 50)*
+- `K45` = `=IF('Tablas Sheele'!F175>0,MAX(Sheele!F45,H11),H11)`  *(cached: 10)*
+- `Q45` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B65,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B65,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V45)`  *(cached: 40)*
+- `S45` = `=IF(W45,IF(OR(X45<0,AND(Principal!Q57="-",$X$5)),"-",IF($X$5,MIN(Principal!Q57,X45),X45)),X45)`  *(cached: 40)*
+- `X45` = `=IF(AND(Q45="",R45=""),-30,IF(Q45="",0,Q45)+10*R45)`  *(cached: 40)*
+- `Q46` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B66,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B66,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V46)`  *(cached: None)*
+- `S46` = `=IF(W46,IF(OR(X46<0,AND(Principal!Q58="-",$X$5)),"-",IF($X$5,MIN(Principal!Q58,X46),X46)),X46)`  *(cached: -30)*
+- `X46` = `=IF(AND(Q46="",R46=""),-30,IF(Q46="",0,Q46)+10*R46)`  *(cached: -30)*
+- `F47` = `=IF(L27*2+20*'Tablas Sheele'!F103>200, IF(L27*2>=200,L27*2+10*'Tablas Sheele'!F103,200+1/2*(20*'Tablas Sheele'!F103-(200-L27*2))),L27*2+20*'Tablas Sheele'!F103 )+IF('Tablas Sheele'!F186>0,40,0)`  *(cached: 50)*
+- `K47` = `=IF('Tablas Sheele'!F175>0,MAX(Sheele!F47,H9),IF(M5="Aire",MAX(F47,H9),H9))`  *(cached: 50)*
+- `Q47` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B67,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B67,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V47)`  *(cached: None)*
+- `S47` = `=IF(W47,IF(OR(X47<0,AND(Principal!Q59="-",$X$5)),"-",IF($X$5,MIN(Principal!Q59,X47),X47)),X47)`  *(cached: -30)*
+- `X47` = `=IF(AND(Q47="",R47=""),-30,IF(Q47="",0,Q47)+10*R47)`  *(cached: -30)*
+- `Q48` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B68,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B68,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V48)`  *(cached: None)*
+- `S48` = `=IF(W48,IF(OR(X48<0,AND(Principal!Q60="-",$X$5)),"-",IF($X$5,MIN(Principal!Q60,X48),X48)),X48)`  *(cached: '-')*
+- `X48` = `=IF(AND(Q48="",R48=""),-30,IF(Q48="",0,Q48)+10*R48)`  *(cached: -30)*
+- `F49` = `=IF(M5="Naturaleza","Esencia",M5)`  *(cached: 'Aire')*
+- `K49` = `=IF('Tablas Sheele'!F175>0,MAX(Sheele!F47,H11),H11)`  *(cached: 10)*
+- `Q49` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B69,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B69,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V49)`  *(cached: None)*
+- `S49` = `=IF(W49,IF(OR(X49<0,AND(Principal!Q61="-",$X$5)),"-",IF($X$5,MIN(Principal!Q61,X49),X49)),X49)`  *(cached: -30)*
+- `X49` = `=IF(AND(Q49="",R49=""),-30,IF(Q49="",0,Q49)+10*R49)`  *(cached: -30)*
+- `F50` = `=IF(20+10*'Tablas Sheele'!F104<=50,20+10*'Tablas Sheele'!F104,50+1/2*(10*'Tablas Sheele'!F104-(50-20)))`  *(cached: 20)*
+- `Q50` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B70,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B70,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V50)`  *(cached: 40)*
+- `S50` = `=IF(W50,IF(OR(X50<0,AND(Principal!Q62="-",$X$5)),"-",IF($X$5,MIN(Principal!Q62,X50),X50)),X50)`  *(cached: '-')*
+- `X50` = `=IF(AND(Q50="",R50=""),-30,IF(Q50="",0,Q50)+10*R50)`  *(cached: 40)*
+- `F51` = `=Místicos!L12`  *(cached: 0)*
+- `K51` = `=Turno_SinArmas_final+IF('Tablas Sheele'!F120,50,0)`  *(cached: 40)*
+- `Q51` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B71,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B71,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V51)`  *(cached: None)*
+- `S51` = `=IF(W51,IF(OR(X51<0,AND(Principal!Q63="-",$X$5)),"-",IF($X$5,MIN(Principal!Q63,X51),X51)),X51)`  *(cached: '-')*
+- `X51` = `=IF(AND(Q51="",R51=""),-30,IF(Q51="",0,Q51)+10*R51)`  *(cached: -30)*
+- `Q52` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B72,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B72,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V52)`  *(cached: None)*
+- `S52` = `=IF(W52,IF(OR(X52<0,AND(Principal!Q64="-",$X$5)),"-",IF($X$5,MIN(Principal!Q64,X52),X52)),X52)`  *(cached: -30)*
+- `X52` = `=IF(AND(Q52="",R52=""),-30,IF(Q52="",0,Q52)+10*R52)`  *(cached: -30)*
+- `F53` = `=5*'Tablas Sheele'!F105`  *(cached: 0)*
+- `K53` = `=VLOOKUP(G11+G9,Tabla_NumAcciones,2)`  *(cached: 3)*
+- `Q53` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B73,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B73,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V53)`  *(cached: None)*
+- `S53` = `=IF(W53,IF(OR(X53<0,AND(Principal!Q65="-",$X$5)),"-",IF($X$5,MIN(Principal!Q65,X53),X53)),X53)`  *(cached: -30)*
+- `X53` = `=IF(AND(Q53="",R53=""),-30,IF(Q53="",0,Q53)+10*R53)`  *(cached: -30)*
+- `Q54` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B74,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B74,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V54)`  *(cached: None)*
+- `S54` = `=IF(W54,IF(OR(X54<0,AND(Principal!Q66="-",$X$5)),"-",IF($X$5,MIN(Principal!Q66,X54),X54)),X54)`  *(cached: -30)*
+- `X54` = `=IF(AND(Q54="",R54=""),-30,IF(Q54="",0,Q54)+10*R54)`  *(cached: -30)*
+- `Q55` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B75,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B75,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V55)`  *(cached: None)*
+- `S55` = `=IF(W55,IF(OR(X55<0,AND(Principal!Q67="-",$X$5)),"-",IF($X$5,MIN(Principal!Q67,X55),X55)),X55)`  *(cached: '-')*
+- `X55` = `=IF(AND(Q55="",R55=""),-30,IF(Q55="",0,Q55)+10*R55)`  *(cached: -30)*
+- `Q56` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B76,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B76,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V56)`  *(cached: 20)*
+- `S56` = `=IF(W56,IF(OR(X56<0,AND(Principal!Q68="-",$X$5)),"-",IF($X$5,MIN(Principal!Q68,X56),X56)),X56)`  *(cached: 20)*
+- `X56` = `=IF(AND(Q56="",R56=""),-30,IF(Q56="",0,Q56)+10*R56)`  *(cached: 20)*
+- `Q57` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B77,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B77,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V57)`  *(cached: None)*
+- `S57` = `=IF(W57,IF(OR(X57<0,AND(Principal!Q69="-",$X$5)),"-",IF($X$5,MIN(Principal!Q69,X57),X57)),X57)`  *(cached: -30)*
+- `X57` = `=IF(AND(Q57="",R57=""),-30,IF(Q57="",0,Q57)+10*R57)`  *(cached: -30)*
+- `E58` = `=IF('Tablas Sheele'!F98>0,I4+'Tablas Sheele'!F101,"-")`  *(cached: '-')*
+- `I58` = `=IF('Tablas Sheele'!F98>0,150,"-")`  *(cached: '-')*
+- `L58` = `=IF('Tablas Sheele'!F98>0,MAX(10,25+E58*5-'Tablas Sheele'!F99*10)&" / asalto","-")`  *(cached: '-')*
+- `Q58` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B78,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B78,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V58)`  *(cached: None)*
+- `S58` = `=IF(W58,IF(OR(X58<0,AND(Principal!Q70="-",$X$5)),"-",IF($X$5,MIN(Principal!Q70,X58),X58)),X58)`  *(cached: -30)*
+- `X58` = `=IF(AND(Q58="",R58=""),-30,IF(Q58="",0,Q58)+10*R58)`  *(cached: -30)*
+- `Q59` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B79,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B79,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V59)`  *(cached: None)*
+- `S59` = `=IF(W59,IF(OR(X59<0,AND(Principal!Q71="-",$X$5)),"-",IF($X$5,MIN(Principal!Q71,X59),X59)),X59)`  *(cached: -30)*
+- `X59` = `=IF(AND(Q59="",R59=""),-30,IF(Q59="",0,Q59)+10*R59)`  *(cached: -30)*
+- `C60` = `="Crea una ficha independiente de criatura con Gnosis "&IF('Tablas Sheele'!F100>0,30,20)`  *(cached: 'Crea una ficha independiente de criatura con Gnosis 20')*
+- `Q60` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B80,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B80,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V60)`  *(cached: None)*
+- `S60` = `=IF(W60,IF(OR(X60<0,AND(Principal!Q72="-",$X$5)),"-",IF($X$5,MIN(Principal!Q72,X60),X60)),X60)`  *(cached: -30)*
+- `X60` = `=IF(AND(Q60="",R60=""),-30,IF(Q60="",0,Q60)+10*R60)`  *(cached: -30)*
+- `O61` = `=IF(PDs!P183="","-",PDs!P183)`  *(cached: '-')*
+- `Q61` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B81,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B81,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V61)`  *(cached: None)*
+- `S61` = `=IF(W61,IF(OR(X61<0,AND(Principal!Q73="-",$X$5)),"-",IF($X$5,MIN(Principal!Q73,X61),X61)),X61)`  *(cached: -30)*
+- `X61` = `=IF(AND(Q61="",R61=""),-30,IF(Q61="",0,Q61)+10*R61)`  *(cached: -30)*
+- `O62` = `=IF(PDs!P184="","-",PDs!P184)`  *(cached: '-')*
+- `Q62` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B82,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B82,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V62)`  *(cached: None)*
+- `S62` = `=IF(W62,IF(OR(X62<0,AND(Principal!Q74="-",$X$5)),"-",IF($X$5,MIN(Principal!Q74,X62),X62)),X62)`  *(cached: -30)*
+- `X62` = `=IF(AND(Q62="",R62=""),-30,IF(Q62="",0,Q62)+10*R62)`  *(cached: -30)*
+- `O63` = `=IF(PDs!P185="","-",PDs!P185)`  *(cached: '-')*
+- `Q63` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B83,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B83,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V63)`  *(cached: None)*
+- `S63` = `=IF(W63,IF(OR(X63<0,AND(Principal!Q75="-",$X$5)),"-",IF($X$5,MIN(Principal!Q75,X63),X63)),X63)`  *(cached: -30)*
+- `X63` = `=IF(AND(Q63="",R63=""),-30,IF(Q63="",0,Q63)+10*R63)`  *(cached: -30)*
+- `O64` = `=IF(PDs!P186="","-",PDs!P186)`  *(cached: '-')*
+- `Q64` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B84,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B84,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V64)`  *(cached: None)*
+- `S64` = `=IF(W64,IF(OR(X64<0,AND(Principal!Q76="-",$X$5)),"-",IF($X$5,MIN(Principal!Q76,X64),X64)),X64)`  *(cached: -30)*
+- `X64` = `=IF(AND(Q64="",R64=""),-30,IF(Q64="",0,Q64)+10*R64)`  *(cached: -30)*
+- `O65` = `=IF(PDs!P187="","-",PDs!P187)`  *(cached: '-')*
+- `Q65` = `=IF(HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B85,FALSE)=0,"",HLOOKUP(Sheele!$M$5,'Tablas Sheele'!$C$29:$K$86,'Tablas Sheele'!B85,FALSE)+IF($X$8>0,40+20*($X$8-1),0)+V65)`  *(cached: None)*
+- `S65` = `=IF(W65,IF(OR(X65<0,AND(Principal!Q77="-",$X$5)),"-",IF($X$5,MIN(Principal!Q77,X65),X65)),X65)`  *(cached: -30)*
+- `X65` = `=IF(AND(Q65="",R65=""),-30,IF(Q65="",0,Q65)+10*R65)`  *(cached: -30)*
+- `C69`..`C72` (x4: C69, C70, C71, C72) = `=INDEX('Tablas Sheele'!$C$203:$C$242,MATCH(Sheele!$M$5,'Tablas Sheele'!$C$203:$C$242,0)+'Tablas Sheele'!A1)`  *(cached: 'Vuelo Místico 10')*
+- `E69` = `=IF($C69=" ","","-")`  *(cached: '-')*
+- `F69` = `=IF($C69=" ","","-")`  *(cached: '-')*
+- `G69` = `=IF($C69=" ","","-")`  *(cached: '-')*
+- `H69` = `=IF(C69=" ","",VLOOKUP(C69,'Tablas Sheele'!$C$203:$J$242,3,FALSE))`  *(cached: 'Puede volar con Tipo de Movimiento 10')*
+- `E70` = `=IF($C70=" ","","-")`  *(cached: '-')*
+- `F70` = `=IF($C70=" ","",IF(C70='Tablas Sheele'!C215,Sheele!F45,"-"))`  *(cached: '-')*
+- `G70` = `=IF($C70=" ","","-")`  *(cached: '-')*
+- `H70` = `=IF(C70=" ","",VLOOKUP(C70,'Tablas Sheele'!$C$203:$J$242,3,FALSE))`  *(cached: 'Usa su Proyección Mágica como Esquiva.')*
+- `E71` = `=IF($C71=" ","","-")`  *(cached: None)*
+- `F71` = `=IF($C71=" ","","-")`  *(cached: None)*
+- `G71` = `=IF($C71=" ","","-")`  *(cached: None)*
+- `H71` = `=IF(C71=" ","",VLOOKUP(C71,'Tablas Sheele'!$C$203:$J$242,3,FALSE))`  *(cached: None)*
+- `E72` = `=IF($C72=" ","","-")`  *(cached: None)*
+- `F72` = `=IF($C72=" ","","-")`  *(cached: None)*
+- `G72` = `=IF($C72=" ","","-")`  *(cached: None)*
+- `H72` = `=IF(C72=" ","",VLOOKUP(C72,'Tablas Sheele'!$C$203:$J$242,3,FALSE))`  *(cached: None)*
+- `C73` = `=IF(COUNTA($C$72:C72)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A1,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E73` = `=IF($C73="","",VLOOKUP('Tablas Sheele'!$A1,'Tablas Sheele'!$B$110:$R197,8,FALSE))`  *(cached: None)*
+- `F73` = `=IF($C73="","",VLOOKUP('Tablas Sheele'!$A1,'Tablas Sheele'!$B$110:$R197,9,FALSE))`  *(cached: None)*
+- `G73` = `=IF($C73="","",VLOOKUP('Tablas Sheele'!$A1,'Tablas Sheele'!$B$110:$R197,10,FALSE))`  *(cached: None)*
+- `H73` = `=IF($C73="","",VLOOKUP('Tablas Sheele'!$A1,'Tablas Sheele'!$B$110:$R197,11,FALSE))`  *(cached: None)*
+- `C74` = `=IF(COUNTA($C$72:C73)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A2,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E74` = `=IF($C74="","",VLOOKUP('Tablas Sheele'!$A2,'Tablas Sheele'!$B$110:$R198,8,FALSE))`  *(cached: None)*
+- `F74` = `=IF($C74="","",VLOOKUP('Tablas Sheele'!$A2,'Tablas Sheele'!$B$110:$R198,9,FALSE))`  *(cached: None)*
+- `G74` = `=IF($C74="","",VLOOKUP('Tablas Sheele'!$A2,'Tablas Sheele'!$B$110:$R198,10,FALSE))`  *(cached: None)*
+- `H74` = `=IF($C74="","",VLOOKUP('Tablas Sheele'!$A2,'Tablas Sheele'!$B$110:$R198,11,FALSE))`  *(cached: None)*
+- `C75` = `=IF(COUNTA($C$72:C74)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A3,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E75` = `=IF($C75="","",VLOOKUP('Tablas Sheele'!$A3,'Tablas Sheele'!$B$110:$R199,8,FALSE))`  *(cached: None)*
+- `F75` = `=IF($C75="","",VLOOKUP('Tablas Sheele'!$A3,'Tablas Sheele'!$B$110:$R199,9,FALSE))`  *(cached: None)*
+- `G75` = `=IF($C75="","",VLOOKUP('Tablas Sheele'!$A3,'Tablas Sheele'!$B$110:$R199,10,FALSE))`  *(cached: None)*
+- `H75` = `=IF($C75="","",VLOOKUP('Tablas Sheele'!$A3,'Tablas Sheele'!$B$110:$R199,11,FALSE))`  *(cached: None)*
+- `C76` = `=IF(COUNTA($C$72:C75)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A4,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E76` = `=IF($C76="","",VLOOKUP('Tablas Sheele'!$A4,'Tablas Sheele'!$B$110:$R200,8,FALSE))`  *(cached: None)*
+- `F76` = `=IF($C76="","",VLOOKUP('Tablas Sheele'!$A4,'Tablas Sheele'!$B$110:$R200,9,FALSE))`  *(cached: None)*
+- `G76` = `=IF($C76="","",VLOOKUP('Tablas Sheele'!$A4,'Tablas Sheele'!$B$110:$R200,10,FALSE))`  *(cached: None)*
+- `H76` = `=IF($C76="","",VLOOKUP('Tablas Sheele'!$A4,'Tablas Sheele'!$B$110:$R200,11,FALSE))`  *(cached: None)*
+- `C77` = `=IF(COUNTA($C$72:C76)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A5,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E77` = `=IF($C77="","",VLOOKUP('Tablas Sheele'!$A5,'Tablas Sheele'!$B$110:$R201,8,FALSE))`  *(cached: None)*
+- `F77` = `=IF($C77="","",VLOOKUP('Tablas Sheele'!$A5,'Tablas Sheele'!$B$110:$R201,9,FALSE))`  *(cached: None)*
+- `G77` = `=IF($C77="","",VLOOKUP('Tablas Sheele'!$A5,'Tablas Sheele'!$B$110:$R201,10,FALSE))`  *(cached: None)*
+- `H77` = `=IF($C77="","",VLOOKUP('Tablas Sheele'!$A5,'Tablas Sheele'!$B$110:$R201,11,FALSE))`  *(cached: None)*
+- `C78` = `=IF(COUNTA($C$72:C77)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A6,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E78` = `=IF($C78="","",VLOOKUP('Tablas Sheele'!$A6,'Tablas Sheele'!$B$110:$R202,8,FALSE))`  *(cached: None)*
+- `F78` = `=IF($C78="","",VLOOKUP('Tablas Sheele'!$A6,'Tablas Sheele'!$B$110:$R202,9,FALSE))`  *(cached: None)*
+- `G78` = `=IF($C78="","",VLOOKUP('Tablas Sheele'!$A6,'Tablas Sheele'!$B$110:$R202,10,FALSE))`  *(cached: None)*
+- `H78` = `=IF($C78="","",VLOOKUP('Tablas Sheele'!$A6,'Tablas Sheele'!$B$110:$R202,11,FALSE))`  *(cached: None)*
+- `C79` = `=IF(COUNTA($C$72:C78)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A7,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E79` = `=IF($C79="","",VLOOKUP('Tablas Sheele'!$A7,'Tablas Sheele'!$B$110:$R203,8,FALSE))`  *(cached: None)*
+- `F79` = `=IF($C79="","",VLOOKUP('Tablas Sheele'!$A7,'Tablas Sheele'!$B$110:$R203,9,FALSE))`  *(cached: None)*
+- `G79` = `=IF($C79="","",VLOOKUP('Tablas Sheele'!$A7,'Tablas Sheele'!$B$110:$R203,10,FALSE))`  *(cached: None)*
+- `H79` = `=IF($C79="","",VLOOKUP('Tablas Sheele'!$A7,'Tablas Sheele'!$B$110:$R203,11,FALSE))`  *(cached: None)*
+- `C80` = `=IF(COUNTA($C$72:C79)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A8,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E80` = `=IF($C80="","",VLOOKUP('Tablas Sheele'!$A8,'Tablas Sheele'!$B$110:$R204,8,FALSE))`  *(cached: None)*
+- `F80` = `=IF($C80="","",VLOOKUP('Tablas Sheele'!$A8,'Tablas Sheele'!$B$110:$R204,9,FALSE))`  *(cached: None)*
+- `G80` = `=IF($C80="","",VLOOKUP('Tablas Sheele'!$A8,'Tablas Sheele'!$B$110:$R204,10,FALSE))`  *(cached: None)*
+- `H80` = `=IF($C80="","",VLOOKUP('Tablas Sheele'!$A8,'Tablas Sheele'!$B$110:$R204,11,FALSE))`  *(cached: None)*
+- `C81` = `=IF(COUNTA($C$72:C80)<='Tablas Sheele'!$H$198,VLOOKUP('Tablas Sheele'!A9,'Tablas Sheele'!$B$110:$R$197,3,FALSE),"")`  *(cached: None)*
+- `E81` = `=IF($C81="","",VLOOKUP('Tablas Sheele'!$A9,'Tablas Sheele'!$B$110:$R205,8,FALSE))`  *(cached: None)*
+- `F81` = `=IF($C81="","",VLOOKUP('Tablas Sheele'!$A9,'Tablas Sheele'!$B$110:$R205,9,FALSE))`  *(cached: None)*
+- `G81` = `=IF($C81="","",VLOOKUP('Tablas Sheele'!$A9,'Tablas Sheele'!$B$110:$R205,10,FALSE))`  *(cached: None)*
+- `H81` = `=IF($C81="","",VLOOKUP('Tablas Sheele'!$A9,'Tablas Sheele'!$B$110:$R205,11,FALSE))`  *(cached: None)*
+- `C83` = `=IF(COUNTA($C$82:C82)<='Tablas Sheele'!$H$109,VLOOKUP('Tablas Sheele'!A1,'Tablas Sheele'!$B$91:$D$108,3,FALSE),"")`  *(cached: None)*
+- `E83` = `=IF($C83="","",VLOOKUP(C83,'Tablas Sheele'!D92:Q108,9,FALSE))`  *(cached: None)*
+- `C84` = `=IF(COUNTA($C$82:C83)<='Tablas Sheele'!$H$109,VLOOKUP('Tablas Sheele'!A2,'Tablas Sheele'!$B$91:$D$108,3,FALSE),"")`  *(cached: None)*
+- `E84` = `=IF($C84="","",VLOOKUP(C84,'Tablas Sheele'!D93:Q109,9,FALSE))`  *(cached: None)*
+- `C85` = `=IF(COUNTA($C$82:C84)<='Tablas Sheele'!$H$109,VLOOKUP('Tablas Sheele'!A3,'Tablas Sheele'!$B$91:$D$108,3,FALSE),"")`  *(cached: None)*
+- `E85` = `=IF($C85="","",VLOOKUP(C85,'Tablas Sheele'!D94:Q110,9,FALSE))`  *(cached: None)*
+- `C86` = `=IF(COUNTA($C$82:C85)<='Tablas Sheele'!$H$109,VLOOKUP('Tablas Sheele'!A4,'Tablas Sheele'!$B$91:$D$108,3,FALSE),"")`  *(cached: None)*
+- `E86` = `=IF($C86="","",VLOOKUP(C86,'Tablas Sheele'!D95:Q111,9,FALSE))`  *(cached: None)*
+- `C87` = `=IF(COUNTA($C$82:C86)<='Tablas Sheele'!$H$109,VLOOKUP('Tablas Sheele'!A5,'Tablas Sheele'!$B$91:$D$108,3,FALSE),"")`  *(cached: None)*
+- `E87` = `=IF($C87="","",VLOOKUP(C87,'Tablas Sheele'!D96:Q112,9,FALSE))`  *(cached: None)*

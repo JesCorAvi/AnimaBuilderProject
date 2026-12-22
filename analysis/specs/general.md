@@ -1,0 +1,21 @@
+# Formula Spec — `General` (19 formulas, 19 unique patterns)
+
+- `AG4` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AG5` = `=IF(LEN(PDs!$E$11)<=General!$AO$5,PDs!$E$11,"… /"&RIGHT(PDs!$E$11,General!$AO$5-FIND("/",RIGHT(PDs!$E$11,General!$AO$5))))`  *(cached: None)*
+- `AK5` = `=Principal!$O$6`  *(cached: '0')*
+- `AA12` = `=IFERROR(IF(AD10="Sí",VLOOKUP(Nivel_Total,Tabla_ExpNecesaria,AjusteNivel+2,FALSE),VLOOKUP(Nivel_Total,Tabla_ExpTotal,AjusteNivel+2,FALSE)+VLOOKUP(Nivel_Total,Tabla_ExpNecesaria,AjusteNivel+2,FALSE)),"??")`  *(cached: 0)*
+- `AC12` = `=IFERROR(IF(AD10="Sí",0,VLOOKUP(Nivel_Total,Tabla_ExpTotal,AjusteNivel+2,FALSE))+X12,"??")`  *(cached: 0)*
+- `X14` = `=IF(AND(AC12>=AA12,AA12>0),"¡Subida de Nivel!",IF(AND(General!X12="",OR(Tablas!G479>0,Tablas!G480>0,Tablas!G481>0)),"Suma experiencia de Curtido (50 por PC)",""))`  *(cached: None)*
+- `M26` = `=IF(I26="","","Clase social:")`  *(cached: None)*
+- `AI31` = `=FUE+AO31`  *(cached: 0)*
+- `AL31` = `=SUM(AD16:AD23,AD26:AD32,AL11:AL30)`  *(cached: 0)*
+- `AO31` = `=TRUNC((IF(Combate!AD14<0,Combate!AD14,0)+IF(Combate!AF14<0,Combate!AF14,0))/20)`  *(cached: 0)*
+- `AH32` = `=IF(Principal!E14=0,0&" kg",IF(Zen_IP,VLOOKUP(MIN(20,AI31),Tabla_Fuerza,3)&" kg",IF(Inhumanidad_IP,VLOOKUP(MIN(13,AI31),Tabla_Fuerza,3)&" kg",VLOOKUP(MIN(10,AI31),Tabla_Fuerza,3)&" kg")))`  *(cached: '0 kg')*
+- `AK32` = `=IF(Principal!E14=0,0&" kg",IF(Zen_IP,VLOOKUP(MIN(20,AI31),Tabla_Fuerza,4)&" kg",IF(Inhumanidad_IP,VLOOKUP(MIN(13,AI31),Tabla_Fuerza,4)&" kg",VLOOKUP(MIN(10,AI31),Tabla_Fuerza,4)&" kg")))`  *(cached: '0 kg')*
+- `X56` = `=_xlfn.TEXTJOIN(", ", TRUE, X47:AD55)`  *(cached: None)*
+- `AF56` = `=_xlfn.TEXTJOIN(", ", TRUE, AF47:AL55)`  *(cached: None)*
+- `AK57` = `=VLOOKUP(AF59,Tabla_Fama,2)`  *(cached: 'Desconocido')*
+- `AF59` = `=MAX(AI58+AI60+AL59+AL58+AI59,IF(Tablas!$G$485>0,40,IF(Tablas!$G$486>0,65)))`  *(cached: 0)*
+- `AL60` = `=VLOOKUP(AF59,Tabla_Fama,3)`  *(cached: 0)*
+- `AI63` = `=IF(INT+POD+VOL=0,0,VLOOKUP(INT+POD+VOL,Tabla_Cordura,3))`  *(cached: 0)*
+- `AJ63` = `=IF(INT+POD+VOL=0,0,VLOOKUP(INT+POD+VOL,Tabla_Cordura,2))`  *(cached: 0)*

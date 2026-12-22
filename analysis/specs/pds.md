@@ -1,0 +1,1709 @@
+# Formula Spec — `PDs` (2380 formulas, 1707 unique patterns)
+
+- `I5` = `=IF(OR(General!$F$22="",General!$F$22=0),"",General!$F$22)`  *(cached: None)*
+- `AI5` = `=COUNTIF($O$9:$O$16,"*")>0`  *(cached: False)*
+- `AD6` = `=Categoría_1`  *(cached: 0)*
+- `AE6` = `=S7`  *(cached: 0)*
+- `AF6` = `=IF(Categoría_1="Novel",S7*5,0)`  *(cached: 0)*
+- `AI6` = `=AND(OR(Z15="",$Z$15=AH6),MúltiplesCategorías)`  *(cached: False)*
+- `T7` = `=IF($S$7>0,(500+100*$S$7),400)`  *(cached: 400)*
+- `V7` = `=IF(AND(Categoría_1<>"",Categoría_2<>""),Categoría_1&" a "&Categoría_2,"-")`  *(cached: '-')*
+- `Y7` = `=IF(OR(Categoría_1=0,Categoría_2=0),0,IF(OR(Categoría_1="Novel",Categoría_2="Novel",VLOOKUP(Categoría_1,Tablas!$D$202:$CH$223,83,FALSE)=VLOOKUP(Categoría_2,Tablas!$D$202:$CH$223,83,FALSE)),20,IF(OR(VLOOKUP(Categoría_1,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_2,Tabla_Categorías,81,FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_2,Tabla_Categorías,82,FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_2,Tabla_Categorías,81,FALSE),IF(AND(VLOOKUP(Categoría_1,Tabla_Categorías,82,FALSE)="Sin",VLOOKUP(Categoría_2,Tabla_Categorías,82,FALSE)="Sin"),FALSE,VLOOKUP(Categoría_1,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_2,Tabla_Categorías,82,FALSE))),40,60))*IF(Tablas!$G$371>0,0.5,1))`  *(cached: 0)*
+- `AD7` = `=Categoría_2`  *(cached: 0)*
+- `AE7` = `=S9`  *(cached: 0)*
+- `AF7` = `=IF(Categoría_2="Novel",S9*5,0)`  *(cached: 0)*
+- `AI7`..`AI10` (x3: AI7, AI8, AI10) = `=AND($Z$15=AH7,MúltiplesCategorías)`  *(cached: False)*
+- `AD8` = `=Categoría_3`  *(cached: 0)*
+- `AE8` = `=S11`  *(cached: 0)*
+- `AF8` = `=IF(Categoría_3="Novel",S11*5,0)`  *(cached: 0)*
+- `T9` = `=IF($S$9>0,(100*$S$9)+IF(S7=0,100,0),0)`  *(cached: 0)*
+- `V9` = `=IF(AND(Categoría_2<>"",Categoría_3<>""),Categoría_2&" a "&Categoría_3,"-")`  *(cached: '-')*
+- `Y9` = `=IF(OR(Categoría_2=0,Categoría_3=0),0,IF(OR(Categoría_2="Novel",Categoría_3="Novel",VLOOKUP(Categoría_2,Tablas!$D$202:$CH$223,83,FALSE)=VLOOKUP(Categoría_3,Tablas!$D$202:$CH$223,83,FALSE)),20,IF(OR(VLOOKUP(Categoría_2,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_3,Tabla_Categorías,81,FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_3,Tabla_Categorías,82,FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_3,Tabla_Categorías,81,FALSE),IF(AND(VLOOKUP(Categoría_2,Tabla_Categorías,82,FALSE)="Sin",VLOOKUP(Categoría_3,Tabla_Categorías,82,FALSE)="Sin"),FALSE,VLOOKUP(Categoría_2,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_3,Tabla_Categorías,82,FALSE))),40,60))*IF(Tablas!$G$371>0,0.5,1))`  *(cached: 0)*
+- `AD9` = `=Categoría_4`  *(cached: 0)*
+- `AE9` = `=S13`  *(cached: 0)*
+- `AF9` = `=IF(Categoría_4="Novel",S13*5,0)`  *(cached: 0)*
+- `AD10` = `=Categoría_5`  *(cached: 0)*
+- `AE10` = `=S15`  *(cached: 0)*
+- `AF10` = `=IF(Categoría_5="Novel",S15*5,0)`  *(cached: 0)*
+- `E11` = `=O7&IF(O9="",""," "&S7&" / "&O9&" "&S9&IF(O11="",""," / "&O11&" "&S11&IF(O13="",""," / "&O13&" "&S13&IF(O15="",""," / "&O15&" "&S15))))`  *(cached: None)*
+- `N11` = `=LEN(E11)`  *(cached: 0)*
+- `T11` = `=IF($S$11>0,(100*$S$11),0)`  *(cached: 0)*
+- `V11` = `=IF(AND(Categoría_3<>"",Categoría_4<>""),Categoría_3&" a "&Categoría_4,"-")`  *(cached: '-')*
+- `Y11` = `=IF(OR(Categoría_3=0,Categoría_4=0),0,IF(OR(Categoría_3="Novel",Categoría_4="Novel",VLOOKUP(Categoría_3,Tablas!$D$202:$CH$223,83,FALSE)=VLOOKUP(Categoría_4,Tablas!$D$202:$CH$223,83,FALSE)),20,IF(OR(VLOOKUP(Categoría_3,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_4,Tabla_Categorías,81,FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_4,Tabla_Categorías,82,FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_4,Tabla_Categorías,81,FALSE),IF(AND(VLOOKUP(Categoría_3,Tabla_Categorías,82,FALSE)="Sin",VLOOKUP(Categoría_4,Tabla_Categorías,82,FALSE)="Sin"),FALSE,VLOOKUP(Categoría_3,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_4,Tabla_Categorías,82,FALSE))),40,60))*IF(Tablas!$G$371>0,0.5,1))`  *(cached: 0)*
+- `AI12` = `=Principal!$AJ$40>0`  *(cached: False)*
+- `E13` = `=Principal!K7`  *(cached: 'Natural 10')*
+- `T13` = `=IF($S$13>0,(100*$S$13),0)`  *(cached: 0)*
+- `V13` = `=IF(AND(Categoría_4<>"",Categoría_5<>""),Categoría_4&" a "&Categoría_5,"-")`  *(cached: '-')*
+- `Y13` = `=IF(OR(Categoría_4=0,Categoría_5=0),0,IF(OR(Categoría_4="Novel",Categoría_5="Novel",VLOOKUP(Categoría_4,Tablas!$D$202:$CH$223,83,FALSE)=VLOOKUP(Categoría_5,Tablas!$D$202:$CH$223,83,FALSE)),20,IF(OR(VLOOKUP(Categoría_4,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_5,Tabla_Categorías,81,FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,81,FALSE)=VLOOKUP(Categoría_5,Tabla_Categorías,82,FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_5,Tabla_Categorías,81,FALSE),IF(AND(VLOOKUP(Categoría_4,Tabla_Categorías,82,FALSE)="Sin",VLOOKUP(Categoría_5,Tabla_Categorías,82,FALSE)="Sin"),FALSE,VLOOKUP(Categoría_4,Tabla_Categorías,82,FALSE)=VLOOKUP(Categoría_5,Tabla_Categorías,82,FALSE))),40,60))*IF(Tablas!$G$371>0,0.5,1))`  *(cached: 0)*
+- `AB13` = `=IF(Principal!AD18=0,"",VLOOKUP(Principal!AD18,Tabla_HabEsenciales,5,FALSE))`  *(cached: None)*
+- `AI13` = `=IF(Tablas!$G$371,TRUE,AND(IF(Categoría_2=0,TRUE,S7<>1),IF(Categoría_3=0,TRUE,S9<>1),IF(Categoría_4=0,TRUE,S11<>1),IF(Categoría_5=0,TRUE,S13<>1)))`  *(cached: True)*
+- `AB14` = `=IF(Principal!AD19=0,"",VLOOKUP(Principal!AD19,Tabla_HabEsenciales,5,FALSE))`  *(cached: None)*
+- `E15` = `=Principal!$O$6`  *(cached: '0')*
+- `T15` = `=IF($S$15>0,(100*$S$15),0)`  *(cached: 0)*
+- `AB15` = `=IF(Principal!AD20=0,"",VLOOKUP(Principal!AD20,Tabla_HabEsenciales,5,FALSE))`  *(cached: None)*
+- `V16` = `=IF(Limite_Primarias_Individual,"Cada categoría calcula por separado sus límites, sin tener en cuenta las categorías anteriores.",IF(Limite_Primarias_Combinado,"Cada categoría calcula por separado sus límites, manteniendo los límites de categorías anteriores.",IF(Limite_Primarias_MasConveniente,"Si el límite nuevo es mayor que el previo, se aplica a todos los PDs. Si no, solo a los nuevos PDs.","Todos los PDs invertidos toman el límite de habilidades primarias de la última categoría.")))`  *(cached: 'Todos los PDs invertidos toman el límite de habilidades primarias de la última categoría.')*
+- `AB16` = `=IF(Principal!AD21=0,"",VLOOKUP(Principal!AD21,Tabla_HabEsenciales,5,FALSE))`  *(cached: None)*
+- `R17` = `=SUM(S7:S16)`  *(cached: 0)*
+- `T17` = `=SUM(T7:T16)`  *(cached: 400)*
+- `AB17` = `=IF(Principal!AD22=0,"",VLOOKUP(Principal!AD22,Tabla_HabEsenciales,5,FALSE))`  *(cached: None)*
+- `V20` = `=MAX(Principal!AJ10+Principal!AJ40-Principal!$AB$27,0)`  *(cached: 0)*
+- `W20` = `=IF(Principal!AB13<25,PDs!V20,MAX(0,PDs!V20-PDs!X20-PDs!Y20-PDs!Z20-PDs!AA20))`  *(cached: 0)*
+- `AB21` = `=IF(Principal!AD23=0,"",VLOOKUP(Principal!AD23,Tabla_HabEsenciales,5,FALSE))`  *(cached: None)*
+- `L22` = `=IF(Categoría_1=0,"",Categoría_1)`  *(cached: None)*
+- `N22` = `=IF(Categoría_2=0,"",Categoría_2)`  *(cached: None)*
+- `P22` = `=IF(Categoría_3=0,"",Categoría_3)`  *(cached: None)*
+- `R22` = `=IF(Categoría_4=0,"",Categoría_4)`  *(cached: None)*
+- `T22` = `=IF(Categoría_5=0,"",Categoría_5)`  *(cached: None)*
+- `L25` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E25,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N25` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E25,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P25` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E25,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R25` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E25,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T25` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E25,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `V25`..`T184` (x28: V25, V26, V27, V28, V30, V31, V32, V33...) = `=IF(L25=0,0,TRUNC(M25/L25,0))+IF(N25=0,0,TRUNC(O25/N25,0))+IF(P25=0,0,TRUNC(Q25/P25,0))+IF(R25=0,0,TRUNC(S25/R25,0))+IF(T25=0,0,TRUNC(U25/T25,0))`  *(cached: 0)*
+- `W25`..`W112` (x4: W25, W26, W96, W112) = `=Bono_Des`  *(cached: 0)*
+- `X25` = `=MIN(50,HLOOKUP($E25,Bonos_Cat_Base,2,FALSE)+5*Nivel_Total*Tablas!$G$364)`  *(cached: 0)*
+- `AA25` = `=Z25+X25+V25+W25+Mod_ATA+Mod_Fisico`  *(cached: 0)*
+- `L26` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E26,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N26` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E26,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P26` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E26,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R26` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E26,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T26` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E26,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `X26` = `=MIN(50,HLOOKUP($E26,Bonos_Cat_Base,2,FALSE)+5*Nivel_Total*Tablas!$G$365)`  *(cached: 0)*
+- `AA26` = `=W26+X26+V26+Z26+Mod_ATA+Mod_Fisico`  *(cached: 0)*
+- `AD26` = `=MAX(HP_final,HE_final)`  *(cached: 0)*
+- `L27` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E27,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N27` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E27,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P27` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E27,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R27` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E27,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T27` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E27,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W27` = `=Bono_Agi`  *(cached: 0)*
+- `X27` = `=MIN(50,HLOOKUP($E27,Bonos_Cat_Base,2,FALSE)+5*Nivel_Total*Tablas!$G$366)`  *(cached: 0)*
+- `AA27` = `=V27+W27+X27+Z27+Mod_ATA+Mod_Fisico`  *(cached: 0)*
+- `L28` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E28,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N28` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E28,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P28` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E28,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R28` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E28,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T28` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E28,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W28` = `=Bono_Fue+Nivel_Total*(5*Tablas!$G$368+10*Tablas!$G$369+15*Tablas!$G$370)`  *(cached: 0)*
+- `X28`..`Y101` (x14: X28, Y28, X42, Y42, X93, Y93, X98, Y98...) = `=HLOOKUP($E28,Bonos_Cat_Base,2,FALSE)`  *(cached: 0)*
+- `AA28` = `=V28+W28+X28+Z28`  *(cached: 0)*
+- `Z29` = `=IF((M25+M26+M27+O25+O26+O27+Q25+Q26+Q27+S25+S26+S27+U25+U26+U27)>PDTotales/2,"Ataque + Defensa no debe superar:",IF(OR(AND((M25+O25+Q25+S25+U25)=0,OR((M26+O26+Q26+S26+U26)>0,(M27+O27+Q27+S27+U27)>0)),AND(AND((M26+O26+Q26+S26+U26)=0,(M27+O27+Q27+S27+U27)=0),(M25+O25+Q25+S25+U25)>0)),IF(OR((M25+O25+Q25+S25+U25)>PDTotales/4,(M26+O26+Q26+S26+U26)>PDTotales/4,(M27+O27+Q27+S27+U27)>PDTotales/4),"Exceso en Ataque o Defensa",""),IF(OR(HA_final>50+HD_final,HD_final>50+HA_final),"Desequilibrio Ataque/Defensa excesivo",IF(OR(HA_SinArmas_final-Tablas!O940>50+HD_SinArmas_final-Tablas!P940,HD_SinArmas_final-IF(Combate!K21="Par",VLOOKUP(Combate!$C$21,Tabla_ArmaDistinta,2),0)-Tablas!P940>50+HA_SinArmas_final-VLOOKUP(Combate!$C$21,Tabla_ArmaDistinta,2)-Tablas!O940),"Desequilibrio Ataque/Defensa excesivo por bonos de Artes Marciales",""))))`  *(cached: None)*
+- `AA29` = `=IF((M25+M26+M27+O25+O26+O27+Q25+Q26+Q27+S25+S26+S27+U25+U26+U27)>(($T$7+$T$9+$T$11+$T$13+$T$15)/2),($T$7+$T$9+$T$11+$T$13+$T$15)/2,"")`  *(cached: None)*
+- `L30` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N30` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P30` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R30` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T30` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W30` = `=AGI+IF(AGI-10>0,AGI-10,0)`  *(cached: 0)*
+- `AA30`..`AA95` (x7: AA30, AA31, AA32, AA33, AA34, AA35, AA95) = `=W30+V30+Z30`  *(cached: 0)*
+- `L31` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N31` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P31` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R31` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T31` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W31` = `=CON+IF(CON-10>0,CON-10,0)`  *(cached: 0)*
+- `L32` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N32` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P32` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R32` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T32` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W32` = `=DES+IF(DES-10>0,DES-10,0)`  *(cached: 0)*
+- `L33` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N33` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P33` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R33` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T33` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W33` = `=FUE+IF(FUE-10>0,FUE-10,0)`  *(cached: 0)*
+- `L34` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N34` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P34` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R34` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T34` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W34` = `=POD+IF(POD-10>0,POD-10,0)`  *(cached: 0)*
+- `L35` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N35` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P35` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R35` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T35` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W35` = `=VOL+IF(VOL-10>0,VOL-10,0)`  *(cached: 0)*
+- `L36` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N36` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P36` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R36` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T36` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W36` = `=IF(AGI=0,0,VLOOKUP(AGI,Tabla_Acum,2))+AD36`  *(cached: 0)*
+- `AA36`..`AA41` (x6: AA36, AA37, AA38, AA39, AA40, AA41) = `=MAX(0,W36+V36+Z36+IF(Mod_ATA<0,MIN(0,TRUNC(Mod_ATA/20,0)),0))`  *(cached: 0)*
+- `AD36`..`AD41` (x6: AD36, AD37, AD38, AD39, AD40, AD41) = `=IF(AND(Tablas!$P$260,Personalización!$AB$88=E36),1,0)`  *(cached: 0)*
+- `L37` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N37` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P37` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R37` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T37` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W37` = `=IF(CON=0,0,VLOOKUP(CON,Tabla_Acum,2))+AD37`  *(cached: 0)*
+- `L38` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N38` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P38` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R38` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T38` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W38` = `=IF(DES=0,0,VLOOKUP(DES,Tabla_Acum,2))+AD38`  *(cached: 0)*
+- `L39` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N39` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P39` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R39` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T39` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W39` = `=IF(FUE=0,0,VLOOKUP(FUE,Tabla_Acum,2))+AD39`  *(cached: 0)*
+- `L40` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N40` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P40` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R40` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T40` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W40` = `=IF(POD=0,0,VLOOKUP(POD,Tabla_Acum,2))+AD40`  *(cached: 0)*
+- `L41` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N41` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P41` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R41` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T41` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("CosteAcumKi",Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W41` = `=IF(VOL=0,0,VLOOKUP(VOL,Tabla_Acum,2))+AD41`  *(cached: 0)*
+- `V42`..`V97` (x2: V42, V97) = `=(IF(L42=0,0,TRUNC(M42/L42,0))+IF(N42=0,0,TRUNC(O42/N42,0))+IF(P42=0,0,TRUNC(Q42/P42,0))+IF(R42=0,0,TRUNC(S42/R42,0))+IF(T42=0,0,TRUNC(U42/T42,0)))*5`  *(cached: 0)*
+- `W42` = `=SUM(Combate!AQ31:AQ49)+Tablas!G336*40+Tablas!G337*80+Tablas!G338*120`  *(cached: 0)*
+- `AA42` = `=Z42+X42+W42+V42`  *(cached: 0)*
+- `L43` = `=IF($E43=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E43,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `N43` = `=IF($E43=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E43,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `P43` = `=IF($E43=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E43,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `R43` = `=IF($E43=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E43,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `T43` = `=IF($E43=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E43,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `V43` = `=IF(E43=0,"",VLOOKUP(E43,Tabla_TablasArmas,3,FALSE))`  *(cached: None)*
+- `AD43` = `=IF($E43="Tabla de tipología","Lista_Tipologías",IF($E43="Tabla de armas arquetípicas","Lista_ArmasArquetipo",IF($E43="Arma Similar",Tablas!$AZ$639,IF($E43="Arma Mixta",Tablas!$BA$639,IF($E43="Arma Distinta / Desarmado",Tablas!$BB$639,"")))))`  *(cached: None)*
+- `L44` = `=IF($E44=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E44,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `N44` = `=IF($E44=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E44,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `P44` = `=IF($E44=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E44,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `R44` = `=IF($E44=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E44,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `T44` = `=IF($E44=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E44,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `V44` = `=IF(E44=0,"",VLOOKUP(E44,Tabla_TablasArmas,3,FALSE))`  *(cached: None)*
+- `AD44` = `=IF($E44="Tabla de tipología","Lista_Tipologías",IF($E44="Tabla de armas arquetípicas","Lista_ArmasArquetipo",IF($E44="Arma Similar",Tablas!$BG$639,IF($E44="Arma Mixta",Tablas!$BH$639,IF($E44="Arma Distinta / Desarmado",Tablas!$BI$639,"")))))`  *(cached: None)*
+- `L45` = `=IF($E45=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E45,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `N45` = `=IF($E45=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E45,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `P45` = `=IF($E45=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E45,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `R45` = `=IF($E45=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E45,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `T45` = `=IF($E45=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E45,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `V45` = `=IF(E45=0,"",VLOOKUP(E45,Tabla_TablasArmas,3,FALSE))`  *(cached: None)*
+- `AD45` = `=IF($E45="Tabla de tipología","Lista_Tipologías",IF($E45="Tabla de armas arquetípicas","Lista_ArmasArquetipo",IF($E45="Arma Similar",Tablas!$BN$639,IF($E45="Arma Mixta",Tablas!$BO$639,IF($E45="Arma Distinta / Desarmado",Tablas!$BP$639,"")))))`  *(cached: None)*
+- `L46` = `=IF($E46=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E46,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `N46` = `=IF($E46=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E46,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `P46` = `=IF($E46=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E46,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `R46` = `=IF($E46=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E46,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `T46` = `=IF($E46=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E46,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `V46` = `=IF(E46=0,"",VLOOKUP(E46,Tabla_TablasArmas,3,FALSE))`  *(cached: None)*
+- `AD46` = `=IF($E46="Tabla de tipología","Lista_Tipologías",IF($E46="Tabla de armas arquetípicas","Lista_ArmasArquetipo",IF($E46="Arma Similar",Tablas!$BU$639,IF($E46="Arma Mixta",Tablas!$BV$639,IF($E46="Arma Distinta / Desarmado",Tablas!$BW$639,"")))))`  *(cached: None)*
+- `AE46` = `=INDEX(Tablas!$AG$860:$AG$861,AG59)`  *(cached: 'Base')*
+- `L47` = `=IF($E47=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E47,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `N47` = `=IF($E47=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E47,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `P47` = `=IF($E47=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E47,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `R47` = `=IF($E47=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E47,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `T47` = `=IF($E47=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E47,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `V47` = `=IF(E47=0,"",VLOOKUP(E47,Tabla_TablasArmas,3,FALSE))`  *(cached: None)*
+- `AD47` = `=IF($E47="Tabla de tipología","Lista_Tipologías",IF($E47="Tabla de armas arquetípicas","Lista_ArmasArquetipo",IF($E47="Arma Similar",Tablas!$CB$639,IF($E47="Arma Mixta",Tablas!$CC$639,IF($E47="Arma Distinta / Desarmado",Tablas!$CD$639,"")))))`  *(cached: None)*
+- `L48` = `=IF($E48=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E48,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `N48` = `=IF($E48=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E48,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `P48` = `=IF($E48=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E48,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `R48` = `=IF($E48=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E48,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `T48` = `=IF($E48=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E48,Tablas!$X$579:$Y$584,2,FALSE),0))`  *(cached: None)*
+- `V48` = `=IF(E48=0,"",VLOOKUP(E48,Tabla_TablasArmas,3,FALSE))`  *(cached: None)*
+- `AD48` = `=IF($E48="Tabla de tipología","Lista_Tipologías",IF($E48="Tabla de armas arquetípicas","Lista_ArmasArquetipo",IF($E48="Arma Similar",Tablas!$CI$639,IF($E48="Arma Mixta",Tablas!$CJ$639,IF($E48="Arma Distinta / Desarmado",Tablas!$CK$639,"")))))`  *(cached: None)*
+- `L49` = `=IF($E49=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E49,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N49` = `=IF($E49=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E49,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P49` = `=IF($E49=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E49,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R49` = `=IF($E49=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E49,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T49` = `=IF($E49=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E49,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V49` = `=IF($E49="","",IF(AND(AD49=1,M49/L49+O49/N49+Q49/P49+S49/R49+U49/T49>1),SUBSTITUTE(VLOOKUP($E49,Tabla_Tabla_Estilos,8,FALSE),"XXX",M49/L49+O49/N49+Q49/P49+S49/R49+U49/T49),VLOOKUP($E49,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AD49`..`AD58` (x10: AD49, AD50, AD51, AD52, AD53, AD54, AD55, AD56...) = `=VLOOKUP(E49,Tablas!$R$947:$T$968,3,0)`  *(cached: '#N/A')*
+- `AE49` = `=IF(AD49=1,ADDRESS(ROW($AH49),COLUMN($AH49))&":"&ADDRESS(ROW($AO49),COLUMN($AO49)),ADDRESS(ROW($AH49),COLUMN($AH49)))`  *(cached: '#N/A')*
+- `AF49` = `=IF(AD49=1,ADDRESS(ROW($AP49),COLUMN($AP49))&":"&ADDRESS(ROW($AV49),COLUMN($AV49)),ADDRESS(ROW($AP49),COLUMN($AP49)))`  *(cached: '#N/A')*
+- `AG49`..`AG58` (x10: AG49, AG50, AG51, AG52, AG53, AG54, AG55, AG56...) = `=IF(AD49=1,NOT(OR(AND(INT(M49/L49)=M49/L49,M49>0),AND(INT(O49/N49)=O49/N49,O49>0),AND(INT(Q49/P49)=Q49/P49,Q49>0),AND(INT(S49/R49)=S49/R49,S49>0),AND(INT(U49/T49)=U49/T49,U49>0))),NOT(OR(M49=L49,O49=N49,Q49=P49,S49=R49,U49=T49)))`  *(cached: '#N/A')*
+- `AH49`..`AO58` (x80: AH49, AI49, AJ49, AK49, AL49, AM49, AN49, AO49...) = `=VLOOKUP($E49,Tablas!$R$947:$T$968,2,0)*AH$48/2`  *(cached: '#N/A')*
+- `AP49`..`AV58` (x70: AP49, AQ49, AR49, AS49, AT49, AU49, AV49, AP50...) = `=VLOOKUP($E49,Tablas!$R$947:$T$968,2,0)*AP$48`  *(cached: '#N/A')*
+- `L50` = `=IF($E50=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E50,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N50` = `=IF($E50=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E50,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P50` = `=IF($E50=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E50,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R50` = `=IF($E50=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E50,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T50` = `=IF($E50=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E50,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V50` = `=IF($E50="","",IF(AND(AD50=1,M50/L50+O50/N50+Q50/P50+S50/R50+U50/T50>1),SUBSTITUTE(VLOOKUP($E50,Tabla_Tabla_Estilos,8,FALSE),"XXX",M50/L50+O50/N50+Q50/P50+S50/R50+U50/T50),VLOOKUP($E50,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE50` = `=IF(AD50=1,ADDRESS(ROW($AH50),COLUMN($AH50))&":"&ADDRESS(ROW($AO50),COLUMN($AO50)),ADDRESS(ROW($AH50),COLUMN($AH50)))`  *(cached: '#N/A')*
+- `AF50` = `=IF(AD50=1,ADDRESS(ROW($AP50),COLUMN($AP50))&":"&ADDRESS(ROW($AV50),COLUMN($AV50)),ADDRESS(ROW($AP50),COLUMN($AP50)))`  *(cached: '#N/A')*
+- `L51` = `=IF($E51=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E51,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N51` = `=IF($E51=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E51,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P51` = `=IF($E51=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E51,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R51` = `=IF($E51=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E51,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T51` = `=IF($E51=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E51,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V51` = `=IF($E51="","",IF(AND(AD51=1,M51/L51+O51/N51+Q51/P51+S51/R51+U51/T51>1),SUBSTITUTE(VLOOKUP($E51,Tabla_Tabla_Estilos,8,FALSE),"XXX",M51/L51+O51/N51+Q51/P51+S51/R51+U51/T51),VLOOKUP($E51,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE51` = `=IF(AD51=1,ADDRESS(ROW($AH51),COLUMN($AH51))&":"&ADDRESS(ROW($AO51),COLUMN($AO51)),ADDRESS(ROW($AH51),COLUMN($AH51)))`  *(cached: '#N/A')*
+- `AF51` = `=IF(AD51=1,ADDRESS(ROW($AP51),COLUMN($AP51))&":"&ADDRESS(ROW($AV51),COLUMN($AV51)),ADDRESS(ROW($AP51),COLUMN($AP51)))`  *(cached: '#N/A')*
+- `L52` = `=IF($E52=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E52,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N52` = `=IF($E52=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E52,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P52` = `=IF($E52=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E52,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R52` = `=IF($E52=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E52,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T52` = `=IF($E52=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E52,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V52` = `=IF($E52="","",IF(AND(AD52=1,M52/L52+O52/N52+Q52/P52+S52/R52+U52/T52>1),SUBSTITUTE(VLOOKUP($E52,Tabla_Tabla_Estilos,8,FALSE),"XXX",M52/L52+O52/N52+Q52/P52+S52/R52+U52/T52),VLOOKUP($E52,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE52` = `=IF(AD52=1,ADDRESS(ROW($AH52),COLUMN($AH52))&":"&ADDRESS(ROW($AO52),COLUMN($AO52)),ADDRESS(ROW($AH52),COLUMN($AH52)))`  *(cached: '#N/A')*
+- `AF52` = `=IF(AD52=1,ADDRESS(ROW($AP52),COLUMN($AP52))&":"&ADDRESS(ROW($AV52),COLUMN($AV52)),ADDRESS(ROW($AP52),COLUMN($AP52)))`  *(cached: '#N/A')*
+- `L53` = `=IF($E53=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E53,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N53` = `=IF($E53=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E53,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P53` = `=IF($E53=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E53,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R53` = `=IF($E53=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E53,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T53` = `=IF($E53=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E53,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V53` = `=IF($E53="","",IF(AND(AD53=1,M53/L53+O53/N53+Q53/P53+S53/R53+U53/T53>1),SUBSTITUTE(VLOOKUP($E53,Tabla_Tabla_Estilos,8,FALSE),"XXX",M53/L53+O53/N53+Q53/P53+S53/R53+U53/T53),VLOOKUP($E53,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE53` = `=IF(AD53=1,ADDRESS(ROW($AH53),COLUMN($AH53))&":"&ADDRESS(ROW($AO53),COLUMN($AO53)),ADDRESS(ROW($AH53),COLUMN($AH53)))`  *(cached: '#N/A')*
+- `AF53` = `=IF(AD53=1,ADDRESS(ROW($AP53),COLUMN($AP53))&":"&ADDRESS(ROW($AV53),COLUMN($AV53)),ADDRESS(ROW($AP53),COLUMN($AP53)))`  *(cached: '#N/A')*
+- `L54` = `=IF($E54=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E54,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N54` = `=IF($E54=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E54,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P54` = `=IF($E54=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E54,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R54` = `=IF($E54=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E54,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T54` = `=IF($E54=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E54,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V54` = `=IF($E54="","",IF(AND(AD54=1,M54/L54+O54/N54+Q54/P54+S54/R54+U54/T54>1),SUBSTITUTE(VLOOKUP($E54,Tabla_Tabla_Estilos,8,FALSE),"XXX",M54/L54+O54/N54+Q54/P54+S54/R54+U54/T54),VLOOKUP($E54,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE54` = `=IF(AD54=1,ADDRESS(ROW($AH54),COLUMN($AH54))&":"&ADDRESS(ROW($AO54),COLUMN($AO54)),ADDRESS(ROW($AH54),COLUMN($AH54)))`  *(cached: '#N/A')*
+- `AF54` = `=IF(AD54=1,ADDRESS(ROW($AP54),COLUMN($AP54))&":"&ADDRESS(ROW($AV54),COLUMN($AV54)),ADDRESS(ROW($AP54),COLUMN($AP54)))`  *(cached: '#N/A')*
+- `L55` = `=IF($E55=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E55,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N55` = `=IF($E55=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E55,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P55` = `=IF($E55=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E55,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R55` = `=IF($E55=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E55,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T55` = `=IF($E55=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E55,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V55` = `=IF($E55="","",IF(AND(AD55=1,M55/L55+O55/N55+Q55/P55+S55/R55+U55/T55>1),SUBSTITUTE(VLOOKUP($E55,Tabla_Tabla_Estilos,8,FALSE),"XXX",M55/L55+O55/N55+Q55/P55+S55/R55+U55/T55),VLOOKUP($E55,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE55` = `=IF(AD55=1,ADDRESS(ROW($AH55),COLUMN($AH55))&":"&ADDRESS(ROW($AO55),COLUMN($AO55)),ADDRESS(ROW($AH55),COLUMN($AH55)))`  *(cached: '#N/A')*
+- `AF55` = `=IF(AD55=1,ADDRESS(ROW($AP55),COLUMN($AP55))&":"&ADDRESS(ROW($AV55),COLUMN($AV55)),ADDRESS(ROW($AP55),COLUMN($AP55)))`  *(cached: '#N/A')*
+- `L56` = `=IF($E56=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E56,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N56` = `=IF($E56=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E56,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P56` = `=IF($E56=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E56,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R56` = `=IF($E56=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E56,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T56` = `=IF($E56=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E56,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V56` = `=IF($E56="","",IF(AND(AD56=1,M56/L56+O56/N56+Q56/P56+S56/R56+U56/T56>1),SUBSTITUTE(VLOOKUP($E56,Tabla_Tabla_Estilos,8,FALSE),"XXX",M56/L56+O56/N56+Q56/P56+S56/R56+U56/T56),VLOOKUP($E56,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE56` = `=IF(AD56=1,ADDRESS(ROW($AH56),COLUMN($AH56))&":"&ADDRESS(ROW($AO56),COLUMN($AO56)),ADDRESS(ROW($AH56),COLUMN($AH56)))`  *(cached: '#N/A')*
+- `AF56` = `=IF(AD56=1,ADDRESS(ROW($AP56),COLUMN($AP56))&":"&ADDRESS(ROW($AV56),COLUMN($AV56)),ADDRESS(ROW($AP56),COLUMN($AP56)))`  *(cached: '#N/A')*
+- `L57` = `=IF($E57=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E57,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N57` = `=IF($E57=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E57,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P57` = `=IF($E57=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E57,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R57` = `=IF($E57=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E57,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T57` = `=IF($E57=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E57,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V57` = `=IF($E57="","",IF(AND(AD57=1,M57/L57+O57/N57+Q57/P57+S57/R57+U57/T57>1),SUBSTITUTE(VLOOKUP($E57,Tabla_Tabla_Estilos,8,FALSE),"XXX",M57/L57+O57/N57+Q57/P57+S57/R57+U57/T57),VLOOKUP($E57,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE57` = `=IF(AD57=1,ADDRESS(ROW($AH57),COLUMN($AH57))&":"&ADDRESS(ROW($AO57),COLUMN($AO57)),ADDRESS(ROW($AH57),COLUMN($AH57)))`  *(cached: '#N/A')*
+- `AF57` = `=IF(AD57=1,ADDRESS(ROW($AP57),COLUMN($AP57))&":"&ADDRESS(ROW($AV57),COLUMN($AV57)),ADDRESS(ROW($AP57),COLUMN($AP57)))`  *(cached: '#N/A')*
+- `L58` = `=IF($E58=0,"",TRUNC(IF(L$22="Maestro en Armas",0.5,1)*VLOOKUP($E58,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `N58` = `=IF($E58=0,"",TRUNC(IF(N$22="Maestro en Armas",0.5,1)*VLOOKUP($E58,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `P58` = `=IF($E58=0,"",TRUNC(IF(P$22="Maestro en Armas",0.5,1)*VLOOKUP($E58,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `R58` = `=IF($E58=0,"",TRUNC(IF(R$22="Maestro en Armas",0.5,1)*VLOOKUP($E58,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `T58` = `=IF($E58=0,"",TRUNC(IF(T$22="Maestro en Armas",0.5,1)*VLOOKUP($E58,Tabla_Tabla_Estilos,2,FALSE),0))`  *(cached: None)*
+- `V58` = `=IF($E58="","",IF(AND(AD58=1,M58/L58+O58/N58+Q58/P58+S58/R58+U58/T58>1),SUBSTITUTE(VLOOKUP($E58,Tabla_Tabla_Estilos,8,FALSE),"XXX",M58/L58+O58/N58+Q58/P58+S58/R58+U58/T58),VLOOKUP($E58,Tabla_Tabla_Estilos,4,FALSE)))`  *(cached: None)*
+- `AE58` = `=IF(AD58=1,ADDRESS(ROW($AH58),COLUMN($AH58))&":"&ADDRESS(ROW($AO58),COLUMN($AO58)),ADDRESS(ROW($AH58),COLUMN($AH58)))`  *(cached: '#N/A')*
+- `AF58` = `=IF(AD58=1,ADDRESS(ROW($AP58),COLUMN($AP58))&":"&ADDRESS(ROW($AV58),COLUMN($AV58)),ADDRESS(ROW($AP58),COLUMN($AP58)))`  *(cached: '#N/A')*
+- `L59` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN850:$AP850,1,Tablas!$AL850),IF(M59<>"",IF(Tablas!$AK850="Básica",INDEX(Tablas!$AF$860:$AF$862,AG59),IF(Tablas!$AK850="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG59),"")),"")),"")`  *(cached: None)*
+- `N59` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP850:AR850,1,Tablas!AN850),IF(O59<>"",IF(Tablas!$AK850="Básica",INDEX(Tablas!$AF$860:$AF$862,AH59),IF(Tablas!$AK850="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH59),"")),"")),"")`  *(cached: None)*
+- `P59` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR850:AT850,1,Tablas!AP850),IF(Q59<>"",IF(Tablas!$AK850="Básica",INDEX(Tablas!$AF$860:$AF$862,AI59),IF(Tablas!$AK850="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI59),"")),"")),"")`  *(cached: None)*
+- `R59` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT850:AV850,1,Tablas!AR850),IF(S59<>"",IF(Tablas!$AK850="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ59),IF(Tablas!$AK850="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ59),"")),"")),"")`  *(cached: None)*
+- `T59` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV850:AX850,1,Tablas!AT850),IF(U59<>"",IF(Tablas!$AK850="Básica",INDEX(Tablas!$AF$860:$AF$862,AK59),IF(Tablas!$AK850="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK59),"")),"")),"")`  *(cached: None)*
+- `V59` = `=IF($AD59=0,"",IF(AF59>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL59),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD59,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD59,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD59,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD59` = `=IF(OR(E59="",J59=""),,E59&" ("&J59&")")`  *(cached: 0)*
+- `AE59`..`AE77` (x19: AE59, AE60, AE61, AE62, AE63, AE64, AE65, AE66...) = `=Tablas!$AK850`  *(cached: None)*
+- `AF59`..`AF77` (x19: AF59, AF60, AF61, AF62, AF63, AF64, AF65, AF66...) = `=COUNTIF($E$59:$E59,E59)`  *(cached: 0)*
+- `AG59`..`AG77` (x19: AG59, AG60, AG61, AG62, AG63, AG64, AG65, AG66...) = `=Tablas!$AQ850`  *(cached: 1)*
+- `AH59`..`AH77` (x19: AH59, AH60, AH61, AH62, AH63, AH64, AH65, AH66...) = `=Tablas!$AV850`  *(cached: 1)*
+- `AI59`..`AI77` (x19: AI59, AI60, AI61, AI62, AI63, AI64, AI65, AI66...) = `=Tablas!$BA850`  *(cached: 1)*
+- `AJ59`..`AJ77` (x19: AJ59, AJ60, AJ61, AJ62, AJ63, AJ64, AJ65, AJ66...) = `=Tablas!$BF850`  *(cached: 1)*
+- `AK59`..`AK77` (x19: AK59, AK60, AK61, AK62, AK63, AK64, AK65, AK66...) = `=Tablas!$BK850`  *(cached: 1)*
+- `AL59`..`AL77` (x19: AL59, AL60, AL61, AL62, AL63, AL64, AL65, AL66...) = `=Tablas!BL850=1`  *(cached: False)*
+- `L60` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN851:$AP851,1,Tablas!AL851),IF(M60<>"",IF(Tablas!$AK851="Básica",INDEX(Tablas!$AF$860:$AF$862,AG60),IF(Tablas!$AK851="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG60),"")),"")),"")`  *(cached: None)*
+- `N60` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP851:AR851,1,Tablas!AN851),IF(O60<>"",IF(Tablas!$AK851="Básica",INDEX(Tablas!$AF$860:$AF$862,AH60),IF(Tablas!$AK851="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH60),"")),"")),"")`  *(cached: None)*
+- `P60` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR851:AT851,1,Tablas!AP851),IF(Q60<>"",IF(Tablas!$AK851="Básica",INDEX(Tablas!$AF$860:$AF$862,AI60),IF(Tablas!$AK851="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI60),"")),"")),"")`  *(cached: None)*
+- `R60` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT851:AV851,1,Tablas!AR851),IF(S60<>"",IF(Tablas!$AK851="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ60),IF(Tablas!$AK851="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ60),"")),"")),"")`  *(cached: None)*
+- `T60` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV851:AX851,1,Tablas!AT851),IF(U60<>"",IF(Tablas!$AK851="Básica",INDEX(Tablas!$AF$860:$AF$862,AK60),IF(Tablas!$AK851="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK60),"")),"")),"")`  *(cached: None)*
+- `V60` = `=IF($AD60=0,"",IF(AF60>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL60),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD60,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD60,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD60,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD60` = `=IF(OR(E60="",J60=""),,E60&" ("&J60&")")`  *(cached: 0)*
+- `L61` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN852:$AP852,1,Tablas!AL852),IF(M61<>"",IF(Tablas!$AK852="Básica",INDEX(Tablas!$AF$860:$AF$862,AG61),IF(Tablas!$AK852="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG61),"")),"")),"")`  *(cached: None)*
+- `N61` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP852:AR852,1,Tablas!AN852),IF(O61<>"",IF(Tablas!$AK852="Básica",INDEX(Tablas!$AF$860:$AF$862,AH61),IF(Tablas!$AK852="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH61),"")),"")),"")`  *(cached: None)*
+- `P61` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR852:AT852,1,Tablas!AP852),IF(Q61<>"",IF(Tablas!$AK852="Básica",INDEX(Tablas!$AF$860:$AF$862,AI61),IF(Tablas!$AK852="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI61),"")),"")),"")`  *(cached: None)*
+- `R61` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT852:AV852,1,Tablas!AR852),IF(S61<>"",IF(Tablas!$AK852="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ61),IF(Tablas!$AK852="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ61),"")),"")),"")`  *(cached: None)*
+- `T61` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV852:AX852,1,Tablas!AT852),IF(U61<>"",IF(Tablas!$AK852="Básica",INDEX(Tablas!$AF$860:$AF$862,AK61),IF(Tablas!$AK852="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK61),"")),"")),"")`  *(cached: None)*
+- `V61` = `=IF($AD61=0,"",IF(AF61>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL61),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD61,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD61,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD61,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD61` = `=IF(OR(E61="",J61=""),,E61&" ("&J61&")")`  *(cached: 0)*
+- `L62` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN853:$AP853,1,Tablas!AL853),IF(M62<>"",IF(Tablas!$AK853="Básica",INDEX(Tablas!$AF$860:$AF$862,AG62),IF(Tablas!$AK853="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG62),"")),"")),"")`  *(cached: None)*
+- `N62` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP853:AR853,1,Tablas!AN853),IF(O62<>"",IF(Tablas!$AK853="Básica",INDEX(Tablas!$AF$860:$AF$862,AH62),IF(Tablas!$AK853="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH62),"")),"")),"")`  *(cached: None)*
+- `P62` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR853:AT853,1,Tablas!AP853),IF(Q62<>"",IF(Tablas!$AK853="Básica",INDEX(Tablas!$AF$860:$AF$862,AI62),IF(Tablas!$AK853="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI62),"")),"")),"")`  *(cached: None)*
+- `R62` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT853:AV853,1,Tablas!AR853),IF(S62<>"",IF(Tablas!$AK853="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ62),IF(Tablas!$AK853="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ62),"")),"")),"")`  *(cached: None)*
+- `T62` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV853:AX853,1,Tablas!AT853),IF(U62<>"",IF(Tablas!$AK853="Básica",INDEX(Tablas!$AF$860:$AF$862,AK62),IF(Tablas!$AK853="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK62),"")),"")),"")`  *(cached: None)*
+- `V62` = `=IF($AD62=0,"",IF(AF62>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL62),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD62,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD62,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD62,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD62` = `=IF(OR(E62="",J62=""),,E62&" ("&J62&")")`  *(cached: 0)*
+- `L63` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN854:$AP854,1,Tablas!AL854),IF(M63<>"",IF(Tablas!$AK854="Básica",INDEX(Tablas!$AF$860:$AF$862,AG63),IF(Tablas!$AK854="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG63),"")),"")),"")`  *(cached: None)*
+- `N63` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP854:AR854,1,Tablas!AN854),IF(O63<>"",IF(Tablas!$AK854="Básica",INDEX(Tablas!$AF$860:$AF$862,AH63),IF(Tablas!$AK854="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH63),"")),"")),"")`  *(cached: None)*
+- `P63` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR854:AT854,1,Tablas!AP854),IF(Q63<>"",IF(Tablas!$AK854="Básica",INDEX(Tablas!$AF$860:$AF$862,AI63),IF(Tablas!$AK854="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI63),"")),"")),"")`  *(cached: None)*
+- `R63` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT854:AV854,1,Tablas!AR854),IF(S63<>"",IF(Tablas!$AK854="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ63),IF(Tablas!$AK854="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ63),"")),"")),"")`  *(cached: None)*
+- `T63` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV854:AX854,1,Tablas!AT854),IF(U63<>"",IF(Tablas!$AK854="Básica",INDEX(Tablas!$AF$860:$AF$862,AK63),IF(Tablas!$AK854="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK63),"")),"")),"")`  *(cached: None)*
+- `V63` = `=IF($AD63=0,"",IF(AF63>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL63),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD63,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD63,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD63,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD63` = `=IF(OR(E63="",J63=""),,E63&" ("&J63&")")`  *(cached: 0)*
+- `L64` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN855:$AP855,1,Tablas!AL855),IF(M64<>"",IF(Tablas!$AK855="Básica",INDEX(Tablas!$AF$860:$AF$862,AG64),IF(Tablas!$AK855="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG64),"")),"")),"")`  *(cached: None)*
+- `N64` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP855:AR855,1,Tablas!AN855),IF(O64<>"",IF(Tablas!$AK855="Básica",INDEX(Tablas!$AF$860:$AF$862,AH64),IF(Tablas!$AK855="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH64),"")),"")),"")`  *(cached: None)*
+- `P64` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR855:AT855,1,Tablas!AP855),IF(Q64<>"",IF(Tablas!$AK855="Básica",INDEX(Tablas!$AF$860:$AF$862,AI64),IF(Tablas!$AK855="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI64),"")),"")),"")`  *(cached: None)*
+- `R64` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT855:AV855,1,Tablas!AR855),IF(S64<>"",IF(Tablas!$AK855="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ64),IF(Tablas!$AK855="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ64),"")),"")),"")`  *(cached: None)*
+- `T64` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV855:AX855,1,Tablas!AT855),IF(U64<>"",IF(Tablas!$AK855="Básica",INDEX(Tablas!$AF$860:$AF$862,AK64),IF(Tablas!$AK855="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK64),"")),"")),"")`  *(cached: None)*
+- `V64` = `=IF($AD64=0,"",IF(AF64>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL64),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD64,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD64,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD64,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD64` = `=IF(OR(E64="",J64=""),,E64&" ("&J64&")")`  *(cached: 0)*
+- `L65` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN856:$AP856,1,Tablas!AL856),IF(M65<>"",IF(Tablas!$AK856="Básica",INDEX(Tablas!$AF$860:$AF$862,AG65),IF(Tablas!$AK856="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG65),"")),"")),"")`  *(cached: None)*
+- `N65` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP856:AR856,1,Tablas!AN856),IF(O65<>"",IF(Tablas!$AK856="Básica",INDEX(Tablas!$AF$860:$AF$862,AH65),IF(Tablas!$AK856="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH65),"")),"")),"")`  *(cached: None)*
+- `P65` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR856:AT856,1,Tablas!AP856),IF(Q65<>"",IF(Tablas!$AK856="Básica",INDEX(Tablas!$AF$860:$AF$862,AI65),IF(Tablas!$AK856="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI65),"")),"")),"")`  *(cached: None)*
+- `R65` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT856:AV856,1,Tablas!AR856),IF(S65<>"",IF(Tablas!$AK856="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ65),IF(Tablas!$AK856="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ65),"")),"")),"")`  *(cached: None)*
+- `T65` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV856:AX856,1,Tablas!AT856),IF(U65<>"",IF(Tablas!$AK856="Básica",INDEX(Tablas!$AF$860:$AF$862,AK65),IF(Tablas!$AK856="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK65),"")),"")),"")`  *(cached: None)*
+- `V65` = `=IF($AD65=0,"",IF(AF65>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL65),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD65,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD65,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD65,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD65` = `=IF(OR(E65="",J65=""),,E65&" ("&J65&")")`  *(cached: 0)*
+- `L66` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN857:$AP857,1,Tablas!AL857),IF(M66<>"",IF(Tablas!$AK857="Básica",INDEX(Tablas!$AF$860:$AF$862,AG66),IF(Tablas!$AK857="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG66),"")),"")),"")`  *(cached: None)*
+- `N66` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP857:AR857,1,Tablas!AN857),IF(O66<>"",IF(Tablas!$AK857="Básica",INDEX(Tablas!$AF$860:$AF$862,AH66),IF(Tablas!$AK857="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH66),"")),"")),"")`  *(cached: None)*
+- `P66` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR857:AT857,1,Tablas!AP857),IF(Q66<>"",IF(Tablas!$AK857="Básica",INDEX(Tablas!$AF$860:$AF$862,AI66),IF(Tablas!$AK857="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI66),"")),"")),"")`  *(cached: None)*
+- `R66` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT857:AV857,1,Tablas!AR857),IF(S66<>"",IF(Tablas!$AK857="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ66),IF(Tablas!$AK857="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ66),"")),"")),"")`  *(cached: None)*
+- `T66` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV857:AX857,1,Tablas!AT857),IF(U66<>"",IF(Tablas!$AK857="Básica",INDEX(Tablas!$AF$860:$AF$862,AK66),IF(Tablas!$AK857="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK66),"")),"")),"")`  *(cached: None)*
+- `V66` = `=IF($AD66=0,"",IF(AF66>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL66),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD66,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD66,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD66,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD66` = `=IF(OR(E66="",J66=""),,E66&" ("&J66&")")`  *(cached: 0)*
+- `L67` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN858:$AP858,1,Tablas!AL858),IF(M67<>"",IF(Tablas!$AK858="Básica",INDEX(Tablas!$AF$860:$AF$862,AG67),IF(Tablas!$AK858="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG67),"")),"")),"")`  *(cached: None)*
+- `N67` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP858:AR858,1,Tablas!AN858),IF(O67<>"",IF(Tablas!$AK858="Básica",INDEX(Tablas!$AF$860:$AF$862,AH67),IF(Tablas!$AK858="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH67),"")),"")),"")`  *(cached: None)*
+- `P67` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR858:AT858,1,Tablas!AP858),IF(Q67<>"",IF(Tablas!$AK858="Básica",INDEX(Tablas!$AF$860:$AF$862,AI67),IF(Tablas!$AK858="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI67),"")),"")),"")`  *(cached: None)*
+- `R67` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT858:AV858,1,Tablas!AR858),IF(S67<>"",IF(Tablas!$AK858="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ67),IF(Tablas!$AK858="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ67),"")),"")),"")`  *(cached: None)*
+- `T67` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV858:AX858,1,Tablas!AT858),IF(U67<>"",IF(Tablas!$AK858="Básica",INDEX(Tablas!$AF$860:$AF$862,AK67),IF(Tablas!$AK858="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK67),"")),"")),"")`  *(cached: None)*
+- `V67` = `=IF($AD67=0,"",IF(AF67>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL67),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD67,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD67,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD67,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD67` = `=IF(OR(E67="",J67=""),,E67&" ("&J67&")")`  *(cached: 0)*
+- `L68` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN859:$AP859,1,Tablas!AL859),IF(M68<>"",IF(Tablas!$AK859="Básica",INDEX(Tablas!$AF$860:$AF$862,AG68),IF(Tablas!$AK859="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG68),"")),"")),"")`  *(cached: None)*
+- `N68` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP859:AR859,1,Tablas!AN859),IF(O68<>"",IF(Tablas!$AK859="Básica",INDEX(Tablas!$AF$860:$AF$862,AH68),IF(Tablas!$AK859="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH68),"")),"")),"")`  *(cached: None)*
+- `P68` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR859:AT859,1,Tablas!AP859),IF(Q68<>"",IF(Tablas!$AK859="Básica",INDEX(Tablas!$AF$860:$AF$862,AI68),IF(Tablas!$AK859="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI68),"")),"")),"")`  *(cached: None)*
+- `R68` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT859:AV859,1,Tablas!AR859),IF(S68<>"",IF(Tablas!$AK859="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ68),IF(Tablas!$AK859="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ68),"")),"")),"")`  *(cached: None)*
+- `T68` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV859:AX859,1,Tablas!AT859),IF(U68<>"",IF(Tablas!$AK859="Básica",INDEX(Tablas!$AF$860:$AF$862,AK68),IF(Tablas!$AK859="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK68),"")),"")),"")`  *(cached: None)*
+- `V68` = `=IF($AD68=0,"",IF(AF68>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL68),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD68,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD68,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD68,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD68` = `=IF(OR(E68="",J68=""),,E68&" ("&J68&")")`  *(cached: 0)*
+- `L69` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN860:$AP860,1,Tablas!AL860),IF(M69<>"",IF(Tablas!$AK860="Básica",INDEX(Tablas!$AF$860:$AF$862,AG69),IF(Tablas!$AK860="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG69),"")),"")),"")`  *(cached: None)*
+- `N69` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP860:AR860,1,Tablas!AN860),IF(O69<>"",IF(Tablas!$AK860="Básica",INDEX(Tablas!$AF$860:$AF$862,AH69),IF(Tablas!$AK860="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH69),"")),"")),"")`  *(cached: None)*
+- `P69` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR860:AT860,1,Tablas!AP860),IF(Q69<>"",IF(Tablas!$AK860="Básica",INDEX(Tablas!$AF$860:$AF$862,AI69),IF(Tablas!$AK860="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI69),"")),"")),"")`  *(cached: None)*
+- `R69` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT860:AV860,1,Tablas!AR860),IF(S69<>"",IF(Tablas!$AK860="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ69),IF(Tablas!$AK860="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ69),"")),"")),"")`  *(cached: None)*
+- `T69` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV860:AX860,1,Tablas!AT860),IF(U69<>"",IF(Tablas!$AK860="Básica",INDEX(Tablas!$AF$860:$AF$862,AK69),IF(Tablas!$AK860="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK69),"")),"")),"")`  *(cached: None)*
+- `V69` = `=IF($AD69=0,"",IF(AF69>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL69),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD69,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD69,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD69,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD69` = `=IF(OR(E69="",J69=""),,E69&" ("&J69&")")`  *(cached: 0)*
+- `L70` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN861:$AP861,1,Tablas!AL861),IF(M70<>"",IF(Tablas!$AK861="Básica",INDEX(Tablas!$AF$860:$AF$862,AG70),IF(Tablas!$AK861="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG70),"")),"")),"")`  *(cached: None)*
+- `N70` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP861:AR861,1,Tablas!AN861),IF(O70<>"",IF(Tablas!$AK861="Básica",INDEX(Tablas!$AF$860:$AF$862,AH70),IF(Tablas!$AK861="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH70),"")),"")),"")`  *(cached: None)*
+- `P70` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR861:AT861,1,Tablas!AP861),IF(Q70<>"",IF(Tablas!$AK861="Básica",INDEX(Tablas!$AF$860:$AF$862,AI70),IF(Tablas!$AK861="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI70),"")),"")),"")`  *(cached: None)*
+- `R70` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT861:AV861,1,Tablas!AR861),IF(S70<>"",IF(Tablas!$AK861="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ70),IF(Tablas!$AK861="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ70),"")),"")),"")`  *(cached: None)*
+- `T70` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV861:AX861,1,Tablas!AT861),IF(U70<>"",IF(Tablas!$AK861="Básica",INDEX(Tablas!$AF$860:$AF$862,AK70),IF(Tablas!$AK861="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK70),"")),"")),"")`  *(cached: None)*
+- `V70` = `=IF($AD70=0,"",IF(AF70>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL70),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD70,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD70,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD70,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD70` = `=IF(OR(E70="",J70=""),,E70&" ("&J70&")")`  *(cached: 0)*
+- `L71` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN862:$AP862,1,Tablas!AL862),IF(M71<>"",IF(Tablas!$AK862="Básica",INDEX(Tablas!$AF$860:$AF$862,AG71),IF(Tablas!$AK862="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG71),"")),"")),"")`  *(cached: None)*
+- `N71` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP862:AR862,1,Tablas!AN862),IF(O71<>"",IF(Tablas!$AK862="Básica",INDEX(Tablas!$AF$860:$AF$862,AH71),IF(Tablas!$AK862="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH71),"")),"")),"")`  *(cached: None)*
+- `P71` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR862:AT862,1,Tablas!AP862),IF(Q71<>"",IF(Tablas!$AK862="Básica",INDEX(Tablas!$AF$860:$AF$862,AI71),IF(Tablas!$AK862="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI71),"")),"")),"")`  *(cached: None)*
+- `R71` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT862:AV862,1,Tablas!AR862),IF(S71<>"",IF(Tablas!$AK862="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ71),IF(Tablas!$AK862="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ71),"")),"")),"")`  *(cached: None)*
+- `T71` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV862:AX862,1,Tablas!AT862),IF(U71<>"",IF(Tablas!$AK862="Básica",INDEX(Tablas!$AF$860:$AF$862,AK71),IF(Tablas!$AK862="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK71),"")),"")),"")`  *(cached: None)*
+- `V71` = `=IF($AD71=0,"",IF(AF71>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL71),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD71,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD71,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD71,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD71` = `=IF(OR(E71="",J71=""),,E71&" ("&J71&")")`  *(cached: 0)*
+- `L72` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN863:$AP863,1,Tablas!AL863),IF(M72<>"",IF(Tablas!$AK863="Básica",INDEX(Tablas!$AF$860:$AF$862,AG72),IF(Tablas!$AK863="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG72),"")),"")),"")`  *(cached: None)*
+- `N72` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP863:AR863,1,Tablas!AN863),IF(O72<>"",IF(Tablas!$AK863="Básica",INDEX(Tablas!$AF$860:$AF$862,AH72),IF(Tablas!$AK863="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH72),"")),"")),"")`  *(cached: None)*
+- `P72` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR863:AT863,1,Tablas!AP863),IF(Q72<>"",IF(Tablas!$AK863="Básica",INDEX(Tablas!$AF$860:$AF$862,AI72),IF(Tablas!$AK863="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI72),"")),"")),"")`  *(cached: None)*
+- `R72` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT863:AV863,1,Tablas!AR863),IF(S72<>"",IF(Tablas!$AK863="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ72),IF(Tablas!$AK863="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ72),"")),"")),"")`  *(cached: None)*
+- `T72` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV863:AX863,1,Tablas!AT863),IF(U72<>"",IF(Tablas!$AK863="Básica",INDEX(Tablas!$AF$860:$AF$862,AK72),IF(Tablas!$AK863="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK72),"")),"")),"")`  *(cached: None)*
+- `V72` = `=IF($AD72=0,"",IF(AF72>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL72),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD72,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD72,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD72,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD72` = `=IF(OR(E72="",J72=""),,E72&" ("&J72&")")`  *(cached: 0)*
+- `L73` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN864:$AP864,1,Tablas!AL864),IF(M73<>"",IF(Tablas!$AK864="Básica",INDEX(Tablas!$AF$860:$AF$862,AG73),IF(Tablas!$AK864="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG73),"")),"")),"")`  *(cached: None)*
+- `N73` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP864:AR864,1,Tablas!AN864),IF(O73<>"",IF(Tablas!$AK864="Básica",INDEX(Tablas!$AF$860:$AF$862,AH73),IF(Tablas!$AK864="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH73),"")),"")),"")`  *(cached: None)*
+- `P73` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR864:AT864,1,Tablas!AP864),IF(Q73<>"",IF(Tablas!$AK864="Básica",INDEX(Tablas!$AF$860:$AF$862,AI73),IF(Tablas!$AK864="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI73),"")),"")),"")`  *(cached: None)*
+- `R73` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT864:AV864,1,Tablas!AR864),IF(S73<>"",IF(Tablas!$AK864="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ73),IF(Tablas!$AK864="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ73),"")),"")),"")`  *(cached: None)*
+- `T73` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV864:AX864,1,Tablas!AT864),IF(U73<>"",IF(Tablas!$AK864="Básica",INDEX(Tablas!$AF$860:$AF$862,AK73),IF(Tablas!$AK864="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK73),"")),"")),"")`  *(cached: None)*
+- `V73` = `=IF($AD73=0,"",IF(AF73>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL73),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD73,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD73,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD73,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD73` = `=IF(OR(E73="",J73=""),,E73&" ("&J73&")")`  *(cached: 0)*
+- `L74` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN865:$AP865,1,Tablas!AL865),IF(M74<>"",IF(Tablas!$AK865="Básica",INDEX(Tablas!$AF$860:$AF$862,AG74),IF(Tablas!$AK865="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG74),"")),"")),"")`  *(cached: None)*
+- `N74` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP865:AR865,1,Tablas!AN865),IF(O74<>"",IF(Tablas!$AK865="Básica",INDEX(Tablas!$AF$860:$AF$862,AH74),IF(Tablas!$AK865="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH74),"")),"")),"")`  *(cached: None)*
+- `P74` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR865:AT865,1,Tablas!AP865),IF(Q74<>"",IF(Tablas!$AK865="Básica",INDEX(Tablas!$AF$860:$AF$862,AI74),IF(Tablas!$AK865="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI74),"")),"")),"")`  *(cached: None)*
+- `R74` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT865:AV865,1,Tablas!AR865),IF(S74<>"",IF(Tablas!$AK865="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ74),IF(Tablas!$AK865="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ74),"")),"")),"")`  *(cached: None)*
+- `T74` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV865:AX865,1,Tablas!AT865),IF(U74<>"",IF(Tablas!$AK865="Básica",INDEX(Tablas!$AF$860:$AF$862,AK74),IF(Tablas!$AK865="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK74),"")),"")),"")`  *(cached: None)*
+- `V74` = `=IF($AD74=0,"",IF(AF74>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL74),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD74,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD74,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD74,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD74` = `=IF(OR(E74="",J74=""),,E74&" ("&J74&")")`  *(cached: 0)*
+- `L75` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN866:$AP866,1,Tablas!AL866),IF(M75<>"",IF(Tablas!$AK866="Básica",INDEX(Tablas!$AF$860:$AF$862,AG75),IF(Tablas!$AK866="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG75),"")),"")),"")`  *(cached: None)*
+- `N75` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP866:AR866,1,Tablas!AN866),IF(O75<>"",IF(Tablas!$AK866="Básica",INDEX(Tablas!$AF$860:$AF$862,AH75),IF(Tablas!$AK866="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH75),"")),"")),"")`  *(cached: None)*
+- `P75` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR866:AT866,1,Tablas!AP866),IF(Q75<>"",IF(Tablas!$AK866="Básica",INDEX(Tablas!$AF$860:$AF$862,AI75),IF(Tablas!$AK866="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI75),"")),"")),"")`  *(cached: None)*
+- `R75` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT866:AV866,1,Tablas!AR866),IF(S75<>"",IF(Tablas!$AK866="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ75),IF(Tablas!$AK866="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ75),"")),"")),"")`  *(cached: None)*
+- `T75` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV866:AX866,1,Tablas!AT866),IF(U75<>"",IF(Tablas!$AK866="Básica",INDEX(Tablas!$AF$860:$AF$862,AK75),IF(Tablas!$AK866="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK75),"")),"")),"")`  *(cached: None)*
+- `V75` = `=IF($AD75=0,"",IF(AF75>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL75),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD75,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD75,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD75,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD75` = `=IF(OR(E75="",J75=""),,E75&" ("&J75&")")`  *(cached: 0)*
+- `L76` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN867:$AP867,1,Tablas!AL867),IF(M76<>"",IF(Tablas!$AK867="Básica",INDEX(Tablas!$AF$860:$AF$862,AG76),IF(Tablas!$AK867="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG76),"")),"")),"")`  *(cached: None)*
+- `N76` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP867:AR867,1,Tablas!AN867),IF(O76<>"",IF(Tablas!$AK867="Básica",INDEX(Tablas!$AF$860:$AF$862,AH76),IF(Tablas!$AK867="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH76),"")),"")),"")`  *(cached: None)*
+- `P76` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR867:AT867,1,Tablas!AP867),IF(Q76<>"",IF(Tablas!$AK867="Básica",INDEX(Tablas!$AF$860:$AF$862,AI76),IF(Tablas!$AK867="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI76),"")),"")),"")`  *(cached: None)*
+- `R76` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT867:AV867,1,Tablas!AR867),IF(S76<>"",IF(Tablas!$AK867="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ76),IF(Tablas!$AK867="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ76),"")),"")),"")`  *(cached: None)*
+- `T76` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV867:AX867,1,Tablas!AT867),IF(U76<>"",IF(Tablas!$AK867="Básica",INDEX(Tablas!$AF$860:$AF$862,AK76),IF(Tablas!$AK867="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK76),"")),"")),"")`  *(cached: None)*
+- `V76` = `=IF($AD76=0,"",IF(AF76>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL76),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD76,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD76,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD76,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD76` = `=IF(OR(E76="",J76=""),,E76&" ("&J76&")")`  *(cached: 0)*
+- `L77` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!$AN868:$AP868,1,Tablas!AL868),IF(M77<>"",IF(Tablas!$AK868="Básica",INDEX(Tablas!$AF$860:$AF$862,AG77),IF(Tablas!$AK868="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AG77),"")),"")),"")`  *(cached: None)*
+- `N77` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AP868:AR868,1,Tablas!AN868),IF(O77<>"",IF(Tablas!$AK868="Básica",INDEX(Tablas!$AF$860:$AF$862,AH77),IF(Tablas!$AK868="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AH77),"")),"")),"")`  *(cached: None)*
+- `P77` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AR868:AT868,1,Tablas!AP868),IF(Q77<>"",IF(Tablas!$AK868="Básica",INDEX(Tablas!$AF$860:$AF$862,AI77),IF(Tablas!$AK868="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AI77),"")),"")),"")`  *(cached: None)*
+- `R77` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AT868:AV868,1,Tablas!AR868),IF(S77<>"",IF(Tablas!$AK868="Básica",INDEX(Tablas!$AF$860:$AF$862,AJ77),IF(Tablas!$AK868="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AJ77),"")),"")),"")`  *(cached: None)*
+- `T77` = `=IFERROR(IF(NOT(Tablas!$AK$848),INDEX(Tablas!AV868:AX868,1,Tablas!AT868),IF(U77<>"",IF(Tablas!$AK868="Básica",INDEX(Tablas!$AF$860:$AF$862,AK77),IF(Tablas!$AK868="Avanzada",INDEX(Tablas!$AG$860:$AG$861,AK77),"")),"")),"")`  *(cached: None)*
+- `V77` = `=IF($AD77=0,"",IF(AF77>1,"ARTE MARCIAL REPETIDA",IF(NOT(AL77),"ARTE MARCIAL SIN PAGAR",IF(VLOOKUP($AD77,Tabla_ArtesMarciales,23,FALSE)<>"-","FALTAN REQUISITOS",IF(VLOOKUP($AD77,Tabla_ArtesMarciales,16,FALSE)>55,"Ver",VLOOKUP($AD77,Tabla_ArtesMarciales,11,FALSE))))))`  *(cached: None)*
+- `AD77` = `=IF(OR(E77="",J77=""),,E77&" ("&J77&")")`  *(cached: 0)*
+- `L78` = `=IF($E78=0,"",TRUNC(IF(OR(L$22="Maestro en Armas",L$22="Tao"),0.5,1)*VLOOKUP($E78,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `N78` = `=IF($E78=0,"",TRUNC(IF(OR(N$22="Maestro en Armas",N$22="Tao"),0.5,1)*VLOOKUP($E78,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `P78` = `=IF($E78=0,"",TRUNC(IF(OR(P$22="Maestro en Armas",P$22="Tao"),0.5,1)*VLOOKUP($E78,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `R78` = `=IF($E78=0,"",TRUNC(IF(OR(R$22="Maestro en Armas",R$22="Tao"),0.5,1)*VLOOKUP($E78,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `T78` = `=IF($E78=0,"",TRUNC(IF(OR(T$22="Maestro en Armas",T$22="Tao"),0.5,1)*VLOOKUP($E78,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `V78` = `=IF(E78=0,"",IF(VLOOKUP(E78,Tabla_AM_Armas,4,FALSE)="-","-","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L79` = `=IF($E79=0,"",TRUNC(IF(OR(L$22="Maestro en Armas",L$22="Tao"),0.5,1)*VLOOKUP($E79,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `N79` = `=IF($E79=0,"",TRUNC(IF(OR(N$22="Maestro en Armas",N$22="Tao"),0.5,1)*VLOOKUP($E79,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `P79` = `=IF($E79=0,"",TRUNC(IF(OR(P$22="Maestro en Armas",P$22="Tao"),0.5,1)*VLOOKUP($E79,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `R79` = `=IF($E79=0,"",TRUNC(IF(OR(R$22="Maestro en Armas",R$22="Tao"),0.5,1)*VLOOKUP($E79,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `T79` = `=IF($E79=0,"",TRUNC(IF(OR(T$22="Maestro en Armas",T$22="Tao"),0.5,1)*VLOOKUP($E79,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `V79` = `=IF(E79=0,"",IF(VLOOKUP(E79,Tabla_AM_Armas,4,FALSE)="-","-","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L80` = `=IF($E80=0,"",TRUNC(IF(OR(L$22="Maestro en Armas",L$22="Tao"),0.5,1)*VLOOKUP($E80,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `N80` = `=IF($E80=0,"",TRUNC(IF(OR(N$22="Maestro en Armas",N$22="Tao"),0.5,1)*VLOOKUP($E80,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `P80` = `=IF($E80=0,"",TRUNC(IF(OR(P$22="Maestro en Armas",P$22="Tao"),0.5,1)*VLOOKUP($E80,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `R80` = `=IF($E80=0,"",TRUNC(IF(OR(R$22="Maestro en Armas",R$22="Tao"),0.5,1)*VLOOKUP($E80,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `T80` = `=IF($E80=0,"",TRUNC(IF(OR(T$22="Maestro en Armas",T$22="Tao"),0.5,1)*VLOOKUP($E80,Tabla_AM_Armas,2,FALSE),0))`  *(cached: None)*
+- `V80` = `=IF(E80=0,"",IF(VLOOKUP(E80,Tabla_AM_Armas,4,FALSE)="-","-","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L81` = `=IFERROR(IF($E81=0,"",IF($E81="Ophiucos Sigma",IF($M81="",VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(L$22="Maestro en Armas",0.5,1),$M81),VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(OR(L$22="Maestro en Armas",AND($E81="Kiai",L$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `N81` = `=IFERROR(IF($E81=0,"",IF($E81="Ophiucos Sigma",IF($O81="",VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(N$22="Maestro en Armas",0.5,1),$O81),VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(OR(N$22="Maestro en Armas",AND($E81="Kiai",N$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `P81` = `=IFERROR(IF($E81=0,"",IF($E81="Ophiucos Sigma",IF($Q81="",VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(P$22="Maestro en Armas",0.5,1),$Q81),VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(OR(P$22="Maestro en Armas",AND($E81="Kiai",P$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `R81` = `=IFERROR(IF($E81=0,"",IF($E81="Ophiucos Sigma",IF($S81="",VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(R$22="Maestro en Armas",0.5,1),$S81),VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(OR(R$22="Maestro en Armas",AND($E81="Kiai",R$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `T81` = `=IFERROR(IF($E81=0,"",IF($E81="Ophiucos Sigma",IF($U81="",VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(T$22="Maestro en Armas",0.5,1),$U81),VLOOKUP($E81,Tabla_ArsMagnus,2,FALSE)*IF(OR(T$22="Maestro en Armas",AND($E81="Kiai",T$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `V81` = `=IF(E81=0,"",IF(VLOOKUP(E81,Tabla_ArsMagnus,5,FALSE)="-","Ver Descripción","FALTAN REQUISITOS"))`  *(cached: None)*
+- `AA81`..`AA85` (x5: AA81, AA82, AA83, AA84, AA85) = `=IF(E81=0,0,VLOOKUP(E81,Tabla_ArsMagnus,3,FALSE))`  *(cached: 0)*
+- `L82` = `=IFERROR(IF($E82=0,"",IF($E82="Ophiucos Sigma",IF($M82="",VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(L$22="Maestro en Armas",0.5,1),$M82),VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(OR(L$22="Maestro en Armas",AND($E82="Kiai",L$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `N82` = `=IFERROR(IF($E82=0,"",IF($E82="Ophiucos Sigma",IF($O82="",VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(N$22="Maestro en Armas",0.5,1),$O82),VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(OR(N$22="Maestro en Armas",AND($E82="Kiai",N$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `P82` = `=IFERROR(IF($E82=0,"",IF($E82="Ophiucos Sigma",IF($Q82="",VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(P$22="Maestro en Armas",0.5,1),$Q82),VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(OR(P$22="Maestro en Armas",AND($E82="Kiai",P$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `R82` = `=IFERROR(IF($E82=0,"",IF($E82="Ophiucos Sigma",IF($S82="",VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(R$22="Maestro en Armas",0.5,1),$S82),VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(OR(R$22="Maestro en Armas",AND($E82="Kiai",R$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `T82` = `=IFERROR(IF($E82=0,"",IF($E82="Ophiucos Sigma",IF($U82="",VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(T$22="Maestro en Armas",0.5,1),$U82),VLOOKUP($E82,Tabla_ArsMagnus,2,FALSE)*IF(OR(T$22="Maestro en Armas",AND($E82="Kiai",T$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `V82` = `=IF(E82=0,"",IF(VLOOKUP(E82,Tabla_ArsMagnus,5,FALSE)="-","Ver Descripción","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L83` = `=IFERROR(IF($E83=0,"",IF($E83="Ophiucos Sigma",IF($M83="",VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(L$22="Maestro en Armas",0.5,1),$M83),VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(OR(L$22="Maestro en Armas",AND($E83="Kiai",L$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `N83` = `=IFERROR(IF($E83=0,"",IF($E83="Ophiucos Sigma",IF($O83="",VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(N$22="Maestro en Armas",0.5,1),$O83),VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(OR(N$22="Maestro en Armas",AND($E83="Kiai",N$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `P83` = `=IFERROR(IF($E83=0,"",IF($E83="Ophiucos Sigma",IF($Q83="",VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(P$22="Maestro en Armas",0.5,1),$Q83),VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(OR(P$22="Maestro en Armas",AND($E83="Kiai",P$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `R83` = `=IFERROR(IF($E83=0,"",IF($E83="Ophiucos Sigma",IF($S83="",VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(R$22="Maestro en Armas",0.5,1),$S83),VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(OR(R$22="Maestro en Armas",AND($E83="Kiai",R$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `T83` = `=IFERROR(IF($E83=0,"",IF($E83="Ophiucos Sigma",IF($U83="",VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(T$22="Maestro en Armas",0.5,1),$U83),VLOOKUP($E83,Tabla_ArsMagnus,2,FALSE)*IF(OR(T$22="Maestro en Armas",AND($E83="Kiai",T$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `V83` = `=IF(E83=0,"",IF(VLOOKUP(E83,Tabla_ArsMagnus,5,FALSE)="-","Ver Descripción","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L84` = `=IFERROR(IF($E84=0,"",IF($E84="Ophiucos Sigma",IF($M84="",VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(L$22="Maestro en Armas",0.5,1),$M84),VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(OR(L$22="Maestro en Armas",AND($E84="Kiai",L$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `N84` = `=IFERROR(IF($E84=0,"",IF($E84="Ophiucos Sigma",IF($O84="",VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(N$22="Maestro en Armas",0.5,1),$O84),VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(OR(N$22="Maestro en Armas",AND($E84="Kiai",N$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `P84` = `=IFERROR(IF($E84=0,"",IF($E84="Ophiucos Sigma",IF($Q84="",VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(P$22="Maestro en Armas",0.5,1),$Q84),VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(OR(P$22="Maestro en Armas",AND($E84="Kiai",P$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `R84` = `=IFERROR(IF($E84=0,"",IF($E84="Ophiucos Sigma",IF($S84="",VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(R$22="Maestro en Armas",0.5,1),$S84),VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(OR(R$22="Maestro en Armas",AND($E84="Kiai",R$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `T84` = `=IFERROR(IF($E84=0,"",IF($E84="Ophiucos Sigma",IF($U84="",VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(T$22="Maestro en Armas",0.5,1),$U84),VLOOKUP($E84,Tabla_ArsMagnus,2,FALSE)*IF(OR(T$22="Maestro en Armas",AND($E84="Kiai",T$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `V84` = `=IF(E84=0,"",IF(VLOOKUP(E84,Tabla_ArsMagnus,5,FALSE)="-","Ver Descripción","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L85` = `=IFERROR(IF($E85=0,"",IF($E85="Ophiucos Sigma",IF($M85="",VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(L$22="Maestro en Armas",0.5,1),$M85),VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(OR(L$22="Maestro en Armas",AND($E85="Kiai",L$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `N85` = `=IFERROR(IF($E85=0,"",IF($E85="Ophiucos Sigma",IF($O85="",VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(N$22="Maestro en Armas",0.5,1),$O85),VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(OR(N$22="Maestro en Armas",AND($E85="Kiai",N$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `P85` = `=IFERROR(IF($E85=0,"",IF($E85="Ophiucos Sigma",IF($Q85="",VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(P$22="Maestro en Armas",0.5,1),$Q85),VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(OR(P$22="Maestro en Armas",AND($E85="Kiai",P$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `R85` = `=IFERROR(IF($E85=0,"",IF($E85="Ophiucos Sigma",IF($S85="",VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(R$22="Maestro en Armas",0.5,1),$S85),VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(OR(R$22="Maestro en Armas",AND($E85="Kiai",R$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `T85` = `=IFERROR(IF($E85=0,"",IF($E85="Ophiucos Sigma",IF($U85="",VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(T$22="Maestro en Armas",0.5,1),$U85),VLOOKUP($E85,Tabla_ArsMagnus,2,FALSE)*IF(OR(T$22="Maestro en Armas",AND($E85="Kiai",T$22="Tao")),0.5,1))),"")`  *(cached: None)*
+- `V85` = `=IF(E85=0,"",IF(VLOOKUP(E85,Tabla_ArsMagnus,5,FALSE)="-","Ver Descripción","FALTAN REQUISITOS"))`  *(cached: None)*
+- `L86`..`L104` (x2: L86, L104) = `=T$7*IF(Categoría_1=0,0.5,L88)`  *(cached: 200)*
+- `M86` = `=SUM(M30:M85)+SUM(M25:M28)`  *(cached: 0)*
+- `N86`..`N120` (x3: N86, N104, N120) = `=IF(Limite_Primarias_Individual,$T$9*N88,IF(Categoría_2=0,0,(IF(OR(Limite_Primarias_Combinado,Limite_Primarias_MasConveniente),O88,SUM(T$7:T$9)*IF(Limite_Primarias_Maximo,MAX($L88,$N88),N88)))))`  *(cached: 0)*
+- `O86` = `=(SUM(O30:O85)+SUM(O25:O28)+IF(Limite_Primarias_Individual,0,M86))*IF(Categoría_2=0,0,1)`  *(cached: 0)*
+- `P86`..`P120` (x3: P86, P104, P120) = `=IF(Limite_Primarias_Individual,$T$11*P88,IF(Categoría_3=0,0,(IF(OR(Limite_Primarias_Combinado,Limite_Primarias_MasConveniente),Q88,SUM(T$7:T$11)*IF(Limite_Primarias_Maximo,MAX($L88,$N88,$P88),P88)))))`  *(cached: 0)*
+- `Q86` = `=(SUM(Q30:Q85)+SUM(Q25:Q28)+IF(Limite_Primarias_Individual,0,O86))*IF(Categoría_3=0,0,1)`  *(cached: 0)*
+- `R86`..`R120` (x3: R86, R104, R120) = `=IF(Limite_Primarias_Individual,$T$13*R88,IF(Categoría_4=0,0,(IF(OR(Limite_Primarias_Combinado,Limite_Primarias_MasConveniente),S88,SUM(T$7:T$13)*IF(Limite_Primarias_Maximo,MAX($L88,$N88,$P88,$R88),R88)))))`  *(cached: 0)*
+- `S86` = `=(SUM(S30:S85)+SUM(S25:S28)+IF(Limite_Primarias_Individual,0,Q86))*IF(Categoría_4=0,0,1)`  *(cached: 0)*
+- `T86`..`T120` (x3: T86, T104, T120) = `=IF(Limite_Primarias_Individual,$T$15*T88,IF(Categoría_5=0,0,(IF(OR(Limite_Primarias_Combinado,Limite_Primarias_MasConveniente),U88,SUM(T$7:T$15)*IF(Limite_Primarias_Maximo,MAX($L88,$N88,$P88,$R88,$T88),T88)))))`  *(cached: 0)*
+- `U86` = `=(SUM(U30:U85)+SUM(U25:U28)+IF(Limite_Primarias_Individual,0,S86))*IF(Categoría_5=0,0,1)`  *(cached: 0)*
+- `V86` = `=IF(M42+O42+Q42+S42+U42>0.1*$Z$194,"Exceso de PDs en Conocimiento Marcial",IF(AND(COUNTIF(E59:I77,"?*")>0,SUM($AF$59:$AF$77)>TRUNC((MAX(HA_final,HA_SinArmas)+MAX(HD_final,HD_SinArmas)-2*(Mod_ATA+Mod_Fisico))/40,0)),"Número excesivo de Artes Marciales",IF(COUNTIF($V$59:$AA$80,"FALTAN REQUISITOS")>0,"Faltan requisitos de Artes Marciales",IF(COUNTIF(V81:Y85,"FALTAN REQUISITOS")>0,"Faltan requisitos de Ars Magnus",IF(AND(OR(Tablas!$H$1020>0,Tablas!$H$1021>0,Tablas!$H$1022>0,Tablas!$H$1023>0),AA25>AA174),"Habilidad de Música insuficiente: Debe ser igual o superior a Ataque",IF(OR(M86>L86,O86>N86,Q86>P86,S86>R86,U86>T86),"Exceso de PDs en Habilidades de Combate",""))))))`  *(cached: None)*
+- `L88` = `=IFERROR(VLOOKUP(Categoría_1,Tabla_Categorías,6,FALSE),0)`  *(cached: 0)*
+- `M88`..`M122` (x3: M88, M106, M122) = `=L88*$T$7`  *(cached: 0)*
+- `N88` = `=IFERROR(VLOOKUP(Categoría_2,Tabla_Categorías,6,FALSE),0)`  *(cached: 0)*
+- `O88`..`O122` (x3: O88, O106, O122) = `=IF(OR(Limite_Primarias_Combinado,N88<=L88),N88*$T$9+M88,IF(Limite_Primarias_MasConveniente,N88*SUM($T$7:$T$9),0))`  *(cached: 0)*
+- `P88` = `=IFERROR(VLOOKUP(Categoría_3,Tabla_Categorías,6,FALSE),0)`  *(cached: 0)*
+- `Q88`..`Q122` (x3: Q88, Q106, Q122) = `=IF(OR(Limite_Primarias_Combinado,P88<=N88),P88*$T$11+O88,IF(Limite_Primarias_MasConveniente,P88*SUM($T$7:$T$11),0))`  *(cached: 0)*
+- `R88` = `=IFERROR(VLOOKUP(Categoría_4,Tabla_Categorías,6,FALSE),0)`  *(cached: 0)*
+- `S88`..`S122` (x3: S88, S106, S122) = `=IF(OR(Limite_Primarias_Combinado,R88<=P88),R88*$T$13+Q88,IF(Limite_Primarias_MasConveniente,R88*SUM($T$7:$T$13),0))`  *(cached: 0)*
+- `T88` = `=IFERROR(VLOOKUP(Categoría_5,Tabla_Categorías,6,FALSE),0)`  *(cached: 0)*
+- `U88`..`U122` (x3: U88, U106, U122) = `=IF(OR(Limite_Primarias_Combinado,T88<=R88),T88*$T$15+S88,IF(Limite_Primarias_MasConveniente,T88*SUM($T$7:$T$15),0))`  *(cached: 0)*
+- `L90` = `=IF(Categoría_1=0,"",Categoría_1)`  *(cached: None)*
+- `N90` = `=IF(Categoría_2=0,"",Categoría_2)`  *(cached: None)*
+- `P90` = `=IF(Categoría_3=0,"",Categoría_3)`  *(cached: None)*
+- `R90` = `=IF(Categoría_4=0,"",Categoría_4)`  *(cached: None)*
+- `T90` = `=IF(Categoría_5=0,"",Categoría_5)`  *(cached: None)*
+- `L93` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E93,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N93` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E93,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P93` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E93,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R93` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E93,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T93` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E93,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `V93` = `=5*(IF(L93=0,0,TRUNC(M93/L93,0))+IF(N93=0,0,TRUNC(O93/N93,0))+IF(P93=0,0,TRUNC(Q93/P93,0))+IF(R93=0,0,TRUNC(S93/R93,0))+IF(T93=0,0,TRUNC(U93/T93,0)))`  *(cached: 0)*
+- `W93` = `=IF(POD=0,0,VLOOKUP(POD,Tabla_ValoresBase,2))+Nivel_Total*(50*Tablas!G441+100*Tablas!G442+150*Tablas!G443)`  *(cached: 0)*
+- `AA93` = `=Z93+X93+V93+W93`  *(cached: 0)*
+- `L94` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E94,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N94` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E94,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P94` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E94,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R94` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E94,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T94` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E94,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `V94` = `=(IF(L94=0,0,TRUNC((M94/L94),0))+IF(N94=0,0,TRUNC((O94/N94),0))+IF(P94=0,0,TRUNC((Q94/P94),0))+IF(R94=0,0,TRUNC((S94/R94),0))+IF(T94=0,0,TRUNC((U94/T94),0)))*W94`  *(cached: 0)*
+- `W94` = `=IF(POD=0,0,VLOOKUP(POD,Tabla_Valores_Base,3))`  *(cached: 0)*
+- `AA94` = `=MAX(0,Z94+W94+V94+IF(Mod_ATA<0,MIN(0,TRUNC(Mod_ATA/2,0)),0))`  *(cached: 0)*
+- `L95`..`T95` (x5: L95, N95, P95, R95, T95) = `=L$94/2`  *(cached: 0)*
+- `V95` = `=(IF(L95=0,0,TRUNC((M95/L95),0))+IF(N95=0,0,TRUNC((O95/N95),0))+IF(P95=0,0,TRUNC((Q95/P95),0))+IF(R95=0,0,TRUNC((S95/R95),0))+IF(T95=0,0,TRUNC((U95/T95),0)))*W94`  *(cached: 0)*
+- `W95` = `=$AA$94+10*(Metamagia!$R$59+Metamagia!$X$63+Metamagia!$X$48)`  *(cached: 0)*
+- `L96` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E96,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N96` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E96,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P96` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E96,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R96` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E96,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T96` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E96,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `AA96` = `=Z96+V96+W96+Mod_ATA`  *(cached: 0)*
+- `W97` = `=IF(Principal!$AQ$15=0,0,VLOOKUP(Principal!$AQ$15,Tabla_NivelMagia,2))`  *(cached: 0)*
+- `X97` = `=IF(Tablas!G449>0,5*Nivel_Total,0)`  *(cached: 0)*
+- `AA97` = `=Z97+V97+W97+X97`  *(cached: 0)*
+- `L98` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E98,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N98` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E98,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P98` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E98,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R98` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E98,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T98` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E98,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W98`..`W101` (x3: W98, W100, W101) = `=Bono_Pod`  *(cached: 0)*
+- `AA98` = `=Z98+X98+V98+W98+IF(Mod_ATA<0,Mod_ATA,0)+IF(Raza="Devah",10,0)+IF(Nephilim="Nephilim Devah",10,0)`  *(cached: 0)*
+- `L99` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E99,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N99` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E99,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P99` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E99,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R99` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E99,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T99` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E99,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `W99` = `=Bono_Vol`  *(cached: 0)*
+- `AA99` = `=Z99+X99+V99+W99+IF(Mod_ATA<0,Mod_ATA,0)+IF(Raza="Devah",10,0)+Tablas!$K$1806`  *(cached: 0)*
+- `L100` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E100,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N100` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E100,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P100` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E100,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R100` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E100,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T100` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E100,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `AA100` = `=Z100+X100+V100+W100+IF(Mod_ATA<0,Mod_ATA,0)+IF(Raza="Devah",10,0)`  *(cached: 0)*
+- `L101` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E101,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N101` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E101,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P101` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E101,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R101` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E101,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T101` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E101,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `AA101` = `=Z101+X101+V101+W101+IF(Mod_ATA<0,Mod_ATA,0)+IF(Raza="Devah",10,0)+IF(Nephilim="Nephilim Devah",10,0)`  *(cached: 0)*
+- `L102` = `=IF($E102=0,"",VLOOKUP($E102,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `N102` = `=IF($E102=0,"",VLOOKUP($E102,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `P102` = `=IF($E102=0,"",VLOOKUP($E102,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `R102` = `=IF($E102=0,"",VLOOKUP($E102,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `T102` = `=IF($E102=0,"",VLOOKUP($E102,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `V102` = `=IF($E102=0,"",VLOOKUP($E102,Tabla_TablasSobrenat,3))`  *(cached: None)*
+- `W102`..`AA113` (x20: W102, X102, Y102, Z102, AA102, W103, X103, Y103...) = `=IF($E102=0,0,VLOOKUP($E102,Tabla_TablasSobrenat,2))`  *(cached: '0')*
+- `L103` = `=IF($E103=0,"",VLOOKUP($E103,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `N103` = `=IF($E103=0,"",VLOOKUP($E103,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `P103` = `=IF($E103=0,"",VLOOKUP($E103,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `R103` = `=IF($E103=0,"",VLOOKUP($E103,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `T103` = `=IF($E103=0,"",VLOOKUP($E103,Tabla_TablasSobrenat,2))`  *(cached: None)*
+- `V103` = `=IF($E103=0,"",VLOOKUP($E103,Tabla_TablasSobrenat,3))`  *(cached: None)*
+- `M104` = `=SUM(M93:M103)`  *(cached: 0)*
+- `O104` = `=(SUM(O93:O103)+IF(Limite_Primarias_Individual,0,M104))*IF(Categoría_2=0,0,1)`  *(cached: 0)*
+- `Q104` = `=(SUM(Q93:Q103)+IF(Limite_Primarias_Individual,0,O104))*IF(Categoría_3=0,0,1)`  *(cached: 0)*
+- `S104` = `=(SUM(S93:S103)+IF(Limite_Primarias_Individual,0,Q104))*IF(Categoría_4=0,0,1)`  *(cached: 0)*
+- `U104` = `=(SUM(U93:U103)+IF(Limite_Primarias_Individual,0,S104))*IF(Categoría_5=0,0,1)`  *(cached: 0)*
+- `V104` = `=IF((M96+O96+Q96+S96+U96)*2>MAX(L104,N104,P104,R104,T104),"Exceso en Proyección Mágica",IF(M97+O97+Q97+S97+U97>0.1*$Z$194,"Exceso de PDs en Nivel de Magia",IF(OR(M104>L104,O104>N104,Q104>P104,S104>R104,U104>T104),"Exceso de PDs en Habilidades Místicas","")))`  *(cached: None)*
+- `L106` = `=IFERROR(VLOOKUP(Categoría_1,Tabla_Categorías,7,FALSE),0)`  *(cached: 0)*
+- `N106` = `=IFERROR(VLOOKUP(Categoría_2,Tabla_Categorías,7,FALSE),0)`  *(cached: 0)*
+- `P106` = `=IFERROR(VLOOKUP(Categoría_3,Tabla_Categorías,7,FALSE),0)`  *(cached: 0)*
+- `R106` = `=IFERROR(VLOOKUP(Categoría_4,Tabla_Categorías,7,FALSE),0)`  *(cached: 0)*
+- `T106` = `=IFERROR(VLOOKUP(Categoría_5,Tabla_Categorías,7,FALSE),0)`  *(cached: 0)*
+- `L108` = `=IF(Categoría_1=0,"",Categoría_1)`  *(cached: None)*
+- `N108` = `=IF(Categoría_2=0,"",Categoría_2)`  *(cached: None)*
+- `P108` = `=IF(Categoría_3=0,"",Categoría_3)`  *(cached: None)*
+- `R108` = `=IF(Categoría_4=0,"",Categoría_4)`  *(cached: None)*
+- `T108` = `=IF(Categoría_5=0,"",Categoría_5)`  *(cached: None)*
+- `L111` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E111,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N111` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E111,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P111` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E111,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R111` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E111,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T111` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E111,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `X111` = `=TRUNC(IF(Nivel_Total=0,0,IF(OR(Categoría_1="",S7=0),0,1+(S7-1)/VLOOKUP(Categoría_1,Tablas!$D$202:$L$223,9,0))+IF(OR(Categoría_2="",S9=0),0,IF(AND(Categoría_1<>"",S7=0),1+(S9-1)/VLOOKUP(Categoría_2,Tablas!$D$202:$L$223,9,0),S9/VLOOKUP(Categoría_2,Tablas!$D$202:$L$223,9,0)))+IF(OR(Categoría_3="",S11=0),0,S11/VLOOKUP(Categoría_3,Tablas!$D$202:$L$223,9,0))+IF(OR(Categoría_4="",S13=0),0,S13/VLOOKUP(Categoría_4,Tablas!$D$202:$L$223,9,0))+IF(OR(Categoría_5="",S15=0),0,S15/VLOOKUP(Categoría_5,Tablas!$D$202:$L$223,9,0))))`  *(cached: 0)*
+- `AA111` = `=V111+Z111+X111`  *(cached: 0)*
+- `L112` = `=IFERROR(VLOOKUP(L$22,Tabla_Categorías,MATCH("Coste"&$E112,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `N112` = `=IFERROR(VLOOKUP(N$22,Tabla_Categorías,MATCH("Coste"&$E112,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `P112` = `=IFERROR(VLOOKUP(P$22,Tabla_Categorías,MATCH("Coste"&$E112,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `R112` = `=IFERROR(VLOOKUP(R$22,Tabla_Categorías,MATCH("Coste"&$E112,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `T112` = `=IFERROR(VLOOKUP(T$22,Tabla_Categorías,MATCH("Coste"&$E112,Name_Tabla_Cat,FALSE),FALSE),0)`  *(cached: 0)*
+- `AA112` = `=V112+W112+Z112+Mod_ATA`  *(cached: 0)*
+- `V113` = `=IF($E113=0,"",VLOOKUP($E113,Tabla_TablasSobrenat,3))`  *(cached: None)*
+- `L114`..`T114` (x5: L114, N114, P114, R114, T114) = `=IF(E114=0,0,VLOOKUP(E114,Tablas!$D$1210:$R$1225,2,FALSE))`  *(cached: 0)*
+- `V114` = `=IF(E114=0,"",VLOOKUP(E114,Tablas!$D$1210:$R$1225,4,FALSE))`  *(cached: None)*
+- `AD114`..`AD119` (x6: AD114, AD115, AD116, AD117, AD118, AD119) = `=VLOOKUP(E114,Tablas!$D$1210:$R$1225,5,FALSE)`  *(cached: '#N/A')*
+- `AE114` = `=IF(ISNUMBER(FIND("Cancelación:",E114)),SUBSTITUTE(E114,"Cancelación: ",""),"")`  *(cached: None)*
+- `AG114` = `=AE114<>""`  *(cached: False)*
+- `L115`..`T119` (x25: L115, N115, P115, R115, T115, L116, N116, P116...) = `=IF(E115=0,0,VLOOKUP(E115,Tablas!$D$1210:$R$1225,3,FALSE))`  *(cached: 0)*
+- `V115` = `=IF(E115=0,"",VLOOKUP(E115,Tablas!$D$1210:$R$1225,4,FALSE))`  *(cached: None)*
+- `AE115` = `=IF(ISNUMBER(FIND("Cancelación:",E115)),SUBSTITUTE(E115,"Cancelación: ",""),"")`  *(cached: None)*
+- `AF115` = `=AND(COUNTIF($E$114:$E114,AD115)>0,COUNTIF($E$114:$E114,"Cancelación: "&AD115)=0)`  *(cached: False)*
+- `AG115` = `=OR(COUNTIF($E$114:$E114,E115)<>COUNTIF($E$114:$E114,"Cancelación: "&E115),AF115,IF(AE115="",FALSE,COUNTIF($E$114:$E114,AE115)=0))`  *(cached: False)*
+- `V116` = `=IF(E116=0,"",VLOOKUP(E116,Tablas!$D$1210:$R$1225,4,FALSE))`  *(cached: None)*
+- `AE116` = `=IF(ISNUMBER(FIND("Cancelación:",E116)),SUBSTITUTE(E116,"Cancelación: ",""),"")`  *(cached: None)*
+- `AF116` = `=AND(COUNTIF($E$114:$E115,AD116)>0,COUNTIF($E$114:$E115,"Cancelación: "&AD116)=0)`  *(cached: False)*
+- `AG116` = `=OR(COUNTIF($E$114:$E115,E116)<>COUNTIF($E$114:$E115,"Cancelación: "&E116),AF116,IF(AE116="",FALSE,COUNTIF($E$114:$E115,AE116)=0))`  *(cached: False)*
+- `V117` = `=IF(E117=0,"",VLOOKUP(E117,Tablas!$D$1210:$R$1225,4,FALSE))`  *(cached: None)*
+- `AE117` = `=IF(ISNUMBER(FIND("Cancelación:",E117)),SUBSTITUTE(E117,"Cancelación: ",""),"")`  *(cached: None)*
+- `AF117` = `=AND(COUNTIF($E$114:$E116,AD117)>0,COUNTIF($E$114:$E116,"Cancelación: "&AD117)=0)`  *(cached: False)*
+- `AG117` = `=OR(COUNTIF($E$114:$E116,E117)<>COUNTIF($E$114:$E116,"Cancelación: "&E117),AF117,IF(AE117="",FALSE,COUNTIF($E$114:$E116,AE117)=0))`  *(cached: False)*
+- `V118` = `=IF(E118=0,"",VLOOKUP(E118,Tablas!$D$1210:$R$1225,4,FALSE))`  *(cached: None)*
+- `AE118` = `=IF(ISNUMBER(FIND("Cancelación:",E118)),SUBSTITUTE(E118,"Cancelación: ",""),"")`  *(cached: None)*
+- `AF118` = `=AND(COUNTIF($E$114:$E117,AD118)>0,COUNTIF($E$114:$E117,"Cancelación: "&AD118)=0)`  *(cached: False)*
+- `AG118` = `=OR(COUNTIF($E$114:$E117,E118)<>COUNTIF($E$114:$E117,"Cancelación: "&E118),AF118,IF(AE118="",FALSE,COUNTIF($E$114:$E117,AE118)=0))`  *(cached: False)*
+- `V119` = `=IF(E119=0,"",VLOOKUP(E119,Tablas!$D$1210:$R$1225,4,FALSE))`  *(cached: None)*
+- `AE119` = `=IF(ISNUMBER(FIND("Cancelación:",E119)),SUBSTITUTE(E119,"Cancelación: ",""),"")`  *(cached: None)*
+- `AF119` = `=AND(COUNTIF($E$114:$E118,AD119)>0,COUNTIF($E$114:$E118,"Cancelación: "&AD119)=0)`  *(cached: False)*
+- `AG119` = `=OR(COUNTIF($E$114:$E118,E119)<>COUNTIF($E$114:$E118,"Cancelación: "&E119),AF119,IF(AE119="",FALSE,COUNTIF($E$114:$E118,AE119)=0))`  *(cached: False)*
+- `L120` = `=T$7*IF(Categoría_1=0,0.5,VLOOKUP(Categoría_1,Tabla_Categorías,8,FALSE))`  *(cached: 200)*
+- `M120` = `=SUM(M111:M119)`  *(cached: 0)*
+- `O120` = `=(SUM(O111:O119)+IF(Limite_Primarias_Individual,0,M120))*IF(Categoría_2=0,0,1)`  *(cached: 0)*
+- `Q120` = `=(SUM(Q111:Q119)+IF(Limite_Primarias_Individual,0,O120))*IF(Categoría_3=0,0,1)`  *(cached: 0)*
+- `S120` = `=(SUM(S111:S119)+IF(Limite_Primarias_Individual,0,Q120))*IF(Categoría_4=0,0,1)`  *(cached: 0)*
+- `U120` = `=(SUM(U111:U119)+IF(Limite_Primarias_Individual,0,S120))*IF(Categoría_5=0,0,1)`  *(cached: 0)*
+- `V120` = `=IF((M112+O112+Q112+S112+U112)*2>MAX(L120,N120,P120,R120,T120),"Exceso en Proyección Psíquica",IF(AF120,"Patrones opuestos seleccionados",IF(OR(M120>L120,O120>N120,Q120>P120,S120>R120,U120>T120),"Exceso de PDs en Habilidades Psíquicas","")))`  *(cached: None)*
+- `AF120` = `=OR(AF115:AF119)`  *(cached: False)*
+- `L122` = `=IFERROR(VLOOKUP(Categoría_1,Tabla_Categorías,8,FALSE),0)`  *(cached: 0)*
+- `N122` = `=IFERROR(VLOOKUP(Categoría_2,Tabla_Categorías,8,FALSE),0)`  *(cached: 0)*
+- `P122` = `=IFERROR(VLOOKUP(Categoría_3,Tabla_Categorías,8,FALSE),0)`  *(cached: 0)*
+- `R122` = `=IFERROR(VLOOKUP(Categoría_4,Tabla_Categorías,8,FALSE),0)`  *(cached: 0)*
+- `T122` = `=IFERROR(VLOOKUP(Categoría_5,Tabla_Categorías,8,FALSE),0)`  *(cached: 0)*
+- `J126` = `=IF(Categoría_1=0,"",Categoría_1)`  *(cached: None)*
+- `L126` = `=IF(Categoría_2=0,"",Categoría_2)`  *(cached: None)*
+- `N126` = `=IF(Categoría_3=0,"",Categoría_3)`  *(cached: None)*
+- `P126` = `=IF(Categoría_4=0,"",Categoría_4)`  *(cached: None)*
+- `R126` = `=IF(Categoría_5=0,"",Categoría_5)`  *(cached: None)*
+- `AF126` = `=IF(Tablas!G487>0,TRUE,IF(Personalización!E12<>"No",TRUE,FALSE))`  *(cached: False)*
+- `B129`..`B168` (x6: B129, B136, B146, B158, B161, B168) = `=D129`  *(cached: 'Atléticas')*
+- `J129` = `=IF(ISNA(AL129),0,MAX(MIN(AL129-VLOOKUP("Apto en campo: "&$B129,Tabla_Ventajas,3,FALSE)-Tablas!$O281-2*Tablas!$Q281,3),1))`  *(cached: 0)*
+- `L129` = `=IF(ISNA(AN129),0,MAX(MIN(AN129-VLOOKUP("Apto en campo: "&$B129,Tabla_Ventajas,3,FALSE)-Tablas!$O281-2*Tablas!$Q281,3),1))`  *(cached: 0)*
+- `N129` = `=IF(ISNA(AP129),0,MAX(MIN(AP129-VLOOKUP("Apto en campo: "&$B129,Tabla_Ventajas,3,FALSE)-Tablas!$O281-2*Tablas!$Q281,3),1))`  *(cached: 0)*
+- `P129` = `=IF(ISNA(AR129),0,MAX(MIN(AR129-VLOOKUP("Apto en campo: "&$B129,Tabla_Ventajas,3,FALSE)-Tablas!$O281-2*Tablas!$Q281,3),1))`  *(cached: 0)*
+- `R129` = `=IF(ISNA(AT129),0,MAX(MIN(AT129-VLOOKUP("Apto en campo: "&$B129,Tabla_Ventajas,3,FALSE)-Tablas!$O281-2*Tablas!$Q281,3),1))`  *(cached: 0)*
+- `T129` = `=IF(J129=0,0,TRUNC(K129/J129,0))+IF(L129=0,0,TRUNC(M129/L129,0))+IF(N129=0,0,TRUNC(O129/N129,0))+IF(P129=0,0,TRUNC(Q129/P129,0))+IF(R129=0,0,TRUNC(S129/R129,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF129,0)`  *(cached: 0)*
+- `U129`..`U179` (x51: U129, U130, U131, U132, U133, U134, U135, U136...) = `=MIN(VLOOKUP($H129,Tabla_Características,5,0)*(1+W129)+10*Con.TodasMaterias+10*X129,100)`  *(cached: 0)*
+- `V129`..`V184` (x56: V129, V130, V131, V132, V133, V134, V135, V136...) = `=IF(ISNA(HLOOKUP($E129,Bonos_Cat_Base,2,FALSE)),0,HLOOKUP($E129,Bonos_Cat_Base,2,FALSE))+Tablas!$X281*Nivel_Total+10*Y129`  *(cached: 0)*
+- `AA129` = `=IF(AND(T129<5,Tablas!G$310=0),-30,0)+T129+U129+V129+Z129+IF(I129="",0,40)+Mod_ATA+Mod_Fisico+AD129+IF(Personalización!$E$12="Como Base (no oficial)",0,AF129)`  *(cached: -30)*
+- `AB129` = `=IF(AA129="-",0,IF(AA129>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD129` = `=MAX('Tablas psiquica'!AH53,'Tablas psiquica'!AH55)`  *(cached: 0)*
+- `AE129` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E129,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E129,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E129,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E129,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E129,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF129` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI129,AJ129),AND(NOT(AI129),NOT(AJ129))),LEFT(AG129,2)+LEFT(AH129,2),IF(AND(AI129,NOT(AJ129)),LEFT(AH129,2),0))),0)`  *(cached: 0)*
+- `AG129`..`AG179` (x51: AG129, AG130, AG131, AG132, AG133, AG134, AG135, AG136...) = `=HLOOKUP(Region&ClaseSocial,Tabla_RaicesCulturales,Tablas!F142,FALSE)`  *(cached: '#N/A')*
+- `AH129` = `=IF(AND(E129="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E129=Personalización!$E$15,VLOOKUP(E129,Tablas!$L$136:$M$137,2,FALSE),IF(E129=Personalización!$E$16,VLOOKUP(E129,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI129` = `=OR(ISNUMBER(FIND("(",AG129)),ISNUMBER(FIND("(",AH129)))`  *(cached: False)*
+- `AJ129` = `=AND(NOT(I129=""),OR(ISNUMBER(SEARCH(I129,AG129)),ISNUMBER(SEARCH(I129,AH129))))`  *(cached: False)*
+- `AL129` = `=IF(ISNUMBER(MATCH("Coste"&$E129,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E129,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN129` = `=IF(ISNUMBER(MATCH("Coste"&$E129,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E129,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP129` = `=IF(ISNUMBER(MATCH("Coste"&$E129,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E129,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR129` = `=IF(ISNUMBER(MATCH("Coste"&$E129,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E129,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT129` = `=IF(ISNUMBER(MATCH("Coste"&$E129,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E129,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B129,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU129` = `=IF(AND($AF$126,OR(AG129<>0,AH129<>0)),E129&" "&IF(AND(ISNUMBER(AG129),ISNUMBER(VALUE(AH129))),AG129+AH129,IF(AH129<>0,VALUE(AH129)&", "&E129&" ","")&SUBSTITUTE(AG129,E129&" ",""))&", ","")`  *(cached: '#N/A')*
+- `B130`..`B179` (x44: B130, B131, B132, B133, B134, B135, B137, B138...) = `=B129`  *(cached: 'Atléticas')*
+- `J130` = `=IF(ISNA(AL130),0,MAX(MIN(AL130-VLOOKUP("Apto en campo: "&$B130,Tabla_Ventajas,3,FALSE)-Tablas!$O282-2*Tablas!$Q282,3),1))`  *(cached: 0)*
+- `L130` = `=IF(ISNA(AN130),0,MAX(MIN(AN130-VLOOKUP("Apto en campo: "&$B130,Tabla_Ventajas,3,FALSE)-Tablas!$O282-2*Tablas!$Q282,3),1))`  *(cached: 0)*
+- `N130` = `=IF(ISNA(AP130),0,MAX(MIN(AP130-VLOOKUP("Apto en campo: "&$B130,Tabla_Ventajas,3,FALSE)-Tablas!$O282-2*Tablas!$Q282,3),1))`  *(cached: 0)*
+- `P130` = `=IF(ISNA(AR130),0,MAX(MIN(AR130-VLOOKUP("Apto en campo: "&$B130,Tabla_Ventajas,3,FALSE)-Tablas!$O282-2*Tablas!$Q282,3),1))`  *(cached: 0)*
+- `R130` = `=IF(ISNA(AT130),0,MAX(MIN(AT130-VLOOKUP("Apto en campo: "&$B130,Tabla_Ventajas,3,FALSE)-Tablas!$O282-2*Tablas!$Q282,3),1))`  *(cached: 0)*
+- `T130` = `=IF(J130=0,0,TRUNC(K130/J130,0))+IF(L130=0,0,TRUNC(M130/L130,0))+IF(N130=0,0,TRUNC(O130/N130,0))+IF(P130=0,0,TRUNC(Q130/P130,0))+IF(R130=0,0,TRUNC(S130/R130,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF130,0)`  *(cached: 0)*
+- `AA130` = `=IF(AND(T130<5,Tablas!G$310=0),-30,0)+T130+U130+V130+Z130+IF(I130="",0,40)+Mod_ATA+Mod_Fisico+AD130+IF(Personalización!$E$12="Como Base (no oficial)",0,AF130)`  *(cached: -30)*
+- `AB130` = `=IF(AA130="-",0,IF(AA130>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD130`..`AD135` (x5: AD130, AD131, AD132, AD133, AD135) = `='Tablas psiquica'!$AH$55`  *(cached: 0)*
+- `AE130` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E130,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E130,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E130,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E130,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E130,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF130` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI130,AJ130),AND(NOT(AI130),NOT(AJ130))),LEFT(AG130,2)+LEFT(AH130,2),IF(AND(AI130,NOT(AJ130)),LEFT(AH130,2),0))),0)`  *(cached: 0)*
+- `AH130` = `=IF(AND(E130="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E130=Personalización!$E$15,VLOOKUP(E130,Tablas!$L$136:$M$137,2,FALSE),IF(E130=Personalización!$E$16,VLOOKUP(E130,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI130` = `=OR(ISNUMBER(FIND("(",AG130)),ISNUMBER(FIND("(",AH130)))`  *(cached: False)*
+- `AJ130` = `=AND(NOT(I130=""),OR(ISNUMBER(SEARCH(I130,AG130)),ISNUMBER(SEARCH(I130,AH130))))`  *(cached: False)*
+- `AL130` = `=IF(ISNUMBER(MATCH("Coste"&$E130,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E130,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN130` = `=IF(ISNUMBER(MATCH("Coste"&$E130,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E130,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP130` = `=IF(ISNUMBER(MATCH("Coste"&$E130,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E130,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR130` = `=IF(ISNUMBER(MATCH("Coste"&$E130,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E130,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT130` = `=IF(ISNUMBER(MATCH("Coste"&$E130,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E130,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B130,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU130` = `=IF(AND($AF$126,OR(AG130<>0,AH130<>0)),E130&" "&IF(AND(ISNUMBER(AG130),ISNUMBER(VALUE(AH130))),AG130+AH130,IF(AH130<>0,VALUE(AH130)&", "&E130&" ","")&SUBSTITUTE(AG130,E130&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J131` = `=IF(ISNA(AL131),0,MAX(MIN(AL131-VLOOKUP("Apto en campo: "&$B131,Tabla_Ventajas,3,FALSE)-Tablas!$O283-2*Tablas!$Q283,3),1))`  *(cached: 0)*
+- `L131` = `=IF(ISNA(AN131),0,MAX(MIN(AN131-VLOOKUP("Apto en campo: "&$B131,Tabla_Ventajas,3,FALSE)-Tablas!$O283-2*Tablas!$Q283,3),1))`  *(cached: 0)*
+- `N131` = `=IF(ISNA(AP131),0,MAX(MIN(AP131-VLOOKUP("Apto en campo: "&$B131,Tabla_Ventajas,3,FALSE)-Tablas!$O283-2*Tablas!$Q283,3),1))`  *(cached: 0)*
+- `P131` = `=IF(ISNA(AR131),0,MAX(MIN(AR131-VLOOKUP("Apto en campo: "&$B131,Tabla_Ventajas,3,FALSE)-Tablas!$O283-2*Tablas!$Q283,3),1))`  *(cached: 0)*
+- `R131` = `=IF(ISNA(AT131),0,MAX(MIN(AT131-VLOOKUP("Apto en campo: "&$B131,Tabla_Ventajas,3,FALSE)-Tablas!$O283-2*Tablas!$Q283,3),1))`  *(cached: 0)*
+- `T131` = `=IF(J131=0,0,TRUNC(K131/J131,0))+IF(L131=0,0,TRUNC(M131/L131,0))+IF(N131=0,0,TRUNC(O131/N131,0))+IF(P131=0,0,TRUNC(Q131/P131,0))+IF(R131=0,0,TRUNC(S131/R131,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF131,0)`  *(cached: 0)*
+- `AA131` = `=IF(AND(T131<5,Tablas!G$310=0),-30,0)+T131+U131+V131+Z131+IF(I131="",0,40)+Mod_ATA+Mod_Fisico+AD131+IF(Personalización!$E$12="Como Base (no oficial)",0,AF131)`  *(cached: -30)*
+- `AB131` = `=IF(AA131="-",0,IF(AA131>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE131` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E131,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E131,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E131,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E131,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E131,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF131` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI131,AJ131),AND(NOT(AI131),NOT(AJ131))),LEFT(AG131,2)+LEFT(AH131,2),IF(AND(AI131,NOT(AJ131)),LEFT(AH131,2),0))),0)`  *(cached: 0)*
+- `AH131` = `=IF(AND(E131="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E131=Personalización!$E$15,VLOOKUP(E131,Tablas!$L$136:$M$137,2,FALSE),IF(E131=Personalización!$E$16,VLOOKUP(E131,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI131` = `=OR(ISNUMBER(FIND("(",AG131)),ISNUMBER(FIND("(",AH131)))`  *(cached: False)*
+- `AJ131` = `=AND(NOT(I131=""),OR(ISNUMBER(SEARCH(I131,AG131)),ISNUMBER(SEARCH(I131,AH131))))`  *(cached: False)*
+- `AL131` = `=IF(ISNUMBER(MATCH("Coste"&$E131,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E131,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN131` = `=IF(ISNUMBER(MATCH("Coste"&$E131,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E131,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP131` = `=IF(ISNUMBER(MATCH("Coste"&$E131,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E131,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR131` = `=IF(ISNUMBER(MATCH("Coste"&$E131,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E131,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT131` = `=IF(ISNUMBER(MATCH("Coste"&$E131,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E131,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B131,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU131` = `=IF(AND($AF$126,OR(AG131<>0,AH131<>0)),E131&" "&IF(AND(ISNUMBER(AG131),ISNUMBER(VALUE(AH131))),AG131+AH131,IF(AH131<>0,VALUE(AH131)&", "&E131&" ","")&SUBSTITUTE(AG131,E131&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J132` = `=IF(ISNA(AL132),0,MAX(MIN(AL132-VLOOKUP("Apto en campo: "&$B132,Tabla_Ventajas,3,FALSE)-Tablas!$O284-2*Tablas!$Q284,3),1))`  *(cached: 0)*
+- `L132` = `=IF(ISNA(AN132),0,MAX(MIN(AN132-VLOOKUP("Apto en campo: "&$B132,Tabla_Ventajas,3,FALSE)-Tablas!$O284-2*Tablas!$Q284,3),1))`  *(cached: 0)*
+- `N132` = `=IF(ISNA(AP132),0,MAX(MIN(AP132-VLOOKUP("Apto en campo: "&$B132,Tabla_Ventajas,3,FALSE)-Tablas!$O284-2*Tablas!$Q284,3),1))`  *(cached: 0)*
+- `P132` = `=IF(ISNA(AR132),0,MAX(MIN(AR132-VLOOKUP("Apto en campo: "&$B132,Tabla_Ventajas,3,FALSE)-Tablas!$O284-2*Tablas!$Q284,3),1))`  *(cached: 0)*
+- `R132` = `=IF(ISNA(AT132),0,MAX(MIN(AT132-VLOOKUP("Apto en campo: "&$B132,Tabla_Ventajas,3,FALSE)-Tablas!$O284-2*Tablas!$Q284,3),1))`  *(cached: 0)*
+- `T132` = `=IF(J132=0,0,TRUNC(K132/J132,0))+IF(L132=0,0,TRUNC(M132/L132,0))+IF(N132=0,0,TRUNC(O132/N132,0))+IF(P132=0,0,TRUNC(Q132/P132,0))+IF(R132=0,0,TRUNC(S132/R132,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF132,0)`  *(cached: 0)*
+- `AA132` = `=IF(AND(T132<5,Tablas!G$310=0),-30,0)+T132+U132+V132+Z132+IF(I132="",0,40)+Mod_ATA+Mod_Fisico+AD132+IF(Personalización!$E$12="Como Base (no oficial)",0,AF132)`  *(cached: -30)*
+- `AB132` = `=IF(AA132="-",0,IF(AA132>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE132` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E132,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E132,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E132,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E132,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E132,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF132` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI132,AJ132),AND(NOT(AI132),NOT(AJ132))),LEFT(AG132,2)+LEFT(AH132,2),IF(AND(AI132,NOT(AJ132)),LEFT(AH132,2),0))),0)`  *(cached: 0)*
+- `AH132` = `=IF(AND(E132="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E132=Personalización!$E$15,VLOOKUP(E132,Tablas!$L$136:$M$137,2,FALSE),IF(E132=Personalización!$E$16,VLOOKUP(E132,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI132` = `=OR(ISNUMBER(FIND("(",AG132)),ISNUMBER(FIND("(",AH132)))`  *(cached: False)*
+- `AJ132` = `=AND(NOT(I132=""),OR(ISNUMBER(SEARCH(I132,AG132)),ISNUMBER(SEARCH(I132,AH132))))`  *(cached: False)*
+- `AL132` = `=IF(ISNUMBER(MATCH("Coste"&$E132,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E132,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN132` = `=IF(ISNUMBER(MATCH("Coste"&$E132,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E132,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP132` = `=IF(ISNUMBER(MATCH("Coste"&$E132,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E132,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR132` = `=IF(ISNUMBER(MATCH("Coste"&$E132,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E132,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT132` = `=IF(ISNUMBER(MATCH("Coste"&$E132,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E132,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B132,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU132` = `=IF(AND($AF$126,OR(AG132<>0,AH132<>0)),E132&" "&IF(AND(ISNUMBER(AG132),ISNUMBER(VALUE(AH132))),AG132+AH132,IF(AH132<>0,VALUE(AH132)&", "&E132&" ","")&SUBSTITUTE(AG132,E132&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J133` = `=IF(ISNA(AL133),0,MAX(MIN(AL133-VLOOKUP("Apto en campo: "&$B133,Tabla_Ventajas,3,FALSE)-Tablas!$O285-2*Tablas!$Q285,3),1))`  *(cached: 0)*
+- `L133` = `=IF(ISNA(AN133),0,MAX(MIN(AN133-VLOOKUP("Apto en campo: "&$B133,Tabla_Ventajas,3,FALSE)-Tablas!$O285-2*Tablas!$Q285,3),1))`  *(cached: 0)*
+- `N133` = `=IF(ISNA(AP133),0,MAX(MIN(AP133-VLOOKUP("Apto en campo: "&$B133,Tabla_Ventajas,3,FALSE)-Tablas!$O285-2*Tablas!$Q285,3),1))`  *(cached: 0)*
+- `P133` = `=IF(ISNA(AR133),0,MAX(MIN(AR133-VLOOKUP("Apto en campo: "&$B133,Tabla_Ventajas,3,FALSE)-Tablas!$O285-2*Tablas!$Q285,3),1))`  *(cached: 0)*
+- `R133` = `=IF(ISNA(AT133),0,MAX(MIN(AT133-VLOOKUP("Apto en campo: "&$B133,Tabla_Ventajas,3,FALSE)-Tablas!$O285-2*Tablas!$Q285,3),1))`  *(cached: 0)*
+- `T133` = `=IF(J133=0,0,TRUNC(K133/J133,0))+IF(L133=0,0,TRUNC(M133/L133,0))+IF(N133=0,0,TRUNC(O133/N133,0))+IF(P133=0,0,TRUNC(Q133/P133,0))+IF(R133=0,0,TRUNC(S133/R133,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF133,0)`  *(cached: 0)*
+- `AA133` = `=IF(AND(T133<5,Tablas!G$310=0),-30,0)+T133+U133+V133+Z133+IF(I133="",0,40)+Mod_ATA+Mod_Fisico+AD133+IF(Personalización!$E$12="Como Base (no oficial)",0,AF133)`  *(cached: -30)*
+- `AB133` = `=IF(AA133="-",0,IF(AA133>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE133` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E133,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E133,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E133,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E133,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E133,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF133` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI133,AJ133),AND(NOT(AI133),NOT(AJ133))),LEFT(AG133,2)+LEFT(AH133,2),IF(AND(AI133,NOT(AJ133)),LEFT(AH133,2),0))),0)`  *(cached: 0)*
+- `AH133` = `=IF(AND(E133="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E133=Personalización!$E$15,VLOOKUP(E133,Tablas!$L$136:$M$137,2,FALSE),IF(E133=Personalización!$E$16,VLOOKUP(E133,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI133` = `=OR(ISNUMBER(FIND("(",AG133)),ISNUMBER(FIND("(",AH133)))`  *(cached: False)*
+- `AJ133` = `=AND(NOT(I133=""),OR(ISNUMBER(SEARCH(I133,AG133)),ISNUMBER(SEARCH(I133,AH133))))`  *(cached: False)*
+- `AL133` = `=IF(ISNUMBER(MATCH("Coste"&$E133,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E133,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN133` = `=IF(ISNUMBER(MATCH("Coste"&$E133,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E133,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP133` = `=IF(ISNUMBER(MATCH("Coste"&$E133,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E133,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR133` = `=IF(ISNUMBER(MATCH("Coste"&$E133,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E133,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT133` = `=IF(ISNUMBER(MATCH("Coste"&$E133,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E133,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B133,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU133` = `=IF(AND($AF$126,OR(AG133<>0,AH133<>0)),E133&" "&IF(AND(ISNUMBER(AG133),ISNUMBER(VALUE(AH133))),AG133+AH133,IF(AH133<>0,VALUE(AH133)&", "&E133&" ","")&SUBSTITUTE(AG133,E133&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J134` = `=IF(ISNA(AL134),0,MAX(MIN(AL134-VLOOKUP("Apto en campo: "&$B134,Tabla_Ventajas,3,FALSE)-Tablas!$O286-2*Tablas!$Q286,3),1))`  *(cached: 0)*
+- `L134` = `=IF(ISNA(AN134),0,MAX(MIN(AN134-VLOOKUP("Apto en campo: "&$B134,Tabla_Ventajas,3,FALSE)-Tablas!$O286-2*Tablas!$Q286,3),1))`  *(cached: 0)*
+- `N134` = `=IF(ISNA(AP134),0,MAX(MIN(AP134-VLOOKUP("Apto en campo: "&$B134,Tabla_Ventajas,3,FALSE)-Tablas!$O286-2*Tablas!$Q286,3),1))`  *(cached: 0)*
+- `P134` = `=IF(ISNA(AR134),0,MAX(MIN(AR134-VLOOKUP("Apto en campo: "&$B134,Tabla_Ventajas,3,FALSE)-Tablas!$O286-2*Tablas!$Q286,3),1))`  *(cached: 0)*
+- `R134` = `=IF(ISNA(AT134),0,MAX(MIN(AT134-VLOOKUP("Apto en campo: "&$B134,Tabla_Ventajas,3,FALSE)-Tablas!$O286-2*Tablas!$Q286,3),1))`  *(cached: 0)*
+- `T134` = `=IF(J134=0,0,TRUNC(K134/J134,0))+IF(L134=0,0,TRUNC(M134/L134,0))+IF(N134=0,0,TRUNC(O134/N134,0))+IF(P134=0,0,TRUNC(Q134/P134,0))+IF(R134=0,0,TRUNC(S134/R134,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF134,0)`  *(cached: 0)*
+- `AA134` = `=IF(AND(T134<5,Tablas!G$310=0),-30,0)+T134+U134+V134+Z134+IF(I134="",0,40)+Mod_ATA+Mod_Fisico+AD134+IF(Personalización!$E$12="Como Base (no oficial)",0,AF134)`  *(cached: -30)*
+- `AB134` = `=IF(AA134="-",0,IF(AA134>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD134` = `=MAX('Tablas psiquica'!AH52,'Tablas psiquica'!$AH$55)`  *(cached: 0)*
+- `AE134` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E134,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E134,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E134,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E134,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E134,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF134` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI134,AJ134),AND(NOT(AI134),NOT(AJ134))),LEFT(AG134,2)+LEFT(AH134,2),IF(AND(AI134,NOT(AJ134)),LEFT(AH134,2),0))),0)`  *(cached: 0)*
+- `AH134` = `=IF(AND(E134="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E134=Personalización!$E$15,VLOOKUP(E134,Tablas!$L$136:$M$137,2,FALSE),IF(E134=Personalización!$E$16,VLOOKUP(E134,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI134` = `=OR(ISNUMBER(FIND("(",AG134)),ISNUMBER(FIND("(",AH134)))`  *(cached: False)*
+- `AJ134` = `=AND(NOT(I134=""),OR(ISNUMBER(SEARCH(I134,AG134)),ISNUMBER(SEARCH(I134,AH134))))`  *(cached: False)*
+- `AL134` = `=IF(ISNUMBER(MATCH("Coste"&$E134,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E134,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN134` = `=IF(ISNUMBER(MATCH("Coste"&$E134,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E134,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP134` = `=IF(ISNUMBER(MATCH("Coste"&$E134,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E134,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR134` = `=IF(ISNUMBER(MATCH("Coste"&$E134,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E134,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT134` = `=IF(ISNUMBER(MATCH("Coste"&$E134,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E134,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B134,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU134` = `=IF(AND($AF$126,OR(AG134<>0,AH134<>0)),E134&" "&IF(AND(ISNUMBER(AG134),ISNUMBER(VALUE(AH134))),AG134+AH134,IF(AH134<>0,VALUE(AH134)&", "&E134&" ","")&SUBSTITUTE(AG134,E134&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J135` = `=IF(ISNA(AL135),0,MAX(MIN(AL135-VLOOKUP("Apto en campo: "&$B135,Tabla_Ventajas,3,FALSE)-Tablas!$O287-2*Tablas!$Q287,3),1))`  *(cached: 0)*
+- `L135` = `=IF(ISNA(AN135),0,MAX(MIN(AN135-VLOOKUP("Apto en campo: "&$B135,Tabla_Ventajas,3,FALSE)-Tablas!$O287-2*Tablas!$Q287,3),1))`  *(cached: 0)*
+- `N135` = `=IF(ISNA(AP135),0,MAX(MIN(AP135-VLOOKUP("Apto en campo: "&$B135,Tabla_Ventajas,3,FALSE)-Tablas!$O287-2*Tablas!$Q287,3),1))`  *(cached: 0)*
+- `P135` = `=IF(ISNA(AR135),0,MAX(MIN(AR135-VLOOKUP("Apto en campo: "&$B135,Tabla_Ventajas,3,FALSE)-Tablas!$O287-2*Tablas!$Q287,3),1))`  *(cached: 0)*
+- `R135` = `=IF(ISNA(AT135),0,MAX(MIN(AT135-VLOOKUP("Apto en campo: "&$B135,Tabla_Ventajas,3,FALSE)-Tablas!$O287-2*Tablas!$Q287,3),1))`  *(cached: 0)*
+- `T135` = `=IF(J135=0,0,TRUNC(K135/J135,0))+IF(L135=0,0,TRUNC(M135/L135,0))+IF(N135=0,0,TRUNC(O135/N135,0))+IF(P135=0,0,TRUNC(Q135/P135,0))+IF(R135=0,0,TRUNC(S135/R135,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF135,0)`  *(cached: 0)*
+- `AA135` = `=IF(AND(T135<5,Tablas!G$310=0),-30,0)+T135+U135+V135+Z135+IF(I135="",0,40)+Mod_ATA+Mod_Fisico+AD135+IF(Personalización!$E$12="Como Base (no oficial)",0,AF135)`  *(cached: -30)*
+- `AB135` = `=IF(AA135="-",0,IF(AA135>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE135` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E135,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E135,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E135,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E135,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E135,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF135` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI135,AJ135),AND(NOT(AI135),NOT(AJ135))),LEFT(AG135,2)+LEFT(AH135,2),IF(AND(AI135,NOT(AJ135)),LEFT(AH135,2),0))),0)`  *(cached: 0)*
+- `AH135` = `=IF(AND(E135="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E135=Personalización!$E$15,VLOOKUP(E135,Tablas!$L$136:$M$137,2,FALSE),IF(E135=Personalización!$E$16,VLOOKUP(E135,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI135` = `=OR(ISNUMBER(FIND("(",AG135)),ISNUMBER(FIND("(",AH135)))`  *(cached: False)*
+- `AJ135` = `=AND(NOT(I135=""),OR(ISNUMBER(SEARCH(I135,AG135)),ISNUMBER(SEARCH(I135,AH135))))`  *(cached: False)*
+- `AL135` = `=IF(ISNUMBER(MATCH("Coste"&$E135,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E135,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN135` = `=IF(ISNUMBER(MATCH("Coste"&$E135,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E135,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP135` = `=IF(ISNUMBER(MATCH("Coste"&$E135,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E135,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR135` = `=IF(ISNUMBER(MATCH("Coste"&$E135,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E135,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT135` = `=IF(ISNUMBER(MATCH("Coste"&$E135,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E135,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B135,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU135` = `=IF(AND($AF$126,OR(AG135<>0,AH135<>0)),E135&" "&IF(AND(ISNUMBER(AG135),ISNUMBER(VALUE(AH135))),AG135+AH135,IF(AH135<>0,VALUE(AH135)&", "&E135&" ","")&SUBSTITUTE(AG135,E135&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J136` = `=IF(ISNA(AL136),0,MAX(MIN(AL136-VLOOKUP("Apto en campo: "&$B136,Tabla_Ventajas,3,FALSE)-Tablas!$O288-2*Tablas!$Q288,3),1))`  *(cached: 0)*
+- `L136` = `=IF(ISNA(AN136),0,MAX(MIN(AN136-VLOOKUP("Apto en campo: "&$B136,Tabla_Ventajas,3,FALSE)-Tablas!$O288-2*Tablas!$Q288,3),1))`  *(cached: 0)*
+- `N136` = `=IF(ISNA(AP136),0,MAX(MIN(AP136-VLOOKUP("Apto en campo: "&$B136,Tabla_Ventajas,3,FALSE)-Tablas!$O288-2*Tablas!$Q288,3),1))`  *(cached: 0)*
+- `P136` = `=IF(ISNA(AR136),0,MAX(MIN(AR136-VLOOKUP("Apto en campo: "&$B136,Tabla_Ventajas,3,FALSE)-Tablas!$O288-2*Tablas!$Q288,3),1))`  *(cached: 0)*
+- `R136` = `=IF(ISNA(AT136),0,MAX(MIN(AT136-VLOOKUP("Apto en campo: "&$B136,Tabla_Ventajas,3,FALSE)-Tablas!$O288-2*Tablas!$Q288,3),1))`  *(cached: 0)*
+- `T136` = `=IF(J136=0,0,TRUNC(K136/J136,0))+IF(L136=0,0,TRUNC(M136/L136,0))+IF(N136=0,0,TRUNC(O136/N136,0))+IF(P136=0,0,TRUNC(Q136/P136,0))+IF(R136=0,0,TRUNC(S136/R136,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF136,0)`  *(cached: 0)*
+- `AA136` = `=IF(AND(T136<5,Tablas!G$310=0),-30,0)+T136+U136+V136+Z136+IF(I136="",0,40)+Mod_ATA+AD136+IF(Personalización!$E$12="Como Base (no oficial)",0,AF136)`  *(cached: -30)*
+- `AB136` = `=IF(AA136="-",0,IF(AA136>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD136` = `=Tablas!$K$1896`  *(cached: 0)*
+- `AE136` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E136,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E136,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E136,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E136,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E136,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF136` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI136,AJ136),AND(NOT(AI136),NOT(AJ136))),LEFT(AG136,2)+LEFT(AH136,2),IF(AND(AI136,NOT(AJ136)),LEFT(AH136,2),0))),0)`  *(cached: 0)*
+- `AH136` = `=IF(AND(E136="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E136=Personalización!$E$15,VLOOKUP(E136,Tablas!$L$136:$M$137,2,FALSE),IF(E136=Personalización!$E$16,VLOOKUP(E136,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI136` = `=OR(ISNUMBER(FIND("(",AG136)),ISNUMBER(FIND("(",AH136)))`  *(cached: False)*
+- `AJ136` = `=AND(NOT(I136=""),OR(ISNUMBER(SEARCH(I136,AG136)),ISNUMBER(SEARCH(I136,AH136))))`  *(cached: False)*
+- `AL136` = `=IF(ISNUMBER(MATCH("Coste"&$E136,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E136,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN136` = `=IF(ISNUMBER(MATCH("Coste"&$E136,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E136,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP136` = `=IF(ISNUMBER(MATCH("Coste"&$E136,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E136,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR136` = `=IF(ISNUMBER(MATCH("Coste"&$E136,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E136,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT136` = `=IF(ISNUMBER(MATCH("Coste"&$E136,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E136,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B136,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU136` = `=IF(AND($AF$126,OR(AG136<>0,AH136<>0)),E136&" "&IF(AND(ISNUMBER(AG136),ISNUMBER(VALUE(AH136))),AG136+AH136,IF(AH136<>0,VALUE(AH136)&", "&E136&" ","")&SUBSTITUTE(AG136,E136&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J137` = `=IF(ISNA(AL137),0,MAX(MIN(AL137-VLOOKUP("Apto en campo: "&$B137,Tabla_Ventajas,3,FALSE)-Tablas!$O289-2*Tablas!$Q289,3),1))`  *(cached: 0)*
+- `L137` = `=IF(ISNA(AN137),0,MAX(MIN(AN137-VLOOKUP("Apto en campo: "&$B137,Tabla_Ventajas,3,FALSE)-Tablas!$O289-2*Tablas!$Q289,3),1))`  *(cached: 0)*
+- `N137` = `=IF(ISNA(AP137),0,MAX(MIN(AP137-VLOOKUP("Apto en campo: "&$B137,Tabla_Ventajas,3,FALSE)-Tablas!$O289-2*Tablas!$Q289,3),1))`  *(cached: 0)*
+- `P137` = `=IF(ISNA(AR137),0,MAX(MIN(AR137-VLOOKUP("Apto en campo: "&$B137,Tabla_Ventajas,3,FALSE)-Tablas!$O289-2*Tablas!$Q289,3),1))`  *(cached: 0)*
+- `R137` = `=IF(ISNA(AT137),0,MAX(MIN(AT137-VLOOKUP("Apto en campo: "&$B137,Tabla_Ventajas,3,FALSE)-Tablas!$O289-2*Tablas!$Q289,3),1))`  *(cached: 0)*
+- `T137` = `=IF(J137=0,0,TRUNC(K137/J137,0))+IF(L137=0,0,TRUNC(M137/L137,0))+IF(N137=0,0,TRUNC(O137/N137,0))+IF(P137=0,0,TRUNC(Q137/P137,0))+IF(R137=0,0,TRUNC(S137/R137,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF137,0)`  *(cached: 0)*
+- `AA137` = `=IF(AND(T137<5,Tablas!G$310=0),-30,0)+T137+U137+V137+Z137+IF(I137="",0,40)+Mod_ATA+AD137+IF(Personalización!$E$12="Como Base (no oficial)",0,AF137)`  *(cached: -30)*
+- `AB137` = `=IF(AA137="-",0,IF(AA137>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD137` = `=Tablas!$K$1860`  *(cached: 0)*
+- `AE137` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E137,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E137,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E137,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E137,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E137,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF137` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI137,AJ137),AND(NOT(AI137),NOT(AJ137))),LEFT(AG137,2)+LEFT(AH137,2),IF(AND(AI137,NOT(AJ137)),LEFT(AH137,2),0))),0)`  *(cached: 0)*
+- `AH137` = `=IF(AND(E137="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E137=Personalización!$E$15,VLOOKUP(E137,Tablas!$L$136:$M$137,2,FALSE),IF(E137=Personalización!$E$16,VLOOKUP(E137,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI137` = `=OR(ISNUMBER(FIND("(",AG137)),ISNUMBER(FIND("(",AH137)))`  *(cached: False)*
+- `AJ137` = `=AND(NOT(I137=""),OR(ISNUMBER(SEARCH(I137,AG137)),ISNUMBER(SEARCH(I137,AH137))))`  *(cached: False)*
+- `AL137` = `=IF(ISNUMBER(MATCH("Coste"&$E137,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E137,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN137` = `=IF(ISNUMBER(MATCH("Coste"&$E137,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E137,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP137` = `=IF(ISNUMBER(MATCH("Coste"&$E137,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E137,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR137` = `=IF(ISNUMBER(MATCH("Coste"&$E137,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E137,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT137` = `=IF(ISNUMBER(MATCH("Coste"&$E137,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E137,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B137,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU137` = `=IF(AND($AF$126,OR(AG137<>0,AH137<>0)),E137&" "&IF(AND(ISNUMBER(AG137),ISNUMBER(VALUE(AH137))),AG137+AH137,IF(AH137<>0,VALUE(AH137)&", "&E137&" ","")&SUBSTITUTE(AG137,E137&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J138` = `=IF(ISNA(AL138),0,MAX(MIN(AL138-VLOOKUP("Apto en campo: "&$B138,Tabla_Ventajas,3,FALSE)-Tablas!$O290-2*Tablas!$Q290,3),1))`  *(cached: 0)*
+- `L138` = `=IF(ISNA(AN138),0,MAX(MIN(AN138-VLOOKUP("Apto en campo: "&$B138,Tabla_Ventajas,3,FALSE)-Tablas!$O290-2*Tablas!$Q290,3),1))`  *(cached: 0)*
+- `N138` = `=IF(ISNA(AP138),0,MAX(MIN(AP138-VLOOKUP("Apto en campo: "&$B138,Tabla_Ventajas,3,FALSE)-Tablas!$O290-2*Tablas!$Q290,3),1))`  *(cached: 0)*
+- `P138` = `=IF(ISNA(AR138),0,MAX(MIN(AR138-VLOOKUP("Apto en campo: "&$B138,Tabla_Ventajas,3,FALSE)-Tablas!$O290-2*Tablas!$Q290,3),1))`  *(cached: 0)*
+- `R138` = `=IF(ISNA(AT138),0,MAX(MIN(AT138-VLOOKUP("Apto en campo: "&$B138,Tabla_Ventajas,3,FALSE)-Tablas!$O290-2*Tablas!$Q290,3),1))`  *(cached: 0)*
+- `T138` = `=IF(J138=0,0,TRUNC(K138/J138,0))+IF(L138=0,0,TRUNC(M138/L138,0))+IF(N138=0,0,TRUNC(O138/N138,0))+IF(P138=0,0,TRUNC(Q138/P138,0))+IF(R138=0,0,TRUNC(S138/R138,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF138,0)`  *(cached: 0)*
+- `AA138` = `=IF(AND(T138<5,Tablas!G$310=0),-30,0)+T138+U138+V138+Z138+IF(I138="",0,40)+Mod_ATA+AD138+IF(Personalización!$E$12="Como Base (no oficial)",0,AF138)`  *(cached: -30)*
+- `AB138` = `=IF(AA138="-",0,IF(AA138>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD138` = `=Tablas!$K$1805+Tablas!$K$1871`  *(cached: 0)*
+- `AE138` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E138,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E138,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E138,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E138,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E138,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF138` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI138,AJ138),AND(NOT(AI138),NOT(AJ138))),LEFT(AG138,2)+LEFT(AH138,2),IF(AND(AI138,NOT(AJ138)),LEFT(AH138,2),0))),0)`  *(cached: 0)*
+- `AH138` = `=IF(AND(E138="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E138=Personalización!$E$15,VLOOKUP(E138,Tablas!$L$136:$M$137,2,FALSE),IF(E138=Personalización!$E$16,VLOOKUP(E138,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI138` = `=OR(ISNUMBER(FIND("(",AG138)),ISNUMBER(FIND("(",AH138)))`  *(cached: False)*
+- `AJ138` = `=AND(NOT(I138=""),OR(ISNUMBER(SEARCH(I138,AG138)),ISNUMBER(SEARCH(I138,AH138))))`  *(cached: False)*
+- `AL138` = `=IF(ISNUMBER(MATCH("Coste"&$E138,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E138,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN138` = `=IF(ISNUMBER(MATCH("Coste"&$E138,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E138,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP138` = `=IF(ISNUMBER(MATCH("Coste"&$E138,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E138,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR138` = `=IF(ISNUMBER(MATCH("Coste"&$E138,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E138,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT138` = `=IF(ISNUMBER(MATCH("Coste"&$E138,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E138,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B138,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU138` = `=IF(AND($AF$126,OR(AG138<>0,AH138<>0)),E138&" "&IF(AND(ISNUMBER(AG138),ISNUMBER(VALUE(AH138))),AG138+AH138,IF(AH138<>0,VALUE(AH138)&", "&E138&" ","")&SUBSTITUTE(AG138,E138&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J139` = `=IF(ISNA(AL139),0,MAX(MIN(AL139-VLOOKUP("Apto en campo: "&$B139,Tabla_Ventajas,3,FALSE)-Tablas!$O291-2*Tablas!$Q291,3),1))`  *(cached: 0)*
+- `L139` = `=IF(ISNA(AN139),0,MAX(MIN(AN139-VLOOKUP("Apto en campo: "&$B139,Tabla_Ventajas,3,FALSE)-Tablas!$O291-2*Tablas!$Q291,3),1))`  *(cached: 0)*
+- `N139` = `=IF(ISNA(AP139),0,MAX(MIN(AP139-VLOOKUP("Apto en campo: "&$B139,Tabla_Ventajas,3,FALSE)-Tablas!$O291-2*Tablas!$Q291,3),1))`  *(cached: 0)*
+- `P139` = `=IF(ISNA(AR139),0,MAX(MIN(AR139-VLOOKUP("Apto en campo: "&$B139,Tabla_Ventajas,3,FALSE)-Tablas!$O291-2*Tablas!$Q291,3),1))`  *(cached: 0)*
+- `R139` = `=IF(ISNA(AT139),0,MAX(MIN(AT139-VLOOKUP("Apto en campo: "&$B139,Tabla_Ventajas,3,FALSE)-Tablas!$O291-2*Tablas!$Q291,3),1))`  *(cached: 0)*
+- `T139` = `=IF(J139=0,0,TRUNC(K139/J139,0))+IF(L139=0,0,TRUNC(M139/L139,0))+IF(N139=0,0,TRUNC(O139/N139,0))+IF(P139=0,0,TRUNC(Q139/P139,0))+IF(R139=0,0,TRUNC(S139/R139,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF139,0)`  *(cached: 0)*
+- `AA139` = `=IF(AND(T139<5,Tablas!G$310=0),-30,0)+T139+U139+V139+Z139+IF(I139="",0,40)+Mod_ATA+AD139+IF(Personalización!$E$12="Como Base (no oficial)",0,AF139)`  *(cached: -30)*
+- `AB139` = `=IF(AA139="-",0,IF(AA139>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD139` = `=Tablas!$K$1805`  *(cached: 0)*
+- `AE139` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E139,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E139,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E139,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E139,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E139,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF139` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI139,AJ139),AND(NOT(AI139),NOT(AJ139))),LEFT(AG139,2)+LEFT(AH139,2),IF(AND(AI139,NOT(AJ139)),LEFT(AH139,2),0))),0)`  *(cached: 0)*
+- `AH139` = `=IF(AND(E139="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E139=Personalización!$E$15,VLOOKUP(E139,Tablas!$L$136:$M$137,2,FALSE),IF(E139=Personalización!$E$16,VLOOKUP(E139,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI139` = `=OR(ISNUMBER(FIND("(",AG139)),ISNUMBER(FIND("(",AH139)))`  *(cached: False)*
+- `AJ139` = `=AND(NOT(I139=""),OR(ISNUMBER(SEARCH(I139,AG139)),ISNUMBER(SEARCH(I139,AH139))))`  *(cached: False)*
+- `AL139` = `=IF(ISNUMBER(MATCH("Coste"&$E139,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E139,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN139` = `=IF(ISNUMBER(MATCH("Coste"&$E139,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E139,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP139` = `=IF(ISNUMBER(MATCH("Coste"&$E139,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E139,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR139` = `=IF(ISNUMBER(MATCH("Coste"&$E139,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E139,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT139` = `=IF(ISNUMBER(MATCH("Coste"&$E139,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E139,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B139,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU139` = `=IF(AND($AF$126,OR(AG139<>0,AH139<>0)),E139&" "&IF(AND(ISNUMBER(AG139),ISNUMBER(VALUE(AH139))),AG139+AH139,IF(AH139<>0,VALUE(AH139)&", "&E139&" ","")&SUBSTITUTE(AG139,E139&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J140` = `=IF(ISNA(AL140),0,MAX(MIN(AL140-VLOOKUP("Apto en campo: "&$B140,Tabla_Ventajas,3,FALSE)-Tablas!$O292-2*Tablas!$Q292,3),1))`  *(cached: 0)*
+- `L140` = `=IF(ISNA(AN140),0,MAX(MIN(AN140-VLOOKUP("Apto en campo: "&$B140,Tabla_Ventajas,3,FALSE)-Tablas!$O292-2*Tablas!$Q292,3),1))`  *(cached: 0)*
+- `N140` = `=IF(ISNA(AP140),0,MAX(MIN(AP140-VLOOKUP("Apto en campo: "&$B140,Tabla_Ventajas,3,FALSE)-Tablas!$O292-2*Tablas!$Q292,3),1))`  *(cached: 0)*
+- `P140` = `=IF(ISNA(AR140),0,MAX(MIN(AR140-VLOOKUP("Apto en campo: "&$B140,Tabla_Ventajas,3,FALSE)-Tablas!$O292-2*Tablas!$Q292,3),1))`  *(cached: 0)*
+- `R140` = `=IF(ISNA(AT140),0,MAX(MIN(AT140-VLOOKUP("Apto en campo: "&$B140,Tabla_Ventajas,3,FALSE)-Tablas!$O292-2*Tablas!$Q292,3),1))`  *(cached: 0)*
+- `T140` = `=IF(J140=0,0,TRUNC(K140/J140,0))+IF(L140=0,0,TRUNC(M140/L140,0))+IF(N140=0,0,TRUNC(O140/N140,0))+IF(P140=0,0,TRUNC(Q140/P140,0))+IF(R140=0,0,TRUNC(S140/R140,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF140,0)`  *(cached: 0)*
+- `AA140` = `=IF(AND(T140<5,Tablas!G$310=0),-30,0)+T140+U140+V140+Z140+IF(I140="",0,40)+Mod_ATA+AD140+IF(Personalización!$E$12="Como Base (no oficial)",0,AF140)`  *(cached: -30)*
+- `AB140` = `=IF(AA140="-",0,IF(AA140>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE140` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E140,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E140,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E140,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E140,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E140,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF140` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI140,AJ140),AND(NOT(AI140),NOT(AJ140))),LEFT(AG140,2)+LEFT(AH140,2),IF(AND(AI140,NOT(AJ140)),LEFT(AH140,2),0))),0)`  *(cached: 0)*
+- `AH140` = `=IF(AND(E140="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E140=Personalización!$E$15,VLOOKUP(E140,Tablas!$L$136:$M$137,2,FALSE),IF(E140=Personalización!$E$16,VLOOKUP(E140,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI140` = `=OR(ISNUMBER(FIND("(",AG140)),ISNUMBER(FIND("(",AH140)))`  *(cached: False)*
+- `AJ140` = `=AND(NOT(I140=""),OR(ISNUMBER(SEARCH(I140,AG140)),ISNUMBER(SEARCH(I140,AH140))))`  *(cached: False)*
+- `AL140` = `=IF(ISNUMBER(MATCH("Coste"&$E140,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E140,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN140` = `=IF(ISNUMBER(MATCH("Coste"&$E140,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E140,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP140` = `=IF(ISNUMBER(MATCH("Coste"&$E140,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E140,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR140` = `=IF(ISNUMBER(MATCH("Coste"&$E140,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E140,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT140` = `=IF(ISNUMBER(MATCH("Coste"&$E140,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E140,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B140,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU140` = `=IF(AND($AF$126,OR(AG140<>0,AH140<>0)),E140&" "&IF(AND(ISNUMBER(AG140),ISNUMBER(VALUE(AH140))),AG140+AH140,IF(AH140<>0,VALUE(AH140)&", "&E140&" ","")&SUBSTITUTE(AG140,E140&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J141` = `=IF(ISNA(AL141),0,MAX(MIN(AL141-VLOOKUP("Apto en campo: "&$B141,Tabla_Ventajas,3,FALSE)-Tablas!$O293-2*Tablas!$Q293,3),1))`  *(cached: 0)*
+- `L141` = `=IF(ISNA(AN141),0,MAX(MIN(AN141-VLOOKUP("Apto en campo: "&$B141,Tabla_Ventajas,3,FALSE)-Tablas!$O293-2*Tablas!$Q293,3),1))`  *(cached: 0)*
+- `N141` = `=IF(ISNA(AP141),0,MAX(MIN(AP141-VLOOKUP("Apto en campo: "&$B141,Tabla_Ventajas,3,FALSE)-Tablas!$O293-2*Tablas!$Q293,3),1))`  *(cached: 0)*
+- `P141` = `=IF(ISNA(AR141),0,MAX(MIN(AR141-VLOOKUP("Apto en campo: "&$B141,Tabla_Ventajas,3,FALSE)-Tablas!$O293-2*Tablas!$Q293,3),1))`  *(cached: 0)*
+- `R141` = `=IF(ISNA(AT141),0,MAX(MIN(AT141-VLOOKUP("Apto en campo: "&$B141,Tabla_Ventajas,3,FALSE)-Tablas!$O293-2*Tablas!$Q293,3),1))`  *(cached: 0)*
+- `T141` = `=IF(J141=0,0,TRUNC(K141/J141,0))+IF(L141=0,0,TRUNC(M141/L141,0))+IF(N141=0,0,TRUNC(O141/N141,0))+IF(P141=0,0,TRUNC(Q141/P141,0))+IF(R141=0,0,TRUNC(S141/R141,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF141,0)`  *(cached: 0)*
+- `AA141` = `=IF(AND(T141<5,Tablas!G$310=0),-30,0)+T141+U141+V141+Z141+IF(I141="",0,40)+Mod_ATA+AD141+IF(Personalización!$E$12="Como Base (no oficial)",0,AF141)`  *(cached: -30)*
+- `AB141` = `=IF(AA141="-",0,IF(AA141>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE141` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E141,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E141,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E141,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E141,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E141,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF141` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI141,AJ141),AND(NOT(AI141),NOT(AJ141))),LEFT(AG141,2)+LEFT(AH141,2),IF(AND(AI141,NOT(AJ141)),LEFT(AH141,2),0))),0)`  *(cached: 0)*
+- `AH141` = `=IF(AND(E141="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E141=Personalización!$E$15,VLOOKUP(E141,Tablas!$L$136:$M$137,2,FALSE),IF(E141=Personalización!$E$16,VLOOKUP(E141,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI141` = `=OR(ISNUMBER(FIND("(",AG141)),ISNUMBER(FIND("(",AH141)))`  *(cached: False)*
+- `AJ141` = `=AND(NOT(I141=""),OR(ISNUMBER(SEARCH(I141,AG141)),ISNUMBER(SEARCH(I141,AH141))))`  *(cached: False)*
+- `AL141` = `=IF(ISNUMBER(MATCH("Coste"&$E141,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E141,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN141` = `=IF(ISNUMBER(MATCH("Coste"&$E141,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E141,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP141` = `=IF(ISNUMBER(MATCH("Coste"&$E141,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E141,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR141` = `=IF(ISNUMBER(MATCH("Coste"&$E141,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E141,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT141` = `=IF(ISNUMBER(MATCH("Coste"&$E141,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E141,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B141,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU141` = `=IF(AND($AF$126,OR(AG141<>0,AH141<>0)),E141&" "&IF(AND(ISNUMBER(AG141),ISNUMBER(VALUE(AH141))),AG141+AH141,IF(AH141<>0,VALUE(AH141)&", "&E141&" ","")&SUBSTITUTE(AG141,E141&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J142` = `=IF(ISNA(AL142),0,MAX(MIN(AL142-VLOOKUP("Apto en campo: "&$B142,Tabla_Ventajas,3,FALSE)-Tablas!$O294-2*Tablas!$Q294,3),1))`  *(cached: 0)*
+- `L142` = `=IF(ISNA(AN142),0,MAX(MIN(AN142-VLOOKUP("Apto en campo: "&$B142,Tabla_Ventajas,3,FALSE)-Tablas!$O294-2*Tablas!$Q294,3),1))`  *(cached: 0)*
+- `N142` = `=IF(ISNA(AP142),0,MAX(MIN(AP142-VLOOKUP("Apto en campo: "&$B142,Tabla_Ventajas,3,FALSE)-Tablas!$O294-2*Tablas!$Q294,3),1))`  *(cached: 0)*
+- `P142` = `=IF(ISNA(AR142),0,MAX(MIN(AR142-VLOOKUP("Apto en campo: "&$B142,Tabla_Ventajas,3,FALSE)-Tablas!$O294-2*Tablas!$Q294,3),1))`  *(cached: 0)*
+- `R142` = `=IF(ISNA(AT142),0,MAX(MIN(AT142-VLOOKUP("Apto en campo: "&$B142,Tabla_Ventajas,3,FALSE)-Tablas!$O294-2*Tablas!$Q294,3),1))`  *(cached: 0)*
+- `T142` = `=IF(J142=0,0,TRUNC(K142/J142,0))+IF(L142=0,0,TRUNC(M142/L142,0))+IF(N142=0,0,TRUNC(O142/N142,0))+IF(P142=0,0,TRUNC(Q142/P142,0))+IF(R142=0,0,TRUNC(S142/R142,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF142,0)`  *(cached: 0)*
+- `AA142` = `=IF(AND(T142<5,Tablas!G$310=0),-30,0)+T142+U142+V142+Z142+IF(I142="",0,40)+Mod_ATA+AD142+IF(Personalización!$E$12="Como Base (no oficial)",0,AF142)`  *(cached: -30)*
+- `AB142` = `=IF(AA142="-",0,IF(AA142>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE142` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E142,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E142,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E142,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E142,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E142,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF142` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI142,AJ142),AND(NOT(AI142),NOT(AJ142))),LEFT(AG142,2)+LEFT(AH142,2),IF(AND(AI142,NOT(AJ142)),LEFT(AH142,2),0))),0)`  *(cached: 0)*
+- `AH142` = `=IF(AND(E142="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E142=Personalización!$E$15,VLOOKUP(E142,Tablas!$L$136:$M$137,2,FALSE),IF(E142=Personalización!$E$16,VLOOKUP(E142,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI142` = `=OR(ISNUMBER(FIND("(",AG142)),ISNUMBER(FIND("(",AH142)))`  *(cached: False)*
+- `AJ142` = `=AND(NOT(I142=""),OR(ISNUMBER(SEARCH(I142,AG142)),ISNUMBER(SEARCH(I142,AH142))))`  *(cached: False)*
+- `AL142` = `=IF(ISNUMBER(MATCH("Coste"&$E142,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E142,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN142` = `=IF(ISNUMBER(MATCH("Coste"&$E142,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E142,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP142` = `=IF(ISNUMBER(MATCH("Coste"&$E142,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E142,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR142` = `=IF(ISNUMBER(MATCH("Coste"&$E142,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E142,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT142` = `=IF(ISNUMBER(MATCH("Coste"&$E142,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E142,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B142,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU142` = `=IF(AND($AF$126,OR(AG142<>0,AH142<>0)),E142&" "&IF(AND(ISNUMBER(AG142),ISNUMBER(VALUE(AH142))),AG142+AH142,IF(AH142<>0,VALUE(AH142)&", "&E142&" ","")&SUBSTITUTE(AG142,E142&" ",""))&", ","")`  *(cached: '#N/A')*
+- `B143` = `="Perceptivas"`  *(cached: 'Perceptivas')*
+- `J143` = `=IF(ISNA(AL143),0,MAX(MIN(AL143-VLOOKUP("Apto en campo: "&$B143,Tabla_Ventajas,3,FALSE)-Tablas!$O295-2*Tablas!$Q295,3),1))`  *(cached: 0)*
+- `L143` = `=IF(ISNA(AN143),0,MAX(MIN(AN143-VLOOKUP("Apto en campo: "&$B143,Tabla_Ventajas,3,FALSE)-Tablas!$O295-2*Tablas!$Q295,3),1))`  *(cached: 0)*
+- `N143` = `=IF(ISNA(AP143),0,MAX(MIN(AP143-VLOOKUP("Apto en campo: "&$B143,Tabla_Ventajas,3,FALSE)-Tablas!$O295-2*Tablas!$Q295,3),1))`  *(cached: 0)*
+- `P143` = `=IF(ISNA(AR143),0,MAX(MIN(AR143-VLOOKUP("Apto en campo: "&$B143,Tabla_Ventajas,3,FALSE)-Tablas!$O295-2*Tablas!$Q295,3),1))`  *(cached: 0)*
+- `R143` = `=IF(ISNA(AT143),0,MAX(MIN(AT143-VLOOKUP("Apto en campo: "&$B143,Tabla_Ventajas,3,FALSE)-Tablas!$O295-2*Tablas!$Q295,3),1))`  *(cached: 0)*
+- `T143` = `=IF(J143=0,0,TRUNC(K143/J143,0))+IF(L143=0,0,TRUNC(M143/L143,0))+IF(N143=0,0,TRUNC(O143/N143,0))+IF(P143=0,0,TRUNC(Q143/P143,0))+IF(R143=0,0,TRUNC(S143/R143,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF143,0)`  *(cached: 0)*
+- `AA143` = `=IF(AND(T143<5,Tablas!G$310=0),-30,0)+T143+U143+V143+Z143+IF(I143="",0,40)+Mod_ATA+AD143+IF(Personalización!$E$12="Como Base (no oficial)",0,AF143)`  *(cached: -30)*
+- `AB143` = `=IF(AA143="-",0,IF(AA143>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD143` = `=IF(Raza="Tuan Dalyr",80,50)*Tablas!G279+IF(Raza="Turak",IF(COUNTIF(Cercanía_Dragón,"Ojos de cazador")>0,20,0),0)`  *(cached: 0)*
+- `AE143` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E143,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E143,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E143,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E143,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E143,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF143` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI143,AJ143),AND(NOT(AI143),NOT(AJ143))),LEFT(AG143,2)+LEFT(AH143,2),IF(AND(AI143,NOT(AJ143)),LEFT(AH143,2),0))),0)`  *(cached: 0)*
+- `AH143` = `=IF(AND(E143="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E143=Personalización!$E$15,VLOOKUP(E143,Tablas!$L$136:$M$137,2,FALSE),IF(E143=Personalización!$E$16,VLOOKUP(E143,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI143` = `=OR(ISNUMBER(FIND("(",AG143)),ISNUMBER(FIND("(",AH143)))`  *(cached: False)*
+- `AJ143` = `=AND(NOT(I143=""),OR(ISNUMBER(SEARCH(I143,AG143)),ISNUMBER(SEARCH(I143,AH143))))`  *(cached: False)*
+- `AL143` = `=IF(ISNUMBER(MATCH("Coste"&$E143,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E143,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN143` = `=IF(ISNUMBER(MATCH("Coste"&$E143,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E143,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP143` = `=IF(ISNUMBER(MATCH("Coste"&$E143,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E143,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR143` = `=IF(ISNUMBER(MATCH("Coste"&$E143,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E143,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT143` = `=IF(ISNUMBER(MATCH("Coste"&$E143,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E143,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B143,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU143` = `=IF(AND($AF$126,OR(AG143<>0,AH143<>0)),E143&" "&IF(AND(ISNUMBER(AG143),ISNUMBER(VALUE(AH143))),AG143+AH143,IF(AH143<>0,VALUE(AH143)&", "&E143&" ","")&SUBSTITUTE(AG143,E143&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J144` = `=IF(ISNA(AL144),0,MAX(MIN(AL144-VLOOKUP("Apto en campo: "&$B144,Tabla_Ventajas,3,FALSE)-Tablas!$O296-2*Tablas!$Q296,3),1))`  *(cached: 0)*
+- `L144` = `=IF(ISNA(AN144),0,MAX(MIN(AN144-VLOOKUP("Apto en campo: "&$B144,Tabla_Ventajas,3,FALSE)-Tablas!$O296-2*Tablas!$Q296,3),1))`  *(cached: 0)*
+- `N144` = `=IF(ISNA(AP144),0,MAX(MIN(AP144-VLOOKUP("Apto en campo: "&$B144,Tabla_Ventajas,3,FALSE)-Tablas!$O296-2*Tablas!$Q296,3),1))`  *(cached: 0)*
+- `P144` = `=IF(ISNA(AR144),0,MAX(MIN(AR144-VLOOKUP("Apto en campo: "&$B144,Tabla_Ventajas,3,FALSE)-Tablas!$O296-2*Tablas!$Q296,3),1))`  *(cached: 0)*
+- `R144` = `=IF(ISNA(AT144),0,MAX(MIN(AT144-VLOOKUP("Apto en campo: "&$B144,Tabla_Ventajas,3,FALSE)-Tablas!$O296-2*Tablas!$Q296,3),1))`  *(cached: 0)*
+- `T144` = `=IF(J144=0,0,TRUNC(K144/J144,0))+IF(L144=0,0,TRUNC(M144/L144,0))+IF(N144=0,0,TRUNC(O144/N144,0))+IF(P144=0,0,TRUNC(Q144/P144,0))+IF(R144=0,0,TRUNC(S144/R144,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF144,0)`  *(cached: 0)*
+- `AA144` = `=IF(AND(T144<5,Tablas!G$310=0),-30,0)+T144+U144+V144+Z144+IF(I144="",0,40)+Mod_ATA+AD144+IF(Personalización!$E$12="Como Base (no oficial)",0,AF144)`  *(cached: -30)*
+- `AB144` = `=IF(AA144="-",0,IF(AA144>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD144` = `=IF(Raza="Tuan Dalyr",80,50)*Tablas!G279`  *(cached: 0)*
+- `AE144` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E144,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E144,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E144,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E144,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E144,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF144` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI144,AJ144),AND(NOT(AI144),NOT(AJ144))),LEFT(AG144,2)+LEFT(AH144,2),IF(AND(AI144,NOT(AJ144)),LEFT(AH144,2),0))),0)`  *(cached: 0)*
+- `AH144` = `=IF(AND(E144="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E144=Personalización!$E$15,VLOOKUP(E144,Tablas!$L$136:$M$137,2,FALSE),IF(E144=Personalización!$E$16,VLOOKUP(E144,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI144` = `=OR(ISNUMBER(FIND("(",AG144)),ISNUMBER(FIND("(",AH144)))`  *(cached: False)*
+- `AJ144` = `=AND(NOT(I144=""),OR(ISNUMBER(SEARCH(I144,AG144)),ISNUMBER(SEARCH(I144,AH144))))`  *(cached: False)*
+- `AL144` = `=IF(ISNUMBER(MATCH("Coste"&$E144,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E144,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN144` = `=IF(ISNUMBER(MATCH("Coste"&$E144,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E144,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP144` = `=IF(ISNUMBER(MATCH("Coste"&$E144,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E144,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR144` = `=IF(ISNUMBER(MATCH("Coste"&$E144,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E144,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT144` = `=IF(ISNUMBER(MATCH("Coste"&$E144,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E144,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B144,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU144` = `=IF(AND($AF$126,OR(AG144<>0,AH144<>0)),E144&" "&IF(AND(ISNUMBER(AG144),ISNUMBER(VALUE(AH144))),AG144+AH144,IF(AH144<>0,VALUE(AH144)&", "&E144&" ","")&SUBSTITUTE(AG144,E144&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J145` = `=IF(ISNA(AL145),0,MAX(MIN(AL145-VLOOKUP("Apto en campo: "&$B145,Tabla_Ventajas,3,FALSE)-Tablas!$O297-2*Tablas!$Q297,3),1))`  *(cached: 0)*
+- `L145` = `=IF(ISNA(AN145),0,MAX(MIN(AN145-VLOOKUP("Apto en campo: "&$B145,Tabla_Ventajas,3,FALSE)-Tablas!$O297-2*Tablas!$Q297,3),1))`  *(cached: 0)*
+- `N145` = `=IF(ISNA(AP145),0,MAX(MIN(AP145-VLOOKUP("Apto en campo: "&$B145,Tabla_Ventajas,3,FALSE)-Tablas!$O297-2*Tablas!$Q297,3),1))`  *(cached: 0)*
+- `P145` = `=IF(ISNA(AR145),0,MAX(MIN(AR145-VLOOKUP("Apto en campo: "&$B145,Tabla_Ventajas,3,FALSE)-Tablas!$O297-2*Tablas!$Q297,3),1))`  *(cached: 0)*
+- `R145` = `=IF(ISNA(AT145),0,MAX(MIN(AT145-VLOOKUP("Apto en campo: "&$B145,Tabla_Ventajas,3,FALSE)-Tablas!$O297-2*Tablas!$Q297,3),1))`  *(cached: 0)*
+- `T145` = `=IF(J145=0,0,TRUNC(K145/J145,0))+IF(L145=0,0,TRUNC(M145/L145,0))+IF(N145=0,0,TRUNC(O145/N145,0))+IF(P145=0,0,TRUNC(Q145/P145,0))+IF(R145=0,0,TRUNC(S145/R145,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF145,0)`  *(cached: 0)*
+- `AA145` = `=IF(AND(T145<5,Tablas!G$310=0),-30,0)+T145+U145+V145+Z145+IF(I145="",0,40)+Mod_ATA+AD145+IF(Personalización!$E$12="Como Base (no oficial)",0,AF145)`  *(cached: -30)*
+- `AB145` = `=IF(AA145="-",0,IF(AA145>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE145` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E145,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E145,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E145,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E145,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E145,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF145` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI145,AJ145),AND(NOT(AI145),NOT(AJ145))),LEFT(AG145,2)+LEFT(AH145,2),IF(AND(AI145,NOT(AJ145)),LEFT(AH145,2),0))),0)`  *(cached: 0)*
+- `AH145` = `=IF(AND(E145="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E145=Personalización!$E$15,VLOOKUP(E145,Tablas!$L$136:$M$137,2,FALSE),IF(E145=Personalización!$E$16,VLOOKUP(E145,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI145` = `=OR(ISNUMBER(FIND("(",AG145)),ISNUMBER(FIND("(",AH145)))`  *(cached: False)*
+- `AJ145` = `=AND(NOT(I145=""),OR(ISNUMBER(SEARCH(I145,AG145)),ISNUMBER(SEARCH(I145,AH145))))`  *(cached: False)*
+- `AL145` = `=IF(ISNUMBER(MATCH("Coste"&$E145,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E145,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN145` = `=IF(ISNUMBER(MATCH("Coste"&$E145,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E145,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP145` = `=IF(ISNUMBER(MATCH("Coste"&$E145,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E145,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR145` = `=IF(ISNUMBER(MATCH("Coste"&$E145,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E145,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT145` = `=IF(ISNUMBER(MATCH("Coste"&$E145,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E145,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B145,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU145` = `=IF(AND($AF$126,OR(AG145<>0,AH145<>0)),E145&" "&IF(AND(ISNUMBER(AG145),ISNUMBER(VALUE(AH145))),AG145+AH145,IF(AH145<>0,VALUE(AH145)&", "&E145&" ","")&SUBSTITUTE(AG145,E145&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J146` = `=IF(ISNA(AL146),0,MAX(MIN(AL146-VLOOKUP("Apto en campo: "&$B146,Tabla_Ventajas,3,FALSE)-Tablas!$O298-2*Tablas!$Q298,3),1))`  *(cached: 0)*
+- `L146` = `=IF(ISNA(AN146),0,MAX(MIN(AN146-VLOOKUP("Apto en campo: "&$B146,Tabla_Ventajas,3,FALSE)-Tablas!$O298-2*Tablas!$Q298,3),1))`  *(cached: 0)*
+- `N146` = `=IF(ISNA(AP146),0,MAX(MIN(AP146-VLOOKUP("Apto en campo: "&$B146,Tabla_Ventajas,3,FALSE)-Tablas!$O298-2*Tablas!$Q298,3),1))`  *(cached: 0)*
+- `P146` = `=IF(ISNA(AR146),0,MAX(MIN(AR146-VLOOKUP("Apto en campo: "&$B146,Tabla_Ventajas,3,FALSE)-Tablas!$O298-2*Tablas!$Q298,3),1))`  *(cached: 0)*
+- `R146` = `=IF(ISNA(AT146),0,MAX(MIN(AT146-VLOOKUP("Apto en campo: "&$B146,Tabla_Ventajas,3,FALSE)-Tablas!$O298-2*Tablas!$Q298,3),1))`  *(cached: 0)*
+- `T146` = `=IF(J146=0,0,TRUNC(K146/J146,0))+IF(L146=0,0,TRUNC(M146/L146,0))+IF(N146=0,0,TRUNC(O146/N146,0))+IF(P146=0,0,TRUNC(Q146/P146,0))+IF(R146=0,0,TRUNC(S146/R146,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF146,0)`  *(cached: 0)*
+- `AA146` = `=IF(AND(T146<5,Tablas!G$310=0),-30,0)+T146+U146+V146+Z146+IF(I146="",0,40)+Mod_ATA+AD146+IF(Personalización!$E$12="Como Base (no oficial)",0,AF146)`  *(cached: -30)*
+- `AB146` = `=IF(AA146="-",0,IF(AA146>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD146` = `=Tablas!$K$1809+Tablas!$K$1846`  *(cached: 0)*
+- `AE146` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E146,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E146,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E146,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E146,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E146,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF146` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI146,AJ146),AND(NOT(AI146),NOT(AJ146))),LEFT(AG146,2)+LEFT(AH146,2),IF(AND(AI146,NOT(AJ146)),LEFT(AH146,2),0))),0)`  *(cached: 0)*
+- `AH146` = `=IF(AND(E146="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E146=Personalización!$E$15,VLOOKUP(E146,Tablas!$L$136:$M$137,2,FALSE),IF(E146=Personalización!$E$16,VLOOKUP(E146,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI146` = `=OR(ISNUMBER(FIND("(",AG146)),ISNUMBER(FIND("(",AH146)))`  *(cached: False)*
+- `AJ146` = `=AND(NOT(I146=""),OR(ISNUMBER(SEARCH(I146,AG146)),ISNUMBER(SEARCH(I146,AH146))))`  *(cached: False)*
+- `AL146` = `=IF(ISNUMBER(MATCH("Coste"&$E146,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E146,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN146` = `=IF(ISNUMBER(MATCH("Coste"&$E146,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E146,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP146` = `=IF(ISNUMBER(MATCH("Coste"&$E146,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E146,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR146` = `=IF(ISNUMBER(MATCH("Coste"&$E146,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E146,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT146` = `=IF(ISNUMBER(MATCH("Coste"&$E146,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E146,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B146,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU146` = `=IF(AND($AF$126,OR(AG146<>0,AH146<>0)),E146&" "&IF(AND(ISNUMBER(AG146),ISNUMBER(VALUE(AH146))),AG146+AH146,IF(AH146<>0,VALUE(AH146)&", "&E146&" ","")&SUBSTITUTE(AG146,E146&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J147` = `=IF(ISNA(AL147),0,MAX(MIN(AL147-VLOOKUP("Apto en campo: "&$B147,Tabla_Ventajas,3,FALSE)-Tablas!$O299-2*Tablas!$Q299,3),1))`  *(cached: 0)*
+- `L147` = `=IF(ISNA(AN147),0,MAX(MIN(AN147-VLOOKUP("Apto en campo: "&$B147,Tabla_Ventajas,3,FALSE)-Tablas!$O299-2*Tablas!$Q299,3),1))`  *(cached: 0)*
+- `N147` = `=IF(ISNA(AP147),0,MAX(MIN(AP147-VLOOKUP("Apto en campo: "&$B147,Tabla_Ventajas,3,FALSE)-Tablas!$O299-2*Tablas!$Q299,3),1))`  *(cached: 0)*
+- `P147` = `=IF(ISNA(AR147),0,MAX(MIN(AR147-VLOOKUP("Apto en campo: "&$B147,Tabla_Ventajas,3,FALSE)-Tablas!$O299-2*Tablas!$Q299,3),1))`  *(cached: 0)*
+- `R147` = `=IF(ISNA(AT147),0,MAX(MIN(AT147-VLOOKUP("Apto en campo: "&$B147,Tabla_Ventajas,3,FALSE)-Tablas!$O299-2*Tablas!$Q299,3),1))`  *(cached: 0)*
+- `T147` = `=IF(J147=0,0,TRUNC(K147/J147,0))+IF(L147=0,0,TRUNC(M147/L147,0))+IF(N147=0,0,TRUNC(O147/N147,0))+IF(P147=0,0,TRUNC(Q147/P147,0))+IF(R147=0,0,TRUNC(S147/R147,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF147,0)`  *(cached: 0)*
+- `AA147` = `=IF(AND(T147<5,Tablas!G$310=0),"-",T147+U147+V147+Z147+IF(I147="",0,40)+Mod_ATA+AD147+IF(Personalización!$E$12="Como Base (no oficial)",0,AF147))`  *(cached: '-')*
+- `AB147` = `=IF(AA147="-",0,IF(AA147>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD147` = `=Tablas!$K$1809+Tablas!$K$1898`  *(cached: 0)*
+- `AE147` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E147,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E147,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E147,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E147,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E147,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF147` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI147,AJ147),AND(NOT(AI147),NOT(AJ147))),LEFT(AG147,2)+LEFT(AH147,2),IF(AND(AI147,NOT(AJ147)),LEFT(AH147,2),0))),0)`  *(cached: 0)*
+- `AH147` = `=IF(AND(E147="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E147=Personalización!$E$15,VLOOKUP(E147,Tablas!$L$136:$M$137,2,FALSE),IF(E147=Personalización!$E$16,VLOOKUP(E147,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI147` = `=OR(ISNUMBER(FIND("(",AG147)),ISNUMBER(FIND("(",AH147)))`  *(cached: False)*
+- `AJ147` = `=AND(NOT(I147=""),OR(ISNUMBER(SEARCH(I147,AG147)),ISNUMBER(SEARCH(I147,AH147))))`  *(cached: False)*
+- `AL147` = `=IF(ISNUMBER(MATCH("Coste"&$E147,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E147,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN147` = `=IF(ISNUMBER(MATCH("Coste"&$E147,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E147,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP147` = `=IF(ISNUMBER(MATCH("Coste"&$E147,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E147,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR147` = `=IF(ISNUMBER(MATCH("Coste"&$E147,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E147,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT147` = `=IF(ISNUMBER(MATCH("Coste"&$E147,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E147,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B147,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU147` = `=IF(AND($AF$126,OR(AG147<>0,AH147<>0)),E147&" "&IF(AND(ISNUMBER(AG147),ISNUMBER(VALUE(AH147))),AG147+AH147,IF(AH147<>0,VALUE(AH147)&", "&E147&" ","")&SUBSTITUTE(AG147,E147&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J148` = `=IF(ISNA(AL148),0,MAX(MIN(AL148-VLOOKUP("Apto en campo: "&$B148,Tabla_Ventajas,3,FALSE)-Tablas!$O300-2*Tablas!$Q300,3),1))`  *(cached: 0)*
+- `L148` = `=IF(ISNA(AN148),0,MAX(MIN(AN148-VLOOKUP("Apto en campo: "&$B148,Tabla_Ventajas,3,FALSE)-Tablas!$O300-2*Tablas!$Q300,3),1))`  *(cached: 0)*
+- `N148` = `=IF(ISNA(AP148),0,MAX(MIN(AP148-VLOOKUP("Apto en campo: "&$B148,Tabla_Ventajas,3,FALSE)-Tablas!$O300-2*Tablas!$Q300,3),1))`  *(cached: 0)*
+- `P148` = `=IF(ISNA(AR148),0,MAX(MIN(AR148-VLOOKUP("Apto en campo: "&$B148,Tabla_Ventajas,3,FALSE)-Tablas!$O300-2*Tablas!$Q300,3),1))`  *(cached: 0)*
+- `R148` = `=IF(ISNA(AT148),0,MAX(MIN(AT148-VLOOKUP("Apto en campo: "&$B148,Tabla_Ventajas,3,FALSE)-Tablas!$O300-2*Tablas!$Q300,3),1))`  *(cached: 0)*
+- `T148` = `=IF(J148=0,0,TRUNC(K148/J148,0))+IF(L148=0,0,TRUNC(M148/L148,0))+IF(N148=0,0,TRUNC(O148/N148,0))+IF(P148=0,0,TRUNC(Q148/P148,0))+IF(R148=0,0,TRUNC(S148/R148,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF148,0)`  *(cached: 0)*
+- `AA148` = `=IF(AND(T148<5,Tablas!G$310=0),-30,0)+T148+U148+V148+Z148+IF(I148="",0,40)+Mod_ATA+AD148+IF(Personalización!$E$12="Como Base (no oficial)",0,AF148)`  *(cached: -30)*
+- `AB148` = `=IF(AA148="-",0,IF(AA148>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD148`..`AD157` (x8: AD148, AD150, AD151, AD152, AD153, AD154, AD156, AD157) = `=Tablas!$K$1809`  *(cached: 0)*
+- `AE148` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E148,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E148,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E148,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E148,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E148,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF148` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI148,AJ148),AND(NOT(AI148),NOT(AJ148))),LEFT(AG148,2)+LEFT(AH148,2),IF(AND(AI148,NOT(AJ148)),LEFT(AH148,2),0))),0)`  *(cached: 0)*
+- `AH148` = `=IF(AND(E148="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E148=Personalización!$E$15,VLOOKUP(E148,Tablas!$L$136:$M$137,2,FALSE),IF(E148=Personalización!$E$16,VLOOKUP(E148,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI148` = `=OR(ISNUMBER(FIND("(",AG148)),ISNUMBER(FIND("(",AH148)))`  *(cached: False)*
+- `AJ148` = `=AND(NOT(I148=""),OR(ISNUMBER(SEARCH(I148,AG148)),ISNUMBER(SEARCH(I148,AH148))))`  *(cached: False)*
+- `AL148` = `=IF(ISNUMBER(MATCH("Coste"&$E148,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E148,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN148` = `=IF(ISNUMBER(MATCH("Coste"&$E148,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E148,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP148` = `=IF(ISNUMBER(MATCH("Coste"&$E148,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E148,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR148` = `=IF(ISNUMBER(MATCH("Coste"&$E148,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E148,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT148` = `=IF(ISNUMBER(MATCH("Coste"&$E148,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E148,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B148,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU148` = `=IF(AND($AF$126,OR(AG148<>0,AH148<>0)),E148&" "&IF(AND(ISNUMBER(AG148),ISNUMBER(VALUE(AH148))),AG148+AH148,IF(AH148<>0,VALUE(AH148)&", "&E148&" ","")&SUBSTITUTE(AG148,E148&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J149` = `=IF(ISNA(AL149),0,MAX(MIN(AL149-VLOOKUP("Apto en campo: "&$B149,Tabla_Ventajas,3,FALSE)-Tablas!$O301-2*Tablas!$Q301,3),1))`  *(cached: 0)*
+- `L149` = `=IF(ISNA(AN149),0,MAX(MIN(AN149-VLOOKUP("Apto en campo: "&$B149,Tabla_Ventajas,3,FALSE)-Tablas!$O301-2*Tablas!$Q301,3),1))`  *(cached: 0)*
+- `N149` = `=IF(ISNA(AP149),0,MAX(MIN(AP149-VLOOKUP("Apto en campo: "&$B149,Tabla_Ventajas,3,FALSE)-Tablas!$O301-2*Tablas!$Q301,3),1))`  *(cached: 0)*
+- `P149` = `=IF(ISNA(AR149),0,MAX(MIN(AR149-VLOOKUP("Apto en campo: "&$B149,Tabla_Ventajas,3,FALSE)-Tablas!$O301-2*Tablas!$Q301,3),1))`  *(cached: 0)*
+- `R149` = `=IF(ISNA(AT149),0,MAX(MIN(AT149-VLOOKUP("Apto en campo: "&$B149,Tabla_Ventajas,3,FALSE)-Tablas!$O301-2*Tablas!$Q301,3),1))`  *(cached: 0)*
+- `T149` = `=IF(J149=0,0,TRUNC(K149/J149,0))+IF(L149=0,0,TRUNC(M149/L149,0))+IF(N149=0,0,TRUNC(O149/N149,0))+IF(P149=0,0,TRUNC(Q149/P149,0))+IF(R149=0,0,TRUNC(S149/R149,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF149,0)`  *(cached: 0)*
+- `AA149` = `=IF(AND(T149<5,Tablas!G$310=0),-30,0)+T149+U149+V149+Z149+IF(I149="",0,40)+Mod_ATA+AD149+IF(Personalización!$E$12="Como Base (no oficial)",0,AF149)`  *(cached: -30)*
+- `AB149` = `=IF(AA149="-",0,IF(AA149>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD149` = `=Tablas!$K$1809+Tablas!$K1845`  *(cached: 0)*
+- `AE149` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E149,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E149,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E149,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E149,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E149,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF149` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI149,AJ149),AND(NOT(AI149),NOT(AJ149))),LEFT(AG149,2)+LEFT(AH149,2),IF(AND(AI149,NOT(AJ149)),LEFT(AH149,2),0))),0)`  *(cached: 0)*
+- `AH149` = `=IF(AND(E149="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E149=Personalización!$E$15,VLOOKUP(E149,Tablas!$L$136:$M$137,2,FALSE),IF(E149=Personalización!$E$16,VLOOKUP(E149,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI149` = `=OR(ISNUMBER(FIND("(",AG149)),ISNUMBER(FIND("(",AH149)))`  *(cached: False)*
+- `AJ149` = `=AND(NOT(I149=""),OR(ISNUMBER(SEARCH(I149,AG149)),ISNUMBER(SEARCH(I149,AH149))))`  *(cached: False)*
+- `AL149` = `=IF(ISNUMBER(MATCH("Coste"&$E149,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E149,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN149` = `=IF(ISNUMBER(MATCH("Coste"&$E149,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E149,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP149` = `=IF(ISNUMBER(MATCH("Coste"&$E149,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E149,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR149` = `=IF(ISNUMBER(MATCH("Coste"&$E149,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E149,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT149` = `=IF(ISNUMBER(MATCH("Coste"&$E149,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E149,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B149,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU149` = `=IF(AND($AF$126,OR(AG149<>0,AH149<>0)),E149&" "&IF(AND(ISNUMBER(AG149),ISNUMBER(VALUE(AH149))),AG149+AH149,IF(AH149<>0,VALUE(AH149)&", "&E149&" ","")&SUBSTITUTE(AG149,E149&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J150` = `=IF(ISNA(AL150),0,MAX(MIN(AL150-VLOOKUP("Apto en campo: "&$B150,Tabla_Ventajas,3,FALSE)-Tablas!$O302-2*Tablas!$Q302,3),1))`  *(cached: 0)*
+- `L150` = `=IF(ISNA(AN150),0,MAX(MIN(AN150-VLOOKUP("Apto en campo: "&$B150,Tabla_Ventajas,3,FALSE)-Tablas!$O302-2*Tablas!$Q302,3),1))`  *(cached: 0)*
+- `N150` = `=IF(ISNA(AP150),0,MAX(MIN(AP150-VLOOKUP("Apto en campo: "&$B150,Tabla_Ventajas,3,FALSE)-Tablas!$O302-2*Tablas!$Q302,3),1))`  *(cached: 0)*
+- `P150` = `=IF(ISNA(AR150),0,MAX(MIN(AR150-VLOOKUP("Apto en campo: "&$B150,Tabla_Ventajas,3,FALSE)-Tablas!$O302-2*Tablas!$Q302,3),1))`  *(cached: 0)*
+- `R150` = `=IF(ISNA(AT150),0,MAX(MIN(AT150-VLOOKUP("Apto en campo: "&$B150,Tabla_Ventajas,3,FALSE)-Tablas!$O302-2*Tablas!$Q302,3),1))`  *(cached: 0)*
+- `T150` = `=IF(J150=0,0,TRUNC(K150/J150,0))+IF(L150=0,0,TRUNC(M150/L150,0))+IF(N150=0,0,TRUNC(O150/N150,0))+IF(P150=0,0,TRUNC(Q150/P150,0))+IF(R150=0,0,TRUNC(S150/R150,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF150,0)`  *(cached: 0)*
+- `AA150` = `=IF(AND(T150<5,Tablas!G$310=0),"-",T150+U150+V150+Z150+IF(I150="",0,40)+Mod_ATA+AD150+IF(Personalización!$E$12="Como Base (no oficial)",0,AF150))`  *(cached: '-')*
+- `AB150` = `=IF(AA150="-",0,IF(AA150>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE150` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E150,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E150,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E150,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E150,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E150,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF150` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI150,AJ150),AND(NOT(AI150),NOT(AJ150))),LEFT(AG150,2)+LEFT(AH150,2),IF(AND(AI150,NOT(AJ150)),LEFT(AH150,2),0))),0)`  *(cached: 0)*
+- `AH150` = `=IF(AND(E150="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E150=Personalización!$E$15,VLOOKUP(E150,Tablas!$L$136:$M$137,2,FALSE),IF(E150=Personalización!$E$16,VLOOKUP(E150,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI150` = `=OR(ISNUMBER(FIND("(",AG150)),ISNUMBER(FIND("(",AH150)))`  *(cached: False)*
+- `AJ150` = `=AND(NOT(I150=""),OR(ISNUMBER(SEARCH(I150,AG150)),ISNUMBER(SEARCH(I150,AH150))))`  *(cached: False)*
+- `AL150` = `=IF(ISNUMBER(MATCH("Coste"&$E150,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E150,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN150` = `=IF(ISNUMBER(MATCH("Coste"&$E150,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E150,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP150` = `=IF(ISNUMBER(MATCH("Coste"&$E150,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E150,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR150` = `=IF(ISNUMBER(MATCH("Coste"&$E150,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E150,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT150` = `=IF(ISNUMBER(MATCH("Coste"&$E150,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E150,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B150,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU150` = `=IF(AND($AF$126,OR(AG150<>0,AH150<>0)),E150&" "&IF(AND(ISNUMBER(AG150),ISNUMBER(VALUE(AH150))),AG150+AH150,IF(AH150<>0,VALUE(AH150)&", "&E150&" ","")&SUBSTITUTE(AG150,E150&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J151` = `=IF(ISNA(AL151),0,MAX(MIN(AL151-VLOOKUP("Apto en campo: "&$B151,Tabla_Ventajas,3,FALSE)-Tablas!$O303-2*Tablas!$Q303,3),1))`  *(cached: 0)*
+- `L151` = `=IF(ISNA(AN151),0,MAX(MIN(AN151-VLOOKUP("Apto en campo: "&$B151,Tabla_Ventajas,3,FALSE)-Tablas!$O303-2*Tablas!$Q303,3),1))`  *(cached: 0)*
+- `N151` = `=IF(ISNA(AP151),0,MAX(MIN(AP151-VLOOKUP("Apto en campo: "&$B151,Tabla_Ventajas,3,FALSE)-Tablas!$O303-2*Tablas!$Q303,3),1))`  *(cached: 0)*
+- `P151` = `=IF(ISNA(AR151),0,MAX(MIN(AR151-VLOOKUP("Apto en campo: "&$B151,Tabla_Ventajas,3,FALSE)-Tablas!$O303-2*Tablas!$Q303,3),1))`  *(cached: 0)*
+- `R151` = `=IF(ISNA(AT151),0,MAX(MIN(AT151-VLOOKUP("Apto en campo: "&$B151,Tabla_Ventajas,3,FALSE)-Tablas!$O303-2*Tablas!$Q303,3),1))`  *(cached: 0)*
+- `T151` = `=IF(J151=0,0,TRUNC(K151/J151,0))+IF(L151=0,0,TRUNC(M151/L151,0))+IF(N151=0,0,TRUNC(O151/N151,0))+IF(P151=0,0,TRUNC(Q151/P151,0))+IF(R151=0,0,TRUNC(S151/R151,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF151,0)`  *(cached: 0)*
+- `AA151` = `=IF(AND(T151<5,Tablas!G$310=0),-30,0)+T151+U151+V151+Z151+IF(I151="",0,40)+Mod_ATA+AD151+IF(Personalización!$E$12="Como Base (no oficial)",0,AF151)`  *(cached: -30)*
+- `AB151` = `=IF(AA151="-",0,IF(AA151>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE151` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E151,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E151,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E151,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E151,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E151,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF151` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI151,AJ151),AND(NOT(AI151),NOT(AJ151))),LEFT(AG151,2)+LEFT(AH151,2),IF(AND(AI151,NOT(AJ151)),LEFT(AH151,2),0))),0)`  *(cached: 0)*
+- `AH151` = `=IF(AND(E151="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E151=Personalización!$E$15,VLOOKUP(E151,Tablas!$L$136:$M$137,2,FALSE),IF(E151=Personalización!$E$16,VLOOKUP(E151,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI151` = `=OR(ISNUMBER(FIND("(",AG151)),ISNUMBER(FIND("(",AH151)))`  *(cached: False)*
+- `AJ151` = `=AND(NOT(I151=""),OR(ISNUMBER(SEARCH(I151,AG151)),ISNUMBER(SEARCH(I151,AH151))))`  *(cached: False)*
+- `AL151` = `=IF(ISNUMBER(MATCH("Coste"&$E151,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E151,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN151` = `=IF(ISNUMBER(MATCH("Coste"&$E151,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E151,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP151` = `=IF(ISNUMBER(MATCH("Coste"&$E151,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E151,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR151` = `=IF(ISNUMBER(MATCH("Coste"&$E151,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E151,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT151` = `=IF(ISNUMBER(MATCH("Coste"&$E151,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E151,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B151,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU151` = `=IF(AND($AF$126,OR(AG151<>0,AH151<>0)),E151&" "&IF(AND(ISNUMBER(AG151),ISNUMBER(VALUE(AH151))),AG151+AH151,IF(AH151<>0,VALUE(AH151)&", "&E151&" ","")&SUBSTITUTE(AG151,E151&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J152` = `=IF(ISNA(AL152),0,MAX(MIN(AL152-VLOOKUP("Apto en campo: "&$B152,Tabla_Ventajas,3,FALSE)-Tablas!$O304-2*Tablas!$Q304,3),1))`  *(cached: 0)*
+- `L152` = `=IF(ISNA(AN152),0,MAX(MIN(AN152-VLOOKUP("Apto en campo: "&$B152,Tabla_Ventajas,3,FALSE)-Tablas!$O304-2*Tablas!$Q304,3),1))`  *(cached: 0)*
+- `N152` = `=IF(ISNA(AP152),0,MAX(MIN(AP152-VLOOKUP("Apto en campo: "&$B152,Tabla_Ventajas,3,FALSE)-Tablas!$O304-2*Tablas!$Q304,3),1))`  *(cached: 0)*
+- `P152` = `=IF(ISNA(AR152),0,MAX(MIN(AR152-VLOOKUP("Apto en campo: "&$B152,Tabla_Ventajas,3,FALSE)-Tablas!$O304-2*Tablas!$Q304,3),1))`  *(cached: 0)*
+- `R152` = `=IF(ISNA(AT152),0,MAX(MIN(AT152-VLOOKUP("Apto en campo: "&$B152,Tabla_Ventajas,3,FALSE)-Tablas!$O304-2*Tablas!$Q304,3),1))`  *(cached: 0)*
+- `T152` = `=IF(J152=0,0,TRUNC(K152/J152,0))+IF(L152=0,0,TRUNC(M152/L152,0))+IF(N152=0,0,TRUNC(O152/N152,0))+IF(P152=0,0,TRUNC(Q152/P152,0))+IF(R152=0,0,TRUNC(S152/R152,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF152,0)`  *(cached: 0)*
+- `AA152` = `=IF(AND(T152<5,Tablas!G$310=0),"-",T152+U152+V152+Z152+IF(I152="",0,40)+Mod_ATA+AD152+IF(Personalización!$E$12="Como Base (no oficial)",0,AF152))`  *(cached: '-')*
+- `AB152` = `=IF(AA152="-",0,IF(AA152>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE152` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E152,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E152,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E152,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E152,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E152,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF152` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI152,AJ152),AND(NOT(AI152),NOT(AJ152))),LEFT(AG152,2)+LEFT(AH152,2),IF(AND(AI152,NOT(AJ152)),LEFT(AH152,2),0))),0)`  *(cached: 0)*
+- `AH152` = `=IF(AND(E152="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E152=Personalización!$E$15,VLOOKUP(E152,Tablas!$L$136:$M$137,2,FALSE),IF(E152=Personalización!$E$16,VLOOKUP(E152,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI152` = `=OR(ISNUMBER(FIND("(",AG152)),ISNUMBER(FIND("(",AH152)))`  *(cached: False)*
+- `AJ152` = `=AND(NOT(I152=""),OR(ISNUMBER(SEARCH(I152,AG152)),ISNUMBER(SEARCH(I152,AH152))))`  *(cached: False)*
+- `AL152` = `=IF(ISNUMBER(MATCH("Coste"&$E152,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E152,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN152` = `=IF(ISNUMBER(MATCH("Coste"&$E152,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E152,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP152` = `=IF(ISNUMBER(MATCH("Coste"&$E152,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E152,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR152` = `=IF(ISNUMBER(MATCH("Coste"&$E152,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E152,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT152` = `=IF(ISNUMBER(MATCH("Coste"&$E152,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E152,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B152,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU152` = `=IF(AND($AF$126,OR(AG152<>0,AH152<>0)),E152&" "&IF(AND(ISNUMBER(AG152),ISNUMBER(VALUE(AH152))),AG152+AH152,IF(AH152<>0,VALUE(AH152)&", "&E152&" ","")&SUBSTITUTE(AG152,E152&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J153` = `=IF(ISNA(AL153),0,MAX(MIN(AL153-VLOOKUP("Apto en campo: "&$B153,Tabla_Ventajas,3,FALSE)-Tablas!$O305-2*Tablas!$Q305,3),1))`  *(cached: 0)*
+- `L153` = `=IF(ISNA(AN153),0,MAX(MIN(AN153-VLOOKUP("Apto en campo: "&$B153,Tabla_Ventajas,3,FALSE)-Tablas!$O305-2*Tablas!$Q305,3),1))`  *(cached: 0)*
+- `N153` = `=IF(ISNA(AP153),0,MAX(MIN(AP153-VLOOKUP("Apto en campo: "&$B153,Tabla_Ventajas,3,FALSE)-Tablas!$O305-2*Tablas!$Q305,3),1))`  *(cached: 0)*
+- `P153` = `=IF(ISNA(AR153),0,MAX(MIN(AR153-VLOOKUP("Apto en campo: "&$B153,Tabla_Ventajas,3,FALSE)-Tablas!$O305-2*Tablas!$Q305,3),1))`  *(cached: 0)*
+- `R153` = `=IF(ISNA(AT153),0,MAX(MIN(AT153-VLOOKUP("Apto en campo: "&$B153,Tabla_Ventajas,3,FALSE)-Tablas!$O305-2*Tablas!$Q305,3),1))`  *(cached: 0)*
+- `T153` = `=IF(J153=0,0,TRUNC(K153/J153,0))+IF(L153=0,0,TRUNC(M153/L153,0))+IF(N153=0,0,TRUNC(O153/N153,0))+IF(P153=0,0,TRUNC(Q153/P153,0))+IF(R153=0,0,TRUNC(S153/R153,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF153,0)`  *(cached: 0)*
+- `AA153` = `=IF(AND(T153<5,Tablas!G$310=0),-30,0)+T153+U153+V153+Z153+IF(I153="",0,40)+Mod_ATA+AD153+IF(Personalización!$E$12="Como Base (no oficial)",0,AF153)`  *(cached: -30)*
+- `AB153` = `=IF(AA153="-",0,IF(AA153>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE153` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E153,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E153,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E153,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E153,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E153,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF153` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI153,AJ153),AND(NOT(AI153),NOT(AJ153))),LEFT(AG153,2)+LEFT(AH153,2),IF(AND(AI153,NOT(AJ153)),LEFT(AH153,2),0))),0)`  *(cached: 0)*
+- `AH153` = `=IF(AND(E153="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E153=Personalización!$E$15,VLOOKUP(E153,Tablas!$L$136:$M$137,2,FALSE),IF(E153=Personalización!$E$16,VLOOKUP(E153,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI153` = `=OR(ISNUMBER(FIND("(",AG153)),ISNUMBER(FIND("(",AH153)))`  *(cached: False)*
+- `AJ153` = `=AND(NOT(I153=""),OR(ISNUMBER(SEARCH(I153,AG153)),ISNUMBER(SEARCH(I153,AH153))))`  *(cached: False)*
+- `AL153` = `=IF(ISNUMBER(MATCH("Coste"&$E153,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E153,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN153` = `=IF(ISNUMBER(MATCH("Coste"&$E153,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E153,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP153` = `=IF(ISNUMBER(MATCH("Coste"&$E153,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E153,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR153` = `=IF(ISNUMBER(MATCH("Coste"&$E153,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E153,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT153` = `=IF(ISNUMBER(MATCH("Coste"&$E153,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E153,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B153,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU153` = `=IF(AND($AF$126,OR(AG153<>0,AH153<>0)),E153&" "&IF(AND(ISNUMBER(AG153),ISNUMBER(VALUE(AH153))),AG153+AH153,IF(AH153<>0,VALUE(AH153)&", "&E153&" ","")&SUBSTITUTE(AG153,E153&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J154` = `=IF(ISNA(AL154),0,MAX(MIN(AL154-VLOOKUP("Apto en campo: "&$B154,Tabla_Ventajas,3,FALSE)-Tablas!$O306-2*Tablas!$Q306,3),1))`  *(cached: 0)*
+- `L154` = `=IF(ISNA(AN154),0,MAX(MIN(AN154-VLOOKUP("Apto en campo: "&$B154,Tabla_Ventajas,3,FALSE)-Tablas!$O306-2*Tablas!$Q306,3),1))`  *(cached: 0)*
+- `N154` = `=IF(ISNA(AP154),0,MAX(MIN(AP154-VLOOKUP("Apto en campo: "&$B154,Tabla_Ventajas,3,FALSE)-Tablas!$O306-2*Tablas!$Q306,3),1))`  *(cached: 0)*
+- `P154` = `=IF(ISNA(AR154),0,MAX(MIN(AR154-VLOOKUP("Apto en campo: "&$B154,Tabla_Ventajas,3,FALSE)-Tablas!$O306-2*Tablas!$Q306,3),1))`  *(cached: 0)*
+- `R154` = `=IF(ISNA(AT154),0,MAX(MIN(AT154-VLOOKUP("Apto en campo: "&$B154,Tabla_Ventajas,3,FALSE)-Tablas!$O306-2*Tablas!$Q306,3),1))`  *(cached: 0)*
+- `T154` = `=IF(J154=0,0,TRUNC(K154/J154,0))+IF(L154=0,0,TRUNC(M154/L154,0))+IF(N154=0,0,TRUNC(O154/N154,0))+IF(P154=0,0,TRUNC(Q154/P154,0))+IF(R154=0,0,TRUNC(S154/R154,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF154,0)`  *(cached: 0)*
+- `AA154` = `=IF(AND(T154<5,Tablas!G$310=0),-30,0)+T154+U154+V154+Z154+IF(I154="",0,40)+Mod_ATA+AD154+IF(Personalización!$E$12="Como Base (no oficial)",0,AF154)`  *(cached: -30)*
+- `AB154` = `=IF(AA154="-",0,IF(AA154>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE154` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E154,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E154,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E154,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E154,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E154,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF154` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI154,AJ154),AND(NOT(AI154),NOT(AJ154))),LEFT(AG154,2)+LEFT(AH154,2),IF(AND(AI154,NOT(AJ154)),LEFT(AH154,2),0))),0)`  *(cached: 0)*
+- `AH154` = `=IF(AND(E154="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E154=Personalización!$E$15,VLOOKUP(E154,Tablas!$L$136:$M$137,2,FALSE),IF(E154=Personalización!$E$16,VLOOKUP(E154,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI154` = `=OR(ISNUMBER(FIND("(",AG154)),ISNUMBER(FIND("(",AH154)))`  *(cached: False)*
+- `AJ154` = `=AND(NOT(I154=""),OR(ISNUMBER(SEARCH(I154,AG154)),ISNUMBER(SEARCH(I154,AH154))))`  *(cached: False)*
+- `AL154` = `=IF(ISNUMBER(MATCH("Coste"&$E154,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E154,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN154` = `=IF(ISNUMBER(MATCH("Coste"&$E154,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E154,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP154` = `=IF(ISNUMBER(MATCH("Coste"&$E154,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E154,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR154` = `=IF(ISNUMBER(MATCH("Coste"&$E154,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E154,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT154` = `=IF(ISNUMBER(MATCH("Coste"&$E154,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E154,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B154,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU154` = `=IF(AND($AF$126,OR(AG154<>0,AH154<>0)),E154&" "&IF(AND(ISNUMBER(AG154),ISNUMBER(VALUE(AH154))),AG154+AH154,IF(AH154<>0,VALUE(AH154)&", "&E154&" ","")&SUBSTITUTE(AG154,E154&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J155` = `=IF(ISNA(AL155),0,MAX(MIN(AL155-VLOOKUP("Apto en campo: "&$B155,Tabla_Ventajas,3,FALSE)-Tablas!$O307-2*Tablas!$Q307,3),1))`  *(cached: 0)*
+- `L155` = `=IF(ISNA(AN155),0,MAX(MIN(AN155-VLOOKUP("Apto en campo: "&$B155,Tabla_Ventajas,3,FALSE)-Tablas!$O307-2*Tablas!$Q307,3),1))`  *(cached: 0)*
+- `N155` = `=IF(ISNA(AP155),0,MAX(MIN(AP155-VLOOKUP("Apto en campo: "&$B155,Tabla_Ventajas,3,FALSE)-Tablas!$O307-2*Tablas!$Q307,3),1))`  *(cached: 0)*
+- `P155` = `=IF(ISNA(AR155),0,MAX(MIN(AR155-VLOOKUP("Apto en campo: "&$B155,Tabla_Ventajas,3,FALSE)-Tablas!$O307-2*Tablas!$Q307,3),1))`  *(cached: 0)*
+- `R155` = `=IF(ISNA(AT155),0,MAX(MIN(AT155-VLOOKUP("Apto en campo: "&$B155,Tabla_Ventajas,3,FALSE)-Tablas!$O307-2*Tablas!$Q307,3),1))`  *(cached: 0)*
+- `T155` = `=IF(J155=0,0,TRUNC(K155/J155,0))+IF(L155=0,0,TRUNC(M155/L155,0))+IF(N155=0,0,TRUNC(O155/N155,0))+IF(P155=0,0,TRUNC(Q155/P155,0))+IF(R155=0,0,TRUNC(S155/R155,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF155,0)`  *(cached: 0)*
+- `AA155` = `=IF(AND(T155<5,Tablas!G$310=0),-30,0)+T155+U155+V155+Z155+IF(I155="",0,40)+Mod_ATA+AD155+IF(Personalización!$E$12="Como Base (no oficial)",0,AF155)`  *(cached: -30)*
+- `AB155` = `=IF(AA155="-",0,IF(AA155>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD155` = `=Tablas!$K$1809+Tablas!$K$1859`  *(cached: 0)*
+- `AE155` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E155,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E155,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E155,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E155,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E155,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF155` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI155,AJ155),AND(NOT(AI155),NOT(AJ155))),LEFT(AG155,2)+LEFT(AH155,2),IF(AND(AI155,NOT(AJ155)),LEFT(AH155,2),0))),0)`  *(cached: 0)*
+- `AH155` = `=IF(AND(E155="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E155=Personalización!$E$15,VLOOKUP(E155,Tablas!$L$136:$M$137,2,FALSE),IF(E155=Personalización!$E$16,VLOOKUP(E155,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI155` = `=OR(ISNUMBER(FIND("(",AG155)),ISNUMBER(FIND("(",AH155)))`  *(cached: False)*
+- `AJ155` = `=AND(NOT(I155=""),OR(ISNUMBER(SEARCH(I155,AG155)),ISNUMBER(SEARCH(I155,AH155))))`  *(cached: False)*
+- `AL155` = `=IF(ISNUMBER(MATCH("Coste"&$E155,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E155,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN155` = `=IF(ISNUMBER(MATCH("Coste"&$E155,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E155,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP155` = `=IF(ISNUMBER(MATCH("Coste"&$E155,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E155,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR155` = `=IF(ISNUMBER(MATCH("Coste"&$E155,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E155,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT155` = `=IF(ISNUMBER(MATCH("Coste"&$E155,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E155,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B155,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU155` = `=IF(AND($AF$126,OR(AG155<>0,AH155<>0)),E155&" "&IF(AND(ISNUMBER(AG155),ISNUMBER(VALUE(AH155))),AG155+AH155,IF(AH155<>0,VALUE(AH155)&", "&E155&" ","")&SUBSTITUTE(AG155,E155&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J156` = `=IF(ISNA(AL156),0,MAX(MIN(AL156-VLOOKUP("Apto en campo: "&$B156,Tabla_Ventajas,3,FALSE)-Tablas!$O308-2*Tablas!$Q308,3),1))`  *(cached: 0)*
+- `L156` = `=IF(ISNA(AN156),0,MAX(MIN(AN156-VLOOKUP("Apto en campo: "&$B156,Tabla_Ventajas,3,FALSE)-Tablas!$O308-2*Tablas!$Q308,3),1))`  *(cached: 0)*
+- `N156` = `=IF(ISNA(AP156),0,MAX(MIN(AP156-VLOOKUP("Apto en campo: "&$B156,Tabla_Ventajas,3,FALSE)-Tablas!$O308-2*Tablas!$Q308,3),1))`  *(cached: 0)*
+- `P156` = `=IF(ISNA(AR156),0,MAX(MIN(AR156-VLOOKUP("Apto en campo: "&$B156,Tabla_Ventajas,3,FALSE)-Tablas!$O308-2*Tablas!$Q308,3),1))`  *(cached: 0)*
+- `R156` = `=IF(ISNA(AT156),0,MAX(MIN(AT156-VLOOKUP("Apto en campo: "&$B156,Tabla_Ventajas,3,FALSE)-Tablas!$O308-2*Tablas!$Q308,3),1))`  *(cached: 0)*
+- `T156` = `=IF(J156=0,0,TRUNC(K156/J156,0))+IF(L156=0,0,TRUNC(M156/L156,0))+IF(N156=0,0,TRUNC(O156/N156,0))+IF(P156=0,0,TRUNC(Q156/P156,0))+IF(R156=0,0,TRUNC(S156/R156,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF156,0)`  *(cached: 0)*
+- `AA156` = `=IF(AND(T156<5,Tablas!G$310=0),"-",T156+U156+V156+Z156+IF(I156="",0,40)+Mod_ATA+AD156+IF(Personalización!$E$12="Como Base (no oficial)",0,AF156))`  *(cached: '-')*
+- `AB156` = `=IF(AA156="-",0,IF(AA156>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE156` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E156,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E156,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E156,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E156,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E156,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF156` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI156,AJ156),AND(NOT(AI156),NOT(AJ156))),LEFT(AG156,2)+LEFT(AH156,2),IF(AND(AI156,NOT(AJ156)),LEFT(AH156,2),0))),0)`  *(cached: 0)*
+- `AH156` = `=IF(AND(E156="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E156=Personalización!$E$15,VLOOKUP(E156,Tablas!$L$136:$M$137,2,FALSE),IF(E156=Personalización!$E$16,VLOOKUP(E156,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI156` = `=OR(ISNUMBER(FIND("(",AG156)),ISNUMBER(FIND("(",AH156)))`  *(cached: False)*
+- `AJ156` = `=AND(NOT(I156=""),OR(ISNUMBER(SEARCH(I156,AG156)),ISNUMBER(SEARCH(I156,AH156))))`  *(cached: False)*
+- `AL156` = `=IF(ISNUMBER(MATCH("Coste"&$E156,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E156,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN156` = `=IF(ISNUMBER(MATCH("Coste"&$E156,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E156,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP156` = `=IF(ISNUMBER(MATCH("Coste"&$E156,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E156,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR156` = `=IF(ISNUMBER(MATCH("Coste"&$E156,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E156,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT156` = `=IF(ISNUMBER(MATCH("Coste"&$E156,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E156,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B156,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU156` = `=IF(AND($AF$126,OR(AG156<>0,AH156<>0)),E156&" "&IF(AND(ISNUMBER(AG156),ISNUMBER(VALUE(AH156))),AG156+AH156,IF(AH156<>0,VALUE(AH156)&", "&E156&" ","")&SUBSTITUTE(AG156,E156&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J157` = `=IF(ISNA(AL157),0,MAX(MIN(AL157-VLOOKUP("Apto en campo: "&$B157,Tabla_Ventajas,3,FALSE)-Tablas!$O309-2*Tablas!$Q309,3),1))`  *(cached: 0)*
+- `L157` = `=IF(ISNA(AN157),0,MAX(MIN(AN157-VLOOKUP("Apto en campo: "&$B157,Tabla_Ventajas,3,FALSE)-Tablas!$O309-2*Tablas!$Q309,3),1))`  *(cached: 0)*
+- `N157` = `=IF(ISNA(AP157),0,MAX(MIN(AP157-VLOOKUP("Apto en campo: "&$B157,Tabla_Ventajas,3,FALSE)-Tablas!$O309-2*Tablas!$Q309,3),1))`  *(cached: 0)*
+- `P157` = `=IF(ISNA(AR157),0,MAX(MIN(AR157-VLOOKUP("Apto en campo: "&$B157,Tabla_Ventajas,3,FALSE)-Tablas!$O309-2*Tablas!$Q309,3),1))`  *(cached: 0)*
+- `R157` = `=IF(ISNA(AT157),0,MAX(MIN(AT157-VLOOKUP("Apto en campo: "&$B157,Tabla_Ventajas,3,FALSE)-Tablas!$O309-2*Tablas!$Q309,3),1))`  *(cached: 0)*
+- `T157` = `=IF(J157=0,0,TRUNC(K157/J157,0))+IF(L157=0,0,TRUNC(M157/L157,0))+IF(N157=0,0,TRUNC(O157/N157,0))+IF(P157=0,0,TRUNC(Q157/P157,0))+IF(R157=0,0,TRUNC(S157/R157,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF157,0)`  *(cached: 0)*
+- `AA157` = `=IF(AND(T157<5,Tablas!G$310=0),"-",T157+U157+V157+Z157+IF(I157="",0,40)+Mod_ATA+AD157+IF(Personalización!$E$12="Como Base (no oficial)",0,AF157))`  *(cached: '-')*
+- `AB157` = `=IF(AA157="-",0,IF(AA157>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE157` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E157,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E157,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E157,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E157,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E157,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF157` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI157,AJ157),AND(NOT(AI157),NOT(AJ157))),LEFT(AG157,2)+LEFT(AH157,2),IF(AND(AI157,NOT(AJ157)),LEFT(AH157,2),0))),0)`  *(cached: 0)*
+- `AH157` = `=IF(AND(E157="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E157=Personalización!$E$15,VLOOKUP(E157,Tablas!$L$136:$M$137,2,FALSE),IF(E157=Personalización!$E$16,VLOOKUP(E157,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI157` = `=OR(ISNUMBER(FIND("(",AG157)),ISNUMBER(FIND("(",AH157)))`  *(cached: False)*
+- `AJ157` = `=AND(NOT(I157=""),OR(ISNUMBER(SEARCH(I157,AG157)),ISNUMBER(SEARCH(I157,AH157))))`  *(cached: False)*
+- `AL157` = `=IF(ISNUMBER(MATCH("Coste"&$E157,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E157,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN157` = `=IF(ISNUMBER(MATCH("Coste"&$E157,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E157,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP157` = `=IF(ISNUMBER(MATCH("Coste"&$E157,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E157,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR157` = `=IF(ISNUMBER(MATCH("Coste"&$E157,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E157,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT157` = `=IF(ISNUMBER(MATCH("Coste"&$E157,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E157,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B157,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU157` = `=IF(AND($AF$126,OR(AG157<>0,AH157<>0)),E157&" "&IF(AND(ISNUMBER(AG157),ISNUMBER(VALUE(AH157))),AG157+AH157,IF(AH157<>0,VALUE(AH157)&", "&E157&" ","")&SUBSTITUTE(AG157,E157&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J158` = `=IF(ISNA(AL158),0,MAX(MIN(AL158-VLOOKUP("Apto en campo: "&$B158,Tabla_Ventajas,3,FALSE)-Tablas!$O310-2*Tablas!$Q310,3),1))`  *(cached: 0)*
+- `L158` = `=IF(ISNA(AN158),0,MAX(MIN(AN158-VLOOKUP("Apto en campo: "&$B158,Tabla_Ventajas,3,FALSE)-Tablas!$O310-2*Tablas!$Q310,3),1))`  *(cached: 0)*
+- `N158` = `=IF(ISNA(AP158),0,MAX(MIN(AP158-VLOOKUP("Apto en campo: "&$B158,Tabla_Ventajas,3,FALSE)-Tablas!$O310-2*Tablas!$Q310,3),1))`  *(cached: 0)*
+- `P158` = `=IF(ISNA(AR158),0,MAX(MIN(AR158-VLOOKUP("Apto en campo: "&$B158,Tabla_Ventajas,3,FALSE)-Tablas!$O310-2*Tablas!$Q310,3),1))`  *(cached: 0)*
+- `R158` = `=IF(ISNA(AT158),0,MAX(MIN(AT158-VLOOKUP("Apto en campo: "&$B158,Tabla_Ventajas,3,FALSE)-Tablas!$O310-2*Tablas!$Q310,3),1))`  *(cached: 0)*
+- `T158` = `=IF(J158=0,0,TRUNC(K158/J158,0))+IF(L158=0,0,TRUNC(M158/L158,0))+IF(N158=0,0,TRUNC(O158/N158,0))+IF(P158=0,0,TRUNC(Q158/P158,0))+IF(R158=0,0,TRUNC(S158/R158,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF158,0)`  *(cached: 0)*
+- `AA158` = `=IF(AND(T158<5,Tablas!G$310=0),-30,0)+T158+U158+V158+Z158+IF(I158="",0,40)+Mod_ATA+AD158+IF(Personalización!$E$12="Como Base (no oficial)",0,AF158)`  *(cached: -30)*
+- `AB158` = `=IF(AA158="-",0,IF(AA158>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD158` = `=Tablas!$K$1872+Tablas!$K$1934+IF(Tablas!$G$374>0,60,0)`  *(cached: 0)*
+- `AE158` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E158,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E158,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E158,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E158,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E158,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF158` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI158,AJ158),AND(NOT(AI158),NOT(AJ158))),LEFT(AG158,2)+LEFT(AH158,2),IF(AND(AI158,NOT(AJ158)),LEFT(AH158,2),0))),0)`  *(cached: 0)*
+- `AH158` = `=IF(AND(E158="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E158=Personalización!$E$15,VLOOKUP(E158,Tablas!$L$136:$M$137,2,FALSE),IF(E158=Personalización!$E$16,VLOOKUP(E158,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI158` = `=OR(ISNUMBER(FIND("(",AG158)),ISNUMBER(FIND("(",AH158)))`  *(cached: False)*
+- `AJ158` = `=AND(NOT(I158=""),OR(ISNUMBER(SEARCH(I158,AG158)),ISNUMBER(SEARCH(I158,AH158))))`  *(cached: False)*
+- `AL158` = `=IF(ISNUMBER(MATCH("Coste"&$E158,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E158,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN158` = `=IF(ISNUMBER(MATCH("Coste"&$E158,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E158,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP158` = `=IF(ISNUMBER(MATCH("Coste"&$E158,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E158,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR158` = `=IF(ISNUMBER(MATCH("Coste"&$E158,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E158,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT158` = `=IF(ISNUMBER(MATCH("Coste"&$E158,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E158,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B158,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU158` = `=IF(AND($AF$126,OR(AG158<>0,AH158<>0)),E158&" "&IF(AND(ISNUMBER(AG158),ISNUMBER(VALUE(AH158))),AG158+AH158,IF(AH158<>0,VALUE(AH158)&", "&E158&" ","")&SUBSTITUTE(AG158,E158&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J159` = `=IF(ISNA(AL159),0,MAX(MIN(AL159-VLOOKUP("Apto en campo: "&$B159,Tabla_Ventajas,3,FALSE)-Tablas!$O311-2*Tablas!$Q311,3),1))`  *(cached: 0)*
+- `L159` = `=IF(ISNA(AN159),0,MAX(MIN(AN159-VLOOKUP("Apto en campo: "&$B159,Tabla_Ventajas,3,FALSE)-Tablas!$O311-2*Tablas!$Q311,3),1))`  *(cached: 0)*
+- `N159` = `=IF(ISNA(AP159),0,MAX(MIN(AP159-VLOOKUP("Apto en campo: "&$B159,Tabla_Ventajas,3,FALSE)-Tablas!$O311-2*Tablas!$Q311,3),1))`  *(cached: 0)*
+- `P159` = `=IF(ISNA(AR159),0,MAX(MIN(AR159-VLOOKUP("Apto en campo: "&$B159,Tabla_Ventajas,3,FALSE)-Tablas!$O311-2*Tablas!$Q311,3),1))`  *(cached: 0)*
+- `R159` = `=IF(ISNA(AT159),0,MAX(MIN(AT159-VLOOKUP("Apto en campo: "&$B159,Tabla_Ventajas,3,FALSE)-Tablas!$O311-2*Tablas!$Q311,3),1))`  *(cached: 0)*
+- `T159` = `=IF(J159=0,0,TRUNC(K159/J159,0))+IF(L159=0,0,TRUNC(M159/L159,0))+IF(N159=0,0,TRUNC(O159/N159,0))+IF(P159=0,0,TRUNC(Q159/P159,0))+IF(R159=0,0,TRUNC(S159/R159,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF159,0)`  *(cached: 0)*
+- `AA159` = `=IF(AND(T159<5,Tablas!G$310=0),-30,0)+T159+U159+V159+Z159+IF(I159="",0,40)+Mod_ATA+AD159+IF(Personalización!$E$12="Como Base (no oficial)",0,AF159)`  *(cached: -30)*
+- `AB159` = `=IF(AA159="-",0,IF(AA159>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE159` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E159,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E159,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E159,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E159,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E159,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF159` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI159,AJ159),AND(NOT(AI159),NOT(AJ159))),LEFT(AG159,2)+LEFT(AH159,2),IF(AND(AI159,NOT(AJ159)),LEFT(AH159,2),0))),0)`  *(cached: 0)*
+- `AH159` = `=IF(AND(E159="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E159=Personalización!$E$15,VLOOKUP(E159,Tablas!$L$136:$M$137,2,FALSE),IF(E159=Personalización!$E$16,VLOOKUP(E159,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI159` = `=OR(ISNUMBER(FIND("(",AG159)),ISNUMBER(FIND("(",AH159)))`  *(cached: False)*
+- `AJ159` = `=AND(NOT(I159=""),OR(ISNUMBER(SEARCH(I159,AG159)),ISNUMBER(SEARCH(I159,AH159))))`  *(cached: False)*
+- `AL159` = `=IF(ISNUMBER(MATCH("Coste"&$E159,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E159,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN159` = `=IF(ISNUMBER(MATCH("Coste"&$E159,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E159,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP159` = `=IF(ISNUMBER(MATCH("Coste"&$E159,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E159,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR159` = `=IF(ISNUMBER(MATCH("Coste"&$E159,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E159,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT159` = `=IF(ISNUMBER(MATCH("Coste"&$E159,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E159,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B159,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU159` = `=IF(AND($AF$126,OR(AG159<>0,AH159<>0)),E159&" "&IF(AND(ISNUMBER(AG159),ISNUMBER(VALUE(AH159))),AG159+AH159,IF(AH159<>0,VALUE(AH159)&", "&E159&" ","")&SUBSTITUTE(AG159,E159&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J160` = `=IF(ISNA(AL160),0,MAX(MIN(AL160-VLOOKUP("Apto en campo: "&$B160,Tabla_Ventajas,3,FALSE)-Tablas!$O312-2*Tablas!$Q312,3),1))`  *(cached: 0)*
+- `L160` = `=IF(ISNA(AN160),0,MAX(MIN(AN160-VLOOKUP("Apto en campo: "&$B160,Tabla_Ventajas,3,FALSE)-Tablas!$O312-2*Tablas!$Q312,3),1))`  *(cached: 0)*
+- `N160` = `=IF(ISNA(AP160),0,MAX(MIN(AP160-VLOOKUP("Apto en campo: "&$B160,Tabla_Ventajas,3,FALSE)-Tablas!$O312-2*Tablas!$Q312,3),1))`  *(cached: 0)*
+- `P160` = `=IF(ISNA(AR160),0,MAX(MIN(AR160-VLOOKUP("Apto en campo: "&$B160,Tabla_Ventajas,3,FALSE)-Tablas!$O312-2*Tablas!$Q312,3),1))`  *(cached: 0)*
+- `R160` = `=IF(ISNA(AT160),0,MAX(MIN(AT160-VLOOKUP("Apto en campo: "&$B160,Tabla_Ventajas,3,FALSE)-Tablas!$O312-2*Tablas!$Q312,3),1))`  *(cached: 0)*
+- `T160` = `=IF(J160=0,0,TRUNC(K160/J160,0))+IF(L160=0,0,TRUNC(M160/L160,0))+IF(N160=0,0,TRUNC(O160/N160,0))+IF(P160=0,0,TRUNC(Q160/P160,0))+IF(R160=0,0,TRUNC(S160/R160,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF160,0)`  *(cached: 0)*
+- `AA160` = `=IF(AND(T160<5,Tablas!G$310=0),-30,0)+T160+U160+V160+Z160+IF(I160="",0,40)+Mod_ATA+AD160+IF(Personalización!$E$12="Como Base (no oficial)",0,AF160)`  *(cached: -30)*
+- `AB160` = `=IF(AA160="-",0,IF(AA160>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD160` = `=Tablas!$K$1934`  *(cached: 0)*
+- `AE160` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E160,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E160,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E160,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E160,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E160,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF160` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI160,AJ160),AND(NOT(AI160),NOT(AJ160))),LEFT(AG160,2)+LEFT(AH160,2),IF(AND(AI160,NOT(AJ160)),LEFT(AH160,2),0))),0)`  *(cached: 0)*
+- `AH160` = `=IF(AND(E160="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E160=Personalización!$E$15,VLOOKUP(E160,Tablas!$L$136:$M$137,2,FALSE),IF(E160=Personalización!$E$16,VLOOKUP(E160,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI160` = `=OR(ISNUMBER(FIND("(",AG160)),ISNUMBER(FIND("(",AH160)))`  *(cached: False)*
+- `AJ160` = `=AND(NOT(I160=""),OR(ISNUMBER(SEARCH(I160,AG160)),ISNUMBER(SEARCH(I160,AH160))))`  *(cached: False)*
+- `AL160` = `=IF(ISNUMBER(MATCH("Coste"&$E160,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E160,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN160` = `=IF(ISNUMBER(MATCH("Coste"&$E160,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E160,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP160` = `=IF(ISNUMBER(MATCH("Coste"&$E160,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E160,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR160` = `=IF(ISNUMBER(MATCH("Coste"&$E160,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E160,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT160` = `=IF(ISNUMBER(MATCH("Coste"&$E160,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E160,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B160,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU160` = `=IF(AND($AF$126,OR(AG160<>0,AH160<>0)),E160&" "&IF(AND(ISNUMBER(AG160),ISNUMBER(VALUE(AH160))),AG160+AH160,IF(AH160<>0,VALUE(AH160)&", "&E160&" ","")&SUBSTITUTE(AG160,E160&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J161` = `=IF(ISNA(AL161),0,MAX(MIN(AL161-VLOOKUP("Apto en campo: "&$B161,Tabla_Ventajas,3,FALSE)-Tablas!$O313-2*Tablas!$Q313,3),1))`  *(cached: 0)*
+- `L161` = `=IF(ISNA(AN161),0,MAX(MIN(AN161-VLOOKUP("Apto en campo: "&$B161,Tabla_Ventajas,3,FALSE)-Tablas!$O313-2*Tablas!$Q313,3),1))`  *(cached: 0)*
+- `N161` = `=IF(ISNA(AP161),0,MAX(MIN(AP161-VLOOKUP("Apto en campo: "&$B161,Tabla_Ventajas,3,FALSE)-Tablas!$O313-2*Tablas!$Q313,3),1))`  *(cached: 0)*
+- `P161` = `=IF(ISNA(AR161),0,MAX(MIN(AR161-VLOOKUP("Apto en campo: "&$B161,Tabla_Ventajas,3,FALSE)-Tablas!$O313-2*Tablas!$Q313,3),1))`  *(cached: 0)*
+- `R161` = `=IF(ISNA(AT161),0,MAX(MIN(AT161-VLOOKUP("Apto en campo: "&$B161,Tabla_Ventajas,3,FALSE)-Tablas!$O313-2*Tablas!$Q313,3),1))`  *(cached: 0)*
+- `T161` = `=IF(J161=0,0,TRUNC(K161/J161,0))+IF(L161=0,0,TRUNC(M161/L161,0))+IF(N161=0,0,TRUNC(O161/N161,0))+IF(P161=0,0,TRUNC(Q161/P161,0))+IF(R161=0,0,TRUNC(S161/R161,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF161,0)`  *(cached: 0)*
+- `AA161` = `=IF(AND(T161<5,Tablas!G$310=0),-30,0)+T161+U161+V161+Z161+IF(I161="",0,40)+Mod_ATA+AD161+IF(Personalización!$E$12="Como Base (no oficial)",0,AF161)`  *(cached: -30)*
+- `AB161` = `=IF(AA161="-",0,IF(AA161>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE161` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E161,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E161,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E161,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E161,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E161,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF161` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI161,AJ161),AND(NOT(AI161),NOT(AJ161))),LEFT(AG161,2)+LEFT(AH161,2),IF(AND(AI161,NOT(AJ161)),LEFT(AH161,2),0))),0)`  *(cached: 0)*
+- `AH161` = `=IF(AND(E161="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E161=Personalización!$E$15,VLOOKUP(E161,Tablas!$L$136:$M$137,2,FALSE),IF(E161=Personalización!$E$16,VLOOKUP(E161,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI161` = `=OR(ISNUMBER(FIND("(",AG161)),ISNUMBER(FIND("(",AH161)))`  *(cached: False)*
+- `AJ161` = `=AND(NOT(I161=""),OR(ISNUMBER(SEARCH(I161,AG161)),ISNUMBER(SEARCH(I161,AH161))))`  *(cached: False)*
+- `AL161` = `=IF(ISNUMBER(MATCH("Coste"&$E161,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E161,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN161` = `=IF(ISNUMBER(MATCH("Coste"&$E161,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E161,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP161` = `=IF(ISNUMBER(MATCH("Coste"&$E161,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E161,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR161` = `=IF(ISNUMBER(MATCH("Coste"&$E161,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E161,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT161` = `=IF(ISNUMBER(MATCH("Coste"&$E161,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E161,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B161,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU161` = `=IF(AND($AF$126,OR(AG161<>0,AH161<>0)),E161&" "&IF(AND(ISNUMBER(AG161),ISNUMBER(VALUE(AH161))),AG161+AH161,IF(AH161<>0,VALUE(AH161)&", "&E161&" ","")&SUBSTITUTE(AG161,E161&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J162` = `=IF(ISNA(AL162),0,MAX(MIN(AL162-VLOOKUP("Apto en campo: "&$B162,Tabla_Ventajas,3,FALSE)-Tablas!$O314-2*Tablas!$Q314,3),1))`  *(cached: 0)*
+- `L162` = `=IF(ISNA(AN162),0,MAX(MIN(AN162-VLOOKUP("Apto en campo: "&$B162,Tabla_Ventajas,3,FALSE)-Tablas!$O314-2*Tablas!$Q314,3),1))`  *(cached: 0)*
+- `N162` = `=IF(ISNA(AP162),0,MAX(MIN(AP162-VLOOKUP("Apto en campo: "&$B162,Tabla_Ventajas,3,FALSE)-Tablas!$O314-2*Tablas!$Q314,3),1))`  *(cached: 0)*
+- `P162` = `=IF(ISNA(AR162),0,MAX(MIN(AR162-VLOOKUP("Apto en campo: "&$B162,Tabla_Ventajas,3,FALSE)-Tablas!$O314-2*Tablas!$Q314,3),1))`  *(cached: 0)*
+- `R162` = `=IF(ISNA(AT162),0,MAX(MIN(AT162-VLOOKUP("Apto en campo: "&$B162,Tabla_Ventajas,3,FALSE)-Tablas!$O314-2*Tablas!$Q314,3),1))`  *(cached: 0)*
+- `T162` = `=IF(J162=0,0,TRUNC(K162/J162,0))+IF(L162=0,0,TRUNC(M162/L162,0))+IF(N162=0,0,TRUNC(O162/N162,0))+IF(P162=0,0,TRUNC(Q162/P162,0))+IF(R162=0,0,TRUNC(S162/R162,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF162,0)`  *(cached: 0)*
+- `AA162` = `=IF(AND(T162<5,Tablas!G$310=0),-30,0)+T162+U162+V162+Z162+IF(I162="",0,40)+Mod_ATA+AD162+IF(Personalización!$E$12="Como Base (no oficial)",0,AF162)`  *(cached: -30)*
+- `AB162` = `=IF(AA162="-",0,IF(AA162>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE162` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E162,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E162,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E162,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E162,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E162,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF162` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI162,AJ162),AND(NOT(AI162),NOT(AJ162))),LEFT(AG162,2)+LEFT(AH162,2),IF(AND(AI162,NOT(AJ162)),LEFT(AH162,2),0))),0)`  *(cached: 0)*
+- `AH162` = `=IF(AND(E162="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E162=Personalización!$E$15,VLOOKUP(E162,Tablas!$L$136:$M$137,2,FALSE),IF(E162=Personalización!$E$16,VLOOKUP(E162,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI162` = `=OR(ISNUMBER(FIND("(",AG162)),ISNUMBER(FIND("(",AH162)))`  *(cached: False)*
+- `AJ162` = `=AND(NOT(I162=""),OR(ISNUMBER(SEARCH(I162,AG162)),ISNUMBER(SEARCH(I162,AH162))))`  *(cached: False)*
+- `AL162` = `=IF(ISNUMBER(MATCH("Coste"&$E162,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E162,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN162` = `=IF(ISNUMBER(MATCH("Coste"&$E162,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E162,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP162` = `=IF(ISNUMBER(MATCH("Coste"&$E162,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E162,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR162` = `=IF(ISNUMBER(MATCH("Coste"&$E162,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E162,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT162` = `=IF(ISNUMBER(MATCH("Coste"&$E162,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E162,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B162,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU162` = `=IF(AND($AF$126,OR(AG162<>0,AH162<>0)),E162&" "&IF(AND(ISNUMBER(AG162),ISNUMBER(VALUE(AH162))),AG162+AH162,IF(AH162<>0,VALUE(AH162)&", "&E162&" ","")&SUBSTITUTE(AG162,E162&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J163` = `=IF(ISNA(AL163),0,MAX(MIN(AL163-VLOOKUP("Apto en campo: "&$B163,Tabla_Ventajas,3,FALSE)-Tablas!$O315-2*Tablas!$Q315,3),1))`  *(cached: 0)*
+- `L163` = `=IF(ISNA(AN163),0,MAX(MIN(AN163-VLOOKUP("Apto en campo: "&$B163,Tabla_Ventajas,3,FALSE)-Tablas!$O315-2*Tablas!$Q315,3),1))`  *(cached: 0)*
+- `N163` = `=IF(ISNA(AP163),0,MAX(MIN(AP163-VLOOKUP("Apto en campo: "&$B163,Tabla_Ventajas,3,FALSE)-Tablas!$O315-2*Tablas!$Q315,3),1))`  *(cached: 0)*
+- `P163` = `=IF(ISNA(AR163),0,MAX(MIN(AR163-VLOOKUP("Apto en campo: "&$B163,Tabla_Ventajas,3,FALSE)-Tablas!$O315-2*Tablas!$Q315,3),1))`  *(cached: 0)*
+- `R163` = `=IF(ISNA(AT163),0,MAX(MIN(AT163-VLOOKUP("Apto en campo: "&$B163,Tabla_Ventajas,3,FALSE)-Tablas!$O315-2*Tablas!$Q315,3),1))`  *(cached: 0)*
+- `T163` = `=IF(J163=0,0,TRUNC(K163/J163,0))+IF(L163=0,0,TRUNC(M163/L163,0))+IF(N163=0,0,TRUNC(O163/N163,0))+IF(P163=0,0,TRUNC(Q163/P163,0))+IF(R163=0,0,TRUNC(S163/R163,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF163,0)`  *(cached: 0)*
+- `AA163` = `=IF(AND(T163<5,Tablas!G$310=0),-30,0)+T163+U163+V163+Z163+IF(I163="",0,40)+Mod_ATA+AD163+IF(Personalización!$E$12="Como Base (no oficial)",0,AF163)`  *(cached: -30)*
+- `AB163` = `=IF(AA163="-",0,IF(AA163>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE163` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E163,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E163,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E163,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E163,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E163,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF163` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI163,AJ163),AND(NOT(AI163),NOT(AJ163))),LEFT(AG163,2)+LEFT(AH163,2),IF(AND(AI163,NOT(AJ163)),LEFT(AH163,2),0))),0)`  *(cached: 0)*
+- `AH163` = `=IF(AND(E163="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E163=Personalización!$E$15,VLOOKUP(E163,Tablas!$L$136:$M$137,2,FALSE),IF(E163=Personalización!$E$16,VLOOKUP(E163,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI163` = `=OR(ISNUMBER(FIND("(",AG163)),ISNUMBER(FIND("(",AH163)))`  *(cached: False)*
+- `AJ163` = `=AND(NOT(I163=""),OR(ISNUMBER(SEARCH(I163,AG163)),ISNUMBER(SEARCH(I163,AH163))))`  *(cached: False)*
+- `AL163` = `=IF(ISNUMBER(MATCH("Coste"&$E163,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E163,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN163` = `=IF(ISNUMBER(MATCH("Coste"&$E163,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E163,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP163` = `=IF(ISNUMBER(MATCH("Coste"&$E163,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E163,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR163` = `=IF(ISNUMBER(MATCH("Coste"&$E163,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E163,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT163` = `=IF(ISNUMBER(MATCH("Coste"&$E163,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E163,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B163,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU163` = `=IF(AND($AF$126,OR(AG163<>0,AH163<>0)),E163&" "&IF(AND(ISNUMBER(AG163),ISNUMBER(VALUE(AH163))),AG163+AH163,IF(AH163<>0,VALUE(AH163)&", "&E163&" ","")&SUBSTITUTE(AG163,E163&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J164` = `=IF(ISNA(AL164),0,MAX(MIN(AL164-VLOOKUP("Apto en campo: "&$B164,Tabla_Ventajas,3,FALSE)-Tablas!$O316-2*Tablas!$Q316,3),1))`  *(cached: 0)*
+- `L164` = `=IF(ISNA(AN164),0,MAX(MIN(AN164-VLOOKUP("Apto en campo: "&$B164,Tabla_Ventajas,3,FALSE)-Tablas!$O316-2*Tablas!$Q316,3),1))`  *(cached: 0)*
+- `N164` = `=IF(ISNA(AP164),0,MAX(MIN(AP164-VLOOKUP("Apto en campo: "&$B164,Tabla_Ventajas,3,FALSE)-Tablas!$O316-2*Tablas!$Q316,3),1))`  *(cached: 0)*
+- `P164` = `=IF(ISNA(AR164),0,MAX(MIN(AR164-VLOOKUP("Apto en campo: "&$B164,Tabla_Ventajas,3,FALSE)-Tablas!$O316-2*Tablas!$Q316,3),1))`  *(cached: 0)*
+- `R164` = `=IF(ISNA(AT164),0,MAX(MIN(AT164-VLOOKUP("Apto en campo: "&$B164,Tabla_Ventajas,3,FALSE)-Tablas!$O316-2*Tablas!$Q316,3),1))`  *(cached: 0)*
+- `T164` = `=IF(J164=0,0,TRUNC(K164/J164,0))+IF(L164=0,0,TRUNC(M164/L164,0))+IF(N164=0,0,TRUNC(O164/N164,0))+IF(P164=0,0,TRUNC(Q164/P164,0))+IF(R164=0,0,TRUNC(S164/R164,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF164,0)`  *(cached: 0)*
+- `AA164` = `=IF(AND(T164<5,Tablas!G$310=0),-30,0)+T164+U164+V164+Z164+IF(I164="",0,40)+Mod_ATA+AD164+IF(Personalización!$E$12="Como Base (no oficial)",0,AF164)`  *(cached: -30)*
+- `AB164` = `=IF(AA164="-",0,IF(AA164>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE164` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E164,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E164,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E164,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E164,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E164,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF164` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI164,AJ164),AND(NOT(AI164),NOT(AJ164))),LEFT(AG164,2)+LEFT(AH164,2),IF(AND(AI164,NOT(AJ164)),LEFT(AH164,2),0))),0)`  *(cached: 0)*
+- `AH164` = `=IF(AND(E164="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E164=Personalización!$E$15,VLOOKUP(E164,Tablas!$L$136:$M$137,2,FALSE),IF(E164=Personalización!$E$16,VLOOKUP(E164,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI164` = `=OR(ISNUMBER(FIND("(",AG164)),ISNUMBER(FIND("(",AH164)))`  *(cached: False)*
+- `AJ164` = `=AND(NOT(I164=""),OR(ISNUMBER(SEARCH(I164,AG164)),ISNUMBER(SEARCH(I164,AH164))))`  *(cached: False)*
+- `AL164` = `=IF(ISNUMBER(MATCH("Coste"&$E164,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E164,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN164` = `=IF(ISNUMBER(MATCH("Coste"&$E164,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E164,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP164` = `=IF(ISNUMBER(MATCH("Coste"&$E164,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E164,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR164` = `=IF(ISNUMBER(MATCH("Coste"&$E164,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E164,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT164` = `=IF(ISNUMBER(MATCH("Coste"&$E164,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E164,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B164,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU164` = `=IF(AND($AF$126,OR(AG164<>0,AH164<>0)),E164&" "&IF(AND(ISNUMBER(AG164),ISNUMBER(VALUE(AH164))),AG164+AH164,IF(AH164<>0,VALUE(AH164)&", "&E164&" ","")&SUBSTITUTE(AG164,E164&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J165` = `=IF(ISNA(AL165),0,MAX(MIN(AL165-VLOOKUP("Apto en campo: "&$B165,Tabla_Ventajas,3,FALSE)-Tablas!$O317-2*Tablas!$Q317,3),1))`  *(cached: 0)*
+- `L165` = `=IF(ISNA(AN165),0,MAX(MIN(AN165-VLOOKUP("Apto en campo: "&$B165,Tabla_Ventajas,3,FALSE)-Tablas!$O317-2*Tablas!$Q317,3),1))`  *(cached: 0)*
+- `N165` = `=IF(ISNA(AP165),0,MAX(MIN(AP165-VLOOKUP("Apto en campo: "&$B165,Tabla_Ventajas,3,FALSE)-Tablas!$O317-2*Tablas!$Q317,3),1))`  *(cached: 0)*
+- `P165` = `=IF(ISNA(AR165),0,MAX(MIN(AR165-VLOOKUP("Apto en campo: "&$B165,Tabla_Ventajas,3,FALSE)-Tablas!$O317-2*Tablas!$Q317,3),1))`  *(cached: 0)*
+- `R165` = `=IF(ISNA(AT165),0,MAX(MIN(AT165-VLOOKUP("Apto en campo: "&$B165,Tabla_Ventajas,3,FALSE)-Tablas!$O317-2*Tablas!$Q317,3),1))`  *(cached: 0)*
+- `T165` = `=IF(J165=0,0,TRUNC(K165/J165,0))+IF(L165=0,0,TRUNC(M165/L165,0))+IF(N165=0,0,TRUNC(O165/N165,0))+IF(P165=0,0,TRUNC(Q165/P165,0))+IF(R165=0,0,TRUNC(S165/R165,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF165,0)`  *(cached: 0)*
+- `AA165` = `=IF(AND(T165<5,Tablas!G$310=0),-30,0)+T165+U165+V165+Z165+IF(I165="",0,40)+Mod_ATA+AD165+IF(Personalización!$E$12="Como Base (no oficial)",0,AF165)`  *(cached: -30)*
+- `AB165` = `=IF(AA165="-",0,IF(AA165>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE165` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E165,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E165,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E165,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E165,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E165,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF165` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI165,AJ165),AND(NOT(AI165),NOT(AJ165))),LEFT(AG165,2)+LEFT(AH165,2),IF(AND(AI165,NOT(AJ165)),LEFT(AH165,2),0))),0)`  *(cached: 0)*
+- `AH165` = `=IF(AND(E165="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E165=Personalización!$E$15,VLOOKUP(E165,Tablas!$L$136:$M$137,2,FALSE),IF(E165=Personalización!$E$16,VLOOKUP(E165,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI165` = `=OR(ISNUMBER(FIND("(",AG165)),ISNUMBER(FIND("(",AH165)))`  *(cached: False)*
+- `AJ165` = `=AND(NOT(I165=""),OR(ISNUMBER(SEARCH(I165,AG165)),ISNUMBER(SEARCH(I165,AH165))))`  *(cached: False)*
+- `AL165` = `=IF(ISNUMBER(MATCH("Coste"&$E165,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E165,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN165` = `=IF(ISNUMBER(MATCH("Coste"&$E165,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E165,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP165` = `=IF(ISNUMBER(MATCH("Coste"&$E165,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E165,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR165` = `=IF(ISNUMBER(MATCH("Coste"&$E165,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E165,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT165` = `=IF(ISNUMBER(MATCH("Coste"&$E165,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E165,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B165,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU165` = `=IF(AND($AF$126,OR(AG165<>0,AH165<>0)),E165&" "&IF(AND(ISNUMBER(AG165),ISNUMBER(VALUE(AH165))),AG165+AH165,IF(AH165<>0,VALUE(AH165)&", "&E165&" ","")&SUBSTITUTE(AG165,E165&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J166` = `=IF(ISNA(AL166),0,MAX(MIN(AL166-VLOOKUP("Apto en campo: "&$B166,Tabla_Ventajas,3,FALSE)-Tablas!$O318-2*Tablas!$Q318,3),1))`  *(cached: 0)*
+- `L166` = `=IF(ISNA(AN166),0,MAX(MIN(AN166-VLOOKUP("Apto en campo: "&$B166,Tabla_Ventajas,3,FALSE)-Tablas!$O318-2*Tablas!$Q318,3),1))`  *(cached: 0)*
+- `N166` = `=IF(ISNA(AP166),0,MAX(MIN(AP166-VLOOKUP("Apto en campo: "&$B166,Tabla_Ventajas,3,FALSE)-Tablas!$O318-2*Tablas!$Q318,3),1))`  *(cached: 0)*
+- `P166` = `=IF(ISNA(AR166),0,MAX(MIN(AR166-VLOOKUP("Apto en campo: "&$B166,Tabla_Ventajas,3,FALSE)-Tablas!$O318-2*Tablas!$Q318,3),1))`  *(cached: 0)*
+- `R166` = `=IF(ISNA(AT166),0,MAX(MIN(AT166-VLOOKUP("Apto en campo: "&$B166,Tabla_Ventajas,3,FALSE)-Tablas!$O318-2*Tablas!$Q318,3),1))`  *(cached: 0)*
+- `T166` = `=IF(J166=0,0,TRUNC(K166/J166,0))+IF(L166=0,0,TRUNC(M166/L166,0))+IF(N166=0,0,TRUNC(O166/N166,0))+IF(P166=0,0,TRUNC(Q166/P166,0))+IF(R166=0,0,TRUNC(S166/R166,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF166,0)`  *(cached: 0)*
+- `AA166` = `=IF(AND(T166<5,Tablas!G$310=0),-30,0)+T166+U166+V166+Z166+IF(I166="",0,40)+Mod_ATA+AD166+IF(Personalización!$E$12="Como Base (no oficial)",0,AF166)`  *(cached: -30)*
+- `AB166` = `=IF(AA166="-",0,IF(AA166>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE166` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E166,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E166,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E166,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E166,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E166,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF166` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI166,AJ166),AND(NOT(AI166),NOT(AJ166))),LEFT(AG166,2)+LEFT(AH166,2),IF(AND(AI166,NOT(AJ166)),LEFT(AH166,2),0))),0)`  *(cached: 0)*
+- `AH166` = `=IF(AND(E166="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E166=Personalización!$E$15,VLOOKUP(E166,Tablas!$L$136:$M$137,2,FALSE),IF(E166=Personalización!$E$16,VLOOKUP(E166,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI166` = `=OR(ISNUMBER(FIND("(",AG166)),ISNUMBER(FIND("(",AH166)))`  *(cached: False)*
+- `AJ166` = `=AND(NOT(I166=""),OR(ISNUMBER(SEARCH(I166,AG166)),ISNUMBER(SEARCH(I166,AH166))))`  *(cached: False)*
+- `AL166` = `=IF(ISNUMBER(MATCH("Coste"&$E166,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E166,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN166` = `=IF(ISNUMBER(MATCH("Coste"&$E166,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E166,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP166` = `=IF(ISNUMBER(MATCH("Coste"&$E166,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E166,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR166` = `=IF(ISNUMBER(MATCH("Coste"&$E166,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E166,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT166` = `=IF(ISNUMBER(MATCH("Coste"&$E166,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E166,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B166,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU166` = `=IF(AND($AF$126,OR(AG166<>0,AH166<>0)),E166&" "&IF(AND(ISNUMBER(AG166),ISNUMBER(VALUE(AH166))),AG166+AH166,IF(AH166<>0,VALUE(AH166)&", "&E166&" ","")&SUBSTITUTE(AG166,E166&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J167` = `=IF(ISNA(AL167),0,MAX(MIN(AL167-VLOOKUP("Apto en campo: "&$B167,Tabla_Ventajas,3,FALSE)-Tablas!$O319-2*Tablas!$Q319,3),1))`  *(cached: 0)*
+- `L167` = `=IF(ISNA(AN167),0,MAX(MIN(AN167-VLOOKUP("Apto en campo: "&$B167,Tabla_Ventajas,3,FALSE)-Tablas!$O319-2*Tablas!$Q319,3),1))`  *(cached: 0)*
+- `N167` = `=IF(ISNA(AP167),0,MAX(MIN(AP167-VLOOKUP("Apto en campo: "&$B167,Tabla_Ventajas,3,FALSE)-Tablas!$O319-2*Tablas!$Q319,3),1))`  *(cached: 0)*
+- `P167` = `=IF(ISNA(AR167),0,MAX(MIN(AR167-VLOOKUP("Apto en campo: "&$B167,Tabla_Ventajas,3,FALSE)-Tablas!$O319-2*Tablas!$Q319,3),1))`  *(cached: 0)*
+- `R167` = `=IF(ISNA(AT167),0,MAX(MIN(AT167-VLOOKUP("Apto en campo: "&$B167,Tabla_Ventajas,3,FALSE)-Tablas!$O319-2*Tablas!$Q319,3),1))`  *(cached: 0)*
+- `T167` = `=IF(J167=0,0,TRUNC(K167/J167,0))+IF(L167=0,0,TRUNC(M167/L167,0))+IF(N167=0,0,TRUNC(O167/N167,0))+IF(P167=0,0,TRUNC(Q167/P167,0))+IF(R167=0,0,TRUNC(S167/R167,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF167,0)`  *(cached: 0)*
+- `AA167` = `=IF(AND(T167<5,Tablas!G$310=0),"-",+T167+U167+V167+Z167+IF(I167="",0,40)+Mod_ATA+AD167+IF(Personalización!$E$12="Como Base (no oficial)",0,AF167))`  *(cached: '-')*
+- `AB167` = `=IF(AA167="-",0,IF(AA167>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE167` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E167,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E167,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E167,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E167,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E167,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF167` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI167,AJ167),AND(NOT(AI167),NOT(AJ167))),LEFT(AG167,2)+LEFT(AH167,2),IF(AND(AI167,NOT(AJ167)),LEFT(AH167,2),0))),0)`  *(cached: 0)*
+- `AH167` = `=IF(AND(E167="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E167=Personalización!$E$15,VLOOKUP(E167,Tablas!$L$136:$M$137,2,FALSE),IF(E167=Personalización!$E$16,VLOOKUP(E167,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI167` = `=OR(ISNUMBER(FIND("(",AG167)),ISNUMBER(FIND("(",AH167)))`  *(cached: False)*
+- `AJ167` = `=AND(NOT(I167=""),OR(ISNUMBER(SEARCH(I167,AG167)),ISNUMBER(SEARCH(I167,AH167))))`  *(cached: False)*
+- `AL167` = `=IF(ISNUMBER(MATCH("Coste"&$E167,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E167,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN167` = `=IF(ISNUMBER(MATCH("Coste"&$E167,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E167,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP167` = `=IF(ISNUMBER(MATCH("Coste"&$E167,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E167,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR167` = `=IF(ISNUMBER(MATCH("Coste"&$E167,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E167,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT167` = `=IF(ISNUMBER(MATCH("Coste"&$E167,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E167,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B167,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU167` = `=IF(AND($AF$126,OR(AG167<>0,AH167<>0)),E167&" "&IF(AND(ISNUMBER(AG167),ISNUMBER(VALUE(AH167))),AG167+AH167,IF(AH167<>0,VALUE(AH167)&", "&E167&" ","")&SUBSTITUTE(AG167,E167&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J168` = `=IF(ISNA(AL168),0,MAX(MIN(AL168-VLOOKUP("Apto en campo: "&$B168,Tabla_Ventajas,3,FALSE)-Tablas!$O320-2*Tablas!$Q320,3),1))`  *(cached: 0)*
+- `L168` = `=IF(ISNA(AN168),0,MAX(MIN(AN168-VLOOKUP("Apto en campo: "&$B168,Tabla_Ventajas,3,FALSE)-Tablas!$O320-2*Tablas!$Q320,3),1))`  *(cached: 0)*
+- `N168` = `=IF(ISNA(AP168),0,MAX(MIN(AP168-VLOOKUP("Apto en campo: "&$B168,Tabla_Ventajas,3,FALSE)-Tablas!$O320-2*Tablas!$Q320,3),1))`  *(cached: 0)*
+- `P168` = `=IF(ISNA(AR168),0,MAX(MIN(AR168-VLOOKUP("Apto en campo: "&$B168,Tabla_Ventajas,3,FALSE)-Tablas!$O320-2*Tablas!$Q320,3),1))`  *(cached: 0)*
+- `R168` = `=IF(ISNA(AT168),0,MAX(MIN(AT168-VLOOKUP("Apto en campo: "&$B168,Tabla_Ventajas,3,FALSE)-Tablas!$O320-2*Tablas!$Q320,3),1))`  *(cached: 0)*
+- `T168` = `=IF(J168=0,0,TRUNC(K168/J168,0))+IF(L168=0,0,TRUNC(M168/L168,0))+IF(N168=0,0,TRUNC(O168/N168,0))+IF(P168=0,0,TRUNC(Q168/P168,0))+IF(R168=0,0,TRUNC(S168/R168,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF168,0)`  *(cached: 0)*
+- `AA168` = `=IF(AND(T168<5,Tablas!G$310=0),-30,0)+T168+U168+V168+Z168+IF(I168="",0,40)+Mod_ATA+AD168+IF(Personalización!$E$12="Como Base (no oficial)",0,AF168)`  *(cached: -30)*
+- `AB168` = `=IF(AA168="-",0,IF(AA168>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD168`..`AD174` (x2: AD168, AD174) = `=Tablas!$K$1819`  *(cached: 0)*
+- `AE168` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E168,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E168,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E168,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E168,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E168,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF168` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI168,AJ168),AND(NOT(AI168),NOT(AJ168))),LEFT(AG168,2)+LEFT(AH168,2),IF(AND(AI168,NOT(AJ168)),LEFT(AH168,2),0))),0)`  *(cached: 0)*
+- `AH168` = `=IF(AND(E168="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E168=Personalización!$E$15,VLOOKUP(E168,Tablas!$L$136:$M$137,2,FALSE),IF(E168=Personalización!$E$16,VLOOKUP(E168,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI168` = `=OR(ISNUMBER(FIND("(",AG168)),ISNUMBER(FIND("(",AH168)))`  *(cached: False)*
+- `AJ168` = `=AND(NOT(I168=""),OR(ISNUMBER(SEARCH(I168,AG168)),ISNUMBER(SEARCH(I168,AH168))))`  *(cached: False)*
+- `AL168` = `=IF(ISNUMBER(MATCH("Coste"&$E168,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E168,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN168` = `=IF(ISNUMBER(MATCH("Coste"&$E168,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E168,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP168` = `=IF(ISNUMBER(MATCH("Coste"&$E168,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E168,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR168` = `=IF(ISNUMBER(MATCH("Coste"&$E168,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E168,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT168` = `=IF(ISNUMBER(MATCH("Coste"&$E168,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E168,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B168,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU168` = `=IF(AND($AF$126,OR(AG168<>0,AH168<>0)),E168&" "&IF(AND(ISNUMBER(AG168),ISNUMBER(VALUE(AH168))),AG168+AH168,IF(AH168<>0,VALUE(AH168)&", "&E168&" ","")&SUBSTITUTE(AG168,E168&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J169` = `=IF(ISNA(AL169),0,MAX(MIN(AL169-VLOOKUP("Apto en campo: "&$B169,Tabla_Ventajas,3,FALSE)-Tablas!$O321-2*Tablas!$Q321,3),1))`  *(cached: 0)*
+- `L169` = `=IF(ISNA(AN169),0,MAX(MIN(AN169-VLOOKUP("Apto en campo: "&$B169,Tabla_Ventajas,3,FALSE)-Tablas!$O321-2*Tablas!$Q321,3),1))`  *(cached: 0)*
+- `N169` = `=IF(ISNA(AP169),0,MAX(MIN(AP169-VLOOKUP("Apto en campo: "&$B169,Tabla_Ventajas,3,FALSE)-Tablas!$O321-2*Tablas!$Q321,3),1))`  *(cached: 0)*
+- `P169` = `=IF(ISNA(AR169),0,MAX(MIN(AR169-VLOOKUP("Apto en campo: "&$B169,Tabla_Ventajas,3,FALSE)-Tablas!$O321-2*Tablas!$Q321,3),1))`  *(cached: 0)*
+- `R169` = `=IF(ISNA(AT169),0,MAX(MIN(AT169-VLOOKUP("Apto en campo: "&$B169,Tabla_Ventajas,3,FALSE)-Tablas!$O321-2*Tablas!$Q321,3),1))`  *(cached: 0)*
+- `T169` = `=IF(J169=0,0,TRUNC(K169/J169,0))+IF(L169=0,0,TRUNC(M169/L169,0))+IF(N169=0,0,TRUNC(O169/N169,0))+IF(P169=0,0,TRUNC(Q169/P169,0))+IF(R169=0,0,TRUNC(S169/R169,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF169,0)`  *(cached: 0)*
+- `AA169` = `=IF(AND(T169<5,Tablas!G$310=0),"-",T169+U169+V169+Z169+IF(I169="",0,40)+Mod_ATA+AD169+IF(Personalización!$E$12="Como Base (no oficial)",0,AF169))`  *(cached: '-')*
+- `AB169` = `=IF(AA169="-",0,IF(AA169>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE169` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E169,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E169,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E169,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E169,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E169,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF169` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI169,AJ169),AND(NOT(AI169),NOT(AJ169))),LEFT(AG169,2)+LEFT(AH169,2),IF(AND(AI169,NOT(AJ169)),LEFT(AH169,2),0))),0)`  *(cached: 0)*
+- `AH169` = `=IF(AND(E169="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E169=Personalización!$E$15,VLOOKUP(E169,Tablas!$L$136:$M$137,2,FALSE),IF(E169=Personalización!$E$16,VLOOKUP(E169,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI169` = `=OR(ISNUMBER(FIND("(",AG169)),ISNUMBER(FIND("(",AH169)))`  *(cached: False)*
+- `AJ169` = `=AND(NOT(I169=""),OR(ISNUMBER(SEARCH(I169,AG169)),ISNUMBER(SEARCH(I169,AH169))))`  *(cached: False)*
+- `AL169` = `=IF(ISNUMBER(MATCH("Coste"&$E169,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E169,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN169` = `=IF(ISNUMBER(MATCH("Coste"&$E169,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E169,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP169` = `=IF(ISNUMBER(MATCH("Coste"&$E169,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E169,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR169` = `=IF(ISNUMBER(MATCH("Coste"&$E169,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E169,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT169` = `=IF(ISNUMBER(MATCH("Coste"&$E169,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E169,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B169,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU169` = `=IF(AND($AF$126,OR(AG169<>0,AH169<>0)),E169&" "&IF(AND(ISNUMBER(AG169),ISNUMBER(VALUE(AH169))),AG169+AH169,IF(AH169<>0,VALUE(AH169)&", "&E169&" ","")&SUBSTITUTE(AG169,E169&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J170` = `=IF(ISNA(AL170),0,MAX(MIN(AL170-VLOOKUP("Apto en campo: "&$B170,Tabla_Ventajas,3,FALSE)-Tablas!$O322-2*Tablas!$Q322,3),1))`  *(cached: 0)*
+- `L170` = `=IF(ISNA(AN170),0,MAX(MIN(AN170-VLOOKUP("Apto en campo: "&$B170,Tabla_Ventajas,3,FALSE)-Tablas!$O322-2*Tablas!$Q322,3),1))`  *(cached: 0)*
+- `N170` = `=IF(ISNA(AP170),0,MAX(MIN(AP170-VLOOKUP("Apto en campo: "&$B170,Tabla_Ventajas,3,FALSE)-Tablas!$O322-2*Tablas!$Q322,3),1))`  *(cached: 0)*
+- `P170` = `=IF(ISNA(AR170),0,MAX(MIN(AR170-VLOOKUP("Apto en campo: "&$B170,Tabla_Ventajas,3,FALSE)-Tablas!$O322-2*Tablas!$Q322,3),1))`  *(cached: 0)*
+- `R170` = `=IF(ISNA(AT170),0,MAX(MIN(AT170-VLOOKUP("Apto en campo: "&$B170,Tabla_Ventajas,3,FALSE)-Tablas!$O322-2*Tablas!$Q322,3),1))`  *(cached: 0)*
+- `T170` = `=IF(J170=0,0,TRUNC(K170/J170,0))+IF(L170=0,0,TRUNC(M170/L170,0))+IF(N170=0,0,TRUNC(O170/N170,0))+IF(P170=0,0,TRUNC(Q170/P170,0))+IF(R170=0,0,TRUNC(S170/R170,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF170,0)`  *(cached: 0)*
+- `AA170` = `=IF(AND(T170<5,Tablas!G$310=0),"-",T170+U170+V170+Z170+IF(I170="",0,40)+Mod_ATA+AD170+IF(Personalización!$E$12="Como Base (no oficial)",0,AF170))`  *(cached: '-')*
+- `AB170` = `=IF(AA170="-",0,IF(AA170>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE170` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E170,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E170,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E170,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E170,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E170,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF170` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI170,AJ170),AND(NOT(AI170),NOT(AJ170))),LEFT(AG170,2)+LEFT(AH170,2),IF(AND(AI170,NOT(AJ170)),LEFT(AH170,2),0))),0)`  *(cached: 0)*
+- `AH170` = `=IF(AND(E170="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E170=Personalización!$E$15,VLOOKUP(E170,Tablas!$L$136:$M$137,2,FALSE),IF(E170=Personalización!$E$16,VLOOKUP(E170,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI170` = `=OR(ISNUMBER(FIND("(",AG170)),ISNUMBER(FIND("(",AH170)))`  *(cached: False)*
+- `AJ170` = `=AND(NOT(I170=""),OR(ISNUMBER(SEARCH(I170,AG170)),ISNUMBER(SEARCH(I170,AH170))))`  *(cached: False)*
+- `AL170` = `=IF(ISNUMBER(MATCH("Coste"&$E170,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E170,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN170` = `=IF(ISNUMBER(MATCH("Coste"&$E170,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E170,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP170` = `=IF(ISNUMBER(MATCH("Coste"&$E170,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E170,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR170` = `=IF(ISNUMBER(MATCH("Coste"&$E170,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E170,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT170` = `=IF(ISNUMBER(MATCH("Coste"&$E170,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E170,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B170,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU170` = `=IF(AND($AF$126,OR(AG170<>0,AH170<>0)),E170&" "&IF(AND(ISNUMBER(AG170),ISNUMBER(VALUE(AH170))),AG170+AH170,IF(AH170<>0,VALUE(AH170)&", "&E170&" ","")&SUBSTITUTE(AG170,E170&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J171` = `=IF(ISNA(AL171),0,MAX(MIN(AL171-VLOOKUP("Apto en campo: "&$B171,Tabla_Ventajas,3,FALSE)-Tablas!$O323-2*Tablas!$Q323,3),1))`  *(cached: 0)*
+- `L171` = `=IF(ISNA(AN171),0,MAX(MIN(AN171-VLOOKUP("Apto en campo: "&$B171,Tabla_Ventajas,3,FALSE)-Tablas!$O323-2*Tablas!$Q323,3),1))`  *(cached: 0)*
+- `N171` = `=IF(ISNA(AP171),0,MAX(MIN(AP171-VLOOKUP("Apto en campo: "&$B171,Tabla_Ventajas,3,FALSE)-Tablas!$O323-2*Tablas!$Q323,3),1))`  *(cached: 0)*
+- `P171` = `=IF(ISNA(AR171),0,MAX(MIN(AR171-VLOOKUP("Apto en campo: "&$B171,Tabla_Ventajas,3,FALSE)-Tablas!$O323-2*Tablas!$Q323,3),1))`  *(cached: 0)*
+- `R171` = `=IF(ISNA(AT171),0,MAX(MIN(AT171-VLOOKUP("Apto en campo: "&$B171,Tabla_Ventajas,3,FALSE)-Tablas!$O323-2*Tablas!$Q323,3),1))`  *(cached: 0)*
+- `T171` = `=IF(J171=0,0,TRUNC(K171/J171,0))+IF(L171=0,0,TRUNC(M171/L171,0))+IF(N171=0,0,TRUNC(O171/N171,0))+IF(P171=0,0,TRUNC(Q171/P171,0))+IF(R171=0,0,TRUNC(S171/R171,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF171,0)`  *(cached: 0)*
+- `AA171` = `=IF(AND(T171<5,Tablas!G$310=0),-30,0)+T171+U171+V171+Z171+IF(I171="",0,40)+Mod_ATA+AD171+IF(Personalización!$E$12="Como Base (no oficial)",0,AF171)`  *(cached: -30)*
+- `AB171` = `=IF(AA171="-",0,IF(AA171>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE171` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E171,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E171,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E171,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E171,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E171,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF171` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI171,AJ171),AND(NOT(AI171),NOT(AJ171))),LEFT(AG171,2)+LEFT(AH171,2),IF(AND(AI171,NOT(AJ171)),LEFT(AH171,2),0))),0)`  *(cached: 0)*
+- `AH171` = `=IF(AND(E171="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E171=Personalización!$E$15,VLOOKUP(E171,Tablas!$L$136:$M$137,2,FALSE),IF(E171=Personalización!$E$16,VLOOKUP(E171,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI171` = `=OR(ISNUMBER(FIND("(",AG171)),ISNUMBER(FIND("(",AH171)))`  *(cached: False)*
+- `AJ171` = `=AND(NOT(I171=""),OR(ISNUMBER(SEARCH(I171,AG171)),ISNUMBER(SEARCH(I171,AH171))))`  *(cached: False)*
+- `AL171` = `=IF(ISNUMBER(MATCH("Coste"&$E171,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E171,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN171` = `=IF(ISNUMBER(MATCH("Coste"&$E171,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E171,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP171` = `=IF(ISNUMBER(MATCH("Coste"&$E171,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E171,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR171` = `=IF(ISNUMBER(MATCH("Coste"&$E171,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E171,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT171` = `=IF(ISNUMBER(MATCH("Coste"&$E171,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E171,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B171,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU171` = `=IF(AND($AF$126,OR(AG171<>0,AH171<>0)),E171&" "&IF(AND(ISNUMBER(AG171),ISNUMBER(VALUE(AH171))),AG171+AH171,IF(AH171<>0,VALUE(AH171)&", "&E171&" ","")&SUBSTITUTE(AG171,E171&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J172` = `=IF(ISNA(AL172),0,MAX(MIN(AL172-VLOOKUP("Apto en campo: "&$B172,Tabla_Ventajas,3,FALSE)-Tablas!$O324-2*Tablas!$Q324,3),1))`  *(cached: 0)*
+- `L172` = `=IF(ISNA(AN172),0,MAX(MIN(AN172-VLOOKUP("Apto en campo: "&$B172,Tabla_Ventajas,3,FALSE)-Tablas!$O324-2*Tablas!$Q324,3),1))`  *(cached: 0)*
+- `N172` = `=IF(ISNA(AP172),0,MAX(MIN(AP172-VLOOKUP("Apto en campo: "&$B172,Tabla_Ventajas,3,FALSE)-Tablas!$O324-2*Tablas!$Q324,3),1))`  *(cached: 0)*
+- `P172` = `=IF(ISNA(AR172),0,MAX(MIN(AR172-VLOOKUP("Apto en campo: "&$B172,Tabla_Ventajas,3,FALSE)-Tablas!$O324-2*Tablas!$Q324,3),1))`  *(cached: 0)*
+- `R172` = `=IF(ISNA(AT172),0,MAX(MIN(AT172-VLOOKUP("Apto en campo: "&$B172,Tabla_Ventajas,3,FALSE)-Tablas!$O324-2*Tablas!$Q324,3),1))`  *(cached: 0)*
+- `T172` = `=IF(J172=0,0,TRUNC(K172/J172,0))+IF(L172=0,0,TRUNC(M172/L172,0))+IF(N172=0,0,TRUNC(O172/N172,0))+IF(P172=0,0,TRUNC(Q172/P172,0))+IF(R172=0,0,TRUNC(S172/R172,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF172,0)`  *(cached: 0)*
+- `AA172` = `=IF(AND(T172<5,Tablas!G$310=0),-30,0)+T172+U172+V172+Z172+IF(I172="",0,40)+Mod_ATA+AD172+IF(Personalización!$E$12="Como Base (no oficial)",0,AF172)`  *(cached: -30)*
+- `AB172` = `=IF(AA172="-",0,IF(AA172>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE172` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E172,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E172,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E172,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E172,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E172,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF172` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI172,AJ172),AND(NOT(AI172),NOT(AJ172))),LEFT(AG172,2)+LEFT(AH172,2),IF(AND(AI172,NOT(AJ172)),LEFT(AH172,2),0))),0)`  *(cached: 0)*
+- `AH172` = `=IF(AND(E172="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E172=Personalización!$E$15,VLOOKUP(E172,Tablas!$L$136:$M$137,2,FALSE),IF(E172=Personalización!$E$16,VLOOKUP(E172,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI172` = `=OR(ISNUMBER(FIND("(",AG172)),ISNUMBER(FIND("(",AH172)))`  *(cached: False)*
+- `AJ172` = `=AND(NOT(I172=""),OR(ISNUMBER(SEARCH(I172,AG172)),ISNUMBER(SEARCH(I172,AH172))))`  *(cached: False)*
+- `AL172` = `=IF(ISNUMBER(MATCH("Coste"&$E172,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E172,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN172` = `=IF(ISNUMBER(MATCH("Coste"&$E172,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E172,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP172` = `=IF(ISNUMBER(MATCH("Coste"&$E172,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E172,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR172` = `=IF(ISNUMBER(MATCH("Coste"&$E172,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E172,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT172` = `=IF(ISNUMBER(MATCH("Coste"&$E172,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E172,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B172,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU172` = `=IF(AND($AF$126,OR(AG172<>0,AH172<>0)),E172&" "&IF(AND(ISNUMBER(AG172),ISNUMBER(VALUE(AH172))),AG172+AH172,IF(AH172<>0,VALUE(AH172)&", "&E172&" ","")&SUBSTITUTE(AG172,E172&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J173` = `=IF(ISNA(AL173),0,MAX(MIN(AL173-VLOOKUP("Apto en campo: "&$B173,Tabla_Ventajas,3,FALSE)-Tablas!$O325-2*Tablas!$Q325,3),1))`  *(cached: 0)*
+- `L173` = `=IF(ISNA(AN173),0,MAX(MIN(AN173-VLOOKUP("Apto en campo: "&$B173,Tabla_Ventajas,3,FALSE)-Tablas!$O325-2*Tablas!$Q325,3),1))`  *(cached: 0)*
+- `N173` = `=IF(ISNA(AP173),0,MAX(MIN(AP173-VLOOKUP("Apto en campo: "&$B173,Tabla_Ventajas,3,FALSE)-Tablas!$O325-2*Tablas!$Q325,3),1))`  *(cached: 0)*
+- `P173` = `=IF(ISNA(AR173),0,MAX(MIN(AR173-VLOOKUP("Apto en campo: "&$B173,Tabla_Ventajas,3,FALSE)-Tablas!$O325-2*Tablas!$Q325,3),1))`  *(cached: 0)*
+- `R173` = `=IF(ISNA(AT173),0,MAX(MIN(AT173-VLOOKUP("Apto en campo: "&$B173,Tabla_Ventajas,3,FALSE)-Tablas!$O325-2*Tablas!$Q325,3),1))`  *(cached: 0)*
+- `T173` = `=IF(J173=0,0,TRUNC(K173/J173,0))+IF(L173=0,0,TRUNC(M173/L173,0))+IF(N173=0,0,TRUNC(O173/N173,0))+IF(P173=0,0,TRUNC(Q173/P173,0))+IF(R173=0,0,TRUNC(S173/R173,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF173,0)`  *(cached: 0)*
+- `AA173` = `=IF(AND(T173<5,Tablas!G$310=0),-30,0)+T173+U173+V173+Z173+IF(I173="",0,40)+Mod_ATA+AD173+IF(Personalización!$E$12="Como Base (no oficial)",0,AF173)`  *(cached: -30)*
+- `AB173` = `=IF(AA173="-",0,IF(AA173>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE173` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E173,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E173,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E173,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E173,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E173,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF173` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI173,AJ173),AND(NOT(AI173),NOT(AJ173))),LEFT(AG173,2)+LEFT(AH173,2),IF(AND(AI173,NOT(AJ173)),LEFT(AH173,2),0))),0)`  *(cached: 0)*
+- `AH173` = `=IF(AND(E173="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E173=Personalización!$E$15,VLOOKUP(E173,Tablas!$L$136:$M$137,2,FALSE),IF(E173=Personalización!$E$16,VLOOKUP(E173,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI173` = `=OR(ISNUMBER(FIND("(",AG173)),ISNUMBER(FIND("(",AH173)))`  *(cached: False)*
+- `AJ173` = `=AND(NOT(I173=""),OR(ISNUMBER(SEARCH(I173,AG173)),ISNUMBER(SEARCH(I173,AH173))))`  *(cached: False)*
+- `AL173` = `=IF(ISNUMBER(MATCH("Coste"&$E173,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E173,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN173` = `=IF(ISNUMBER(MATCH("Coste"&$E173,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E173,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP173` = `=IF(ISNUMBER(MATCH("Coste"&$E173,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E173,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR173` = `=IF(ISNUMBER(MATCH("Coste"&$E173,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E173,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT173` = `=IF(ISNUMBER(MATCH("Coste"&$E173,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E173,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B173,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU173` = `=IF(AND($AF$126,OR(AG173<>0,AH173<>0)),E173&" "&IF(AND(ISNUMBER(AG173),ISNUMBER(VALUE(AH173))),AG173+AH173,IF(AH173<>0,VALUE(AH173)&", "&E173&" ","")&SUBSTITUTE(AG173,E173&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J174` = `=IF(ISNA(AL174),0,MAX(MIN(AL174-VLOOKUP("Apto en campo: "&$B174,Tabla_Ventajas,3,FALSE)-Tablas!$O326-2*Tablas!$Q326,3),1))`  *(cached: 0)*
+- `L174` = `=IF(ISNA(AN174),0,MAX(MIN(AN174-VLOOKUP("Apto en campo: "&$B174,Tabla_Ventajas,3,FALSE)-Tablas!$O326-2*Tablas!$Q326,3),1))`  *(cached: 0)*
+- `N174` = `=IF(ISNA(AP174),0,MAX(MIN(AP174-VLOOKUP("Apto en campo: "&$B174,Tabla_Ventajas,3,FALSE)-Tablas!$O326-2*Tablas!$Q326,3),1))`  *(cached: 0)*
+- `P174` = `=IF(ISNA(AR174),0,MAX(MIN(AR174-VLOOKUP("Apto en campo: "&$B174,Tabla_Ventajas,3,FALSE)-Tablas!$O326-2*Tablas!$Q326,3),1))`  *(cached: 0)*
+- `R174` = `=IF(ISNA(AT174),0,MAX(MIN(AT174-VLOOKUP("Apto en campo: "&$B174,Tabla_Ventajas,3,FALSE)-Tablas!$O326-2*Tablas!$Q326,3),1))`  *(cached: 0)*
+- `T174` = `=IF(J174=0,0,TRUNC(K174/J174,0))+IF(L174=0,0,TRUNC(M174/L174,0))+IF(N174=0,0,TRUNC(O174/N174,0))+IF(P174=0,0,TRUNC(Q174/P174,0))+IF(R174=0,0,TRUNC(S174/R174,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF174,0)`  *(cached: 0)*
+- `AA174` = `=IF(AND(T174<5,Tablas!G$310=0),"-",T174+U174+V174+Z174+IF(I174="",0,40)+Mod_ATA+AD174+IF(Personalización!$E$12="Como Base (no oficial)",0,AF174))`  *(cached: '-')*
+- `AB174` = `=IF(AA174="-",0,IF(AA174>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE174` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E174,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E174,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E174,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E174,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E174,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF174` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI174,AJ174),AND(NOT(AI174),NOT(AJ174))),LEFT(AG174,2)+LEFT(AH174,2),IF(AND(AI174,NOT(AJ174)),LEFT(AH174,2),0))),0)`  *(cached: 0)*
+- `AH174` = `=IF(AND(E174="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E174=Personalización!$E$15,VLOOKUP(E174,Tablas!$L$136:$M$137,2,FALSE),IF(E174=Personalización!$E$16,VLOOKUP(E174,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI174` = `=OR(ISNUMBER(FIND("(",AG174)),ISNUMBER(FIND("(",AH174)))`  *(cached: False)*
+- `AJ174` = `=AND(NOT(I174=""),OR(ISNUMBER(SEARCH(I174,AG174)),ISNUMBER(SEARCH(I174,AH174))))`  *(cached: False)*
+- `AL174` = `=IF(ISNUMBER(MATCH("Coste"&$E174,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E174,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN174` = `=IF(ISNUMBER(MATCH("Coste"&$E174,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E174,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP174` = `=IF(ISNUMBER(MATCH("Coste"&$E174,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E174,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR174` = `=IF(ISNUMBER(MATCH("Coste"&$E174,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E174,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT174` = `=IF(ISNUMBER(MATCH("Coste"&$E174,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E174,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B174,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU174` = `=IF(AND($AF$126,OR(AG174<>0,AH174<>0)),E174&" "&IF(AND(ISNUMBER(AG174),ISNUMBER(VALUE(AH174))),AG174+AH174,IF(AH174<>0,VALUE(AH174)&", "&E174&" ","")&SUBSTITUTE(AG174,E174&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J175` = `=IF(ISNA(AL175),0,MAX(MIN(AL175-VLOOKUP("Apto en campo: "&$B175,Tabla_Ventajas,3,FALSE)-Tablas!$O327-2*Tablas!$Q327,3),1))`  *(cached: 0)*
+- `L175` = `=IF(ISNA(AN175),0,MAX(MIN(AN175-VLOOKUP("Apto en campo: "&$B175,Tabla_Ventajas,3,FALSE)-Tablas!$O327-2*Tablas!$Q327,3),1))`  *(cached: 0)*
+- `N175` = `=IF(ISNA(AP175),0,MAX(MIN(AP175-VLOOKUP("Apto en campo: "&$B175,Tabla_Ventajas,3,FALSE)-Tablas!$O327-2*Tablas!$Q327,3),1))`  *(cached: 0)*
+- `P175` = `=IF(ISNA(AR175),0,MAX(MIN(AR175-VLOOKUP("Apto en campo: "&$B175,Tabla_Ventajas,3,FALSE)-Tablas!$O327-2*Tablas!$Q327,3),1))`  *(cached: 0)*
+- `R175` = `=IF(ISNA(AT175),0,MAX(MIN(AT175-VLOOKUP("Apto en campo: "&$B175,Tabla_Ventajas,3,FALSE)-Tablas!$O327-2*Tablas!$Q327,3),1))`  *(cached: 0)*
+- `T175` = `=IF(J175=0,0,TRUNC(K175/J175,0))+IF(L175=0,0,TRUNC(M175/L175,0))+IF(N175=0,0,TRUNC(O175/N175,0))+IF(P175=0,0,TRUNC(Q175/P175,0))+IF(R175=0,0,TRUNC(S175/R175,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF175,0)`  *(cached: 0)*
+- `AA175` = `=IF(AND(T175<5,Tablas!G$310=0),-30,0)+T175+U175+V175+Z175+IF(I175="",0,40)+Mod_ATA+AD175+IF(Personalización!$E$12="Como Base (no oficial)",0,AF175)`  *(cached: -30)*
+- `AB175` = `=IF(AA175="-",0,IF(AA175>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AD175` = `=IF(Tablas!$G$375>0,30,0)`  *(cached: 0)*
+- `AE175` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E175,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E175,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E175,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E175,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E175,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF175` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI175,AJ175),AND(NOT(AI175),NOT(AJ175))),LEFT(AG175,2)+LEFT(AH175,2),IF(AND(AI175,NOT(AJ175)),LEFT(AH175,2),0))),0)`  *(cached: 0)*
+- `AH175` = `=IF(AND(E175="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E175=Personalización!$E$15,VLOOKUP(E175,Tablas!$L$136:$M$137,2,FALSE),IF(E175=Personalización!$E$16,VLOOKUP(E175,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI175` = `=OR(ISNUMBER(FIND("(",AG175)),ISNUMBER(FIND("(",AH175)))`  *(cached: False)*
+- `AJ175` = `=AND(NOT(I175=""),OR(ISNUMBER(SEARCH(I175,AG175)),ISNUMBER(SEARCH(I175,AH175))))`  *(cached: False)*
+- `AL175` = `=IF(ISNUMBER(MATCH("Coste"&$E175,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E175,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN175` = `=IF(ISNUMBER(MATCH("Coste"&$E175,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E175,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP175` = `=IF(ISNUMBER(MATCH("Coste"&$E175,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E175,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR175` = `=IF(ISNUMBER(MATCH("Coste"&$E175,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E175,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT175` = `=IF(ISNUMBER(MATCH("Coste"&$E175,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E175,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B175,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU175` = `=IF(AND($AF$126,OR(AG175<>0,AH175<>0)),E175&" "&IF(AND(ISNUMBER(AG175),ISNUMBER(VALUE(AH175))),AG175+AH175,IF(AH175<>0,VALUE(AH175)&", "&E175&" ","")&SUBSTITUTE(AG175,E175&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J176` = `=IF(ISNA(AL176),0,MAX(MIN(AL176-VLOOKUP("Apto en campo: "&$B176,Tabla_Ventajas,3,FALSE)-Tablas!$O328-2*Tablas!$Q328,3),1))`  *(cached: 0)*
+- `L176` = `=IF(ISNA(AN176),0,MAX(MIN(AN176-VLOOKUP("Apto en campo: "&$B176,Tabla_Ventajas,3,FALSE)-Tablas!$O328-2*Tablas!$Q328,3),1))`  *(cached: 0)*
+- `N176` = `=IF(ISNA(AP176),0,MAX(MIN(AP176-VLOOKUP("Apto en campo: "&$B176,Tabla_Ventajas,3,FALSE)-Tablas!$O328-2*Tablas!$Q328,3),1))`  *(cached: 0)*
+- `P176` = `=IF(ISNA(AR176),0,MAX(MIN(AR176-VLOOKUP("Apto en campo: "&$B176,Tabla_Ventajas,3,FALSE)-Tablas!$O328-2*Tablas!$Q328,3),1))`  *(cached: 0)*
+- `R176` = `=IF(ISNA(AT176),0,MAX(MIN(AT176-VLOOKUP("Apto en campo: "&$B176,Tabla_Ventajas,3,FALSE)-Tablas!$O328-2*Tablas!$Q328,3),1))`  *(cached: 0)*
+- `T176` = `=IF(J176=0,0,TRUNC(K176/J176,0))+IF(L176=0,0,TRUNC(M176/L176,0))+IF(N176=0,0,TRUNC(O176/N176,0))+IF(P176=0,0,TRUNC(Q176/P176,0))+IF(R176=0,0,TRUNC(S176/R176,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF176,0)`  *(cached: 0)*
+- `AA176` = `=IF(AND(T176<5,Tablas!G$310=0),-30,0)+T176+U176+V176+Z176+IF(I176="",0,40)+Mod_ATA+AD176+IF(Personalización!$E$12="Como Base (no oficial)",0,AF176)`  *(cached: -30)*
+- `AB176` = `=IF(AA176="-",0,IF(AA176>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE176` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E176,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E176,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E176,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E176,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E176,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF176` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI176,AJ176),AND(NOT(AI176),NOT(AJ176))),LEFT(AG176,2)+LEFT(AH176,2),IF(AND(AI176,NOT(AJ176)),LEFT(AH176,2),0))),0)`  *(cached: 0)*
+- `AH176` = `=IF(AND(E176="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E176=Personalización!$E$15,VLOOKUP(E176,Tablas!$L$136:$M$137,2,FALSE),IF(E176=Personalización!$E$16,VLOOKUP(E176,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI176` = `=OR(ISNUMBER(FIND("(",AG176)),ISNUMBER(FIND("(",AH176)))`  *(cached: False)*
+- `AJ176` = `=AND(NOT(I176=""),OR(ISNUMBER(SEARCH(I176,AG176)),ISNUMBER(SEARCH(I176,AH176))))`  *(cached: False)*
+- `AL176` = `=IF(ISNUMBER(MATCH("Coste"&$E176,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E176,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN176` = `=IF(ISNUMBER(MATCH("Coste"&$E176,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E176,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP176` = `=IF(ISNUMBER(MATCH("Coste"&$E176,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E176,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR176` = `=IF(ISNUMBER(MATCH("Coste"&$E176,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E176,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT176` = `=IF(ISNUMBER(MATCH("Coste"&$E176,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E176,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B176,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU176` = `=IF(AND($AF$126,OR(AG176<>0,AH176<>0)),E176&" "&IF(AND(ISNUMBER(AG176),ISNUMBER(VALUE(AH176))),AG176+AH176,IF(AH176<>0,VALUE(AH176)&", "&E176&" ","")&SUBSTITUTE(AG176,E176&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J177` = `=IF(ISNA(AL177),0,MAX(MIN(AL177-VLOOKUP("Apto en campo: "&$B177,Tabla_Ventajas,3,FALSE)-Tablas!$O329-2*Tablas!$Q329,3),1))`  *(cached: 0)*
+- `L177` = `=IF(ISNA(AN177),0,MAX(MIN(AN177-VLOOKUP("Apto en campo: "&$B177,Tabla_Ventajas,3,FALSE)-Tablas!$O329-2*Tablas!$Q329,3),1))`  *(cached: 0)*
+- `N177` = `=IF(ISNA(AP177),0,MAX(MIN(AP177-VLOOKUP("Apto en campo: "&$B177,Tabla_Ventajas,3,FALSE)-Tablas!$O329-2*Tablas!$Q329,3),1))`  *(cached: 0)*
+- `P177` = `=IF(ISNA(AR177),0,MAX(MIN(AR177-VLOOKUP("Apto en campo: "&$B177,Tabla_Ventajas,3,FALSE)-Tablas!$O329-2*Tablas!$Q329,3),1))`  *(cached: 0)*
+- `R177` = `=IF(ISNA(AT177),0,MAX(MIN(AT177-VLOOKUP("Apto en campo: "&$B177,Tabla_Ventajas,3,FALSE)-Tablas!$O329-2*Tablas!$Q329,3),1))`  *(cached: 0)*
+- `T177` = `=IF(J177=0,0,TRUNC(K177/J177,0))+IF(L177=0,0,TRUNC(M177/L177,0))+IF(N177=0,0,TRUNC(O177/N177,0))+IF(P177=0,0,TRUNC(Q177/P177,0))+IF(R177=0,0,TRUNC(S177/R177,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF177,0)`  *(cached: 0)*
+- `AA177` = `=IF(AND(T177<5,Tablas!G$310=0),-30,0)+T177+U177+V177+Z177+IF(I177="",0,40)+Mod_ATA+AD177+IF(Personalización!$E$12="Como Base (no oficial)",0,AF177)`  *(cached: -30)*
+- `AB177` = `=IF(AA177="-",0,IF(AA177>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE177` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E177,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E177,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E177,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E177,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E177,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF177` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI177,AJ177),AND(NOT(AI177),NOT(AJ177))),LEFT(AG177,2)+LEFT(AH177,2),IF(AND(AI177,NOT(AJ177)),LEFT(AH177,2),0))),0)`  *(cached: 0)*
+- `AH177` = `=IF(AND(E177="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E177=Personalización!$E$15,VLOOKUP(E177,Tablas!$L$136:$M$137,2,FALSE),IF(E177=Personalización!$E$16,VLOOKUP(E177,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI177` = `=OR(ISNUMBER(FIND("(",AG177)),ISNUMBER(FIND("(",AH177)))`  *(cached: False)*
+- `AJ177` = `=AND(NOT(I177=""),OR(ISNUMBER(SEARCH(I177,AG177)),ISNUMBER(SEARCH(I177,AH177))))`  *(cached: False)*
+- `AL177` = `=IF(ISNUMBER(MATCH("Coste"&$E177,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E177,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN177` = `=IF(ISNUMBER(MATCH("Coste"&$E177,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E177,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP177` = `=IF(ISNUMBER(MATCH("Coste"&$E177,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E177,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR177` = `=IF(ISNUMBER(MATCH("Coste"&$E177,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E177,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT177` = `=IF(ISNUMBER(MATCH("Coste"&$E177,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E177,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B177,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU177` = `=IF(AND($AF$126,OR(AG177<>0,AH177<>0)),E177&" "&IF(AND(ISNUMBER(AG177),ISNUMBER(VALUE(AH177))),AG177+AH177,IF(AH177<>0,VALUE(AH177)&", "&E177&" ","")&SUBSTITUTE(AG177,E177&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J178` = `=IF(ISNA(AL178),0,MAX(MIN(AL178-VLOOKUP("Apto en campo: "&$B178,Tabla_Ventajas,3,FALSE)-Tablas!$O330-2*Tablas!$Q330,3),1))`  *(cached: 0)*
+- `L178` = `=IF(ISNA(AN178),0,MAX(MIN(AN178-VLOOKUP("Apto en campo: "&$B178,Tabla_Ventajas,3,FALSE)-Tablas!$O330-2*Tablas!$Q330,3),1))`  *(cached: 0)*
+- `N178` = `=IF(ISNA(AP178),0,MAX(MIN(AP178-VLOOKUP("Apto en campo: "&$B178,Tabla_Ventajas,3,FALSE)-Tablas!$O330-2*Tablas!$Q330,3),1))`  *(cached: 0)*
+- `P178` = `=IF(ISNA(AR178),0,MAX(MIN(AR178-VLOOKUP("Apto en campo: "&$B178,Tabla_Ventajas,3,FALSE)-Tablas!$O330-2*Tablas!$Q330,3),1))`  *(cached: 0)*
+- `R178` = `=IF(ISNA(AT178),0,MAX(MIN(AT178-VLOOKUP("Apto en campo: "&$B178,Tabla_Ventajas,3,FALSE)-Tablas!$O330-2*Tablas!$Q330,3),1))`  *(cached: 0)*
+- `T178` = `=IF(J178=0,0,TRUNC(K178/J178,0))+IF(L178=0,0,TRUNC(M178/L178,0))+IF(N178=0,0,TRUNC(O178/N178,0))+IF(P178=0,0,TRUNC(Q178/P178,0))+IF(R178=0,0,TRUNC(S178/R178,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF178,0)`  *(cached: 0)*
+- `AA178` = `=IF(AND(T178<5,Tablas!G$310=0),-30,0)+T178+U178+V178+Z178+IF(I178="",0,40)+Mod_ATA+AD178+IF(Personalización!$E$12="Como Base (no oficial)",0,AF178)`  *(cached: -30)*
+- `AB178` = `=IF(AA178="-",0,IF(AA178>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE178` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E178,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E178,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E178,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E178,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E178,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF178` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI178,AJ178),AND(NOT(AI178),NOT(AJ178))),LEFT(AG178,2)+LEFT(AH178,2),IF(AND(AI178,NOT(AJ178)),LEFT(AH178,2),0))),0)`  *(cached: 0)*
+- `AH178` = `=IF(AND(E178="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E178=Personalización!$E$15,VLOOKUP(E178,Tablas!$L$136:$M$137,2,FALSE),IF(E178=Personalización!$E$16,VLOOKUP(E178,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI178` = `=OR(ISNUMBER(FIND("(",AG178)),ISNUMBER(FIND("(",AH178)))`  *(cached: False)*
+- `AJ178` = `=AND(NOT(I178=""),OR(ISNUMBER(SEARCH(I178,AG178)),ISNUMBER(SEARCH(I178,AH178))))`  *(cached: False)*
+- `AL178` = `=IF(ISNUMBER(MATCH("Coste"&$E178,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E178,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN178` = `=IF(ISNUMBER(MATCH("Coste"&$E178,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E178,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP178` = `=IF(ISNUMBER(MATCH("Coste"&$E178,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E178,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR178` = `=IF(ISNUMBER(MATCH("Coste"&$E178,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E178,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT178` = `=IF(ISNUMBER(MATCH("Coste"&$E178,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E178,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B178,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU178` = `=IF(AND($AF$126,OR(AG178<>0,AH178<>0)),E178&" "&IF(AND(ISNUMBER(AG178),ISNUMBER(VALUE(AH178))),AG178+AH178,IF(AH178<>0,VALUE(AH178)&", "&E178&" ","")&SUBSTITUTE(AG178,E178&" ",""))&", ","")`  *(cached: '#N/A')*
+- `J179` = `=IF(ISNA(AL179),0,MAX(MIN(AL179-VLOOKUP("Apto en campo: "&$B179,Tabla_Ventajas,3,FALSE)-Tablas!$O331-2*Tablas!$Q331,3),1))`  *(cached: 0)*
+- `L179` = `=IF(ISNA(AN179),0,MAX(MIN(AN179-VLOOKUP("Apto en campo: "&$B179,Tabla_Ventajas,3,FALSE)-Tablas!$O331-2*Tablas!$Q331,3),1))`  *(cached: 0)*
+- `N179` = `=IF(ISNA(AP179),0,MAX(MIN(AP179-VLOOKUP("Apto en campo: "&$B179,Tabla_Ventajas,3,FALSE)-Tablas!$O331-2*Tablas!$Q331,3),1))`  *(cached: 0)*
+- `P179` = `=IF(ISNA(AR179),0,MAX(MIN(AR179-VLOOKUP("Apto en campo: "&$B179,Tabla_Ventajas,3,FALSE)-Tablas!$O331-2*Tablas!$Q331,3),1))`  *(cached: 0)*
+- `R179` = `=IF(ISNA(AT179),0,MAX(MIN(AT179-VLOOKUP("Apto en campo: "&$B179,Tabla_Ventajas,3,FALSE)-Tablas!$O331-2*Tablas!$Q331,3),1))`  *(cached: 0)*
+- `T179` = `=IF(J179=0,0,TRUNC(K179/J179,0))+IF(L179=0,0,TRUNC(M179/L179,0))+IF(N179=0,0,TRUNC(O179/N179,0))+IF(P179=0,0,TRUNC(Q179/P179,0))+IF(R179=0,0,TRUNC(S179/R179,0))+IF(Personalización!$E$12="Como Base (no oficial)",AF179,0)`  *(cached: 0)*
+- `AA179` = `=IF(AND(T179<5,Tablas!G$310=0),-30,0)+T179+U179+V179+Z179+IF(I179="",0,40)+Mod_ATA+AD179+IF(Personalización!$E$12="Como Base (no oficial)",0,AF179)`  *(cached: -30)*
+- `AB179` = `=IF(AA179="-",0,IF(AA179>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `AE179` = `=$S$7*VLOOKUP(Categoría_1,Tablas!$D$198:$CI$223,MATCH(E179,Tablas!$D$201:$CI$201,0),FALSE)+IF(Categoría_2="",0,$S$9*VLOOKUP(Categoría_2,Tablas!$D$198:$CI$223,MATCH(E179,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_3="",0,$S$11*VLOOKUP(Categoría_3,Tablas!$D$198:$CI$223,MATCH(E179,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_4="",0,$S$13*VLOOKUP(Categoría_4,Tablas!$D$198:$CI$223,MATCH(E179,Tablas!$D$201:$CI$201,0),FALSE))+IF(Categoría_5="",0,$S$15*VLOOKUP(Categoría_5,Tablas!$D$198:$CI$223,MATCH(E179,Tablas!$D$201:$CI$201,0)))`  *(cached: '#N/A')*
+- `AF179` = `=IF(AF$126,IF(OR(Region="",ClaseSocial="",Personalización!$AN$9),0,IF(OR(AND(AI179,AJ179),AND(NOT(AI179),NOT(AJ179))),LEFT(AG179,2)+LEFT(AH179,2),IF(AND(AI179,NOT(AJ179)),LEFT(AH179,2),0))),0)`  *(cached: 0)*
+- `AH179` = `=IF(AND(E179="Historia",Personalización!$E$16="Historia (Local)"),20&" "&Personalización!$E$16,IF(E179=Personalización!$E$15,VLOOKUP(E179,Tablas!$L$136:$M$137,2,FALSE),IF(E179=Personalización!$E$16,VLOOKUP(E179,Tablas!$N$136:$O$137,2,FALSE),0)))`  *(cached: 0)*
+- `AI179` = `=OR(ISNUMBER(FIND("(",AG179)),ISNUMBER(FIND("(",AH179)))`  *(cached: False)*
+- `AJ179` = `=AND(NOT(I179=""),OR(ISNUMBER(SEARCH(I179,AG179)),ISNUMBER(SEARCH(I179,AH179))))`  *(cached: False)*
+- `AL179` = `=IF(ISNUMBER(MATCH("Coste"&$E179,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$E179,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_1,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AN179` = `=IF(ISNUMBER(MATCH("Coste"&$E179,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$E179,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_2,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AP179` = `=IF(ISNUMBER(MATCH("Coste"&$E179,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$E179,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_3,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AR179` = `=IF(ISNUMBER(MATCH("Coste"&$E179,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$E179,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_4,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AT179` = `=IF(ISNUMBER(MATCH("Coste"&$E179,Name_Tabla_Cat,0)),MIN(VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$E179,Name_Tabla_Cat,0),FALSE),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE)),VLOOKUP(Categoría_5,Tabla_Categorías,MATCH("Coste"&$B179,Name_Tabla_Cat,0),FALSE))`  *(cached: '#N/A')*
+- `AU179` = `=IF(AND($AF$126,OR(AG179<>0,AH179<>0)),E179&" "&IF(AND(ISNUMBER(AG179),ISNUMBER(VALUE(AH179))),AG179+AH179,IF(AH179<>0,VALUE(AH179)&", "&E179&" ","")&SUBSTITUTE(AG179,E179&" ",""))&", ","")`  *(cached: '#N/A')*
+- `B180` = `=IF(OR(U180="FUE",U180="CON",U180="DES",U180="AGI"),1,IF(OR(U180="INT",U180="POD",U180="VOL",U180="PER"),2,0))`  *(cached: 0)*
+- `U180` = `=IF(H180="","",MIN(VLOOKUP($H180,Tabla_Características,5,0)*(1+W180)+10*Con.TodasMaterias+10*X180,100))`  *(cached: None)*
+- `AA180` = `=IFERROR(IF(AND(T180<5,Tablas!G$310=0),-30)+T180+U180+V180+Z180+IF(I180="",0,40)+Mod_ATA,"-")`  *(cached: '-')*
+- `AB180` = `=IF(AA180="-",0,IF(AA180>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `B181` = `=IF(OR(U181="FUE",U181="CON",U181="DES",U181="AGI"),1,IF(OR(U181="INT",U181="POD",U181="VOL",U181="PER"),2,0))`  *(cached: 0)*
+- `U181` = `=IF(H181="","",MIN(VLOOKUP($H181,Tabla_Características,5,0)*(1+W181)+10*Con.TodasMaterias+10*X181,100))`  *(cached: None)*
+- `AA181` = `=IF(AND(T181<5,Tablas!G$310=0),"-",IFERROR(T181+U181+V181+Z181+IF(I181="",0,40)+Mod_ATA,"-"))`  *(cached: '-')*
+- `AB181` = `=IF(AA181="-",0,IF(AA181>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `B182` = `=IF(OR(U182="FUE",U182="CON",U182="DES",U182="AGI"),1,IF(OR(U182="INT",U182="POD",U182="VOL",U182="PER"),2,0))`  *(cached: 0)*
+- `U182` = `=IF(H182="","",MIN(VLOOKUP($H182,Tabla_Características,5,0)*(1+W182)+10*Con.TodasMaterias+10*X182,100))`  *(cached: None)*
+- `AA182` = `=IF(AND(T182<5,Tablas!G$310=0),"-",IFERROR(T182+U182+V182+Z182+IF(I182="",0,40)+Mod_ATA,"-"))`  *(cached: '-')*
+- `AB182` = `=IF(AA182="-",0,IF(AA182>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `B183` = `=IF(OR(U183="FUE",U183="CON",U183="DES",U183="AGI"),1,IF(OR(U183="INT",U183="POD",U183="VOL",U183="PER"),2,0))`  *(cached: 0)*
+- `U183` = `=IF(H183="","",MIN(VLOOKUP($H183,Tabla_Características,5,0)*(1+W183)+10*Con.TodasMaterias+10*X183,100))`  *(cached: None)*
+- `AA183` = `=IF(AND(T183<5,Tablas!G$310=0),"-",IFERROR(T183+U183+V183+Z183+IF(I183="",0,40)+Mod_ATA,"-"))`  *(cached: '-')*
+- `AB183` = `=IF(AA183="-",0,IF(AA183>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `B184` = `=IF(OR(U184="FUE",U184="CON",U184="DES",U184="AGI"),1,IF(OR(U184="INT",U184="POD",U184="VOL",U184="PER"),2,0))`  *(cached: 0)*
+- `U184` = `=IF(H184="","",MIN(VLOOKUP($H184,Tabla_Características,5,0)*(1+W184)+10*Con.TodasMaterias+10*X184,100))`  *(cached: None)*
+- `AA184` = `=IF(AND(T184<5,Tablas!G$310=0),"-",IFERROR(T184+U184+V184+Z184+IF(I184="",0,40)+Mod_ATA,"-"))`  *(cached: '-')*
+- `AB184` = `=IF(AA184="-",0,IF(AA184>VLOOKUP(Nivel_Total,Tabla_LímiteSecundarias,2),1,0))`  *(cached: 0)*
+- `D185` = `=IF($AF$126,"Raíces culturales ("&IF(General!$I$26<>"",General!$I$26&" ","#Región ")&IF(General!$N$26<>"",General!$N$26,"#Clase social")&") aplicadas:","")`  *(cached: None)*
+- `Y185` = `=SUMPRODUCT($W129:$W184,--ISNUMBER(MATCH($H129:$H184,{"AGI";"DES";"CON";"FUE"},0)))&" + "&SUMPRODUCT($W129:$W184,--ISNUMBER(MATCH($H129:$H184,{"PER";"INT";"POD";"VOL"},0)))`  *(cached: '0 + 0')*
+- `AA185` = `=IF(Nivel_Total=0,"1 + 1",Nivel_Total*IF(Tablas!$G$367>0,2,1)*IF(Tablas!$G$538>0,0,1)&" + "&Nivel_Total*IF(Tablas!$G$367>0,2,1)*IF(Tablas!$G$538>0,0,1))`  *(cached: '1 + 1')*
+- `AB185` = `=LEFT(Y185,FIND("+",Y185)-2)`  *(cached: '0')*
+- `AD185` = `=LEFT(AA185,FIND("+",AA185)-2)`  *(cached: '1')*
+- `AE185` = `=AU129&AU130&AU131&AU132&AU133&AU134&AU135&AU136&AU137&AU138&AU139&AU140&AU141&AU142&AU143&AU144&AU145&AU146&AU147&AU148&AU149&AU150&AU151&AU152&AU153&AU154&AU155&AU156&AU157&AU158&AU159&AU160&AU161&AU162&AU163&AU164&AU165&AU166&AU167&AU168&AU169&AU170&AU171&AU172&AU173&AU174&AU175&AU176&AU177&AU178&AU179`  *(cached: '#N/A')*
+- `D186` = `=IF(AE185="","",LEFT(AE185,LEN(AE185)-2))`  *(cached: '#N/A')*
+- `Y186` = `=SUM($X129:$X184)`  *(cached: 0)*
+- `AA186` = `=IF(Nivel_Total=0,5,Nivel_Total*5)`  *(cached: 5)*
+- `AB186` = `=RIGHT(Y185,LEN(Y185)-FIND("+",Y185)-1)`  *(cached: '0')*
+- `AD186` = `=RIGHT(AA185,LEN(AA185)-FIND("+",AA185)-1)`  *(cached: '1')*
+- `Y187` = `=SUM($Y129:$Y184)`  *(cached: 0)*
+- `AA187` = `=SUM(AF6:AF10)`  *(cached: 0)*
+- `E188` = `=IF(Acumulacion="Sí","Múltiplos de Acumulación","Múltiplos de Vida")`  *(cached: 'Múltiplos de Vida')*
+- `J188` = `=IF(Acumulacion="Sí","X",IF(Categoría_1=0,0,VLOOKUP(Categoría_1,Tabla_Categorías,4,FALSE)))`  *(cached: 0)*
+- `L188` = `=IF(Acumulacion="Sí","X",IF(Categoría_2=0,0,VLOOKUP(Categoría_2,Tabla_Categorías,4,FALSE)))`  *(cached: 0)*
+- `N188` = `=IF(Acumulacion="Sí","X",IF(Categoría_3=0,0,VLOOKUP(Categoría_3,Tabla_Categorías,4,FALSE)))`  *(cached: 0)*
+- `P188` = `=IF(Acumulacion="Sí","X",IF(Categoría_4=0,0,VLOOKUP(Categoría_4,Tabla_Categorías,4,FALSE)))`  *(cached: 0)*
+- `R188` = `=IF(Acumulacion="Sí","X",IF(Categoría_5=0,0,VLOOKUP(Categoría_5,Tabla_Categorías,4,FALSE)))`  *(cached: 0)*
+- `T188` = `=IF(Acumulacion="Sí",IF(Tablas!$S$1739>0,Tablas!$S$1739,VLOOKUP(Tamaño,Tabla_CreaciónSeres,5)),IF(J188=0,0,TRUNC((K188/J188),0))+IF(L188=0,0,TRUNC((M188/L188),0))+IF(N188=0,0,TRUNC((O188/N188),0))+IF(P188=0,0,TRUNC((Q188/P188),0))+IF(R188=0,0,TRUNC((S188/R188),0)))`  *(cached: 0)*
+- `U188` = `=20+CON*10+Bono_Con`  *(cached: 20)*
+- `V188` = `=(HLOOKUP("PV",Bonos_Cat_Base,2,FALSE)+(10*Tablas!$G$356+20*Tablas!$G$357+30*Tablas!$G$358)*Nivel_Total)*IF(Acumulacion="Sí",IF(Tablas!$S$1739>0,Tablas!$S$1739,VLOOKUP(Tamaño,Tabla_CreaciónSeres,5)),1)`  *(cached: 0)*
+- `W188` = `=IF(Acumulacion="Sí",T188*(K188+M188+O188+Q188+S188),T188*CON)`  *(cached: 0)*
+- `Z188` = `=U188+W188+V188+X188`  *(cached: 20)*
+- `J190`..`J194` (x2: J190, J194) = `=$T$7`  *(cached: 400)*
+- `K190` = `=K188+SUM(K129:K184)`  *(cached: 0)*
+- `L190`..`L194` (x2: L190, L194) = `=IF(Categoría_2=0,0,$T$9)`  *(cached: 0)*
+- `M190` = `=(M188+SUM(M129:M184))*IF(Categoría_2=0,0,1)`  *(cached: 0)*
+- `N190`..`N194` (x2: N190, N194) = `=IF(Categoría_3=0,0,$T$11)`  *(cached: 0)*
+- `O190` = `=(O188+SUM(O129:O184))*IF(Categoría_3=0,0,1)`  *(cached: 0)*
+- `P190`..`P194` (x2: P190, P194) = `=IF(Categoría_4=0,0,$T$13)`  *(cached: 0)*
+- `Q190` = `=(Q188+SUM(Q129:Q184))*IF(Categoría_4=0,0,1)`  *(cached: 0)*
+- `R190` = `=IF(Categoría_5=0,0,$T$15)`  *(cached: 0)*
+- `S190` = `=(S188+SUM(S129:S184))*IF(Categoría_5=0,0,1)`  *(cached: 0)*
+- `K194` = `=M86+M104+M120+K190+Z7+W20`  *(cached: 0)*
+- `M194` = `=IF(Categoría_2="",0,O86+O104+O120+M190+IF(Limite_Primarias_Individual,0,-1)*(M86+M104+M120)+AA7+Z9+X20)`  *(cached: 0)*
+- `O194` = `=IF(Categoría_3="",0,Q86+Q104+Q120+O190+IF(Limite_Primarias_Individual,0,-1)*(O86+O104+O120)+AA9+Z11+Y20)`  *(cached: 0)*
+- `Q194` = `=IF(Categoría_4="",0,S86+S104+S120+Q190+IF(Limite_Primarias_Individual,0,-1)*(Q86+Q104+Q120)+AA11+Z13+Z20)`  *(cached: 0)*
+- `R194` = `=$T$15`  *(cached: 0)*
+- `S194` = `=IF(Categoría_4="",0,U86+U104+U120+S190+IF(Limite_Primarias_Individual,0,-1)*(S86+S104+S120)+AA13+AA20)`  *(cached: 0)*
+- `T194` = `=IF(AA194>Z194,"Exceso de PDs gastados",IF(OR(K194>J194,M194>L194,O194>N194,Q194>P194,S194>R194),"Límite por Categoría excedido",""))`  *(cached: None)*
+- `Z194`..`AA194` (x2: Z194, AA194) = `=J194+L194+N194+P194+R194`  *(cached: 400)*
