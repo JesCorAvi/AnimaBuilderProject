@@ -1,0 +1,657 @@
+{
+  "summary": {
+    "sheetsWithControls": 15,
+    "formControlsInSheetXml": 0,
+    "activexInSheetXml": 0,
+    "rawCtrlPropXmlFiles": 8,
+    "rawActiveXXmlFiles": 18,
+    "drawingMacroButtons": 0,
+    "vmlControlsTotal": 26
+  },
+  "rawCtrlProps": [
+    {
+      "file": "xl/ctrlProps/ctrlProp1.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp2.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp3.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp4.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp5.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp6.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp7.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    },
+    {
+      "file": "xl/ctrlProps/ctrlProp8.xml",
+      "tag": "formControlPr",
+      "attrib": {
+        "objectType": "Button",
+        "lockText": "1"
+      }
+    }
+  ],
+  "rawActiveX": [
+    {
+      "file": "xl/activeX/activeX1.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D60-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX10.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX11.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX12.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX13.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX14.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX15.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX16.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX17.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX18.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX2.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D60-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX3.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D60-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX4.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D60-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX5.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX6.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX7.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX8.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    },
+    {
+      "file": "xl/activeX/activeX9.xml",
+      "classid": "",
+      "persistence": "",
+      "attrib": {
+        "{http://schemas.microsoft.com/office/2006/activeX}classid": "{8BD21D30-EC42-11CE-9E0D-00AA006002F3}",
+        "{http://schemas.microsoft.com/office/2006/activeX}persistence": "persistStreamInit",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId1"
+      }
+    }
+  ],
+  "bySheet": {
+    "Resumen": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "BtnPDF",
+          "objectType": "Button",
+          "caption": "Guardar PDF",
+          "anchor": "42, 7, 1, 4, 44, 29, 2, 10",
+          "linkedCell": "",
+          "macro": "[0]!ExportPDF.ExportPDF",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnKi",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "39, 7, 3, 7, 41, 29, 6, 0",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnMagia",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "39, 7, 6, 5, 41, 28, 8, 9",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnPsiquica",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "42, 8, 6, 6, 44, 30, 8, 9",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnPoderes",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "42, 8, 3, 8, 44, 30, 6, 0",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "_x0000_s1045",
+          "objectType": "Button",
+          "caption": "Generar Lite",
+          "anchor": "45, 9, 1, 3, 46, 61, 2, 9",
+          "linkedCell": "",
+          "macro": "[0]!GenerateLight.GenerateLight",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": [
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Guardar PDF"
+        },
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Generar Lite"
+        }
+      ]
+    },
+    "General": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "_x0000_s2054",
+          "objectType": "Button",
+          "caption": "Ajustar",
+          "anchor": "17, 10, 1, 15, 19, 0, 2, 14",
+          "linkedCell": "",
+          "macro": "[0]!Fit_Image_1.Fit_Image_1",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "_x0000_s2055",
+          "objectType": "Button",
+          "caption": "Ajustar",
+          "anchor": "17, 10, 27, 15, 19, 0, 28, 14",
+          "linkedCell": "",
+          "macro": "[0]!Fit_Image_2.Fit_Image_2",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "ComboGeneral",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": [
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Ajustar"
+        },
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Ajustar"
+        }
+      ]
+    },
+    "Principal": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboPrincipal",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "PDs": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboPDs",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Combate": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboCombate",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Ki": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboKi",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Creación de Técnicas": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboCreaciondeTecnicas",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "0, 13, 0, 13, 0, 13, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnPDF",
+          "objectType": "Button",
+          "caption": "Guardar PDF",
+          "anchor": "30, 31, 2, 3, 32, 36, 3, 12",
+          "linkedCell": "",
+          "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": [
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Guardar PDF"
+        }
+      ]
+    },
+    "Místicos": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboMisticos",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Sheele": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboSheele",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 1, 1, 1, 1, 2, 8",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Psíquicos": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboPsiquicos",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Elan": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboElanyPersonalizacion",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 3, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Personalización": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboElanyPersonalizacion",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": []
+    },
+    "Grimorio Magia": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboGrimorioMagia",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 1, 20",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnPDF",
+          "objectType": "Button",
+          "caption": "Guardar PDF",
+          "anchor": "14, 31, 6, 2, 16, 36, 7, 11",
+          "linkedCell": "",
+          "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": [
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Guardar PDF"
+        }
+      ]
+    },
+    "Grimorio de Vía": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboGrimorioMagia",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 1, 20",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnPDF",
+          "objectType": "Button",
+          "caption": "Guardar PDF",
+          "anchor": "14, 31, 2, 3, 16, 36, 3, 13",
+          "linkedCell": "",
+          "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": [
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Guardar PDF"
+        }
+      ]
+    },
+    "Grimorio Psíquica": {
+      "controls": [],
+      "vmlControls": [
+        {
+          "id": "ComboGrimorioPsiquica",
+          "objectType": "Pict",
+          "caption": "",
+          "anchor": "1, 1, 0, 13, 1, 1, 2, 4",
+          "linkedCell": "",
+          "macro": "",
+          "range": "",
+          "checked": ""
+        },
+        {
+          "id": "BtnPDF",
+          "objectType": "Button",
+          "caption": "Guardar PDF",
+          "anchor": "22, 35, 2, 3, 24, 38, 3, 13",
+          "linkedCell": "",
+          "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+          "range": "",
+          "checked": ""
+        }
+      ],
+      "drawingButtons": [
+        {
+          "pos": "",
+          "macro": "",
+          "text": "Guardar PDF"
+        }
+      ]
+    }
+  }
+}

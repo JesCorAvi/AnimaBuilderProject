@@ -1,0 +1,8057 @@
+{
+  "nivelesSobrenaturales_Tablas_S8_X13": [
+    {
+      "row": 8,
+      "cols_S_to_X": [
+        null,
+        "Max Nivel via",
+        "% Nmagia",
+        "Acceso CM",
+        "Servidores",
+        "Invocaciones"
+      ]
+    },
+    {
+      "row": 9,
+      "cols_S_to_X": [
+        "Bajo",
+        0,
+        0,
+        0.25,
+        null,
+        0
+      ]
+    },
+    {
+      "row": 10,
+      "cols_S_to_X": [
+        "Medio",
+        10,
+        0.1,
+        0.5,
+        null,
+        1
+      ]
+    },
+    {
+      "row": 11,
+      "cols_S_to_X": [
+        "Alto",
+        20,
+        0.25,
+        1,
+        null,
+        1
+      ]
+    },
+    {
+      "row": 12,
+      "cols_S_to_X": [
+        "No aplicar",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    },
+    {
+      "row": 13,
+      "cols_S_to_X": [
+        null,
+        "Arquetipo",
+        "Nivel+Arque",
+        "Max con. Ini",
+        "Nivel de vía",
+        "Arquetipo pj"
+      ]
+    }
+  ],
+  "principalDynamicLists": {
+    "r25": {
+      "AN_formula": "=AND(Personalización!AN15,TipoDeCriatura=\"Natural\")",
+      "AO_val": null
+    },
+    "r26": {
+      "AN_formula": "=AB13<AP26",
+      "AO_val": "(min:"
+    },
+    "r32": {
+      "AN_formula": "=IF(AND(Raza=\"Criatura\",AN39,AB13<30),\"$AO$36\",Lista_VentajasComun)",
+      "AO_val": null
+    },
+    "r33": {
+      "AN_formula": "=IF(AND(Raza=\"Criatura\",AN39,AB13<30),\"$AO$36\",IF(AND(Don,Psíquico),\"Lista_VentajasDonYPsi\",IF(Don,\"Lista_VentajasDon\",IF(Psíquico,\"Lista_VentajasPsi\",\"$AO$37\"))))",
+      "AO_val": null
+    },
+    "r34": {
+      "AN_formula": "=IF(AND(Raza=\"Criatura\",AN39,AB13<30),\"$AO$36\",\"Lista_VentajasTrasfondo\")",
+      "AO_val": null
+    },
+    "r35": {
+      "AN_formula": "=IF(AND(Raza=\"Criatura\",AN39,AB13<30),\"$AO$36\",\"Lista_LegadosSangre\")",
+      "AO_val": null
+    },
+    "r36": {
+      "AN_formula": "=OR(ISNUMBER(SEARCH(\"Don\",$C35&$C36&$C37&$C38&$C39&$C40&$C41&$C42)),Tablas!H1251>0)",
+      "AO_val": "No disponible para Criaturas"
+    },
+    "r37": {
+      "AN_formula": "=OR(ISNUMBER(SEARCH(\"psiquica\",$C35&$C36&$C37&$C38&$C39&$C40&$C41&$C42)),Tablas!H1252>0,Tablas!H1253>0)",
+      "AO_val": "V. Don/Psíquicos (No disponibles)"
+    },
+    "r38": {
+      "AN_formula": "=IF(AND(Raza=\"Criatura\",AN39,AB13<30),\"$AO$36\",Lista_Desventajas)",
+      "AO_val": null
+    },
+    "r39": {
+      "AN_formula": "=Personalización!F9<>\"Sí (No oficial)\"",
+      "AO_val": null
+    },
+    "r41": {
+      "AN_formula": "Grupo+Nombre",
+      "AO_val": "Poderes adquiridos"
+    }
+  },
+  "relevantDefinedNames": {
+    "Abbadon": "Tablas!$E$1884:$E$1894",
+    "Ars_Magnus": "Tablas!$C$985:$C$1046",
+    "ArsMagnusSeleccionados": "Tablas!$E$2109",
+    "Arte_final": "PDs!$AA$168",
+    "ArtesM_Daño": "Tablas!$Q$941",
+    "ArtesMarcialesSeleccionadas": "Tablas!$E$2108",
+    "AtaquesElementalesKi": "Ki!$AK$22",
+    "Barakiel": "Tablas!$E$1896:$E$1908",
+    "Calidades": "Tablas!$AC$598:$AC$606",
+    "Compra_ArsMagnus": "PDs!$E$81:$AA$85",
+    "Compra_ArtesMarciales": "PDs!$E$59:$AA$77",
+    "ControldelKi": "Ki!$R$12",
+    "CriaturasSellosKi": "Ki!$AK$21",
+    "DestrucciónporKi": "Ki!$R$41",
+    "DesventajasSeleccionadas": "Principal!$C$55",
+    "DeteccióndelKi": "Ki!$R$13",
+    "DetecciónKi": "Ki!$F$35",
+    "Disciplinas_Psi": "Tablas!$D$1190:$D$1202",
+    "Disciplinas_Psi_Actuales": "Psíquicos!$AR$13",
+    "Disciplinas_Psi_Totales": "Tablas!$D$1190:$D$1203",
+    "Don": "Principal!$AN$36",
+    "Elan": "Elan!$G$11",
+    "Elan1_Nombre": "Elan!$C$11",
+    "ElanPersonalizado": "Tablas!$E$1948:$E$1963",
+    "ElanSeleccionado": "Resumen!$AT$81",
+    "HabilidadesKiNemesis": "Resumen!$AT$40",
+    "Innatos_Psi": "Psíquicos!$M$13",
+    "Ki_final": "Ki!$F$24",
+    "KiAccumulationAGI_final": "Ki!$D$12",
+    "KiAccumulationCON_final": "Ki!$D$14",
+    "KiAccumulationDES_final": "Ki!$D$16",
+    "KiAccumulationFUE_final": "Ki!$D$18",
+    "KiAccumulationPOD_final": "Ki!$D$20",
+    "KiAccumulationVOL_final": "Ki!$D$22",
+    "Limite_Primarias_Combinado": "PDs!$AI$6",
+    "Limite_Primarias_Individual": "PDs!$AI$8",
+    "Limite_Primarias_MasConveniente": "PDs!$AI$7",
+    "Limite_Primarias_Maximo": "PDs!$AI$10",
+    "Lista_ArtesMarciales": "Tablas!$AE$855:$AE$891",
+    "Lista_Calidad": "Tablas!$AC$598:$AC$610",
+    "Lista_Desventajas": "Tablas!$C$498",
+    "Lista_EquipoArtesMarciales": "Tablas!$AC$590:$AC$594",
+    "Lista_TablasArtesArmas": "Tablas!$E$947:$E$977",
+    "Lista_VentajasComun": "Tablas!$C$256",
+    "Lista_VentajasDon": "Tablas!$C$407:$C$449",
+    "Lista_VentajasDonYPsi": "Tablas!$C$407:$C$473",
+    "Lista_VentajasPsi": "Tablas!$C$450:$C$473",
+    "Lista_VentajasTrasfondo": "Tablas!$C$475:$C$497",
+    "MetamagiasSeleccionadas": "Místicos!$W$74",
+    "MostrarSheele": "Resumen!$AU$17",
+    "Munición": "Tablas!#REF!",
+    "Nivel_Sobrenatural": "Personalización!$F$6",
+    "NivelesLA_ViaMayorNoSubvía": "Tablas!$U$1090:$U$1099",
+    "NivelesLA_ViaMenorNosubvía": "Tablas!$V$1090:$V$1109",
+    "NivelesLA_ViaMenorSubvía": "Tablas!$W$1090:$W$1099",
+    "NotasKi": "Ki!$C$67",
+    "NotasKiTitulo": "Ki!$C$66",
+    "NotasPsiquicos": "Psíquicos!$C$53",
+    "NotasPsiquicosTitulo": "Psíquicos!$C$52",
+    "OcultacióndelKi": "Ki!$R$50",
+    "OcultaciónKi": "Ki!$F$36",
+    "Ocultarse_final": "PDs!$AA$163",
+    "Patrones": "Tablas!$D$1210:$D$1225",
+    "Patrones_Psi_Actuales": "Resumen!$AT$62",
+    "Pod_Psi_Innatos_Disponibles": "INDIRECT('Tablas psiquica'!$AL$6)",
+    "Poderes_psi": "'Tablas psiquica'!$D$7:$D$145",
+    "Poderes_Psi_Actuales": "Psíquicos!$AR$16",
+    "Poderes_Psi_Disponibles": "INDIRECT('Tablas psiquica'!$AK$6)",
+    "PoderesPsi": "IFERROR(MID(Psíquicos!W6,3,LEN(Psíquicos!W6)),\"\")",
+    "PodHab_Detecciónsobrenatural": "Tablas!$Z$1290:$AM$1290",
+    "PodHab_Maestríasobrenatural": "Tablas!$Z$1317:$AE$1317",
+    "PodHab_Metamorfismo": "Tablas!$Z$1288:$AC$1288",
+    "PodPsi_IncremHab": "Psíquicos!$AO$12",
+    "PotencialPsi_final": "Psíquicos!$H$11",
+    "Sello_Metal_Mayor": "Ki!$Z$14",
+    "Sello_Metal_Menor": "Ki!$Z$13",
+    "Subvia_Agua": "Tablas!$R$1120:$R$1126",
+    "Subvia_Aire": "Tablas!$T$1120:$T$1128",
+    "Subvia_Creación": "Tablas!$O$1120:$O$1127",
+    "Subvia_Destrucción": "Tablas!$P$1120:$P$1126",
+    "Subvia_Esencia": "Tablas!$U$1120:$U$1124",
+    "Subvia_Fuego": "Tablas!$Q$1120:$Q$1123",
+    "Subvia_Ilusión": "Tablas!$V$1120:$V$1124",
+    "Subvia_Luz": "Tablas!$M$1120:$M$1127",
+    "Subvia_Nigromancia": "Tablas!$W$1120:$W$1127",
+    "Subvia_Oscuridad": "Tablas!$N$1120:$N$1132",
+    "Subvia_Tierra": "Tablas!$S$1120:$S$1123",
+    "Subvias": "Tablas!$C$1119:$C$1132",
+    "Subvías_Agua": "Tablas!$R$1119:$R$1134",
+    "Subvías_Aire": "Tablas!$T$1119:$T$1134",
+    "Subvías_Creación": "Tablas!$O$1119:$O$1134",
+    "Subvías_Destrucción": "Tablas!$P$1119:$P$1134",
+    "Subvías_Esencia": "Tablas!$U$1119:$U$1134",
+    "Subvías_Fuego": "Tablas!$Q$1119:$Q$1134",
+    "Subvías_Ilusión": "Tablas!$V$1119:$V$1134",
+    "Subvías_Luz": "Tablas!$M$1119:$M$1134",
+    "Subvías_Nigromancia": "Tablas!$W$1119:$W$1134",
+    "Subvías_Oscuridad": "Tablas!$N$1119:$N$1134",
+    "Subvías_Tierra": "Tablas!$S$1119:$S$1134",
+    "Tabla_ArsMagnus": "Tablas!$E$985:$R$1046",
+    "Tabla_ArtesMarciales": "Tablas!$D$850:$AC$939",
+    "Tabla_DisciplinasPsi": "Tablas!$D$1190:$N$1202",
+    "Tabla_Elan": "Tablas!$E$1764:$R$1963",
+    "Tabla_ElementosKi": "Tablas!$O$1110:$O$1115",
+    "Tabla_ElementosKiCrit": "Tablas!$O$1110:$P$1115",
+    "Tabla_EquipoArtesMarciales": "Tablas!$AC$590:$AF$594",
+    "Tabla_ModElan": "Tablas!$T$1764:$Y$1884",
+    "Tabla_Municiones": "Tablas!$AC$801:$AV$824",
+    "Tabla_PatronesM": "Tablas!$D$1210:$W$1225",
+    "Tabla_PoderesPsi": "'Tablas psiquica'!$D$7:$T$145",
+    "Tabla_PotPsi": "Tablas!$W$1064:$X$1083",
+    "Tabla_PotPsitporCV": "Tablas!$L$1104:$M$1113",
+    "Tabla_Subvías_VíasPermitidas": "Tablas!$M$1120:$W$1133",
+    "Tabla_Subvías_VíasProhibidas": "Tablas!$C$1119:$K$1132",
+    "Tabla_TablasSobrenat": "Tablas!$E$1051:$L$1053",
+    "Tabla_Ventajas": "Tablas!$E$256:$J$569",
+    "TécnicasKi": "Ki!$AN$26",
+    "TransmisióndelKi": "Ki!$R$44",
+    "UsodelKi": "Ki!$R$10",
+    "Ventajas_Lista": "Tablas!$E$305:$E$404",
+    "VentajasComunesSeleccionadas": "Principal!$D$55",
+    "VentajasSobrenaturalesSeleccionadas": "Principal!$E$55",
+    "VentajasTrasfondoSeleccionadas": "Principal!$F$55",
+    "VentajasyDesventajas_Lista": "Tablas!$C$256:$C$569",
+    "VíasYSubvías": "Tablas!$C$1085:$C$1110",
+    "VueloKi": "Ki!$R$31"
+  },
+  "ventajasHeaders_row303": [
+    "Apto en campo: Perceptivas",
+    29,
+    "Apr. innato (3): Atléticas",
+    3,
+    0,
+    0,
+    1,
+    "Comunes",
+    null,
+    "Intelectuales",
+    "Tactica"
+  ],
+  "ventajasSample": [
+    {
+      "row": 304,
+      "C_nombre": "Apto en campo: Sociales",
+      "D_coste": 33,
+      "E_col": "Apr. innato (3): Sociales",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 305,
+      "C_nombre": "Apto en campo: Subterfugio",
+      "D_coste": 32,
+      "E_col": "Apr. innato (3): Perceptivas",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 306,
+      "C_nombre": "Apto en campo: Vigor",
+      "D_coste": 31,
+      "E_col": "Apr. innato (3): Intelectuales",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 307,
+      "C_nombre": "Apto en una materia (1)",
+      "D_coste": 35,
+      "E_col": "Apr. innato (3): Vigor",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 308,
+      "C_nombre": "Apto en una materia (2)",
+      "D_coste": 34,
+      "E_col": "Apr. innato (3): Subterfugio",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 309,
+      "C_nombre": "Armadura mística",
+      "D_coste": 30,
+      "E_col": "Apr. innato (3): Creativas",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 310,
+      "C_nombre": "Armadura natural",
+      "D_coste": 56,
+      "E_col": "Con. de todas las materias",
+      "F_col": 2,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 311,
+      "C_nombre": "Bono natural incrementado",
+      "D_coste": 115,
+      "E_col": "Sueño ligero",
+      "F_col": 1,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": null,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 312,
+      "C_nombre": "Buena suerte",
+      "D_coste": 68,
+      "E_col": "Encanto",
+      "F_col": 1,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": null,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 313,
+      "C_nombre": "Con. de todas las materias",
+      "D_coste": 55,
+      "E_col": "Buena suerte",
+      "F_col": 1,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": null,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 314,
+      "C_nombre": "Convocador de masas (1)",
+      "D_coste": 19,
+      "E_col": "Afortunado",
+      "F_col": 1,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": null,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 315,
+      "C_nombre": "Convocador de masas (2)",
+      "D_coste": 94,
+      "E_col": "Reflejos rápidos (1)",
+      "F_col": 1,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 316,
+      "C_nombre": "Convocador de masas (3)",
+      "D_coste": 95,
+      "E_col": "Reflejos rápidos (2)",
+      "F_col": 2,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 317,
+      "C_nombre": "Difícil de matar (1)",
+      "D_coste": 96,
+      "E_col": "Reflejos rápidos (3)",
+      "F_col": 3,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": null
+    },
+    {
+      "row": 318,
+      "C_nombre": "Difícil de matar (2)",
+      "D_coste": 118,
+      "E_col": "Tamaño no natural +1",
+      "F_col": 1,
+      "G_col": 0,
+      "H_col": 0,
+      "I_tipo": 1,
+      "J_col": "Comunes",
+      "K_col": "Bono tamaño"
+    }
+  ],
+  "ventajasCount": 265,
+  "artesMarcialesHeaders_row854": {
+    "1": 854,
+    "4": "Boxeo (Base)",
+    "5": 10,
+    "7": 0,
+    "11": 5,
+    "14": "-",
+    "19": 1,
+    "24": 0,
+    "25": 0,
+    "26": "NO",
+    "27": 0,
+    "28": 0,
+    "29": 0,
+    "31": "Lista AM",
+    "32": "Grado Básicas",
+    "33": "Grado Avanz."
+  },
+  "artesMarcialesCount": 86,
+  "artesMarciales": [
+    {
+      "row": 855,
+      "nombre": "Boxeo (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Boxeo (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        "5",
+        null,
+        null,
+        "Bono especial de +10 en contraataque",
+        null,
+        null,
+        null,
+        null,
+        "36",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "> A. MARCIALES BÁSICAS"
+      ],
+      "formula_req_W": "=IF(OR(Y856>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D855)>0),1,0)"
+    },
+    {
+      "row": 856,
+      "nombre": "Boxeo (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Boxeo (Supremo)",
+        "30",
+        null,
+        "20",
+        "10",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        "Bono especial de +10 en contraataque",
+        null,
+        null,
+        null,
+        null,
+        "36",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        "Aikido"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D856)>0,1,0)"
+    },
+    {
+      "row": 857,
+      "nombre": "Capoeira (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Capoeira (Base)",
+        "20",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataque en Área como arma media",
+        null,
+        null,
+        null,
+        null,
+        "30",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Boxeo"
+      ],
+      "formula_req_W": "=IF(OR(Y858>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D857)>0),1,0)"
+    },
+    {
+      "row": 858,
+      "nombre": "Capoeira (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Capoeira (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        "Ataque en Área como arma grande",
+        null,
+        null,
+        null,
+        null,
+        "31",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "0",
+        null,
+        "Capoeira"
+      ],
+      "formula_req_W": "=IF(OR(Y859>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D858)>0),1,0)"
+    },
+    {
+      "row": 859,
+      "nombre": "Capoeira (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Capoeira (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        "Ataque en Área como arma grande y con penalizador reducido a -10",
+        null,
+        null,
+        null,
+        null,
+        "64",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "0",
+        null,
+        "Grappling"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D859)>0,1,0)"
+    },
+    {
+      "row": 860,
+      "nombre": "Grappling (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Grappling (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Presa y Derribo con mitad de penalizadores",
+        null,
+        null,
+        null,
+        null,
+        "42",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Kardad"
+      ],
+      "formula_req_W": "=IF(OR(Y861>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D860)>0),1,0)"
+    },
+    {
+      "row": 861,
+      "nombre": "Grappling (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Grappling (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Presa y Derribo sin penalizadores",
+        null,
+        null,
+        null,
+        null,
+        "33",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Kempo"
+      ],
+      "formula_req_W": "=IF(OR(Y862>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D861)>0),1,0)"
+    },
+    {
+      "row": 862,
+      "nombre": "Grappling (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Grappling (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Presa y Derribo sin penalizadores. Se puede hacer Daño completo en Presa y Derribo",
+        null,
+        null,
+        null,
+        null,
+        "82",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Kuan"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D862)>0,1,0)"
+    },
+    {
+      "row": 863,
+      "nombre": "Kardad (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Kardad (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono de +1 a los controles para defenderse de Presa y Derribo",
+        null,
+        null,
+        null,
+        null,
+        "61",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Kung Fu"
+      ],
+      "formula_req_W": "=IF(OR(Y864>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D863)>0),1,0)"
+    },
+    {
+      "row": 864,
+      "nombre": "Kardad (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Kardad (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Bono de +3 a los controles para defenderse de Presa y Derribo",
+        null,
+        null,
+        null,
+        null,
+        "61",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        "Lama"
+      ],
+      "formula_req_W": "=IF(OR(Y865>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D864)>0),1,0)"
+    },
+    {
+      "row": 865,
+      "nombre": "Kardad (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Kardad (Supremo)",
+        "30",
+        null,
+        "20",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Bono +3 Presa y Derribo. Cada turno puede repetir control para evitar Presa o Derribo",
+        null,
+        null,
+        null,
+        null,
+        "85",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        "Malla-yuddha"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D865)>0,1,0)"
+    },
+    {
+      "row": 866,
+      "nombre": "Kempo (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Kempo (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataques adicionales con penalizador de -15 a la HA",
+        null,
+        null,
+        null,
+        null,
+        "50",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        "0",
+        "0",
+        "0",
+        null,
+        "Moai Thai"
+      ],
+      "formula_req_W": "=IF(OR(Y867>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D866)>0),1,0)"
+    },
+    {
+      "row": 867,
+      "nombre": "Kempo (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Kempo (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataques adicionales con penalizador de -10 a la HA",
+        null,
+        null,
+        null,
+        null,
+        "50",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Pankration"
+      ],
+      "formula_req_W": "=IF(OR(Y868>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D867)>0),1,0)"
+    },
+    {
+      "row": 868,
+      "nombre": "Kempo (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Kempo (Supremo)",
+        "20",
+        null,
+        "20",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataques adicionales -10 HA. Número de Ataques adicionales como si tuviera +100 HA",
+        null,
+        null,
+        null,
+        null,
+        "81",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        "Sambo"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D868)>0,1,0)"
+    },
+    {
+      "row": 869,
+      "nombre": "Kuan (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Kuan (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Mitad de penalizador para parar Proyectiles Lanzados",
+        null,
+        null,
+        null,
+        null,
+        "52",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Shotokan"
+      ],
+      "formula_req_W": "=IF(OR(Y870>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D869)>0),1,0)"
+    },
+    {
+      "row": 870,
+      "nombre": "Kuan (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Kuan (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        null,
+        "Mitad de penalizador para parar Proyectiles (Lanzados y Disparados)",
+        null,
+        null,
+        null,
+        null,
+        "67",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "-10",
+        null,
+        "Soo Bahk"
+      ],
+      "formula_req_W": "=IF(OR(Y871>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D870)>0),1,0)"
+    },
+    {
+      "row": 871,
+      "nombre": "Kuan (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Kuan (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        null,
+        "Sin penalizador por parar Proyectiles (Lanzados y Disparados)",
+        null,
+        null,
+        null,
+        null,
+        "61",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "-10",
+        null,
+        "Tae Kwon Do"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D871)>0,1,0)"
+    },
+    {
+      "row": 872,
+      "nombre": "Kung Fu (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Kung Fu (Base)",
+        "20",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Tai Chi"
+      ],
+      "formula_req_W": "=IF(OR(Y873>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D872)>0),1,0)"
+    },
+    {
+      "row": 873,
+      "nombre": "Kung Fu (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Kung Fu (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono variable: +10 a Ataque, Parada, Esquiva, Turno o Daño",
+        null,
+        null,
+        null,
+        null,
+        "58",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Xing Quan"
+      ],
+      "formula_req_W": "=IF(OR(Y874>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D873)>0),1,0)"
+    },
+    {
+      "row": 874,
+      "nombre": "Kung Fu (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Kung Fu (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono variable: +20 a Ataque, Parada, Esquiva, Turno o Daño",
+        null,
+        null,
+        null,
+        null,
+        "58",
+        null,
+        "PEN",
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "> A. MARCIALES AVANZADAS"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D874)>0,1,0)"
+    },
+    {
+      "row": 875,
+      "nombre": "Lama (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Lama (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        "Asakusen"
+      ],
+      "formula_req_W": "=IF(OR(Y876>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D875)>0),1,0)"
+    },
+    {
+      "row": 876,
+      "nombre": "Lama (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Lama (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Permite una defensa adicional sin penalizador",
+        null,
+        null,
+        null,
+        null,
+        "45",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Dumah"
+      ],
+      "formula_req_W": "=IF(OR(Y877>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D876)>0),1,0)"
+    },
+    {
+      "row": 877,
+      "nombre": "Lama (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Lama (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Permite dos defensas adicionales sin penalizador",
+        null,
+        null,
+        null,
+        null,
+        "48",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        "Emp"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D877)>0,1,0)"
+    },
+    {
+      "row": 878,
+      "nombre": "Malla-yuddha (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Malla-yuddha (Base)",
+        "20",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        "10",
+        null,
+        "Bono de +10 a su Entereza al parar ataques con sus manos (aplicado)",
+        null,
+        null,
+        null,
+        null,
+        "67",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Enuth"
+      ],
+      "formula_req_W": "=IF(OR(Y879>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D878)>0),1,0)"
+    },
+    {
+      "row": 879,
+      "nombre": "Malla-yuddha (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Malla-yuddha (Avanzado)",
+        "30",
+        null,
+        "10",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        null,
+        "No sufre daños por parar ataques con sus manos",
+        null,
+        null,
+        null,
+        null,
+        "46",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "-10",
+        null,
+        "Exelion"
+      ],
+      "formula_req_W": "=IF(OR(Y880>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D879)>0),1,0)"
+    },
+    {
+      "row": 880,
+      "nombre": "Malla-yuddha (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Malla-yuddha (Supremo)",
+        "40",
+        null,
+        "20",
+        null,
+        null,
+        "20",
+        null,
+        null,
+        null,
+        "Desarmar sin penalizador en contraataque",
+        null,
+        null,
+        null,
+        null,
+        "40",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "-20",
+        null,
+        "Godhand"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D880)>0,1,0)"
+    },
+    {
+      "row": 881,
+      "nombre": "Moai Thai (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Moai Thai (Base)",
+        "20",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Hakyoukuken"
+      ],
+      "formula_req_W": "=IF(OR(Y882>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D881)>0),1,0)"
+    },
+    {
+      "row": 882,
+      "nombre": "Moai Thai (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Moai Thai (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Hanja"
+      ],
+      "formula_req_W": "=IF(OR(Y883>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D882)>0),1,0)"
+    },
+    {
+      "row": 883,
+      "nombre": "Moai Thai (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Moai Thai (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Añade +20 al nivel del crítico obtenido",
+        null,
+        null,
+        null,
+        null,
+        "39",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Lama Tsu"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D883)>0,1,0)"
+    },
+    {
+      "row": 884,
+      "nombre": "Pankration (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Pankration (Base)",
+        "20",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Mitad de penalizador para Presa",
+        null,
+        null,
+        null,
+        null,
+        "31",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Melkaiah"
+      ],
+      "formula_req_W": "=IF(OR(Y885>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D884)>0),1,0)"
+    },
+    {
+      "row": 885,
+      "nombre": "Pankration (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Pankration (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Mitad de penalizador para Presa. Habilidad de combate plena mientras realiza Presa",
+        null,
+        null,
+        null,
+        null,
+        "82",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        "Mushin"
+      ],
+      "formula_req_W": "=IF(OR(Y886>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D885)>0),1,0)"
+    },
+    {
+      "row": 886,
+      "nombre": "Pankration (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Pankration (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Mitad penalizador Presa. Combate pleno y chequeo -5 para liberarse mientras apresa",
+        null,
+        null,
+        null,
+        null,
+        "82",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        "Rex Frame"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D886)>0,1,0)"
+    },
+    {
+      "row": 887,
+      "nombre": "Sambo (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Sambo (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Mitad de penalizador: Derribo y Desarmar",
+        null,
+        null,
+        null,
+        null,
+        "40",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        "0",
+        "0",
+        "0",
+        null,
+        "Selene"
+      ],
+      "formula_req_W": "=IF(OR(Y888>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D887)>0),1,0)"
+    },
+    {
+      "row": 888,
+      "nombre": "Sambo (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Sambo (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        null,
+        "Mitad de penalizador: Derribo, Desarmar, Presa y Ataque en Área",
+        null,
+        null,
+        null,
+        null,
+        "63",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "-10",
+        null,
+        "Seraphite"
+      ],
+      "formula_req_W": "=IF(OR(Y889>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D888)>0),1,0)"
+    },
+    {
+      "row": 889,
+      "nombre": "Sambo (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Sambo (Supremo)",
+        "30",
+        null,
+        "20",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        null,
+        "Mitad de penalizador: Derribo, Desarmar, Presa, Ataque en Área y Ataques Apuntados",
+        null,
+        null,
+        null,
+        null,
+        "82",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "-10",
+        null,
+        "Shephon"
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D889)>0,1,0)"
+    },
+    {
+      "row": 890,
+      "nombre": "Shotokan (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Shotokan (Base)",
+        "20",
+        null,
+        "0",
+        "5",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        "-5",
+        "0",
+        "0",
+        null,
+        "Suyanta"
+      ],
+      "formula_req_W": "=IF(OR(Y891>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D890)>0),1,0)"
+    },
+    {
+      "row": 891,
+      "nombre": "Shotokan (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Shotokan (Avanzado)",
+        "30",
+        null,
+        "10",
+        "5",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-5",
+        "0",
+        "0",
+        null,
+        "Velez"
+      ],
+      "formula_req_W": "=IF(OR(Y892>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D891)>0),1,0)"
+    },
+    {
+      "row": 892,
+      "nombre": "Shotokan (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Shotokan (Supremo)",
+        "50",
+        null,
+        "20",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D892)>0,1,0)"
+    },
+    {
+      "row": 893,
+      "nombre": "Soo Bahk (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Soo Bahk (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Mitad de penalizador por Flanco",
+        null,
+        null,
+        null,
+        null,
+        "31",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y894>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D893)>0),1,0)"
+    },
+    {
+      "row": 894,
+      "nombre": "Soo Bahk (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Soo Bahk (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Sin penalizador por Flanco",
+        null,
+        null,
+        null,
+        null,
+        "26",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y895>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D894)>0),1,0)"
+    },
+    {
+      "row": 895,
+      "nombre": "Soo Bahk (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Soo Bahk (Supremo)",
+        "30",
+        null,
+        "20",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Sin penalizador por Flanco y Derribado",
+        null,
+        null,
+        null,
+        null,
+        "38",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D895)>0,1,0)"
+    },
+    {
+      "row": 896,
+      "nombre": "Tae Kwon Do (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Tae Kwon Do (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataque adicional, incluso tras atacar con armas al -30",
+        null,
+        null,
+        null,
+        null,
+        "54",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y897>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D896)>0),1,0)"
+    },
+    {
+      "row": 897,
+      "nombre": "Tae Kwon Do (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Tae Kwon Do (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataque adicional, incluso tras atacar con armas al -20",
+        null,
+        null,
+        null,
+        null,
+        "54",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y898>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D897)>0),1,0)"
+    },
+    {
+      "row": 898,
+      "nombre": "Tae Kwon Do (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Tae Kwon Do (Supremo)",
+        "20",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataque adicional, incluso tras atacar con armas, sin penalizador",
+        null,
+        null,
+        null,
+        null,
+        "64",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D898)>0,1,0)"
+    },
+    {
+      "row": 899,
+      "nombre": "Tai Chi (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Tai Chi (Base)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y900>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D899)>0),1,0)"
+    },
+    {
+      "row": 900,
+      "nombre": "Tai Chi (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Tai Chi (Avanzado)",
+        "20",
+        null,
+        "30",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y901>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D900)>0),1,0)"
+    },
+    {
+      "row": 901,
+      "nombre": "Tai Chi (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Tai Chi (Supremo)",
+        "20",
+        "0",
+        "60",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D901)>0,1,0)"
+    },
+    {
+      "row": 902,
+      "nombre": "Xing Quan (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Xing Quan (Base)",
+        "10",
+        null,
+        "0",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono de +10 a HA si lleva la iniciativa y declara ataque único",
+        null,
+        null,
+        null,
+        null,
+        "62",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y903>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D902)>0),1,0)"
+    },
+    {
+      "row": 903,
+      "nombre": "Xing Quan (Avanzado)",
+      "cols_C_to_AE": [
+        null,
+        "Xing Quan (Avanzado)",
+        "20",
+        null,
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono de +20 a HA si lleva la iniciativa y declara ataque único",
+        null,
+        null,
+        null,
+        null,
+        "62",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y904>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D903)>0),1,0)"
+    },
+    {
+      "row": 904,
+      "nombre": "Xing Quan (Supremo)",
+      "cols_C_to_AE": [
+        null,
+        "Xing Quan (Supremo)",
+        "30",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono de +30 a HA si lleva la iniciativa y declara ataque único",
+        null,
+        null,
+        null,
+        null,
+        "62",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D904)>0,1,0)"
+    },
+    {
+      "row": 905,
+      "nombre": "> A. MARCIALES AVANZADAS",
+      "cols_C_to_AE": [
+        null,
+        "> A. MARCIALES AVANZADAS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "-",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y906>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D905)>0),1,0)"
+    },
+    {
+      "row": 906,
+      "nombre": "Asakusen (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Asakusen (Base)",
+        "0",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "-10",
+        "-10",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y907>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D906)>0),1,0)"
+    },
+    {
+      "row": 907,
+      "nombre": "Asakusen (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Asakusen (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Sustituye bono de Kung Fu por +40. +20 al Crítico si Apuntado",
+        null,
+        null,
+        null,
+        null,
+        "61",
+        null,
+        null,
+        "10",
+        "10",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D907)>0,1,0)"
+    },
+    {
+      "row": 908,
+      "nombre": "Dumah (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Dumah (Base)",
+        "0",
+        "10",
+        "10",
+        "20",
+        null,
+        null,
+        null,
+        null,
+        "10",
+        " -2 TA enemiga y +10 a la Rotura (aplicado)",
+        null,
+        null,
+        null,
+        null,
+        "43",
+        "FIL",
+        "PEN",
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-20",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y909>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D908)>0),1,0)"
+    },
+    {
+      "row": 909,
+      "nombre": "Dumah (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Dumah (Arcano)",
+        "0",
+        "10",
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "15",
+        " -6 TA enemiga y +25 a la Rotura (aplicado). Desangramiento directo",
+        null,
+        null,
+        null,
+        null,
+        "67",
+        null,
+        null,
+        "20",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D909)>0,1,0)"
+    },
+    {
+      "row": 910,
+      "nombre": "Emp (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Emp (Base)",
+        "0",
+        null,
+        "10",
+        "20",
+        null,
+        null,
+        "10",
+        null,
+        null,
+        "Desarmar sin penalizador y con +3 a los controles enfrentados",
+        null,
+        null,
+        null,
+        null,
+        "61",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-20",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y911>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D910)>0),1,0)"
+    },
+    {
+      "row": 911,
+      "nombre": "Emp (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Emp (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        "10",
+        null,
+        null,
+        "Desarmar bono +3 y sin penalizador. Chequeo de Desarmar en cada Parada con éxito",
+        null,
+        null,
+        null,
+        null,
+        "80",
+        null,
+        null,
+        "20",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D911)>0,1,0)"
+    },
+    {
+      "row": 912,
+      "nombre": "Enuth (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Enuth (Base)",
+        "0",
+        null,
+        "10",
+        null,
+        "20",
+        "20",
+        null,
+        null,
+        null,
+        "Nivel crítico +20 declarando Inconsciencia. Puede reducir daño",
+        null,
+        null,
+        null,
+        null,
+        "62",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-20",
+        "-20",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y913>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D912)>0),1,0)"
+    },
+    {
+      "row": 913,
+      "nombre": "Enuth (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Enuth (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Golpe de Inconsciencia automático y +50 al Crítico. Puede reducir daño. Cálculo vida",
+        null,
+        null,
+        null,
+        null,
+        "84",
+        null,
+        null,
+        "15",
+        "15",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D913)>0,1,0)"
+    },
+    {
+      "row": 914,
+      "nombre": "Exelion (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Exelion (Base)",
+        "40",
+        null,
+        "15",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Daño no modificable de ninguna manera",
+        null,
+        null,
+        null,
+        null,
+        "37",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y915>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D914)>0),1,0)"
+    },
+    {
+      "row": 915,
+      "nombre": "Exelion (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Exelion (Arcano)",
+        "40",
+        null,
+        "35",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Daño no modificable de ninguna manera",
+        null,
+        null,
+        null,
+        null,
+        "37",
+        null,
+        null,
+        "25",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D915)>0,1,0)"
+    },
+    {
+      "row": 916,
+      "nombre": "Godhand (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Godhand (Base)",
+        "0",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Sacrifica 1 Ataque: +30 HA, +50 Daño primero del siguiente turno",
+        null,
+        null,
+        null,
+        null,
+        "64",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y917>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D916)>0),1,0)"
+    },
+    {
+      "row": 917,
+      "nombre": "Godhand (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Godhand (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Sacrifica 1 Ataque: +60 HA, +100 Daño primero del siguiente turno",
+        null,
+        null,
+        null,
+        null,
+        "65",
+        null,
+        null,
+        "15",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D917)>0,1,0)"
+    },
+    {
+      "row": 918,
+      "nombre": "Hakyoukuken (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Hakyoukuken (Base)",
+        "0",
+        "20",
+        "10",
+        "10",
+        null,
+        null,
+        "20",
+        null,
+        null,
+        "Penalizador -2 a las TA blandas y +20 al nivel de Crítico obtenido",
+        null,
+        null,
+        null,
+        null,
+        "66",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y919>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D918)>0),1,0)"
+    },
+    {
+      "row": 919,
+      "nombre": "Hakyoukuken (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Hakyoukuken (Arcano)",
+        "0",
+        "10",
+        "20",
+        null,
+        null,
+        null,
+        "20",
+        null,
+        null,
+        "Anula las TA blandas. Bono al Crítico aumentado a +40",
+        null,
+        null,
+        null,
+        null,
+        "53",
+        null,
+        null,
+        "20",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D919)>0,1,0)"
+    },
+    {
+      "row": 920,
+      "nombre": "Hanja (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Hanja (Base)",
+        "0",
+        null,
+        "10",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "Sin penalizador por Espalda y Espacio reducido",
+        null,
+        null,
+        null,
+        null,
+        "46",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y921>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D920)>0),1,0)"
+    },
+    {
+      "row": 921,
+      "nombre": "Hanja (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Hanja (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Sin penalizador por Espalda, Espacio reducido, Amenazado y Parálisis menor y parcial",
+        null,
+        null,
+        null,
+        null,
+        "84",
+        null,
+        null,
+        "20",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D921)>0,1,0)"
+    },
+    {
+      "row": 922,
+      "nombre": "Lama Tsu (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Lama Tsu (Base)",
+        "0",
+        null,
+        "10",
+        null,
+        "20",
+        "20",
+        null,
+        null,
+        null,
+        "Añade 2 defensas adicionales sin penalizador",
+        null,
+        null,
+        null,
+        null,
+        "44",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-20",
+        "-20",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y923>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D922)>0),1,0)"
+    },
+    {
+      "row": 923,
+      "nombre": "Lama Tsu (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Lama Tsu (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Nunca aplica penalizador por defensas adicionales",
+        null,
+        null,
+        null,
+        null,
+        "49",
+        null,
+        null,
+        null,
+        "20",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D923)>0,1,0)"
+    },
+    {
+      "row": 924,
+      "nombre": "Melkaiah (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Melkaiah (Base)",
+        "0",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono +3 a controles enfrentados para Presa y Derribo",
+        null,
+        null,
+        null,
+        null,
+        "52",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y925>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D924)>0),1,0)"
+    },
+    {
+      "row": 925,
+      "nombre": "Melkaiah (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Melkaiah (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono +3 Presa y Derribo. +50 a Ataque Completo (Presa). +3 a Aplastar y Estrangular",
+        null,
+        null,
+        null,
+        null,
+        "83",
+        null,
+        null,
+        "10",
+        "10",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D925)>0,1,0)"
+    },
+    {
+      "row": 926,
+      "nombre": "Mushin (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Mushin (Base)",
+        "0",
+        null,
+        "15",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "RF Daño+20 (Max 220): penalizador igual al Fracaso, daño 2xFracaso",
+        null,
+        null,
+        null,
+        null,
+        "66",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y927>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D926)>0),1,0)"
+    },
+    {
+      "row": 927,
+      "nombre": "Mushin (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Mushin (Arcano)",
+        "0",
+        null,
+        "30",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "RF Daño+40 (Max 240): penalizador = Fracaso, daño = 2xFracaso. Puntos de presión",
+        null,
+        null,
+        null,
+        null,
+        "80",
+        null,
+        null,
+        "20",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D927)>0,1,0)"
+    },
+    {
+      "row": 928,
+      "nombre": "Rex Frame (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Rex Frame (Base)",
+        "0",
+        null,
+        "10",
+        null,
+        "10",
+        "10",
+        null,
+        null,
+        null,
+        "TA 3 contra todo. Barrera de Daño 60",
+        null,
+        null,
+        null,
+        null,
+        "36",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-10",
+        "-10",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y929>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D928)>0),1,0)"
+    },
+    {
+      "row": 929,
+      "nombre": "Rex Frame (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Rex Frame (Arcano)",
+        "0",
+        null,
+        "30",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "TA 6 contra todo. Barrera de Daño 200",
+        null,
+        null,
+        null,
+        null,
+        "37",
+        null,
+        null,
+        null,
+        "20",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D929)>0,1,0)"
+    },
+    {
+      "row": 930,
+      "nombre": "Selene (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Selene (Base)",
+        "0",
+        null,
+        "10",
+        null,
+        "20",
+        "20",
+        null,
+        null,
+        null,
+        "Dobla el bono de contraataque con Artes Marciales",
+        null,
+        null,
+        null,
+        null,
+        "49",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-20",
+        "-20",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y931>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D930)>0),1,0)"
+    },
+    {
+      "row": 931,
+      "nombre": "Selene (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Selene (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Dobla bono de contraataque. Defensa con éxito contraataque automático",
+        null,
+        null,
+        null,
+        null,
+        "69",
+        null,
+        null,
+        null,
+        "20",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D931)>0,1,0)"
+    },
+    {
+      "row": 932,
+      "nombre": "Seraphite (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Seraphite (Base)",
+        "0",
+        "10",
+        "10",
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono opcional de +20 al Ataque, -30 a Defensa",
+        null,
+        null,
+        null,
+        null,
+        "45",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-20",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y933>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D932)>0),1,0)"
+    },
+    {
+      "row": 933,
+      "nombre": "Seraphite (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Seraphite (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Bono opcional de +30 al Ataque, -50 a Defensa: No pierde acción",
+        null,
+        null,
+        null,
+        null,
+        "63",
+        null,
+        null,
+        "20",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D933)>0,1,0)"
+    },
+    {
+      "row": 934,
+      "nombre": "Shephon (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Shephon (Base)",
+        "0",
+        null,
+        "10",
+        null,
+        "20",
+        "20",
+        null,
+        null,
+        null,
+        "Defensa Total concede un bono de +60",
+        null,
+        null,
+        null,
+        null,
+        "36",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-20",
+        "-20",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y935>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D934)>0),1,0)"
+    },
+    {
+      "row": 935,
+      "nombre": "Shephon (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Shephon (Arcano)",
+        "0",
+        null,
+        "20",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Defensa Total concede un bono de +100",
+        null,
+        null,
+        null,
+        null,
+        "37",
+        null,
+        null,
+        null,
+        "20",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D935)>0,1,0)"
+    },
+    {
+      "row": 936,
+      "nombre": "Suyanta (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Suyanta (Base)",
+        "0",
+        null,
+        "15",
+        "10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Puede escoger dañar la reserva de Ki en lugar de quitar PVs",
+        null,
+        null,
+        null,
+        null,
+        "59",
+        null,
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "-10",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y937>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D936)>0),1,0)"
+    },
+    {
+      "row": 937,
+      "nombre": "Suyanta (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Suyanta (Arcano)",
+        "0",
+        "0",
+        "35",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Daña a la vez la reserva de Ki y sus PVs",
+        null,
+        null,
+        null,
+        null,
+        "40",
+        null,
+        null,
+        "15",
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D937)>0,1,0)"
+    },
+    {
+      "row": 938,
+      "nombre": "Velez (Base)",
+      "cols_C_to_AE": [
+        null,
+        "Velez (Base)",
+        "0",
+        null,
+        "20",
+        null,
+        "20",
+        "20",
+        null,
+        null,
+        null,
+        "-",
+        null,
+        null,
+        null,
+        null,
+        "1",
+        "ENE",
+        null,
+        null,
+        null,
+        "0",
+        "0",
+        "NO",
+        "0",
+        "-20",
+        "-20",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(OR(Y939>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D938)>0),1,0)"
+    },
+    {
+      "row": 939,
+      "nombre": "Velez (Arcano)",
+      "cols_C_to_AE": [
+        null,
+        "Velez (Arcano)",
+        "0",
+        null,
+        "40",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ataques intangibles de Energía. Permite usar POD para chequeos",
+        null,
+        null,
+        null,
+        null,
+        "62",
+        "ENE",
+        null,
+        null,
+        "15",
+        "0",
+        "0",
+        "NO",
+        "0",
+        "0",
+        "0",
+        null,
+        null
+      ],
+      "formula_req_W": "=IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D939)>0,1,0)"
+    },
+    {
+      "row": 944,
+      "nombre": "Tabla de Artes Marciales con armas",
+      "cols_C_to_AE": [
+        "Tabla de Artes Marciales con armas",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Tabla general de Tablas de Estilos",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "formula_req_W": ""
+    }
+  ],
+  "arsMagnusHeaders_row959": {
+    "1": 959,
+    "5": "Tabla de Armas: Pankration",
+    "6": 20,
+    "7": 0,
+    "8": "NO",
+    "9": "Daga, Kerambit y Cestus",
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": "Pankration",
+    "18": "Tabla de Ataque adicional",
+    "19": 40
+  },
+  "arsMagnus": [
+    {
+      "row": 982,
+      "nombre": "Tabla general de Ars Magnus",
+      "cols_C_to_P": [
+        "Tabla general de Ars Magnus",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 985,
+      "nombre": "> ARS MAGNUS MENORES",
+      "cols_C_to_P": [
+        "> ARS MAGNUS MENORES",
+        "1",
+        "> ARS MAGNUS MENORES",
+        "0",
+        "0",
+        null,
+        "-",
+        "-",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 986,
+      "nombre": "Ataque Final",
+      "cols_C_to_P": [
+        "Ataque Final",
+        "3",
+        "Berserker",
+        "30",
+        "10",
+        "0",
+        "-",
+        " +10 al Ataque, -20 a Defensa e ignora penalizador por Dolor o Cansancio. Chequeo de VOL para dejar de luchar (-2 si está a 1/4 de PVs)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 987,
+      "nombre": "Berserker",
+      "cols_C_to_P": [
+        "Berserker",
+        "7",
+        "Yuuse Batojutsu",
+        "20",
+        "10",
+        "0",
+        "NO",
+        " +10 a Ataque y Turno por cada asalto con el arma enfundada y concentrándose (Max +30). No puede atacar ni desenfundar pero sí defenderse y acumular Ki",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 988,
+      "nombre": "Guardián",
+      "cols_C_to_P": [
+        "Guardián",
+        "5",
+        "Kiai",
+        "10",
+        "10",
+        "0",
+        "NO",
+        "Añade +10 al Daño de Artes Marciales y permite atacar energía. Consume 1 de Ki y sólo puede usarse cada 5 asaltos o consume Cansancio",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 989,
+      "nombre": "Kiai",
+      "cols_C_to_P": [
+        "Kiai",
+        "4",
+        "Guardián",
+        "40",
+        "10",
+        "0",
+        "NO",
+        "No hace falta tener acción para proteger a otro personaje. Penalizador por defender a otro pasa a -10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 990,
+      "nombre": "Maniobra Especial",
+      "cols_C_to_P": [
+        "Maniobra Especial",
+        "2",
+        "Ataque Final",
+        "30",
+        "10",
+        "0",
+        "-",
+        "Permite realizar un Ataque con +20 y cada Cansancio  añade +20 en lugar de +15. Sólo una vez al día y si los PVs son menos de la mitad",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 991,
+      "nombre": "Yuuse Batojutsu",
+      "cols_C_to_P": [
+        "Yuuse Batojutsu",
+        "6",
+        "Maniobra Especial",
+        "30",
+        "10",
+        "0",
+        "-",
+        "Bono especial condicionado de +20 al Ataque",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 992,
+      "nombre": "> ARS MAGNUS MAYORES",
+      "cols_C_to_P": [
+        "> ARS MAGNUS MAYORES",
+        "1",
+        "> ARS MAGNUS MAYORES",
+        "0",
+        "0",
+        null,
+        "-",
+        "-",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 993,
+      "nombre": "Agnitum: Ojo Absoluto",
+      "cols_C_to_P": [
+        "Agnitum: Ojo Absoluto",
+        "3",
+        "Ashuriam: Asalto Dimensional",
+        "80",
+        "80",
+        "0",
+        "NO",
+        "Asalto Dimensional: Permite cambiar de dimensión y atacar a través de las rendijas entre los dos mundos",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 994,
+      "nombre": "Ashuriam: Asalto Dimensional",
+      "cols_C_to_P": [
+        "Ashuriam: Asalto Dimensional",
+        "2",
+        "Agnitum: Ojo Absoluto",
+        "30",
+        "30",
+        "0",
+        "NO",
+        "Ojo Absoluto: Permite desplazar los sentidos a objetos disparados o lanzados y controlarlos a distancia",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 995,
+      "nombre": "Caos Meister: Control del Caos",
+      "cols_C_to_P": [
+        "Caos Meister: Control del Caos",
+        "4",
+        "Caos Meister: Control del Caos",
+        "80",
+        "100",
+        "0",
+        "NO",
+        "Alteración Existencial, Dualidad del Destino, Null Tempus",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 996,
+      "nombre": "Etherial: Ataques Infinitos",
+      "cols_C_to_P": [
+        "Etherial: Ataques Infinitos",
+        "5",
+        "Etherial: Ataques Infinitos",
+        "40",
+        "40",
+        "0",
+        "NO",
+        "Crítico Seguro, Ataque Absoluto, Mil Golpes, Sello de Poder",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 997,
+      "nombre": "Haima: Sombra de Sangre",
+      "cols_C_to_P": [
+        "Haima: Sombra de Sangre",
+        "6",
+        "Haima: Sombra de Sangre",
+        "30",
+        "30",
+        "0",
+        "NO",
+        "Sombra de Sangre: Permite crear dobles instantáneos que absorben el daño recibido",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 998,
+      "nombre": "Infinium: Fluctuación del Espacio",
+      "cols_C_to_P": [
+        "Infinium: Fluctuación del Espacio",
+        "8",
+        "Magnum: Liberación de Poder",
+        "30",
+        "50",
+        "0",
+        "NO",
+        "Liberación de Poder: Permite concentrar energía (de 1 a 5 asaltos) para un ataque potenciado (+20 HA/asalto). -20 Defensa en concentración",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 999,
+      "nombre": "Magnum: Liberación de Poder",
+      "cols_C_to_P": [
+        "Magnum: Liberación de Poder",
+        "7",
+        "Infinium: Fluctuación del Espacio",
+        "40",
+        "40",
+        "0",
+        "NO",
+        "Fluctuación del Espacio: Permite el movimiento instantáneo para obtener Flanco o Espalda",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1000,
+      "nombre": "Matrix: División Existencial",
+      "cols_C_to_P": [
+        "Matrix: División Existencial",
+        "9",
+        "Matrix: División Existencial",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "División Existencial: Permite crear dobles perfectos del usuario",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1001,
+      "nombre": "Mundus: Control del Entorno",
+      "cols_C_to_P": [
+        "Mundus: Control del Entorno",
+        "10",
+        "Mundus: Control del Entorno",
+        "30",
+        "50",
+        "0",
+        "NO",
+        "Control del entorno como arma, Usos especializados",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1002,
+      "nombre": "Raikou: Hoja Relámpago",
+      "cols_C_to_P": [
+        "Raikou: Hoja Relámpago",
+        "11",
+        "Raikou: Hoja Relámpago",
+        "60",
+        "60",
+        "0",
+        "NO",
+        "Hoja Relámpago: Permite encadenar ataques obteniendo bonificadores por cada ataque exitoso",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1003,
+      "nombre": "Rem: Los Ojos del Destino",
+      "cols_C_to_P": [
+        "Rem: Los Ojos del Destino",
+        "12",
+        "Rem: Los Ojos del Destino",
+        "40",
+        "60",
+        "0",
+        "NO",
+        "Los Ojos del Destino: Permite obtener bonificadores tras estudiar ataques y técnicas de los oponentes",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1004,
+      "nombre": "Samiel: Retribución Final",
+      "cols_C_to_P": [
+        "Samiel: Retribución Final",
+        "13",
+        "Samiel: Retribución Final",
+        "60",
+        "60",
+        "0",
+        "NO",
+        "Retribución Final: Permite obtener bonificadores contra un oponente tras haber sido dañado por él",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1005,
+      "nombre": "Shinkyou: La Posición Espejo",
+      "cols_C_to_P": [
+        "Shinkyou: La Posición Espejo",
+        "14",
+        "Shinkyou: La Posición Espejo",
+        "60",
+        "80",
+        "0",
+        "NO",
+        "La Posición Espejo: Bono de +50 a Defensa y Contraataque automático durante 5 asaltos. Sin Acciones activas",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1006,
+      "nombre": "Summun: Acumulación de Energía",
+      "cols_C_to_P": [
+        "Summun: Acumulación de Energía",
+        "15",
+        "Summun: Acumulación de Energía",
+        "30",
+        "30",
+        "0",
+        "NO",
+        "Acumulación de Energía: Permite atacar a distancia deformando el espacio entre los luchadores",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1007,
+      "nombre": "Transformación: El Despertar",
+      "cols_C_to_P": [
+        "Transformación: El Despertar",
+        "16",
+        "Transformación: El Despertar",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "El Despertar: Transformación que otorga el bono de POD a toda acción y un bono variable a las Acumulaciones de Ki. Concede Zen",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1008,
+      "nombre": "Transformación: Eliodón",
+      "cols_C_to_P": [
+        "Transformación: Eliodón",
+        "19",
+        "Transformación: Poder Físico",
+        "30",
+        "50",
+        "0",
+        "NO",
+        "Primer Estado, Segundo Estado",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1009,
+      "nombre": "Transformación: Los Sellos del Dragón",
+      "cols_C_to_P": [
+        "Transformación: Los Sellos del Dragón",
+        "17",
+        "Transformación: Eliodón",
+        "20",
+        "40",
+        "0",
+        "NO",
+        "Eliodón: Transformación temporal obteniendo Poderes de Criatura adicionales",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1010,
+      "nombre": "Transformación: Poder Físico",
+      "cols_C_to_P": [
+        "Transformación: Poder Físico",
+        "20",
+        "Transformación: Ruptura del Destino",
+        "100",
+        "100",
+        "0",
+        "NO",
+        "Ruptura del Destino: Transformación que permite obtener un +100 a la actividad, que decae en -10 por turno hasta -100",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1011,
+      "nombre": "Transformación: Ruptura del Destino",
+      "cols_C_to_P": [
+        "Transformación: Ruptura del Destino",
+        "18",
+        "Transformación: Los Sellos del Dragón",
+        "20",
+        "50",
+        "0",
+        "NO",
+        "Sellos del Dragón, Las Puertas",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1012,
+      "nombre": "Umbra: Ataque de Sombras",
+      "cols_C_to_P": [
+        "Umbra: Ataque de Sombras",
+        "21",
+        "Umbra: Ataque de Sombras",
+        "30",
+        "50",
+        "0",
+        "NO",
+        "Control de la propia sombra como arma",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1013,
+      "nombre": "> ARMAS IMPOSIBLES",
+      "cols_C_to_P": [
+        "> ARMAS IMPOSIBLES",
+        "1",
+        "> ARMAS IMPOSIBLES",
+        "0",
+        "0",
+        null,
+        "-",
+        "-",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1014,
+      "nombre": "Aquarius: Capas y prendas de vestir",
+      "cols_C_to_P": [
+        "Aquarius: Capas y prendas de vestir",
+        "3",
+        "Aries: Masificación armas y cadenas",
+        "40",
+        "40",
+        "0",
+        "NO",
+        "Uso de Aries, Elección de armas, Ataque masivo ",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1015,
+      "nombre": "Aries: Masificación armas y cadenas",
+      "cols_C_to_P": [
+        "Aries: Masificación armas y cadenas",
+        "16",
+        "Taurus: Enormes armas dobles",
+        "20",
+        "30",
+        "0",
+        "NO",
+        "Uso de Taurus, Lanzamiento en arco, Parar el ataque, Recoger el arma",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1016,
+      "nombre": "Cáncer Magister: Monofilos",
+      "cols_C_to_P": [
+        "Cáncer Magister: Monofilos",
+        "7",
+        "Gémini: Marionetas",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "Uso de Marionetas de combate, Ver reglas",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1017,
+      "nombre": "Cáncer: Monofilos",
+      "cols_C_to_P": [
+        "Cáncer: Monofilos",
+        "5",
+        "Cáncer: Monofilos",
+        "40",
+        "20",
+        "0",
+        "NO",
+        "Uso de Cáncer, Casi invisible, Presa mitad penalizador, Perforadora, Parada -10",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1018,
+      "nombre": "Capricornius: Agujas",
+      "cols_C_to_P": [
+        "Capricornius: Agujas",
+        "4",
+        "Cáncer Magister: Monofilos",
+        "30",
+        "30",
+        "0",
+        "NO",
+        "Sin penalizador por Presa, Visibilidad menor, Perforación incrementada, Imparable, Ataque en área a todos los enemigos a 10m de radio",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1019,
+      "nombre": "Gémini: Marionetas",
+      "cols_C_to_P": [
+        "Gémini: Marionetas",
+        "8",
+        "Leo: Armas-pistola",
+        "20",
+        "10",
+        "0",
+        "NO",
+        "Uso de Leo, Ataque combinado",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1020,
+      "nombre": "Leo: Armas-pistola",
+      "cols_C_to_P": [
+        "Leo: Armas-pistola",
+        "20",
+        "Virgo: Instrumentos pequeños de viento",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "Uso de Virgo, Daño por resonancia, Ignora protecciones, Ataque sónico, Ataque en área -10 (5m), Ataque único, Fascinación",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1021,
+      "nombre": "Libra: Arma variable",
+      "cols_C_to_P": [
+        "Libra: Arma variable",
+        "19",
+        "Virgo: Instrumentos grandes de viento",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "Uso de Virgo, Daño por resonancia, Ignora protecciones, Ataque sónico, Ataque en área -10 (5m), Ataque único, Daño incrementado",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1022,
+      "nombre": "Ophiucos Sigma",
+      "cols_C_to_P": [
+        "Ophiucos Sigma",
+        "17",
+        "Virgo: Instrumentos de cuerda",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "Uso de Virgo, Daño por resonancia, Ignora protecciones, Ataque sónico, Ataque en área -10 (5m), Ataque único, Resonancia, Cáncer reducido",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1023,
+      "nombre": "Ophiucos: Señor de Espadas Infinitas",
+      "cols_C_to_P": [
+        "Ophiucos: Señor de Espadas Infinitas",
+        "18",
+        "Virgo: Instrumentos de percusión",
+        "50",
+        "50",
+        "0",
+        "NO",
+        "Uso de Virgo, Daño por resonancia, Ignora protecciones, Ataque sónico, Ataque en área -10 (5m), Ataque único, Impacto FUE 12",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1024,
+      "nombre": "Piscis: Yoyó",
+      "cols_C_to_P": [
+        "Piscis: Yoyó",
+        "9",
+        "Libra: Arma variable",
+        "30",
+        "20",
+        "0",
+        "NO",
+        "Uso de Libra, Capacidades variables",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1025,
+      "nombre": "Sagittarius Magister: Obj. arrojadizos",
+      "cols_C_to_P": [
+        "Sagittarius Magister: Obj. arrojadizos",
+        "15",
+        "Scorpio: Espada-látigo",
+        "10",
+        "10",
+        "0",
+        "NO",
+        "Uso de Scorpio, Forma dual, Presa con Daño completo, Torbellino envolvente",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "kiTree": [
+    {
+      "row": 10,
+      "label": "Uso del Ki",
+      "cost_Q": 40,
+      "req_formula_P": "=IF(Q10=0,40,\"-\")"
+    },
+    {
+      "row": 12,
+      "label": "Control del Ki",
+      "cost_Q": 30,
+      "req_formula_P": "=IF(Q12=0,30,\"-\")"
+    },
+    {
+      "row": 13,
+      "label": "├ Detección del Ki",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q13=0,20,\"-\")"
+    },
+    {
+      "row": 14,
+      "label": "│ └ Erudición",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q14=0,10,\"-\")"
+    },
+    {
+      "row": 15,
+      "label": "├ Aura de combate",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q15=0,40,\"-\")"
+    },
+    {
+      "row": 16,
+      "label": "├ Dominio físico",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q16=0,10,\"-\")"
+    },
+    {
+      "row": 17,
+      "label": "│ ├ Cambio físico",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q17=0,30,\"-\")"
+    },
+    {
+      "row": 18,
+      "label": "│ │ └ Cambio superior",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q18=0,20,\"-\")"
+    },
+    {
+      "row": 19,
+      "label": "│ ├ Mult. de cuerpos",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q19=0,30,\"-\")"
+    },
+    {
+      "row": 20,
+      "label": "│ │ ├ Mult. mayor",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q20=0,30,\"-\")"
+    },
+    {
+      "row": 21,
+      "label": "│ │ │ └ Mult. arcana",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q21=0,40,\"-\")"
+    },
+    {
+      "row": 22,
+      "label": "│ │ └ Magnitud",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q22=0,30,\"-\")"
+    },
+    {
+      "row": 23,
+      "label": "│ │ └ Mag. arcana",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q23=0,40,\"-\")"
+    },
+    {
+      "row": 24,
+      "label": "│ └ Control de la edad",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q24=0,20,\"-\")"
+    },
+    {
+      "row": 25,
+      "label": "├ Imitación de técnicas",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q25=0,50,\"-\")"
+    },
+    {
+      "row": 26,
+      "label": "└ Forzar técnicas",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q26=0,20,\"-\")"
+    },
+    {
+      "row": 27,
+      "label": "Eliminación de peso",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q27=0,10,\"-\")"
+    },
+    {
+      "row": 28,
+      "label": "└ Levitación",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q28=0,20,\"-\")"
+    },
+    {
+      "row": 29,
+      "label": "├ Movimiento de objetos",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q29=0,10,\"-\")"
+    },
+    {
+      "row": 30,
+      "label": "│ └ Mov. de masas",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q30=0,20,\"-\")"
+    },
+    {
+      "row": 31,
+      "label": "└ Vuelo",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q31=0,20,\"-\")"
+    },
+    {
+      "row": 32,
+      "label": "Extrusión de presencia",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q32=0,10,\"-\")"
+    },
+    {
+      "row": 33,
+      "label": "├ Armadura de energía",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q33=0,10,\"-\")"
+    },
+    {
+      "row": 34,
+      "label": "│ └ Armadura mayor",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q34=0,10,\"-\")"
+    },
+    {
+      "row": 35,
+      "label": "│ └ Arm. arcana",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q35=0,10,\"-\")"
+    },
+    {
+      "row": 36,
+      "label": "├ Extensión del aura al arma",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q36=0,10,\"-\")"
+    },
+    {
+      "row": 37,
+      "label": "│ ├ Ataque elemental",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q37=0,10,\"-\")"
+    },
+    {
+      "row": 38,
+      "label": "│ ├ Daño incrementado",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q38=0,10,\"-\")"
+    },
+    {
+      "row": 39,
+      "label": "│ ├ Alcance incrementado",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q39=0,10,\"-\")"
+    },
+    {
+      "row": 40,
+      "label": "│ └ Velocidad incrementada",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q40=0,10,\"-\")"
+    },
+    {
+      "row": 41,
+      "label": "├ Destrucción por Ki",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q41=0,20,\"-\")"
+    },
+    {
+      "row": 42,
+      "label": "├ Absorción de energía",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q42=0,30,\"-\")"
+    },
+    {
+      "row": 43,
+      "label": "└ Escudo físico",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q43=0,10,\"-\")"
+    },
+    {
+      "row": 44,
+      "label": "Transmisión del Ki",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q44=0,10,\"-\")"
+    },
+    {
+      "row": 45,
+      "label": "├ Curación por Ki",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q45=0,10,\"-\")"
+    },
+    {
+      "row": 46,
+      "label": "│ ├ Curación superior",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q46=0,10,\"-\")"
+    },
+    {
+      "row": 47,
+      "label": "│ └ Estabilizar",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q47=0,10,\"-\")"
+    },
+    {
+      "row": 48,
+      "label": "└ Sacrificio vital",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q48=0,10,\"-\")"
+    },
+    {
+      "row": 49,
+      "label": "Uso de la energía necesaria",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q49=0,10,\"-\")"
+    },
+    {
+      "row": 50,
+      "label": "├ Ocultación del Ki",
+      "cost_Q": null,
+      "req_formula_P": "=IF(AND(Q50=0,NOT(Raza=\"D'Anjayni\"),NOT(Nephilim=\"Nephilim D'Anjayni\")),10,\"-\")"
+    },
+    {
+      "row": 51,
+      "label": "│ ├ Aura de ocultación",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q51=0,10,\"-\")"
+    },
+    {
+      "row": 52,
+      "label": "│ └ Falsa muerte",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q52=0,10,\"-\")"
+    },
+    {
+      "row": 53,
+      "label": "├ Eliminación de necesidades",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q53=0,10,\"-\")"
+    },
+    {
+      "row": 54,
+      "label": "│ ├ Inmunidad elem. FUE",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q54=0,20,\"-\")"
+    },
+    {
+      "row": 55,
+      "label": "│ ├ Inmunidad elem. FRI",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q55=0,20,\"-\")"
+    },
+    {
+      "row": 56,
+      "label": "│ └ Inmunidad elem. ELE",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q56=0,20,\"-\")"
+    },
+    {
+      "row": 57,
+      "label": "├ Eliminación de penalizadores",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q57=0,20,\"-\")"
+    },
+    {
+      "row": 58,
+      "label": "│ └ Recuperación",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q58=0,20,\"-\")"
+    },
+    {
+      "row": 59,
+      "label": "│ └ Restituir a otros",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q59=0,10,\"-\")"
+    },
+    {
+      "row": 60,
+      "label": "└ Aumento de características",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q60=0,20,\"-\")"
+    },
+    {
+      "row": 61,
+      "label": "└ Incremento superior",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q61=0,20,\"-\")"
+    },
+    {
+      "row": 62,
+      "label": "Técnicas de combate improvisadas",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q62=0,50,\"-\")"
+    },
+    {
+      "row": 63,
+      "label": "Inhumanidad",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q63=0,30,\"-\")"
+    },
+    {
+      "row": 64,
+      "label": "└ Zen",
+      "cost_Q": null,
+      "req_formula_P": "=IF(Q64=0,50,\"-\")"
+    }
+  ],
+  "nemesisTree": [
+    {
+      "row": 43,
+      "label": "Uso del Némesis",
+      "cost_I": null,
+      "req_formula_H": "=IF(I43=0,70,\"-\")"
+    },
+    {
+      "row": 45,
+      "label": "Armadura de vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I45=0,20,\"-\")"
+    },
+    {
+      "row": 46,
+      "label": "└ Noht",
+      "cost_I": null,
+      "req_formula_H": "=IF(I46=0,30,\"-\")"
+    },
+    {
+      "row": 47,
+      "label": "Anulación de Ki",
+      "cost_I": null,
+      "req_formula_H": "=IF(I47=0,30,\"-\")"
+    },
+    {
+      "row": 48,
+      "label": "└ Anulación de Ki mayor",
+      "cost_I": null,
+      "req_formula_H": "=IF(I48=0,20,\"-\")"
+    },
+    {
+      "row": 49,
+      "label": "Anulación de Magia",
+      "cost_I": null,
+      "req_formula_H": "=IF(I49=0,30,\"-\")"
+    },
+    {
+      "row": 50,
+      "label": "└ Anulación de Magia mayor",
+      "cost_I": null,
+      "req_formula_H": "=IF(I50=0,20,\"-\")"
+    },
+    {
+      "row": 51,
+      "label": "Anulación de Matrices",
+      "cost_I": null,
+      "req_formula_H": "=IF(I51=0,30,\"-\")"
+    },
+    {
+      "row": 52,
+      "label": "└ Anulación de Matrices mayor",
+      "cost_I": null,
+      "req_formula_H": "=IF(I52=0,20,\"-\")"
+    },
+    {
+      "row": 53,
+      "label": "Anulación de Lazos",
+      "cost_I": null,
+      "req_formula_H": "=IF(I53=0,30,\"-\")"
+    },
+    {
+      "row": 54,
+      "label": "Extrusión de Vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I54=0,30,\"-\")"
+    },
+    {
+      "row": 55,
+      "label": "├ Forma de Vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I55=0,30,\"-\")"
+    },
+    {
+      "row": 56,
+      "label": "Cuerpo de Vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I56=0,10,\"-\")"
+    },
+    {
+      "row": 57,
+      "label": "├ Sin necesidades",
+      "cost_I": null,
+      "req_formula_H": "=IF(I57=0,10,\"-\")"
+    },
+    {
+      "row": 58,
+      "label": "├ Movimiento de Vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I58=0,20,\"-\")"
+    },
+    {
+      "row": 59,
+      "label": "└ Esencia de Vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I59=0,20,\"-\")"
+    },
+    {
+      "row": 60,
+      "label": "└ Uno con la nada",
+      "cost_I": null,
+      "req_formula_H": "=IF(I60=0,40,\"-\")"
+    },
+    {
+      "row": 61,
+      "label": "Aura de Vacío",
+      "cost_I": null,
+      "req_formula_H": "=IF(I61=0,30,\"-\")"
+    },
+    {
+      "row": 62,
+      "label": "Indetección",
+      "cost_I": null,
+      "req_formula_H": "=IF(I62=0,10,\"-\")"
+    },
+    {
+      "row": 63,
+      "label": "Inhumanidad",
+      "cost_I": null,
+      "req_formula_H": "=IF(I63=0,20,\"-\")"
+    },
+    {
+      "row": 64,
+      "label": "└ Zen",
+      "cost_I": null,
+      "req_formula_H": "=IF(I64=0,40,\"-\")"
+    }
+  ],
+  "metamagiaCellsCount": 199,
+  "metamagiaCells": [
+    {
+      "cell": "AK1",
+      "val": "Zona de tablas auxiliares",
+      "formula": ""
+    },
+    {
+      "cell": "C3",
+      "val": "Anima Beyond Fantasy",
+      "formula": ""
+    },
+    {
+      "cell": "R4",
+      "val": "Ocultar Nv Inferiores",
+      "formula": ""
+    },
+    {
+      "cell": "AA4",
+      "val": "Nombre:",
+      "formula": ""
+    },
+    {
+      "cell": "AA5",
+      "val": "Categoría:",
+      "formula": ""
+    },
+    {
+      "cell": "AF5",
+      "val": "Nivel:",
+      "formula": ""
+    },
+    {
+      "cell": "AG5",
+      "val": "0",
+      "formula": "=Principal!$O$6"
+    },
+    {
+      "cell": "AA6",
+      "val": "Habilidades metamágicas",
+      "formula": ""
+    },
+    {
+      "cell": "I10",
+      "val": "Incremento destructivo",
+      "formula": ""
+    },
+    {
+      "cell": "AA10",
+      "val": "Concentración mística",
+      "formula": ""
+    },
+    {
+      "cell": "F11",
+      "val": "Escudos potenciados",
+      "formula": ""
+    },
+    {
+      "cell": "L11",
+      "val": "Eliminar protección",
+      "formula": ""
+    },
+    {
+      "cell": "X11",
+      "val": "Conjuro especializado Nv 30",
+      "formula": ""
+    },
+    {
+      "cell": "AD11",
+      "val": "Conjuro especializado Nv 30",
+      "formula": ""
+    },
+    {
+      "cell": "T12",
+      "val": true,
+      "formula": "=R6=\"Sí\""
+    },
+    {
+      "cell": "I14",
+      "val": 0,
+      "formula": "=IF(J13>0,1,0)"
+    },
+    {
+      "cell": "AA14",
+      "val": 0,
+      "formula": "=IF(AB13>0,1,0)"
+    },
+    {
+      "cell": "F15",
+      "val": 0,
+      "formula": "=IF(G14>0,1,0)"
+    },
+    {
+      "cell": "I15",
+      "val": "Erudición defensiva",
+      "formula": ""
+    },
+    {
+      "cell": "L15",
+      "val": 0,
+      "formula": "=IF(M14>0,1,0)"
+    },
+    {
+      "cell": "R15",
+      "val": "Eliminar protección",
+      "formula": ""
+    },
+    {
+      "cell": "X15",
+      "val": 0,
+      "formula": "=IF(Y14>0,1,0)"
+    },
+    {
+      "cell": "AA15",
+      "val": "Distancia incrementada",
+      "formula": ""
+    },
+    {
+      "cell": "AD15",
+      "val": 0,
+      "formula": "=IF(AE14>0,1,0)"
+    },
+    {
+      "cell": "I19",
+      "val": 0,
+      "formula": "=IF(J18>0,1,0)"
+    },
+    {
+      "cell": "R19",
+      "val": 0,
+      "formula": "=IF(S18>0,1,0)"
+    },
+    {
+      "cell": "AA19",
+      "val": 0,
+      "formula": "=IF(AB18>0,1,0)"
+    },
+    {
+      "cell": "C20",
+      "val": "Eliminar protección",
+      "formula": ""
+    },
+    {
+      "cell": "F20",
+      "val": "Área potenciada",
+      "formula": ""
+    },
+    {
+      "cell": "I20",
+      "val": "Erudición ofensiva",
+      "formula": ""
+    },
+    {
+      "cell": "L20",
+      "val": "Precisión mística",
+      "formula": ""
+    },
+    {
+      "cell": "O20",
+      "val": "Incremento destructivo",
+      "formula": ""
+    },
+    {
+      "cell": "R20",
+      "val": "Erudición ofensiva",
+      "formula": ""
+    },
+    {
+      "cell": "U20",
+      "val": "Distancia incrementada",
+      "formula": ""
+    },
+    {
+      "cell": "X20",
+      "val": "Conjuro especializado Nv 60",
+      "formula": ""
+    },
+    {
+      "cell": "AA20",
+      "val": "Maximización de conjuros",
+      "formula": ""
+    },
+    {
+      "cell": "AD20",
+      "val": "Romper resistencias",
+      "formula": ""
+    },
+    {
+      "cell": "AG20",
+      "val": "Conjuro especializado Nv 60",
+      "formula": ""
+    },
+    {
+      "cell": "F23",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!H20),\"\",\"Nv \"&Metamagia!H20)"
+    },
+    {
+      "cell": "I23",
+      "val": "Nv 4",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!K20),\"\",\"Nv \"&Metamagia!K20)"
+    },
+    {
+      "cell": "L23",
+      "val": "Nv 2",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!N20),\"\",\"Nv \"&Metamagia!N20)"
+    },
+    {
+      "cell": "O23",
+      "val": "Nv 4",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!Q20),\"\",\"Nv \"&Metamagia!Q20)"
+    },
+    {
+      "cell": "R23",
+      "val": "Nv 5",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!T20),\"\",\"Nv \"&Metamagia!T20)"
+    },
+    {
+      "cell": "X23",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!Z20),\"\",\"Nv \"&Metamagia!Z20)"
+    },
+    {
+      "cell": "AA23",
+      "val": "Nv 5",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AC20),\"\",\"Nv \"&Metamagia!AC20)"
+    },
+    {
+      "cell": "AD23",
+      "val": "Nv 2",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AF20),\"\",\"Nv \"&Metamagia!AF20)"
+    },
+    {
+      "cell": "AG23",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AI20),\"\",\"Nv \"&Metamagia!AI20)"
+    },
+    {
+      "cell": "C24",
+      "val": 0,
+      "formula": "=IF(D23>0,1,0)"
+    },
+    {
+      "cell": "F24",
+      "val": 0,
+      "formula": "=IF(G23>0,1,0)"
+    },
+    {
+      "cell": "I24",
+      "val": 0,
+      "formula": "=IF(J23>0,1,0)"
+    },
+    {
+      "cell": "L24",
+      "val": 0,
+      "formula": "=IF(M23>0,1,0)"
+    },
+    {
+      "cell": "O24",
+      "val": 0,
+      "formula": "=IF(P23>0,1,0)"
+    },
+    {
+      "cell": "R24",
+      "val": 0,
+      "formula": "=IF(S23>0,1,0)"
+    },
+    {
+      "cell": "U24",
+      "val": 0,
+      "formula": "=IF(V23>0,1,0)"
+    },
+    {
+      "cell": "X24",
+      "val": 0,
+      "formula": "=IF(Y23>0,1,0)"
+    },
+    {
+      "cell": "AA24",
+      "val": 0,
+      "formula": "=IF(AB23>0,1,0)"
+    },
+    {
+      "cell": "AD24",
+      "val": 0,
+      "formula": "=IF(AE23>0,1,0)"
+    },
+    {
+      "cell": "AG24",
+      "val": 0,
+      "formula": "=IF(AH23>0,1,0)"
+    },
+    {
+      "cell": "I25",
+      "val": "Precisión mística",
+      "formula": ""
+    },
+    {
+      "cell": "R25",
+      "val": "Conjuro especializado Nv 50",
+      "formula": ""
+    },
+    {
+      "cell": "AA25",
+      "val": "Conjuro especializado Nv 80",
+      "formula": ""
+    },
+    {
+      "cell": "F26",
+      "val": "Erudición defensiva",
+      "formula": ""
+    },
+    {
+      "cell": "L26",
+      "val": "Área potenciada",
+      "formula": ""
+    },
+    {
+      "cell": "X26",
+      "val": "Doble conjuro",
+      "formula": ""
+    },
+    {
+      "cell": "AD26",
+      "val": "Enlazar conjuros",
+      "formula": ""
+    },
+    {
+      "cell": "C28",
+      "val": "Escudos potenciados",
+      "formula": ""
+    },
+    {
+      "cell": "I28",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!K25),\"\",\"Nv \"&Metamagia!K25)"
+    },
+    {
+      "cell": "R28",
+      "val": "Nv 2",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!T25),\"\",\"Nv \"&Metamagia!T25)"
+    },
+    {
+      "cell": "AA28",
+      "val": "Nv 8",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AC25),\"\",\"Nv \"&Metamagia!AC25)"
+    },
+    {
+      "cell": "AG28",
+      "val": "Romper resistencias",
+      "formula": ""
+    },
+    {
+      "cell": "F29",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!H26),\"\",\"Nv \"&Metamagia!H26)"
+    },
+    {
+      "cell": "I29",
+      "val": 0,
+      "formula": "=IF(J28>0,1,0)"
+    },
+    {
+      "cell": "L29",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!N26),\"\",\"Nv \"&Metamagia!N26)"
+    },
+    {
+      "cell": "R29",
+      "val": 0,
+      "formula": "=IF(S28>0,1,0)"
+    },
+    {
+      "cell": "X29",
+      "val": "Nv 7",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!Z26),\"\",\"Nv \"&Metamagia!Z26)"
+    },
+    {
+      "cell": "AA29",
+      "val": 0,
+      "formula": "=IF(AB28>0,1,0)"
+    },
+    {
+      "cell": "AD29",
+      "val": "Nv 8",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AF26),\"\",\"Nv \"&Metamagia!AF26)"
+    },
+    {
+      "cell": "F30",
+      "val": 0,
+      "formula": "=IF(G29>0,1,0)"
+    },
+    {
+      "cell": "I30",
+      "val": "Erudición ofensiva",
+      "formula": ""
+    },
+    {
+      "cell": "L30",
+      "val": 0,
+      "formula": "=IF(M29>0,1,0)"
+    },
+    {
+      "cell": "X30",
+      "val": 0,
+      "formula": "=IF(Y29>0,1,0)"
+    },
+    {
+      "cell": "AA30",
+      "val": "Conjuro innato superior",
+      "formula": ""
+    },
+    {
+      "cell": "AD30",
+      "val": 0,
+      "formula": "=IF(AE29>0,1,0)"
+    },
+    {
+      "cell": "C31",
+      "val": "Nv 4",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!E28),\"\",\"Nv \"&Metamagia!E28)"
+    },
+    {
+      "cell": "AG31",
+      "val": "Nv 4",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AI28),\"\",\"Nv \"&Metamagia!AI28)"
+    },
+    {
+      "cell": "C32",
+      "val": 0,
+      "formula": "=IF(D31>0,1,0)"
+    },
+    {
+      "cell": "AG32",
+      "val": 0,
+      "formula": "=IF(AH31>0,1,0)"
+    },
+    {
+      "cell": "F33",
+      "val": "Doble daño",
+      "formula": ""
+    },
+    {
+      "cell": "I33",
+      "val": "Nv 7",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!K30),\"\",\"Nv \"&Metamagia!K30)"
+    },
+    {
+      "cell": "X33",
+      "val": "Alta Magia",
+      "formula": ""
+    },
+    {
+      "cell": "AA33",
+      "val": "Nv 9",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AC30),\"\",\"Nv \"&Metamagia!AC30)"
+    },
+    {
+      "cell": "I34",
+      "val": 0,
+      "formula": "=IF(J33>0,1,0)"
+    },
+    {
+      "cell": "AA34",
+      "val": 0,
+      "formula": "=IF(AB33>0,1,0)"
+    },
+    {
+      "cell": "C35",
+      "val": "Erudición defensiva",
+      "formula": ""
+    },
+    {
+      "cell": "P35",
+      "val": "Nivel de Magia",
+      "formula": ""
+    },
+    {
+      "cell": "AG35",
+      "val": "Conjuro especializado Nv 70",
+      "formula": ""
+    },
+    {
+      "cell": "F36",
+      "val": "Nv 10",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!H33),\"\",\"Nv \"&Metamagia!H33)"
+    },
+    {
+      "cell": "P36",
+      "val": "Nivel Máximo",
+      "formula": ""
+    },
+    {
+      "cell": "R36",
+      "val": "Nivel Usado",
+      "formula": ""
+    },
+    {
+      "cell": "T36",
+      "val": "Metamagia",
+      "formula": ""
+    },
+    {
+      "cell": "X36",
+      "val": "Nv 10",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!Z33),\"\",\"Nv \"&Metamagia!Z33)"
+    },
+    {
+      "cell": "F37",
+      "val": 0,
+      "formula": "=IF(G36>0,1,0)"
+    },
+    {
+      "cell": "L37",
+      "val": "Mantenimiento añadido",
+      "formula": ""
+    },
+    {
+      "cell": "P37",
+      "val": 0,
+      "formula": "=Místicos!$C$12"
+    },
+    {
+      "cell": "R37",
+      "val": 0,
+      "formula": "=Místicos!$E$12"
+    },
+    {
+      "cell": "T37",
+      "val": 0,
+      "formula": "=D23+D31+D38+D45+D53+G14+G23+G29+G36+G47+G53+G62+J13+J18+J23+J28+J33+J43+J48+J53+J58+J63+M14+M23+M29+M40+M47+M53+M62+P23+P53+S18+S23+S28+S48+S53+S58+V23+V53+Y14+Y23+Y29+Y36+Y47+Y53+Y62+AB13+AB18+AB23+AB28+AB33+AB43+AB48+AB53+AB58+AB63+AE14+AE23+AE29+AE40+AE47+AE53+AE62+AH23+AH31+AH38+AH45+AH53"
+    },
+    {
+      "cell": "X37",
+      "val": 0,
+      "formula": "=IF(Y36>0,1,0)"
+    },
+    {
+      "cell": "AD37",
+      "val": "Zeón ilimitado",
+      "formula": ""
+    },
+    {
+      "cell": "C38",
+      "val": "Nv 5",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!E35),\"\",\"Nv \"&Metamagia!E35)"
+    },
+    {
+      "cell": "AG38",
+      "val": "Nv 5",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AI35),\"\",\"Nv \"&Metamagia!AI35)"
+    },
+    {
+      "cell": "C39",
+      "val": 0,
+      "formula": "=IF(D38>0,1,0)"
+    },
+    {
+      "cell": "AG39",
+      "val": 0,
+      "formula": "=IF(AH38>0,1,0)"
+    },
+    {
+      "cell": "I40",
+      "val": "Doble conjuro innato",
+      "formula": ""
+    },
+    {
+      "cell": "L40",
+      "val": "Nv 10",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!N37),\"\",\"Nv \"&Metamagia!N37)"
+    },
+    {
+      "cell": "AA40",
+      "val": "Avatar",
+      "formula": ""
+    },
+    {
+      "cell": "AD40",
+      "val": "Nv 10",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AF37),\"\",\"Nv \"&Metamagia!AF37)"
+    },
+    {
+      "cell": "L41",
+      "val": 0,
+      "formula": "=IF(M40>0,1,0)"
+    },
+    {
+      "cell": "AD41",
+      "val": 0,
+      "formula": "=IF(AE40>0,1,0)"
+    },
+    {
+      "cell": "C42",
+      "val": "Forzar velocidad",
+      "formula": ""
+    },
+    {
+      "cell": "AG42",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "I43",
+      "val": "Nv 7",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!K40),\"\",\"Nv \"&Metamagia!K40)"
+    },
+    {
+      "cell": "AA43",
+      "val": "Nv 9",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AC40),\"\",\"Nv \"&Metamagia!AC40)"
+    },
+    {
+      "cell": "F44",
+      "val": "Control del espacio",
+      "formula": ""
+    },
+    {
+      "cell": "I44",
+      "val": 0,
+      "formula": "=IF(J43>0,1,0)"
+    },
+    {
+      "cell": "L44",
+      "val": "Bucle existencial",
+      "formula": ""
+    },
+    {
+      "cell": "X44",
+      "val": "Regeneración zeónica avanzada",
+      "formula": ""
+    },
+    {
+      "cell": "AA44",
+      "val": 0,
+      "formula": "=IF(AB43>0,1,0)"
+    },
+    {
+      "cell": "AD44",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "C45",
+      "val": "Nv 2",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!E42),\"\",\"Nv \"&Metamagia!E42)"
+    },
+    {
+      "cell": "I45",
+      "val": "Bucle existencial",
+      "formula": ""
+    },
+    {
+      "cell": "R45",
+      "val": "Forzar velocidad",
+      "formula": ""
+    },
+    {
+      "cell": "AA45",
+      "val": "Elevación",
+      "formula": ""
+    },
+    {
+      "cell": "AG45",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AI42),\"\",\"Nv \"&Metamagia!AI42)"
+    },
+    {
+      "cell": "C46",
+      "val": 0,
+      "formula": "=IF(D45>0,1,0)"
+    },
+    {
+      "cell": "AG46",
+      "val": 0,
+      "formula": "=IF(AH45>0,1,0)"
+    },
+    {
+      "cell": "F47",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!H44),\"\",\"Nv \"&Metamagia!H44)"
+    },
+    {
+      "cell": "L47",
+      "val": "Nv 9",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!N44),\"\",\"Nv \"&Metamagia!N44)"
+    },
+    {
+      "cell": "X47",
+      "val": "Nv 8",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!Z44),\"\",\"Nv \"&Metamagia!Z44)"
+    },
+    {
+      "cell": "AD47",
+      "val": "Nv 10",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AF44),\"\",\"Nv \"&Metamagia!AF44)"
+    },
+    {
+      "cell": "F48",
+      "val": 0,
+      "formula": "=IF(G47>0,1,0)"
+    },
+    {
+      "cell": "I48",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!K45),\"\",\"Nv \"&Metamagia!K45)"
+    },
+    {
+      "cell": "L48",
+      "val": 0,
+      "formula": "=IF(M47>0,1,0)"
+    },
+    {
+      "cell": "R48",
+      "val": "Nv 2",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!T45),\"\",\"Nv \"&Metamagia!T45)"
+    },
+    {
+      "cell": "X48",
+      "val": 0,
+      "formula": "=IF(Y47>0,1,0)"
+    },
+    {
+      "cell": "AA48",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AC45),\"\",\"Nv \"&Metamagia!AC45)"
+    },
+    {
+      "cell": "AD48",
+      "val": 0,
+      "formula": "=IF(AE47>0,1,0)"
+    },
+    {
+      "cell": "I49",
+      "val": 0,
+      "formula": "=IF(J48>0,1,0)"
+    },
+    {
+      "cell": "R49",
+      "val": 0,
+      "formula": "=IF(S48>0,1,0)"
+    },
+    {
+      "cell": "AA49",
+      "val": 0,
+      "formula": "=IF(AB48>0,1,0)"
+    },
+    {
+      "cell": "C50",
+      "val": "Sentir la magia",
+      "formula": ""
+    },
+    {
+      "cell": "F50",
+      "val": "Transmisión de magia",
+      "formula": ""
+    },
+    {
+      "cell": "I50",
+      "val": "Magia vital",
+      "formula": ""
+    },
+    {
+      "cell": "L50",
+      "val": "Aguante al daño sobrenatural",
+      "formula": ""
+    },
+    {
+      "cell": "O50",
+      "val": "Magia oculta",
+      "formula": ""
+    },
+    {
+      "cell": "R50",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "U50",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "X50",
+      "val": "Magia combinada",
+      "formula": ""
+    },
+    {
+      "cell": "AA50",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "AD50",
+      "val": "Efectos persistentes",
+      "formula": ""
+    },
+    {
+      "cell": "AG50",
+      "val": "Explotación de la energía física",
+      "formula": ""
+    },
+    {
+      "cell": "F53",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!H50),\"\",\"Nv \"&Metamagia!H50)"
+    },
+    {
+      "cell": "I53",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!K50),\"\",\"Nv \"&Metamagia!K50)"
+    },
+    {
+      "cell": "L53",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!N50),\"\",\"Nv \"&Metamagia!N50)"
+    },
+    {
+      "cell": "R53",
+      "val": "Nv 5",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!T50),\"\",\"Nv \"&Metamagia!T50)"
+    },
+    {
+      "cell": "U53",
+      "val": "Nv 4",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!W50),\"\",\"Nv \"&Metamagia!W50)"
+    },
+    {
+      "cell": "X53",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!Z50),\"\",\"Nv \"&Metamagia!Z50)"
+    },
+    {
+      "cell": "AA53",
+      "val": "Nv 6",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AC50),\"\",\"Nv \"&Metamagia!AC50)"
+    },
+    {
+      "cell": "AD53",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AF50),\"\",\"Nv \"&Metamagia!AF50)"
+    },
+    {
+      "cell": "AG53",
+      "val": "Nv 3",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!AI50),\"\",\"Nv \"&Metamagia!AI50)"
+    },
+    {
+      "cell": "C54",
+      "val": 0,
+      "formula": "=IF(D53>0,1,0)"
+    },
+    {
+      "cell": "F54",
+      "val": 0,
+      "formula": "=IF(G53>0,1,0)"
+    },
+    {
+      "cell": "I54",
+      "val": 0,
+      "formula": "=IF(J53>0,1,0)"
+    },
+    {
+      "cell": "L54",
+      "val": 0,
+      "formula": "=IF(M53>0,1,0)"
+    },
+    {
+      "cell": "O54",
+      "val": 0,
+      "formula": "=IF(P53>0,1,0)"
+    },
+    {
+      "cell": "R54",
+      "val": 0,
+      "formula": "=IF(S53>0,1,0)"
+    },
+    {
+      "cell": "U54",
+      "val": 0,
+      "formula": "=IF(V53>0,1,0)"
+    },
+    {
+      "cell": "X54",
+      "val": 0,
+      "formula": "=IF(Y53>0,1,0)"
+    },
+    {
+      "cell": "AA54",
+      "val": 0,
+      "formula": "=IF(AB53>0,1,0)"
+    },
+    {
+      "cell": "AD54",
+      "val": 0,
+      "formula": "=IF(AE53>0,1,0)"
+    },
+    {
+      "cell": "AG54",
+      "val": 0,
+      "formula": "=IF(AH53>0,1,0)"
+    },
+    {
+      "cell": "I55",
+      "val": "Control de la energía",
+      "formula": ""
+    },
+    {
+      "cell": "R55",
+      "val": "Regeneración zeónica avanzada",
+      "formula": ""
+    },
+    {
+      "cell": "AA55",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "R58",
+      "val": "Nv 5",
+      "formula": "=IF(AND($T$12,PDs!$R$17>=Metamagia!T55),\"\",\"Nv \"&Metamagia!T55)"
+    },
+    {
+      "cell": "F59",
+      "val": "Seguridad defensiva",
+      "formula": ""
+    },
+    {
+      "cell": "I59",
+      "val": 0,
+      "formula": "=IF(J58>0,1,0)"
+    },
+    {
+      "cell": "L59",
+      "val": "Forzar velocidad",
+      "formula": ""
+    },
+    {
+      "cell": "R59",
+      "val": 0,
+      "formula": "=IF(S58>0,1,0)"
+    },
+    {
+      "cell": "X59",
+      "val": "Regeneración zeónica avanzada",
+      "formula": ""
+    },
+    {
+      "cell": "AA59",
+      "val": 0,
+      "formula": "=IF(AB58>0,1,0)"
+    },
+    {
+      "cell": "AD59",
+      "val": "Explotación de la energía física",
+      "formula": ""
+    },
+    {
+      "cell": "I60",
+      "val": "Magia vital",
+      "formula": ""
+    },
+    {
+      "cell": "AA60",
+      "val": "Proyección mágica determinada",
+      "formula": ""
+    },
+    {
+      "cell": "F63",
+      "val": 0,
+      "formula": "=IF(G62>0,1,0)"
+    },
+    {
+      "cell": "L63",
+      "val": 0,
+      "formula": "=IF(M62>0,1,0)"
+    },
+    {
+      "cell": "X63",
+      "val": 0,
+      "formula": "=IF(Y62>0,1,0)"
+    },
+    {
+      "cell": "AD63",
+      "val": 0,
+      "formula": "=IF(AE62>0,1,0)"
+    },
+    {
+      "cell": "I64",
+      "val": 0,
+      "formula": "=IF(J63>0,1,0)"
+    },
+    {
+      "cell": "AA64",
+      "val": 0,
+      "formula": "=IF(AB63>0,1,0)"
+    }
+  ],
+  "psiquicaPatrones_A1_M30": [
+    {
+      "row": 1,
+      "cols_A_to_M": [
+        1,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "cols_A_to_M": [
+        2,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 3,
+      "cols_A_to_M": [
+        3,
+        null,
+        "Tabla general de Poderes Psíquicos",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "cols_A_to_M": [
+        4,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "cols_A_to_M": [
+        5,
+        "Contador disponibilidad",
+        null,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "row": 6,
+      "cols_A_to_M": [
+        6,
+        null,
+        null,
+        "Poder",
+        "Disciplina",
+        "Nivel",
+        "Mantenido",
+        "Acción",
+        "RUT",
+        "FAC",
+        "MED",
+        "DIF",
+        "MDF",
+        "ABS"
+      ]
+    },
+    {
+      "row": 7,
+      "cols_A_to_M": [
+        7,
+        0,
+        null,
+        "> TELEPATIA",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 8,
+      "cols_A_to_M": [
+        8,
+        0,
+        null,
+        "Escudo psíquico",
+        "Telepatía",
+        1,
+        "Sí",
+        "Pasiva",
+        "Fatiga 2",
+        "Fatiga 1",
+        "RP +10",
+        "RP +30",
+        "RP +50",
+        "RP +80"
+      ]
+    },
+    {
+      "row": 9,
+      "cols_A_to_M": [
+        9,
+        0,
+        null,
+        "Comunicación mental",
+        "Telepatía",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 2",
+        "Fatiga 1",
+        "100 m",
+        "500 m",
+        "1000 m",
+        "10 km"
+      ]
+    },
+    {
+      "row": 10,
+      "cols_A_to_M": [
+        10,
+        0,
+        null,
+        "Lectura mental",
+        "Telepatía",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 2",
+        "Fatiga 1",
+        "100 RP",
+        "120 RP",
+        "140 RP",
+        "160 RP"
+      ]
+    },
+    {
+      "row": 11,
+      "cols_A_to_M": [
+        11,
+        0,
+        null,
+        "Escaneo de zona",
+        "Telepatía",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 2 ",
+        "Fatiga 1",
+        "100 RP y 10 m de radio",
+        "120 RP y 50 m de radio",
+        "140 RP y 100 m de radio",
+        "160 RP y 250 m de radio"
+      ]
+    },
+    {
+      "row": 12,
+      "cols_A_to_M": [
+        12,
+        0,
+        null,
+        "Ilusión psíquica",
+        "Telepatía",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 2",
+        "Fatiga 1",
+        "80 RP",
+        "100 RP",
+        "120 RP",
+        "140 RP"
+      ]
+    },
+    {
+      "row": 13,
+      "cols_A_to_M": [
+        13,
+        0,
+        null,
+        "Prohibición mental",
+        "Telepatía",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 4",
+        "Fatiga 2",
+        "80 RP",
+        "100 RP",
+        "120 RP",
+        "140 RP"
+      ]
+    },
+    {
+      "row": 14,
+      "cols_A_to_M": [
+        14,
+        0,
+        null,
+        "Análisis mental",
+        "Telepatía",
+        2,
+        "Sí",
+        "Activa",
+        "Fatiga 6",
+        "Fatiga 4",
+        "Fatiga 2",
+        "100 RP",
+        "120 RP",
+        "140 RP"
+      ]
+    },
+    {
+      "row": 15,
+      "cols_A_to_M": [
+        15,
+        0,
+        null,
+        "Asalto psíquico",
+        "Telepatía",
+        2,
+        "No",
+        "Activa",
+        "Fatiga 8",
+        "Fatiga 4",
+        "Fatiga 2",
+        "120 RP",
+        "140 RP",
+        "160 RP"
+      ]
+    },
+    {
+      "row": 16,
+      "cols_A_to_M": [
+        16,
+        0,
+        null,
+        "Conexión psíquica",
+        "Telepatía",
+        2,
+        "Sí",
+        "Activa",
+        "Fatiga 6",
+        "Fatiga 4",
+        "Fatiga 2",
+        "100 m",
+        "500 m",
+        "1000 m"
+      ]
+    },
+    {
+      "row": 17,
+      "cols_A_to_M": [
+        17,
+        0,
+        null,
+        "Modificación de recuerdos",
+        "Telepatía",
+        2,
+        "No",
+        "Activa",
+        "Fatiga 8",
+        "Fatiga 6",
+        "Fatiga 4",
+        "Fatiga 2",
+        "100 RP",
+        "120 RP"
+      ]
+    },
+    {
+      "row": 18,
+      "cols_A_to_M": [
+        18,
+        0,
+        null,
+        "Forma astral",
+        "Telepatía",
+        2,
+        "Sí",
+        "Activa",
+        "Fatiga 8",
+        "Fatiga 6",
+        "Fatiga 4",
+        "Fatiga 2",
+        "Hasta 10 km de distancia",
+        "Hasta 100 km de distancia"
+      ]
+    },
+    {
+      "row": 19,
+      "cols_A_to_M": [
+        19,
+        0,
+        null,
+        "Localización psíquica",
+        "Telepatía",
+        2,
+        "Sí",
+        "Activa",
+        "Fatiga 8",
+        "Fatiga 6",
+        "Fatiga 4",
+        "Fatiga 2",
+        "10 km de distancia / 140 RP",
+        "100 km de distancia / 160 RP"
+      ]
+    },
+    {
+      "row": 20,
+      "cols_A_to_M": [
+        20,
+        0,
+        null,
+        "Control mental",
+        "Telepatía",
+        3,
+        "Sí",
+        "Activa",
+        "Fatiga 12",
+        "Fatiga 8",
+        "Fatiga 6",
+        "Fatiga 4",
+        "100 RP",
+        "120 RP"
+      ]
+    },
+    {
+      "row": 21,
+      "cols_A_to_M": [
+        21,
+        0,
+        null,
+        "Muerte psíquica",
+        "Telepatía",
+        3,
+        "No",
+        "Activa",
+        "Fatiga 16",
+        "Fatiga 12",
+        "Fatiga 8",
+        "Fatiga 6",
+        "Fatiga 4",
+        "140 RP"
+      ]
+    },
+    {
+      "row": 22,
+      "cols_A_to_M": [
+        22,
+        0,
+        null,
+        "Área (Telepatía)",
+        "Telepatía",
+        3,
+        "Sí",
+        "Activa",
+        "Fatiga 16",
+        "Fatiga 12",
+        "Fatiga 8",
+        "Fatiga 4",
+        "10 m",
+        "100 m"
+      ]
+    },
+    {
+      "row": 23,
+      "cols_A_to_M": [
+        23,
+        0,
+        null,
+        "> TELEQUINESIS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 24,
+      "cols_A_to_M": [
+        24,
+        0,
+        null,
+        "Telequinesis menor",
+        "Telequinesis",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 1",
+        "1 Kg / Tipo de vuelo 4",
+        "2 Kg / Tipo de vuelo 6",
+        "5 Kg / Tipo de vuelo 8",
+        "10 Kg / Tipo de vuelo 10",
+        "20 Kg / Tipo de vuelo 12"
+      ]
+    },
+    {
+      "row": 25,
+      "cols_A_to_M": [
+        25,
+        0,
+        null,
+        "Impacto telequinético",
+        "Telequinesis",
+        1,
+        "No",
+        "Activa",
+        "Fatiga 2",
+        "Fatiga 1",
+        "Fuerza 8",
+        "Fuerza 10",
+        "Fuerza 12",
+        "Fuerza 14"
+      ]
+    },
+    {
+      "row": 26,
+      "cols_A_to_M": [
+        26,
+        0,
+        null,
+        "Escudo telequinético",
+        "Telequinesis",
+        1,
+        "Sí",
+        "Pasiva",
+        "Fatiga 2",
+        "Fatiga 1",
+        "300 PVs",
+        "500 PVs",
+        "700 PVs",
+        "1000 PVs"
+      ]
+    },
+    {
+      "row": 27,
+      "cols_A_to_M": [
+        27,
+        0,
+        null,
+        "Armadura  telequinética",
+        "Telequinesis",
+        1,
+        "Sí",
+        "Pasiva",
+        "Fatiga 2",
+        "Fatiga 1",
+        "TA 1",
+        "TA 2",
+        "TA 4",
+        "TA 6"
+      ]
+    },
+    {
+      "row": 28,
+      "cols_A_to_M": [
+        28,
+        0,
+        null,
+        "Presa telequinética",
+        "Telequinesis",
+        1,
+        "Sí",
+        "Activa",
+        "Fatiga 2",
+        "Fatiga 1",
+        "Fuerza 6",
+        "Fuerza 8",
+        "Fuerza 10",
+        "Fuerza 12 / Radio 5 m"
+      ]
+    },
+    {
+      "row": 29,
+      "cols_A_to_M": [
+        29,
+        0,
+        null,
+        "Balística",
+        "Telequinesis",
+        2,
+        "No",
+        "Activa",
+        "Fatiga 4",
+        "Fatiga 2",
+        "Fatiga 1",
+        "+0 Proyección / 5 metros",
+        "+10 Proyección / 10 metros",
+        "+20 Proyección / 15 metros"
+      ]
+    },
+    {
+      "row": 30,
+      "cols_A_to_M": [
+        30,
+        0,
+        null,
+        "Detección de movimiento",
+        "Telequinesis",
+        2,
+        "Sí",
+        "Activa",
+        "Fatiga 4",
+        "Fatiga 2",
+        "Fatiga 1",
+        "120 RF y 10 m de radio",
+        "160 RF y 50 m de radio",
+        "200 RF y 100 m de radio"
+      ]
+    }
+  ],
+  "elanDeidades_Tablas_1760_1785": [
+    {
+      "row": 1761,
+      "cols_C_to_K": [
+        "Señores de la luz y oscuridad",
+        null,
+        "Elan",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1763,
+      "cols_C_to_K": [
+        "Mikael",
+        null,
+        null,
+        "Elan Total",
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "row": 1764,
+      "cols_C_to_K": [
+        "Zemial",
+        null,
+        "Mikael",
+        0,
+        "Elan",
+        "Requisito",
+        "Coste",
+        "Aprendida",
+        "Bono final"
+      ]
+    },
+    {
+      "row": 1765,
+      "cols_C_to_K": [
+        "Uriel",
+        null,
+        "Luz de esperanza",
+        null,
+        10,
+        1,
+        5,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1766,
+      "cols_C_to_K": [
+        "Jedah",
+        null,
+        "Extirpar enfermedades",
+        null,
+        20,
+        1,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1767,
+      "cols_C_to_K": [
+        "Gabriel",
+        null,
+        "Mantener en el mundo",
+        null,
+        30,
+        1,
+        5,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1768,
+      "cols_C_to_K": [
+        "Noah",
+        null,
+        "Resistencia celestial",
+        null,
+        40,
+        1,
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 1769,
+      "cols_C_to_K": [
+        "Rafael",
+        null,
+        "Exorcizar el mal",
+        null,
+        50,
+        1,
+        15,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1770,
+      "cols_C_to_K": [
+        "Erebus",
+        null,
+        "Aura",
+        null,
+        50,
+        0,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1771,
+      "cols_C_to_K": [
+        "Azrael",
+        null,
+        "Milagro",
+        null,
+        60,
+        1,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1772,
+      "cols_C_to_K": [
+        "Abbadon",
+        null,
+        "Deshacer estados negativos",
+        null,
+        70,
+        1,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1773,
+      "cols_C_to_K": [
+        "Barakiel",
+        null,
+        "Salvador",
+        null,
+        70,
+        1,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1774,
+      "cols_C_to_K": [
+        "Eriol",
+        null,
+        "Ayuda celestial",
+        null,
+        80,
+        1,
+        15,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1775,
+      "cols_C_to_K": [
+        "Edamiel",
+        null,
+        "Levántate y anda",
+        null,
+        90,
+        1,
+        20,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1776,
+      "cols_C_to_K": [
+        "Meseguis",
+        null,
+        "Y al tercer día resucitó",
+        null,
+        100,
+        1,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1777,
+      "cols_C_to_K": [
+        "Elan Personalizado",
+        null,
+        "Zemial",
+        0,
+        "Elan",
+        "Requisito",
+        "Coste",
+        "Aprendida",
+        "Bono final"
+      ]
+    },
+    {
+      "row": 1778,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Asalto espiritual",
+        null,
+        10,
+        1,
+        5,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1779,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Ansia demencial",
+        null,
+        20,
+        1,
+        5,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1780,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Daño incrementado",
+        null,
+        30,
+        1,
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 1781,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Daño anímico",
+        null,
+        40,
+        0,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1782,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Destructor",
+        null,
+        50,
+        1,
+        15,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1783,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Señor de la destrucción (Tacto)",
+        null,
+        50,
+        1,
+        10,
+        0,
+        null
+      ]
+    },
+    {
+      "row": 1784,
+      "cols_C_to_K": [
+        null,
+        null,
+        "Presencia exterminadora",
+        null,
+        60,
+        1,
+        10,
+        0,
+        null
+      ]
+    }
+  ],
+  "personalizacion_A1_Q22": [
+    {
+      "row": 3,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "Personalización: Ventajas y creación",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "Nivel sobrenatural de la campaña",
+        null,
+        null,
+        "No aplicar",
+        null,
+        null,
+        "Opciones de ajuste de nivel (No oficial)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 9,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "Criatura con PCs",
+        null,
+        null,
+        "No",
+        null,
+        null,
+        "Ventajas en Secundarias",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 10,
+      "vals_A_to_Q": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Ventaja",
+        null,
+        "Libres",
+        "Habilidad 1",
+        null,
+        "Habilidad 2",
+        null,
+        "Habilidad 3",
+        null,
+        null
+      ]
+    },
+    {
+      "row": 11,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "Raíces culturales",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Apto en m. (1)",
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 12,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "Aplicar bonos:",
+        null,
+        "No",
+        null,
+        null,
+        null,
+        "Apto en m. (2)",
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 13,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "Región no definida",
+        null,
+        "Clase social no definida",
+        null,
+        null,
+        null,
+        "Apr. innato (1)",
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 14,
+      "vals_A_to_Q": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Apr. innato (2)",
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 15,
+      "vals_A_to_Q": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Apr. innato (3)",
+        null,
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals_A_to_Q": [
+        null,
+        null,
+        "R. culturales pers.\n(Región / Clase)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 21,
+      "vals_A_to_Q": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Suma total",
+        null,
+        0,
+        null
+      ]
+    }
+  ],
+  "creacionTecnicasValidationFormulas": {
+    "U12": "=MAX(IF(P12=3,60,IF(P12=2,40,20)),MIN(SUM(N16:N23)-10*Y21+AC21+IF(S12=\"Sí\",10*P12,0)+IF(COUNTIF(K16:M20,\"Mantenido\")>0,P12*10)+MAX(IF(COUNTIF(K16:M20,\"Sostenimiento Menor\")>0,P12*20)+IF(COUNTIF(K16:M20,\"Sostenimiento Mayor\")>0,P12*30))))",
+    "AK21": "=P12",
+    "V23": "",
+    "AM33": "=U12>IF(P12=3,200,IF(P12=2,100,50))",
+    "AM34": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000026791A34BB0>",
+    "AM35": "=AND(COUNTIF(K16:M20,\"Mantenido\"),OR(COUNTIF(K16:M20,\"Sostenimiento Menor\"),COUNTIF(K16:M20,\"Sostenimiento Mayor\")))",
+    "AM36": "=OR(AND(ISNUMBER(SEARCH(\"Sostenimiento\",K16)),OR(P12=1,MAX(I29:I35)=3)),AND(ISNUMBER(SEARCH(\"Sostenimiento\",K17)),OR(P12=1,MAX(O29:O35)=3)),AND(ISNUMBER(SEARCH(\"Sostenimiento\",K18)),OR(P12=1,MAX(U29:U35)=3)),AND(ISNUMBER(SEARCH(\"Sostenimiento\",K19)),OR(P12=1,MAX(AA29:AA35)=3)),AND(ISNUMBER(SEARCH(\"Sostenimiento\",K20)),OR(P12=1,MAX(AG29:AG35)=3)))",
+    "AM37": "=(IF(ISNA(VLOOKUP(\"Atadura elemental\",F21:J23,1,0)),5,IF(I27=\"\",1,SUMPRODUCT(--NOT($O21:$R23=\"\"),--(ISNUMBER(SEARCH($O21:$R23,I27)))))+IF(O27=\"\",1,SUMPRODUCT(--NOT($O21:$R23=\"\"),--(ISNUMBER(SEARCH($O21:$R23,O27)))))+IF(U27=\"\",1,SUMPRODUCT(--NOT($O21:$R23=\"\"),--(ISNUMBER(SEARCH($O21:$R23,U27)))))+IF(AA27=\"\",1,SUMPRODUCT(--NOT($O21:$R23=\"\"),--(ISNUMBER(SEARCH($O21:$R23,AA27)))))+IF(AG27=\"\",1,SUMPRODUCT(--NOT($O21:$R23=\"\"),--(ISNUMBER(SEARCH($O21:$R23,AG27)))))))<5",
+    "AM38": "=AND((IF(SUM(V16:V20)>0,1,0)+IF(SUM(X16:X20)>0,1,0)+IF(SUM(Z16:Z20)>0,1,0)+IF(SUM(AB16:AB20)>0,1,0)+IF(SUM(AD16:AD20,)>0,1,0)+IF(SUM(AF16:AF20)>0,1,0))<3,OR(V23<0,X23<0,Z23<0,AB23<0,AD23<0,AF23<0,Y21<0))",
+    "AM39": "=OR(-V23>TRUNC(SUM(V16:V20)/2),-X23>TRUNC(SUM(X16:X20)/2),-Z23>TRUNC(SUM(Z16:Z20)/2),-AB23>TRUNC(SUM(AB16:AB20)/2),-AD23>TRUNC(SUM(AD16:AD20)/2),-AF23>TRUNC(SUM(AF16:AF20)/2))",
+    "D43": "=IF(AM33,\"Exceso de CM. \",\"\")&IF(AM34,\"Efectos o desventajas de nivel excesivo. \",\"\")&IF(AM35,\"No puede haber efectos mantenidos y sostenidos en la misma técnica. \",\"\")&IF(AM36,\"No pueden ser Sostenidos los efectos de nivel 3 o las Técnicas de nivel 1. \",\"\")&IF(AM37,\"Efectos no compatibles con la atadura elemental. \",\"\")&IF(AM38,\"Para reducir el coste de Ki la técnica debe depender de 3+ características. \",\"\")&IF(AM39,\"No se puede reducir el coste original de una característica por debajo de la mitad. \",\"\")&IF(AM40,\"Solo un efecto puede ser Primario. \",\"\")&IF(AM41,\"La modificación de costes de Ki es incorrecta. \",\"\")&IF(AM42,\"Puntos de Ki empleados y necesarios no coinciden. \",\"\")&IF(AM43,\"Las desventajas no pueden reducir el coste de CM por debajo de la mitad. \",\"\")"
+  },
+  "pdsValidationFormulas": {
+    "Z29": "=IF((M25+M26+M27+O25+O26+O27+Q25+Q26+Q27+S25+S26+S27+U25+U26+U27)>PDTotales/2,\"Ataque + Defensa no debe superar:\",IF(OR(AND((M25+O25+Q25+S25+U25)=0,OR((M26+O26+Q26+S26+U26)>0,(M27+O27+Q27+S27+U27)>0)),AND(AND((M26+O26+Q26+S26+U26)=0,(M27+O27+Q27+S27+U27)=0),(M25+O25+Q25+S25+U25)>0)),IF(OR((M25+O25+Q25+S25+U25)>PDTotales/4,(M26+O26+Q26+S26+U26)>PDTotales/4,(M27+O27+Q27+S27+U27)>PDTotales/4),\"Exceso en Ataque o Defensa\",\"\"),IF(OR(HA_final>50+HD_final,HD_final>50+HA_final),\"Desequilibrio Ataque/Defensa excesivo\",IF(OR(HA_SinArmas_final-Tablas!O940>50+HD_SinArmas_final-Tablas!P940,HD_SinArmas_final-IF(Combate!K21=\"Par\",VLOOKUP(Combate!$C$21,Tabla_ArmaDistinta,2),0)-Tablas!P940>50+HA_SinArmas_final-VLOOKUP(Combate!$C$21,Tabla_ArmaDistinta,2)-Tablas!O940),\"Desequilibrio Ataque/Defensa excesivo por bonos de Artes Marciales\",\"\"))))",
+    "AG49": "=IF(AD49=1,NOT(OR(AND(INT(M49/L49)=M49/L49,M49>0),AND(INT(O49/N49)=O49/N49,O49>0),AND(INT(Q49/P49)=Q49/P49,Q49>0),AND(INT(S49/R49)=S49/R49,S49>0),AND(INT(U49/T49)=U49/T49,U49>0))),NOT(OR(M49=L49,O49=N49,Q49=P49,S49=R49,U49=T49)))",
+    "V59": "=IF($AD59=0,\"\",IF(AF59>1,\"ARTE MARCIAL REPETIDA\",IF(NOT(AL59),\"ARTE MARCIAL SIN PAGAR\",IF(VLOOKUP($AD59,Tabla_ArtesMarciales,23,FALSE)<>\"-\",\"FALTAN REQUISITOS\",IF(VLOOKUP($AD59,Tabla_ArtesMarciales,16,FALSE)>55,\"Ver\",VLOOKUP($AD59,Tabla_ArtesMarciales,11,FALSE))))))",
+    "AF59": "=COUNTIF($E$59:$E59,E59)",
+    "AL59": "=Tablas!BL850=1",
+    "V86": "=IF(M42+O42+Q42+S42+U42>0.1*$Z$194,\"Exceso de PDs en Conocimiento Marcial\",IF(AND(COUNTIF(E59:I77,\"?*\")>0,SUM($AF$59:$AF$77)>TRUNC((MAX(HA_final,HA_SinArmas)+MAX(HD_final,HD_SinArmas)-2*(Mod_ATA+Mod_Fisico))/40,0)),\"Número excesivo de Artes Marciales\",IF(COUNTIF($V$59:$AA$80,\"FALTAN REQUISITOS\")>0,\"Faltan requisitos de Artes Marciales\",IF(COUNTIF(V81:Y85,\"FALTAN REQUISITOS\")>0,\"Faltan requisitos de Ars Magnus\",IF(AND(OR(Tablas!$H$1020>0,Tablas!$H$1021>0,Tablas!$H$1022>0,Tablas!$H$1023>0),AA25>AA174),\"Habilidad de Música insuficiente: Debe ser igual o superior a Ataque\",IF(OR(M86>L86,O86>N86,Q86>P86,S86>R86,U86>T86),\"Exceso de PDs en Habilidades de Combate\",\"\"))))))",
+    "V104": "=IF((M96+O96+Q96+S96+U96)*2>MAX(L104,N104,P104,R104,T104),\"Exceso en Proyección Mágica\",IF(M97+O97+Q97+S97+U97>0.1*$Z$194,\"Exceso de PDs en Nivel de Magia\",IF(OR(M104>L104,O104>N104,Q104>P104,S104>R104,U104>T104),\"Exceso de PDs en Habilidades Místicas\",\"\")))",
+    "V120": "=IF((M112+O112+Q112+S112+U112)*2>MAX(L120,N120,P120,R120,T120),\"Exceso en Proyección Psíquica\",IF(AF120,\"Patrones opuestos seleccionados\",IF(OR(M120>L120,O120>N120,Q120>P120,S120>R120,U120>T120),\"Exceso de PDs en Habilidades Psíquicas\",\"\")))",
+    "AF120": "=OR(AF115:AF119)",
+    "AB185": "=LEFT(Y185,FIND(\"+\",Y185)-2)",
+    "AD185": "=LEFT(AA185,FIND(\"+\",AA185)-2)",
+    "AB186": "=RIGHT(Y185,LEN(Y185)-FIND(\"+\",Y185)-1)",
+    "AD186": "=RIGHT(AA185,LEN(AA185)-FIND(\"+\",AA185)-1)",
+    "AA186": "=IF(Nivel_Total=0,5,Nivel_Total*5)",
+    "AA187": "=SUM(AF6:AF10)",
+    "T194": "=IF(AA194>Z194,\"Exceso de PDs gastados\",IF(OR(K194>J194,M194>L194,O194>N194,Q194>P194,S194>R194),\"Límite por Categoría excedido\",\"\"))"
+  },
+  "magicViasSubvias_Tablas_1070_1136": [
+    {
+      "row": 1070,
+      "cols_C_to_M": [
+        null,
+        "Mors: Límite de la Muerte",
+        20,
+        "Recuperación de 1 punto de Ki por cada enemigo muerto. Máximo de 10 puntos de Ki por asalto.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1071,
+      "cols_C_to_M": [
+        null,
+        "Terminus: Límite de Fin",
+        10,
+        "Recuperación de 30 puntos de Ki cuando sus PVs pasen a ser negativos. Una vez al día.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1073,
+      "cols_C_to_M": [
+        "Especialización Conjurador",
+        null,
+        "Teoremas de Magia",
+        null,
+        "Magia Natural",
+        null,
+        "Especialidad",
+        null,
+        "Tipos Conjuros",
+        null,
+        "Tabla 57: Selección de conjuros (Pag. 115)"
+      ]
+    },
+    {
+      "row": 1074,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Especialidad",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1075,
+      "cols_C_to_M": [
+        "Luz",
+        null,
+        "General",
+        null,
+        "Dificutad base",
+        null,
+        "Creador",
+        null,
+        "Ataque",
+        null,
+        "Nivel conjuro"
+      ]
+    },
+    {
+      "row": 1076,
+      "cols_C_to_M": [
+        "Oscuridad",
+        null,
+        "Onmyodo",
+        null,
+        null,
+        null,
+        "Destructor",
+        null,
+        "Defensa",
+        null,
+        2
+      ]
+    },
+    {
+      "row": 1077,
+      "cols_C_to_M": [
+        "Aire",
+        null,
+        "Vodoun",
+        null,
+        "Nv. Efecto",
+        "Control POD",
+        "Transmutador",
+        null,
+        "Anímico",
+        null,
+        12
+      ]
+    },
+    {
+      "row": 1078,
+      "cols_C_to_M": [
+        "Agua",
+        null,
+        "Shamanica",
+        null,
+        1,
+        14,
+        "Controlador",
+        null,
+        "Efecto",
+        null,
+        22
+      ]
+    },
+    {
+      "row": 1079,
+      "cols_C_to_M": [
+        "Fuego",
+        null,
+        "Magia Natural",
+        null,
+        2,
+        18,
+        "Animista",
+        null,
+        "Automático",
+        null,
+        32
+      ]
+    },
+    {
+      "row": 1080,
+      "cols_C_to_M": [
+        "Tierra",
+        null,
+        null,
+        null,
+        3,
+        24,
+        "Sanador",
+        null,
+        "Detección",
+        null,
+        42
+      ]
+    },
+    {
+      "row": 1081,
+      "cols_C_to_M": [
+        "Invocador",
+        null,
+        null,
+        null,
+        4,
+        30,
+        "Ilusionista",
+        null,
+        null,
+        null,
+        52
+      ]
+    },
+    {
+      "row": 1082,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        5,
+        36,
+        "Elementalista",
+        null,
+        null,
+        null,
+        62
+      ]
+    },
+    {
+      "row": 1083,
+      "cols_C_to_M": [
+        "Vías y Subvías",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Elementalista (Aire)",
+        null,
+        null,
+        null,
+        72
+      ]
+    },
+    {
+      "row": 1084,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Elementalista (Agua)",
+        null,
+        null,
+        null,
+        82
+      ]
+    },
+    {
+      "row": 1085,
+      "cols_C_to_M": [
+        "Luz",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Elementalista (Fuego)",
+        null,
+        null,
+        null,
+        92
+      ]
+    },
+    {
+      "row": 1086,
+      "cols_C_to_M": [
+        "Oscuridad",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Elementalista (Tierra)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1087,
+      "cols_C_to_M": [
+        "Fuego",
+        null,
+        "Vías",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1088,
+      "cols_C_to_M": [
+        "Agua",
+        null,
+        null,
+        "Tipo",
+        "Vías opuestas",
+        null,
+        "Con. Natural",
+        "Orden",
+        "Mult. Coste",
+        "ACT",
+        "ACT Índice"
+      ]
+    },
+    {
+      "row": 1089,
+      "cols_C_to_M": [
+        "Aire",
+        null,
+        "Luz",
+        "Mayor",
+        "Oscuridad, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1090,
+      "cols_C_to_M": [
+        "Tierra",
+        null,
+        "Oscuridad",
+        "Mayor",
+        "Luz, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1091,
+      "cols_C_to_M": [
+        "Creación",
+        null,
+        "Fuego",
+        "Menor",
+        "Agua, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1092,
+      "cols_C_to_M": [
+        "Destrucción",
+        null,
+        "Agua",
+        "Menor",
+        "Fuego, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1093,
+      "cols_C_to_M": [
+        "Esencia",
+        null,
+        "Aire",
+        "Menor",
+        "Tierra, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1094,
+      "cols_C_to_M": [
+        "Ilusión",
+        null,
+        "Tierra",
+        "Menor",
+        "Aire, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1095,
+      "cols_C_to_M": [
+        "Nigromancia",
+        null,
+        "Creación",
+        "Mayor",
+        "Destrucción, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1096,
+      "cols_C_to_M": [
+        "Libre Acceso",
+        null,
+        "Destrucción",
+        "Mayor",
+        "Creación, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1097,
+      "cols_C_to_M": [
+        "Caos",
+        null,
+        "Esencia",
+        "Menor",
+        "Ilusión, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1098,
+      "cols_C_to_M": [
+        "Guerra",
+        null,
+        "Ilusión",
+        "Menor",
+        "Esencia, Nigromancia",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1099,
+      "cols_C_to_M": [
+        "Literae",
+        null,
+        "Nigromancia",
+        "Mayor",
+        "Luz, Oscuridad, Fuego, Agua, Aire, Tierra, Creación, Destrucción, Esencia, Ilusión",
+        null,
+        0,
+        999,
+        1,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1100,
+      "cols_C_to_M": [
+        "Muerte",
+        null,
+        "Libre",
+        null,
+        "Texto ACT",
+        0,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1101,
+      "cols_C_to_M": [
+        "Musical",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1102,
+      "cols_C_to_M": [
+        "Nobleza",
+        null,
+        "Tabla de Magia Innata",
+        null,
+        null,
+        "Tabla de Des. Elemental",
+        null,
+        null,
+        null,
+        "Tabla de Mejora de Pot. Psi.",
+        null
+      ]
+    },
+    {
+      "row": 1103,
+      "cols_C_to_M": [
+        "Paz",
+        null,
+        "ACT",
+        "Potencial",
+        null,
+        "Vía",
+        "Ventajas",
+        "Penalizada",
+        null,
+        "CVs",
+        "Bonus P. Psi"
+      ]
+    },
+    {
+      "row": 1104,
+      "cols_C_to_M": [
+        "Pecado",
+        null,
+        0,
+        0,
+        null,
+        "Agua",
+        0,
+        0,
+        null,
+        1,
+        10
+      ]
+    },
+    {
+      "row": 1105,
+      "cols_C_to_M": [
+        "Conocimiento",
+        null,
+        10,
+        10,
+        null,
+        "Aire",
+        0,
+        0,
+        null,
+        3,
+        20
+      ]
+    },
+    {
+      "row": 1106,
+      "cols_C_to_M": [
+        "Sangre",
+        null,
+        55,
+        20,
+        null,
+        "Creación",
+        0,
+        0,
+        null,
+        6,
+        30
+      ]
+    },
+    {
+      "row": 1107,
+      "cols_C_to_M": [
+        "Sueños",
+        null,
+        75,
+        30,
+        null,
+        "Destrucción",
+        0,
+        0,
+        null,
+        10,
+        40
+      ]
+    },
+    {
+      "row": 1108,
+      "cols_C_to_M": [
+        "Tiempo",
+        null,
+        95,
+        40,
+        null,
+        "Esencia",
+        0,
+        0,
+        null,
+        15,
+        50
+      ]
+    },
+    {
+      "row": 1109,
+      "cols_C_to_M": [
+        "Umbral",
+        null,
+        115,
+        50,
+        null,
+        "Fuego",
+        0,
+        0,
+        null,
+        21,
+        60
+      ]
+    },
+    {
+      "row": 1110,
+      "cols_C_to_M": [
+        "Vacío",
+        null,
+        135,
+        60,
+        null,
+        "Ilusión",
+        0,
+        0,
+        null,
+        28,
+        70
+      ]
+    },
+    {
+      "row": 1111,
+      "cols_C_to_M": [
+        null,
+        null,
+        155,
+        70,
+        null,
+        "Luz",
+        0,
+        0,
+        null,
+        36,
+        80
+      ]
+    },
+    {
+      "row": 1112,
+      "cols_C_to_M": [
+        null,
+        null,
+        185,
+        80,
+        null,
+        "Nigromancia",
+        0,
+        0,
+        null,
+        45,
+        90
+      ]
+    },
+    {
+      "row": 1113,
+      "cols_C_to_M": [
+        null,
+        null,
+        200,
+        90,
+        null,
+        "Oscuridad",
+        0,
+        0,
+        null,
+        55,
+        100
+      ]
+    },
+    {
+      "row": 1114,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Tierra",
+        0,
+        0,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1115,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Todas",
+        0,
+        "-",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 1117,
+      "cols_C_to_M": [
+        "Sub-vías",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Total ",
+        null,
+        "Subvías permitidas"
+      ]
+    },
+    {
+      "row": 1118,
+      "cols_C_to_M": [
+        "Vías prohibidas",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Luz"
+      ]
+    },
+    {
+      "row": 1119,
+      "cols_C_to_M": [
+        "Caos",
+        "Nigromancia",
+        "Ilusión",
+        "Esencia",
+        "Fuego",
+        "Tierra",
+        "Agua",
+        null,
+        "NigromanciaIlusiónEsenciaFuegoTierraAgua",
+        null,
+        "> PERMITIDAS"
+      ]
+    },
+    {
+      "row": 1120,
+      "cols_C_to_M": [
+        "Conocimiento",
+        "Destrucción",
+        "Tierra",
+        "Fuego",
+        "Ilusión",
+        null,
+        null,
+        null,
+        "DestrucciónTierraFuegoIlusión",
+        null,
+        "Caos"
+      ]
+    },
+    {
+      "row": 1121,
+      "cols_C_to_M": [
+        "Guerra",
+        "Esencia",
+        "Aire",
+        "Luz",
+        "Agua",
+        "Ilusión",
+        "Creación",
+        null,
+        "EsenciaAireLuzAguaIlusiónCreación",
+        null,
+        "Conocimiento"
+      ]
+    },
+    {
+      "row": 1122,
+      "cols_C_to_M": [
+        "Literae",
+        "Nigromancia",
+        "Destrucción",
+        "Esencia",
+        "Fuego",
+        "Aire",
+        "Tierra",
+        null,
+        "NigromanciaDestrucciónEsenciaFuegoAireTierra",
+        null,
+        "Literae"
+      ]
+    },
+    {
+      "row": 1123,
+      "cols_C_to_M": [
+        "Muerte",
+        "Creación",
+        "Luz",
+        "Esencia",
+        "Tierra",
+        "Agua",
+        "Aire",
+        "Ilusión",
+        "CreaciónLuzEsenciaTierraAguaAireIlusión",
+        null,
+        "Musical"
+      ]
+    },
+    {
+      "row": 1124,
+      "cols_C_to_M": [
+        "Musical",
+        "Destrucción",
+        "Fuego",
+        "Tierra",
+        "Nigromancia",
+        null,
+        null,
+        null,
+        "DestrucciónFuegoTierraNigromancia",
+        null,
+        "Nobleza"
+      ]
+    },
+    {
+      "row": 1125,
+      "cols_C_to_M": [
+        "Nobleza",
+        "Creación",
+        "Destrucción",
+        "Esencia",
+        "Fuego",
+        "Nigromancia",
+        null,
+        null,
+        "CreaciónDestrucciónEsenciaFuegoNigromancia",
+        null,
+        "Paz"
+      ]
+    },
+    {
+      "row": 1126,
+      "cols_C_to_M": [
+        "Paz",
+        "Destrucción",
+        "Oscuridad",
+        "Fuego",
+        "Nigromancia",
+        "Ilusión",
+        null,
+        null,
+        "DestrucciónOscuridadFuegoNigromanciaIlusión",
+        null,
+        "Sueños"
+      ]
+    },
+    {
+      "row": 1127,
+      "cols_C_to_M": [
+        "Pecado",
+        "Luz",
+        "Esencia",
+        "Ilusión",
+        "Tierra",
+        "Agua",
+        null,
+        null,
+        "LuzEsenciaIlusiónTierraAgua",
+        null,
+        "Tiempo"
+      ]
+    },
+    {
+      "row": 1128,
+      "cols_C_to_M": [
+        "Sangre",
+        "Luz",
+        "Ilusión",
+        "Fuego",
+        "Aire",
+        "Tierra",
+        null,
+        null,
+        "LuzIlusiónFuegoAireTierra",
+        null,
+        "> PROHIBIDAS"
+      ]
+    },
+    {
+      "row": 1129,
+      "cols_C_to_M": [
+        "Sueños",
+        "Creación",
+        "Destrucción",
+        "Agua",
+        "Tierra",
+        "Fuego",
+        null,
+        null,
+        "CreaciónDestrucciónAguaTierraFuego",
+        null,
+        "Guerra"
+      ]
+    },
+    {
+      "row": 1130,
+      "cols_C_to_M": [
+        "Tiempo",
+        "Nigromancia",
+        "Agua",
+        "Tierra",
+        "Fuego",
+        "Aire",
+        "Esencia",
+        "Ilusión",
+        "NigromanciaAguaTierraFuegoAireEsenciaIlusión",
+        null,
+        "Muerte"
+      ]
+    },
+    {
+      "row": 1131,
+      "cols_C_to_M": [
+        "Umbral",
+        "Luz",
+        "Esencia",
+        "Agua",
+        "Creación",
+        "Destrucción",
+        null,
+        null,
+        "LuzEsenciaAguaCreaciónDestrucción",
+        null,
+        "Pecado"
+      ]
+    },
+    {
+      "row": 1132,
+      "cols_C_to_M": [
+        "Vacío",
+        "Luz",
+        "Creación",
+        "Tierra",
+        "Fuego",
+        "Esencia",
+        "Ilusión",
+        null,
+        "LuzCreaciónTierraFuegoEsenciaIlusión",
+        null,
+        "Sangre"
+      ]
+    },
+    {
+      "row": 1133,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Umbral"
+      ]
+    },
+    {
+      "row": 1134,
+      "cols_C_to_M": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "Vacío"
+      ]
+    }
+  ]
+}

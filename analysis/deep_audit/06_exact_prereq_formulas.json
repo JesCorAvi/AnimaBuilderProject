@@ -1,0 +1,1382 @@
+{
+  "artesMarcialesExact": [
+    {
+      "row": 851,
+      "nombre": "Aikido (Base)",
+      "req_Z": "=IF(T.Manos_final<20,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H851,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I851,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J851,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 852,
+      "nombre": "Aikido (Avanzado)",
+      "req_Z": "=IF(OR(T.Manos_final<40,AA852<100,MAX(AB852,AC852)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H852,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I852,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J852,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 853,
+      "nombre": "Aikido (Supremo)",
+      "req_Z": "=IF(OR(T.Manos_final<80,AA853<100,MAX(AB853,AC853)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H853,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I853,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J853,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 854,
+      "nombre": "Boxeo (Base)",
+      "req_Z": "=IF(OR(P.Fuerza_final<30),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H854,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I854,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J854,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 855,
+      "nombre": "Boxeo (Avanzado)",
+      "req_Z": "=IF(OR(P.Fuerza_final<60,AA855<120,MAX(AB855,AC855)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H855,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I855,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J855,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 856,
+      "nombre": "Boxeo (Supremo)",
+      "req_Z": "=IF(OR(P.Fuerza_final<120,AA856<200,MAX(AB856,AC856)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H856,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I856,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J856,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 857,
+      "nombre": "Capoeira (Base)",
+      "req_Z": "=IF(OR(Baile_final<20,Baile_final=\"-\"),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H857,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I857,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J857,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 858,
+      "nombre": "Capoeira (Avanzado)",
+      "req_Z": "=IF(OR(Baile_final<40,Baile_final=\"-\",AB858<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H858,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I858,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J858,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 859,
+      "nombre": "Capoeira (Supremo)",
+      "req_Z": "=IF(OR(Baile_final<120,Baile_final=\"-\",AB859<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H859,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I859,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J859,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 860,
+      "nombre": "Grappling (Base)",
+      "req_Z": "=IF(P.Fuerza_final<20,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H860,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I860,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J860,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 861,
+      "nombre": "Grappling (Avanzado)",
+      "req_Z": "=IF(OR(P.Fuerza_final<40,AA861<130),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H861,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I861,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J861,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 862,
+      "nombre": "Grappling (Supremo)",
+      "req_Z": "=IF(OR(P.Fuerza_final<120,AA862<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H862,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I862,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J862,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 863,
+      "nombre": "Kardad (Base)",
+      "req_Z": "=IF(OR(T.Manos_final<20,Atletismo_final<40),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H863,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I863,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J863,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 864,
+      "nombre": "Kardad (Avanzado)",
+      "req_Z": "=IF(OR(T.Manos_final<40,Atletismo_final<60,MAX(AB864,AC864)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H864,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I864,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J864,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 865,
+      "nombre": "Kardad (Supremo)",
+      "req_Z": "=IF(OR(T.Manos_final<100,Atletismo_final<120,MAX(AB865,AC865)<130),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H865,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I865,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J865,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 866,
+      "nombre": "Kempo (Base)",
+      "req_Z": "-",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H866,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I866,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J866,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 867,
+      "nombre": "Kempo (Avanzado)",
+      "req_Z": "=IF(OR(AA867<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H867,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I867,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J867,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 868,
+      "nombre": "Kempo (Supremo)",
+      "req_Z": "=IF(OR(AA868<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H868,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I868,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J868,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 869,
+      "nombre": "Kuan (Base)",
+      "req_Z": "=IF(T.Manos_final<40,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H869,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I869,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J869,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 870,
+      "nombre": "Kuan (Avanzado)",
+      "req_Z": "=IF(OR(T.Manos_final<60,MAX(AB870,AC870)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H870,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I870,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J870,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 871,
+      "nombre": "Kuan (Supremo)",
+      "req_Z": "=IF(OR(T.Manos_final<140,MAX(AB871,AC871)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H871,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I871,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J871,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 872,
+      "nombre": "Kung Fu (Base)",
+      "req_Z": "=IF(OR(Acrobacias_final<20,Estilo_final<10,T.Manos_final<20),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H872,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I872,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J872,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 873,
+      "nombre": "Kung Fu (Avanzado)",
+      "req_Z": "=IF(OR(Acrobacias_final<40,Estilo_final<20,T.Manos_final<40,AA873<120,MAX(AB873,AC873)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H873,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I873,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J873,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 874,
+      "nombre": "Kung Fu (Supremo)",
+      "req_Z": "=IF(OR(Acrobacias_final<120,Estilo_final<100,T.Manos_final<120,AA874<200,MAX(AB874,AC874)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H874,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I874,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J874,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 875,
+      "nombre": "Lama (Base)",
+      "req_Z": "=IF(Estilo_final<20,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H875,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I875,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J875,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 876,
+      "nombre": "Lama (Avanzado)",
+      "req_Z": "=IF(OR(Estilo_final<40,MAX(AB876,AC876)<130),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H876,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I876,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J876,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 877,
+      "nombre": "Lama (Supremo)",
+      "req_Z": "=IF(OR(Estilo_final<80,MAX(AB877,AC877)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H877,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I877,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J877,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 878,
+      "nombre": "Malla-yuddha (Base)",
+      "req_Z": "=IF(T.Manos_final<20,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H878,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I878,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J878,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 879,
+      "nombre": "Malla-yuddha (Avanzado)",
+      "req_Z": "=IF(OR(T.Manos_final<40,MAX(AB879,AC879)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H879,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I879,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J879,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 880,
+      "nombre": "Malla-yuddha (Supremo)",
+      "req_Z": "=IF(OR(T.Manos_final<100,AC880<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H880,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I880,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J880,50)",
+      "cm_E": 40
+    },
+    {
+      "row": 881,
+      "nombre": "Moai Thai (Base)",
+      "req_Z": "=IF(P.Fuerza_final<30,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H881,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I881,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J881,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 882,
+      "nombre": "Moai Thai (Avanzado)",
+      "req_Z": "=IF(OR(P.Fuerza_final<40,AA882<130),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H882,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I882,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J882,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 883,
+      "nombre": "Moai Thai (Supremo)",
+      "req_Z": "=IF(OR(P.Fuerza_final<160,AA883<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H883,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I883,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J883,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 884,
+      "nombre": "Pankration (Base)",
+      "req_Z": "=IF(OR(Atletismo_final<30,P.Fuerza_final<30),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H884,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I884,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J884,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 885,
+      "nombre": "Pankration (Avanzado)",
+      "req_Z": "=IF(OR(Atletismo_final<50,P.Fuerza_final<50,AA885<110,MAX(AB885,AC885)<110),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H885,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I885,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J885,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 886,
+      "nombre": "Pankration (Supremo)",
+      "req_Z": "=IF(OR(Atletismo_final<50,P.Fuerza_final<120,AA886<110,MAX(AB886,AC886)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H886,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I886,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J886,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 887,
+      "nombre": "Sambo (Base)",
+      "req_Z": "-",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H887,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I887,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J887,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 888,
+      "nombre": "Sambo (Avanzado)",
+      "req_Z": "=IF(OR(AA888<130),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H888,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I888,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J888,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 889,
+      "nombre": "Sambo (Supremo)",
+      "req_Z": "=IF(OR(AA889<200,MAX(AB889,AC889)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H889,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I889,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J889,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 890,
+      "nombre": "Shotokan (Base)",
+      "req_Z": "-",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H890,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I890,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J890,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 891,
+      "nombre": "Shotokan (Avanzado)",
+      "req_Z": "=IF(OR(AA891<120,MAX(AB891,AC891)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H891,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I891,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J891,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 892,
+      "nombre": "Shotokan (Supremo)",
+      "req_Z": "=IF(OR(AA892<200,MAX(AB892,AC892)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H892,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I892,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J892,50)",
+      "cm_E": 50
+    },
+    {
+      "row": 893,
+      "nombre": "Soo Bahk (Base)",
+      "req_Z": "=IF(Advertir_final<50,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H893,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I893,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J893,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 894,
+      "nombre": "Soo Bahk (Avanzado)",
+      "req_Z": "=IF(OR(Advertir_final<90,MAX(AB894,AC894)<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H894,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I894,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J894,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 895,
+      "nombre": "Soo Bahk (Supremo)",
+      "req_Z": "=IF(OR(Advertir_final<120,Acrobacias_final<60,MAX(AB895,AC895)<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H895,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I895,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J895,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 896,
+      "nombre": "Tae Kwon Do (Base)",
+      "req_Z": "-",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H896,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I896,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J896,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 897,
+      "nombre": "Tae Kwon Do (Avanzado)",
+      "req_Z": "=IF(OR(AA897<130,MAX(AB897,AC897)<100),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H897,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I897,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J897,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 898,
+      "nombre": "Tae Kwon Do (Supremo)",
+      "req_Z": "=IF(OR(AA898<200,MAX(AB898,AC898)<100),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H898,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I898,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J898,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 899,
+      "nombre": "Tai Chi (Base)",
+      "req_Z": "-",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H899,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I899,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J899,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 900,
+      "nombre": "Tai Chi (Avanzado)",
+      "req_Z": "=IF(OR(NOT(UsodelKi)),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H900,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I900,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J900,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 901,
+      "nombre": "Tai Chi (Supremo)",
+      "req_Z": "=IF(OR(NOT(UsodelKi),NOT(Usodelaenergíanecesaria),AA901<180,MAX(AB901,AC901)<180),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H901,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I901,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J901,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 902,
+      "nombre": "Xing Quan (Base)",
+      "req_Z": "=IF(T.Manos_final<20,\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H902,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I902,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J902,50)",
+      "cm_E": 10
+    },
+    {
+      "row": 903,
+      "nombre": "Xing Quan (Avanzado)",
+      "req_Z": "=IF(OR(T.Manos_final<50,Turno_SinArmas_final-IFERROR(VLOOKUP(Combate!E20,Tablas!AC590:AF594,3,FALSE),0)<100,AA903<120),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H903,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I903,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J903,50)",
+      "cm_E": 20
+    },
+    {
+      "row": 904,
+      "nombre": "Xing Quan (Supremo)",
+      "req_Z": "=IF(OR(T.Manos_final<100,Turno_SinArmas_final-IFERROR(VLOOKUP(Combate!E20,Tablas!AC590:AF594,3,FALSE),0)<120,AA904<200),\"NO\",\"-\")",
+      "AA_f": "=HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H904,50)",
+      "AB_f": "=HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I904,50)",
+      "AC_f": "=HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J904,50)",
+      "cm_E": 30
+    },
+    {
+      "row": 906,
+      "nombre": "Asakusen (Base)",
+      "req_Z": "=IF(OR(AA906<160,MAX(AB906,AC906)<160,$Y$873=0),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E37FD0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70070>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E700D0>",
+      "cm_E": 0
+    },
+    {
+      "row": 907,
+      "nombre": "Asakusen (Arcano)",
+      "req_Z": "=IF(OR(AA907<280,MAX(AB907,AC907)<280,$Y$874=0,NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70130>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70190>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E701F0>",
+      "cm_E": 0
+    },
+    {
+      "row": 908,
+      "nombre": "Dumah (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$867=1,$Y$858=1)),NOT(Extrusióndepresencia)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70250>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E702B0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70310>",
+      "cm_E": 0
+    },
+    {
+      "row": 909,
+      "nombre": "Dumah (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$868=1,$Y$859=1)),NOT(Extrusióndepresencia),NOT(Inhumanidad),AA909<280),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70370>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E703D0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70430>",
+      "cm_E": 0
+    },
+    {
+      "row": 910,
+      "nombre": "Emp (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$867=1,$Y$869=1,$Y$879=1)),AA910<200),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70490>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E704F0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70550>",
+      "cm_E": 0
+    },
+    {
+      "row": 911,
+      "nombre": "Emp (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$868=1,$Y$871=1,$Y$880=1)),AA911<280,MAX(AB911,AC911)<260),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E705B0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70610>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70670>",
+      "cm_E": 0
+    },
+    {
+      "row": 912,
+      "nombre": "Enuth (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$888=1,$Y$891=1)),AA912<160,MAX(AB912,AC912)<160),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E706D0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70730>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70790>",
+      "cm_E": 0
+    },
+    {
+      "row": 913,
+      "nombre": "Enuth (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$889=1,$Y$892=1)),AA913<280,MAX(AB913,AC913)<280,NOT(Inhumanidad),NOT(Erudición)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E707F0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70850>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E708B0>",
+      "cm_E": 0
+    },
+    {
+      "row": 914,
+      "nombre": "Exelion (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$864=1,$Y$900=1)),AA914<200,NOT(Extensióndelauraalarma)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70A90>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70AF0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70B50>",
+      "cm_E": 40
+    },
+    {
+      "row": 915,
+      "nombre": "Exelion (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$865=1,$Y$901=1)),AA915<300,NOT(Extensióndelauraalarma),NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70BB0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70C10>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70C70>",
+      "cm_E": 40
+    },
+    {
+      "row": 916,
+      "nombre": "Godhand (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$855=1,$Y$891=1)),AA916<200),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70CD0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70D30>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70D90>",
+      "cm_E": 0
+    },
+    {
+      "row": 917,
+      "nombre": "Godhand (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$856=1,$Y$892=1)),AA917<300,NOT(Extrusióndepresencia),NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70DF0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70E50>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70EB0>",
+      "cm_E": 0
+    },
+    {
+      "row": 918,
+      "nombre": "Hakyoukuken (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$882=1,$Y$891=1)),AA918<200),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70F10>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70F70>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70FD0>",
+      "cm_E": 0
+    },
+    {
+      "row": 919,
+      "nombre": "Hakyoukuken (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$883=1,$Y$892=1)),AA919<300,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71030>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71090>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E710F0>",
+      "cm_E": 0
+    },
+    {
+      "row": 920,
+      "nombre": "Hanja (Base)",
+      "req_Z": "=IF(OR($Y$894=0,Advertir_final<200,MAX(AB920,AC920)<200,NOT(DeteccióndelKi)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71150>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E711B0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71210>",
+      "cm_E": 0
+    },
+    {
+      "row": 921,
+      "nombre": "Hanja (Arcano)",
+      "req_Z": "=IF(OR($Y$895=0,Advertir_final<240,MAX(AB921,AC921)<300,NOT(Inhumanidad),NOT(Erudición)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71270>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E712D0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71330>",
+      "cm_E": 0
+    },
+    {
+      "row": 922,
+      "nombre": "Lama Tsu (Base)",
+      "req_Z": "=IF(OR($Y$876=0,Estilo_final<120,MAX(AB922,AC922)<220,NOT(DeteccióndelKi)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71390>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E713F0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71480>",
+      "cm_E": 0
+    },
+    {
+      "row": 923,
+      "nombre": "Lama Tsu (Arcano)",
+      "req_Z": "=IF(OR($Y$877=0,Estilo_final<140,MAX(AB923,AC923)<300,NOT(DeteccióndelKi),NOT(Erudición)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E714E0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71540>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E715A0>",
+      "cm_E": 0
+    },
+    {
+      "row": 924,
+      "nombre": "Melkaiah (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$861=1,$Y$885=1)),AA924<160,MAX(AB924,AC924)<160,NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71600>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71660>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E716C0>",
+      "cm_E": 0
+    },
+    {
+      "row": 925,
+      "nombre": "Melkaiah (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$862=1,$Y$886=1)),AA925<260,MAX(AB925,AC925)<260,NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71720>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71780>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E717E0>",
+      "cm_E": 0
+    },
+    {
+      "row": 926,
+      "nombre": "Mushin (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$873=1,$Y$903=1)),Medicina_final=\"-\",NOT(OR(Medicina_final>=100,AND(PDs!I152=\"Anatomía\",Medicina_final>=60))),AA926<200),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71840>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E718A0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71900>",
+      "cm_E": 0
+    },
+    {
+      "row": 927,
+      "nombre": "Mushin (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$874=1,$Y$904=1)),Medicina_final=\"-\",NOT(OR(Medicina_final>=120,AND(PDs!I152=\"Anatomía\",Medicina_final>=80))),AA927<300,NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71960>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E719C0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71A20>",
+      "cm_E": 0
+    },
+    {
+      "row": 928,
+      "nombre": "Rex Frame (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$882=1,$Y$879=1)),MAX(AB928,AC928)<200,NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71A80>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71AE0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71B40>",
+      "cm_E": 0
+    },
+    {
+      "row": 929,
+      "nombre": "Rex Frame (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$883=1,$Y$880=1)),MAX(AB929,AC929)<300,NOT(Zen)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71BA0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71C00>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71C60>",
+      "cm_E": 0
+    },
+    {
+      "row": 930,
+      "nombre": "Selene (Base)",
+      "req_Z": "=IF(OR($Y$852=0,MAX(AB930,AC930)<200),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71CF0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71D20>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71D80>",
+      "cm_E": 0
+    },
+    {
+      "row": 931,
+      "nombre": "Selene (Arcano)",
+      "req_Z": "=IF(OR($Y$853=0,MAX(AB931,AC931)<300,NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71DE0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71E40>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71EA0>",
+      "cm_E": 0
+    },
+    {
+      "row": 932,
+      "nombre": "Seraphite (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$891=1,$Y$867=1)),AA932<180,NOT(Extrusióndepresencia)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71F00>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71F60>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71FC0>",
+      "cm_E": 0
+    },
+    {
+      "row": 933,
+      "nombre": "Seraphite (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$892=1,$Y$868=1)),AA933<280,NOT(Extrusióndepresencia)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72020>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72080>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E720E0>",
+      "cm_E": 0
+    },
+    {
+      "row": 934,
+      "nombre": "Shephon (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$852=1,$Y$870=1)),MAX(AC934,AB934)<200,NOT(UsodelKi)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72140>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E721A0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72200>",
+      "cm_E": 0
+    },
+    {
+      "row": 935,
+      "nombre": "Shephon (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$853=1,$Y$871=1)),MAX(AB935,AC935)<300,NOT(UsodelKi)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72260>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E722F0>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72350>",
+      "cm_E": 0
+    },
+    {
+      "row": 936,
+      "nombre": "Suyanta (Base)",
+      "req_Z": "=IF(OR($Y$900=0,AA936<200,NOT(Extrusióndepresencia)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E723B0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72410>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72470>",
+      "cm_E": 0
+    },
+    {
+      "row": 937,
+      "nombre": "Suyanta (Arcano)",
+      "req_Z": "=IF(OR($Y$901=0,AA937<300,NOT(Extrusióndepresencia),NOT(Inhumanidad)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E724D0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72530>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72590>",
+      "cm_E": 0
+    },
+    {
+      "row": 938,
+      "nombre": "Velez (Base)",
+      "req_Z": "=IF(OR(NOT(OR($Y$873=1,$Y$900=1)),NOT(Extrusióndepresencia)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E725F0>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72650>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E726B0>",
+      "cm_E": 0
+    },
+    {
+      "row": 939,
+      "nombre": "Velez (Arcano)",
+      "req_Z": "=IF(OR(NOT(OR($Y$874=1,$Y$901=1)),AA939<280,NOT(Extrusióndepresencia)),\"NO\",\"-\")",
+      "AA_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72710>",
+      "AB_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72770>",
+      "AC_f": "<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E727D0>",
+      "cm_E": 0
+    }
+  ],
+  "stylesRef_R940_955": {
+    "940": [
+      "Daño máximo",
+      null,
+      null,
+      null
+    ],
+    "941": [
+      0,
+      null,
+      null,
+      null
+    ],
+    "942": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "943": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "944": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "945": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "946": [
+      null,
+      "Nombre",
+      "Coste",
+      "Repetible"
+    ],
+    "947": [
+      null,
+      "Batto jutsu / Iai jutsu",
+      30,
+      0
+    ],
+    "948": [
+      null,
+      "Tabla de Área",
+      50,
+      0
+    ],
+    "949": [
+      null,
+      "Tabla de Precisión",
+      50,
+      0
+    ],
+    "950": [
+      null,
+      "Tabla de Desarme",
+      40,
+      0
+    ],
+    "951": [
+      null,
+      "Tabla de Ataque encadenado",
+      50,
+      0
+    ],
+    "952": [
+      null,
+      "Tabla de Desvío",
+      30,
+      0
+    ],
+    "953": [
+      null,
+      "Tabla de Reducción de armadura",
+      40,
+      1
+    ],
+    "954": [
+      null,
+      "Tabla de Combate a ciegas",
+      40,
+      0
+    ],
+    "955": [
+      null,
+      "Tabla de Disparo en movimiento",
+      40,
+      0
+    ]
+  },
+  "arsMagnusExact": [
+    {
+      "row": 986,
+      "nombre": "Berserker",
+      "pd_F": 30,
+      "cm_G": 10,
+      "req_I": "-"
+    },
+    {
+      "row": 987,
+      "nombre": "Yuuse Batojutsu",
+      "pd_F": 20,
+      "cm_G": 10,
+      "req_I": "=IF(COUNTIF(PDs!$E$49:$H$58,Tablas!$R$947)>0,\"-\",\"NO\")"
+    },
+    {
+      "row": 988,
+      "nombre": "Kiai",
+      "pd_F": 10,
+      "cm_G": 10,
+      "req_I": "=IF(OR(NOT(UsodelKi),Tablas!$Y$852+Tablas!$Y$855+Tablas!$Y$858+Tablas!$Y$861+Tablas!$Y$864+Tablas!$Y$867+Tablas!$Y$870+Tablas!$Y$873+Tablas!$Y$876+Tablas!$Y$879+Tablas!$Y$882+Tablas!$Y$885+Tablas!$Y$888+Tablas!$Y$891+Tablas!$Y$894+Tablas!$Y$897+Tablas!$Y$900+Tablas!$Y$903=0),\"NO\",\"-\")"
+    },
+    {
+      "row": 989,
+      "nombre": "Guardián",
+      "pd_F": 40,
+      "cm_G": 10,
+      "req_I": "=IF(Advertir_final<50,\"NO\",\"-\")"
+    },
+    {
+      "row": 990,
+      "nombre": "Ataque Final",
+      "pd_F": 30,
+      "cm_G": 10,
+      "req_I": "-"
+    },
+    {
+      "row": 991,
+      "nombre": "Maniobra Especial",
+      "pd_F": 30,
+      "cm_G": 10,
+      "req_I": "-"
+    },
+    {
+      "row": 993,
+      "nombre": "Ashuriam: Asalto Dimensional",
+      "pd_F": 80,
+      "cm_G": 80,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<220,NOT(Usodelaenergíanecesaria),NOT(Zen),POD<11),\"NO\",\"-\")"
+    },
+    {
+      "row": 994,
+      "nombre": "Agnitum: Ojo Absoluto",
+      "pd_F": 30,
+      "cm_G": 30,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<180,NOT(Erudición),PER<11),\"NO\",\"-\")"
+    },
+    {
+      "row": 995,
+      "nombre": "Caos Meister: Control del Caos",
+      "pd_F": 80,
+      "cm_G": 100,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<250,MAX(HD_final,HD_SinArmas)<250,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad),POD<11),\"NO\",\"-\")"
+    },
+    {
+      "row": 996,
+      "nombre": "Etherial: Ataques Infinitos",
+      "pd_F": 40,
+      "cm_G": 40,
+      "req_I": "=IF(MAX(HA_final,HA_SinArmas)<200,\"NO\",\"-\")"
+    },
+    {
+      "row": 997,
+      "nombre": "Haima: Sombra de Sangre",
+      "pd_F": 30,
+      "cm_G": 30,
+      "req_I": "=IF(OR(MAX(HD_final,HD_SinArmas)<200,$P$252=0,VOL<10),\"NO\",\"-\")"
+    },
+    {
+      "row": 998,
+      "nombre": "Magnum: Liberación de Poder",
+      "pd_F": 30,
+      "cm_G": 50,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    {
+      "row": 999,
+      "nombre": "Infinium: Fluctuación del Espacio",
+      "pd_F": 40,
+      "cm_G": 40,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Inhumanidad),AGI<11),\"NO\",\"-\")"
+    },
+    {
+      "row": 1000,
+      "nombre": "Matrix: División Existencial",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,NOT(MultdeCuerpos)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1001,
+      "nombre": "Mundus: Control del Entorno",
+      "pd_F": 30,
+      "cm_G": 50,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(MovimientodeMasas),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1002,
+      "nombre": "Raikou: Hoja Relámpago",
+      "pd_F": 60,
+      "cm_G": 60,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Inhumanidad),AGI<10,DES<10),\"NO\",\"-\")"
+    },
+    {
+      "row": 1003,
+      "nombre": "Rem: Los Ojos del Destino",
+      "pd_F": 40,
+      "cm_G": 60,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<180,MAX(HD_final,HD_SinArmas)<180,NOT(Erudición),PER<10),\"NO\",\"-\")"
+    },
+    {
+      "row": 1004,
+      "nombre": "Samiel: Retribución Final",
+      "pd_F": 60,
+      "cm_G": 60,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1005,
+      "nombre": "Shinkyou: La Posición Espejo",
+      "pd_F": 60,
+      "cm_G": 80,
+      "req_I": "=IF(OR(MAX(HD_final,HD_SinArmas)<250,PER<10),\"NO\",\"-\")"
+    },
+    {
+      "row": 1006,
+      "nombre": "Summun: Acumulación de Energía",
+      "pd_F": 30,
+      "cm_G": 30,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<180,DES<11),\"NO\",\"-\")"
+    },
+    {
+      "row": 1007,
+      "nombre": "Transformación: El Despertar",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1008,
+      "nombre": "Transformación: Poder Físico",
+      "pd_F": 30,
+      "cm_G": 50,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1009,
+      "nombre": "Transformación: Eliodón",
+      "pd_F": 20,
+      "cm_G": 40,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,Tablas!$P$248+Tablas!$P$249+Tablas!$P$250=0),\"NO\",\"-\")"
+    },
+    {
+      "row": 1010,
+      "nombre": "Transformación: Ruptura del Destino",
+      "pd_F": 100,
+      "cm_G": 100,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<250,MAX(HD_final,HD_SinArmas)<250,NOT(Zen)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1011,
+      "nombre": "Transformación: Los Sellos del Dragón",
+      "pd_F": 20,
+      "cm_G": 50,
+      "req_I": "=IF(OR(MAX(HA_final,HA_SinArmas)<160,MAX(HD_final,HD_SinArmas)<160,Tablas!$P$261=0),\"NO\",\"-\")"
+    },
+    {
+      "row": 1012,
+      "nombre": "Umbra: Ataque de Sombras",
+      "pd_F": 30,
+      "cm_G": 50,
+      "req_I": "=IF(OR(HA_final<150,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1014,
+      "nombre": "Aries: Masificación armas y cadenas",
+      "pd_F": 40,
+      "cm_G": 40,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<150,HD_final<150),\"NO\",\"-\")"
+    },
+    {
+      "row": 1015,
+      "nombre": "Taurus: Enormes armas dobles",
+      "pd_F": 20,
+      "cm_G": 30,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<120,NOT(OR(L664=\"Conocida\",L681=\"Conocida\",L701=\"Conocida\"))),\"NO\",\"-\")"
+    },
+    {
+      "row": 1016,
+      "nombre": "Gémini: Marionetas",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),DES<11),\"NO\",\"-\")"
+    },
+    {
+      "row": 1017,
+      "nombre": "Cáncer: Monofilos",
+      "pd_F": 40,
+      "cm_G": 20,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),T.Manos_final<50,DES<10),\"NO\",\"-\")"
+    },
+    {
+      "row": 1018,
+      "nombre": "Cáncer Magister: Monofilos",
+      "pd_F": 30,
+      "cm_G": 30,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<200,NOT(Extensióndelauraalarma),DES<11,H1017=0),\"NO\",\"-\")"
+    },
+    {
+      "row": 1019,
+      "nombre": "Leo: Armas-pistola",
+      "pd_F": 20,
+      "cm_G": 10,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1020,
+      "nombre": "Virgo: Instrumentos pequeños de viento",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    {
+      "row": 1021,
+      "nombre": "Virgo: Instrumentos grandes de viento",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    {
+      "row": 1022,
+      "nombre": "Virgo: Instrumentos de cuerda",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    {
+      "row": 1023,
+      "nombre": "Virgo: Instrumentos de percusión",
+      "pd_F": 50,
+      "cm_G": 50,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    {
+      "row": 1024,
+      "nombre": "Libra: Arma variable",
+      "pd_F": 30,
+      "cm_G": 20,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<160,HD_final<160,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1025,
+      "nombre": "Scorpio: Espada-látigo",
+      "pd_F": 10,
+      "cm_G": 10,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    {
+      "row": 1026,
+      "nombre": "Sagittarius: Objetos arrojadizos",
+      "pd_F": 40,
+      "cm_G": 30,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),NOT(Extensióndelauraalarma),T.Manos_final<60,DES<9,HA_final<140,NOT(OR(PDs!$Y$43=\"Lanzamiento\",PDs!$Y$44=\"Lanzamiento\",PDs!$Y$45=\"Lanzamiento\",PDs!$Y$46=\"Lanzamiento\",PDs!$Y$47=\"Lanzamiento\"))),\"NO\",\"-\")"
+    },
+    {
+      "row": 1027,
+      "nombre": "Sagittarius Magister: Obj. arrojadizos",
+      "pd_F": 30,
+      "cm_G": 30,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<200,DES<11,H1026=0),\"NO\",\"-\")"
+    },
+    {
+      "row": 1028,
+      "nombre": "Capricornius: Agujas",
+      "pd_F": 20,
+      "cm_G": 20,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<100,DES<9,Medicina_final=\"-\",Medicina_final<80),\"NO\",\"-\")"
+    },
+    {
+      "row": 1029,
+      "nombre": "Aquarius: Capas y prendas de vestir",
+      "pd_F": 20,
+      "cm_G": 20,
+      "req_I": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<150,HD_final<150,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    }
+  ],
+  "psychicPatternOppositions_PDs": {
+    "114": {
+      "E": "",
+      "AF": "",
+      "AG": "=AE114<>\"\""
+    },
+    "115": {
+      "E": "",
+      "AF": "=AND(COUNTIF($E$114:$E114,AD115)>0,COUNTIF($E$114:$E114,\"Cancelación: \"&AD115)=0)",
+      "AG": "=OR(COUNTIF($E$114:$E114,E115)<>COUNTIF($E$114:$E114,\"Cancelación: \"&E115),AF115,IF(AE115=\"\",FALSE,COUNTIF($E$114:$E114,AE115)=0))"
+    },
+    "116": {
+      "E": "",
+      "AF": "=AND(COUNTIF($E$114:$E115,AD116)>0,COUNTIF($E$114:$E115,\"Cancelación: \"&AD116)=0)",
+      "AG": "=OR(COUNTIF($E$114:$E115,E116)<>COUNTIF($E$114:$E115,\"Cancelación: \"&E116),AF116,IF(AE116=\"\",FALSE,COUNTIF($E$114:$E115,AE116)=0))"
+    },
+    "117": {
+      "E": "",
+      "AF": "=AND(COUNTIF($E$114:$E116,AD117)>0,COUNTIF($E$114:$E116,\"Cancelación: \"&AD117)=0)",
+      "AG": "=OR(COUNTIF($E$114:$E116,E117)<>COUNTIF($E$114:$E116,\"Cancelación: \"&E117),AF117,IF(AE117=\"\",FALSE,COUNTIF($E$114:$E116,AE117)=0))"
+    },
+    "118": {
+      "E": "",
+      "AF": "=AND(COUNTIF($E$114:$E117,AD118)>0,COUNTIF($E$114:$E117,\"Cancelación: \"&AD118)=0)",
+      "AG": "=OR(COUNTIF($E$114:$E117,E118)<>COUNTIF($E$114:$E117,\"Cancelación: \"&E118),AF118,IF(AE118=\"\",FALSE,COUNTIF($E$114:$E117,AE118)=0))"
+    },
+    "119": {
+      "E": "",
+      "AF": "=AND(COUNTIF($E$114:$E118,AD119)>0,COUNTIF($E$114:$E118,\"Cancelación: \"&AD119)=0)",
+      "AG": "=OR(COUNTIF($E$114:$E118,E119)<>COUNTIF($E$114:$E118,\"Cancelación: \"&E119),AF119,IF(AE119=\"\",FALSE,COUNTIF($E$114:$E118,AE119)=0))"
+    },
+    "120": {
+      "E": "",
+      "AF": "=OR(AF115:AF119)",
+      "AG": ""
+    }
+  },
+  "combateNaturalWeaponsFormulas": {
+    "C32": "=IF(E28=0,\"\",E33)",
+    "F33": "=IF(NOT(OR(COUNTIF(PoderesDeCriatura_Adquiridos,\"Armas naturales\"),Tablas!$P$256>0,Raza=\"Jayán\",Raza=\"Daimah\",AND(Raza=\"Tuan Dalyr\",Personalización!$AQ$28>-1),Nephilim=\"Nephilim Turak\",Raza=\"Turak\",AND(Raza=\"Ebudan\",SueAman=\"Conseguido\"))),\"Armas naturales cuerpo a cuerpo no disponibles\",\"\")",
+    "F63": ""
+  },
+  "elanDynamicFilters": {
+    "9": [
+      "",
+      "",
+      "=IF(ISNUMBER(MATCH($C$11,Lista_LuzyOscuridad,0)),$C$11,\"ElanPersonalizado\")",
+      "=IF(ISNUMBER(MATCH($U$11,Lista_LuzyOscuridad,0)),$U$11,\"ElanPersonalizado\")",
+      ""
+    ],
+    "10": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "11": [
+      "",
+      "",
+      "Poder prohibido por requisitos",
+      "",
+      ""
+    ],
+    "12": [
+      "",
+      "",
+      "Elan1",
+      "Elan2",
+      ""
+    ],
+    "13": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C13=\"\"),FALSE,$G$11<VLOOKUP(C13,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U13=\"\"),FALSE,$Y$11<VLOOKUP(U13,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "14": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C14=\"\"),FALSE,$G$11<VLOOKUP(C14,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U14=\"\"),FALSE,$Y$11<VLOOKUP(U14,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "15": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C15=\"\"),FALSE,$G$11<VLOOKUP(C15,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U15=\"\"),FALSE,$Y$11<VLOOKUP(U15,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "16": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C16=\"\"),FALSE,$G$11<VLOOKUP(C16,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U16=\"\"),FALSE,$Y$11<VLOOKUP(U16,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "17": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C17=\"\"),FALSE,$G$11<VLOOKUP(C17,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U17=\"\"),FALSE,$Y$11<VLOOKUP(U17,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "18": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C18=\"\"),FALSE,$G$11<VLOOKUP(C18,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U18=\"\"),FALSE,$Y$11<VLOOKUP(U18,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "19": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C19=\"\"),FALSE,$G$11<VLOOKUP(C19,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U19=\"\"),FALSE,$Y$11<VLOOKUP(U19,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "20": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C20=\"\"),FALSE,$G$11<VLOOKUP(C20,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U20=\"\"),FALSE,$Y$11<VLOOKUP(U20,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "21": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C21=\"\"),FALSE,$G$11<VLOOKUP(C21,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U21=\"\"),FALSE,$Y$11<VLOOKUP(U21,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "22": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C22=\"\"),FALSE,$G$11<VLOOKUP(C22,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U22=\"\"),FALSE,$Y$11<VLOOKUP(U22,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "23": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C23=\"\"),FALSE,$G$11<VLOOKUP(C23,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U23=\"\"),FALSE,$Y$11<VLOOKUP(U23,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "24": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C24=\"\"),FALSE,$G$11<VLOOKUP(C24,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U24=\"\"),FALSE,$Y$11<VLOOKUP(U24,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "25": [
+      "",
+      "",
+      "=IF(OR($G$11=\"\",Elan!C25=\"\"),FALSE,$G$11<VLOOKUP(C25,Tabla_Elan,3,FALSE))",
+      "=IF(OR($Y$11=\"\",Elan!U25=\"\"),FALSE,$Y$11<VLOOKUP(U25,Tabla_Elan,3,FALSE))",
+      ""
+    ],
+    "26": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "advantageNamedLists": {
+    "Lista_Desventajas": "Tablas!$C$498",
+    "Lista_LegadosSangre": "Tablas!$L$235:$L$266",
+    "Lista_VentajasComun": "Tablas!$C$256",
+    "Lista_VentajasDon": "Tablas!$C$407:$C$449",
+    "Lista_VentajasDonYPsi": "Tablas!$C$407:$C$473",
+    "Lista_VentajasPsi": "Tablas!$C$450:$C$473",
+    "Lista_VentajasTrasfondo": "Tablas!$C$475:$C$497"
+  },
+  "advantageSectionMarkers": [],
+  "specialQualityLockedWeapons": [
+    " > ",
+    " > ",
+    " > ",
+    " > ",
+    " > ",
+    " > ",
+    " > ",
+    " > ",
+    " > ",
+    " > "
+  ]
+}

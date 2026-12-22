@@ -1,0 +1,445 @@
+# NIVELES SOBRENATURALES (Tablas!S8:X13)
+  r8: [None, 'Max Nivel via', '% Nmagia', 'Acceso CM', 'Servidores', 'Invocaciones']
+  r9: ['Bajo', 0, 0, 0.25, None, 0]
+  r10: ['Medio', 10, 0.1, 0.5, None, 1]
+  r11: ['Alto', 20, 0.25, 1, None, 1]
+  r12: ['No aplicar', '-', '-', '-', '-', '-']
+  r13: [None, 'Arquetipo', 'Nivel+Arque', 'Max con. Ini', 'Nivel de vía', 'Arquetipo pj']
+
+# PRINCIPAL DYNAMIC LISTS (AN25:AO41)
+  r25: AN==AND(Personalización!AN15,TipoDeCriatura="Natural") | AO=None
+  r26: AN==AB13<AP26 | AO=(min:
+  r32: AN==IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36",Lista_VentajasComun) | AO=None
+  r33: AN==IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36",IF(AND(Don,Psíquico),"Lista_VentajasDonYPsi",IF(Don,"Lista_VentajasDon",IF(Psíquico,"Lista_VentajasPsi","$AO$37")))) | AO=None
+  r34: AN==IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36","Lista_VentajasTrasfondo") | AO=None
+  r35: AN==IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36","Lista_LegadosSangre") | AO=None
+  r36: AN==OR(ISNUMBER(SEARCH("Don",$C35&$C36&$C37&$C38&$C39&$C40&$C41&$C42)),Tablas!H1251>0) | AO=No disponible para Criaturas
+  r37: AN==OR(ISNUMBER(SEARCH("psiquica",$C35&$C36&$C37&$C38&$C39&$C40&$C41&$C42)),Tablas!H1252>0,Tablas!H1253>0) | AO=V. Don/Psíquicos (No disponibles)
+  r38: AN==IF(AND(Raza="Criatura",AN39,AB13<30),"$AO$36",Lista_Desventajas) | AO=None
+  r39: AN==Personalización!F9<>"Sí (No oficial)" | AO=None
+  r41: AN=Grupo+Nombre | AO=Poderes adquiridos
+
+# KI TREE (54)
+  r10 | Uso del Ki                         | Q=40   | P==IF(Q10=0,40,"-")
+  r12 | Control del Ki                     | Q=30   | P==IF(Q12=0,30,"-")
+  r13 | ├ Detección del Ki                 | Q=None | P==IF(Q13=0,20,"-")
+  r14 | │ └ Erudición                      | Q=None | P==IF(Q14=0,10,"-")
+  r15 | ├ Aura de combate                  | Q=None | P==IF(Q15=0,40,"-")
+  r16 | ├ Dominio físico                   | Q=None | P==IF(Q16=0,10,"-")
+  r17 | │ ├ Cambio físico                  | Q=None | P==IF(Q17=0,30,"-")
+  r18 | │ │ └ Cambio superior              | Q=None | P==IF(Q18=0,20,"-")
+  r19 | │ ├ Mult. de cuerpos               | Q=None | P==IF(Q19=0,30,"-")
+  r20 | │ │ ├ Mult. mayor                  | Q=None | P==IF(Q20=0,30,"-")
+  r21 | │ │ │ └ Mult. arcana               | Q=None | P==IF(Q21=0,40,"-")
+  r22 | │ │ └ Magnitud                     | Q=None | P==IF(Q22=0,30,"-")
+  r23 | │ │ └ Mag. arcana                  | Q=None | P==IF(Q23=0,40,"-")
+  r24 | │ └ Control de la edad             | Q=None | P==IF(Q24=0,20,"-")
+  r25 | ├ Imitación de técnicas            | Q=None | P==IF(Q25=0,50,"-")
+  r26 | └ Forzar técnicas                  | Q=None | P==IF(Q26=0,20,"-")
+  r27 | Eliminación de peso                | Q=None | P==IF(Q27=0,10,"-")
+  r28 | └ Levitación                       | Q=None | P==IF(Q28=0,20,"-")
+  r29 | ├ Movimiento de objetos            | Q=None | P==IF(Q29=0,10,"-")
+  r30 | │ └ Mov. de masas                  | Q=None | P==IF(Q30=0,20,"-")
+  r31 | └ Vuelo                            | Q=None | P==IF(Q31=0,20,"-")
+  r32 | Extrusión de presencia             | Q=None | P==IF(Q32=0,10,"-")
+  r33 | ├ Armadura de energía              | Q=None | P==IF(Q33=0,10,"-")
+  r34 | │ └ Armadura mayor                 | Q=None | P==IF(Q34=0,10,"-")
+  r35 | │ └ Arm. arcana                    | Q=None | P==IF(Q35=0,10,"-")
+  r36 | ├ Extensión del aura al arma       | Q=None | P==IF(Q36=0,10,"-")
+  r37 | │ ├ Ataque elemental               | Q=None | P==IF(Q37=0,10,"-")
+  r38 | │ ├ Daño incrementado              | Q=None | P==IF(Q38=0,10,"-")
+  r39 | │ ├ Alcance incrementado           | Q=None | P==IF(Q39=0,10,"-")
+  r40 | │ └ Velocidad incrementada         | Q=None | P==IF(Q40=0,10,"-")
+  r41 | ├ Destrucción por Ki               | Q=None | P==IF(Q41=0,20,"-")
+  r42 | ├ Absorción de energía             | Q=None | P==IF(Q42=0,30,"-")
+  r43 | └ Escudo físico                    | Q=None | P==IF(Q43=0,10,"-")
+  r44 | Transmisión del Ki                 | Q=None | P==IF(Q44=0,10,"-")
+  r45 | ├ Curación por Ki                  | Q=None | P==IF(Q45=0,10,"-")
+  r46 | │ ├ Curación superior              | Q=None | P==IF(Q46=0,10,"-")
+  r47 | │ └ Estabilizar                    | Q=None | P==IF(Q47=0,10,"-")
+  r48 | └ Sacrificio vital                 | Q=None | P==IF(Q48=0,10,"-")
+  r49 | Uso de la energía necesaria        | Q=None | P==IF(Q49=0,10,"-")
+  r50 | ├ Ocultación del Ki                | Q=None | P==IF(AND(Q50=0,NOT(Raza="D'Anjayni"),NOT(Nephilim="Nephilim D'Anjayni")),10,"-")
+  r51 | │ ├ Aura de ocultación             | Q=None | P==IF(Q51=0,10,"-")
+  r52 | │ └ Falsa muerte                   | Q=None | P==IF(Q52=0,10,"-")
+  r53 | ├ Eliminación de necesidades       | Q=None | P==IF(Q53=0,10,"-")
+  r54 | │ ├ Inmunidad elem. FUE            | Q=None | P==IF(Q54=0,20,"-")
+  r55 | │ ├ Inmunidad elem. FRI            | Q=None | P==IF(Q55=0,20,"-")
+  r56 | │ └ Inmunidad elem. ELE            | Q=None | P==IF(Q56=0,20,"-")
+  r57 | ├ Eliminación de penalizadores     | Q=None | P==IF(Q57=0,20,"-")
+  r58 | │ └ Recuperación                   | Q=None | P==IF(Q58=0,20,"-")
+  r59 | │ └ Restituir a otros              | Q=None | P==IF(Q59=0,10,"-")
+  r60 | └ Aumento de características       | Q=None | P==IF(Q60=0,20,"-")
+  r61 | └ Incremento superior              | Q=None | P==IF(Q61=0,20,"-")
+  r62 | Técnicas de combate improvisadas   | Q=None | P==IF(Q62=0,50,"-")
+  r63 | Inhumanidad                        | Q=None | P==IF(Q63=0,30,"-")
+  r64 | └ Zen                              | Q=None | P==IF(Q64=0,50,"-")
+
+# NEMESIS TREE (21)
+  r43 | Uso del Némesis                    | I=None | H==IF(I43=0,70,"-")
+  r45 | Armadura de vacío                  | I=None | H==IF(I45=0,20,"-")
+  r46 | └ Noht                             | I=None | H==IF(I46=0,30,"-")
+  r47 | Anulación de Ki                    | I=None | H==IF(I47=0,30,"-")
+  r48 | └ Anulación de Ki mayor            | I=None | H==IF(I48=0,20,"-")
+  r49 | Anulación de Magia                 | I=None | H==IF(I49=0,30,"-")
+  r50 | └ Anulación de Magia mayor         | I=None | H==IF(I50=0,20,"-")
+  r51 | Anulación de Matrices              | I=None | H==IF(I51=0,30,"-")
+  r52 | └ Anulación de Matrices mayor      | I=None | H==IF(I52=0,20,"-")
+  r53 | Anulación de Lazos                 | I=None | H==IF(I53=0,30,"-")
+  r54 | Extrusión de Vacío                 | I=None | H==IF(I54=0,30,"-")
+  r55 | ├ Forma de Vacío                   | I=None | H==IF(I55=0,30,"-")
+  r56 | Cuerpo de Vacío                    | I=None | H==IF(I56=0,10,"-")
+  r57 | ├ Sin necesidades                  | I=None | H==IF(I57=0,10,"-")
+  r58 | ├ Movimiento de Vacío              | I=None | H==IF(I58=0,20,"-")
+  r59 | └ Esencia de Vacío                 | I=None | H==IF(I59=0,20,"-")
+  r60 | └ Uno con la nada                  | I=None | H==IF(I60=0,40,"-")
+  r61 | Aura de Vacío                      | I=None | H==IF(I61=0,30,"-")
+  r62 | Indetección                        | I=None | H==IF(I62=0,10,"-")
+  r63 | Inhumanidad                        | I=None | H==IF(I63=0,20,"-")
+  r64 | └ Zen                              | I=None | H==IF(I64=0,40,"-")
+
+# ARTES MARCIALES HEADERS (row 854)
+  {'1': 854, '4': 'Boxeo (Base)', '5': 10, '7': 0, '11': 5, '14': '-', '19': 1, '24': 0, '25': 0, '26': 'NO', '27': 0, '28': 0, '29': 0, '31': 'Lista AM', '32': 'Grado Básicas', '33': 'Grado Avanz.'}
+# ARTES MARCIALES SAMPLE WITH REQ COL (first 30)
+  r855 Boxeo (Avanzado)             | cols=['36', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y856>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D855)>0),1,0)
+  r856 Boxeo (Supremo)              | cols=['36', None, None, None, None, '0', '0', 'NO', '-10', '0', '0', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D856)>0,1,0)
+  r857 Capoeira (Base)              | cols=['30', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y858>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D857)>0),1,0)
+  r858 Capoeira (Avanzado)          | cols=['31', None, None, None, None, '0', '0', 'NO', '0', '-10', '0', None] | W_f==IF(OR(Y859>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D858)>0),1,0)
+  r859 Capoeira (Supremo)           | cols=['64', None, None, None, None, '0', '0', 'NO', '0', '-10', '0', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D859)>0,1,0)
+  r860 Grappling (Base)             | cols=['42', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y861>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D860)>0),1,0)
+  r861 Grappling (Avanzado)         | cols=['33', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y862>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D861)>0),1,0)
+  r862 Grappling (Supremo)          | cols=['82', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D862)>0,1,0)
+  r863 Kardad (Base)                | cols=['61', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y864>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D863)>0),1,0)
+  r864 Kardad (Avanzado)            | cols=['61', None, None, None, None, '0', '0', 'NO', '0', '-10', '-10', None] | W_f==IF(OR(Y865>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D864)>0),1,0)
+  r865 Kardad (Supremo)             | cols=['85', None, None, None, None, '0', '0', 'NO', '0', '-10', '-10', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D865)>0,1,0)
+  r866 Kempo (Base)                 | cols=['50', None, None, None, None, '0', '0', '-', '0', '0', '0', None] | W_f==IF(OR(Y867>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D866)>0),1,0)
+  r867 Kempo (Avanzado)             | cols=['50', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y868>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D867)>0),1,0)
+  r868 Kempo (Supremo)              | cols=['81', None, None, None, None, '0', '0', 'NO', '-10', '0', '0', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D868)>0,1,0)
+  r869 Kuan (Base)                  | cols=['52', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y870>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D869)>0),1,0)
+  r870 Kuan (Avanzado)              | cols=['67', None, None, None, None, '0', '0', 'NO', '0', '0', '-10', None] | W_f==IF(OR(Y871>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D870)>0),1,0)
+  r871 Kuan (Supremo)               | cols=['61', None, None, None, None, '0', '0', 'NO', '0', '0', '-10', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D871)>0,1,0)
+  r872 Kung Fu (Base)               | cols=['1', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y873>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D872)>0),1,0)
+  r873 Kung Fu (Avanzado)           | cols=['58', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y874>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D873)>0),1,0)
+  r874 Kung Fu (Supremo)            | cols=['58', None, 'PEN', None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D874)>0,1,0)
+  r875 Lama (Base)                  | cols=['1', None, None, None, None, '0', '0', 'NO', '0', '-10', '-10', None] | W_f==IF(OR(Y876>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D875)>0),1,0)
+  r876 Lama (Avanzado)              | cols=['45', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y877>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D876)>0),1,0)
+  r877 Lama (Supremo)               | cols=['48', None, None, None, None, '0', '0', 'NO', '0', '-10', '-10', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D877)>0,1,0)
+  r878 Malla-yuddha (Base)          | cols=['67', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y879>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D878)>0),1,0)
+  r879 Malla-yuddha (Avanzado)      | cols=['46', None, None, None, None, '0', '0', 'NO', '0', '0', '-10', None] | W_f==IF(OR(Y880>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D879)>0),1,0)
+  r880 Malla-yuddha (Supremo)       | cols=['40', None, None, None, None, '0', '0', 'NO', '0', '0', '-20', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D880)>0,1,0)
+  r881 Moai Thai (Base)             | cols=['1', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y882>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D881)>0),1,0)
+  r882 Moai Thai (Avanzado)         | cols=['1', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y883>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D882)>0),1,0)
+  r883 Moai Thai (Supremo)          | cols=['39', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(COUNTIF(PDs!$AD$59:$AD$77,Tablas!D883)>0,1,0)
+  r884 Pankration (Base)            | cols=['31', None, None, None, None, '0', '0', 'NO', '0', '0', '0', None] | W_f==IF(OR(Y885>0,COUNTIF(PDs!$AD$59:$AD$77,Tablas!D884)>0),1,0)
+
+# ARS MAGNUS HEADERS (row 959)
+  {'1': 959, '5': 'Tabla de Armas: Pankration', '6': 20, '7': 0, '8': 'NO', '9': 'Daga, Kerambit y Cestus', '11': 0, '12': 0, '13': 0, '14': 'Pankration', '18': 'Tabla de Ataque adicional', '19': 40}
+  r982 Tabla general de Ars Magnus        | cols=['Tabla general de Ars Magnus', None, None, None, None, None, None, None, None, None, None, None]
+  r985 > ARS MAGNUS MENORES               | cols=['> ARS MAGNUS MENORES', '1', '> ARS MAGNUS MENORES', '0', '0', None, '-', '-', None, None, None, None]
+  r986 Ataque Final                       | cols=['Ataque Final', '3', 'Berserker', '30', '10', '0', '-', ' +10 al Ataque, -20 a Defensa e ignora penalizador por Dolor o Cansancio. Chequeo de VOL para dejar de luchar (-2 si está a 1/4 de PVs)', None, None, None, None]
+  r987 Berserker                          | cols=['Berserker', '7', 'Yuuse Batojutsu', '20', '10', '0', 'NO', ' +10 a Ataque y Turno por cada asalto con el arma enfundada y concentrándose (Max +30). No puede atacar ni desenfundar pero sí defenderse y acumular Ki', None, None, None, None]
+  r988 Guardián                           | cols=['Guardián', '5', 'Kiai', '10', '10', '0', 'NO', 'Añade +10 al Daño de Artes Marciales y permite atacar energía. Consume 1 de Ki y sólo puede usarse cada 5 asaltos o consume Cansancio', None, None, None, None]
+  r989 Kiai                               | cols=['Kiai', '4', 'Guardián', '40', '10', '0', 'NO', 'No hace falta tener acción para proteger a otro personaje. Penalizador por defender a otro pasa a -10', None, None, None, None]
+  r990 Maniobra Especial                  | cols=['Maniobra Especial', '2', 'Ataque Final', '30', '10', '0', '-', 'Permite realizar un Ataque con +20 y cada Cansancio  añade +20 en lugar de +15. Sólo una vez al día y si los PVs son menos de la mitad', None, None, None, None]
+  r991 Yuuse Batojutsu                    | cols=['Yuuse Batojutsu', '6', 'Maniobra Especial', '30', '10', '0', '-', 'Bono especial condicionado de +20 al Ataque', None, None, None, None]
+  r992 > ARS MAGNUS MAYORES               | cols=['> ARS MAGNUS MAYORES', '1', '> ARS MAGNUS MAYORES', '0', '0', None, '-', '-', None, None, None, None]
+  r993 Agnitum: Ojo Absoluto              | cols=['Agnitum: Ojo Absoluto', '3', 'Ashuriam: Asalto Dimensional', '80', '80', '0', 'NO', 'Asalto Dimensional: Permite cambiar de dimensión y atacar a través de las rendijas entre los dos mundos', None, None, None, None]
+  r994 Ashuriam: Asalto Dimensional       | cols=['Ashuriam: Asalto Dimensional', '2', 'Agnitum: Ojo Absoluto', '30', '30', '0', 'NO', 'Ojo Absoluto: Permite desplazar los sentidos a objetos disparados o lanzados y controlarlos a distancia', None, None, None, None]
+  r995 Caos Meister: Control del Caos     | cols=['Caos Meister: Control del Caos', '4', 'Caos Meister: Control del Caos', '80', '100', '0', 'NO', 'Alteración Existencial, Dualidad del Destino, Null Tempus', None, None, None, None]
+  r996 Etherial: Ataques Infinitos        | cols=['Etherial: Ataques Infinitos', '5', 'Etherial: Ataques Infinitos', '40', '40', '0', 'NO', 'Crítico Seguro, Ataque Absoluto, Mil Golpes, Sello de Poder', None, None, None, None]
+  r997 Haima: Sombra de Sangre            | cols=['Haima: Sombra de Sangre', '6', 'Haima: Sombra de Sangre', '30', '30', '0', 'NO', 'Sombra de Sangre: Permite crear dobles instantáneos que absorben el daño recibido', None, None, None, None]
+  r998 Infinium: Fluctuación del Espacio  | cols=['Infinium: Fluctuación del Espacio', '8', 'Magnum: Liberación de Poder', '30', '50', '0', 'NO', 'Liberación de Poder: Permite concentrar energía (de 1 a 5 asaltos) para un ataque potenciado (+20 HA/asalto). -20 Defensa en concentración', None, None, None, None]
+  r999 Magnum: Liberación de Poder        | cols=['Magnum: Liberación de Poder', '7', 'Infinium: Fluctuación del Espacio', '40', '40', '0', 'NO', 'Fluctuación del Espacio: Permite el movimiento instantáneo para obtener Flanco o Espalda', None, None, None, None]
+  r1000 Matrix: División Existencial       | cols=['Matrix: División Existencial', '9', 'Matrix: División Existencial', '50', '50', '0', 'NO', 'División Existencial: Permite crear dobles perfectos del usuario', None, None, None, None]
+  r1001 Mundus: Control del Entorno        | cols=['Mundus: Control del Entorno', '10', 'Mundus: Control del Entorno', '30', '50', '0', 'NO', 'Control del entorno como arma, Usos especializados', None, None, None, None]
+  r1002 Raikou: Hoja Relámpago             | cols=['Raikou: Hoja Relámpago', '11', 'Raikou: Hoja Relámpago', '60', '60', '0', 'NO', 'Hoja Relámpago: Permite encadenar ataques obteniendo bonificadores por cada ataque exitoso', None, None, None, None]
+  r1003 Rem: Los Ojos del Destino          | cols=['Rem: Los Ojos del Destino', '12', 'Rem: Los Ojos del Destino', '40', '60', '0', 'NO', 'Los Ojos del Destino: Permite obtener bonificadores tras estudiar ataques y técnicas de los oponentes', None, None, None, None]
+  r1004 Samiel: Retribución Final          | cols=['Samiel: Retribución Final', '13', 'Samiel: Retribución Final', '60', '60', '0', 'NO', 'Retribución Final: Permite obtener bonificadores contra un oponente tras haber sido dañado por él', None, None, None, None]
+  r1005 Shinkyou: La Posición Espejo       | cols=['Shinkyou: La Posición Espejo', '14', 'Shinkyou: La Posición Espejo', '60', '80', '0', 'NO', 'La Posición Espejo: Bono de +50 a Defensa y Contraataque automático durante 5 asaltos. Sin Acciones activas', None, None, None, None]
+  r1006 Summun: Acumulación de Energía     | cols=['Summun: Acumulación de Energía', '15', 'Summun: Acumulación de Energía', '30', '30', '0', 'NO', 'Acumulación de Energía: Permite atacar a distancia deformando el espacio entre los luchadores', None, None, None, None]
+  r1007 Transformación: El Despertar       | cols=['Transformación: El Despertar', '16', 'Transformación: El Despertar', '50', '50', '0', 'NO', 'El Despertar: Transformación que otorga el bono de POD a toda acción y un bono variable a las Acumulaciones de Ki. Concede Zen', None, None, None, None]
+  r1008 Transformación: Eliodón            | cols=['Transformación: Eliodón', '19', 'Transformación: Poder Físico', '30', '50', '0', 'NO', 'Primer Estado, Segundo Estado', None, None, None, None]
+  r1009 Transformación: Los Sellos del Dragón | cols=['Transformación: Los Sellos del Dragón', '17', 'Transformación: Eliodón', '20', '40', '0', 'NO', 'Eliodón: Transformación temporal obteniendo Poderes de Criatura adicionales', None, None, None, None]
+  r1010 Transformación: Poder Físico       | cols=['Transformación: Poder Físico', '20', 'Transformación: Ruptura del Destino', '100', '100', '0', 'NO', 'Ruptura del Destino: Transformación que permite obtener un +100 a la actividad, que decae en -10 por turno hasta -100', None, None, None, None]
+  r1011 Transformación: Ruptura del Destino | cols=['Transformación: Ruptura del Destino', '18', 'Transformación: Los Sellos del Dragón', '20', '50', '0', 'NO', 'Sellos del Dragón, Las Puertas', None, None, None, None]
+  r1012 Umbra: Ataque de Sombras           | cols=['Umbra: Ataque de Sombras', '21', 'Umbra: Ataque de Sombras', '30', '50', '0', 'NO', 'Control de la propia sombra como arma', None, None, None, None]
+  r1013 > ARMAS IMPOSIBLES                 | cols=['> ARMAS IMPOSIBLES', '1', '> ARMAS IMPOSIBLES', '0', '0', None, '-', '-', None, None, None, None]
+
+# METAMAGIA NODES (199 cells)
+  AK1 : Zona de tablas auxiliares                          | 
+  C3  : Anima Beyond Fantasy                               | 
+  R4  : Ocultar Nv Inferiores                              | 
+  AA4 : Nombre:                                            | 
+  AA5 : Categoría:                                         | 
+  AF5 : Nivel:                                             | 
+  AG5 : 0                                                  | =Principal!$O$6
+  AA6 : Habilidades metamágicas                            | 
+  I10 : Incremento destructivo                             | 
+  AA10: Concentración mística                              | 
+  F11 : Escudos potenciados                                | 
+  L11 : Eliminar protección                                | 
+  X11 : Conjuro especializado Nv 30                        | 
+  AD11: Conjuro especializado Nv 30                        | 
+  T12 : True                                               | =R6="Sí"
+  I14 : 0                                                  | =IF(J13>0,1,0)
+  AA14: 0                                                  | =IF(AB13>0,1,0)
+  F15 : 0                                                  | =IF(G14>0,1,0)
+  I15 : Erudición defensiva                                | 
+  L15 : 0                                                  | =IF(M14>0,1,0)
+  R15 : Eliminar protección                                | 
+  X15 : 0                                                  | =IF(Y14>0,1,0)
+  AA15: Distancia incrementada                             | 
+  AD15: 0                                                  | =IF(AE14>0,1,0)
+  I19 : 0                                                  | =IF(J18>0,1,0)
+  R19 : 0                                                  | =IF(S18>0,1,0)
+  AA19: 0                                                  | =IF(AB18>0,1,0)
+  C20 : Eliminar protección                                | 
+  F20 : Área potenciada                                    | 
+  I20 : Erudición ofensiva                                 | 
+  L20 : Precisión mística                                  | 
+  O20 : Incremento destructivo                             | 
+  R20 : Erudición ofensiva                                 | 
+  U20 : Distancia incrementada                             | 
+  X20 : Conjuro especializado Nv 60                        | 
+  AA20: Maximización de conjuros                           | 
+  AD20: Romper resistencias                                | 
+  AG20: Conjuro especializado Nv 60                        | 
+  F23 : Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!H20),"","Nv "&Metamagia!H20)
+  I23 : Nv 4                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!K20),"","Nv "&Metamagia!K20)
+  L23 : Nv 2                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!N20),"","Nv "&Metamagia!N20)
+  O23 : Nv 4                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!Q20),"","Nv "&Metamagia!Q20)
+  R23 : Nv 5                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!T20),"","Nv "&Metamagia!T20)
+  X23 : Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!Z20),"","Nv "&Metamagia!Z20)
+  AA23: Nv 5                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AC20),"","Nv "&Metamagia!AC20)
+  AD23: Nv 2                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AF20),"","Nv "&Metamagia!AF20)
+  AG23: Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AI20),"","Nv "&Metamagia!AI20)
+  C24 : 0                                                  | =IF(D23>0,1,0)
+  F24 : 0                                                  | =IF(G23>0,1,0)
+  I24 : 0                                                  | =IF(J23>0,1,0)
+  L24 : 0                                                  | =IF(M23>0,1,0)
+  O24 : 0                                                  | =IF(P23>0,1,0)
+  R24 : 0                                                  | =IF(S23>0,1,0)
+  U24 : 0                                                  | =IF(V23>0,1,0)
+  X24 : 0                                                  | =IF(Y23>0,1,0)
+  AA24: 0                                                  | =IF(AB23>0,1,0)
+  AD24: 0                                                  | =IF(AE23>0,1,0)
+  AG24: 0                                                  | =IF(AH23>0,1,0)
+  I25 : Precisión mística                                  | 
+  R25 : Conjuro especializado Nv 50                        | 
+  AA25: Conjuro especializado Nv 80                        | 
+  F26 : Erudición defensiva                                | 
+  L26 : Área potenciada                                    | 
+  X26 : Doble conjuro                                      | 
+  AD26: Enlazar conjuros                                   | 
+  C28 : Escudos potenciados                                | 
+  I28 : Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!K25),"","Nv "&Metamagia!K25)
+  R28 : Nv 2                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!T25),"","Nv "&Metamagia!T25)
+  AA28: Nv 8                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AC25),"","Nv "&Metamagia!AC25)
+  AG28: Romper resistencias                                | 
+  F29 : Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!H26),"","Nv "&Metamagia!H26)
+  I29 : 0                                                  | =IF(J28>0,1,0)
+  L29 : Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!N26),"","Nv "&Metamagia!N26)
+  R29 : 0                                                  | =IF(S28>0,1,0)
+  X29 : Nv 7                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!Z26),"","Nv "&Metamagia!Z26)
+  AA29: 0                                                  | =IF(AB28>0,1,0)
+  AD29: Nv 8                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AF26),"","Nv "&Metamagia!AF26)
+  F30 : 0                                                  | =IF(G29>0,1,0)
+  I30 : Erudición ofensiva                                 | 
+  L30 : 0                                                  | =IF(M29>0,1,0)
+  X30 : 0                                                  | =IF(Y29>0,1,0)
+  AA30: Conjuro innato superior                            | 
+  AD30: 0                                                  | =IF(AE29>0,1,0)
+  C31 : Nv 4                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!E28),"","Nv "&Metamagia!E28)
+  AG31: Nv 4                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AI28),"","Nv "&Metamagia!AI28)
+  C32 : 0                                                  | =IF(D31>0,1,0)
+  AG32: 0                                                  | =IF(AH31>0,1,0)
+  F33 : Doble daño                                         | 
+  I33 : Nv 7                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!K30),"","Nv "&Metamagia!K30)
+  X33 : Alta Magia                                         | 
+  AA33: Nv 9                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AC30),"","Nv "&Metamagia!AC30)
+  I34 : 0                                                  | =IF(J33>0,1,0)
+  AA34: 0                                                  | =IF(AB33>0,1,0)
+  C35 : Erudición defensiva                                | 
+  P35 : Nivel de Magia                                     | 
+  AG35: Conjuro especializado Nv 70                        | 
+  F36 : Nv 10                                              | =IF(AND($T$12,PDs!$R$17>=Metamagia!H33),"","Nv "&Metamagia!H33)
+  P36 : Nivel Máximo                                       | 
+  R36 : Nivel Usado                                        | 
+  T36 : Metamagia                                          | 
+  X36 : Nv 10                                              | =IF(AND($T$12,PDs!$R$17>=Metamagia!Z33),"","Nv "&Metamagia!Z33)
+  F37 : 0                                                  | =IF(G36>0,1,0)
+  L37 : Mantenimiento añadido                              | 
+  P37 : 0                                                  | =Místicos!$C$12
+  R37 : 0                                                  | =Místicos!$E$12
+  T37 : 0                                                  | =D23+D31+D38+D45+D53+G14+G23+G29+G36+G47+G53+G62+J13+J18+J23+J28+J33+J43+J48+J53
+  X37 : 0                                                  | =IF(Y36>0,1,0)
+  AD37: Zeón ilimitado                                     | 
+  C38 : Nv 5                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!E35),"","Nv "&Metamagia!E35)
+  AG38: Nv 5                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AI35),"","Nv "&Metamagia!AI35)
+  C39 : 0                                                  | =IF(D38>0,1,0)
+  AG39: 0                                                  | =IF(AH38>0,1,0)
+  I40 : Doble conjuro innato                               | 
+  L40 : Nv 10                                              | =IF(AND($T$12,PDs!$R$17>=Metamagia!N37),"","Nv "&Metamagia!N37)
+  AA40: Avatar                                             | 
+  AD40: Nv 10                                              | =IF(AND($T$12,PDs!$R$17>=Metamagia!AF37),"","Nv "&Metamagia!AF37)
+  L41 : 0                                                  | =IF(M40>0,1,0)
+  AD41: 0                                                  | =IF(AE40>0,1,0)
+  C42 : Forzar velocidad                                   | 
+  AG42: Proyección mágica determinada                      | 
+  I43 : Nv 7                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!K40),"","Nv "&Metamagia!K40)
+  AA43: Nv 9                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AC40),"","Nv "&Metamagia!AC40)
+  F44 : Control del espacio                                | 
+  I44 : 0                                                  | =IF(J43>0,1,0)
+  L44 : Bucle existencial                                  | 
+  X44 : Regeneración zeónica avanzada                      | 
+  AA44: 0                                                  | =IF(AB43>0,1,0)
+  AD44: Proyección mágica determinada                      | 
+  C45 : Nv 2                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!E42),"","Nv "&Metamagia!E42)
+  I45 : Bucle existencial                                  | 
+  R45 : Forzar velocidad                                   | 
+  AA45: Elevación                                          | 
+  AG45: Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AI42),"","Nv "&Metamagia!AI42)
+  C46 : 0                                                  | =IF(D45>0,1,0)
+  AG46: 0                                                  | =IF(AH45>0,1,0)
+  F47 : Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!H44),"","Nv "&Metamagia!H44)
+  L47 : Nv 9                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!N44),"","Nv "&Metamagia!N44)
+  X47 : Nv 8                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!Z44),"","Nv "&Metamagia!Z44)
+  AD47: Nv 10                                              | =IF(AND($T$12,PDs!$R$17>=Metamagia!AF44),"","Nv "&Metamagia!AF44)
+  F48 : 0                                                  | =IF(G47>0,1,0)
+  I48 : Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!K45),"","Nv "&Metamagia!K45)
+  L48 : 0                                                  | =IF(M47>0,1,0)
+  R48 : Nv 2                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!T45),"","Nv "&Metamagia!T45)
+  X48 : 0                                                  | =IF(Y47>0,1,0)
+  AA48: Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AC45),"","Nv "&Metamagia!AC45)
+  AD48: 0                                                  | =IF(AE47>0,1,0)
+  I49 : 0                                                  | =IF(J48>0,1,0)
+  R49 : 0                                                  | =IF(S48>0,1,0)
+  AA49: 0                                                  | =IF(AB48>0,1,0)
+  C50 : Sentir la magia                                    | 
+  F50 : Transmisión de magia                               | 
+  I50 : Magia vital                                        | 
+  L50 : Aguante al daño sobrenatural                       | 
+  O50 : Magia oculta                                       | 
+  R50 : Proyección mágica determinada                      | 
+  U50 : Proyección mágica determinada                      | 
+  X50 : Magia combinada                                    | 
+  AA50: Proyección mágica determinada                      | 
+  AD50: Efectos persistentes                               | 
+  AG50: Explotación de la energía física                   | 
+  F53 : Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!H50),"","Nv "&Metamagia!H50)
+  I53 : Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!K50),"","Nv "&Metamagia!K50)
+  L53 : Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!N50),"","Nv "&Metamagia!N50)
+  R53 : Nv 5                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!T50),"","Nv "&Metamagia!T50)
+  U53 : Nv 4                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!W50),"","Nv "&Metamagia!W50)
+  X53 : Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!Z50),"","Nv "&Metamagia!Z50)
+  AA53: Nv 6                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AC50),"","Nv "&Metamagia!AC50)
+  AD53: Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AF50),"","Nv "&Metamagia!AF50)
+  AG53: Nv 3                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!AI50),"","Nv "&Metamagia!AI50)
+  C54 : 0                                                  | =IF(D53>0,1,0)
+  F54 : 0                                                  | =IF(G53>0,1,0)
+  I54 : 0                                                  | =IF(J53>0,1,0)
+  L54 : 0                                                  | =IF(M53>0,1,0)
+  O54 : 0                                                  | =IF(P53>0,1,0)
+  R54 : 0                                                  | =IF(S53>0,1,0)
+  U54 : 0                                                  | =IF(V53>0,1,0)
+  X54 : 0                                                  | =IF(Y53>0,1,0)
+  AA54: 0                                                  | =IF(AB53>0,1,0)
+  AD54: 0                                                  | =IF(AE53>0,1,0)
+  AG54: 0                                                  | =IF(AH53>0,1,0)
+  I55 : Control de la energía                              | 
+  R55 : Regeneración zeónica avanzada                      | 
+  AA55: Proyección mágica determinada                      | 
+  R58 : Nv 5                                               | =IF(AND($T$12,PDs!$R$17>=Metamagia!T55),"","Nv "&Metamagia!T55)
+  F59 : Seguridad defensiva                                | 
+  I59 : 0                                                  | =IF(J58>0,1,0)
+  L59 : Forzar velocidad                                   | 
+  R59 : 0                                                  | =IF(S58>0,1,0)
+  X59 : Regeneración zeónica avanzada                      | 
+  AA59: 0                                                  | =IF(AB58>0,1,0)
+  AD59: Explotación de la energía física                   | 
+  I60 : Magia vital                                        | 
+  AA60: Proyección mágica determinada                      | 
+  F63 : 0                                                  | =IF(G62>0,1,0)
+  L63 : 0                                                  | =IF(M62>0,1,0)
+  X63 : 0                                                  | =IF(Y62>0,1,0)
+  AD63: 0                                                  | =IF(AE62>0,1,0)
+  I64 : 0                                                  | =IF(J63>0,1,0)
+  AA64: 0                                                  | =IF(AB63>0,1,0)
+
+# PERSONALIZACION (A1:Q22)
+  r 3: ['Personalización: Ventajas y creación']
+  r 6: ['Nivel sobrenatural de la campaña', 'No aplicar', 'Opciones de ajuste de nivel (No oficial)']
+  r 9: ['Criatura con PCs', 'No', 'Ventajas en Secundarias']
+  r10: ['Ventaja', 'Libres', 'Habilidad 1', 'Habilidad 2', 'Habilidad 3']
+  r11: ['Raíces culturales', 'Apto en m. (1)', 0]
+  r12: ['Aplicar bonos:', 'No', 'Apto en m. (2)', 0]
+  r13: ['Región no definida', 'Clase social no definida', 'Apr. innato (1)', 0]
+  r14: ['Apr. innato (2)', 0]
+  r15: ['Apr. innato (3)', 0]
+  r18: ['R. culturales pers.\n(Región / Clase)']
+  r21: ['Suma total', 0]
+
+# MAGIC VIAS/SUBVIAS (Tablas 1070..1136)
+  r1070: ['Mors: Límite de la Muerte', 20, 'Recuperación de 1 punto de Ki por cada enemigo muerto. Máximo de 10 puntos de Ki por asalto.']
+  r1071: ['Terminus: Límite de Fin', 10, 'Recuperación de 30 puntos de Ki cuando sus PVs pasen a ser negativos. Una vez al día.']
+  r1073: ['Especialización Conjurador', 'Teoremas de Magia', 'Magia Natural', 'Especialidad', 'Tipos Conjuros', 'Tabla 57: Selección de conjuros (Pag. 115)']
+  r1074: ['Especialidad']
+  r1075: ['Luz', 'General', 'Dificutad base', 'Creador', 'Ataque', 'Nivel conjuro']
+  r1076: ['Oscuridad', 'Onmyodo', 'Destructor', 'Defensa', 2]
+  r1077: ['Aire', 'Vodoun', 'Nv. Efecto', 'Control POD', 'Transmutador', 'Anímico', 12]
+  r1078: ['Agua', 'Shamanica', 1, 14, 'Controlador', 'Efecto', 22]
+  r1079: ['Fuego', 'Magia Natural', 2, 18, 'Animista', 'Automático', 32]
+  r1080: ['Tierra', 3, 24, 'Sanador', 'Detección', 42]
+  r1081: ['Invocador', 4, 30, 'Ilusionista', 52]
+  r1082: [5, 36, 'Elementalista', 62]
+  r1083: ['Vías y Subvías', 'Elementalista (Aire)', 72]
+  r1084: ['Elementalista (Agua)', 82]
+  r1085: ['Luz', 'Elementalista (Fuego)', 92]
+  r1086: ['Oscuridad', 'Elementalista (Tierra)']
+  r1087: ['Fuego', 'Vías']
+  r1088: ['Agua', 'Tipo', 'Vías opuestas', 'Con. Natural', 'Orden', 'Mult. Coste', 'ACT', 'ACT Índice']
+  r1089: ['Aire', 'Luz', 'Mayor', 'Oscuridad, Nigromancia', 0, 999, 1]
+  r1090: ['Tierra', 'Oscuridad', 'Mayor', 'Luz, Nigromancia', 0, 999, 1]
+  r1091: ['Creación', 'Fuego', 'Menor', 'Agua, Nigromancia', 0, 999, 1]
+  r1092: ['Destrucción', 'Agua', 'Menor', 'Fuego, Nigromancia', 0, 999, 1]
+  r1093: ['Esencia', 'Aire', 'Menor', 'Tierra, Nigromancia', 0, 999, 1]
+  r1094: ['Ilusión', 'Tierra', 'Menor', 'Aire, Nigromancia', 0, 999, 1]
+  r1095: ['Nigromancia', 'Creación', 'Mayor', 'Destrucción, Nigromancia', 0, 999, 1]
+  r1096: ['Libre Acceso', 'Destrucción', 'Mayor', 'Creación, Nigromancia', 0, 999, 1]
+  r1097: ['Caos', 'Esencia', 'Menor', 'Ilusión, Nigromancia', 0, 999, 1]
+  r1098: ['Guerra', 'Ilusión', 'Menor', 'Esencia, Nigromancia', 0, 999, 1]
+  r1099: ['Literae', 'Nigromancia', 'Mayor', 'Luz, Oscuridad, Fuego, Agua, Aire, Tierra, Creación, Destrucción, Esencia, Ilusión', 0, 999, 1]
+  r1100: ['Muerte', 'Libre', 'Texto ACT', 0]
+  r1101: ['Musical']
+  r1102: ['Nobleza', 'Tabla de Magia Innata', 'Tabla de Des. Elemental', 'Tabla de Mejora de Pot. Psi.']
+  r1103: ['Paz', 'ACT', 'Potencial', 'Vía', 'Ventajas', 'Penalizada', 'CVs', 'Bonus P. Psi']
+  r1104: ['Pecado', 0, 0, 'Agua', 0, 0, 1, 10]
+  r1105: ['Conocimiento', 10, 10, 'Aire', 0, 0, 3, 20]
+  r1106: ['Sangre', 55, 20, 'Creación', 0, 0, 6, 30]
+  r1107: ['Sueños', 75, 30, 'Destrucción', 0, 0, 10, 40]
+  r1108: ['Tiempo', 95, 40, 'Esencia', 0, 0, 15, 50]
+  r1109: ['Umbral', 115, 50, 'Fuego', 0, 0, 21, 60]
+  r1110: ['Vacío', 135, 60, 'Ilusión', 0, 0, 28, 70]
+  r1111: [155, 70, 'Luz', 0, 0, 36, 80]
+  r1112: [185, 80, 'Nigromancia', 0, 0, 45, 90]
+  r1113: [200, 90, 'Oscuridad', 0, 0, 55, 100]
+  r1114: ['Tierra', 0, 0]
+  r1115: ['Todas', 0, '-']
+  r1117: ['Sub-vías', 'Total ', 'Subvías permitidas']
+  r1118: ['Vías prohibidas', 'Luz']
+  r1119: ['Caos', 'Nigromancia', 'Ilusión', 'Esencia', 'Fuego', 'Tierra', 'Agua', 'NigromanciaIlusiónEsenciaFuegoTierraAgua', '> PERMITIDAS']
+  r1120: ['Conocimiento', 'Destrucción', 'Tierra', 'Fuego', 'Ilusión', 'DestrucciónTierraFuegoIlusión', 'Caos']
+  r1121: ['Guerra', 'Esencia', 'Aire', 'Luz', 'Agua', 'Ilusión', 'Creación', 'EsenciaAireLuzAguaIlusiónCreación', 'Conocimiento']
+  r1122: ['Literae', 'Nigromancia', 'Destrucción', 'Esencia', 'Fuego', 'Aire', 'Tierra', 'NigromanciaDestrucciónEsenciaFuegoAireTierra', 'Literae']
+  r1123: ['Muerte', 'Creación', 'Luz', 'Esencia', 'Tierra', 'Agua', 'Aire', 'Ilusión', 'CreaciónLuzEsenciaTierraAguaAireIlusión', 'Musical']
+  r1124: ['Musical', 'Destrucción', 'Fuego', 'Tierra', 'Nigromancia', 'DestrucciónFuegoTierraNigromancia', 'Nobleza']
+  r1125: ['Nobleza', 'Creación', 'Destrucción', 'Esencia', 'Fuego', 'Nigromancia', 'CreaciónDestrucciónEsenciaFuegoNigromancia', 'Paz']
+  r1126: ['Paz', 'Destrucción', 'Oscuridad', 'Fuego', 'Nigromancia', 'Ilusión', 'DestrucciónOscuridadFuegoNigromanciaIlusión', 'Sueños']
+  r1127: ['Pecado', 'Luz', 'Esencia', 'Ilusión', 'Tierra', 'Agua', 'LuzEsenciaIlusiónTierraAgua', 'Tiempo']
+  r1128: ['Sangre', 'Luz', 'Ilusión', 'Fuego', 'Aire', 'Tierra', 'LuzIlusiónFuegoAireTierra', '> PROHIBIDAS']
+  r1129: ['Sueños', 'Creación', 'Destrucción', 'Agua', 'Tierra', 'Fuego', 'CreaciónDestrucciónAguaTierraFuego', 'Guerra']
+  r1130: ['Tiempo', 'Nigromancia', 'Agua', 'Tierra', 'Fuego', 'Aire', 'Esencia', 'Ilusión', 'NigromanciaAguaTierraFuegoAireEsenciaIlusión', 'Muerte']
+  r1131: ['Umbral', 'Luz', 'Esencia', 'Agua', 'Creación', 'Destrucción', 'LuzEsenciaAguaCreaciónDestrucción', 'Pecado']
+  r1132: ['Vacío', 'Luz', 'Creación', 'Tierra', 'Fuego', 'Esencia', 'Ilusión', 'LuzCreaciónTierraFuegoEsenciaIlusión', 'Sangre']
+  r1133: ['Umbral']
+  r1134: ['Vacío']

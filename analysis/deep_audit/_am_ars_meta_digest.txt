@@ -1,0 +1,196 @@
+# === ALL 88 ARTES MARCIALES PREREQ FORMULAS ===
+r851 | Aikido (Base)                  | cm=10 | Z==IF(T.Manos_final<20,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H851,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I851,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J851,50)
+r852 | Aikido (Avanzado)              | cm=10 | Z==IF(OR(T.Manos_final<40,AA852<100,MAX(AB852,AC852)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H852,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I852,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J852,50)
+r853 | Aikido (Supremo)               | cm=10 | Z==IF(OR(T.Manos_final<80,AA853<100,MAX(AB853,AC853)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H853,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I853,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J853,50)
+r854 | Boxeo (Base)                   | cm=10 | Z==IF(OR(P.Fuerza_final<30),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H854,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I854,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J854,50)
+r855 | Boxeo (Avanzado)               | cm=20 | Z==IF(OR(P.Fuerza_final<60,AA855<120,MAX(AB855,AC855)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H855,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I855,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J855,50)
+r856 | Boxeo (Supremo)                | cm=30 | Z==IF(OR(P.Fuerza_final<120,AA856<200,MAX(AB856,AC856)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H856,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I856,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J856,50)
+r857 | Capoeira (Base)                | cm=20 | Z==IF(OR(Baile_final<20,Baile_final="-"),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H857,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I857,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J857,50)
+r858 | Capoeira (Avanzado)            | cm=20 | Z==IF(OR(Baile_final<40,Baile_final="-",AB858<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H858,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I858,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J858,50)
+r859 | Capoeira (Supremo)             | cm=20 | Z==IF(OR(Baile_final<120,Baile_final="-",AB859<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H859,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I859,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J859,50)
+r860 | Grappling (Base)               | cm=10 | Z==IF(P.Fuerza_final<20,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H860,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I860,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J860,50)
+r861 | Grappling (Avanzado)           | cm=20 | Z==IF(OR(P.Fuerza_final<40,AA861<130),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H861,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I861,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J861,50)
+r862 | Grappling (Supremo)            | cm=20 | Z==IF(OR(P.Fuerza_final<120,AA862<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H862,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I862,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J862,50)
+r863 | Kardad (Base)                  | cm=10 | Z==IF(OR(T.Manos_final<20,Atletismo_final<40),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H863,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I863,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J863,50)
+r864 | Kardad (Avanzado)              | cm=20 | Z==IF(OR(T.Manos_final<40,Atletismo_final<60,MAX(AB864,AC864)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H864,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I864,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J864,50)
+r865 | Kardad (Supremo)               | cm=30 | Z==IF(OR(T.Manos_final<100,Atletismo_final<120,MAX(AB865,AC865)<130),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H865,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I865,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J865,50)
+r866 | Kempo (Base)                   | cm=10 | Z=- | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H866,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I866,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J866,50)
+r867 | Kempo (Avanzado)               | cm=20 | Z==IF(OR(AA867<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H867,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I867,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J867,50)
+r868 | Kempo (Supremo)                | cm=20 | Z==IF(OR(AA868<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H868,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I868,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J868,50)
+r869 | Kuan (Base)                    | cm=10 | Z==IF(T.Manos_final<40,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H869,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I869,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J869,50)
+r870 | Kuan (Avanzado)                | cm=20 | Z==IF(OR(T.Manos_final<60,MAX(AB870,AC870)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H870,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I870,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J870,50)
+r871 | Kuan (Supremo)                 | cm=20 | Z==IF(OR(T.Manos_final<140,MAX(AB871,AC871)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H871,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I871,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J871,50)
+r872 | Kung Fu (Base)                 | cm=20 | Z==IF(OR(Acrobacias_final<20,Estilo_final<10,T.Manos_final<20),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H872,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I872,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J872,50)
+r873 | Kung Fu (Avanzado)             | cm=20 | Z==IF(OR(Acrobacias_final<40,Estilo_final<20,T.Manos_final<40,AA873<120,MAX(AB873,AC873)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H873,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I873,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J873,50)
+r874 | Kung Fu (Supremo)              | cm=20 | Z==IF(OR(Acrobacias_final<120,Estilo_final<100,T.Manos_final<120,AA874<200,MAX(AB874,AC874)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H874,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I874,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J874,50)
+r875 | Lama (Base)                    | cm=10 | Z==IF(Estilo_final<20,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H875,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I875,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J875,50)
+r876 | Lama (Avanzado)                | cm=20 | Z==IF(OR(Estilo_final<40,MAX(AB876,AC876)<130),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H876,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I876,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J876,50)
+r877 | Lama (Supremo)                 | cm=20 | Z==IF(OR(Estilo_final<80,MAX(AB877,AC877)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H877,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I877,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J877,50)
+r878 | Malla-yuddha (Base)            | cm=20 | Z==IF(T.Manos_final<20,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H878,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I878,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J878,50)
+r879 | Malla-yuddha (Avanzado)        | cm=30 | Z==IF(OR(T.Manos_final<40,MAX(AB879,AC879)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H879,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I879,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J879,50)
+r880 | Malla-yuddha (Supremo)         | cm=40 | Z==IF(OR(T.Manos_final<100,AC880<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H880,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I880,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J880,50)
+r881 | Moai Thai (Base)               | cm=20 | Z==IF(P.Fuerza_final<30,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H881,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I881,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J881,50)
+r882 | Moai Thai (Avanzado)           | cm=20 | Z==IF(OR(P.Fuerza_final<40,AA882<130),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H882,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I882,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J882,50)
+r883 | Moai Thai (Supremo)            | cm=20 | Z==IF(OR(P.Fuerza_final<160,AA883<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H883,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I883,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J883,50)
+r884 | Pankration (Base)              | cm=20 | Z==IF(OR(Atletismo_final<30,P.Fuerza_final<30),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H884,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I884,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J884,50)
+r885 | Pankration (Avanzado)          | cm=20 | Z==IF(OR(Atletismo_final<50,P.Fuerza_final<50,AA885<110,MAX(AB885,AC885)<110),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H885,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I885,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J885,50)
+r886 | Pankration (Supremo)           | cm=20 | Z==IF(OR(Atletismo_final<50,P.Fuerza_final<120,AA886<110,MAX(AB886,AC886)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H886,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I886,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J886,50)
+r887 | Sambo (Base)                   | cm=10 | Z=- | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H887,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I887,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J887,50)
+r888 | Sambo (Avanzado)               | cm=20 | Z==IF(OR(AA888<130),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H888,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I888,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J888,50)
+r889 | Sambo (Supremo)                | cm=30 | Z==IF(OR(AA889<200,MAX(AB889,AC889)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H889,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I889,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J889,50)
+r890 | Shotokan (Base)                | cm=20 | Z=- | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H890,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I890,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J890,50)
+r891 | Shotokan (Avanzado)            | cm=30 | Z==IF(OR(AA891<120,MAX(AB891,AC891)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H891,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I891,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J891,50)
+r892 | Shotokan (Supremo)             | cm=50 | Z==IF(OR(AA892<200,MAX(AB892,AC892)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H892,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I892,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J892,50)
+r893 | Soo Bahk (Base)                | cm=10 | Z==IF(Advertir_final<50,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H893,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I893,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J893,50)
+r894 | Soo Bahk (Avanzado)            | cm=20 | Z==IF(OR(Advertir_final<90,MAX(AB894,AC894)<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H894,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I894,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J894,50)
+r895 | Soo Bahk (Supremo)             | cm=30 | Z==IF(OR(Advertir_final<120,Acrobacias_final<60,MAX(AB895,AC895)<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H895,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I895,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J895,50)
+r896 | Tae Kwon Do (Base)             | cm=10 | Z=- | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H896,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I896,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J896,50)
+r897 | Tae Kwon Do (Avanzado)         | cm=20 | Z==IF(OR(AA897<130,MAX(AB897,AC897)<100),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H897,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I897,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J897,50)
+r898 | Tae Kwon Do (Supremo)          | cm=20 | Z==IF(OR(AA898<200,MAX(AB898,AC898)<100),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H898,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I898,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J898,50)
+r899 | Tai Chi (Base)                 | cm=20 | Z=- | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H899,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I899,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J899,50)
+r900 | Tai Chi (Avanzado)             | cm=20 | Z==IF(OR(NOT(UsodelKi)),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H900,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I900,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J900,50)
+r901 | Tai Chi (Supremo)              | cm=20 | Z==IF(OR(NOT(UsodelKi),NOT(Usodelaenergíanecesaria),AA901<180,MAX(AB901,AC901)<180),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H901,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I901,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J901,50)
+r902 | Xing Quan (Base)               | cm=10 | Z==IF(T.Manos_final<20,"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H902,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I902,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J902,50)
+r903 | Xing Quan (Avanzado)           | cm=20 | Z==IF(OR(T.Manos_final<50,Turno_SinArmas_final-IFERROR(VLOOKUP(Combate!E20,Tablas!AC590:AF594,3,FALSE),0)<100,AA903<120),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H903,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I903,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J903,50)
+r904 | Xing Quan (Supremo)            | cm=30 | Z==IF(OR(T.Manos_final<100,Turno_SinArmas_final-IFERROR(VLOOKUP(Combate!E20,Tablas!AC590:AF594,3,FALSE),0)<120,AA904<200),"NO","-") | AA==HA_final-PDs!$X$25+MIN(PDs!$X$25+H$940-H904,50) | AB==HE_final-PDs!$X$27+MIN(PDs!$X$27+I$940-I904,50) | AC==HP_final-PDs!$X$26+MIN(PDs!$X$26+J$940-J904,50)
+r906 | Asakusen (Base)                | cm=0 | Z==IF(OR(AA906<160,MAX(AB906,AC906)<160,$Y$873=0),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E37FD0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70070> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E700D0>
+r907 | Asakusen (Arcano)              | cm=0 | Z==IF(OR(AA907<280,MAX(AB907,AC907)<280,$Y$874=0,NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70130> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70190> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E701F0>
+r908 | Dumah (Base)                   | cm=0 | Z==IF(OR(NOT(OR($Y$867=1,$Y$858=1)),NOT(Extrusióndepresencia)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70250> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E702B0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70310>
+r909 | Dumah (Arcano)                 | cm=0 | Z==IF(OR(NOT(OR($Y$868=1,$Y$859=1)),NOT(Extrusióndepresencia),NOT(Inhumanidad),AA909<280),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70370> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E703D0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70430>
+r910 | Emp (Base)                     | cm=0 | Z==IF(OR(NOT(OR($Y$867=1,$Y$869=1,$Y$879=1)),AA910<200),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70490> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E704F0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70550>
+r911 | Emp (Arcano)                   | cm=0 | Z==IF(OR(NOT(OR($Y$868=1,$Y$871=1,$Y$880=1)),AA911<280,MAX(AB911,AC911)<260),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E705B0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70610> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70670>
+r912 | Enuth (Base)                   | cm=0 | Z==IF(OR(NOT(OR($Y$888=1,$Y$891=1)),AA912<160,MAX(AB912,AC912)<160),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E706D0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70730> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70790>
+r913 | Enuth (Arcano)                 | cm=0 | Z==IF(OR(NOT(OR($Y$889=1,$Y$892=1)),AA913<280,MAX(AB913,AC913)<280,NOT(Inhumanidad),NOT(Erudición)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E707F0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70850> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E708B0>
+r914 | Exelion (Base)                 | cm=40 | Z==IF(OR(NOT(OR($Y$864=1,$Y$900=1)),AA914<200,NOT(Extensióndelauraalarma)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70A90> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70AF0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70B50>
+r915 | Exelion (Arcano)               | cm=40 | Z==IF(OR(NOT(OR($Y$865=1,$Y$901=1)),AA915<300,NOT(Extensióndelauraalarma),NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70BB0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70C10> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70C70>
+r916 | Godhand (Base)                 | cm=0 | Z==IF(OR(NOT(OR($Y$855=1,$Y$891=1)),AA916<200),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70CD0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70D30> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70D90>
+r917 | Godhand (Arcano)               | cm=0 | Z==IF(OR(NOT(OR($Y$856=1,$Y$892=1)),AA917<300,NOT(Extrusióndepresencia),NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70DF0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70E50> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70EB0>
+r918 | Hakyoukuken (Base)             | cm=0 | Z==IF(OR(NOT(OR($Y$882=1,$Y$891=1)),AA918<200),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70F10> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70F70> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E70FD0>
+r919 | Hakyoukuken (Arcano)           | cm=0 | Z==IF(OR(NOT(OR($Y$883=1,$Y$892=1)),AA919<300,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71030> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71090> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E710F0>
+r920 | Hanja (Base)                   | cm=0 | Z==IF(OR($Y$894=0,Advertir_final<200,MAX(AB920,AC920)<200,NOT(DeteccióndelKi)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71150> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E711B0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71210>
+r921 | Hanja (Arcano)                 | cm=0 | Z==IF(OR($Y$895=0,Advertir_final<240,MAX(AB921,AC921)<300,NOT(Inhumanidad),NOT(Erudición)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71270> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E712D0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71330>
+r922 | Lama Tsu (Base)                | cm=0 | Z==IF(OR($Y$876=0,Estilo_final<120,MAX(AB922,AC922)<220,NOT(DeteccióndelKi)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71390> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E713F0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71480>
+r923 | Lama Tsu (Arcano)              | cm=0 | Z==IF(OR($Y$877=0,Estilo_final<140,MAX(AB923,AC923)<300,NOT(DeteccióndelKi),NOT(Erudición)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E714E0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71540> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E715A0>
+r924 | Melkaiah (Base)                | cm=0 | Z==IF(OR(NOT(OR($Y$861=1,$Y$885=1)),AA924<160,MAX(AB924,AC924)<160,NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71600> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71660> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E716C0>
+r925 | Melkaiah (Arcano)              | cm=0 | Z==IF(OR(NOT(OR($Y$862=1,$Y$886=1)),AA925<260,MAX(AB925,AC925)<260,NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71720> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71780> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E717E0>
+r926 | Mushin (Base)                  | cm=0 | Z==IF(OR(NOT(OR($Y$873=1,$Y$903=1)),Medicina_final="-",NOT(OR(Medicina_final>=100,AND(PDs!I152="Anatomía",Medicina_final>=60))),AA926<200),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71840> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E718A0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71900>
+r927 | Mushin (Arcano)                | cm=0 | Z==IF(OR(NOT(OR($Y$874=1,$Y$904=1)),Medicina_final="-",NOT(OR(Medicina_final>=120,AND(PDs!I152="Anatomía",Medicina_final>=80))),AA927<300,NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71960> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E719C0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71A20>
+r928 | Rex Frame (Base)               | cm=0 | Z==IF(OR(NOT(OR($Y$882=1,$Y$879=1)),MAX(AB928,AC928)<200,NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71A80> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71AE0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71B40>
+r929 | Rex Frame (Arcano)             | cm=0 | Z==IF(OR(NOT(OR($Y$883=1,$Y$880=1)),MAX(AB929,AC929)<300,NOT(Zen)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71BA0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71C00> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71C60>
+r930 | Selene (Base)                  | cm=0 | Z==IF(OR($Y$852=0,MAX(AB930,AC930)<200),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71CF0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71D20> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71D80>
+r931 | Selene (Arcano)                | cm=0 | Z==IF(OR($Y$853=0,MAX(AB931,AC931)<300,NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71DE0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71E40> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71EA0>
+r932 | Seraphite (Base)               | cm=0 | Z==IF(OR(NOT(OR($Y$891=1,$Y$867=1)),AA932<180,NOT(Extrusióndepresencia)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71F00> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71F60> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E71FC0>
+r933 | Seraphite (Arcano)             | cm=0 | Z==IF(OR(NOT(OR($Y$892=1,$Y$868=1)),AA933<280,NOT(Extrusióndepresencia)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72020> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72080> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E720E0>
+r934 | Shephon (Base)                 | cm=0 | Z==IF(OR(NOT(OR($Y$852=1,$Y$870=1)),MAX(AC934,AB934)<200,NOT(UsodelKi)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72140> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E721A0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72200>
+r935 | Shephon (Arcano)               | cm=0 | Z==IF(OR(NOT(OR($Y$853=1,$Y$871=1)),MAX(AB935,AC935)<300,NOT(UsodelKi)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72260> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E722F0> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72350>
+r936 | Suyanta (Base)                 | cm=0 | Z==IF(OR($Y$900=0,AA936<200,NOT(Extrusióndepresencia)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E723B0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72410> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72470>
+r937 | Suyanta (Arcano)               | cm=0 | Z==IF(OR($Y$901=0,AA937<300,NOT(Extrusióndepresencia),NOT(Inhumanidad)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E724D0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72530> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72590>
+r938 | Velez (Base)                   | cm=0 | Z==IF(OR(NOT(OR($Y$873=1,$Y$900=1)),NOT(Extrusióndepresencia)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E725F0> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72650> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E726B0>
+r939 | Velez (Arcano)                 | cm=0 | Z==IF(OR(NOT(OR($Y$874=1,$Y$901=1)),AA939<280,NOT(Extrusióndepresencia)),"NO","-") | AA=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72710> | AB=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E72770> | AC=<openpyxl.worksheet.formula.ArrayFormula object at 0x0000023265E727D0>
+
+# === ALL 42 ARS MAGNUS PREREQ FORMULAS ===
+r 986 | Berserker                              | pd=30 cm=10 | I=-
+r 987 | Yuuse Batojutsu                        | pd=20 cm=10 | I==IF(COUNTIF(PDs!$E$49:$H$58,Tablas!$R$947)>0,"-","NO")
+r 988 | Kiai                                   | pd=10 cm=10 | I==IF(OR(NOT(UsodelKi),Tablas!$Y$852+Tablas!$Y$855+Tablas!$Y$858+Tablas!$Y$861+Tablas!$Y$864+Tablas!$Y$867+Tablas!$Y$870+Tablas!$Y$873+Tablas!$Y$876+Tablas!$Y$879+Tablas!$Y$882+Tablas!$Y$885+Tablas!$Y$888+Tablas!$Y$891+Tablas!$Y$894+Tablas!$Y$897+Tablas!$Y$900+Tablas!$Y$903=0),"NO","-")
+r 989 | Guardián                               | pd=40 cm=10 | I==IF(Advertir_final<50,"NO","-")
+r 990 | Ataque Final                           | pd=30 cm=10 | I=-
+r 991 | Maniobra Especial                      | pd=30 cm=10 | I=-
+r 993 | Ashuriam: Asalto Dimensional           | pd=80 cm=80 | I==IF(OR(MAX(HA_final,HA_SinArmas)<220,NOT(Usodelaenergíanecesaria),NOT(Zen),POD<11),"NO","-")
+r 994 | Agnitum: Ojo Absoluto                  | pd=30 cm=30 | I==IF(OR(MAX(HA_final,HA_SinArmas)<180,NOT(Erudición),PER<11),"NO","-")
+r 995 | Caos Meister: Control del Caos         | pd=80 cm=100 | I==IF(OR(MAX(HA_final,HA_SinArmas)<250,MAX(HD_final,HD_SinArmas)<250,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad),POD<11),"NO","-")
+r 996 | Etherial: Ataques Infinitos            | pd=40 cm=40 | I==IF(MAX(HA_final,HA_SinArmas)<200,"NO","-")
+r 997 | Haima: Sombra de Sangre                | pd=30 cm=30 | I==IF(OR(MAX(HD_final,HD_SinArmas)<200,$P$252=0,VOL<10),"NO","-")
+r 998 | Magnum: Liberación de Poder            | pd=30 cm=50 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Extensióndelauraalarma)),"NO","-")
+r 999 | Infinium: Fluctuación del Espacio      | pd=40 cm=40 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Inhumanidad),AGI<11),"NO","-")
+r1000 | Matrix: División Existencial           | pd=50 cm=50 | I==IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,NOT(MultdeCuerpos)),"NO","-")
+r1001 | Mundus: Control del Entorno            | pd=30 cm=50 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(MovimientodeMasas),NOT(Inhumanidad)),"NO","-")
+r1002 | Raikou: Hoja Relámpago                 | pd=60 cm=60 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Inhumanidad),AGI<10,DES<10),"NO","-")
+r1003 | Rem: Los Ojos del Destino              | pd=40 cm=60 | I==IF(OR(MAX(HA_final,HA_SinArmas)<180,MAX(HD_final,HD_SinArmas)<180,NOT(Erudición),PER<10),"NO","-")
+r1004 | Samiel: Retribución Final              | pd=60 cm=60 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Inhumanidad)),"NO","-")
+r1005 | Shinkyou: La Posición Espejo           | pd=60 cm=80 | I==IF(OR(MAX(HD_final,HD_SinArmas)<250,PER<10),"NO","-")
+r1006 | Summun: Acumulación de Energía         | pd=30 cm=30 | I==IF(OR(MAX(HA_final,HA_SinArmas)<180,DES<11),"NO","-")
+r1007 | Transformación: El Despertar           | pd=50 cm=50 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Inhumanidad)),"NO","-")
+r1008 | Transformación: Poder Físico           | pd=30 cm=50 | I==IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),"NO","-")
+r1009 | Transformación: Eliodón                | pd=20 cm=40 | I==IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,Tablas!$P$248+Tablas!$P$249+Tablas!$P$250=0),"NO","-")
+r1010 | Transformación: Ruptura del Destino    | pd=100 cm=100 | I==IF(OR(MAX(HA_final,HA_SinArmas)<250,MAX(HD_final,HD_SinArmas)<250,NOT(Zen)),"NO","-")
+r1011 | Transformación: Los Sellos del Dragón  | pd=20 cm=50 | I==IF(OR(MAX(HA_final,HA_SinArmas)<160,MAX(HD_final,HD_SinArmas)<160,Tablas!$P$261=0),"NO","-")
+r1012 | Umbra: Ataque de Sombras               | pd=30 cm=50 | I==IF(OR(HA_final<150,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),"NO","-")
+r1014 | Aries: Masificación armas y cadenas    | pd=40 cm=40 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<150,HD_final<150),"NO","-")
+r1015 | Taurus: Enormes armas dobles           | pd=20 cm=30 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<120,NOT(OR(L664="Conocida",L681="Conocida",L701="Conocida"))),"NO","-")
+r1016 | Gémini: Marionetas                     | pd=50 cm=50 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),DES<11),"NO","-")
+r1017 | Cáncer: Monofilos                      | pd=40 cm=20 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),T.Manos_final<50,DES<10),"NO","-")
+r1018 | Cáncer Magister: Monofilos             | pd=30 cm=30 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<200,NOT(Extensióndelauraalarma),DES<11,H1017=0),"NO","-")
+r1019 | Leo: Armas-pistola                     | pd=20 cm=10 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi)),"NO","-")
+r1020 | Virgo: Instrumentos pequeños de viento | pd=50 cm=50 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final="-"),"NO","-")
+r1021 | Virgo: Instrumentos grandes de viento  | pd=50 cm=50 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final="-"),"NO","-")
+r1022 | Virgo: Instrumentos de cuerda          | pd=50 cm=50 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final="-"),"NO","-")
+r1023 | Virgo: Instrumentos de percusión       | pd=50 cm=50 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final="-"),"NO","-")
+r1024 | Libra: Arma variable                   | pd=30 cm=20 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<160,HD_final<160,NOT(Extensióndelauraalarma)),"NO","-")
+r1025 | Scorpio: Espada-látigo                 | pd=10 cm=10 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma)),"NO","-")
+r1026 | Sagittarius: Objetos arrojadizos       | pd=40 cm=30 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),NOT(Extensióndelauraalarma),T.Manos_final<60,DES<9,HA_final<140,NOT(OR(PDs!$Y$43="Lanzamiento",PDs!$Y$44="Lanzamiento",PDs!$Y$45="Lanzamiento",PDs!$Y$46="Lanzamiento",PDs!$Y$47="Lanzamiento"))),"NO","-")
+r1027 | Sagittarius Magister: Obj. arrojadizos | pd=30 cm=30 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<200,DES<11,H1026=0),"NO","-")
+r1028 | Capricornius: Agujas                   | pd=20 cm=20 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<100,DES<9,Medicina_final="-",Medicina_final<80),"NO","-")
+r1029 | Aquarius: Capas y prendas de vestir    | pd=20 cm=20 | I==IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<150,HD_final<150,NOT(Extensióndelauraalarma)),"NO","-")
+
+# === METAMAGIA SHEET NODES (row, col, name, cost) ===
+  r10: I10=Incremento destructivo | AA10=Concentración mística
+  r11: F11=Escudos potenciados | L11=Eliminar protección | X11=Conjuro especializado Nv 30 | AD11=Conjuro especializado Nv 30
+  r15: I15=Erudición defensiva | R15=Eliminar protección | AA15=Distancia incrementada
+  r20: C20=Eliminar protección | F20=Área potenciada | I20=Erudición ofensiva | L20=Precisión mística | O20=Incremento destructivo | R20=Erudición ofensiva | U20=Distancia incrementada | X20=Conjuro especializado Nv 60 | AA20=Maximización de conjuros | AD20=Romper resistencias | AG20=Conjuro especializado Nv 60
+  r25: I25=Precisión mística | R25=Conjuro especializado Nv 50 | AA25=Conjuro especializado Nv 80
+  r26: F26=Erudición defensiva | L26=Área potenciada | X26=Doble conjuro | AD26=Enlazar conjuros
+  r28: C28=Escudos potenciados | AG28=Romper resistencias
+  r30: I30=Erudición ofensiva | AA30=Conjuro innato superior
+  r33: F33=Doble daño | X33=Alta Magia
+  r35: C35=Erudición defensiva | P35=Nivel de Magia | AG35=Conjuro especializado Nv 70
+  r36: P36=Nivel Máximo | R36=Nivel Usado | T36=Metamagia
+  r37: L37=Mantenimiento añadido | AD37=Zeón ilimitado
+  r40: I40=Doble conjuro innato | AA40=Avatar
+  r42: C42=Forzar velocidad | AG42=Proyección mágica determinada
+  r44: F44=Control del espacio | L44=Bucle existencial | X44=Regeneración zeónica avanzada | AD44=Proyección mágica determinada
+  r45: I45=Bucle existencial | R45=Forzar velocidad | AA45=Elevación
+  r50: C50=Sentir la magia | F50=Transmisión de magia | I50=Magia vital | L50=Aguante al daño sobrenatural | O50=Magia oculta | R50=Proyección mágica determinada | U50=Proyección mágica determinada | X50=Magia combinada | AA50=Proyección mágica determinada | AD50=Efectos persistentes | AG50=Explotación de la energía física
+  r55: I55=Control de la energía | R55=Regeneración zeónica avanzada | AA55=Proyección mágica determinada
+  r59: F59=Seguridad defensiva | L59=Forzar velocidad | X59=Regeneración zeónica avanzada | AD59=Explotación de la energía física
+  r60: I60=Magia vital | AA60=Proyección mágica determinada
+
+# === MENTAL PATTERNS (Tablas rows 1205..1230) ===
+  r1207: ['Tabla de Patrones Mentales']
+  r1209: ['Patrón', 'Coste', 'Coste 2', 'Descripción', 'Opuesto', 'Penalizador']
+  r1210: ['Introversión', 30, 40, 'Uso de Patrón mental: Introversión', 'Extroversión', 'Proyección -20 y -40 a todas las acciones sociales en público y a en la primera ronda de combate']
+  r1211: ['Extroversión', 30, 40, 'Uso de Patrón mental: Extroversión', 'Introversión', 'Dobla rango de Pifia en Poderes personales. Sus poderes on visibles y sufre un -40 solo']
+  r1212: ['Locura', 20, 30, 'Uso de Patrón mental: Locura', 'Loco. Tiene 0 puntos de SM']
+  r1213: ['Psicopatía', 30, 40, 'Uso de Patrón mental: Psicopatía', 'Compasión', 'Potencial -80 en Sentiente y Telepatía. Potencial -20 si no daña o manipula. Acciones sociales -100']
+  r1214: ['Compasión', 30, 40, 'Uso de Patrón mental: Compasión', 'Psicopatía', 'Penalizador -20 para dañar. Requiere un chequeo de VOL 18 para tratar de matar']
+  r1215: ['Cobardía', 30, 40, 'Uso de Patrón mental: Cobardía', 'Valentía', 'Potencial -40 en los combates que no sepa si puede ganar. Aplica Miedo si está en peligro']
+  r1216: ['Valentía', 30, 40, 'Uso de Patrón mental: Valentía', 'Cobardía', 'Aplica un -20 al defenderse y un -40 a toda acción enfocada a huir de un combate o reto']
+  r1217: ['Cancelación: Introversión', 10, 10, 'Cancela Patrón mental: Introversión']
+  r1218: ['Cancelación: Extroversión', 10, 10, 'Cancela Patrón mental: Extroversión']
+  r1219: ['Cancelación: Locura', 10, 10, 'Cancela Patrón mental: Locura']
+  r1220: ['Cancelación: Psicopatía', 10, 10, 'Cancela Patrón mental: Psicopatía']
+  r1221: ['Cancelación: Compasión', 10, 10, 'Cancela Patrón mental: Compasión']
+  r1222: ['Cancelación: Cobardía', 10, 10, 'Cancela Patrón mental: Cobardía']
+  r1223: ['Cancelación: Valentía', 10, 10, 'Cancela Patrón mental: Valentía']
+  r1224: ['Patrón mental #1', 0, 0, 0, 0]
+  r1225: ['Patrón mental #2', 0, 0, 0, 0]
+
+# === TABLAS G1250:H1260 (Advantage flags) ===
+  r1248: ['Gnosis ', 'Coste', 'Adquirido', 'Implementada?', 'Bono final']
+  r1249: [0, 0, None, None, None]
+  r1250: [0, 10, 0, 1, None]
+  r1251: [5, 30, 0, 2, None]
+  r1252: [5, 15, 0, None, None]
+  r1253: [5, 30, 0, None, None]
+  r1254: [0, 10, 0, 1, False]
+  r1255: [0, 10, 0, 1, None]
+  r1256: [0, 10, 0, 1, None]
+  r1257: [0, 10, 0, 1, None]
+  r1258: [0, 10, 0, 1, None]
+  r1259: [5, 10, 0, None, None]
+  r1260: [0, 20, 0, 1, 10]
+  r1261: [5, 20, 0, 1, 10]
+  r1262: [20, 40, 0, 1, None]
+
+# === METAMAGIA DRAWING CONNECTORS ===
+  LINE (2,2) -> (7,7)
+  Total connectors in xl/drawings/drawing9.xml: 1
