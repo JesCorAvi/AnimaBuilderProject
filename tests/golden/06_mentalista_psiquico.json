@@ -1,0 +1,1572 @@
+{
+  "profileId": "06_mentalista_psiquico",
+  "description": "Mentalista con disciplinas, CV, potencial psíquico y poderes",
+  "isRealCharacter": false,
+  "inputs": {
+    "nombre": "Zara Mentalista",
+    "raza": "Humano",
+    "nephilim": "",
+    "sexo": "Mujer",
+    "etnia": "",
+    "region": "",
+    "claseSocial": "Media / Baja",
+    "tipoCriatura": "Natural",
+    "armaDesarrollada": "Desarmado",
+    "ventajas": [
+      "Acc. psíquico natural (2)",
+      "Concentración extrema",
+      "Calibre"
+    ],
+    "legados": [],
+    "desventajas": [],
+    "bonosCaractNivel": {
+      "AGI": 0,
+      "CON": 0,
+      "DES": 0,
+      "FUE": 0,
+      "INT": 0,
+      "PER": 0,
+      "POD": 0,
+      "VOL": 0
+    },
+    "categorias": [
+      {
+        "nombre": "Mentalista",
+        "nivel": 6
+      }
+    ],
+    "unificacionKi": "Sí",
+    "kiFilasActivas": [
+      10,
+      12
+    ],
+    "nemesisFilasActivas": [],
+    "sheeleTipo": "Aire",
+    "sheeleVinculada": "No",
+    "psiDisciplinas": [
+      "Telepatía",
+      "Telequinesis"
+    ],
+    "psiCVPotencial": 3,
+    "psiCVInnatos": 1,
+    "psiPoderes": [
+      {
+        "nombre": "Escudo psíquico",
+        "cvBonus": 2,
+        "bonusFinal": 20
+      }
+    ],
+    "elanDeidad1": "",
+    "elanValor1": 0,
+    "yelmo": "",
+    "yelmoCalidad": 0,
+    "armadurasInput": [],
+    "arma1": "",
+    "arma1Manos": "A una mano",
+    "arma1Calidad": 0,
+    "arma1Tamano": "Normal",
+    "modATA": 0,
+    "modFisico": 0
+  },
+  "expected": {
+    "stats": {
+      "AGI": {
+        "base": 6,
+        "mod": null,
+        "preCap": 6,
+        "final": 6,
+        "bonus": 5
+      },
+      "CON": {
+        "base": 5,
+        "mod": null,
+        "preCap": 5,
+        "final": 5,
+        "bonus": 0
+      },
+      "DES": {
+        "base": 6,
+        "mod": null,
+        "preCap": 6,
+        "final": 6,
+        "bonus": 5
+      },
+      "FUE": {
+        "base": 4,
+        "mod": null,
+        "preCap": 4,
+        "final": 4,
+        "bonus": -5
+      },
+      "INT": {
+        "base": 8,
+        "mod": null,
+        "preCap": 8,
+        "final": 8,
+        "bonus": 10
+      },
+      "PER": {
+        "base": 9,
+        "mod": null,
+        "preCap": 9,
+        "final": 9,
+        "bonus": 10
+      },
+      "POD": {
+        "base": 7,
+        "mod": null,
+        "preCap": 7,
+        "final": 7,
+        "bonus": 5
+      },
+      "VOL": {
+        "base": 10,
+        "mod": null,
+        "preCap": 10,
+        "final": 10,
+        "bonus": 15
+      }
+    },
+    "nivelTotal": 6,
+    "ajusteNivel": 0,
+    "pdTotales": 1100,
+    "pdTotalesRef": 1100,
+    "categoriasCalc": [
+      {
+        "nombre": "Mentalista",
+        "nivel": 6,
+        "pdNivel": 1100,
+        "costeCambio": 0
+      }
+    ],
+    "pvFinal": 100,
+    "regeneracionFinal": 1,
+    "regeneracionTexto": "10 PV / día",
+    "regeneracionPen": "-5 al día",
+    "cansancio": 5,
+    "tamano": 8,
+    "tamanoCategoria": "Medio",
+    "tipoMovimiento": 6,
+    "movimientoTexto": "22 m / asalto",
+    "numAcciones": 2,
+    "presenciaFinal": 55,
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 60,
+      "RP": 70
+    },
+    "turnoBase": 20,
+    "turnoStats": 10,
+    "turnoCat": 30,
+    "turnoEquipo": 20,
+    "turnoNatFinal": 80,
+    "maxHA": 5,
+    "maxHD": 5,
+    "pcBase": -2,
+    "pcGastados": null,
+    "primarias": {
+      "HA": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 5
+      },
+      "HP": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 5
+      },
+      "HE": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 5
+      },
+      "LlevarArmadura": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": -5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": -5
+      },
+      "KiAGI": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 6,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 6
+      },
+      "KiCON": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 5
+      },
+      "KiDES": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 6,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 6
+      },
+      "KiFUE": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 4,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 4
+      },
+      "KiPOD": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 7,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 7
+      },
+      "KiVOL": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 10,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 10
+      },
+      "AcumAGI": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 1,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 1
+      },
+      "AcumCON": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 1,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 1
+      },
+      "AcumDES": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 1,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 1
+      },
+      "AcumFUE": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 1,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 1
+      },
+      "AcumPOD": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 1,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 1
+      },
+      "AcumVOL": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 2,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 2
+      },
+      "CM": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 0,
+        "bonoCat": 60,
+        "bonoEsp": null,
+        "total": 60
+      },
+      "Zeon": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 95,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 95
+      },
+      "ACT": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 5
+      },
+      "MultReg": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 5
+      },
+      "ProyMag": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 5
+      },
+      "NivelMagia": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 30,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 30
+      },
+      "Convocar": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 5
+      },
+      "Controlar": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 15,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 15
+      },
+      "Atar": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 5
+      },
+      "Desconvocar": {
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoEsp": null,
+        "total": 5
+      },
+      "CV": {
+        "pdPorCat": [
+          120,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 12,
+        "bonoCarac": "-",
+        "bonoCat": 6,
+        "bonoEsp": null,
+        "total": 18
+      },
+      "ProyPsi": {
+        "pdPorCat": [
+          200,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comprado": 100,
+        "bonoCarac": 5,
+        "bonoCat": "-",
+        "bonoEsp": null,
+        "total": 105
+      }
+    },
+    "secundarias": [
+      {
+        "row": 129,
+        "nombre": "Acrobacias",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 130,
+        "nombre": "Atletismo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 131,
+        "nombre": "Montar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 132,
+        "nombre": "Nadar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 133,
+        "nombre": "Trepar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 134,
+        "nombre": "Saltar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": -5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -35
+      },
+      {
+        "row": 135,
+        "nombre": "Pilotar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 136,
+        "nombre": "Estilo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 137,
+        "nombre": "Intimidar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 15,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -15
+      },
+      {
+        "row": 138,
+        "nombre": "Liderazgo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 139,
+        "nombre": "Persuasión",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 140,
+        "nombre": "Comercio",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 141,
+        "nombre": "Callejeo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 142,
+        "nombre": "Etiqueta",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 143,
+        "nombre": "Advertir",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 144,
+        "nombre": "Buscar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 145,
+        "nombre": "Rastrear",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 146,
+        "nombre": "Animales",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 147,
+        "nombre": "Ciencia",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 148,
+        "nombre": "Ley",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 149,
+        "nombre": "Herbolaria",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 150,
+        "nombre": "Historia",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 151,
+        "nombre": "Tactica",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 152,
+        "nombre": "Medicina",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 153,
+        "nombre": "Memorizar",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 154,
+        "nombre": "Navegación",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 155,
+        "nombre": "Ocultismo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 156,
+        "nombre": "Tasación",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 157,
+        "nombre": "V. Mágica",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 158,
+        "nombre": "Frialdad",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 15,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -15
+      },
+      {
+        "row": 159,
+        "nombre": "P. Fuerza",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": -5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -35
+      },
+      {
+        "row": 160,
+        "nombre": "Res. Dolor",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 15,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -15
+      },
+      {
+        "row": 161,
+        "nombre": "Cerrajería",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 162,
+        "nombre": "Disfraz",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 163,
+        "nombre": "Ocultarse",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 164,
+        "nombre": "Robo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 165,
+        "nombre": "Sigilo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 166,
+        "nombre": "Trampería",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 167,
+        "nombre": "Venenos",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 168,
+        "nombre": "Arte",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 169,
+        "nombre": "Baile",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 170,
+        "nombre": "Forja",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 171,
+        "nombre": "Runas",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 172,
+        "nombre": "Alquimia",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 10,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -20
+      },
+      {
+        "row": 173,
+        "nombre": "Animismo",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 174,
+        "nombre": "Música",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": "-"
+      },
+      {
+        "row": 175,
+        "nombre": "T. Manos",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 176,
+        "nombre": "Caligrafía ritual",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 177,
+        "nombre": "Orfebrería",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 178,
+        "nombre": "Confección",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      },
+      {
+        "row": 179,
+        "nombre": "Conf. marionetas",
+        "pdPorCat": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bonoNaturalNivel": 0,
+        "especial": 0,
+        "base": 0,
+        "bonoCarac": 5,
+        "bonoCat": 0,
+        "bonoNat": null,
+        "total": -25
+      }
+    ],
+    "combate": {
+      "armaduraReqTotal": 0,
+      "armaduraPenNatTotal": 0,
+      "restMovimientoFinal": 0,
+      "penArmaduraFisico": 0,
+      "penNaturalTotal": 0,
+      "modATA": 0,
+      "modFisico": 0,
+      "taCuerpo": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "taCabeza": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "armaduras": [],
+      "sinArmasTurno": 80,
+      "sinArmasHA": 5,
+      "sinArmasHD": 5,
+      "sinArmasTipoDef": "Par",
+      "sinArmasDano": 5,
+      "arma1Entereza": "",
+      "arma1Rotura": "",
+      "arma1Presencia": ""
+    },
+    "ki": {
+      "cmTotal": 60,
+      "cmUsado": 70,
+      "kiFinal": 38,
+      "acumTotal": 7,
+      "acumAGI": 1,
+      "acumCON": 1,
+      "acumDES": 1,
+      "acumFUE": 1,
+      "acumPOD": 1,
+      "acumVOL": 2,
+      "deteccionKi": "-",
+      "ocultacionKi": "-"
+    },
+    "misticos": {
+      "nivelMagiaMax": 30,
+      "nivelMagiaUsado": 0,
+      "zeonMax": 95,
+      "regZeonFinal": 5,
+      "regZeonBase": 5,
+      "actFinal": 5,
+      "magiaInnata": 0,
+      "proyMagOf": 5,
+      "proyMagDef": 5,
+      "convocar": 5,
+      "controlar": 15,
+      "atar": 5,
+      "desconvocar": 5,
+      "vias": []
+    },
+    "psiquicos": {
+      "cvFinal": 18,
+      "cvGastados": 10,
+      "cvLibres": 8,
+      "potencialPsi": 80,
+      "proyPsiOf": 105,
+      "proyPsiDef": 105
+    },
+    "sheele": {
+      "zeonMax": 110,
+      "regeneracion": 0,
+      "movimiento": 8,
+      "vuelo": 10,
+      "presencia": 55
+    },
+    "resumen": {
+      "nombre": "Zara Mentalista",
+      "nivel": "6",
+      "pv": "   100",
+      "presencia": 55,
+      "armaduras": ""
+    }
+  }
+}

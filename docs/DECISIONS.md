@@ -19,3 +19,33 @@ Este archivo documenta las decisiones de arquitectura, ambigüedades resueltas y
 ### DEC-004: Exclusión de `./referencia/` en Git
 - **Contexto:** `./referencia/` pesa más de 260 MB en PDFs y libros `.xlsm` de solo lectura.
 - **Decisión:** Incluir `referencia/` y `.venv/` en `.gitignore` para mantener el historial Git ágil y evitar duplicar archivos fuente de solo lectura.
+
+## Bugs / Peculiaridades Internas Detectadas en `Ficha Anima v8.7.0.xlsm` (Fase 4)
+
+### DEC-005: Tope de Turno Natural 200 desactivado en Excel (`Principal!D31`)
+- **Hallazgo:** La fórmula `Principal!D31` contiene `IF(AND(FALSE,$E$25+$E$26>200),...,$E$26)` — el autor desactivó deliberadamente el recorte de iniciativa.
+- **Decisión:** Replicar exactamente el comportamiento efectivo del Excel (sin recorte a 200) para mantener 0 discrepancias con el oráculo.
+
+### DEC-006: Asimetría en bono racial `Nephilim Devah` para Convocación (`PDs!AA98:AA101`)
+- **Hallazgo:** `Convocar` (`AA98`) y `Desconvocar` (`AA101`) suman `+10` tanto para `Devah` como para `Nephilim Devah`, mientras que `Controlar` (`AA99`) y `Atar` (`AA100`) solo comprueban `Raza="Devah"`.
+- **Decisión:** Preservar fidelidad exacta con `Ficha Anima v8.7.0.xlsm` y documentar la peculiaridad aquí y en `docs/FINAL_AUDIT.md`.
+
+### DEC-007: Penalizador por defender con mano torpe omitido (`Combate!R20`)
+- **Hallazgo:** Comentario explícito del autor en `Combate!R20`: *"No estamos aplicando penalizador por defender con la mano torpe. No hay consenso al respecto."*
+- **Decisión:** Replicar exactamente: aplicar penalizador de mano torpe al ataque (`HA`), no a la defensa (`HP`/`HE`), salvo override manual del usuario.
+
+### DEC-008: Filas en blanco en `Tabla_ArmasyEscudos` (`Tablas!D638:Y840`)
+- **Hallazgo:** El rango con nombre tiene 203 filas físicas, de las cuales 183 contienen datos/encabezados y 20 son separadores en blanco.
+- **Decisión:** Excluir filas vacías al extraer `src/data/equipment.json` y documentarlo explícitamente en `scripts/verify_phase3.ts`.
+
+### DEC-009: `PDs!AA111` (CV innatos) y `PDs!AA95` (Múltiplo de regeneración)
+- **Hallazgo:** Confirmado contra recálculo real de Excel COM que el primer CV innato se obtiene a nivel 1 (`1 + (Nv - 1) / NvCV` truncado), y que `MultReg` toma `ACT_final` (`PDs!AA94`) como base y cuesta la mitad de `CosteACT`.
+- **Decisión:** Replicado 1:1 en `src/engine/development.ts`.
+
+### DEC-010: Peculiaridades exactas verificadas en Fase 4 (`Combate!AY10`, `Místicos!I12`, `Principal!AO21`, `PDs!AA129:AA184`)
+- **Hallazgo:**
+  1. `Combate!AY10` (`TA Cabeza`): el yelmo solo combina con capas `"Natural"`, no con armaduras duras/blandas de cuerpo.
+  2. `Místicos!I12` (`Reg. Zeón`): `PDs!Z94` y `PDs!Z95` son los bonos *especiales* de ACT y Múltiplo de regeneración (no `V94:V95` comprados); por tanto `Rec. superior de magia (1/2/3)` multiplica el ACT comprado con PDs.
+  3. `Principal!AO21` (`Tamaño`): suma `E12+AP12+E14+AP14` (solo la ventaja `+1 a característica`, no los bonos por nivel `H50:J53`).
+  4. `PDs!AA129:AA184` (`Habilidades secundarias`): el penalizador `-30` por no entrenar aplica cuando `baseConRC < 5` (aunque haya bono de categoría) salvo `Con. de todas las materias` (`Tablas!G310`); `Mod_Fisico` aplica solo a las 7 habilidades físicas (`Acrobacias`, `Atletismo`, `Montar`, `Nadar`, `Trepar`, `Saltar`, `Pilotar`); el bono `U` (característica + natural) tiene tope `100`; y `Ki!F35:F36` leen `PDs!AA` (que incluye `modATA`/`modFisico`, no `Principal!O`).
+- **Decisión:** Replicado 1:1 en `combat.ts`, `magic.ts`, `characteristics.ts`, `secondarySkills.ts` y `computeCharacter.ts`. Validado al 100 % contra los 11 Golden Masters de Excel COM (incluidas las 3 fichas reales y las 56 habilidades secundarias por perfil sintético).
