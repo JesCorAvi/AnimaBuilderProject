@@ -7,12 +7,15 @@ from __future__ import annotations
 
 import json
 import re
+import zipfile
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
 import openpyxl
-from openpyxl.utils import column_index_from_string, get_column_letter
+from openpyxl.formula.translate import Translator
+from openpyxl.utils import column_index_from_string, coordinate_to_tuple, get_column_letter
 
 ROOT = Path(__file__).resolve().parents[2]
 XLSM_PATH = ROOT / "referencia" / "Ficha Anima v8.7.0.xlsm"
@@ -141,6 +144,105 @@ def extract_refs(
                 named_used.append(tok)
 
     return refs, named_used
+
+
+def strip_ns(tag: str) -> str:
+    return tag.split("}", 1)[-1] if "}" in tag else tag
+
+
+def extract_xml_formulas_by_sheet(xlsm_path: Path) -> dict[str, dict[str, dict[str, Any]]]:
+    """
+    Lee todas las etiquetas <f> directamente del XML de cada hoja para recuperar
+    celdas que openpyxl omite (p. ej. fórmulas dentro de celdas combinadas).
+    Expande fórmulas compartidas (shared) usando Translator de openpyxl.
+    """
+    result: dict[str, dict[str, dict[str, Any]]] = {}
+    with zipfile.ZipFile(xlsm_path, "r") as zf:
+        rels = {
+            r.attrib["Id"]: r.attrib["Target"]
+            for r in ET.fromstring(zf.read("xl/_rels/workbook.xml.rels"))
+        }
+        wb_xml = ET.fromstring(zf.read("xl/workbook.xml"))
+        sheet_map: dict[str, str] = {}
+        for elem in wb_xml.iter():
+            if strip_ns(elem.tag) == "sheet":
+                for k, v in elem.attrib.items():
+                    if k.endswith("}id") or k == "id":
+                        t = rels[v].lstrip("/")
+                        if not t.startswith("xl/"):
+                            t = f"xl/{t}"
+                        sheet_map[elem.attrib.get("name", "")] = t
+
+        for sh_name, target in sheet_map.items():
+            root = ET.fromstring(zf.read(target))
+            shared_masters: dict[str, tuple[str, str]] = {}
+            cells: dict[str, dict[str, Any]] = {}
+            pending_shared: list[tuple[str, str, dict[str, str]]] = []
+
+            for c in root.iter():
+                if strip_ns(c.tag) != "c":
+                    continue
+                ref = c.attrib.get("r")
+                if not ref:
+                    continue
+                f_el = None
+                v_el = None
+                for ch in c:
+                    ct = strip_ns(ch.tag)
+                    if ct == "f":
+                        f_el = ch
+                    elif ct == "v":
+                        v_el = ch
+                if f_el is None:
+                    continue
+                f_attribs = dict(f_el.attrib)
+                f_text = f_el.text
+                cached = v_el.text if v_el is not None else None
+                if f_attribs.get("t") == "shared":
+                    si = f_attribs.get("si", "")
+                    if f_text:
+                        formula = f_text if f_text.startswith("=") else f"={f_text}"
+                        shared_masters[si] = (ref, formula)
+                        cells[ref] = {
+                            "formula": formula,
+                            "cached": cached,
+                            "is_array": False,
+                            "array_ref": None,
+                            "recovered_from_xml": True,
+                        }
+                    else:
+                        pending_shared.append((ref, si, {"cached": cached or ""}))
+                else:
+                    if f_text:
+                        formula = f_text if f_text.startswith("=") else f"={f_text}"
+                    else:
+                        formula = f"=EMPTY_XML_F({f_attribs})"
+                    cells[ref] = {
+                        "formula": formula,
+                        "cached": cached,
+                        "is_array": f_attribs.get("t") == "array",
+                        "array_ref": f_attribs.get("ref"),
+                        "recovered_from_xml": True,
+                    }
+
+            for ref, si, meta in pending_shared:
+                if si in shared_masters:
+                    origin, master_f = shared_masters[si]
+                    try:
+                        formula = Translator(master_f, origin=origin).translate_formula(ref)
+                    except Exception:
+                        formula = master_f
+                else:
+                    formula = f"=UNRESOLVED_SHARED({si})"
+                cells[ref] = {
+                    "formula": formula,
+                    "cached": meta["cached"] if meta["cached"] != "" else None,
+                    "is_array": False,
+                    "array_ref": None,
+                    "recovered_from_xml": True,
+                }
+            result[sh_name] = cells
+    return result
 
 
 def serialize_cached(val: Any) -> Any:
@@ -283,6 +385,9 @@ def main() -> None:
     named_range_names = {d["name"] for d in nr_data["defined_names"]}
     nr_lookup = {d["name"]: d for d in nr_data["defined_names"]}
 
+    print("Loading raw XML formulas for merged-cell gap recovery...")
+    xml_formulas_by_sheet = extract_xml_formulas_by_sheet(XLSM_PATH)
+
     print("Loading workbook formulas (data_only=False)...")
     wb_f = openpyxl.load_workbook(str(XLSM_PATH), data_only=False, keep_vba=True)
     print("Loading workbook cached values (data_only=True)...")
@@ -388,6 +493,70 @@ def main() -> None:
                     gp["count"] += 1
                     gp["sheets"].add(name)
 
+        # Recover any XML <f> cells that openpyxl skipped (e.g., merged non-anchor cells)
+        xml_cells = xml_formulas_by_sheet.get(name, {})
+        recovered_count = 0
+        for coord, meta in sorted(xml_cells.items()):
+            if (name, coord) in formula_cells_set:
+                continue
+            recovered_count += 1
+            f_str = meta["formula"]
+            row_idx, col_idx = coordinate_to_tuple(coord)
+            sheet_f_count += 1
+            formula_cells_set.add((name, coord))
+            cached_val = meta["cached"]
+            r1c1 = to_r1c1_pattern(f_str, row_idx, col_idx)
+            refs, named_used = extract_refs(f_str, name, valid_sheets, named_range_names)
+            for ref in refs:
+                ref_sh = ref["sheet"]
+                if ref_sh != name:
+                    sheet_deps[name][ref_sh] += 1
+                referenced_cells_by_sheet[ref_sh].add(ref["range"])
+            for nm in named_used:
+                named_range_usage[nm] += 1
+            all_formulas_raw.append({
+                "sheet": name,
+                "cell": coord,
+                "row": row_idx,
+                "col": col_idx,
+                "formula": f_str,
+                "r1c1": r1c1,
+                "cached_value": cached_val,
+                "is_array": meta["is_array"],
+                "array_ref": meta["array_ref"],
+                "recovered_from_xml": True,
+                "refs_sheets": sorted({r["sheet"] for r in refs}),
+                "named_ranges": named_used,
+            })
+            p_entry = sheet_patterns.get(r1c1)
+            if p_entry is None:
+                sheet_patterns[r1c1] = {
+                    "r1c1_pattern": r1c1,
+                    "count": 1,
+                    "sample_cell": coord,
+                    "sample_formula": f_str,
+                    "sample_cached_value": cached_val,
+                    "is_array": meta["is_array"],
+                    "cells": [coord],
+                    "refs_sheets": sorted({r["sheet"] for r in refs}),
+                    "named_ranges": named_used,
+                }
+            else:
+                p_entry["count"] += 1
+                p_entry["cells"].append(coord)
+            gp = global_patterns.get(r1c1)
+            if gp is None:
+                global_patterns[r1c1] = {
+                    "r1c1_pattern": r1c1,
+                    "count": 1,
+                    "sheets": {name},
+                    "sample": f"{name}!{coord}",
+                    "sample_formula": f_str,
+                }
+            else:
+                gp["count"] += 1
+                gp["sheets"].add(name)
+
         # Sort patterns by count desc
         sorted_patterns = sorted(sheet_patterns.values(), key=lambda x: (-x["count"], x["sample_cell"]))
         sheet_formula_summaries.append({
@@ -395,11 +564,12 @@ def main() -> None:
             "state": ws_f.sheet_state,
             "formula_count": sheet_f_count,
             "array_formula_count": sheet_array_count,
+            "recovered_from_xml_count": recovered_count,
             "unique_patterns_count": len(sorted_patterns),
             "depends_on_sheets": dict(sorted(sheet_deps[name].items())),
             "patterns": sorted_patterns,
         })
-        print(f"  Sheet '{name}': {sheet_f_count} formulas, {len(sorted_patterns)} unique patterns")
+        print(f"  Sheet '{name}': {sheet_f_count} formulas (xml recovered: {recovered_count}), {len(sorted_patterns)} unique patterns")
 
     # Classify sheets & build inputs -> intermediates -> outputs graph summary
     all_sheets_with_refs = set(referenced_cells_by_sheet.keys())

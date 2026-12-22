@@ -1,0 +1,1556 @@
+{
+  "source_file": "referencia\\Ficha Anima v8.7.0.xlsm",
+  "source_sha256": "d786f7a248be01998b81d57f70a87bd6906700d0194f555a3446d102930b8117",
+  "has_macros": true,
+  "modules_count": 34,
+  "non_empty_modules_count": 25,
+  "total_vba_lines": 2995,
+  "total_procedures": 36,
+  "macro_triggers_count": 8,
+  "modules": [
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet2",
+      "vba_filename": "Sheet2.cls",
+      "vb_name": "Sheet2",
+      "output_file": "Sheet2.cls",
+      "bytes": 3306,
+      "lines": 125,
+      "sha256": "e00572ad8b5d3c570a5fc98169fab46b94b2bc1ff8354c5b41e22d28b0e26f31",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboPrincipal_LostFocus"
+      ],
+      "header_lines_count": 75
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet10",
+      "vba_filename": "Sheet10.cls",
+      "vb_name": "Sheet10",
+      "output_file": "Sheet10.cls",
+      "bytes": 3008,
+      "lines": 89,
+      "sha256": "7c42c8c58ef169b313d08ea8640b2e7463c235248cee2c52927ce6dd674e8d7d",
+      "is_empty_boilerplate": false,
+      "procedures_count": 4,
+      "procedure_names": [
+        "BtnKi_Click",
+        "BtnMagia_Click",
+        "BtnPsiquica_Click",
+        "BtnPoderes_Click"
+      ],
+      "header_lines_count": 12
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet1",
+      "vba_filename": "Sheet1.cls",
+      "vb_name": "Sheet1",
+      "output_file": "Sheet1.cls",
+      "bytes": 3302,
+      "lines": 124,
+      "sha256": "e39a09b10298630c766449bd65e868218c1bbf31f7b25b44843ba9892fb6559d",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboGeneral_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet3",
+      "vba_filename": "Sheet3.cls",
+      "vb_name": "Sheet3",
+      "output_file": "Sheet3.cls",
+      "bytes": 3894,
+      "lines": 139,
+      "sha256": "1856cc985458e88edf5d643ab744a8cfa088c53ee6ba8437eaf771c738d889dc",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboPDs_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet4",
+      "vba_filename": "Sheet4.cls",
+      "vb_name": "Sheet4",
+      "output_file": "Sheet4.cls",
+      "bytes": 3304,
+      "lines": 127,
+      "sha256": "9e3eba511dbda67e6ae7d890a9dc0b85fc495aea49db7305623bb9dcc4aecb3b",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboCombate_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet11",
+      "vba_filename": "Sheet11.cls",
+      "vb_name": "Sheet11",
+      "output_file": "Sheet11.cls",
+      "bytes": 292,
+      "lines": 8,
+      "sha256": "570156809c5a04c6d69c84af12467fc58b96a8cd29a2ac8af909426418ae21ac",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet6",
+      "vba_filename": "Sheet6.cls",
+      "vb_name": "Sheet6",
+      "output_file": "Sheet6.cls",
+      "bytes": 3307,
+      "lines": 123,
+      "sha256": "ed50402e08c41495555abfbae97b863066f0b2c2c2ec0dd1a0c5b9e4ce84f797",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboMisticos_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet7",
+      "vba_filename": "Sheet7.cls",
+      "vb_name": "Sheet7",
+      "output_file": "Sheet7.cls",
+      "bytes": 291,
+      "lines": 8,
+      "sha256": "e9cda631da23f8806840cac8d89c4e68f3cbf55634cea65c3bdfdd4df841fd67",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja1",
+      "vba_filename": "Hoja1.cls",
+      "vb_name": "Hoja1",
+      "output_file": "Hoja1.cls",
+      "bytes": 290,
+      "lines": 8,
+      "sha256": "d0d1d10347c8987ae5743cf8185d2c3bfb8f608a2fb4f1e4932530f9718620cc",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja2",
+      "vba_filename": "Hoja2.cls",
+      "vb_name": "Hoja2",
+      "output_file": "Hoja2.cls",
+      "bytes": 3288,
+      "lines": 127,
+      "sha256": "1b9df3c8841447a240714c9b728423d1b0222ff19d7dce2e6b2059d44fce2875",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboSheele_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja3",
+      "vba_filename": "Hoja3.cls",
+      "vb_name": "Hoja3",
+      "output_file": "Hoja3.cls",
+      "bytes": 290,
+      "lines": 8,
+      "sha256": "446dee8af3f66b795237822013e562fe84410483bb80a915ff4417f06838a36a",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet8",
+      "vba_filename": "Sheet8.cls",
+      "vb_name": "Sheet8",
+      "output_file": "Sheet8.cls",
+      "bytes": 3310,
+      "lines": 123,
+      "sha256": "f86ae2faf5df23a56e832234a92a4318556093f55350c25d4fbd9b21fd00c5b3",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboPsiquicos_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja4",
+      "vba_filename": "Hoja4.cls",
+      "vb_name": "Hoja4",
+      "output_file": "Hoja4.cls",
+      "bytes": 290,
+      "lines": 8,
+      "sha256": "46329f1f7b597270579bdbc00a6fd86e2945fabe14da6fab9d49669ee879a5ed",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet5",
+      "vba_filename": "Sheet5.cls",
+      "vb_name": "Sheet5",
+      "output_file": "Sheet5.cls",
+      "bytes": 3269,
+      "lines": 127,
+      "sha256": "dda85b2a240e324764d00b79e50aec2665269efed68b983a52735d7a53e6ae5c",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboKi_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja11",
+      "vba_filename": "Hoja11.cls",
+      "vb_name": "Hoja11",
+      "output_file": "Hoja11.cls",
+      "bytes": 3367,
+      "lines": 127,
+      "sha256": "fe1400102ca2447f8c62b4da6b38df46e51c1665963dea092ffa9b65c0d37319",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboGrimorioPsiquica_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja12",
+      "vba_filename": "Hoja12.cls",
+      "vb_name": "Hoja12",
+      "output_file": "Hoja12.cls",
+      "bytes": 3381,
+      "lines": 127,
+      "sha256": "06b1741bb54a78dcf6a7c09c037cce1e931993c8ae415db98abf1a25912c5a44",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboCreaciondeTecnicas_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet9",
+      "vba_filename": "Sheet9.cls",
+      "vb_name": "Sheet9",
+      "output_file": "Sheet9.cls",
+      "bytes": 3395,
+      "lines": 127,
+      "sha256": "e201d6118e740ab9d926f9b5a6fd17b41b596ec2cf0a3f436f375bfff107a0b1",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboElanyPersonalizacion_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja7",
+      "vba_filename": "Hoja7.cls",
+      "vb_name": "Hoja7",
+      "output_file": "Hoja7.cls",
+      "bytes": 3344,
+      "lines": 126,
+      "sha256": "3203f1961f97745bd05f4d43fec5008dc924febd50131f90e91346c9448ec4af",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboGrimorioMagia_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja13",
+      "vba_filename": "Hoja13.cls",
+      "vb_name": "Hoja13",
+      "output_file": "Hoja13.cls",
+      "bytes": 291,
+      "lines": 8,
+      "sha256": "cc054aae5d1c1b0f923deaf6c41d3c9bd182e0ca47b2b18dff7884058fe5d274",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Fit_Image_2",
+      "vba_filename": "Fit_Image_2.bas",
+      "vb_name": "Fit_Image_2",
+      "output_file": "Fit_Image_2.bas",
+      "bytes": 1463,
+      "lines": 56,
+      "sha256": "8a98fc4b735fab03c497878d9227770f005e967cf2aac2b1f0d7cd8812d15647",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "Fit_Image_2"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/ThisWorkbook",
+      "vba_filename": "ThisWorkbook.cls",
+      "vb_name": "ThisWorkbook",
+      "output_file": "ThisWorkbook.cls",
+      "bytes": 298,
+      "lines": 9,
+      "sha256": "7a34d150cd9e65cec7b690e9bc9e43639897544e46dfe8234a5fa135cae96327",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 9
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Mode_Presentation",
+      "vba_filename": "Mode_Presentation.bas",
+      "vb_name": "Mode_Presentation",
+      "output_file": "Mode_Presentation.bas",
+      "bytes": 1648,
+      "lines": 51,
+      "sha256": "daedc0d4d2662f0b783e6af6120ace5a46bcda3e74ce2cad352fd9d88f3d2782",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "Mode_Presentation"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja10",
+      "vba_filename": "Hoja10.cls",
+      "vb_name": "Hoja10",
+      "output_file": "Hoja10.cls",
+      "bytes": 3346,
+      "lines": 127,
+      "sha256": "84cfb3d597ad60e7622e5c247be56ecadedd149d230839d0bc47a7276891faa0",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboGrimorioMagia_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Mode_Edition",
+      "vba_filename": "Mode_Edition.bas",
+      "vb_name": "Mode_Edition",
+      "output_file": "Mode_Edition.bas",
+      "bytes": 1129,
+      "lines": 37,
+      "sha256": "1b50d3fb87052a8ec8a9539b5ab40cfe9ce1d1375494bc81721b729b5aad9721",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "Mode_Edition"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja5",
+      "vba_filename": "Hoja5.cls",
+      "vb_name": "Hoja5",
+      "output_file": "Hoja5.cls",
+      "bytes": 290,
+      "lines": 8,
+      "sha256": "73ac394573a863e17792b07f29f716b0a6413f41ff6c3ca9f8bea95f8bf8e176",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/ExportPDF",
+      "vba_filename": "ExportPDF.bas",
+      "vb_name": "ExportPDF",
+      "output_file": "ExportPDF.bas",
+      "bytes": 20904,
+      "lines": 665,
+      "sha256": "d3d6bc4e2e4b104895ab5602651d0033ab9f7babbfc14ebe277c63b90d94a619",
+      "is_empty_boilerplate": false,
+      "procedures_count": 9,
+      "procedure_names": [
+        "ExportPDF",
+        "deletePDF",
+        "FillPDFResumen",
+        "MoveImageToSummary",
+        "FillPDFSheele",
+        "FillPDFEquipo",
+        "FillPDFNotes",
+        "ThinBorders",
+        "Progress"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Sheet12",
+      "vba_filename": "Sheet12.cls",
+      "vb_name": "Sheet12",
+      "output_file": "Sheet12.cls",
+      "bytes": 3391,
+      "lines": 122,
+      "sha256": "25d27c6f9f1edd81e935651186caf3be4d0024ad8ffbb96e06abca75727774dc",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ComboElanyPersonalizacion_LostFocus"
+      ],
+      "header_lines_count": 73
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/SelectUnlockedCells",
+      "vba_filename": "SelectUnlockedCells.bas",
+      "vb_name": "SelectUnlockedCells",
+      "output_file": "SelectUnlockedCells.bas",
+      "bytes": 584,
+      "lines": 22,
+      "sha256": "4bcc706d4c11be8c3ef0477a051987bc2de0d04728b0872f0563e9bf208fd680",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "SelectUnlockedCells"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/ExportPDFGrimorio",
+      "vba_filename": "ExportPDFGrimorio.bas",
+      "vb_name": "ExportPDFGrimorio",
+      "output_file": "ExportPDFGrimorio.bas",
+      "bytes": 1692,
+      "lines": 63,
+      "sha256": "018c1cf5853fe1c12f1d60a91fade42c1c6e7b88667484f6a4f321df7e60368a",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ExportPDFGrimorio"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Fit_Image_1",
+      "vba_filename": "Fit_Image_1.bas",
+      "vb_name": "Fit_Image_1",
+      "output_file": "Fit_Image_1.bas",
+      "bytes": 1470,
+      "lines": 56,
+      "sha256": "5e40ad55c19355cfcb10086285942ee8ee3418e255f5404a991eb2f527260260",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "Fit_Image_1"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/GenerateLight",
+      "vba_filename": "GenerateLight.bas",
+      "vb_name": "GenerateLight",
+      "output_file": "GenerateLight.bas",
+      "bytes": 1747,
+      "lines": 58,
+      "sha256": "eeaf2e404720a2648b6952f7949ad28ed158644029a515ccc6fe74c7301932a8",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "GenerateLight"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Módulo1",
+      "vba_filename": "Módulo1.bas",
+      "vb_name": "Módulo1",
+      "output_file": "M_dulo1.bas",
+      "bytes": 684,
+      "lines": 27,
+      "sha256": "e32afbd92999922b80942ce3844600c487754e6fb1b0279b8749c10c008f4848",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ExportNamedRanges"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Módulo2",
+      "vba_filename": "Módulo2.bas",
+      "vb_name": "Módulo2",
+      "output_file": "M_dulo2.bas",
+      "bytes": 686,
+      "lines": 27,
+      "sha256": "86f3e66a67bcbec839cd57416e0c7ca259bdac69a8183d9219f7843286b08c2f",
+      "is_empty_boilerplate": false,
+      "procedures_count": 1,
+      "procedure_names": [
+        "ExportNamedRanges"
+      ],
+      "header_lines_count": 1
+    },
+    {
+      "container_filename": "xl/vbaProject.bin",
+      "stream_path": "VBA/Hoja6",
+      "vba_filename": "Hoja6.cls",
+      "vb_name": "Hoja6",
+      "output_file": "Hoja6.cls",
+      "bytes": 290,
+      "lines": 8,
+      "sha256": "71e57f9cf7502177b3f582b0fd5961e367d9e6ed7c9c571cdb526ea8f68922e3",
+      "is_empty_boilerplate": true,
+      "procedures_count": 0,
+      "procedure_names": [],
+      "header_lines_count": 8
+    }
+  ],
+  "procedures": [
+    {
+      "name": "ComboPrincipal_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 76,
+      "end_line": 86,
+      "line_count": 11,
+      "signature": "Private Sub ComboPrincipal_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet2.cls",
+      "file": "Sheet2.cls"
+    },
+    {
+      "name": "BtnKi_Click",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": true,
+      "start_line": 13,
+      "end_line": 31,
+      "line_count": 19,
+      "signature": "Private Sub BtnKi_Click()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "Ki",
+        "Hoja12",
+        "Creación de Técnicas"
+      ],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet10.cls",
+      "file": "Sheet10.cls"
+    },
+    {
+      "name": "BtnMagia_Click",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": true,
+      "start_line": 33,
+      "end_line": 56,
+      "line_count": 24,
+      "signature": "Private Sub BtnMagia_Click()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "Hoja10",
+        "Sheele",
+        "Grimorio magia",
+        "Sheet6",
+        "Metamagia",
+        "Místicos",
+        "Grimorio de Vía"
+      ],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet10.cls",
+      "file": "Sheet10.cls"
+    },
+    {
+      "name": "BtnPsiquica_Click",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": true,
+      "start_line": 58,
+      "end_line": 75,
+      "line_count": 18,
+      "signature": "Private Sub BtnPsiquica_Click()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "Hoja11",
+        "Sheet8",
+        "Psíquicos",
+        "Grimorio Psíquica"
+      ],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet10.cls",
+      "file": "Sheet10.cls"
+    },
+    {
+      "name": "BtnPoderes_Click",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": true,
+      "start_line": 77,
+      "end_line": 89,
+      "line_count": 13,
+      "signature": "Private Sub BtnPoderes_Click()",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet10.cls",
+      "file": "Sheet10.cls"
+    },
+    {
+      "name": "ComboGeneral_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboGeneral_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet1.cls",
+      "file": "Sheet1.cls"
+    },
+    {
+      "name": "ComboPDs_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboPDs_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet3.cls",
+      "file": "Sheet3.cls"
+    },
+    {
+      "name": "ComboCombate_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboCombate_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet4.cls",
+      "file": "Sheet4.cls"
+    },
+    {
+      "name": "ComboMisticos_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboMisticos_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet6.cls",
+      "file": "Sheet6.cls"
+    },
+    {
+      "name": "ComboSheele_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboSheele_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Hoja2.cls",
+      "file": "Hoja2.cls"
+    },
+    {
+      "name": "ComboPsiquicos_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboPsiquicos_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet8.cls",
+      "file": "Sheet8.cls"
+    },
+    {
+      "name": "ComboKi_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboKi_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet5.cls",
+      "file": "Sheet5.cls"
+    },
+    {
+      "name": "ComboGrimorioPsiquica_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboGrimorioPsiquica_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Hoja11.cls",
+      "file": "Hoja11.cls"
+    },
+    {
+      "name": "ComboCreaciondeTecnicas_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboCreaciondeTecnicas_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Hoja12.cls",
+      "file": "Hoja12.cls"
+    },
+    {
+      "name": "ComboElanyPersonalizacion_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboElanyPersonalizacion_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet9.cls",
+      "file": "Sheet9.cls"
+    },
+    {
+      "name": "ComboGrimorioMagia_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboGrimorioMagia_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Hoja7.cls",
+      "file": "Hoja7.cls"
+    },
+    {
+      "name": "Fit_Image_2",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 56,
+      "line_count": 55,
+      "signature": "Sub Fit_Image_2()",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 1,
+      "referenced_ranges_sample": [
+        "M31:S53"
+      ],
+      "calls": [],
+      "triggered_by": [
+        {
+          "sheet": "General",
+          "control_name": "_x0000_s2055",
+          "text": "Ajustar",
+          "raw_macro": "[0]!Fit_Image_2.Fit_Image_2"
+        }
+      ],
+      "module": "Fit_Image_2.bas",
+      "file": "Fit_Image_2.bas"
+    },
+    {
+      "name": "Mode_Presentation",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 50,
+      "line_count": 49,
+      "signature": "Sub Mode_Presentation()",
+      "leading_comments": [
+        "Make all text at the right margin grey, thus invisible"
+      ],
+      "referenced_sheets": [
+        "Resumen",
+        "Tablas",
+        "Tablas Magia",
+        "Tablas Sheele",
+        "Tablas Psiquica",
+        "Hoja13"
+      ],
+      "referenced_ranges_count": 4,
+      "referenced_ranges_sample": [
+        "Cells(1, i)",
+        "Cells(1, 1)",
+        "Cells(xlCellTypeLastCell)",
+        "Cells(lastRow, lastCol)"
+      ],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Mode_Presentation.bas",
+      "file": "Mode_Presentation.bas"
+    },
+    {
+      "name": "ComboGrimorioMagia_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboGrimorioMagia_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Hoja10.cls",
+      "file": "Hoja10.cls"
+    },
+    {
+      "name": "Mode_Edition",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 37,
+      "line_count": 36,
+      "signature": "Sub Mode_Edition()",
+      "leading_comments": [
+        "Make all Sheets visible and unprotected"
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 4,
+      "referenced_ranges_sample": [
+        "Cells(1, i)",
+        "Cells(1, 1)",
+        "Cells(xlCellTypeLastCell)",
+        "Cells(lastRow, lastCol)"
+      ],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Mode_Edition.bas",
+      "file": "Mode_Edition.bas"
+    },
+    {
+      "name": "ExportPDF",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 139,
+      "line_count": 138,
+      "signature": "Sub ExportPDF()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "General",
+        "Resumen"
+      ],
+      "referenced_ranges_count": 5,
+      "referenced_ranges_sample": [
+        "ResumenNombre",
+        "MostrarSheele",
+        "MostrarEquipo",
+        "MostrarNotasPag",
+        "Nombre"
+      ],
+      "calls": [
+        "FillPDFEquipo",
+        "FillPDFNotes",
+        "FillPDFResumen",
+        "FillPDFSheele",
+        "Progress",
+        "deletePDF"
+      ],
+      "triggered_by": [
+        {
+          "sheet": "Resumen",
+          "control_name": "BtnPDF",
+          "text": "Guardar\r\n   PDF",
+          "raw_macro": "[0]!ExportPDF.ExportPDF"
+        }
+      ],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "deletePDF",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 141,
+      "end_line": 148,
+      "line_count": 8,
+      "signature": "Sub deletePDF()",
+      "leading_comments": [
+        "Delete PDF sheet if exists"
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "FillPDFResumen",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 150,
+      "end_line": 249,
+      "line_count": 100,
+      "signature": "Sub FillPDFResumen()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "Resumen"
+      ],
+      "referenced_ranges_count": 8,
+      "referenced_ranges_sample": [
+        "MarcaInicioResumen",
+        "MarcaFinalResumen",
+        "Y4:AJ15",
+        "Y4",
+        "Y12",
+        "Y15",
+        "AhorrarTinta",
+        "B2:AK104"
+      ],
+      "calls": [
+        "MoveImageToSummary",
+        "Progress"
+      ],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "MoveImageToSummary",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 251,
+      "end_line": 313,
+      "line_count": 63,
+      "signature": "Sub MoveImageToSummary(ws As Worksheet)",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "General",
+        "PDF"
+      ],
+      "referenced_ranges_count": 4,
+      "referenced_ranges_sample": [
+        "M5",
+        "M17",
+        "A1",
+        "Y4:AJ15"
+      ],
+      "calls": [],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "FillPDFSheele",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 315,
+      "end_line": 406,
+      "line_count": 92,
+      "signature": "Sub FillPDFSheele()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "PDF",
+        "Sheele"
+      ],
+      "referenced_ranges_count": 8,
+      "referenced_ranges_sample": [
+        "MarcaFinalSheele",
+        "MarcaBordeSheele",
+        "AhorrarTinta",
+        "A1",
+        "B2:T88",
+        "Version",
+        "VersionSheele",
+        "MarcaInicioSheele"
+      ],
+      "calls": [
+        "Progress",
+        "ThinBorders"
+      ],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "FillPDFEquipo",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 408,
+      "end_line": 499,
+      "line_count": 92,
+      "signature": "Sub FillPDFEquipo()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "PDF",
+        "General"
+      ],
+      "referenced_ranges_count": 9,
+      "referenced_ranges_sample": [
+        "MarcaFinalEquipo",
+        "MarcaBordeInicioEquipo",
+        "MarcaBordeFinalEquipo",
+        "AhorrarTinta",
+        "A1",
+        "W2:AM65",
+        "Version",
+        "VersionEquipo",
+        "MarcaInicioEquipo"
+      ],
+      "calls": [
+        "Progress",
+        "ThinBorders"
+      ],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "FillPDFNotes",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 501,
+      "end_line": 638,
+      "line_count": 138,
+      "signature": "Sub FillPDFNotes()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "Resumen",
+        "PDF"
+      ],
+      "referenced_ranges_count": 29,
+      "referenced_ranges_sample": [
+        "MarcaInicioNotas",
+        "MarcaFinalNotas",
+        "NotasResumen",
+        "MostrarIdiomas",
+        "NotasIdiomas",
+        "NotasIdiomasTitulo",
+        "MostrarNotas",
+        "NotasPrincipal",
+        "NotasPoderes",
+        "NotasPDs",
+        "NotasEquipoCombate",
+        "NotasCapacidadesCombate",
+        "NotasKi",
+        "NotasMisticos",
+        "NotasSheele",
+        "NotasPsiquicos",
+        "NotasPersonalizacion",
+        "NotasPrincipalTitulo",
+        "NotasPoderesTitulo",
+        "NotasPDsTitulo",
+        "NotasEquipoCombateTitulo",
+        "NotasCapacidadesCombateTitulo",
+        "NotasKiTitulo",
+        "NotasMisticosTitulo",
+        "NotasSheeleTitulo"
+      ],
+      "calls": [
+        "Progress"
+      ],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "ThinBorders",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 640,
+      "end_line": 650,
+      "line_count": 11,
+      "signature": "Private Sub ThinBorders(rang)",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 1,
+      "referenced_ranges_sample": [
+        "Cells(r, c)"
+      ],
+      "calls": [],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "Progress",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 652,
+      "end_line": 665,
+      "line_count": 14,
+      "signature": "Private Sub Progress(Current As Integer, Total As Integer)",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "ExportPDF.bas",
+      "file": "ExportPDF.bas"
+    },
+    {
+      "name": "ComboElanyPersonalizacion_LostFocus",
+      "kind": "Sub",
+      "scope": "Private",
+      "is_event": false,
+      "start_line": 74,
+      "end_line": 84,
+      "line_count": 11,
+      "signature": "Private Sub ComboElanyPersonalizacion_LostFocus()",
+      "leading_comments": [
+        "========================================="
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Sheet12.cls",
+      "file": "Sheet12.cls"
+    },
+    {
+      "name": "SelectUnlockedCells",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 22,
+      "line_count": 21,
+      "signature": "Sub SelectUnlockedCells()",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 0,
+      "referenced_ranges_sample": [],
+      "calls": [],
+      "triggered_by": [],
+      "module": "SelectUnlockedCells.bas",
+      "file": "SelectUnlockedCells.bas"
+    },
+    {
+      "name": "ExportPDFGrimorio",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 63,
+      "line_count": 62,
+      "signature": "Sub ExportPDFGrimorio()",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 1,
+      "referenced_ranges_sample": [
+        "ResumenNombre"
+      ],
+      "calls": [],
+      "triggered_by": [
+        {
+          "sheet": "Grimorio Magia",
+          "control_name": "BtnPDF",
+          "text": "Guardar\r\n   PDF",
+          "raw_macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio"
+        },
+        {
+          "sheet": "Grimorio de Vía",
+          "control_name": "BtnPDF",
+          "text": "Guardar\r\n   PDF",
+          "raw_macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio"
+        },
+        {
+          "sheet": "Grimorio Psíquica",
+          "control_name": "BtnPDF",
+          "text": "Guardar\r\n   PDF",
+          "raw_macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio"
+        },
+        {
+          "sheet": "Creación de Técnicas",
+          "control_name": "BtnPDF",
+          "text": "Guardar\r\n   PDF",
+          "raw_macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio"
+        }
+      ],
+      "module": "ExportPDFGrimorio.bas",
+      "file": "ExportPDFGrimorio.bas"
+    },
+    {
+      "name": "Fit_Image_1",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 56,
+      "line_count": 55,
+      "signature": "Sub Fit_Image_1()",
+      "leading_comments": [],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 1,
+      "referenced_ranges_sample": [
+        "M5:S16"
+      ],
+      "calls": [],
+      "triggered_by": [
+        {
+          "sheet": "General",
+          "control_name": "_x0000_s2054",
+          "text": "Ajustar",
+          "raw_macro": "[0]!Fit_Image_1.Fit_Image_1"
+        }
+      ],
+      "module": "Fit_Image_1.bas",
+      "file": "Fit_Image_1.bas"
+    },
+    {
+      "name": "GenerateLight",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 56,
+      "line_count": 55,
+      "signature": "Sub GenerateLight()",
+      "leading_comments": [],
+      "referenced_sheets": [
+        "Tablas Magia",
+        "DISCLAIMER"
+      ],
+      "referenced_ranges_count": 2,
+      "referenced_ranges_sample": [
+        "Version",
+        "G:Z"
+      ],
+      "calls": [
+        "Mode_Edition",
+        "Mode_Presentation"
+      ],
+      "triggered_by": [
+        {
+          "sheet": "Resumen",
+          "control_name": "_x0000_s1045",
+          "text": "Generar\r\n   Lite",
+          "raw_macro": "[0]!GenerateLight.GenerateLight"
+        }
+      ],
+      "module": "GenerateLight.bas",
+      "file": "GenerateLight.bas"
+    },
+    {
+      "name": "ExportNamedRanges",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 27,
+      "line_count": 26,
+      "signature": "Sub ExportNamedRanges()",
+      "leading_comments": [
+        "Add a new worksheet"
+      ],
+      "referenced_sheets": [
+        "NamedRangesList"
+      ],
+      "referenced_ranges_count": 6,
+      "referenced_ranges_sample": [
+        "Cells(1, 1)",
+        "Cells(1, 2)",
+        "Cells(1, 3)",
+        "Cells(i, 1)",
+        "Cells(i, 2)",
+        "Cells(i, 3)"
+      ],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Módulo1.bas",
+      "file": "M_dulo1.bas"
+    },
+    {
+      "name": "ExportNamedRanges",
+      "kind": "Sub",
+      "scope": "Public (default)",
+      "is_event": false,
+      "start_line": 2,
+      "end_line": 27,
+      "line_count": 26,
+      "signature": "Sub ExportNamedRanges()",
+      "leading_comments": [
+        "Add a new worksheet"
+      ],
+      "referenced_sheets": [],
+      "referenced_ranges_count": 6,
+      "referenced_ranges_sample": [
+        "Cells(1, 1)",
+        "Cells(1, 2)",
+        "Cells(1, 3)",
+        "Cells(i, 1)",
+        "Cells(i, 2)",
+        "Cells(i, 3)"
+      ],
+      "calls": [],
+      "triggered_by": [],
+      "module": "Módulo2.bas",
+      "file": "M_dulo2.bas"
+    }
+  ],
+  "macro_triggers": [
+    {
+      "source_type": "vml_form_control",
+      "sheet": "Resumen",
+      "file": "xl/drawings/vmlDrawing1.vml",
+      "control_id": "BtnPDF",
+      "object_type": "Button",
+      "text": "Guardar\r\n   PDF",
+      "macro": "[0]!ExportPDF.ExportPDF",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "42, 7, 1, 4, 44, 29, 2, 10"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "Resumen",
+      "file": "xl/drawings/vmlDrawing1.vml",
+      "control_id": "_x0000_s1045",
+      "object_type": "Button",
+      "text": "Generar\r\n   Lite",
+      "macro": "[0]!GenerateLight.GenerateLight",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "45, 9, 1, 3, 46, 61, 2, 9"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "Grimorio Magia",
+      "file": "xl/drawings/vmlDrawing14.vml",
+      "control_id": "BtnPDF",
+      "object_type": "Button",
+      "text": "Guardar\r\n   PDF",
+      "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "14, 31, 6, 2, 16, 36, 7, 11"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "Grimorio de Vía",
+      "file": "xl/drawings/vmlDrawing15.vml",
+      "control_id": "BtnPDF",
+      "object_type": "Button",
+      "text": "Guardar\r\n   PDF",
+      "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "14, 31, 2, 3, 16, 36, 3, 13"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "Grimorio Psíquica",
+      "file": "xl/drawings/vmlDrawing16.vml",
+      "control_id": "BtnPDF",
+      "object_type": "Button",
+      "text": "Guardar\r\n   PDF",
+      "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "22, 35, 2, 3, 24, 38, 3, 13"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "General",
+      "file": "xl/drawings/vmlDrawing2.vml",
+      "control_id": "_x0000_s2054",
+      "object_type": "Button",
+      "text": "Ajustar",
+      "macro": "[0]!Fit_Image_1.Fit_Image_1",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "17, 10, 1, 15, 19, 0, 2, 14"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "General",
+      "file": "xl/drawings/vmlDrawing2.vml",
+      "control_id": "_x0000_s2055",
+      "object_type": "Button",
+      "text": "Ajustar",
+      "macro": "[0]!Fit_Image_2.Fit_Image_2",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "17, 10, 27, 15, 19, 0, 28, 14"
+    },
+    {
+      "source_type": "vml_form_control",
+      "sheet": "Creación de Técnicas",
+      "file": "xl/drawings/vmlDrawing7.vml",
+      "control_id": "BtnPDF",
+      "object_type": "Button",
+      "text": "Guardar\r\n   PDF",
+      "macro": "[0]!ExportPDFGrimorio.ExportPDFGrimorio",
+      "linked_cell": "",
+      "input_range": "",
+      "anchor": "30, 31, 2, 3, 32, 36, 3, 12"
+    }
+  ],
+  "oletools_indicators_count": 11
+}

@@ -1,0 +1,616 @@
+{
+  "x14_data_validations_count": 0,
+  "x14_data_validations": [],
+  "ole_objects_count": 0,
+  "ole_objects": [],
+  "form_controls_xml_count": 44,
+  "form_controls_xml": [
+    {
+      "sheet": "Místicos",
+      "name": "ComboMisticos",
+      "shapeId": "15362",
+      "attribs": {
+        "shapeId": "15362",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboMisticos"
+      }
+    },
+    {
+      "sheet": "Místicos",
+      "name": "ComboMisticos",
+      "shapeId": "15362",
+      "attribs": {
+        "shapeId": "15362",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboMisticos"
+      }
+    },
+    {
+      "sheet": "Sheele",
+      "name": "ComboSheele",
+      "shapeId": "24578",
+      "attribs": {
+        "shapeId": "24578",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboSheele"
+      }
+    },
+    {
+      "sheet": "Sheele",
+      "name": "ComboSheele",
+      "shapeId": "24578",
+      "attribs": {
+        "shapeId": "24578",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboSheele"
+      }
+    },
+    {
+      "sheet": "Psíquicos",
+      "name": "ComboPsiquicos",
+      "shapeId": "17409",
+      "attribs": {
+        "shapeId": "17409",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboPsiquicos"
+      }
+    },
+    {
+      "sheet": "Psíquicos",
+      "name": "ComboPsiquicos",
+      "shapeId": "17409",
+      "attribs": {
+        "shapeId": "17409",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboPsiquicos"
+      }
+    },
+    {
+      "sheet": "Elan",
+      "name": "ComboElanyPersonalizacion",
+      "shapeId": "45057",
+      "attribs": {
+        "shapeId": "45057",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboElanyPersonalizacion"
+      }
+    },
+    {
+      "sheet": "Elan",
+      "name": "ComboElanyPersonalizacion",
+      "shapeId": "45057",
+      "attribs": {
+        "shapeId": "45057",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboElanyPersonalizacion"
+      }
+    },
+    {
+      "sheet": "Personalización",
+      "name": "ComboElanyPersonalizacion",
+      "shapeId": "19457",
+      "attribs": {
+        "shapeId": "19457",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboElanyPersonalizacion"
+      }
+    },
+    {
+      "sheet": "Personalización",
+      "name": "ComboElanyPersonalizacion",
+      "shapeId": "19457",
+      "attribs": {
+        "shapeId": "19457",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboElanyPersonalizacion"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnPoderes",
+      "shapeId": "1044",
+      "attribs": {
+        "shapeId": "1044",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "BtnPoderes"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnPoderes",
+      "shapeId": "1044",
+      "attribs": {
+        "shapeId": "1044",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "BtnPoderes"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnPsiquica",
+      "shapeId": "1043",
+      "attribs": {
+        "shapeId": "1043",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "BtnPsiquica"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnPsiquica",
+      "shapeId": "1043",
+      "attribs": {
+        "shapeId": "1043",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "BtnPsiquica"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnMagia",
+      "shapeId": "1042",
+      "attribs": {
+        "shapeId": "1042",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId8",
+        "name": "BtnMagia"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnMagia",
+      "shapeId": "1042",
+      "attribs": {
+        "shapeId": "1042",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId8",
+        "name": "BtnMagia"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnKi",
+      "shapeId": "1041",
+      "attribs": {
+        "shapeId": "1041",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId10",
+        "name": "BtnKi"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnKi",
+      "shapeId": "1041",
+      "attribs": {
+        "shapeId": "1041",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId10",
+        "name": "BtnKi"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnPDF",
+      "shapeId": "1037",
+      "attribs": {
+        "shapeId": "1037",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId12",
+        "name": "BtnPDF"
+      }
+    },
+    {
+      "sheet": "Resumen",
+      "name": "BtnPDF",
+      "shapeId": "1045",
+      "attribs": {
+        "shapeId": "1045",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId13",
+        "name": "BtnPDF"
+      }
+    },
+    {
+      "sheet": "Grimorio Magia",
+      "name": "ComboGrimorioMagia",
+      "shapeId": "20481",
+      "attribs": {
+        "shapeId": "20481",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGrimorioMagia"
+      }
+    },
+    {
+      "sheet": "Grimorio Magia",
+      "name": "ComboGrimorioMagia",
+      "shapeId": "20481",
+      "attribs": {
+        "shapeId": "20481",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGrimorioMagia"
+      }
+    },
+    {
+      "sheet": "Grimorio Magia",
+      "name": "BtnPDF",
+      "shapeId": "20484",
+      "attribs": {
+        "shapeId": "20484",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "BtnPDF"
+      }
+    },
+    {
+      "sheet": "Grimorio de Vía",
+      "name": "ComboGrimorioMagia",
+      "shapeId": "37889",
+      "attribs": {
+        "shapeId": "37889",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGrimorioMagia"
+      }
+    },
+    {
+      "sheet": "Grimorio de Vía",
+      "name": "ComboGrimorioMagia",
+      "shapeId": "37889",
+      "attribs": {
+        "shapeId": "37889",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGrimorioMagia"
+      }
+    },
+    {
+      "sheet": "Grimorio de Vía",
+      "name": "BtnPDF",
+      "shapeId": "37903",
+      "attribs": {
+        "shapeId": "37903",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "BtnPDF"
+      }
+    },
+    {
+      "sheet": "Grimorio Psíquica",
+      "name": "ComboGrimorioPsiquica",
+      "shapeId": "56321",
+      "attribs": {
+        "shapeId": "56321",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGrimorioPsiquica"
+      }
+    },
+    {
+      "sheet": "Grimorio Psíquica",
+      "name": "ComboGrimorioPsiquica",
+      "shapeId": "56321",
+      "attribs": {
+        "shapeId": "56321",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGrimorioPsiquica"
+      }
+    },
+    {
+      "sheet": "Grimorio Psíquica",
+      "name": "BtnPDF",
+      "shapeId": "56326",
+      "attribs": {
+        "shapeId": "56326",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "BtnPDF"
+      }
+    },
+    {
+      "sheet": "General",
+      "name": "ComboGeneral",
+      "shapeId": "2086",
+      "attribs": {
+        "shapeId": "2086",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGeneral"
+      }
+    },
+    {
+      "sheet": "General",
+      "name": "ComboGeneral",
+      "shapeId": "2086",
+      "attribs": {
+        "shapeId": "2086",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboGeneral"
+      }
+    },
+    {
+      "sheet": "General",
+      "name": "Button 6",
+      "shapeId": "2054",
+      "attribs": {
+        "shapeId": "2054",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "Button 6"
+      }
+    },
+    {
+      "sheet": "General",
+      "name": "Button 7",
+      "shapeId": "2055",
+      "attribs": {
+        "shapeId": "2055",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId7",
+        "name": "Button 7"
+      }
+    },
+    {
+      "sheet": "Principal",
+      "name": "ComboPrincipal",
+      "shapeId": "3076",
+      "attribs": {
+        "shapeId": "3076",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboPrincipal"
+      }
+    },
+    {
+      "sheet": "Principal",
+      "name": "ComboPrincipal",
+      "shapeId": "3076",
+      "attribs": {
+        "shapeId": "3076",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboPrincipal"
+      }
+    },
+    {
+      "sheet": "PDs",
+      "name": "ComboPDs",
+      "shapeId": "4097",
+      "attribs": {
+        "shapeId": "4097",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboPDs"
+      }
+    },
+    {
+      "sheet": "PDs",
+      "name": "ComboPDs",
+      "shapeId": "4097",
+      "attribs": {
+        "shapeId": "4097",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboPDs"
+      }
+    },
+    {
+      "sheet": "Combate",
+      "name": "ComboCombate",
+      "shapeId": "5122",
+      "attribs": {
+        "shapeId": "5122",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboCombate"
+      }
+    },
+    {
+      "sheet": "Combate",
+      "name": "ComboCombate",
+      "shapeId": "5122",
+      "attribs": {
+        "shapeId": "5122",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboCombate"
+      }
+    },
+    {
+      "sheet": "Ki",
+      "name": "ComboKi",
+      "shapeId": "18433",
+      "attribs": {
+        "shapeId": "18433",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboKi"
+      }
+    },
+    {
+      "sheet": "Ki",
+      "name": "ComboKi",
+      "shapeId": "18433",
+      "attribs": {
+        "shapeId": "18433",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboKi"
+      }
+    },
+    {
+      "sheet": "Creación de Técnicas",
+      "name": "ComboCreaciondeTecnicas",
+      "shapeId": "57345",
+      "attribs": {
+        "shapeId": "57345",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboCreaciondeTecnicas"
+      }
+    },
+    {
+      "sheet": "Creación de Técnicas",
+      "name": "ComboCreaciondeTecnicas",
+      "shapeId": "57345",
+      "attribs": {
+        "shapeId": "57345",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId4",
+        "name": "ComboCreaciondeTecnicas"
+      }
+    },
+    {
+      "sheet": "Creación de Técnicas",
+      "name": "BtnPDF",
+      "shapeId": "57347",
+      "attribs": {
+        "shapeId": "57347",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "rId6",
+        "name": "BtnPDF"
+      }
+    }
+  ],
+  "activex_xml_count": 18,
+  "activex_xml": [
+    {
+      "file": "xl/activeX/activeX1.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D60-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX10.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX11.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX12.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX13.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX14.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX15.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX16.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX17.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX18.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX2.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D60-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX3.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D60-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX4.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D60-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX5.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX6.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX7.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX8.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    },
+    {
+      "file": "xl/activeX/activeX9.xml",
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\r\n<ax:ocx ax:classid=\"{8BD21D30-EC42-11CE-9E0D-00AA006002F3}\" ax:persistence=\"persistStreamInit\" r:id=\"rId1\" xmlns:ax=\"http://schemas.microsoft.com/office/2006/activeX\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"/>"
+    }
+  ],
+  "extra_example_xlsm_files": [
+    {
+      "file": "Drago 2.xlsm",
+      "bytes": 2729417,
+      "sheets_count": 23,
+      "sheets": [
+        "DISCLAIMER",
+        "Resumen",
+        "General",
+        "NamedRangesList",
+        "Principal",
+        "PDs",
+        "Combate",
+        "Ki",
+        "Creación de Técnicas",
+        "Místicos",
+        "Metamagia",
+        "Sheele",
+        "Psíquicos",
+        "Elan",
+        "Personalización",
+        "Tablas",
+        "Tablas Técnicas",
+        "Tablas Magia",
+        "Tablas Sheele",
+        "Tablas psiquica",
+        "Grimorio Magia",
+        "Grimorio de Vía",
+        "Grimorio Psíquica"
+      ]
+    },
+    {
+      "file": "Ficha Emma 6 - tecnicista.xlsm",
+      "bytes": 2389840,
+      "sheets_count": 23,
+      "sheets": [
+        "DISCLAIMER",
+        "Resumen",
+        "General",
+        "NamedRangesList",
+        "Principal",
+        "Ki",
+        "Combate",
+        "PDs",
+        "Creación de Técnicas",
+        "Místicos",
+        "Metamagia",
+        "Grimorio de Vía",
+        "Sheele",
+        "Psíquicos",
+        "Elan",
+        "Personalización",
+        "Tablas",
+        "Tablas Técnicas",
+        "Tablas Magia",
+        "Tablas Sheele",
+        "Tablas psiquica",
+        "Grimorio Magia",
+        "Grimorio Psíquica"
+      ]
+    },
+    {
+      "file": "Ficha Ryden 5.xlsm",
+      "bytes": 2232253,
+      "sheets_count": 23,
+      "sheets": [
+        "DISCLAIMER",
+        "Resumen",
+        "General",
+        "NamedRangesList",
+        "Principal",
+        "PDs",
+        "Combate",
+        "Ki",
+        "Creación de Técnicas",
+        "Místicos",
+        "Metamagia",
+        "Sheele",
+        "Psíquicos",
+        "Elan",
+        "Personalización",
+        "Tablas",
+        "Tablas Técnicas",
+        "Tablas Magia",
+        "Tablas Sheele",
+        "Tablas psiquica",
+        "Grimorio Magia",
+        "Grimorio de Vía",
+        "Grimorio Psíquica"
+      ]
+    }
+  ]
+}

@@ -359,7 +359,8 @@ def extract_vba_macros(xlsm_path: Path, sheet_names: list[str], macro_triggers: 
             idx += 1
 
         out_path = VBA_DIR / out_name
-        out_path.write_text(code_norm, encoding="utf-8")
+        with open(out_path, "w", encoding="utf-8", newline="\n") as vf:
+            vf.write(code_norm)
 
         procs = parse_vba_procedures(code_norm, sheet_names)
         for p in procs:
@@ -555,42 +556,34 @@ def extract_sheets_and_metadata(xlsm_path: Path, zip_info: dict[str, Any]) -> tu
             "vml_controls_count": sum(1 for c in zip_info["vml_controls"] if c.get("sheet") == name),
         })
 
-    # Defined names
+    # Extract ALL defined names directly from xl/workbook.xml so sheet-scoped
+    # names (e.g. Cercanía_Dragón, Nivel_Sobrenatural) and print areas are never dropped.
     defined_names_list: list[dict[str, Any]] = []
-    for key, defn in wb.defined_names.items():
-        # In openpyxl 3.1+, wb.defined_names iterates keys -> DefinedName
-        dests = []
-        try:
-            dests = [{"sheet": s, "coord": c} for (s, c) in defn.destinations]
-        except Exception:
-            dests = []
-        defined_names_list.append({
-            "name": defn.name,
-            "attr_text": defn.attr_text,
-            "localSheetId": defn.localSheetId,
-            "hidden": bool(defn.hidden) if defn.hidden is not None else False,
-            "comment": defn.comment,
-            "destinations": dests,
-        })
-
-    # Check sheet-scoped defined names if any missed
-    seen_dn = {(d["name"], d["localSheetId"]) for d in defined_names_list}
-    for defn in wb.defined_names.values():
-        k = (defn.name, defn.localSheetId)
-        if k not in seen_dn:
-            dests = []
-            try:
-                dests = [{"sheet": s, "coord": c} for (s, c) in defn.destinations]
-            except Exception:
-                pass
-            defined_names_list.append({
-                "name": defn.name,
-                "attr_text": defn.attr_text,
-                "localSheetId": defn.localSheetId,
-                "hidden": bool(defn.hidden) if defn.hidden is not None else False,
-                "comment": defn.comment,
-                "destinations": dests,
-            })
+    with zipfile.ZipFile(xlsm_path, "r") as zf:
+        wb_root = ET.fromstring(zf.read("xl/workbook.xml"))
+        for elem in wb_root.iter():
+            if strip_ns(elem.tag) == "definedName":
+                dn_name = elem.attrib.get("name", "")
+                dn_text = (elem.text or "").strip()
+                lsid_raw = elem.attrib.get("localSheetId")
+                lsid = int(lsid_raw) if lsid_raw is not None and lsid_raw.isdigit() else None
+                hidden = elem.attrib.get("hidden", "0") in ("1", "true", "TRUE")
+                comment = elem.attrib.get("comment")
+                # Parse sheet destinations from attr_text (handles comma-separated unions)
+                dests = []
+                for part in re.findall(r"(?:'((?:''|[^'])+)'|([A-Za-zÀ-ÿ0-9_.]+))!(\$?[A-Z]+\$?\d+(?::\$?[A-Z]+\$?\d+)?|\$\d+:\$\d+|\$[A-Z]+:\$[A-Z]+)", dn_text):
+                    sh = (part[0].replace("''", "'") if part[0] else part[1])
+                    coord = part[2]
+                    dests.append({"sheet": sh, "coord": coord})
+                defined_names_list.append({
+                    "name": dn_name,
+                    "attr_text": dn_text,
+                    "localSheetId": lsid,
+                    "localSheetName": sheet_names[lsid] if (lsid is not None and lsid < len(sheet_names)) else None,
+                    "hidden": hidden,
+                    "comment": comment,
+                    "destinations": dests,
+                })
 
     wb.close()
 
