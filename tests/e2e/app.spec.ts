@@ -1,102 +1,123 @@
 import { expect, test } from '@playwright/test';
 
-test.describe('Anima: Beyond Fantasy Web Sheet — E2E QA', () => {
-  test('flujo completo: asistente, cálculos en pantalla, persistencia IndexedDB, exportación/reimportación JSON, Modo Partida y PDF sin errores de consola', async ({ page }) => {
+test.describe('Anima: Beyond Fantasy Web Sheet — Rediseño Nivel20/Pathbuilder E2E', () => {
+  test('flujo completo fiel al Excel: Mis Personajes, Principal, PDs (Combate + Secundarias debajo), Drawers, Pickers, Ki, Místicos, Psíquicos, Elan, Resumen, Partida, PDF e IndexedDB', async ({ page }) => {
     const consoleErrors: string[] = [];
     const pageErrors: string[] = [];
 
     page.on('console', (msg) => {
-      if (msg.type() === 'error') {
-        consoleErrors.push(msg.text());
-      }
+      if (msg.type() === 'error') consoleErrors.push(msg.text());
     });
     page.on('pageerror', (err) => {
       pageErrors.push(err.message);
     });
 
     await page.goto('/');
-    await expect(page.getByRole('heading', { name: 'Gestor de Personajes' })).toBeVisible();
-    // Starter presets auto-seeded in IndexedDB
+    await expect(page.getByRole('heading', { name: 'Mis Personajes' })).toBeVisible();
     await expect(page.getByText('Valkor de Abel')).toBeVisible();
     await expect(page.getByText('Lyra Solarys')).toBeVisible();
 
-    // 1. Crear personaje complejo con el Asistente guiado
-    await page.getByRole('button', { name: 'Asistente guiado' }).click();
+    // 1. Crear personaje desde Asistente guiado
+    await page.getByRole('button', { name: 'Nuevo personaje' }).click();
     await expect(page.getByRole('heading', { name: 'Asistente guiado de creación' })).toBeVisible();
-    await page.getByPlaceholder('Ej. Kaelen de Togarini').fill('Soren Playwright');
+    await page.getByPlaceholder('Ej. Kaelen de Togarini').fill('Soren Rediseño');
     await page.getByRole('button', { name: 'Siguiente' }).click();
     await page.getByLabel('Característica base FUE').fill('9');
     await page.getByRole('button', { name: 'Siguiente' }).click();
     await page.getByPlaceholder(/Buscar ventaja o desventaja/).fill('Difícil de matar');
     await page.getByRole('button', { name: /Difícil de matar \(1\)/ }).click();
     await page.getByRole('button', { name: 'Siguiente' }).click();
-    await expect(page.getByText('Soren Playwright')).toBeVisible();
     await page.getByRole('button', { name: 'Crear personaje' }).click();
 
-    // Verificar Resumen y cálculo reactivo
-    await expect(page.getByRole('heading', { name: 'Resumen y Datos Generales' })).toBeVisible();
-    await expect(page.getByText('Soren Playwright').first()).toBeVisible();
-
-    // 2. Navegar a Atributos y comprobar BreakdownTip (Popover)
-    await page.getByRole('tab', { name: 'Atributos' }).click();
-    await expect(page.getByRole('heading', { name: 'Características y Resistencias' })).toBeVisible();
+    // 2. Principal (hoja unificada) + BreakdownTip + Drawer de edición de característica
+    await expect(page.getByRole('heading', { level: 1, name: 'Principal' })).toBeVisible();
     await page.getByRole('button', { name: 'Ver desglose de Fuerza' }).click();
     await expect(page.getByRole('region', { name: 'Desglose de Fuerza' })).toBeVisible();
     await page.keyboard.press('Escape');
 
-    // 3. Navegar a Combate y equipar arma/armadura
-    await page.getByRole('tab', { name: 'Combate' }).click();
-    await expect(page.getByRole('heading', { name: /Combate, Armas, Armaduras/ })).toBeVisible();
-    await page.getByRole('button', { name: 'Equipar' }).click();
+    // Abrir drawer de Fuerza y cerrar
+    await page.getByRole('button', { name: 'Editar Fuerza (FUE)' }).click();
+    await expect(page.getByRole('heading', { name: /Fuerza \(FUE\)/ })).toBeVisible();
+    await page.getByRole('button', { name: 'Listo' }).click();
 
-    // 4. Navegar a Ki y crear una técnica
-    await page.getByRole('tab', { name: 'Ki' }).click();
-    await expect(page.getByRole('heading', { name: /Dominios del Ki/ })).toBeVisible();
+    // 3. PDs unificada: verificar que Secundarias aparece DIRECTAMENTE DEBAJO de Combate en el DOM
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'PDs' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'PDs' })).toBeVisible();
+    const orderOk = await page.evaluate(() => {
+      const comb = document.getElementById('pds-combate');
+      const sec = document.getElementById('pds-secundarias');
+      if (!comb || !sec) return false;
+      return Boolean(comb.compareDocumentPosition(sec) & Node.DOCUMENT_POSITION_FOLLOWING);
+    });
+    expect(orderOk, 'Habilidades Secundarias debe aparecer debajo de Combate dentro de PDs').toBe(true);
+
+    // Probar toggle Solo entrenadas
+    await page.getByText('Solo entrenadas').click();
+    await page.getByText('Solo entrenadas').click();
+
+    // 4. Combate + CatalogPickerModal
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Combate' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Combate' })).toBeVisible();
+    await page.getByRole('button', { name: 'Equipar' }).click();
+    await expect(page.getByRole('heading', { name: /Equipar arma o escudo/ })).toBeVisible();
+    await page.getByRole('button', { name: /Equipar arma/ }).click();
+
+    // 5. Ki + Sub-pestaña Creación de Técnicas
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Ki' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Ki' })).toBeVisible();
+    await page.getByRole('tab', { name: /Creación de Técnicas/ }).click();
     await page.getByPlaceholder('Ej. Corte Carmesí').fill('Destello E2E');
     await page.getByRole('button', { name: 'Guardar técnica' }).click();
     await expect(page.getByText('Destello E2E')).toBeVisible();
 
-    // 5. Navegar a Magia y buscar en el grimorio de 640 conjuros
-    await page.getByRole('tab', { name: 'Magia' }).click();
-    await expect(page.getByText('Grimorio de Conjuros (640 oficiales)')).toBeVisible();
-    await page.getByPlaceholder('Buscar conjuro por nombre, efecto o vía...').fill('Fuego');
+    // 6. Místicos + Sub-pestaña Grimorio (640)
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Místicos' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Místicos' })).toBeVisible();
+    await page.getByRole('tab', { name: /Grimorio/ }).click();
+    await page.getByPlaceholder(/Buscar entre los 640 conjuros/).fill('Fuego');
     await expect(page.getByRole('button', { name: /Fuego/ }).first()).toBeVisible();
 
-    // 6. Navegar a Psíquica
-    await page.getByRole('tab', { name: 'Psíquica' }).click();
-    await expect(page.getByText(/Grimorio Psíquico \(125 poderes\)/)).toBeVisible();
+    // 7. Psíquicos + Sub-pestaña Grimorio Psíquico (125)
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Psíquicos' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Psíquicos' })).toBeVisible();
+    await page.getByRole('tab', { name: /Grimorio Psíquico/ }).click();
+    await expect(page.getByPlaceholder(/Buscar entre los 125 poderes/)).toBeVisible();
 
-    // 7. Navegar a Modo Partida y lanzar dado d100 abierto
-    await page.getByRole('tab', { name: 'Partida' }).click();
-    await expect(page.getByRole('heading', { name: /Modo Partida/ })).toBeVisible();
-    await page.getByRole('button', { name: 'd100 puro' }).click();
-    await expect(page.getByText('d100 puro').first()).toBeVisible();
+    // 8. Elan y Resumen
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Elan' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Elan' })).toBeVisible();
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Resumen' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Resumen' })).toBeVisible();
 
-    // 8. Vista PDF / Impresión
-    await page.getByRole('tab', { name: 'PDF' }).click();
-    await expect(page.getByRole('heading', { name: 'Soren Playwright' })).toBeVisible();
+    // 9. Modo Partida + d100 abierto
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Modo Partida' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Modo Partida' })).toBeVisible();
+    await page.getByRole('button', { name: /Dado libre/ }).click();
+    await expect(page.getByText('d100 puro')).toBeVisible();
+
+    // 10. PDF / Impresión
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: /PDF/ }).click();
+    await expect(page.getByRole('heading', { name: 'Soren Rediseño' })).toBeVisible();
     await page.getByRole('button', { name: 'Grimorio / Técnicas' }).click();
     await expect(page.getByText('Destello E2E')).toBeVisible();
 
-    // 9. Verificar persistencia en IndexedDB tras recarga completa de página
-    await page.waitForTimeout(400); // Esperar debounce autosave (120ms)
+    // 11. Persistencia IndexedDB tras recarga
+    await page.waitForTimeout(400);
     await page.reload();
-    await expect(page.getByRole('heading', { name: 'Gestor de Personajes' })).toBeVisible();
-    await expect(page.getByText('Soren Playwright')).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Mis Personajes' })).toBeVisible();
+    await expect(page.getByText('Soren Rediseño')).toBeVisible();
 
-    // 10. Exportar JSON y reimportar
+    // 12. Exportar JSON y reimportar
     const [download] = await Promise.all([
       page.waitForEvent('download'),
-      page.getByRole('button', { name: 'Exportar Soren Playwright a JSON' }).click(),
+      page.getByRole('button', { name: 'Exportar Soren Rediseño a JSON' }).click(),
     ]);
     const path = await download.path();
     expect(path).toBeTruthy();
-
     await page.locator('input[type="file"][accept*="json"]').setInputFiles(path!);
-    await expect(page.getByRole('heading', { name: 'Resumen y Datos Generales' })).toBeVisible();
-    await expect(page.getByText('Soren Playwright').first()).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'Principal' })).toBeVisible();
+    await expect(page.getByText('Soren Rediseño').first()).toBeVisible();
 
-    // 11. Comprobar que hubo 0 errores de consola o de página
     expect(pageErrors, `Page errors: ${pageErrors.join(' | ')}`).toHaveLength(0);
     expect(consoleErrors, `Console errors: ${consoleErrors.join(' | ')}`).toHaveLength(0);
   });

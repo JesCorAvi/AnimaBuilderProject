@@ -1,19 +1,19 @@
 /**
- * Gestión del tema (system / light / dark) usando <meta name="color-scheme">
- * y localStorage, siguiendo las buenas prácticas de Modern Web Guidance.
+ * Gestión del tema (light por defecto estilo Nivel20 / dark estilo Pathbuilder / system)
+ * usando <meta name="color-scheme"> y localStorage.
  */
-export type ThemePreference = 'system' | 'light' | 'dark';
+export type ThemePreference = 'light' | 'dark' | 'system';
 
 const STORAGE_KEY = 'color-scheme';
 
 export function getStoredThemePreference(): ThemePreference {
   try {
     const val = localStorage.getItem(STORAGE_KEY);
-    if (val === 'light' || val === 'dark') return val;
+    if (val === 'light' || val === 'dark' || val === 'system') return val;
   } catch {
     // localStorage no disponible
   }
-  return 'system';
+  return 'light';
 }
 
 export function applyThemePreference(pref: ThemePreference): void {
@@ -22,11 +22,7 @@ export function applyThemePreference(pref: ThemePreference): void {
     meta.content = pref === 'system' ? 'light dark' : pref;
   }
   try {
-    if (pref === 'system') {
-      localStorage.removeItem(STORAGE_KEY);
-    } else {
-      localStorage.setItem(STORAGE_KEY, pref);
-    }
+    localStorage.setItem(STORAGE_KEY, pref);
   } catch {
     // Ignorar errores de cuota/privacidad
   }

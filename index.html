@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <script>
       try {
         var s = localStorage.getItem('color-scheme');
-        document.querySelector('meta[name="color-scheme"]').content = s === 'light' || s === 'dark' ? s : 'light dark';
+        document.querySelector('meta[name="color-scheme"]').content =
+          s === 'dark' ? 'dark' : s === 'system' ? 'light dark' : 'light';
       } catch (e) {}
     </script>
     <title>Anima: Beyond Fantasy — Ficha Web v8.7.0</title>

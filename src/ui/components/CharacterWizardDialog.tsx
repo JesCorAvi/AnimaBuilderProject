@@ -82,7 +82,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
   };
 
   const handleFinish = async () => {
-    await createCharacter(draft, 'resumen');
+    await createCharacter(draft, 'principal');
     onClose();
   };
 
@@ -141,7 +141,9 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
             <Field label="Categoría inicial">
               <Select value={categoria} onChange={(e) => setCategoria(e.target.value)}>
                 {CATEGORIES_DATA.categorias.map((c) => (
-                  <option key={c.nombre} value={c.nombre}>{c.nombre} ({c.arquetipo})</option>
+                  <option key={c.nombre} value={c.nombre}>
+                    {c.nombre} ({c.arquetipo2 && c.arquetipo2 !== 'Sin' ? `${c.arquetipo1} / ${c.arquetipo2}` : c.arquetipo1})
+                  </option>
                 ))}
               </Select>
             </Field>

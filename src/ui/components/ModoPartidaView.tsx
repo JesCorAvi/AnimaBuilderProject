@@ -1,6 +1,6 @@
 import * as React from 'react';
-import { Dices, Flame, Heart, Play, RotateCcw, Shield, Zap } from 'lucide-react';
-import { type CharacterSheet, type ComputedCharacter } from '@/engine';
+import { Dices, Flame, Heart, RotateCcw, Shield, Zap } from 'lucide-react';
+import { type CharacterSheet, type ComputedCharacter, type ResistanceKey } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import {
   Badge,
@@ -9,7 +9,6 @@ import {
   CardContent,
   CardHeader,
   CardTitle,
-  Field,
   Input,
   ProgressBar,
   SectionTitle,
@@ -47,14 +46,13 @@ export function ModoPartidaView({
   const firstWeapon = computed.combat.armas[0];
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-6">
       <SectionTitle
-        icon={<Play className="h-5 w-5 text-success" aria-hidden="true" />}
-        title="Modo Partida / Combate en Vivo"
-        subtitle="Rastreador rápido sincronizado con penalizadores reales de cansancio y lanzador d100 abierto de Anima"
+        title="Modo Partida"
+        subtitle="Controles rápidos en mesa sincronizados con fatiga real y tirador d100 abierto de Anima"
         actions={
           <Button
-            variant="secondary"
+            variant="outline"
             size="sm"
             onClick={() =>
               updateActive((s) => ({
@@ -75,22 +73,23 @@ export function ModoPartidaView({
         }
       />
 
-      {/* Barras vitales */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+      {/* Contadores vitales */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <Card>
-          <CardContent className="p-4 space-y-2.5">
-            <div className="flex items-center justify-between text-xs">
-              <span className="font-semibold flex items-center gap-1.5 text-danger">
+          <CardContent className="p-5 space-y-3">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-semibold uppercase tracking-wide text-danger flex items-center gap-1.5">
                 <Heart className="h-4 w-4" aria-hidden="true" /> PV
               </span>
-              <span className="font-mono font-bold tabular-nums">{pvCur} / {pvMax}</span>
+              <span className="text-xl font-bold tabular-nums">{pvCur} <span className="text-sm font-normal text-muted">/ {pvMax}</span></span>
             </div>
             <ProgressBar value={pvCur} max={pvMax} tone={pvCur < pvMax / 3 ? 'danger' : 'success'} />
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center justify-between gap-2">
               <Button size="sm" variant="danger" onClick={() => setPV(pvCur - deltaPV)}>−{deltaPV}</Button>
               <Input
                 type="number"
-                className="h-8 text-xs text-center"
+                aria-label="Cantidad de PV"
+                className="h-8 w-16 text-xs text-center px-1"
                 value={deltaPV}
                 onChange={(e) => setDeltaPV(Math.max(1, Number(e.target.value) || 1))}
               />
@@ -100,18 +99,18 @@ export function ModoPartidaView({
         </Card>
 
         <Card>
-          <CardContent className="p-4 space-y-2.5">
-            <div className="flex items-center justify-between text-xs">
-              <span className="font-semibold flex items-center gap-1.5 text-warning">
+          <CardContent className="p-5 space-y-3">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-semibold uppercase tracking-wide text-warning flex items-center gap-1.5">
                 <Zap className="h-4 w-4" aria-hidden="true" /> Cansancio
               </span>
-              <span className="font-mono font-bold tabular-nums">{fatCur} / {fatMax}</span>
+              <span className="text-xl font-bold tabular-nums">{fatCur} <span className="text-sm font-normal text-muted">/ {fatMax}</span></span>
             </div>
             <ProgressBar value={fatCur} max={fatMax} tone={fatCur <= 4 ? 'danger' : 'warning'} />
             <div className="flex items-center justify-between gap-2">
               <Button size="sm" variant="secondary" onClick={() => setFat(fatCur - 1)}>−1</Button>
               <Badge variant={computed.combat.fatigaPenalizador < 0 ? 'danger' : 'success'}>
-                Pen {computed.combat.fatigaPenalizador}
+                Pen. {computed.combat.fatigaPenalizador}
               </Badge>
               <Button size="sm" variant="secondary" onClick={() => setFat(fatCur + 1)}>+1</Button>
             </div>
@@ -119,160 +118,172 @@ export function ModoPartidaView({
         </Card>
 
         <Card>
-          <CardContent className="p-4 space-y-2.5">
-            <div className="flex items-center justify-between text-xs">
-              <span className="font-semibold text-magic">Zeón</span>
-              <span className="font-mono font-bold tabular-nums">{zeonCur} / {zeonMax}</span>
+          <CardContent className="p-5 space-y-3">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-semibold uppercase tracking-wide text-magic">Zeón</span>
+              <span className="text-xl font-bold tabular-nums">{zeonCur} <span className="text-sm font-normal text-muted">/ {zeonMax}</span></span>
             </div>
             <ProgressBar value={zeonCur} max={zeonMax} tone="magic" />
             <div className="flex items-center justify-between gap-2">
               <Button size="sm" variant="secondary" onClick={() => setZeon(zeonCur - 10)}>−10</Button>
               <Button size="sm" variant="outline" onClick={() => setZeon(zeonCur + computed.magic.regZeonFinal)}>
-                +{computed.magic.regZeonFinal} Reg
+                +{computed.magic.regZeonFinal} Reg.
               </Button>
             </div>
           </CardContent>
         </Card>
 
         <Card>
-          <CardContent className="p-4 space-y-2.5">
-            <div className="flex items-center justify-between text-xs">
-              <span className="font-semibold flex items-center gap-1.5 text-ki">
+          <CardContent className="p-5 space-y-3">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-semibold uppercase tracking-wide text-ki flex items-center gap-1.5">
                 <Flame className="h-4 w-4" aria-hidden="true" /> Ki
               </span>
-              <span className="font-mono font-bold tabular-nums">{kiCur} / {kiMax}</span>
+              <span className="text-xl font-bold tabular-nums">{kiCur} <span className="text-sm font-normal text-muted">/ {kiMax}</span></span>
             </div>
             <ProgressBar value={kiCur} max={kiMax} tone="ki" />
             <div className="flex items-center justify-between gap-2">
               <Button size="sm" variant="secondary" onClick={() => setKi(kiCur - 1)}>−1</Button>
               <Button size="sm" variant="outline" onClick={() => setKi(kiCur + computed.ki.acumTotal)}>
-                +{computed.ki.acumTotal} Acum
+                +{computed.ki.acumTotal} Acum.
               </Button>
             </div>
           </CardContent>
         </Card>
       </div>
 
-      {/* Tirador d100 abierto */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <Card>
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <Dices className="h-4 w-4 text-primary" aria-hidden="true" />
-              Tirador d100 Abierto de Anima
-            </CardTitle>
-            {diceLog.length > 0 && (
-              <Button size="sm" variant="ghost" onClick={clearDiceLog}>Limpiar</Button>
-            )}
-          </CardHeader>
-          <CardContent className="space-y-3">
-            <div className="flex flex-wrap gap-2">
-              <Button
-                size="sm"
+      {/* Tiradas rápidas + Historial */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div className="lg:col-span-7 space-y-5">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Dices className="h-4 w-4 text-primary" aria-hidden="true" />
+                Ataques, Defensas y Proyecciones (clic para tirar d100 abierto)
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              <button
+                type="button"
                 onClick={() => rollAnimaDice('Iniciativa', firstWeapon ? firstWeapon.turnoFinal : computed.combat.sinArmas.turno)}
+                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                Turno ({firstWeapon ? firstWeapon.turnoFinal : computed.combat.sinArmas.turno})
-              </Button>
-              <Button
-                size="sm"
-                variant="secondary"
+                <div className="text-[11px] font-semibold uppercase text-muted">Turno</div>
+                <div className="text-2xl font-bold tabular-nums">{firstWeapon ? firstWeapon.turnoFinal : computed.combat.sinArmas.turno}</div>
+              </button>
+              <button
+                type="button"
                 onClick={() => rollAnimaDice('Ataque', firstWeapon ? firstWeapon.haFinal : computed.combat.sinArmas.ha)}
+                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                Ataque ({firstWeapon ? firstWeapon.haFinal : computed.combat.sinArmas.ha})
-              </Button>
-              <Button
-                size="sm"
-                variant="secondary"
+                <div className="text-[11px] font-semibold uppercase text-muted">Ataque</div>
+                <div className="text-2xl font-bold text-primary tabular-nums">{firstWeapon ? firstWeapon.haFinal : computed.combat.sinArmas.ha}</div>
+              </button>
+              <button
+                type="button"
                 onClick={() => rollAnimaDice('Defensa', firstWeapon ? firstWeapon.hdFinal : computed.combat.sinArmas.hd)}
+                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                Defensa ({firstWeapon ? firstWeapon.hdFinal : computed.combat.sinArmas.hd})
-              </Button>
-              <Button
-                size="sm"
-                variant="outline"
+                <div className="text-[11px] font-semibold uppercase text-muted">Defensa</div>
+                <div className="text-2xl font-bold tabular-nums">{firstWeapon ? firstWeapon.hdFinal : computed.combat.sinArmas.hd}</div>
+              </button>
+              <button
+                type="button"
                 onClick={() => rollAnimaDice('Proy. Mágica', computed.magic.proyMagOfensiva)}
+                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                Proy. Mag ({computed.magic.proyMagOfensiva})
-              </Button>
-              <Button
-                size="sm"
-                variant="outline"
+                <div className="text-[11px] font-semibold uppercase text-magic">Proy. Mágica</div>
+                <div className="text-2xl font-bold text-magic tabular-nums">{computed.magic.proyMagOfensiva}</div>
+              </button>
+              <button
+                type="button"
                 onClick={() => rollAnimaDice('Proy. Psíquica', computed.psychic.proyPsiOfensiva)}
+                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                Proy. Psi ({computed.psychic.proyPsiOfensiva})
-              </Button>
-              <Button size="sm" variant="ghost" onClick={() => rollAnimaDice('d100 puro', 0)}>
-                d100 puro
-              </Button>
-            </div>
+                <div className="text-[11px] font-semibold uppercase text-psychic">Proy. Psíquica</div>
+                <div className="text-2xl font-bold text-psychic tabular-nums">{computed.psychic.proyPsiOfensiva}</div>
+              </button>
+              <button
+                type="button"
+                onClick={() => rollAnimaDice('d100 puro', 0)}
+                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+              >
+                <div className="text-[11px] font-semibold uppercase text-muted">Dado libre</div>
+                <div className="text-2xl font-bold tabular-nums">d100</div>
+              </button>
+            </CardContent>
+          </Card>
 
-            <div className="max-h-56 overflow-y-auto space-y-1.5">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Shield className="h-4 w-4 text-primary" aria-hidden="true" />
+                Resistencias rápidas (clic para tirar)
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="grid grid-cols-5 gap-2">
+              {(['RF', 'RE', 'RV', 'RM', 'RP'] as ResistanceKey[]).map((rk) => (
+                <button
+                  key={rk}
+                  type="button"
+                  onClick={() => rollAnimaDice(rk, computed.char.resistencias[rk].total)}
+                  className="rounded-lg border border-border p-2.5 text-center hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                >
+                  <div className="text-[11px] font-semibold text-muted">{rk}</div>
+                  <div className="text-lg font-bold tabular-nums">{computed.char.resistencias[rk].total}</div>
+                </button>
+              ))}
+            </CardContent>
+          </Card>
+        </div>
+
+        <div className="lg:col-span-5 space-y-5">
+          <Card>
+            <CardHeader>
+              <CardTitle>Historial de tiradas</CardTitle>
+              {diceLog.length > 0 && (
+                <Button size="sm" variant="ghost" onClick={clearDiceLog}>Limpiar</Button>
+              )}
+            </CardHeader>
+            <CardContent className="max-h-64 overflow-y-auto p-0 divide-y divide-border">
               {diceLog.length === 0 ? (
-                <p className="text-xs text-muted">Pulsa cualquier botón para tirar un d100 abierto (90+, 91+, ...; 1–3 pifia).</p>
+                <p className="p-5 text-sm text-muted">Pulsa cualquier tarjeta de combate o resistencia para lanzar 1d100 abierto.</p>
               ) : (
                 diceLog.map((r) => (
-                  <div
-                    key={r.id}
-                    className={`flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-xs ${
-                      r.isPifia ? 'border-danger bg-danger/10' : r.isOpen ? 'border-success bg-success/10' : 'border-border bg-surface-elevated'
-                    }`}
-                  >
-                    <div>
-                      <strong>{r.label}</strong>{' '}
-                      <span className="text-muted font-mono">
-                        [{r.rolls.join(' + ')}] {r.modifier >= 0 ? `+ ${r.modifier}` : `- ${Math.abs(r.modifier)}`}
-                      </span>
-                      {r.isPifia && <Badge variant="danger" className="ml-2">PIFIA</Badge>}
-                      {r.isOpen && <Badge variant="success" className="ml-2">ABIERTA</Badge>}
+                  <div key={r.id} className="px-5 py-3 flex items-center justify-between gap-2 text-sm">
+                    <div className="min-w-0">
+                      <div className="font-medium flex items-center gap-2">
+                        <span>{r.label}</span>
+                        {r.isPifia && <Badge variant="danger">PIFIA</Badge>}
+                        {r.isOpen && <Badge variant="success">ABIERTA</Badge>}
+                      </div>
+                      <div className="text-xs font-mono text-muted truncate">
+                        [{r.rolls.join(' + ')}] {r.modifier >= 0 ? `+ ${r.modifier}` : `− ${Math.abs(r.modifier)}`}
+                      </div>
                     </div>
-                    <strong className="text-base font-mono tabular-nums text-primary">{r.total}</strong>
+                    <strong className="text-xl font-bold font-mono tabular-nums text-primary shrink-0">
+                      {r.total}
+                    </strong>
                   </div>
                 ))
               )}
-            </div>
-          </CardContent>
-        </Card>
+            </CardContent>
+          </Card>
 
-        <Card>
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <Shield className="h-4 w-4 text-primary" aria-hidden="true" />
-              Modificadores y notas de sesión
-            </CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-3">
-            <div className="grid grid-cols-2 gap-3">
-              <Field label="Mod. Toda Acción (hoja)">
-                <Input
-                  type="number"
-                  value={sheet.combate.modATA}
-                  onChange={(e) =>
-                    updateActive((s) => ({ ...s, combate: { ...s.combate, modATA: Number(e.target.value) || 0 } }))
-                  }
-                />
-              </Field>
-              <Field label="Mod. Físico (hoja)">
-                <Input
-                  type="number"
-                  value={sheet.combate.modFisico}
-                  onChange={(e) =>
-                    updateActive((s) => ({ ...s, combate: { ...s.combate, modFisico: Number(e.target.value) || 0 } }))
-                  }
-                />
-              </Field>
-            </div>
-            <Field label="Notas rápidas de la sesión">
+          <Card>
+            <CardHeader><CardTitle>Notas de sesión</CardTitle></CardHeader>
+            <CardContent>
               <Textarea
-                rows={5}
+                rows={4}
                 value={sheet.partida.notasSesion}
                 onChange={(e) =>
                   updateActive((s) => ({ ...s, partida: { ...s.partida, notasSesion: e.target.value } }))
                 }
-                placeholder="Estados alterados, efectos de conjuros, turnos restantes, daño localizado..."
+                placeholder="Estados alterados, efectos activos, turnos..."
               />
-            </Field>
-          </CardContent>
-        </Card>
+            </CardContent>
+          </Card>
+        </div>
       </div>
     </div>
   );

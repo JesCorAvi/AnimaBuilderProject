@@ -19,8 +19,8 @@ Verificado programáticamente en Fase 6 por `scripts/verify_parity_complete.py`.
 | MOD-02 | [x] Completado | `Resumen` | `visible` | 101 | 101 | `src/ui/components/ResumenGeneralView.tsx` | `tests/e2e/app.spec.ts` |
 | MOD-03 | [x] Completado | `General` | `visible` | 19 | 19 | `src/ui/components/ResumenGeneralView.tsx`, `src/ui/components/InventarioView.tsx` | `tests/e2e/app.spec.ts` |
 | MOD-04 | [x] Completado | `NamedRangesList` | `hidden` | 1,330 | 653 | Equiv. web: esquemas Zod `src/data/schemas.ts`, `src/engine/types.ts` | `scripts/verify_phase3.ts` |
-| MOD-05 | [x] Completado | `Principal` | `visible` | 637 | 553 | `src/engine/characteristics.ts`, `src/ui/components/CaracteristicasView.tsx` | `tests/engine/golden_masters.test.ts` |
-| MOD-06 | [x] Completado | `PDs` | `visible` | 2,380 | 1,707 | `src/engine/development.ts`, `src/engine/secondarySkills.ts`, `src/ui/components/DesarrolloView.tsx` | `tests/engine/golden_masters.test.ts` |
+| MOD-05 | [x] Completado | `Principal` | `visible` | 637 | 553 | `src/engine/characteristics.ts`, `src/ui/components/PrincipalView.tsx` | `tests/engine/golden_masters.test.ts` |
+| MOD-06 | [x] Completado | `PDs` | `visible` | 2,380 | 1,707 | `src/engine/development.ts`, `src/engine/secondarySkills.ts`, `src/ui/components/PDsUnifiedView.tsx` | `tests/engine/golden_masters.test.ts` |
 | MOD-07 | [x] Completado | `Combate` | `visible` | 844 | 688 | `src/engine/combat.ts`, `src/ui/components/CombateView.tsx` | `tests/engine/golden_masters.test.ts` |
 | MOD-08 | [x] Completado | `Ki` | `visible` | 290 | 264 | `src/engine/ki.ts`, `src/ui/components/KiView.tsx` | `tests/engine/golden_masters.test.ts` |
 | MOD-09 | [x] Completado | `Creación de Técnicas` | `visible` | 2,423 | 1,754 | `src/engine/ki.ts`, `src/ui/components/KiView.tsx` | `tests/engine/mechanics.test.ts`, `tests/e2e/app.spec.ts` |
@@ -29,7 +29,7 @@ Verificado programáticamente en Fase 6 por `scripts/verify_parity_complete.py`.
 | MOD-12 | [x] Completado | `Sheele` | `visible` | 321 | 294 | `src/engine/sheeleAndElan.ts`, `src/ui/components/MagiaView.tsx` | `tests/engine/golden_masters.test.ts`, `tests/engine/subsystems.test.ts` |
 | MOD-13 | [x] Completado | `Psíquicos` | `visible` | 296 | 269 | `src/engine/psychic.ts`, `src/ui/components/PsiquicosView.tsx` | `tests/engine/golden_masters.test.ts` |
 | MOD-14 | [x] Completado | `Elan` | `visible` | 180 | 180 | `src/engine/sheeleAndElan.ts`, `src/ui/components/VentajasElanView.tsx` | `tests/engine/subsystems.test.ts` |
-| MOD-15 | [x] Completado | `Personalización` | `visible` | 388 | 322 | `src/ui/components/CombateView.tsx`, `src/ui/components/CaracteristicasView.tsx` | `tests/engine/subsystems.test.ts` |
+| MOD-15 | [x] Completado | `Personalización` | `visible` | 388 | 322 | `src/ui/components/CombateView.tsx`, `src/ui/components/PrincipalView.tsx` | `tests/engine/subsystems.test.ts` |
 | MOD-16 | [x] Completado | `Tablas` | `hidden` | 18,576 | 13,250 | `src/data/core_tables.json`, `src/data/races.json`, `src/data/categories.json`, `src/data/equipment.json` | `scripts/verify_phase3.ts` |
 | MOD-17 | [x] Completado | `Tablas Técnicas` | `hidden` | 1,644 | 578 | `src/data/ki_techniques.json` | `scripts/verify_phase3.ts` |
 | MOD-18 | [x] Completado | `Tablas Magia` | `hidden` | 782 | 2 | `src/data/magic.json` | `scripts/verify_phase3.ts` |
@@ -172,7 +172,7 @@ Cada tabla extraída a `src/data/` debe coincidir exactamente con el origen y co
 | CALC-08 | [x] Completado | Multiclase (cambio de categoría entre niveles: Categorías 1..5 y costes dinámicos) | PDs, Tablas | `src/engine/development.ts` | `tests/engine/golden_masters.test.ts` |
 | CALC-09 | [x] Completado | Compra de Primarias de Combate (HA, HD, HP, HE, Llevar Armadura) y Bonos Naturales/Categoría | PDs, Combate | `src/engine/development.ts`, `src/engine/combat.ts` | `tests/engine/golden_masters.test.ts` |
 | CALC-10 | [x] Completado | Habilidades Secundarias (51 oficiales + extras, bonos naturales, especializaciones, ventajas, pen. armadura) | PDs, Tablas, Personalización | `src/engine/secondarySkills.ts` | `tests/engine/golden_masters.test.ts` |
-| CALC-11 | [x] Completado | Ventajas, Desventajas, Puntos de Creación (PC) y Legados de Sangre + validaciones de requisitos | Principal, PDs | `src/engine/computeCharacter.ts`, `src/ui/components/VentajasElanView.tsx` | `tests/engine/golden_masters.test.ts` |
+| CALC-11 | [x] Completado | Ventajas, Desventajas, Puntos de Creación (PC) y Legados de Sangre + validaciones de requisitos | Principal, PDs | `src/engine/computeCharacter.ts`, `src/ui/components/PrincipalView.tsx` | `tests/engine/golden_masters.test.ts` |
 | CALC-12 | [x] Completado | Habilidades Esenciales y Poderes de Criatura (puntos de destino, niveles, costes, efectos) | Principal, Tablas | `src/engine/sheeleAndElan.ts` | `tests/engine/subsystems.test.ts` |
 | CALC-13 | [x] Completado | Tablas de Armas, Armas Similares/Mixtas/Distintas, Tablas de Estilo, Artes Marciales y Ars Magnus | PDs, Combate, Tablas | `src/engine/combat.ts` | `tests/engine/mechanics.test.ts` |
 | CALC-14 | [x] Completado | Armaduras combinadas (regla dura + 2 blandas/naturales), Yelmos, TA por tipo de daño y penalizadores | Combate, Tablas | `src/engine/combat.ts` | `tests/engine/golden_masters.test.ts` |

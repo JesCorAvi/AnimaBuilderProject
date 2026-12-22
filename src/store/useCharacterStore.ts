@@ -23,16 +23,14 @@ import {
 
 export type ActiveTab =
   | 'dashboard'
-  | 'resumen'
-  | 'caracteristicas'
-  | 'desarrollo'
+  | 'principal'
+  | 'pds'
   | 'combate'
-  | 'secundarias'
   | 'ki'
-  | 'magia'
+  | 'misticos'
   | 'psiquicos'
-  | 'ventajas'
-  | 'inventario'
+  | 'elan'
+  | 'resumen'
   | 'partida'
   | 'impresion';
 
@@ -154,11 +152,11 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   selectCharacter: (id, tab) => {
     set({
       activeId: id,
-      activeTab: tab ?? (get().activeTab === 'dashboard' ? 'resumen' : get().activeTab),
+      activeTab: tab ?? (get().activeTab === 'dashboard' ? 'principal' : get().activeTab),
     });
   },
 
-  createCharacter: async (sheet, openTab = 'resumen') => {
+  createCharacter: async (sheet, openTab = 'principal') => {
     const newSheet = sheet ?? createBlankCharacter();
     await saveCharacter(newSheet).catch(() => undefined);
     set((state) => ({
@@ -229,7 +227,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     set((state) => ({
       characters: [sheet, ...state.characters],
       activeId: sheet.id,
-      activeTab: 'resumen',
+      activeTab: 'principal',
       saveStatus: 'saved',
     }));
     return sheet;

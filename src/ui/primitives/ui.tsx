@@ -3,20 +3,20 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 
 export const buttonVariants = cva(
-  'inline-flex items-center justify-center gap-2 rounded-lg text-sm font-medium transition-colors cursor-pointer disabled:pointer-events-none disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap',
+  'inline-flex items-center justify-center gap-2 rounded-lg text-sm font-medium transition-colors cursor-pointer disabled:pointer-events-none disabled:opacity-45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap',
   {
     variants: {
       variant: {
-        default: 'bg-primary text-primary-foreground hover:opacity-92 shadow-sm',
-        secondary: 'bg-surface-elevated text-foreground border border-border hover:bg-surface-muted',
+        default: 'bg-primary text-primary-foreground hover:opacity-92',
+        secondary: 'bg-surface-elevated text-foreground hover:bg-surface-muted',
         outline: 'border border-border-strong bg-transparent text-foreground hover:bg-surface-elevated',
-        ghost: 'text-foreground hover:bg-surface-elevated',
-        danger: 'bg-danger/15 text-danger border border-danger/30 hover:bg-danger/25',
+        ghost: 'text-muted hover:text-foreground hover:bg-surface-elevated',
+        danger: 'bg-danger-soft text-danger hover:opacity-90',
         accent: 'bg-accent text-accent-foreground hover:opacity-92',
       },
       size: {
-        sm: 'h-8 px-2.5 text-xs',
-        md: 'h-9 px-3.5 text-sm',
+        sm: 'h-8 px-3 text-xs',
+        md: 'h-9 px-4 text-sm',
         lg: 'h-10 px-5 text-sm',
         icon: 'h-8 w-8 p-0',
       },
@@ -48,7 +48,7 @@ export function Card({ className, ...props }: React.HTMLAttributes<HTMLDivElemen
   return (
     <div
       className={cn(
-        'rounded-xl border border-border bg-surface shadow-sm',
+        'rounded-xl border border-border bg-surface card-shadow',
         className,
       )}
       {...props}
@@ -59,7 +59,7 @@ export function Card({ className, ...props }: React.HTMLAttributes<HTMLDivElemen
 export function CardHeader({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={cn('flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-border', className)}
+      className={cn('flex flex-wrap items-center justify-between gap-3 px-5 py-4 border-b border-border', className)}
       {...props}
     />
   );
@@ -70,22 +70,22 @@ export function CardTitle({ className, ...props }: React.HTMLAttributes<HTMLHead
 }
 
 export function CardContent({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn('p-4', className)} {...props} />;
+  return <div className={cn('p-5', className)} {...props} />;
 }
 
 export const badgeVariants = cva(
-  'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium border whitespace-nowrap',
+  'inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap',
   {
     variants: {
       variant: {
-        neutral: 'bg-surface-elevated border-border text-muted',
-        primary: 'bg-primary/12 border-primary/30 text-primary',
-        success: 'bg-success/12 border-success/30 text-success',
-        warning: 'bg-warning/12 border-warning/30 text-warning',
-        danger: 'bg-danger/12 border-danger/30 text-danger',
-        ki: 'bg-ki/12 border-ki/30 text-ki',
-        magic: 'bg-magic/12 border-magic/30 text-magic',
-        psychic: 'bg-psychic/12 border-psychic/30 text-psychic',
+        neutral: 'bg-surface-elevated text-muted',
+        primary: 'bg-primary-soft text-primary',
+        success: 'bg-success-soft text-success',
+        warning: 'bg-warning-soft text-warning',
+        danger: 'bg-danger-soft text-danger',
+        ki: 'bg-warning-soft text-ki',
+        magic: 'bg-surface-elevated text-magic',
+        psychic: 'bg-success-soft text-psychic',
       },
     },
     defaultVariants: {
@@ -107,7 +107,7 @@ export const Input = React.forwardRef<HTMLInputElement, React.InputHTMLAttribute
     <input
       ref={ref}
       className={cn(
-        'h-9 w-full rounded-lg border border-border bg-surface-elevated px-2.5 text-sm text-foreground placeholder:text-muted/70 focus-visible:outline-2 focus-visible:outline-primary disabled:opacity-50',
+        'h-9 w-full rounded-lg border border-border bg-surface px-3 text-sm text-foreground placeholder:text-muted/70 focus-visible:outline-2 focus-visible:outline-primary disabled:opacity-50',
         className,
       )}
       {...props}
@@ -123,7 +123,7 @@ export const Textarea = React.forwardRef<
   <textarea
     ref={ref}
     className={cn(
-      'w-full rounded-lg border border-border bg-surface-elevated p-2.5 text-sm text-foreground placeholder:text-muted/70 focus-visible:outline-2 focus-visible:outline-primary',
+      'w-full rounded-lg border border-border bg-surface p-3 text-sm text-foreground placeholder:text-muted/70 focus-visible:outline-2 focus-visible:outline-primary',
       className,
     )}
     {...props}
@@ -136,7 +136,7 @@ export const Select = React.forwardRef<HTMLSelectElement, React.SelectHTMLAttrib
     <select
       ref={ref}
       className={cn(
-        'h-9 w-full rounded-lg border border-border bg-surface-elevated px-2.5 text-sm text-foreground focus-visible:outline-2 focus-visible:outline-primary disabled:opacity-50',
+        'h-9 w-full rounded-lg border border-border bg-surface px-3 text-sm text-foreground focus-visible:outline-2 focus-visible:outline-primary disabled:opacity-50',
         className,
       )}
       {...props}
@@ -196,13 +196,16 @@ export function ProgressBar({
   };
   return (
     <div
-      className={cn('h-2 w-full rounded-full bg-surface-muted overflow-hidden', className)}
+      className={cn('h-1.5 w-full rounded-full bg-surface-muted overflow-hidden', className)}
       role="progressbar"
       aria-valuenow={Math.round(value)}
       aria-valuemin={0}
       aria-valuemax={Math.max(1, Math.round(max))}
     >
-      <div className={cn('h-full rounded-full transition-[width] duration-200', colorMap[tone])} style={{ width: `${pct}%` }} />
+      <div
+        className={cn('h-full rounded-full transition-[width] duration-200', colorMap[tone])}
+        style={{ width: `${pct}%` }}
+      />
     </div>
   );
 }
@@ -230,14 +233,14 @@ export function ToggleSwitch({
         onChange={(e) => onChange(e.target.checked)}
         className="sr-only peer"
       />
-      <span className="relative h-5 w-9 rounded-full bg-surface-muted border border-border-strong transition-colors peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-primary after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:h-3.5 after:w-3.5 after:rounded-full after:bg-surface after:shadow after:transition-transform peer-checked:after:translate-x-4" />
+      <span className="pointer-events-none relative h-5 w-9 rounded-full bg-surface-muted border border-border-strong transition-colors peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-primary after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:h-3.5 after:w-3.5 after:rounded-full after:bg-white after:shadow after:transition-transform peer-checked:after:translate-x-4" />
       <span className="text-foreground font-medium">{label}</span>
     </label>
   );
 }
 
 export function Separator({ className }: { className?: string }) {
-  return <hr className={cn('border-border my-3', className)} />;
+  return <hr className={cn('border-border my-4', className)} />;
 }
 
 export function SectionTitle({
@@ -252,13 +255,13 @@ export function SectionTitle({
   actions?: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
+    <div className="flex flex-wrap items-end justify-between gap-3 pb-1">
       <div className="min-w-0">
-        <h2 className="flex items-center gap-2 text-lg font-semibold tracking-tight text-foreground">
+        <h1 className="flex items-center gap-2.5 text-xl font-bold tracking-tight text-foreground">
           {icon}
           <span>{title}</span>
-        </h2>
-        {subtitle && <p className="text-xs text-muted mt-0.5">{subtitle}</p>}
+        </h1>
+        {subtitle && <p className="text-sm text-muted mt-0.5">{subtitle}</p>}
       </div>
       {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
     </div>

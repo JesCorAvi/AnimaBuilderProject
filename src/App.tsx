@@ -1,23 +1,24 @@
 import * as React from 'react';
 import {
-  Activity,
-  Award,
-  Backpack,
+  ArrowLeft,
   BarChart3,
-  BookOpenCheck,
   Brain,
   Check,
+  Download,
   Flame,
   Info,
-  LayoutGrid,
+  Menu,
   Monitor,
   Moon,
   Play,
   Printer,
   ScrollText,
+  Star,
   Sun,
   Swords,
+  UserCheck,
   Wand2,
+  X,
 } from 'lucide-react';
 import {
   computeCached,
@@ -27,36 +28,26 @@ import {
 } from '@/store/useCharacterStore';
 import { Badge, Button } from '@/ui/primitives/ui';
 import { DashboardView } from '@/ui/components/DashboardView';
-import { ResumenGeneralView } from '@/ui/components/ResumenGeneralView';
-import { CaracteristicasView } from '@/ui/components/CaracteristicasView';
-import { DesarrolloView } from '@/ui/components/DesarrolloView';
+import { PrincipalView } from '@/ui/components/PrincipalView';
+import { PDsUnifiedView } from '@/ui/components/PDsUnifiedView';
 import { CombateView } from '@/ui/components/CombateView';
-import { SecundariasView } from '@/ui/components/SecundariasView';
 import { KiView } from '@/ui/components/KiView';
 import { MagiaView } from '@/ui/components/MagiaView';
 import { PsiquicosView } from '@/ui/components/PsiquicosView';
 import { VentajasElanView } from '@/ui/components/VentajasElanView';
-import { InventarioView } from '@/ui/components/InventarioView';
+import { ResumenGeneralView } from '@/ui/components/ResumenGeneralView';
 import { ModoPartidaView } from '@/ui/components/ModoPartidaView';
 import { PrintSheetView } from '@/ui/components/PrintSheetView';
 import { CharacterWizardDialog } from '@/ui/components/CharacterWizardDialog';
 import { DisclaimerDialog } from '@/ui/components/DisclaimerDialog';
 
-const NAV_ITEMS: Array<{ id: ActiveTab; label: string; icon: React.ComponentType<{ className?: string }>; requiresChar?: boolean }> = [
-  { id: 'dashboard', label: 'Personajes', icon: LayoutGrid },
-  { id: 'resumen', label: 'Resumen', icon: ScrollText, requiresChar: true },
-  { id: 'caracteristicas', label: 'Atributos', icon: Activity, requiresChar: true },
-  { id: 'desarrollo', label: 'PDs', icon: BarChart3, requiresChar: true },
-  { id: 'combate', label: 'Combate', icon: Swords, requiresChar: true },
-  { id: 'secundarias', label: 'Secundarias', icon: BookOpenCheck, requiresChar: true },
-  { id: 'ki', label: 'Ki', icon: Flame, requiresChar: true },
-  { id: 'magia', label: 'Magia', icon: Wand2, requiresChar: true },
-  { id: 'psiquicos', label: 'Psíquica', icon: Brain, requiresChar: true },
-  { id: 'ventajas', label: 'Ventajas/Elan', icon: Award, requiresChar: true },
-  { id: 'inventario', label: 'Equipo', icon: Backpack, requiresChar: true },
-  { id: 'partida', label: 'Partida', icon: Play, requiresChar: true },
-  { id: 'impresion', label: 'PDF', icon: Printer, requiresChar: true },
-];
+interface SidebarItem {
+  id: ActiveTab;
+  label: string;
+  icon: React.ComponentType<{ className?: string }>;
+  activeDot?: boolean;
+  dotColor?: string;
+}
 
 export function App() {
   const {
@@ -71,77 +62,275 @@ export function App() {
     setWizardOpen,
     disclaimerOpen,
     setDisclaimerOpen,
+    exportActiveJson,
   } = useCharacterStore();
   const activeSheet = useCharacterStore(selectActiveSheet);
   const computed = React.useMemo(() => (activeSheet ? computeCached(activeSheet) : null), [activeSheet]);
+
+  const mobileDrawerRef = React.useRef<HTMLDialogElement>(null);
 
   React.useEffect(() => {
     void init();
   }, [init]);
 
   const cycleTheme = () => {
-    const next = themePref === 'system' ? 'light' : themePref === 'light' ? 'dark' : 'system';
+    const next = themePref === 'light' ? 'dark' : themePref === 'dark' ? 'system' : 'light';
     setThemePref(next);
+  };
+
+  const handleExportJson = () => {
+    const raw = exportActiveJson();
+    if (!raw || !activeSheet) return;
+    const blob = new Blob([raw], { type: 'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `${(activeSheet.general.nombre || 'personaje').replace(/[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ_-]+/g, '_')}.anima.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 500);
   };
 
   if (!initialized) {
     return (
       <div className="min-h-dvh flex items-center justify-center bg-background text-muted text-sm">
-        Cargando tablas y motor de Anima: Beyond Fantasy v8.7.0...
+        Cargando ficha de Anima: Beyond Fantasy v8.7.0...
       </div>
     );
   }
 
+  const inSheet = activeTab !== 'dashboard' && Boolean(activeSheet) && Boolean(computed);
+  const hasKiActive = Boolean(
+    computed && (computed.ki.kiTotal > 0 || computed.ki.cmUsado > 0 || computed.ki.tecnicas.length > 0),
+  );
+  const hasMagicActive = Boolean(
+    computed &&
+      activeSheet &&
+      (computed.dev.pdPrimariasMagia > 0 ||
+        activeSheet.misticos.vias.length > 0 ||
+        activeSheet.ventajas.includes('Don')),
+  );
+  const hasPsiActive = Boolean(
+    computed &&
+      activeSheet &&
+      (computed.psychic.cvGastados > 0 || activeSheet.psiquicos.disciplinas.length > 0),
+  );
+  const hasElanActive = Boolean(activeSheet && activeSheet.elan.entradas.length > 0);
+
+  // Orden fiel a las hojas visibles de Ficha Anima v8.7.0.xlsm
+  const sheetNavItems: SidebarItem[] = [
+    { id: 'principal', label: 'Principal', icon: UserCheck },
+    { id: 'pds', label: 'PDs', icon: BarChart3 },
+    { id: 'combate', label: 'Combate', icon: Swords },
+    { id: 'ki', label: 'Ki', icon: Flame, activeDot: hasKiActive, dotColor: 'bg-ki' },
+    { id: 'misticos', label: 'Místicos', icon: Wand2, activeDot: hasMagicActive, dotColor: 'bg-magic' },
+    { id: 'psiquicos', label: 'Psíquicos', icon: Brain, activeDot: hasPsiActive, dotColor: 'bg-psychic' },
+    { id: 'elan', label: 'Elan', icon: Star, activeDot: hasElanActive, dotColor: 'bg-primary' },
+    { id: 'resumen', label: 'Resumen', icon: ScrollText },
+  ];
+
+  const selectNav = (tab: ActiveTab) => {
+    setActiveTab(tab);
+    if (mobileDrawerRef.current?.open) mobileDrawerRef.current.close();
+  };
+
+  const renderSidebarLinks = (isDesktop = false) => (
+    <nav aria-label={isDesktop ? 'Navegación de hojas' : 'Navegación móvil'} className="flex flex-col h-full py-4 px-3 gap-6">
+      <div className="space-y-1">
+        <div className="px-3 mb-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
+          Hojas de la ficha
+        </div>
+        {sheetNavItems.map(({ id, label, icon: Icon, activeDot, dotColor }) => {
+          const selected = activeTab === id;
+          return (
+            <button
+              key={id}
+              type="button"
+              onClick={() => selectNav(id)}
+              aria-current={selected ? 'page' : undefined}
+              className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-sm font-medium cursor-pointer transition-colors ${
+                selected
+                  ? 'bg-primary-soft text-primary'
+                  : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+              }`}
+            >
+              <span className="flex items-center gap-2.5 min-w-0">
+                <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="truncate">{label}</span>
+              </span>
+              {activeDot && (
+                <span
+                  className={`h-2 w-2 rounded-full shrink-0 ${dotColor ?? 'bg-primary'}`}
+                  title="Rama activa"
+                  aria-label="Rama activa"
+                />
+              )}
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="border-t border-border pt-4 space-y-1">
+        <div className="px-3 mb-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
+          Mesa y salida
+        </div>
+        <button
+          type="button"
+          onClick={() => selectNav('partida')}
+          aria-current={activeTab === 'partida' ? 'page' : undefined}
+          className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium cursor-pointer transition-colors ${
+            activeTab === 'partida'
+              ? 'bg-success-soft text-success'
+              : 'text-foreground hover:bg-surface-elevated'
+          }`}
+        >
+          <Play className="h-4 w-4 shrink-0 text-success" aria-hidden="true" />
+          <span>Modo Partida</span>
+        </button>
+        <button
+          type="button"
+          onClick={() => selectNav('impresion')}
+          aria-current={activeTab === 'impresion' ? 'page' : undefined}
+          className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium cursor-pointer transition-colors ${
+            activeTab === 'impresion'
+              ? 'bg-primary-soft text-primary'
+              : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+          }`}
+        >
+          <Printer className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span>PDF / Impresión</span>
+        </button>
+      </div>
+
+      <div className="mt-auto pt-4 border-t border-border px-3 text-[11px] text-muted space-y-1">
+        <div className="flex items-center gap-1.5">
+          <Check className="h-3 w-3 text-success" aria-hidden="true" />
+          <span>{saveStatus === 'saving' ? 'Guardando...' : saveStatus === 'error' ? 'Error al guardar' : 'Autoguardado local'}</span>
+        </div>
+        <button
+          type="button"
+          onClick={() => {
+            if (mobileDrawerRef.current?.open) mobileDrawerRef.current.close();
+            setDisclaimerOpen(true);
+          }}
+          className="inline-flex items-center gap-1 hover:text-foreground cursor-pointer underline"
+        >
+          <Info className="h-3 w-3" aria-hidden="true" />
+          Créditos y aviso legal
+        </button>
+      </div>
+    </nav>
+  );
+
   return (
     <div className="min-h-dvh flex flex-col bg-background text-foreground">
-      {/* Cabecera superior */}
-      <header className="no-print sticky top-0 z-30 border-b border-border bg-surface/95 backdrop-blur">
-        <div className="max-w-7xl mx-auto px-3 sm:px-5 h-14 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-3 min-w-0">
-            <button
-              type="button"
-              onClick={() => setActiveTab('dashboard')}
-              className="flex items-center gap-2 cursor-pointer text-left shrink-0"
-            >
-              <span className="h-8 w-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-display font-bold text-base shadow-sm">
-                A
-              </span>
-              <div className="hidden sm:block leading-tight">
-                <div className="font-display text-sm font-bold tracking-wide text-foreground">
+      {/* Cabecera superior compacta (~56px, sticky) */}
+      <header className="no-print sticky top-0 z-30 h-14 border-b border-border bg-surface/95 backdrop-blur">
+        <div className="h-full px-3 sm:px-5 flex items-center justify-between gap-3">
+          {/* Izquierda: Volver / Marca / Identidad */}
+          <div className="flex items-center gap-2.5 min-w-0">
+            {inSheet && (
+              <>
+                <Button
+                  size="icon"
+                  variant="ghost"
+                  className="lg:hidden shrink-0"
+                  aria-label="Abrir navegación"
+                  onClick={() => mobileDrawerRef.current?.showModal()}
+                >
+                  <Menu className="h-4 w-4" aria-hidden="true" />
+                </Button>
+                <Button
+                  size="sm"
+                  variant="ghost"
+                  className="shrink-0 px-2"
+                  onClick={() => setActiveTab('dashboard')}
+                  title="Volver a Mis Personajes"
+                >
+                  <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                  <span className="hidden sm:inline">Mis Personajes</span>
+                </Button>
+              </>
+            )}
+            {!inSheet && (
+              <div className="flex items-center gap-2">
+                <span className="h-7 w-7 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-display font-bold text-sm">
+                  A
+                </span>
+                <span className="font-display font-bold tracking-wide text-sm text-foreground">
                   ANIMA
-                </div>
-                <div className="text-[10px] text-muted uppercase tracking-wider">Ficha Web v8.7.0</div>
+                </span>
               </div>
-            </button>
-            {activeSheet && computed && activeTab !== 'dashboard' && (
-              <div className="hidden md:flex items-center gap-2 pl-3 border-l border-border min-w-0">
-                <span className="text-sm font-semibold truncate max-w-52">{computed.resumen.nombre}</span>
-                <Badge variant="primary">Nv {computed.resumen.nivelTexto}</Badge>
-                <Badge variant="neutral">PV {computed.char.pv.total}</Badge>
-                {computed.warnings.length > 0 && (
-                  <Badge variant="warning">{computed.warnings.length} aviso(s)</Badge>
-                )}
+            )}
+
+            {inSheet && activeSheet && computed && (
+              <div className="hidden sm:flex items-center gap-2 pl-2.5 border-l border-border min-w-0">
+                <span className="font-semibold text-sm text-foreground truncate max-w-44">
+                  {computed.resumen.nombre}
+                </span>
+                <span className="text-xs text-muted truncate hidden xl:inline">
+                  {activeSheet.general.raza} · {computed.resumen.categoriasTexto} · Nv {computed.resumen.nivelTexto}
+                </span>
               </div>
             )}
           </div>
 
-          <div className="flex items-center gap-1.5 shrink-0">
-            <Badge
-              variant={saveStatus === 'error' ? 'danger' : saveStatus === 'saving' ? 'warning' : 'success'}
-              className="hidden sm:inline-flex"
-            >
-              {saveStatus === 'saving' ? 'Guardando...' : saveStatus === 'error' ? 'Error guard.' : (
-                <>
-                  <Check className="h-3 w-3" aria-hidden="true" /> Guardado
-                </>
-              )}
-            </Badge>
+          {/* Centro: Píldoras de estado siempre visibles en ficha */}
+          {inSheet && computed && (
+            <div className="hidden md:flex items-center gap-2 shrink-0">
+              <Badge variant={computed.dev.pdLibres < 0 ? 'danger' : 'neutral'} className="font-mono">
+                PDs: {computed.dev.pdGastadosTotal}/{computed.dev.pdTotales}
+              </Badge>
+              <Badge variant="danger" className="font-mono">
+                PV: {computed.char.pv.total}
+              </Badge>
+              <Badge variant="primary" className="font-mono">
+                Turno: {computed.char.turnoNatural.total}
+              </Badge>
+            </div>
+          )}
+
+          {/* Derecha: alternar Ficha / Modo Partida + utilidades */}
+          <div className="flex items-center gap-1 shrink-0">
+            {inSheet && (
+              <>
+                <Button
+                  size="sm"
+                  variant={activeTab === 'partida' ? 'default' : 'secondary'}
+                  onClick={() => setActiveTab(activeTab === 'partida' ? 'principal' : 'partida')}
+                >
+                  <Play className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span className="hidden sm:inline">
+                    {activeTab === 'partida' ? 'Ver Ficha' : 'Modo Partida'}
+                  </span>
+                </Button>
+                <Button
+                  size="icon"
+                  variant="ghost"
+                  className="hidden sm:inline-flex"
+                  onClick={() => setActiveTab('impresion')}
+                  aria-label="Exportar PDF o imprimir"
+                  title="PDF / Imprimir"
+                >
+                  <Printer className="h-4 w-4" aria-hidden="true" />
+                </Button>
+                <Button
+                  size="icon"
+                  variant="ghost"
+                  className="hidden sm:inline-flex"
+                  onClick={handleExportJson}
+                  aria-label="Exportar JSON"
+                  title="Exportar JSON"
+                >
+                  <Download className="h-4 w-4" aria-hidden="true" />
+                </Button>
+              </>
+            )}
             <Button
               size="icon"
               variant="ghost"
               onClick={cycleTheme}
               aria-label={`Cambiar tema (actual: ${themePref})`}
-              title={`Tema: ${themePref === 'system' ? 'Sistema' : themePref === 'light' ? 'Claro' : 'Oscuro'}`}
+              title={`Tema: ${themePref === 'light' ? 'Claro (Nivel20)' : themePref === 'dark' ? 'Oscuro (Pathbuilder)' : 'Sistema'}`}
             >
               {themePref === 'light' ? (
                 <Sun className="h-4 w-4" aria-hidden="true" />
@@ -151,87 +340,72 @@ export function App() {
                 <Monitor className="h-4 w-4" aria-hidden="true" />
               )}
             </Button>
-            <Button
-              size="icon"
-              variant="ghost"
-              onClick={() => setDisclaimerOpen(true)}
-              aria-label="Aviso legal y créditos"
-              title="Aviso legal y créditos"
-            >
-              <Info className="h-4 w-4" aria-hidden="true" />
-            </Button>
           </div>
         </div>
-
-        {/* Barra de pestañas en una sola fila desplazable */}
-        <nav
-          aria-label="Módulos de la ficha"
-          className="border-t border-border/70 bg-surface"
-        >
-          <div
-            role="tablist"
-            aria-label="Secciones"
-            className="max-w-7xl mx-auto px-2 sm:px-4 flex items-center gap-0.5 overflow-x-auto"
-          >
-            {NAV_ITEMS.map(({ id, label, icon: Icon, requiresChar }) => {
-              const disabled = requiresChar && !activeSheet;
-              const selected = activeTab === id;
-              return (
-                <button
-                  key={id}
-                  type="button"
-                  role="tab"
-                  aria-selected={selected}
-                  disabled={disabled}
-                  onClick={() => setActiveTab(id)}
-                  className="nav-tab flex items-center gap-1.5 px-3 py-2.5 text-xs font-medium whitespace-nowrap shrink-0 text-muted hover:text-foreground disabled:opacity-40 disabled:pointer-events-none cursor-pointer transition-colors"
-                >
-                  <Icon className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>{label}</span>
-                </button>
-              );
-            })}
-          </div>
-        </nav>
       </header>
 
-      {/* Contenido principal */}
-      <main className="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-5 py-5">
-        {activeTab === 'dashboard' || !activeSheet || !computed ? (
-          <DashboardView />
-        ) : activeTab === 'resumen' ? (
-          <ResumenGeneralView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'caracteristicas' ? (
-          <CaracteristicasView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'desarrollo' ? (
-          <DesarrolloView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'combate' ? (
-          <CombateView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'secundarias' ? (
-          <SecundariasView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'ki' ? (
-          <KiView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'magia' ? (
-          <MagiaView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'psiquicos' ? (
-          <PsiquicosView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'ventajas' ? (
-          <VentajasElanView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'inventario' ? (
-          <InventarioView sheet={activeSheet} computed={computed} />
-        ) : activeTab === 'partida' ? (
-          <ModoPartidaView sheet={activeSheet} computed={computed} />
-        ) : (
-          <PrintSheetView sheet={activeSheet} computed={computed} />
+      {/* Layout principal con sidebar izquierdo de ~220px en escritorio */}
+      <div className="flex-1 flex min-w-0">
+        {inSheet && (
+          <aside
+            className="no-print hidden lg:block w-[220px] shrink-0 border-r border-border bg-surface sticky top-14 h-[calc(100dvh-3.5rem)] overflow-y-auto"
+          >
+            {renderSidebarLinks(true)}
+          </aside>
         )}
-      </main>
 
-      <footer className="no-print border-t border-border py-3 px-4 text-center text-[11px] text-muted">
-        Anima: Beyond Fantasy — Motor puro TypeScript verificado 100 % contra <code>Ficha Anima v8.7.0.xlsm</code> (11/11 Golden Masters COM) ·{' '}
-        <button type="button" onClick={() => setDisclaimerOpen(true)} className="underline hover:text-foreground cursor-pointer">
-          Créditos y aviso legal
-        </button>
-      </footer>
+        <main className="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-6">
+          <div className={inSheet ? 'max-w-7xl mx-auto' : ''}>
+            {!inSheet || !activeSheet || !computed ? (
+              <DashboardView />
+            ) : activeTab === 'principal' ? (
+              <PrincipalView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'pds' ? (
+              <PDsUnifiedView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'combate' ? (
+              <CombateView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'ki' ? (
+              <KiView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'misticos' ? (
+              <MagiaView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'psiquicos' ? (
+              <PsiquicosView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'elan' ? (
+              <VentajasElanView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'resumen' ? (
+              <ResumenGeneralView sheet={activeSheet} computed={computed} />
+            ) : activeTab === 'partida' ? (
+              <ModoPartidaView sheet={activeSheet} computed={computed} />
+            ) : (
+              <PrintSheetView sheet={activeSheet} computed={computed} />
+            )}
+          </div>
+        </main>
+      </div>
+
+      {/* Drawer lateral móvil de navegación */}
+      <dialog
+        ref={mobileDrawerRef}
+        aria-label="Menú de hojas"
+        className="sidebar-drawer"
+        {...({ closedby: 'any' } as Record<string, string>)}
+        onClick={(e) => {
+          if (e.target === mobileDrawerRef.current) mobileDrawerRef.current.close();
+        }}
+      >
+        <div className="flex items-center justify-between px-4 py-3 border-b border-border">
+          <span className="font-display font-bold text-sm">ANIMA v8.7.0</span>
+          <button
+            type="button"
+            onClick={() => mobileDrawerRef.current?.close()}
+            aria-label="Cerrar menú"
+            className="h-8 w-8 inline-flex items-center justify-center rounded-lg text-muted hover:text-foreground cursor-pointer"
+          >
+            <X className="h-4 w-4" aria-hidden="true" />
+          </button>
+        </div>
+        {renderSidebarLinks(false)}
+      </dialog>
 
       <CharacterWizardDialog open={wizardOpen} onClose={() => setWizardOpen(false)} />
       <DisclaimerDialog open={disclaimerOpen} onClose={() => setDisclaimerOpen(false)} />

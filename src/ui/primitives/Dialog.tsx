@@ -71,7 +71,7 @@ export function ModalDialog({
       ref={ref}
       aria-labelledby={titleId}
       {...({ closedby: 'any' } as Record<string, string>)}
-      className={cn('w-full p-0', className)}
+      className={cn('modal-dialog p-0', className)}
     >
       <div className="flex flex-col max-h-[88dvh]">
         <div className="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-border bg-surface-elevated">
