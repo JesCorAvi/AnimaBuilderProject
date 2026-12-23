@@ -104,6 +104,14 @@ test('árboles SVG interactivos (Ki, Némesis, Metamagia), Sheele y Elan poblado
   await expect(page.getByText(/Vías cerradas:/i)).toBeVisible();
   await page.getByRole('button', { name: /Mover objetos/i }).first().click();
   await expect(page.getByRole('heading', { level: 3, name: 'Mover objetos' })).toBeVisible();
+  // Verificar scroll real hasta nivel 100 (sin recorte CSS Grid)
+  await page.getByLabel('Filtrar por vía').selectOption('Luz');
+  await expect(page.getByText('40 / 640')).toBeVisible();
+  const holocaustoBtn = page.getByRole('button', { name: /Holocausto de luz/i }).first();
+  await holocaustoBtn.scrollIntoViewIfNeeded();
+  await holocaustoBtn.click();
+  await expect(page.getByRole('heading', { level: 3, name: 'Holocausto de luz' })).toBeVisible();
+  await expect(page.getByText('Nivel 100')).toBeVisible();
 
   // Cero cadenas rotas y cero errores
   const body = await page.locator('body').innerText();

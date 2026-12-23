@@ -817,7 +817,9 @@ export function checkSpellEligibility(
       });
     }
   } else {
-    const ownedPath = computed.magic.vias.find((v) => normText(v.via) === normText(sp.via));
+    const ownedPath = computed.magic.vias.find(
+      (v) => normText(v.via) === normText(sp.via) || (v.subvia && normText(v.subvia) === normText(sp.via)),
+    );
     if (!ownedPath) {
       checks.push({
         label: `Requiere vía ${sp.via}`,

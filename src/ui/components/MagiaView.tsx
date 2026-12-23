@@ -82,7 +82,11 @@ export function MagiaView({
 
   const filteredSpells = React.useMemo(() => {
     const q = spellQuery.trim().toLowerCase();
-    const myViaSet = new Set(sheet.misticos.vias.map((v) => normText(v.via)));
+    const myViaSet = new Set<string>();
+    for (const v of sheet.misticos.vias) {
+      if (v.via) myViaSet.add(normText(v.via));
+      if (v.subvia) myViaSet.add(normText(v.subvia));
+    }
     return MAGIC_DATA.conjuros.filter((sp) => {
       if (spellVia !== 'Todas' && sp.via !== spellVia) return false;
       if (spellTipo !== 'Todos' && sp.tipo !== spellTipo) return false;
@@ -817,8 +821,8 @@ export function MagiaView({
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-12 min-h-[28rem] max-h-[68vh]">
-            <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
+          <div className="grid grid-cols-1 md:grid-cols-12 md:h-[min(70vh,42rem)] md:overflow-hidden">
+            <div className="md:col-span-5 max-h-80 md:max-h-none md:h-full min-h-0 overflow-y-auto overscroll-contain border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
               {filteredSpells.length === 0 ? (
                 <div className="p-6 text-center text-xs text-muted">
                   Ningún conjuro coincide con los filtros actuales.
@@ -860,7 +864,7 @@ export function MagiaView({
             </div>
 
             {/* Carta fiel a `Grimorio Magia` (Int. R. | Zeón | Mant. | Efecto + Diario + Vías cerradas) */}
-            <div className="md:col-span-7 overflow-y-auto p-5 space-y-4">
+            <div className="md:col-span-7 md:h-full min-h-0 overflow-y-auto overscroll-contain p-5 space-y-4">
               {selectedSpell ? (
                 (() => {
                   const spKnown = sheet.misticos.conjurosVia.includes(selectedSpell.nombre);

@@ -481,8 +481,8 @@ export function PsiquicosView({
               </button>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-12 min-h-[28rem] max-h-[68vh]">
-              <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
+            <div className="grid grid-cols-1 md:grid-cols-12 md:h-[min(70vh,42rem)] md:overflow-hidden">
+              <div className="md:col-span-5 max-h-80 md:max-h-none md:h-full min-h-0 overflow-y-auto overscroll-contain border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
                 {filteredPowers.map((pow) => {
                   const key = `${pow.fila}-${pow.nombre}`;
                   const isSelected = selectedPower && `${selectedPower.fila}-${selectedPower.nombre}` === key;
@@ -510,7 +510,7 @@ export function PsiquicosView({
                 })}
               </div>
 
-              <div className="md:col-span-7 overflow-y-auto p-5 space-y-4">
+              <div className="md:col-span-7 md:h-full min-h-0 overflow-y-auto overscroll-contain p-5 space-y-4">
                 {selectedPower ? (
                   (() => {
                     const powEntry = sheet.psiquicos.poderes.find((p) => p.nombre === selectedPower.nombre);
