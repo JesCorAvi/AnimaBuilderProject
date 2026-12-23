@@ -130,12 +130,15 @@ export const KiTechniqueSchema = z.object({
   nivel: z.number().int().min(1).max(3).default(1),
   descripcion: z.string().default(''),
   mantenida: z.boolean().default(false),
+  sostenimiento: z.enum(['Ninguno', 'Menor', 'Mayor']).optional(),
   combinable: z.boolean().default(false),
+  ataduraElemental: z.string().optional(),
   efectos: z.array(KiTechniqueEffectChoiceSchema).default([]),
   desventajas: z.array(KiTechniqueDisadvantageChoiceSchema).default([]),
   elementos: z.array(z.string()).default([]),
   reduccionCM: z.number().default(0),
   reduccionKi: z.number().default(0),
+  kiDistribuido: z.record(z.string(), z.number().min(0)).optional(),
 });
 export type KiTechnique = z.infer<typeof KiTechniqueSchema>;
 
@@ -240,6 +243,12 @@ export const CharacterSheetSchema = z.object({
   sinAjusteArtefactos: z.boolean().default(false),
   sinAjustePDs: z.boolean().default(false),
   ajusteArtefactos: z.boolean().default(false),
+  // Reglas opcionales de campaña / Personalización / Resumen
+  permitirOmitirRequisitos: z.boolean().default(false),
+  nivelSobrenatural: z.enum(['No aplicar', 'Bajo', 'Medio', 'Alto']).default('No aplicar'),
+  criaturaConPCs: z.boolean().default(false),
+  ventajasHabilidades: z.record(z.string(), z.array(z.string())).default({}),
+  vistaLite: z.boolean().default(false),
 
   // Categorías / Multiclase (PDs!O7:S15)
   categorias: z.array(CategoryEntrySchema).default([{ nombre: 'Novel', nivel: 0 }]),

@@ -1,8 +1,9 @@
 import * as React from 'react';
-import { ChevronDown, Search, X } from 'lucide-react';
-import type { StatBreakdown } from '@/engine';
+import { ChevronDown, Lock, Search, X } from 'lucide-react';
+import type { EligibilityResult, StatBreakdown } from '@/engine';
 import { cn } from '@/lib/utils';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
+import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import { Badge, Button, Input } from '@/ui/primitives/ui';
 
 /**
@@ -290,6 +291,7 @@ export interface CatalogItem {
   details?: Array<{ label: string; value: string }>;
   isAdded?: boolean;
   actionLabel?: string;
+  eligibility?: EligibilityResult;
 }
 
 /**
@@ -303,6 +305,8 @@ export function CatalogPickerModal({
   searchPlaceholder = 'Buscar en el catálogo...',
   items,
   groups,
+  showOnlyAvailableToggle = false,
+  allowOverride = false,
   onPick,
 }: {
   open: boolean;
@@ -311,18 +315,22 @@ export function CatalogPickerModal({
   searchPlaceholder?: string;
   items: CatalogItem[];
   groups?: string[];
+  showOnlyAvailableToggle?: boolean;
+  allowOverride?: boolean;
   onPick: (item: CatalogItem) => void;
 }) {
   const ref = useNativeDialog(open, onClose);
   const titleId = React.useId();
   const [query, setQuery] = React.useState('');
   const [group, setGroup] = React.useState('Todos');
+  const [onlyAvailable, setOnlyAvailable] = React.useState(false);
   const [selectedId, setSelectedId] = React.useState<string | null>(null);
 
   React.useEffect(() => {
     if (open) {
       setQuery('');
       setGroup('Todos');
+      setOnlyAvailable(false);
       setSelectedId(null);
     }
   }, [open]);
@@ -332,13 +340,14 @@ export function CatalogPickerModal({
     return items
       .filter((it) => {
         if (group !== 'Todos' && it.group !== group) return false;
+        if (onlyAvailable && it.eligibility && !it.eligibility.available && !it.isAdded) return false;
         if (!q) return true;
         return `${it.title} ${it.subtitle ?? ''} ${it.group ?? ''} ${it.description ?? ''}`
           .toLowerCase()
           .includes(q);
       })
       .slice(0, 120);
-  }, [items, query, group]);
+  }, [items, query, group, onlyAvailable]);
 
   const selected = filtered.find((f) => f.id === selectedId) ?? filtered[0] ?? null;
 
@@ -394,6 +403,21 @@ export function CatalogPickerModal({
               ))}
             </select>
           )}
+          {showOnlyAvailableToggle && (
+            <button
+              type="button"
+              onClick={() => setOnlyAvailable((v) => !v)}
+              aria-pressed={onlyAvailable}
+              className={cn(
+                'h-9 px-3 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap',
+                onlyAvailable
+                  ? 'border-success bg-success-soft text-success'
+                  : 'border-border bg-surface text-muted hover:text-foreground',
+              )}
+            >
+              Solo disponibles
+            </button>
+          )}
         </div>
 
         {/* Panel maestro-detalle */}
@@ -405,6 +429,7 @@ export function CatalogPickerModal({
             ) : (
               filtered.map((item) => {
                 const isActive = selected?.id === item.id;
+                const locked = Boolean(item.eligibility && !item.eligibility.available && !item.isAdded);
                 return (
                   <button
                     key={item.id}
@@ -413,18 +438,25 @@ export function CatalogPickerModal({
                     className={cn(
                       'w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-colors',
                       isActive ? 'bg-primary-soft' : 'hover:bg-surface-elevated',
+                      locked && 'opacity-70',
                     )}
                   >
                     <div className="min-w-0">
-                      <div className={cn('text-sm font-medium truncate', isActive ? 'text-primary' : 'text-foreground')}>
-                        {item.title}
+                      <div className={cn('text-sm font-medium truncate flex items-center gap-1.5', isActive ? 'text-primary' : 'text-foreground')}>
+                        {locked && <Lock className="h-3 w-3 text-danger shrink-0" aria-label="Requisitos pendientes" />}
+                        <span className="truncate">{item.title}</span>
                       </div>
                       {item.subtitle && (
                         <div className="text-xs text-muted truncate">{item.subtitle}</div>
                       )}
+                      {locked && item.eligibility && item.eligibility.reasons[0] && (
+                        <div className="text-[11px] text-danger truncate mt-0.5">
+                          {item.eligibility.reasons[0]}
+                        </div>
+                      )}
                     </div>
                     {item.metaBadge && (
-                      <Badge variant={item.metaVariant ?? 'neutral'} className="shrink-0">
+                      <Badge variant={item.isAdded ? 'success' : item.metaVariant ?? 'neutral'} className="shrink-0">
                         {item.metaBadge}
                       </Badge>
                     )}
@@ -460,14 +492,32 @@ export function CatalogPickerModal({
                     </dl>
                   )}
 
+                  {selected.eligibility && selected.eligibility.checks.length > 0 && (
+                    <div className="space-y-1.5">
+                      <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
+                        Prerrequisitos
+                      </div>
+                      <RequirementBadges checks={selected.eligibility.checks} />
+                    </div>
+                  )}
+
                   <div className="text-sm leading-relaxed text-foreground/90 whitespace-pre-wrap">
                     {selected.description || 'Sin descripción adicional disponible en los manuales.'}
                   </div>
                 </div>
 
-                <div className="flex items-center justify-end gap-2 pt-3 border-t border-border">
+                <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-border">
+                  {selected.eligibility && !selected.eligibility.available && !selected.isAdded && (
+                    <span className="text-[11px] text-danger">
+                      {allowOverride
+                        ? 'Requisitos pendientes (omitido por regla de DJ).'
+                        : 'Cumple los requisitos o activa la regla de DJ en Validación.'}
+                    </span>
+                  )}
                   <Button
+                    className="ml-auto"
                     variant={selected.isAdded ? 'secondary' : 'default'}
+                    disabled={Boolean(selected.eligibility && !selected.eligibility.available && !selected.isAdded && !allowOverride)}
                     onClick={() => onPick(selected)}
                   >
                     {selected.actionLabel ?? (selected.isAdded ? 'Quitar / Toggle' : 'Añadir a la ficha')}

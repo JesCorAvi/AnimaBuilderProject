@@ -217,6 +217,8 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
           <AdvantageBrowserPanel
             ventajas={ventajas}
             desventajas={desventajas}
+            sheet={draft}
+            computed={preview}
             pcBase={preview.pcResumen.base}
             pcVentajas={preview.pcResumen.ventajas}
             pcLegados={preview.pcResumen.legados}

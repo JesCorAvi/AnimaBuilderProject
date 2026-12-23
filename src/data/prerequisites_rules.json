@@ -1,0 +1,3136 @@
+{
+  "artesMarciales": {
+    "Aikido (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 20
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(T.Manos_final<20,\"NO\",\"-\")"
+    },
+    "Aikido (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 40
+      },
+      "minHA": 100,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Aikido (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<40,AA852<100,MAX(AB852,AC852)<120),\"NO\",\"-\")"
+    },
+    "Aikido (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 80
+      },
+      "minHA": 100,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Aikido (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<80,AA853<100,MAX(AB853,AC853)<200),\"NO\",\"-\")"
+    },
+    "Boxeo (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 30
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<30),\"NO\",\"-\")"
+    },
+    "Boxeo (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 60
+      },
+      "minHA": 120,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Boxeo (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<60,AA855<120,MAX(AB855,AC855)<120),\"NO\",\"-\")"
+    },
+    "Boxeo (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 120
+      },
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Boxeo (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<120,AA856<200,MAX(AB856,AC856)<200),\"NO\",\"-\")"
+    },
+    "Capoeira (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "Baile": 20
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Baile_final<20,Baile_final=\"-\"),\"NO\",\"-\")"
+    },
+    "Capoeira (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "Baile": 40
+      },
+      "minHA": null,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Capoeira (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Baile_final<40,Baile_final=\"-\",AB858<120),\"NO\",\"-\")"
+    },
+    "Capoeira (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "Baile": 120
+      },
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Capoeira (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Baile_final<120,Baile_final=\"-\",AB859<200),\"NO\",\"-\")"
+    },
+    "Grappling (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 20
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(P.Fuerza_final<20,\"NO\",\"-\")"
+    },
+    "Grappling (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 40
+      },
+      "minHA": 130,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Grappling (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<40,AA861<130),\"NO\",\"-\")"
+    },
+    "Grappling (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 120
+      },
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Grappling (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<120,AA862<200),\"NO\",\"-\")"
+    },
+    "Kardad (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 20,
+        "Atletismo": 40
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<20,Atletismo_final<40),\"NO\",\"-\")"
+    },
+    "Kardad (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 40,
+        "Atletismo": 60
+      },
+      "minHA": null,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kardad (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<40,Atletismo_final<60,MAX(AB864,AC864)<120),\"NO\",\"-\")"
+    },
+    "Kardad (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 100,
+        "Atletismo": 120
+      },
+      "minHA": null,
+      "minHD": 130,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kardad (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<100,Atletismo_final<120,MAX(AB865,AC865)<130),\"NO\",\"-\")"
+    },
+    "Kempo (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Kempo (Avanzado)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 120,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kempo (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA867<120),\"NO\",\"-\")"
+    },
+    "Kempo (Supremo)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kempo (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA868<200),\"NO\",\"-\")"
+    },
+    "Kuan (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 40
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(T.Manos_final<40,\"NO\",\"-\")"
+    },
+    "Kuan (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 60
+      },
+      "minHA": null,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kuan (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<60,MAX(AB870,AC870)<120),\"NO\",\"-\")"
+    },
+    "Kuan (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 140
+      },
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kuan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<140,MAX(AB871,AC871)<200),\"NO\",\"-\")"
+    },
+    "Kung Fu (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 20,
+        "Acrobacias": 20,
+        "Estilo": 10
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Acrobacias_final<20,Estilo_final<10,T.Manos_final<20),\"NO\",\"-\")"
+    },
+    "Kung Fu (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 40,
+        "Acrobacias": 40,
+        "Estilo": 20
+      },
+      "minHA": 120,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kung Fu (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Acrobacias_final<40,Estilo_final<20,T.Manos_final<40,AA873<120,MAX(AB873,AC873)<120),\"NO\",\"-\")"
+    },
+    "Kung Fu (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 120,
+        "Acrobacias": 120,
+        "Estilo": 100
+      },
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kung Fu (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Acrobacias_final<120,Estilo_final<100,T.Manos_final<120,AA874<200,MAX(AB874,AC874)<200),\"NO\",\"-\")"
+    },
+    "Lama (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "Estilo": 20
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(Estilo_final<20,\"NO\",\"-\")"
+    },
+    "Lama (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "Estilo": 40
+      },
+      "minHA": null,
+      "minHD": 130,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Lama (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Estilo_final<40,MAX(AB876,AC876)<130),\"NO\",\"-\")"
+    },
+    "Lama (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "Estilo": 80
+      },
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Lama (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Estilo_final<80,MAX(AB877,AC877)<200),\"NO\",\"-\")"
+    },
+    "Malla-yuddha (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 20
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(T.Manos_final<20,\"NO\",\"-\")"
+    },
+    "Malla-yuddha (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 40
+      },
+      "minHA": null,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Malla-yuddha (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<40,MAX(AB879,AC879)<120),\"NO\",\"-\")"
+    },
+    "Malla-yuddha (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 100
+      },
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Malla-yuddha (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<100,AC880<200),\"NO\",\"-\")"
+    },
+    "Moai Thai (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 30
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(P.Fuerza_final<30,\"NO\",\"-\")"
+    },
+    "Moai Thai (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 40
+      },
+      "minHA": 130,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Moai Thai (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<40,AA882<130),\"NO\",\"-\")"
+    },
+    "Moai Thai (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 160
+      },
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Moai Thai (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(P.Fuerza_final<160,AA883<200),\"NO\",\"-\")"
+    },
+    "Pankration (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 30,
+        "Atletismo": 30
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Atletismo_final<30,P.Fuerza_final<30),\"NO\",\"-\")"
+    },
+    "Pankration (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 50,
+        "Atletismo": 50
+      },
+      "minHA": 110,
+      "minHD": 110,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Pankration (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Atletismo_final<50,P.Fuerza_final<50,AA885<110,MAX(AB885,AC885)<110),\"NO\",\"-\")"
+    },
+    "Pankration (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "P. Fuerza": 120,
+        "Atletismo": 50
+      },
+      "minHA": 110,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Pankration (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Atletismo_final<50,P.Fuerza_final<120,AA886<110,MAX(AB886,AC886)<200),\"NO\",\"-\")"
+    },
+    "Sambo (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Sambo (Avanzado)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 130,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Sambo (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA888<130),\"NO\",\"-\")"
+    },
+    "Sambo (Supremo)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Sambo (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA889<200,MAX(AB889,AC889)<200),\"NO\",\"-\")"
+    },
+    "Shotokan (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Shotokan (Avanzado)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 120,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Shotokan (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA891<120,MAX(AB891,AC891)<120),\"NO\",\"-\")"
+    },
+    "Shotokan (Supremo)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Shotokan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA892<200,MAX(AB892,AC892)<120),\"NO\",\"-\")"
+    },
+    "Soo Bahk (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "Advertir": 50
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(Advertir_final<50,\"NO\",\"-\")"
+    },
+    "Soo Bahk (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "Advertir": 90
+      },
+      "minHA": null,
+      "minHD": 120,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Soo Bahk (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Advertir_final<90,MAX(AB894,AC894)<120),\"NO\",\"-\")"
+    },
+    "Soo Bahk (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "Acrobacias": 60,
+        "Advertir": 120
+      },
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Soo Bahk (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(Advertir_final<120,Acrobacias_final<60,MAX(AB895,AC895)<200),\"NO\",\"-\")"
+    },
+    "Tae Kwon Do (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Tae Kwon Do (Avanzado)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 130,
+      "minHD": 100,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Tae Kwon Do (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA897<130,MAX(AB897,AC897)<100),\"NO\",\"-\")"
+    },
+    "Tae Kwon Do (Supremo)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 100,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Tae Kwon Do (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA898<200,MAX(AB898,AC898)<100),\"NO\",\"-\")"
+    },
+    "Tai Chi (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Tai Chi (Avanzado)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki"
+      ],
+      "requiredArtsAny": [
+        "Tai Chi (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(UsodelKi)),\"NO\",\"-\")"
+    },
+    "Tai Chi (Supremo)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 180,
+      "minHD": 180,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Uso de la energía necesaria"
+      ],
+      "requiredArtsAny": [
+        "Tai Chi (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(UsodelKi),NOT(Usodelaenergíanecesaria),AA901<180,MAX(AB901,AC901)<180),\"NO\",\"-\")"
+    },
+    "Xing Quan (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 20
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(T.Manos_final<20,\"NO\",\"-\")"
+    },
+    "Xing Quan (Avanzado)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 50
+      },
+      "minHA": 120,
+      "minHD": null,
+      "minTurnoSinArmas": 100,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Xing Quan (Base)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<50,Turno_SinArmas_final-IFERROR(VLOOKUP(Combate!E20,Tablas!AC590:AF594,3,FALSE),0)<100,AA903<120),\"NO\",\"-\")"
+    },
+    "Xing Quan (Supremo)": {
+      "minStats": {},
+      "minSkills": {
+        "T. Manos": 100
+      },
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": 120,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Xing Quan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(T.Manos_final<100,Turno_SinArmas_final-IFERROR(VLOOKUP(Combate!E20,Tablas!AC590:AF594,3,FALSE),0)<120,AA904<200),\"NO\",\"-\")"
+    },
+    "Asakusen (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 160,
+      "minHD": 160,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kung Fu (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA906<160,MAX(AB906,AC906)<160,$Y$873=0),\"NO\",\"-\")"
+    },
+    "Asakusen (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 280,
+      "minHD": 280,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Kung Fu (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(AA907<280,MAX(AB907,AC907)<280,$Y$874=0,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Dumah (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia"
+      ],
+      "requiredArtsAny": [
+        "Kempo (Avanzado)",
+        "Capoeira (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$867=1,$Y$858=1)),NOT(Extrusióndepresencia)),\"NO\",\"-\")"
+    },
+    "Dumah (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 280,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Kempo (Supremo)",
+        "Capoeira (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$868=1,$Y$859=1)),NOT(Extrusióndepresencia),NOT(Inhumanidad),AA909<280),\"NO\",\"-\")"
+    },
+    "Emp (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kempo (Avanzado)",
+        "Kuan (Base)",
+        "Malla-yuddha (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$867=1,$Y$869=1,$Y$879=1)),AA910<200),\"NO\",\"-\")"
+    },
+    "Emp (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 280,
+      "minHD": 260,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kempo (Supremo)",
+        "Kuan (Supremo)",
+        "Malla-yuddha (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$868=1,$Y$871=1,$Y$880=1)),AA911<280,MAX(AB911,AC911)<260),\"NO\",\"-\")"
+    },
+    "Enuth (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 160,
+      "minHD": 160,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Sambo (Avanzado)",
+        "Shotokan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$888=1,$Y$891=1)),AA912<160,MAX(AB912,AC912)<160),\"NO\",\"-\")"
+    },
+    "Enuth (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 280,
+      "minHD": 280,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Erudición",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Sambo (Supremo)",
+        "Shotokan (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$889=1,$Y$892=1)),AA913<280,MAX(AB913,AC913)<280,NOT(Inhumanidad),NOT(Erudición)),\"NO\",\"-\")"
+    },
+    "Exelion (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extensión del aura al arma"
+      ],
+      "requiredArtsAny": [
+        "Kardad (Avanzado)",
+        "Tai Chi (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$864=1,$Y$900=1)),AA914<200,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    "Exelion (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 300,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Kardad (Supremo)",
+        "Tai Chi (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$865=1,$Y$901=1)),AA915<300,NOT(Extensióndelauraalarma),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Godhand (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Boxeo (Avanzado)",
+        "Shotokan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$855=1,$Y$891=1)),AA916<200),\"NO\",\"-\")"
+    },
+    "Godhand (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 300,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Boxeo (Supremo)",
+        "Shotokan (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$856=1,$Y$892=1)),AA917<300,NOT(Extrusióndepresencia),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Hakyoukuken (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Moai Thai (Avanzado)",
+        "Shotokan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$882=1,$Y$891=1)),AA918<200),\"NO\",\"-\")"
+    },
+    "Hakyoukuken (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 300,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso de la energía necesaria",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Moai Thai (Supremo)",
+        "Shotokan (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$883=1,$Y$892=1)),AA919<300,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Hanja (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "Advertir": 200
+      },
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Detección del Ki"
+      ],
+      "requiredArtsAny": [
+        "Soo Bahk (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$894=0,Advertir_final<200,MAX(AB920,AC920)<200,NOT(DeteccióndelKi)),\"NO\",\"-\")"
+    },
+    "Hanja (Arcano)": {
+      "minStats": {},
+      "minSkills": {
+        "Advertir": 240
+      },
+      "minHA": null,
+      "minHD": 300,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Erudición",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Soo Bahk (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$895=0,Advertir_final<240,MAX(AB921,AC921)<300,NOT(Inhumanidad),NOT(Erudición)),\"NO\",\"-\")"
+    },
+    "Lama Tsu (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "Estilo": 120
+      },
+      "minHA": null,
+      "minHD": 220,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Detección del Ki"
+      ],
+      "requiredArtsAny": [
+        "Lama (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$876=0,Estilo_final<120,MAX(AB922,AC922)<220,NOT(DeteccióndelKi)),\"NO\",\"-\")"
+    },
+    "Lama Tsu (Arcano)": {
+      "minStats": {},
+      "minSkills": {
+        "Estilo": 140
+      },
+      "minHA": null,
+      "minHD": 300,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Detección del Ki",
+        "Erudición"
+      ],
+      "requiredArtsAny": [
+        "Lama (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$877=0,Estilo_final<140,MAX(AB923,AC923)<300,NOT(DeteccióndelKi),NOT(Erudición)),\"NO\",\"-\")"
+    },
+    "Melkaiah (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 160,
+      "minHD": 160,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Grappling (Avanzado)",
+        "Pankration (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$861=1,$Y$885=1)),AA924<160,MAX(AB924,AC924)<160,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Melkaiah (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 260,
+      "minHD": 260,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Grappling (Supremo)",
+        "Pankration (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$862=1,$Y$886=1)),AA925<260,MAX(AB925,AC925)<260,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Mushin (Base)": {
+      "minStats": {},
+      "minSkills": {
+        "Medicina": 100
+      },
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Kung Fu (Avanzado)",
+        "Xing Quan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": 60,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$873=1,$Y$903=1)),Medicina_final=\"-\",NOT(OR(Medicina_final>=100,AND(PDs!I152=\"Anatomía\",Medicina_final>=60))),AA926<200),\"NO\",\"-\")"
+    },
+    "Mushin (Arcano)": {
+      "minStats": {},
+      "minSkills": {
+        "Medicina": 120
+      },
+      "minHA": 300,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Kung Fu (Supremo)",
+        "Xing Quan (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": 80,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$874=1,$Y$904=1)),Medicina_final=\"-\",NOT(OR(Medicina_final>=120,AND(PDs!I152=\"Anatomía\",Medicina_final>=80))),AA927<300,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Rex Frame (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Moai Thai (Avanzado)",
+        "Malla-yuddha (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$882=1,$Y$879=1)),MAX(AB928,AC928)<200,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Rex Frame (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 300,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Zen"
+      ],
+      "requiredArtsAny": [
+        "Moai Thai (Supremo)",
+        "Malla-yuddha (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$883=1,$Y$880=1)),MAX(AB929,AC929)<300,NOT(Zen)),\"NO\",\"-\")"
+    },
+    "Selene (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [
+        "Aikido (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$852=0,MAX(AB930,AC930)<200),\"NO\",\"-\")"
+    },
+    "Selene (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 300,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Aikido (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$853=0,MAX(AB931,AC931)<300,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Seraphite (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 180,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia"
+      ],
+      "requiredArtsAny": [
+        "Shotokan (Avanzado)",
+        "Kempo (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$891=1,$Y$867=1)),AA932<180,NOT(Extrusióndepresencia)),\"NO\",\"-\")"
+    },
+    "Seraphite (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 280,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia"
+      ],
+      "requiredArtsAny": [
+        "Shotokan (Supremo)",
+        "Kempo (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$892=1,$Y$868=1)),AA933<280,NOT(Extrusióndepresencia)),\"NO\",\"-\")"
+    },
+    "Shephon (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki"
+      ],
+      "requiredArtsAny": [
+        "Aikido (Avanzado)",
+        "Kuan (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$852=1,$Y$870=1)),MAX(AC934,AB934)<200,NOT(UsodelKi)),\"NO\",\"-\")"
+    },
+    "Shephon (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 300,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki"
+      ],
+      "requiredArtsAny": [
+        "Aikido (Supremo)",
+        "Kuan (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$853=1,$Y$871=1)),MAX(AB935,AC935)<300,NOT(UsodelKi)),\"NO\",\"-\")"
+    },
+    "Suyanta (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia"
+      ],
+      "requiredArtsAny": [
+        "Tai Chi (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$900=0,AA936<200,NOT(Extrusióndepresencia)),\"NO\",\"-\")"
+    },
+    "Suyanta (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 300,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [
+        "Tai Chi (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR($Y$901=0,AA937<300,NOT(Extrusióndepresencia),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Velez (Base)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia"
+      ],
+      "requiredArtsAny": [
+        "Kung Fu (Avanzado)",
+        "Tai Chi (Avanzado)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$873=1,$Y$900=1)),NOT(Extrusióndepresencia)),\"NO\",\"-\")"
+    },
+    "Velez (Arcano)": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 280,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extrusión de presencia"
+      ],
+      "requiredArtsAny": [
+        "Kung Fu (Supremo)",
+        "Tai Chi (Supremo)"
+      ],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(OR($Y$874=1,$Y$901=1)),AA939<280,NOT(Extrusióndepresencia)),\"NO\",\"-\")"
+    }
+  },
+  "arsMagnus": {
+    "Berserker": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Yuuse Batojutsu": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": "Batto jutsu / Iai jutsu",
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(COUNTIF(PDs!$E$49:$H$58,Tablas!$R$947)>0,\"-\",\"NO\")"
+    },
+    "Kiai": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": true,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(UsodelKi),Tablas!$Y$852+Tablas!$Y$855+Tablas!$Y$858+Tablas!$Y$861+Tablas!$Y$864+Tablas!$Y$867+Tablas!$Y$870+Tablas!$Y$873+Tablas!$Y$876+Tablas!$Y$879+Tablas!$Y$882+Tablas!$Y$885+Tablas!$Y$888+Tablas!$Y$891+Tablas!$Y$894+Tablas!$Y$897+Tablas!$Y$900+Tablas!$Y$903=0),\"NO\",\"-\")"
+    },
+    "Guardián": {
+      "minStats": {},
+      "minSkills": {
+        "Advertir": 50
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(Advertir_final<50,\"NO\",\"-\")"
+    },
+    "Ataque Final": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Maniobra Especial": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "-"
+    },
+    "Ashuriam: Asalto Dimensional": {
+      "minStats": {
+        "POD": 11
+      },
+      "minSkills": {},
+      "minHA": 220,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso de la energía necesaria",
+        "Zen"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<220,NOT(Usodelaenergíanecesaria),NOT(Zen),POD<11),\"NO\",\"-\")"
+    },
+    "Agnitum: Ojo Absoluto": {
+      "minStats": {
+        "PER": 11
+      },
+      "minSkills": {},
+      "minHA": 180,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Erudición"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<180,NOT(Erudición),PER<11),\"NO\",\"-\")"
+    },
+    "Caos Meister: Control del Caos": {
+      "minStats": {
+        "POD": 11
+      },
+      "minSkills": {},
+      "minHA": 250,
+      "minHD": 250,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso de la energía necesaria",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<250,MAX(HD_final,HD_SinArmas)<250,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad),POD<11),\"NO\",\"-\")"
+    },
+    "Etherial: Ataques Infinitos": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(MAX(HA_final,HA_SinArmas)<200,\"NO\",\"-\")"
+    },
+    "Haima: Sombra de Sangre": {
+      "minStats": {
+        "VOL": 10
+      },
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": "Sangre de los Caídos / Haima",
+      "rawFormula": "=IF(OR(MAX(HD_final,HD_SinArmas)<200,$P$252=0,VOL<10),\"NO\",\"-\")"
+    },
+    "Magnum: Liberación de Poder": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Extensión del aura al arma"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    "Infinium: Fluctuación del Espacio": {
+      "minStats": {
+        "AGI": 11
+      },
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Inhumanidad),AGI<11),\"NO\",\"-\")"
+    },
+    "Matrix: División Existencial": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 150,
+      "minHD": 150,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Mult. de cuerpos"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,NOT(MultdeCuerpos)),\"NO\",\"-\")"
+    },
+    "Mundus: Control del Entorno": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad",
+        "Mov. de masas"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(MovimientodeMasas),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Raikou: Hoja Relámpago": {
+      "minStats": {
+        "AGI": 10,
+        "DES": 10
+      },
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,NOT(Inhumanidad),AGI<10,DES<10),\"NO\",\"-\")"
+    },
+    "Rem: Los Ojos del Destino": {
+      "minStats": {
+        "PER": 10
+      },
+      "minSkills": {},
+      "minHA": 180,
+      "minHD": 180,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Erudición"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<180,MAX(HD_final,HD_SinArmas)<180,NOT(Erudición),PER<10),\"NO\",\"-\")"
+    },
+    "Samiel: Retribución Final": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Shinkyou: La Posición Espejo": {
+      "minStats": {
+        "PER": 10
+      },
+      "minSkills": {},
+      "minHA": null,
+      "minHD": 250,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HD_final,HD_SinArmas)<250,PER<10),\"NO\",\"-\")"
+    },
+    "Summun: Acumulación de Energía": {
+      "minStats": {
+        "DES": 11
+      },
+      "minSkills": {},
+      "minHA": 180,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<180,DES<11),\"NO\",\"-\")"
+    },
+    "Transformación: El Despertar": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Transformación: Poder Físico": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": 200,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso de la energía necesaria",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<200,MAX(HD_final,HD_SinArmas)<200,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Transformación: Eliodón": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 150,
+      "minHD": 150,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": "Transformación / Eliodón (Sangre o Poder)",
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,Tablas!$P$248+Tablas!$P$249+Tablas!$P$250=0),\"NO\",\"-\")"
+    },
+    "Transformación: Ruptura del Destino": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 250,
+      "minHD": 250,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Zen"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<250,MAX(HD_final,HD_SinArmas)<250,NOT(Zen)),\"NO\",\"-\")"
+    },
+    "Transformación: Los Sellos del Dragón": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 160,
+      "minHD": 160,
+      "minTurnoSinArmas": null,
+      "requiredKi": [],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": "Sello del Dragón (mín. 1 sello)",
+      "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<160,MAX(HD_final,HD_SinArmas)<160,Tablas!$P$261=0),\"NO\",\"-\")"
+    },
+    "Umbra: Ataque de Sombras": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 150,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso de la energía necesaria",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(HA_final<150,NOT(Usodelaenergíanecesaria),NOT(Inhumanidad)),\"NO\",\"-\")"
+    },
+    "Aries: Masificación armas y cadenas": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 150,
+      "minHD": 150,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<150,HD_final<150),\"NO\",\"-\")"
+    },
+    "Taurus: Enormes armas dobles": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 120,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": true,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<120,NOT(OR(L664=\"Conocida\",L681=\"Conocida\",L701=\"Conocida\"))),\"NO\",\"-\")"
+    },
+    "Gémini: Marionetas": {
+      "minStats": {
+        "DES": 11
+      },
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),DES<11),\"NO\",\"-\")"
+    },
+    "Cáncer: Monofilos": {
+      "minStats": {
+        "DES": 10
+      },
+      "minSkills": {
+        "T. Manos": 50
+      },
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),T.Manos_final<50,DES<10),\"NO\",\"-\")"
+    },
+    "Cáncer Magister: Monofilos": {
+      "minStats": {
+        "DES": 11
+      },
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [
+        "Cáncer: Monofilos"
+      ],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<200,NOT(Extensióndelauraalarma),DES<11,H1017=0),\"NO\",\"-\")"
+    },
+    "Leo: Armas-pistola": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": null,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi)),\"NO\",\"-\")"
+    },
+    "Virgo: Instrumentos pequeños de viento": {
+      "minStats": {},
+      "minSkills": {
+        "Música": 100
+      },
+      "minHA": 140,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    "Virgo: Instrumentos grandes de viento": {
+      "minStats": {},
+      "minSkills": {
+        "Música": 100
+      },
+      "minHA": 140,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    "Virgo: Instrumentos de cuerda": {
+      "minStats": {},
+      "minSkills": {
+        "Música": 100
+      },
+      "minHA": 140,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    "Virgo: Instrumentos de percusión": {
+      "minStats": {},
+      "minSkills": {
+        "Música": 100
+      },
+      "minHA": 140,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma),Música_final<100,Música_final=\"-\"),\"NO\",\"-\")"
+    },
+    "Libra: Arma variable": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 160,
+      "minHD": 160,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<160,HD_final<160,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    "Scorpio: Espada-látigo": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 140,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<140,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    },
+    "Sagittarius: Objetos arrojadizos": {
+      "minStats": {
+        "DES": 9
+      },
+      "minSkills": {
+        "T. Manos": 60
+      },
+      "minHA": 140,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": "Lanzamiento",
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),NOT(Extensióndelauraalarma),T.Manos_final<60,DES<9,HA_final<140,NOT(OR(PDs!$Y$43=\"Lanzamiento\",PDs!$Y$44=\"Lanzamiento\",PDs!$Y$45=\"Lanzamiento\",PDs!$Y$46=\"Lanzamiento\",PDs!$Y$47=\"Lanzamiento\"))),\"NO\",\"-\")"
+    },
+    "Sagittarius Magister: Obj. arrojadizos": {
+      "minStats": {
+        "DES": 11
+      },
+      "minSkills": {},
+      "minHA": 200,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [
+        "Sagittarius: Objetos arrojadizos"
+      ],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<200,DES<11,H1026=0),\"NO\",\"-\")"
+    },
+    "Capricornius: Agujas": {
+      "minStats": {
+        "DES": 9
+      },
+      "minSkills": {
+        "Medicina": 80
+      },
+      "minHA": 100,
+      "minHD": null,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<100,DES<9,Medicina_final=\"-\",Medicina_final<80),\"NO\",\"-\")"
+    },
+    "Aquarius: Capas y prendas de vestir": {
+      "minStats": {},
+      "minSkills": {},
+      "minHA": 150,
+      "minHD": 150,
+      "minTurnoSinArmas": null,
+      "requiredKi": [
+        "Uso del Ki",
+        "Extensión del aura al arma",
+        "Inhumanidad"
+      ],
+      "requiredArtsAny": [],
+      "requiredArsMagnus": [],
+      "requiredStyleTable": null,
+      "requiredWeaponTable": null,
+      "requiresAnyAdvancedMA": false,
+      "requiresKnownHeavyWeapon": false,
+      "requiresMedicineSpecAnatomiaAlt": null,
+      "requiresOtherFlag": null,
+      "rawFormula": "=IF(OR(NOT(Inhumanidad),NOT(UsodelKi),HA_final<150,HD_final<150,NOT(Extensióndelauraalarma)),\"NO\",\"-\")"
+    }
+  },
+  "kiParents": {
+    "Uso del Ki": [],
+    "Control del Ki": [
+      "Uso del Ki"
+    ],
+    "Detección del Ki": [
+      "Control del Ki"
+    ],
+    "Erudición": [
+      "Detección del Ki"
+    ],
+    "Aura de combate": [
+      "Control del Ki"
+    ],
+    "Dominio físico": [
+      "Control del Ki"
+    ],
+    "Cambio físico": [
+      "Dominio físico"
+    ],
+    "Cambio superior": [
+      "Cambio físico"
+    ],
+    "Mult. de cuerpos": [
+      "Dominio físico"
+    ],
+    "Mult. mayor": [
+      "Mult. de cuerpos"
+    ],
+    "Mult. arcana": [
+      "Mult. mayor"
+    ],
+    "Magnitud": [
+      "Mult. de cuerpos"
+    ],
+    "Mag. arcana": [
+      "Magnitud"
+    ],
+    "Control de la edad": [
+      "Dominio físico"
+    ],
+    "Imitación de técnicas": [
+      "Control del Ki"
+    ],
+    "Forzar técnicas": [
+      "Control del Ki"
+    ],
+    "Eliminación de peso": [
+      "Uso del Ki"
+    ],
+    "Levitación": [
+      "Eliminación de peso"
+    ],
+    "Movimiento de objetos": [
+      "Levitación"
+    ],
+    "Mov. de masas": [
+      "Movimiento de objetos"
+    ],
+    "Vuelo": [
+      "Levitación"
+    ],
+    "Extrusión de presencia": [
+      "Uso del Ki"
+    ],
+    "Armadura de energía": [
+      "Extrusión de presencia"
+    ],
+    "Armadura mayor": [
+      "Armadura de energía"
+    ],
+    "Arm. arcana": [
+      "Armadura mayor"
+    ],
+    "Extensión del aura al arma": [
+      "Extrusión de presencia"
+    ],
+    "Ataque elemental": [
+      "Extensión del aura al arma"
+    ],
+    "Daño incrementado": [
+      "Extensión del aura al arma"
+    ],
+    "Alcance incrementado": [
+      "Extensión del aura al arma"
+    ],
+    "Velocidad incrementada": [
+      "Extensión del aura al arma"
+    ],
+    "Destrucción por Ki": [
+      "Extrusión de presencia"
+    ],
+    "Absorción de energía": [
+      "Extrusión de presencia"
+    ],
+    "Escudo físico": [
+      "Extrusión de presencia"
+    ],
+    "Transmisión del Ki": [
+      "Uso del Ki"
+    ],
+    "Curación por Ki": [
+      "Transmisión del Ki"
+    ],
+    "Curación superior": [
+      "Curación por Ki"
+    ],
+    "Estabilizar": [
+      "Curación por Ki"
+    ],
+    "Sacrificio vital": [
+      "Transmisión del Ki"
+    ],
+    "Uso de la energía necesaria": [
+      "Uso del Ki"
+    ],
+    "Ocultación del Ki": [
+      "Uso de la energía necesaria"
+    ],
+    "Aura de ocultación": [
+      "Ocultación del Ki"
+    ],
+    "Falsa muerte": [
+      "Ocultación del Ki"
+    ],
+    "Eliminación de necesidades": [
+      "Uso de la energía necesaria"
+    ],
+    "Inmunidad elem. FUE": [
+      "Eliminación de necesidades"
+    ],
+    "Inmunidad elem. FRI": [
+      "Eliminación de necesidades"
+    ],
+    "Inmunidad elem. ELE": [
+      "Eliminación de necesidades"
+    ],
+    "Eliminación de penalizadores": [
+      "Uso de la energía necesaria"
+    ],
+    "Recuperación": [
+      "Eliminación de penalizadores"
+    ],
+    "Restituir a otros": [
+      "Eliminación de penalizadores"
+    ],
+    "Aumento de características": [
+      "Uso de la energía necesaria"
+    ],
+    "Incremento superior": [
+      "Aumento de características"
+    ],
+    "Técnicas de combate improvisadas": [
+      "Uso del Ki"
+    ],
+    "Inhumanidad": [
+      "Uso del Ki"
+    ],
+    "Zen": [
+      "Inhumanidad"
+    ]
+  },
+  "nemesisParents": {
+    "Uso del Némesis": [],
+    "Armadura de vacío": [
+      "Uso del Némesis"
+    ],
+    "Noht": [
+      "Armadura de vacío"
+    ],
+    "Anulación de Ki": [
+      "Uso del Némesis"
+    ],
+    "Anulación de Ki mayor": [
+      "Anulación de Ki"
+    ],
+    "Anulación de Magia": [
+      "Uso del Némesis"
+    ],
+    "Anulación de Magia mayor": [
+      "Anulación de Magia"
+    ],
+    "Anulación de Matrices": [
+      "Uso del Némesis"
+    ],
+    "Anulación de Matrices mayor": [
+      "Anulación de Matrices"
+    ],
+    "Anulación de Lazos": [
+      "Uso del Némesis"
+    ],
+    "Extrusión de Vacío": [
+      "Uso del Némesis"
+    ],
+    "Forma de Vacío": [
+      "Extrusión de Vacío"
+    ],
+    "Cuerpo de Vacío": [
+      "Uso del Némesis"
+    ],
+    "Sin necesidades": [
+      "Cuerpo de Vacío"
+    ],
+    "Movimiento de Vacío": [
+      "Cuerpo de Vacío"
+    ],
+    "Esencia de Vacío": [
+      "Cuerpo de Vacío"
+    ],
+    "Uno con la nada": [
+      "Esencia de Vacío"
+    ],
+    "Aura de Vacío": [
+      "Uso del Némesis"
+    ],
+    "Indetección": [
+      "Uso del Némesis"
+    ],
+    "Inhumanidad": [
+      "Uso del Némesis"
+    ],
+    "Zen": [
+      "Inhumanidad"
+    ]
+  },
+  "subviaForbiddenParents": {
+    "Caos": [
+      "Nigromancia",
+      "Ilusión",
+      "Esencia",
+      "Fuego",
+      "Tierra",
+      "Agua"
+    ],
+    "Conocimiento": [
+      "Destrucción",
+      "Tierra",
+      "Fuego",
+      "Ilusión"
+    ],
+    "Guerra": [
+      "Esencia",
+      "Aire",
+      "Luz",
+      "Agua",
+      "Ilusión",
+      "Creación"
+    ],
+    "Literae": [
+      "Nigromancia",
+      "Destrucción",
+      "Esencia",
+      "Fuego",
+      "Aire",
+      "Tierra"
+    ],
+    "Muerte": [
+      "Creación",
+      "Luz",
+      "Esencia",
+      "Tierra",
+      "Agua",
+      "Aire",
+      "Ilusión"
+    ],
+    "Musical": [
+      "Destrucción",
+      "Fuego",
+      "Tierra",
+      "Nigromancia"
+    ],
+    "Nobleza": [
+      "Creación",
+      "Destrucción",
+      "Esencia",
+      "Fuego",
+      "Nigromancia"
+    ],
+    "Paz": [
+      "Destrucción",
+      "Oscuridad",
+      "Fuego",
+      "Nigromancia",
+      "Ilusión"
+    ],
+    "Pecado": [
+      "Luz",
+      "Esencia",
+      "Ilusión",
+      "Tierra",
+      "Agua"
+    ],
+    "Sangre": [
+      "Luz",
+      "Ilusión",
+      "Fuego",
+      "Aire",
+      "Tierra"
+    ],
+    "Sueños": [
+      "Creación",
+      "Destrucción",
+      "Agua",
+      "Tierra",
+      "Fuego"
+    ],
+    "Tiempo": [
+      "Nigromancia",
+      "Agua",
+      "Tierra",
+      "Fuego",
+      "Aire",
+      "Esencia",
+      "Ilusión"
+    ],
+    "Umbral": [
+      "Luz",
+      "Esencia",
+      "Agua",
+      "Creación",
+      "Destrucción"
+    ],
+    "Vacío": [
+      "Luz",
+      "Creación",
+      "Tierra",
+      "Fuego",
+      "Esencia",
+      "Ilusión"
+    ]
+  },
+  "supernaturalLevels": {
+    "No aplicar": {
+      "maxNivelVia": null,
+      "pctNivelMagia": null,
+      "accesoCM": null,
+      "maxInvocaciones": null
+    },
+    "Bajo": {
+      "maxNivelVia": 0,
+      "pctNivelMagia": 0,
+      "accesoCM": 0.25,
+      "maxInvocaciones": 0
+    },
+    "Medio": {
+      "maxNivelVia": 10,
+      "pctNivelMagia": 0.1,
+      "accesoCM": 0.5,
+      "maxInvocaciones": 1
+    },
+    "Alto": {
+      "maxNivelVia": 20,
+      "pctNivelMagia": 0.25,
+      "accesoCM": 1.0,
+      "maxInvocaciones": 1
+    }
+  },
+  "mentalPatternOpposites": {
+    "Introversión": "Extroversión",
+    "Extroversión": "Introversión",
+    "Psicopatía": "Compasión",
+    "Compasión": "Psicopatía",
+    "Cobardía": "Valentía",
+    "Valentía": "Cobardía"
+  },
+  "advantageIncompatibilities": [
+    {
+      "a": "Don",
+      "b": "Nulo",
+      "reason": "No puedes poseer el Don y ser Nulo sobrenatural."
+    },
+    {
+      "a": "Don",
+      "b": "Incapacidad mágica",
+      "reason": "Incapacidad mágica es incompatible con el Don."
+    },
+    {
+      "a": "Difícil de matar",
+      "b": "Enfermizo",
+      "reason": "No se puede combinar Difícil de matar con Enfermizo."
+    },
+    {
+      "a": "Difícil de matar",
+      "b": "Endeble",
+      "reason": "Difícil de matar y Endeble son incompatibles."
+    },
+    {
+      "a": "Reflejos rápidos",
+      "b": "Reacción lenta",
+      "reason": "Reflejos rápidos es incompatible con Reacción lenta."
+    },
+    {
+      "a": "Infatigable",
+      "b": "Exhausto",
+      "reason": "Infatigable es incompatible con Exhausto."
+    },
+    {
+      "a": "Afortunado",
+      "b": "Desafortunado",
+      "reason": "No puedes ser Afortunado y Desafortunado a la vez."
+    },
+    {
+      "a": "Salud de hierro",
+      "b": "Susceptibilidad a los venenos",
+      "reason": "Salud de hierro contradice la susceptibilidad."
+    },
+    {
+      "a": "Atractivo",
+      "b": "Feo",
+      "reason": "Atractivo y Feo son mutuamente excluyentes."
+    },
+    {
+      "a": "Recuperación de Ki",
+      "b": "Sin regeneración de Ki",
+      "reason": "Recuperación y falta de regeneración de Ki son incompatibles."
+    },
+    {
+      "a": "Rec. superior de magia",
+      "b": "Lenta recuperación de magia",
+      "reason": "Recuperación superior y lenta de magia son incompatibles."
+    },
+    {
+      "a": "Rec. superior de magia",
+      "b": "Magia estanca",
+      "reason": "Magia estanca impide recuperar Zeón."
+    },
+    {
+      "a": "Recuperación de CVs",
+      "b": "Lenta recuperación psíquica",
+      "reason": "Recuperación de CVs y lenta recuperación psíquica son incompatibles."
+    },
+    {
+      "a": "Acumulación plena",
+      "b": "Incapacidad de Ki",
+      "reason": "Acumulación plena exige acceso al Ki."
+    }
+  ],
+  "armaExclusivaBannedClasses": [
+    "Hechicero",
+    "Conjurador",
+    "Mentalista",
+    "Hechicero Mentalista"
+  ]
+}

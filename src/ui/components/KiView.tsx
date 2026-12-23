@@ -1,8 +1,12 @@
 import * as React from 'react';
-import { Flame, Plus, Sparkles, Trash2 } from 'lucide-react';
+import { Check, Flame, Plus, Sparkles, Trash2, X } from 'lucide-react';
 import { CORE_TABLES, KI_TECHNIQUES_DATA } from '@/data';
 import {
   KI_STAT_KEYS,
+  checkDragonSealEligibility,
+  checkKiAbilityEligibility,
+  checkKiTechniqueRules,
+  checkNemesisAbilityEligibility,
   evaluateKiTechnique,
   type CharacterSheet,
   type ComputedCharacter,
@@ -48,6 +52,12 @@ export function KiView({
   const [techName, setTechName] = React.useState('');
   const [techLevel, setTechLevel] = React.useState<1 | 2 | 3>(1);
   const [techDesc, setTechDesc] = React.useState('');
+  const [techMantenida, setTechMantenida] = React.useState(false);
+  const [techSostenimiento, setTechSostenimiento] = React.useState<'Ninguno' | 'Menor' | 'Mayor'>('Ninguno');
+  const [techCombinable, setTechCombinable] = React.useState(false);
+  const [techAtadura, setTechAtadura] = React.useState('');
+  const [techRedCM, setTechRedCM] = React.useState(0);
+  const [techRedKi, setTechRedKi] = React.useState(0);
   const [selectedEffect, setSelectedEffect] = React.useState(
     KI_TECHNIQUES_DATA.efectosOpciones[0]?.efecto ?? '',
   );
@@ -88,17 +98,33 @@ export function KiView({
       nombre: techName || 'Técnica sin nombre',
       nivel: techLevel,
       descripcion: techDesc,
-      mantenida: false,
-      combinable: false,
+      mantenida: techMantenida,
+      sostenimiento: techSostenimiento,
+      combinable: techCombinable,
+      ataduraElemental: techAtadura,
       efectos: draftEffects,
       desventajas: draftDisadvs,
-      elementos: [],
-      reduccionCM: 0,
-      reduccionKi: 0,
+      elementos: techAtadura ? [techAtadura] : [],
+      reduccionCM: techRedCM,
+      reduccionKi: techRedKi,
+      kiDistribuido: {},
     }),
-    [techName, techLevel, techDesc, draftEffects, draftDisadvs],
+    [
+      techName,
+      techLevel,
+      techDesc,
+      techMantenida,
+      techSostenimiento,
+      techCombinable,
+      techAtadura,
+      draftEffects,
+      draftDisadvs,
+      techRedCM,
+      techRedKi,
+    ],
   );
   const draftEval = React.useMemo(() => evaluateKiTechnique(draftTech), [draftTech]);
+  const draftRules = React.useMemo(() => checkKiTechniqueRules(draftTech), [draftTech]);
 
   const kiCatalog = React.useMemo<CatalogItem[]>(
     () =>
@@ -110,8 +136,9 @@ export function KiView({
         metaVariant: 'ki',
         description: h.descripcionPdf || 'Habilidad oficial de los Dominios del Ki.',
         isAdded: sheet.ki.habilidadesActivas.includes(h.nombre),
+        eligibility: checkKiAbilityEligibility(h.nombre, sheet, computed),
       })),
-    [sheet.ki.habilidadesActivas],
+    [sheet, computed],
   );
 
   const nemCatalog = React.useMemo<CatalogItem[]>(
@@ -124,8 +151,14 @@ export function KiView({
         metaVariant: 'danger',
         description: h.descripcionPdf || 'Habilidad oficial de Némesis.',
         isAdded: sheet.ki.nemesisActivas.includes(h.nombre),
+        eligibility: checkNemesisAbilityEligibility(h.nombre, sheet, computed),
       })),
-    [sheet.ki.nemesisActivas],
+    [sheet, computed],
+  );
+
+  const sealElig = React.useMemo(
+    () => checkDragonSealEligibility(sealElem, sealLvl, sheet),
+    [sealElem, sealLvl, sheet],
   );
 
   return (
@@ -327,6 +360,7 @@ export function KiView({
                 <Button
                   size="sm"
                   variant="secondary"
+                  disabled={!sealElig.available && !sheet.permitirOmitirRequisitos}
                   onClick={() =>
                     updateActive((s) => ({
                       ...s,
@@ -336,6 +370,9 @@ export function KiView({
                 >
                   + Añadir sello
                 </Button>
+                {!sealElig.available && (
+                  <span className="text-[11px] text-danger">{sealElig.reasons[0]}</span>
+                )}
               </div>
               <div className="flex flex-wrap gap-2">
                 {sheet.ki.sellosDragon.length === 0 ? (
@@ -397,6 +434,7 @@ export function KiView({
                 </Field>
                 <Button
                   className="w-full"
+                  disabled={!draftRules.valid && !sheet.permitirOmitirRequisitos}
                   onClick={() => {
                     const next: KiTechnique = {
                       ...draftTech,
@@ -408,11 +446,60 @@ export function KiView({
                     setTechDesc('');
                     setDraftEffects([]);
                     setDraftDisadvs([]);
+                    setTechMantenida(false);
+                    setTechSostenimiento('Ninguno');
+                    setTechCombinable(false);
+                    setTechAtadura('');
+                    setTechRedCM(0);
+                    setTechRedKi(0);
                   }}
                 >
                   <Plus className="h-4 w-4" aria-hidden="true" />
                   Guardar técnica
                 </Button>
+              </div>
+
+              {/* Opciones avanzadas de Creación de Técnicas (Creación de Técnicas!AM33:AM43) */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-border items-end">
+                <div className="space-y-2">
+                  <ToggleSwitch label="Mantenida" checked={techMantenida} onChange={setTechMantenida} />
+                  <ToggleSwitch label="Combinable" checked={techCombinable} onChange={setTechCombinable} />
+                </div>
+                <Field label="Sostenimiento">
+                  <Select
+                    className="h-8 text-xs"
+                    value={techSostenimiento}
+                    onChange={(e) => setTechSostenimiento(e.target.value as 'Ninguno' | 'Menor' | 'Mayor')}
+                  >
+                    <option value="Ninguno">Ninguno</option>
+                    <option value="Menor">Menor</option>
+                    <option value="Mayor">Mayor</option>
+                  </Select>
+                </Field>
+                <Field label="Atadura elemental">
+                  <Select className="h-8 text-xs" value={techAtadura} onChange={(e) => setTechAtadura(e.target.value)}>
+                    <option value="">Ninguna</option>
+                    {CORE_TABLES.elementosKi.map((el) => (
+                      <option key={el.elemento} value={el.elemento}>{el.elemento}</option>
+                    ))}
+                  </Select>
+                </Field>
+                <div className="grid grid-cols-2 gap-2">
+                  <Field label="Red. CM">
+                    <Select className="h-8 text-xs" value={techRedCM} onChange={(e) => setTechRedCM(Number(e.target.value))}>
+                      {KI_TECHNIQUES_DATA.reduccionCM.map((v) => (
+                        <option key={v} value={v}>{v}</option>
+                      ))}
+                    </Select>
+                  </Field>
+                  <Field label="Red. Ki">
+                    <Select className="h-8 text-xs" value={techRedKi} onChange={(e) => setTechRedKi(Number(e.target.value))}>
+                      {KI_TECHNIQUES_DATA.reduccionKi.map((v) => (
+                        <option key={v} value={v}>{v}</option>
+                      ))}
+                    </Select>
+                  </Field>
+                </div>
               </div>
 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-3 border-t border-border">
@@ -465,8 +552,20 @@ export function KiView({
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {draftEffects.map((e) => (
-                      <Badge key={e.id} variant="primary" className="gap-1">
-                        {e.efecto} ({e.opcion})
+                      <Badge key={e.id} variant={e.esPrimario ? 'ki' : 'primary'} className="gap-1.5">
+                        <button
+                          type="button"
+                          title="Alternar efecto Primario (solo 1 permitido)"
+                          onClick={() =>
+                            setDraftEffects((prev) =>
+                              prev.map((x) => (x.id === e.id ? { ...x, esPrimario: !x.esPrimario } : x)),
+                            )
+                          }
+                          className="cursor-pointer underline decoration-dotted text-[10px] font-bold"
+                        >
+                          {e.esPrimario ? 'PRIM' : 'sec'}
+                        </button>
+                        <span>{e.efecto} ({e.opcion})</span>
                         <button
                           type="button"
                           className="cursor-pointer hover:text-danger"
@@ -545,6 +644,37 @@ export function KiView({
                 <Textarea rows={2} value={techDesc} onChange={(e) => setTechDesc(e.target.value)} />
               </Field>
 
+              {/* Checklist en vivo de las 11 reglas oficiales (Creación de Técnicas!AM33:AM43) */}
+              <div className="pt-3 border-t border-border space-y-2">
+                <div className="flex items-center justify-between text-xs">
+                  <span className="font-semibold uppercase tracking-wide text-muted">
+                    Validaciones de Creación de Técnicas (11 reglas Excel AM33:AM43)
+                  </span>
+                  <Badge variant={draftRules.valid ? 'success' : 'danger'}>
+                    {draftRules.rules.filter((r) => r.passed).length} / 11 OK
+                  </Badge>
+                </div>
+                <ul className="grid grid-cols-1 md:grid-cols-2 gap-1.5 text-[11px]">
+                  {draftRules.rules.map((r) => (
+                    <li
+                      key={r.code}
+                      className={`flex items-start gap-1.5 rounded-md px-2.5 py-1.5 ${
+                        r.passed ? 'bg-success-soft text-success' : 'bg-danger-soft text-danger'
+                      }`}
+                    >
+                      {r.passed ? (
+                        <Check className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+                      ) : (
+                        <X className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+                      )}
+                      <span>
+                        <strong className="font-mono">{r.code}:</strong> {r.label}
+                        {r.detail ? ` — ${r.detail}` : ''}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
               {!draftEval.esValida && (
                 <ul className="text-xs text-danger list-disc pl-5 space-y-0.5">
                   {draftEval.errores.map((er, i) => (
@@ -602,8 +732,10 @@ export function KiView({
       <CatalogPickerModal
         open={kiPickerOpen}
         onClose={() => setKiPickerOpen(false)}
-        title="Habilidades del Ki (52)"
+        title={`Habilidades del Ki (${KI_TECHNIQUES_DATA.habilidadesKi.length})`}
         items={kiCatalog}
+        showOnlyAvailableToggle
+        allowOverride={sheet.permitirOmitirRequisitos}
         onPick={(item) => {
           updateActive((s) => ({
             ...s,
@@ -620,8 +752,10 @@ export function KiView({
       <CatalogPickerModal
         open={nemPickerOpen}
         onClose={() => setNemPickerOpen(false)}
-        title="Habilidades de Némesis (19)"
+        title={`Habilidades de Némesis (${KI_TECHNIQUES_DATA.habilidadesNemesis.length})`}
         items={nemCatalog}
+        showOnlyAvailableToggle
+        allowOverride={sheet.permitirOmitirRequisitos}
         onPick={(item) => {
           updateActive((s) => ({
             ...s,

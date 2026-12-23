@@ -49,11 +49,13 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
   const { misticos } = sheet;
   const warnings: ValidationWarning[] = [];
 
-  // 1. Metamagia (Metamagia!T37)
+  // 1. Metamagia (Metamagia!T37) — soporta tanto nodeId `"fila_col"` como nombre legado
   let nivelMagiaMetamagia = 0;
   if (misticos.usarMetamagia) {
-    for (const nodeName of misticos.metamagiaActiva) {
-      const node = METAMAGIC_NODES.find((n) => normText(n.nombre) === normText(nodeName));
+    for (const token of misticos.metamagiaActiva) {
+      const node = METAMAGIC_NODES.find(
+        (n) => `${n.fila}_${n.col}` === token || normText(n.nombre) === normText(token),
+      );
       if (node) nivelMagiaMetamagia += node.costeNivel;
     }
   }

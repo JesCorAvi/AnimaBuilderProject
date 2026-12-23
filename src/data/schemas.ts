@@ -594,6 +594,50 @@ export const ElanSchema = z.object({
   listaLuzYOscuridad: z.array(z.string()),
 });
 
+export const PrereqRuleEntrySchema = z.object({
+  minStats: z.record(z.string(), z.number()).default({}),
+  minSkills: z.record(z.string(), z.number()).default({}),
+  minHA: z.number().nullable().default(null),
+  minHD: z.number().nullable().default(null),
+  minTurnoSinArmas: z.number().nullable().default(null),
+  requiredKi: z.array(z.string()).default([]),
+  requiredArtsAny: z.array(z.string()).default([]),
+  requiredArsMagnus: z.array(z.string()).default([]),
+  requiredStyleTable: z.string().nullable().default(null),
+  requiredWeaponTable: z.string().nullable().default(null),
+  requiresAnyAdvancedMA: z.boolean().default(false),
+  requiresKnownHeavyWeapon: z.boolean().default(false),
+  requiresMedicineSpecAnatomiaAlt: z.number().nullable().default(null),
+  requiresOtherFlag: z.string().nullable().default(null),
+  rawFormula: z.string().default(''),
+});
+
+export const PrerequisitesRulesSchema = z.object({
+  artesMarciales: z.record(z.string(), PrereqRuleEntrySchema),
+  arsMagnus: z.record(z.string(), PrereqRuleEntrySchema),
+  kiParents: z.record(z.string(), z.array(z.string())),
+  nemesisParents: z.record(z.string(), z.array(z.string())),
+  subviaForbiddenParents: z.record(z.string(), z.array(z.string())),
+  supernaturalLevels: z.record(
+    z.string(),
+    z.object({
+      maxNivelVia: z.number().nullable(),
+      pctNivelMagia: z.number().nullable(),
+      accesoCM: z.number().nullable(),
+      maxInvocaciones: z.number().nullable(),
+    }),
+  ),
+  mentalPatternOpposites: z.record(z.string(), z.string()),
+  advantageIncompatibilities: z.array(
+    z.object({
+      a: z.string(),
+      b: z.string(),
+      reason: z.string(),
+    }),
+  ),
+  armaExclusivaBannedClasses: z.array(z.string()),
+});
+
 export type CoreTables = z.infer<typeof CoreTablesSchema>;
 export type Race = z.infer<typeof RaceSchema>;
 export type CategoriesData = z.infer<typeof CategoriesSchema>;
@@ -614,3 +658,5 @@ export type PsychicData = z.infer<typeof PsychicSchema>;
 export type PsychicPowerDef = z.infer<typeof PsychicPowerSchema>;
 export type CreaturesData = z.infer<typeof CreaturesSchema>;
 export type ElanData = z.infer<typeof ElanSchema>;
+export type PrereqRuleEntry = z.infer<typeof PrereqRuleEntrySchema>;
+export type PrerequisitesRulesData = z.infer<typeof PrerequisitesRulesSchema>;

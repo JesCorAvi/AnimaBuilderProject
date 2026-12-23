@@ -76,12 +76,31 @@ export function ResumenGeneralView({
 
       {subTab === 'resumen' && (
         <div className="space-y-5">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCard label="Puntos de Vida" value={computed.char.pv.total} sublabel={`Regen. ${computed.char.regeneracion.total}`} tone="danger" />
-            <StatCard label="Turno Natural" value={computed.char.turnoNatural.total} sublabel={`Mov. ${computed.char.tipoMovimiento.total}`} tone="primary" />
-            <StatCard label="Zeón / Ki" value={`${computed.magic.zeonMax} / ${computed.ki.kiTotal}`} sublabel={`ACT ${computed.magic.actFinal} · Acum ${computed.ki.acumTotal}`} />
-            <StatCard label="Potencial Psíquico" value={computed.psychic.potencialPsi} sublabel={`CV ${computed.psychic.cvGastados}/${computed.psychic.cvFinal}`} tone="psychic" />
-          </div>
+          {(() => {
+            const totalWeight = sheet.inventario.reduce((acc, it) => acc + it.peso * it.cantidad, 0);
+            const overMax = totalWeight > computed.char.cargaMaxima && computed.char.cargaMaxima > 0;
+            const overNat = totalWeight > computed.char.pesoNatural && computed.char.pesoNatural > 0;
+            return (
+              <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <StatCard label="Puntos de Vida" value={computed.char.pv.total} sublabel={`Regen. ${computed.char.regeneracion.total}`} tone="danger" />
+                <StatCard label="Turno Natural" value={computed.char.turnoNatural.total} sublabel={`Mov. ${computed.char.tipoMovimiento.total}`} tone="primary" />
+                {!sheet.vistaLite && (
+                  <>
+                    <StatCard label="Zeón / Ki" value={`${computed.magic.zeonMax} / ${computed.ki.kiTotal}`} sublabel={`ACT ${computed.magic.actFinal} · Acum ${computed.ki.acumTotal}`} />
+                    <StatCard label="Potencial Psíquico" value={computed.psychic.potencialPsi} sublabel={`CV ${computed.psychic.cvGastados}/${computed.psychic.cvFinal}`} tone="psychic" />
+                  </>
+                )}
+                {sheet.vistaLite && (
+                  <StatCard
+                    label="Carga"
+                    value={`${totalWeight.toFixed(1)} kg`}
+                    sublabel={`Nat ${computed.char.pesoNatural} / Máx ${computed.char.cargaMaxima}`}
+                    tone={overMax ? 'danger' : overNat ? 'default' : 'success'}
+                  />
+                )}
+              </div>
+            );
+          })()}
 
           <Card>
             <CardContent className="p-5 grid grid-cols-4 sm:grid-cols-8 gap-3 text-center">
@@ -124,6 +143,11 @@ export function ResumenGeneralView({
                 label="Mostrar Poderes y Ventajas"
                 checked={sheet.preferencias.mostrarPoderes}
                 onChange={(v) => updateActive((s) => ({ ...s, preferencias: { ...s.preferencias, mostrarPoderes: v } }))}
+              />
+              <ToggleSwitch
+                label="Vista compacta / Lite (Resumen!AU3)"
+                checked={sheet.vistaLite}
+                onChange={(v) => updateActive((s) => ({ ...s, vistaLite: v }))}
               />
             </CardContent>
           </Card>

@@ -1,7 +1,14 @@
 import * as React from 'react';
-import { AlertTriangle, BookOpen, Check, Plus, Search, Trash2 } from 'lucide-react';
+import { AlertTriangle, BookOpen, Check, Lock, Plus, Search, Trash2 } from 'lucide-react';
 import { ADVANTAGES_DATA, type AdvantageItem } from '@/data';
+import {
+  checkAdvantageEligibility,
+  type CharacterSheet,
+  type ComputedCharacter,
+  type EligibilityResult,
+} from '@/engine';
 import { cn } from '@/lib/utils';
+import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import { Badge, Button, Input } from '@/ui/primitives/ui';
 
 interface AdvantageGroup {
@@ -78,6 +85,8 @@ export function AdvantageBrowserPanel({
   onRemoveVentaja,
   onAddDesventaja,
   onRemoveDesventaja,
+  sheet,
+  computed,
   compact = false,
 }: {
   ventajas: string[];
@@ -91,15 +100,28 @@ export function AdvantageBrowserPanel({
   onRemoveVentaja: (index: number) => void;
   onAddDesventaja: (nombre: string) => void;
   onRemoveDesventaja: (index: number) => void;
+  sheet?: CharacterSheet;
+  computed?: ComputedCharacter;
   compact?: boolean;
 }) {
   const [mode, setMode] = React.useState<'ventajas' | 'desventajas'>('ventajas');
   const [query, setQuery] = React.useState('');
   const [category, setCategory] = React.useState('Todas');
   const [onlyAffordable, setOnlyAffordable] = React.useState(false);
+  const [onlyAvailable, setOnlyAvailable] = React.useState(false);
   const [costFilter, setCostFilter] = React.useState<'all' | '1' | '2' | '3+'>('all');
   const [selectedGroupKey, setSelectedGroupKey] = React.useState<string | null>(null);
   const [selectedVariantName, setSelectedVariantName] = React.useState<string | null>(null);
+
+  const allowOverride = Boolean(sheet?.permitirOmitirRequisitos);
+
+  const getEligibility = React.useCallback(
+    (nombre: string): EligibilityResult | null => {
+      if (!sheet || !computed) return null;
+      return checkAdvantageEligibility(nombre, sheet, computed);
+    },
+    [sheet, computed],
+  );
 
   const allGroups = React.useMemo<AdvantageGroup[]>(() => {
     const map = new Map<string, AdvantageGroup>();
@@ -157,6 +179,14 @@ export function AdvantageBrowserPanel({
     return pool.filter((g) => {
       if (category !== 'Todas' && g.tipo !== category) return false;
       if (mode === 'ventajas' && onlyAffordable && g.minCost > pcLibres) return false;
+      if (onlyAvailable && sheet && computed) {
+        const anyAvail = g.variants.some((v) => {
+          const el = getEligibility(v.nombre);
+          const already = (v.esDesventaja ? desventajas : ventajas).includes(v.nombre);
+          return already || !el || el.available;
+        });
+        if (!anyAvail) return false;
+      }
       if (costFilter === '1' && !g.variants.some((v) => Math.abs(v.coste) === 1)) return false;
       if (costFilter === '2' && !g.variants.some((v) => Math.abs(v.coste) === 2)) return false;
       if (costFilter === '3+' && !g.variants.some((v) => Math.abs(v.coste) >= 3)) return false;
@@ -165,7 +195,7 @@ export function AdvantageBrowserPanel({
         .toLowerCase()
         .includes(q);
     });
-  }, [mode, advCountGroups, disadvCountGroups, query, category, onlyAffordable, costFilter, pcLibres]);
+  }, [mode, advCountGroups, disadvCountGroups, query, category, onlyAffordable, onlyAvailable, costFilter, pcLibres, sheet, computed, getEligibility, ventajas, desventajas]);
 
   const selectedGroup = filtered.find((g) => g.key === selectedGroupKey) ?? filtered[0] ?? null;
   const activeVariant =
@@ -285,6 +315,21 @@ export function AdvantageBrowserPanel({
               Solo asequibles
             </button>
           )}
+          {sheet && computed && (
+            <button
+              type="button"
+              onClick={() => setOnlyAvailable((v) => !v)}
+              aria-pressed={onlyAvailable}
+              className={cn(
+                'px-3 py-1.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors',
+                onlyAvailable
+                  ? 'border-primary bg-primary-soft text-primary'
+                  : 'border-border bg-surface text-muted hover:text-foreground',
+              )}
+            >
+              Solo disponibles
+            </button>
+          )}
         </div>
 
         {/* Chips de categoría oficial */}
@@ -334,6 +379,12 @@ export function AdvantageBrowserPanel({
                 g.minCost === g.maxCost
                   ? `${g.esDesventaja ? '+' : '-'}${g.minCost} PC`
                   : `${g.esDesventaja ? '+' : '-'}${g.minCost}..${g.maxCost} PC`;
+              const firstElig = firstVariant ? getEligibility(firstVariant.nombre) : null;
+              // Bloquear solo incompatibilidades / requisitos (no coste PC para permitir planificar con desventajas)
+              const firstHardReasons = firstElig
+                ? firstElig.reasons.filter((r) => !r.startsWith('PC suficientes'))
+                : [];
+              const firstLocked = Boolean(!isAddedSingle && firstHardReasons.length > 0);
               const unaffordable = !g.esDesventaja && g.minCost > pcLibres && activeCount === 0;
 
               return (
@@ -342,7 +393,7 @@ export function AdvantageBrowserPanel({
                   className={cn(
                     'flex items-center justify-between gap-3 px-4 py-2.5 transition-colors',
                     isSelected ? 'bg-primary-soft/70' : 'hover:bg-surface-elevated',
-                    unaffordable && 'opacity-65',
+                    (unaffordable || firstLocked) && 'opacity-70',
                   )}
                 >
                   <button
@@ -354,6 +405,7 @@ export function AdvantageBrowserPanel({
                     className="flex-1 min-w-0 text-left cursor-pointer"
                   >
                     <div className="flex flex-wrap items-center gap-2">
+                      {firstLocked && <Lock className="h-3 w-3 text-danger shrink-0" aria-label="Requisitos pendientes" />}
                       <span className={cn('text-sm font-semibold truncate', isSelected ? 'text-primary' : 'text-foreground')}>
                         {g.baseName}
                       </span>
@@ -369,11 +421,15 @@ export function AdvantageBrowserPanel({
                     </div>
                     <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
                       <span className="text-[11px] text-muted">{TIPO_LABELS[g.tipo] ?? g.tipo}</span>
-                      {g.description && (
+                      {firstLocked && firstHardReasons[0] ? (
+                        <span className="text-[11px] text-danger truncate max-w-xs">
+                          · {firstHardReasons[0]}
+                        </span>
+                      ) : g.description ? (
                         <span className="text-[11px] text-muted/80 truncate max-w-xs">
                           · {g.description.slice(0, 72)}
                         </span>
-                      )}
+                      ) : null}
                     </div>
                   </button>
 
@@ -385,6 +441,7 @@ export function AdvantageBrowserPanel({
                       <Button
                         size="sm"
                         variant={isAddedSingle ? 'secondary' : 'outline'}
+                        disabled={firstLocked && !allowOverride}
                         aria-label={`${isAddedSingle ? 'Quitar' : 'Añadir'} ${firstVariant.nombre}`}
                         onClick={() => handleToggleItem(firstVariant)}
                       >
@@ -521,6 +578,19 @@ export function AdvantageBrowserPanel({
                     'Este rasgo oficial se aplica directamente en la hoja; consulta el manual para el texto narrativo completo.'}
                 </p>
 
+                {(() => {
+                  const elig = getEligibility(activeVariant.nombre);
+                  if (!elig || elig.checks.length === 0) return null;
+                  return (
+                    <div className="pt-2 border-t border-border space-y-1">
+                      <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
+                        Requisitos e incompatibilidades
+                      </div>
+                      <RequirementBadges checks={elig.checks} compact />
+                    </div>
+                  );
+                })()}
+
                 {selectedGroup.esDesventaja && isDisLimitReached && !desventajas.includes(activeVariant.nombre) && (
                   <div className="text-[11px] text-warning flex items-center gap-1.5">
                     <AlertTriangle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -528,14 +598,25 @@ export function AdvantageBrowserPanel({
                   </div>
                 )}
 
-                <div className="pt-2 flex justify-end">
-                  <Button size="sm" onClick={() => handleToggleItem(activeVariant)}>
-                    {(activeVariant.esDesventaja ? desventajas : ventajas).includes(activeVariant.nombre) &&
-                    !activeVariant.nombre.startsWith('+1 a característica')
-                      ? `Quitar ${activeVariant.nombre}`
-                      : `Añadir ${activeVariant.nombre}`}
-                  </Button>
-                </div>
+                {(() => {
+                  const alreadyIn = (activeVariant.esDesventaja ? desventajas : ventajas).includes(activeVariant.nombre);
+                  const elig = getEligibility(activeVariant.nombre);
+                  const hardBlocked = Boolean(
+                    !alreadyIn &&
+                      elig &&
+                      elig.reasons.some((r) => !r.startsWith('PC suficientes')) &&
+                      !allowOverride,
+                  );
+                  return (
+                    <div className="pt-2 flex justify-end">
+                      <Button size="sm" disabled={hardBlocked} onClick={() => handleToggleItem(activeVariant)}>
+                        {alreadyIn && !activeVariant.nombre.startsWith('+1 a característica')
+                          ? `Quitar ${activeVariant.nombre}`
+                          : `Añadir ${activeVariant.nombre}`}
+                      </Button>
+                    </div>
+                  );
+                })()}
               </>
             ) : (
               <div className="text-xs text-muted py-6 text-center">

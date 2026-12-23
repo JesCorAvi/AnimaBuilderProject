@@ -13,6 +13,7 @@ import sheeleRaw from './sheele.json';
 import psychicRaw from './psychic.json';
 import creaturesRaw from './creatures.json';
 import elanRaw from './elan.json';
+import prerequisitesRulesRaw from './prerequisites_rules.json';
 
 import {
   AdvantagesSchema,
@@ -26,6 +27,7 @@ import {
   KiTechniquesSchema,
   MagicSchema,
   MetamagicSchema,
+  PrerequisitesRulesSchema,
   PsychicSchema,
   RacesSchema,
   SecondarySkillsSchema,
@@ -41,6 +43,7 @@ import {
   type KiTechniquesData,
   type MagicData,
   type MetamagicNode,
+  type PrerequisitesRulesData,
   type PsychicData,
   type Race,
   type SecondarySkillDef,
@@ -62,5 +65,6 @@ export const SHEELE_DATA: SheeleData = SheeleSchema.parse(sheeleRaw);
 export const PSYCHIC_DATA: PsychicData = PsychicSchema.parse(psychicRaw);
 export const CREATURES_DATA: CreaturesData = CreaturesSchema.parse(creaturesRaw);
 export const ELAN_DATA: ElanData = ElanSchema.parse(elanRaw);
+export const PREREQUISITES_RULES: PrerequisitesRulesData = PrerequisitesRulesSchema.parse(prerequisitesRulesRaw);
 
 export * from './schemas';

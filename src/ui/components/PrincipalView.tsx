@@ -8,7 +8,7 @@ import {
   SlidersHorizontal,
   Trash2,
 } from 'lucide-react';
-import { ADVANTAGES_DATA, CATEGORIES_DATA, CORE_TABLES, CREATURES_DATA, RACES } from '@/data';
+import { ADVANTAGES_DATA, CATEGORIES_DATA, CORE_TABLES, CREATURES_DATA, RACES, SECONDARY_SKILLS } from '@/data';
 import {
   STAT_KEYS,
   type CharacterSheet,
@@ -742,6 +742,72 @@ export function PrincipalView({
               checked={sheet.sinAjusteLegados}
               onChange={(v) => updateActive((s) => ({ ...s, sinAjusteLegados: v }))}
             />
+            <ToggleSwitch
+              label="Sin ajuste por Artefactos (Personalización!O6)"
+              checked={sheet.sinAjusteArtefactos}
+              onChange={(v) => updateActive((s) => ({ ...s, sinAjusteArtefactos: v }))}
+            />
+            <ToggleSwitch
+              label="Sin ajuste por PDs (Personalización!O7)"
+              checked={sheet.sinAjustePDs}
+              onChange={(v) => updateActive((s) => ({ ...s, sinAjustePDs: v }))}
+            />
+            <ToggleSwitch
+              label="Criatura con PCs (Personalización!F9)"
+              checked={sheet.criaturaConPCs}
+              onChange={(v) => updateActive((s) => ({ ...s, criaturaConPCs: v }))}
+            />
+            <Field label="Nivel sobrenatural de la campaña (Personalización!F6)">
+              <Select
+                value={sheet.nivelSobrenatural}
+                onChange={(e) =>
+                  updateActive((s) => ({
+                    ...s,
+                    nivelSobrenatural: e.target.value as CharacterSheet['nivelSobrenatural'],
+                  }))
+                }
+              >
+                <option value="No aplicar">No aplicar</option>
+                <option value="Bajo">Bajo (0 vía, 0% NMag, 25% CM, 0 inv.)</option>
+                <option value="Medio">Medio (10 vía, 10% NMag, 50% CM, 1 inv.)</option>
+                <option value="Alto">Alto (20 vía, 25% NMag, 100% CM, 1 inv.)</option>
+              </Select>
+            </Field>
+            {sheet.ventajas.some((v) => v.includes('Apto en una materia') || v.includes('Apr. innato')) && (
+              <div className="pt-2 border-t border-border space-y-2">
+                <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
+                  Habilidades vinculadas (Personalización!I16)
+                </div>
+                {sheet.ventajas
+                  .filter((v) => v.includes('Apto en una materia') || v.includes('Apr. innato'))
+                  .map((v, idx) => (
+                    <Field key={`${v}-${idx}`} label={v}>
+                      <Select
+                        value={sheet.ventajasHabilidades[v]?.[0] ?? ''}
+                        onChange={(e) =>
+                          updateActive((s) => ({
+                            ...s,
+                            ventajasHabilidades: {
+                              ...s.ventajasHabilidades,
+                              [v]: e.target.value ? [e.target.value] : [],
+                            },
+                          }))
+                        }
+                      >
+                        <option value="">Sin asignar</option>
+                        {SECONDARY_SKILLS.filter((sk) => sk.oficial).map((sk) => (
+                          <option key={sk.nombre} value={sk.nombre}>{sk.nombre}</option>
+                        ))}
+                      </Select>
+                    </Field>
+                  ))}
+              </div>
+            )}
+            <ToggleSwitch
+              label="Permitir omitir requisitos (regla de DJ)"
+              checked={sheet.permitirOmitirRequisitos}
+              onChange={(v) => updateActive((s) => ({ ...s, permitirOmitirRequisitos: v }))}
+            />
           </div>
 
           <div className="pt-3 border-t border-border space-y-2">
@@ -945,6 +1011,8 @@ export function PrincipalView({
         <AdvantageBrowserPanel
           ventajas={sheet.ventajas}
           desventajas={sheet.desventajas}
+          sheet={sheet}
+          computed={computed}
           pcBase={computed.pcResumen.base}
           pcVentajas={computed.pcResumen.ventajas}
           pcLegados={computed.pcResumen.legados}

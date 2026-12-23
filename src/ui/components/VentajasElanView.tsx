@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Plus, Star, Trash2 } from 'lucide-react';
 import { ELAN_DATA } from '@/data';
-import { type CharacterSheet, type ComputedCharacter } from '@/engine';
+import { checkElanGiftEligibility, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { CatalogPickerModal, CollapsibleSection, type CatalogItem } from '@/ui/primitives/Layout';
 import { Badge, Button, Card, CardContent, Field, Input, SectionTitle } from '@/ui/primitives/ui';
@@ -124,17 +124,22 @@ export function VentajasElanView({
                     <ul className="divide-y divide-border">
                       {deityDef.dones.map((don) => {
                         const active = entry.dones.includes(don.nombre);
+                        const elig = checkElanGiftEligibility(entry.deidad, don.nombre, sheet);
                         const unlocked = entry.valor >= don.elanMin;
+                        const canClick = active || elig.available || sheet.permitirOmitirRequisitos;
                         return (
                           <li key={`${don.fila}-${don.nombre}`} className="py-3 flex items-start justify-between gap-4">
                             <div className="space-y-0.5 min-w-0">
                               <div className="flex flex-wrap items-center gap-2">
                                 <strong className="text-sm text-foreground">{don.nombre}</strong>
-                                <Badge variant={unlocked ? 'success' : 'neutral'}>
+                                <Badge variant={unlocked ? 'success' : 'danger'}>
                                   Req. Elan {don.elanMin}
                                 </Badge>
                                 <Badge variant="neutral">Coste {don.coste}</Badge>
                               </div>
+                              {!active && !elig.available && (
+                                <p className="text-[11px] text-danger">{elig.reasons.join(' · ')}</p>
+                              )}
                               {don.descripcion && (
                                 <p className="text-xs text-muted leading-relaxed">{don.descripcion}</p>
                               )}
@@ -142,6 +147,7 @@ export function VentajasElanView({
                             <Button
                               size="sm"
                               variant={active ? 'default' : 'outline'}
+                              disabled={!canClick}
                               onClick={() =>
                                 updateActive((s) => {
                                   const next = [...s.elan.entradas];

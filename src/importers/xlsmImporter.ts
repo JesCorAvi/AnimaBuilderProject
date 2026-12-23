@@ -297,6 +297,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const wsEl = sheets.get('Elan');
   const wsPers = sheets.get('Personalización');
   const wsCT = sheets.get('Creación de Técnicas');
+  const wsMeta = sheets.get('Metamagia');
   const wsTablas = sheets.get('Tablas');
   const wsD = sheets.get('DISCLAIMER');
 
@@ -419,6 +420,13 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       : rcRaw.includes('especial')
         ? 'Como bono Especial'
         : 'No';
+  // Personalización!F6 / F9 / O6 / O7
+  const nsRaw = getStr(wsPers, 'F6');
+  const nivelSobrenatural: CharacterSheet['nivelSobrenatural'] =
+    nsRaw === 'Bajo' || nsRaw === 'Medio' || nsRaw === 'Alto' ? nsRaw : 'No aplicar';
+  const criaturaConPCs = getStr(wsPers, 'F9').toLowerCase().startsWith('s');
+  const sinAjusteArtefactos = getStr(wsPers, 'O6').toLowerCase().startsWith('s') || getBool(wsPers, 'O6');
+  const sinAjustePDs = getStr(wsPers, 'O7').toLowerCase().startsWith('s') || getBool(wsPers, 'O7');
 
   // 3. PDs: categorías multiclase + primarias + secundarias
   const categorias: CharacterSheet['categorias'] = [];
@@ -669,6 +677,26 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const especialidadConjurador = getStr(wsM, 'AS32');
   const desequilibrioOfensivo = getNum(wsM, 'Q14');
   const mantenimientosActivos = getNum(wsM, 'H61');
+  // Metamagia: comprobar las 68 celdas de entrada referenciadas en Metamagia!T37
+  const metamagiaActiva: string[] = [];
+  if (wsMeta) {
+    const metaCoords: Array<[string, string]> = [
+      ['D23','20_3'],['D31','28_3'],['D38','35_3'],['D45','42_3'],['D53','50_3'],
+      ['G14','11_6'],['G23','20_6'],['G29','26_6'],['G36','33_6'],['G47','44_6'],['G53','50_6'],['G62','59_6'],
+      ['J13','10_9'],['J18','15_9'],['J23','20_9'],['J28','25_9'],['J33','30_9'],['J43','40_9'],['J48','45_9'],['J53','50_9'],['J58','55_9'],['J63','60_9'],
+      ['M14','11_12'],['M23','20_12'],['M29','26_12'],['M40','37_12'],['M47','44_12'],['M53','50_12'],['M62','59_12'],
+      ['P23','20_15'],['P53','50_15'],
+      ['S18','15_18'],['S23','20_18'],['S28','25_18'],['S48','45_18'],['S53','50_18'],['S58','55_18'],
+      ['V23','20_21'],['V53','50_21'],
+      ['Y14','11_24'],['Y23','20_24'],['Y29','26_24'],['Y36','33_24'],['Y47','44_24'],['Y53','50_24'],['Y62','59_24'],
+      ['AB13','10_27'],['AB18','15_27'],['AB23','20_27'],['AB28','25_27'],['AB33','30_27'],['AB43','40_27'],['AB48','45_27'],['AB53','50_27'],['AB58','55_27'],['AB63','60_27'],
+      ['AE14','11_30'],['AE23','20_30'],['AE29','26_30'],['AE40','37_30'],['AE47','44_30'],['AE53','50_30'],['AE62','59_30'],
+      ['AH23','20_33'],['AH31','28_33'],['AH38','35_33'],['AH45','42_33'],['AH53','50_33'],
+    ];
+    for (const [cell, nodeId] of metaCoords) {
+      if (getNum(wsMeta, cell) > 0) metamagiaActiva.push(nodeId);
+    }
+  }
 
   // 7. Sheele
   const shVincRaw = getStr(wsSh, 'O5');
@@ -742,6 +770,10 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     },
     stats,
     bonosCaractNivel,
+    sinAjusteArtefactos,
+    sinAjustePDs,
+    nivelSobrenatural,
+    criaturaConPCs,
     armaDesarrollada,
     categorias,
     ventajas,
@@ -788,6 +820,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       especialidadConjurador,
       desequilibrioOfensivo,
       mantenimientosActivos,
+      metamagiaActiva,
     },
     sheele: {
       ...base.sheele,

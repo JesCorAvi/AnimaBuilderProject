@@ -20,6 +20,7 @@ import {
   Wand2,
   X,
 } from 'lucide-react';
+import { validateCharacterRules } from '@/engine';
 import {
   computeCached,
   selectActiveSheet,
@@ -27,6 +28,7 @@ import {
   type ActiveTab,
 } from '@/store/useCharacterStore';
 import { Badge, Button } from '@/ui/primitives/ui';
+import { ValidationPanel } from '@/ui/components/ValidationPanel';
 import { DashboardView } from '@/ui/components/DashboardView';
 import { PrincipalView } from '@/ui/components/PrincipalView';
 import { PDsUnifiedView } from '@/ui/components/PDsUnifiedView';
@@ -66,6 +68,10 @@ export function App() {
   } = useCharacterStore();
   const activeSheet = useCharacterStore(selectActiveSheet);
   const computed = React.useMemo(() => (activeSheet ? computeCached(activeSheet) : null), [activeSheet]);
+  const validationReport = React.useMemo(
+    () => (activeSheet && computed ? validateCharacterRules(activeSheet, computed) : null),
+    [activeSheet, computed],
+  );
 
   const mobileDrawerRef = React.useRef<HTMLDialogElement>(null);
 
@@ -275,7 +281,7 @@ export function App() {
           </div>
 
           {/* Centro: Píldoras de estado siempre visibles en ficha */}
-          {inSheet && computed && (
+          {inSheet && activeSheet && computed && (
             <div className="hidden md:flex items-center gap-2 shrink-0">
               <Badge variant={computed.dev.pdLibres < 0 ? 'danger' : 'neutral'} className="font-mono">
                 PDs: {computed.dev.pdGastadosTotal}/{computed.dev.pdTotales}
@@ -286,11 +292,17 @@ export function App() {
               <Badge variant="primary" className="font-mono">
                 Turno: {computed.char.turnoNatural.total}
               </Badge>
+              {validationReport && <ValidationPanel sheet={activeSheet} report={validationReport} />}
             </div>
           )}
 
           {/* Derecha: alternar Ficha / Modo Partida + utilidades */}
           <div className="flex items-center gap-1 shrink-0">
+            {inSheet && activeSheet && validationReport && (
+              <div className="md:hidden">
+                <ValidationPanel sheet={activeSheet} report={validationReport} />
+              </div>
+            )}
             {inSheet && (
               <>
                 <Button

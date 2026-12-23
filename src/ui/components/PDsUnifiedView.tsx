@@ -265,7 +265,11 @@ export function PDsUnifiedView({
           <div className="space-y-1">
             <div className="flex justify-between">
               <span className="text-muted font-medium">Lím. Combate</span>
-              <span className="font-semibold tabular-nums">
+              <span
+                className={`font-semibold tabular-nums ${
+                  dev.pdPrimariasCombate + dev.pdTablasYArtes > dev.limites.combate ? 'text-danger' : 'text-foreground'
+                }`}
+              >
                 {dev.pdPrimariasCombate + dev.pdTablasYArtes} / {dev.limites.combate}
               </span>
             </div>
@@ -278,7 +282,11 @@ export function PDsUnifiedView({
           <div className="space-y-1">
             <div className="flex justify-between">
               <span className="text-muted font-medium">Lím. Sobrenatural</span>
-              <span className="font-semibold tabular-nums">
+              <span
+                className={`font-semibold tabular-nums ${
+                  dev.pdPrimariasMagia > dev.limites.magia ? 'text-danger' : 'text-foreground'
+                }`}
+              >
                 {dev.pdPrimariasMagia} / {dev.limites.magia}
               </span>
             </div>
@@ -291,7 +299,11 @@ export function PDsUnifiedView({
           <div className="space-y-1">
             <div className="flex justify-between">
               <span className="text-muted font-medium">Lím. Psíquica</span>
-              <span className="font-semibold tabular-nums">
+              <span
+                className={`font-semibold tabular-nums ${
+                  dev.pdPrimariasPsi > dev.limites.psi ? 'text-danger' : 'text-foreground'
+                }`}
+              >
                 {dev.pdPrimariasPsi} / {dev.limites.psi}
               </span>
             </div>
@@ -443,18 +455,30 @@ export function PDsUnifiedView({
       </CollapsibleSection>
 
       {/* 2. Combate (HA, HP, HE, Llevar Armadura, CM) */}
-      <CollapsibleSection
-        id="pds-combate"
-        title="Combate"
-        subtitle={`Ataque + Defensa: ${dev.pdAtaqueDefensa} / ${dev.limites.ataqueDefensa} PD · Tablas y Artes: ${dev.pdTablasYArtes} PD`}
-        badge={
-          <Badge variant={dev.pdPrimariasCombate + dev.pdTablasYArtes > dev.limites.combate ? 'danger' : 'neutral'}>
-            {dev.pdPrimariasCombate + dev.pdTablasYArtes} PD
-          </Badge>
-        }
-      >
-        {renderPrimaryTable(COMBAT_KEYS, 'Primarias de combate')}
-      </CollapsibleSection>
+      {(() => {
+        const haComprado = dev.primarias.HA.comprado;
+        const hdComprado = Math.max(dev.primarias.HP.comprado, dev.primarias.HE.comprado);
+        const imbalanced = Math.abs(haComprado - hdComprado) > 50;
+        const combatOver = dev.pdPrimariasCombate + dev.pdTablasYArtes > dev.limites.combate;
+        return (
+          <CollapsibleSection
+            id="pds-combate"
+            title="Combate"
+            subtitle={`Ataque + Defensa: ${dev.pdAtaqueDefensa} / ${dev.limites.ataqueDefensa} PD · |HA−HD| = ${Math.abs(haComprado - hdComprado)} (máx 50) · Tablas y Artes: ${dev.pdTablasYArtes} PD`}
+            badge={
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Badge variant={combatOver ? 'danger' : 'neutral'}>
+                  {dev.pdPrimariasCombate + dev.pdTablasYArtes} PD
+                </Badge>
+                {imbalanced && <Badge variant="danger">|HA−HD| &gt; 50</Badge>}
+              </div>
+            }
+            className={combatOver || imbalanced ? 'border-danger/60' : undefined}
+          >
+            {renderPrimaryTable(COMBAT_KEYS, 'Primarias de combate')}
+          </CollapsibleSection>
+        );
+      })()}
 
       {/* 3. HABILIDADES SECUNDARIAS DIRECTAMENTE DEBAJO DE COMBATE */}
       <CollapsibleSection
@@ -717,7 +741,10 @@ export function PDsUnifiedView({
                 }
               />
             </Field>
-            <Field label="Bono natural por nivel (PDs!X)">
+            <Field
+              label="Bono natural por nivel (PDs!W)"
+              hint={`Máx. ${Math.max(1, dev.nivelTotal)} por habilidad`}
+            >
               <Input
                 type="number"
                 min={0}
@@ -728,6 +755,48 @@ export function PDsUnifiedView({
                     ...s,
                     bonoNatSecundarias: {
                       ...s.bonoNatSecundarias,
+                      [editingSecSkill.nombre]: Math.max(0, Number(e.target.value) || 0),
+                    },
+                  }))
+                }
+              />
+            </Field>
+            <Field
+              label="Habilidades Naturales (+10 cada una, PDs!X)"
+              hint={`Tope global: ${Math.max(5, dev.nivelTotal * 5)} PD`}
+            >
+              <Input
+                type="number"
+                min={0}
+                max={20}
+                value={sheet.habNatSecundarias[editingSecSkill.nombre] ?? 0}
+                aria-label={`Habilidades naturales de ${editingSecSkill.nombre}`}
+                onChange={(e) =>
+                  updateActive((s) => ({
+                    ...s,
+                    habNatSecundarias: {
+                      ...s.habNatSecundarias,
+                      [editingSecSkill.nombre]: Math.max(0, Number(e.target.value) || 0),
+                    },
+                  }))
+                }
+              />
+            </Field>
+            <Field
+              label="Bonos de Novel (+10 cada uno, PDs!Y)"
+              hint="Según nivel en Novel"
+            >
+              <Input
+                type="number"
+                min={0}
+                max={20}
+                value={sheet.bonoNovelSecundarias[editingSecSkill.nombre] ?? 0}
+                aria-label={`Bonos de Novel de ${editingSecSkill.nombre}`}
+                onChange={(e) =>
+                  updateActive((s) => ({
+                    ...s,
+                    bonoNovelSecundarias: {
+                      ...s.bonoNovelSecundarias,
                       [editingSecSkill.nombre]: Math.max(0, Number(e.target.value) || 0),
                     },
                   }))

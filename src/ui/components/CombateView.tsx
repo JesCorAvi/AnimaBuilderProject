@@ -1,7 +1,16 @@
 import * as React from 'react';
 import { Pencil, Plus, Shield, SlidersHorizontal, Swords, Trash2 } from 'lucide-react';
 import { COMBAT_ARTS_DATA, CORE_TABLES, EQUIPMENT_DATA } from '@/data';
-import { DAMAGE_TYPE_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
+import {
+  DAMAGE_TYPE_KEYS,
+  checkArsMagnusEligibility,
+  checkMartialArtEligibility,
+  checkWeaponEligibility,
+  getMaxMartialArtsAllowed,
+  normText,
+  type CharacterSheet,
+  type ComputedCharacter,
+} from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import {
@@ -67,6 +76,7 @@ export function CombateView({
       ],
       description: w.especial || 'Sin propiedades especiales.',
       actionLabel: 'Equipar arma / escudo',
+      eligibility: checkWeaponEligibility(w.nombre, sheet, computed),
     }));
     const custom = sheet.combate.armasPersonalizadas.map((w) => ({
       id: `cus-${w.nombre}`,
@@ -79,7 +89,7 @@ export function CombateView({
       actionLabel: 'Equipar arma personalizada',
     }));
     return [...custom, ...official];
-  }, [sheet.combate.armasPersonalizadas]);
+  }, [sheet, computed]);
 
   const armorCatalog = React.useMemo<CatalogItem[]>(() => {
     const official = EQUIPMENT_DATA.armaduras.map((a) => ({
@@ -117,8 +127,9 @@ export function CombateView({
         metaVariant: 'ki',
         description: a.descripcionPdf || a.especial || 'Arte marcial oficial.',
         isAdded: sheet.combate.artesMarciales.includes(a.nombre),
+        eligibility: checkMartialArtEligibility(a.nombre, sheet, computed),
       })),
-    [sheet.combate.artesMarciales],
+    [sheet, computed],
   );
 
   const arsCatalog = React.useMemo<CatalogItem[]>(
@@ -132,9 +143,13 @@ export function CombateView({
         metaVariant: 'danger',
         description: a.descripcionPdf || a.descripcion || 'Técnica Ars Magnus.',
         isAdded: sheet.combate.arsMagnus.includes(a.nombre),
+        eligibility: checkArsMagnusEligibility(a.nombre, sheet, computed),
       })),
-    [sheet.combate.arsMagnus],
+    [sheet, computed],
   );
+
+  const maxMA = getMaxMartialArtsAllowed(computed);
+  const hardArmorCount = combat.armaduras.filter((a) => a.clase === 'Dura').length;
 
   const editingWeaponIdx = sheet.combate.armas.findIndex((w) => w.id === editingWeaponId);
   const editingWeapon = editingWeaponIdx >= 0 ? sheet.combate.armas[editingWeaponIdx] : null;
@@ -313,7 +328,9 @@ export function CombateView({
       {/* Armaduras, Yelmo y TA por zonas y tipos de daño */}
       <CollapsibleSection
         title="Armaduras, Yelmo y Tipos de Armadura (TA)"
-        subtitle="Regla oficial: mejor Dura + dos mejores Blandas/Naturales en Cuerpo; Yelmo + Naturales en Cabeza"
+        subtitle="Regla oficial: máx. 1 Dura + 2 mejores Blandas/Naturales en Cuerpo; Yelmo + Naturales en Cabeza"
+        badge={hardArmorCount > 1 ? <Badge variant="danger">{hardArmorCount} Duras (máx. 1)</Badge> : undefined}
+        className={hardArmorCount > 1 ? 'border-danger/60' : undefined}
         rightSlot={
           <Button size="sm" variant="outline" onClick={() => setArmorPickerOpen(true)}>
             <Shield className="h-3.5 w-3.5" aria-hidden="true" />
@@ -481,8 +498,13 @@ export function CombateView({
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
             <div className="space-y-2">
-              <div className="text-xs font-semibold uppercase tracking-wide text-muted">
-                Artes Marciales ({sheet.combate.artesMarciales.length})
+              <div className="flex items-center justify-between gap-2">
+                <div className="text-xs font-semibold uppercase tracking-wide text-muted">
+                  Artes Marciales ({sheet.combate.artesMarciales.length} / {maxMA} máx.)
+                </div>
+                {sheet.combate.artesMarciales.length > maxMA && (
+                  <Badge variant="danger">Exceso límite</Badge>
+                )}
               </div>
               {sheet.combate.artesMarciales.length === 0 ? (
                 <p className="text-muted text-xs">Ninguna adquirida.</p>
@@ -730,8 +752,20 @@ export function CombateView({
                 <option value="A dos manos">A dos manos</option>
               </Select>
             </Field>
-            <Field label="Calidad">
+            <Field
+              label="Calidad"
+              hint={
+                normText(editingWeapon.nombre).includes('natural') ||
+                normText(editingWeapon.nombre).includes('desarmado')
+                  ? 'No aplicable a armas naturales'
+                  : undefined
+              }
+            >
               <Select
+                disabled={
+                  normText(editingWeapon.nombre).includes('natural') ||
+                  normText(editingWeapon.nombre).includes('desarmado')
+                }
                 value={editingWeapon.calidad}
                 onChange={(e) =>
                   updateActive((s) => {
@@ -848,6 +882,8 @@ export function CombateView({
         title="Equipar arma o escudo (173)"
         items={weaponCatalog}
         groups={Array.from(new Set(weaponCatalog.map((w) => w.group ?? 'Armas')))}
+        showOnlyAvailableToggle
+        allowOverride={sheet.permitirOmitirRequisitos}
         onPick={(item) => {
           updateActive((s) => ({
             ...s,
@@ -902,6 +938,8 @@ export function CombateView({
         title="Artes Marciales (88)"
         items={artCatalog}
         groups={Array.from(new Set(artCatalog.map((a) => a.group ?? 'Artes')))}
+        showOnlyAvailableToggle
+        allowOverride={sheet.permitirOmitirRequisitos}
         onPick={(item) => {
           updateActive((s) => ({
             ...s,
@@ -918,9 +956,11 @@ export function CombateView({
       <CatalogPickerModal
         open={arsPickerOpen}
         onClose={() => setArsPickerOpen(false)}
-        title="Ars Magnus (57)"
+        title="Ars Magnus (42)"
         items={arsCatalog}
         groups={Array.from(new Set(arsCatalog.map((a) => a.group ?? 'Ars Magnus')))}
+        showOnlyAvailableToggle
+        allowOverride={sheet.permitirOmitirRequisitos}
         onPick={(item) => {
           updateActive((s) => ({
             ...s,
