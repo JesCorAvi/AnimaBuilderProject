@@ -12,6 +12,7 @@ import {
   Play,
   Printer,
   ScrollText,
+  SlidersHorizontal,
   Star,
   Sun,
   Swords,
@@ -48,6 +49,9 @@ const PsiquicosView = React.lazy(() =>
 );
 const VentajasElanView = React.lazy(() =>
   import('@/ui/components/VentajasElanView').then((m) => ({ default: m.VentajasElanView })),
+);
+const PersonalizacionView = React.lazy(() =>
+  import('@/ui/components/PersonalizacionView').then((m) => ({ default: m.PersonalizacionView })),
 );
 const ResumenGeneralView = React.lazy(() =>
   import('@/ui/components/ResumenGeneralView').then((m) => ({ default: m.ResumenGeneralView })),
@@ -170,6 +174,7 @@ export function App() {
     { id: 'misticos', label: 'Místicos', book: 'arcana', icon: Wand2, activeDot: hasMagicActive, dotColor: 'bg-magic' },
     { id: 'psiquicos', label: 'Psíquicos', book: 'psychic', icon: Brain, activeDot: hasPsiActive, dotColor: 'bg-psychic' },
     { id: 'elan', label: 'Elan', book: 'elan', icon: Star, activeDot: hasElanActive, dotColor: 'bg-elan' },
+    { id: 'personalizacion', label: 'Personalización', book: 'core', icon: SlidersHorizontal },
     { id: 'resumen', label: 'Resumen', book: 'core', icon: ScrollText },
   ];
 
@@ -376,6 +381,8 @@ export function App() {
                 <PsiquicosView sheet={activeSheet} computed={computed} />
               ) : activeTab === 'elan' ? (
                 <VentajasElanView sheet={activeSheet} computed={computed} />
+              ) : activeTab === 'personalizacion' ? (
+                <PersonalizacionView sheet={activeSheet} computed={computed} />
               ) : activeTab === 'resumen' ? (
                 <ResumenGeneralView sheet={activeSheet} computed={computed} />
               ) : activeTab === 'partida' ? (

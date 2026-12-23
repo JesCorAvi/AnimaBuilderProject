@@ -162,6 +162,130 @@ export const InventoryItemSchema = z.object({
   notas: z.string().default(''),
 });
 
+export const CustomKiEffectSchema = z.object({
+  efecto: z.string().default(''),
+  tipo: z.string().default(''),
+  clase: z.string().default(''),
+  carPrimaria: z.string().default(''),
+  carOpcionales: z.string().default(''),
+  elemAfines: z.array(z.string()).default([]),
+  coste1: z.number().default(0),
+  coste2: z.number().default(0),
+  cm: z.number().default(0),
+  mant: z.number().default(0),
+  sMe: z.number().default(0),
+  sMa: z.number().default(0),
+  nv: z.number().default(0),
+});
+
+export const CustomPuppetSchema = z.object({
+  nombre: z.string().default(''),
+  tamano: z.enum(['Minúsculo', 'Pequeño', 'Medio', 'Grande', 'Enorme']).default('Medio'),
+  enjambre: z.boolean().default(false),
+  calidad: z.string().default('Medio'),
+  pvs: z.number().default(0),
+  ta: z.number().default(0),
+  cualidadesDisponibles: z.number().default(0),
+  agiBase: z.number().default(0),
+  agiEsp: z.number().default(0),
+  desBase: z.number().default(0),
+  desEsp: z.number().default(0),
+  fueBase: z.number().default(0),
+  fueEsp: z.number().default(0),
+  cualidadesExtra: z.string().default(''),
+  arma1: z.string().default(''),
+  arma1Manos: z.string().default('A 1 mano'),
+  arma2: z.string().default(''),
+  arma2Manos: z.string().default('A 1 mano'),
+  bonoHA: z.number().default(0),
+  bonoHD: z.number().default(0),
+  bonoTurno: z.number().default(0),
+  bonoDano: z.number().default(0),
+});
+
+export const PersonalizacionDataSchema = z.object({
+  raicesBono1: z.string().default(''),
+  raicesBono2: z.string().default(''),
+  raicesPersRegion: z.string().default(''),
+  raicesPersClase: z.string().default(''),
+  raicesPersBono1: z.string().default(''),
+  raicesPersBono2: z.string().default(''),
+  lenguasPers: z.array(z.string()).default([]),
+  ventajasPers: z.array(z.object({ nombre: z.string(), coste: z.number().default(0) })).default([]),
+  incluirVentajasEspeciales: z.boolean().default(false),
+  habEsencialesPers: z.array(z.object({ nombre: z.string(), gnosis: z.number().default(0), pds: z.number().default(0) })).default([]),
+  poderesCriaturaPers: z.array(z.object({ nombre: z.string(), gnosis: z.number().default(0), pds: z.number().default(0) })).default([]),
+  armasNaturalesCrit1: z.string().default('-'),
+  armasNaturalesCrit2: z.string().default('-'),
+  turakCercania: z.string().default(''),
+  vetala: z.object({
+    atributoExtasis: z.string().default(''),
+    aplicarExtasis: z.boolean().default(false),
+    aplicarNocturno: z.boolean().default(false),
+    aplicarBienAlimentado: z.boolean().default(false),
+  }).default({ atributoExtasis: '', aplicarExtasis: false, aplicarNocturno: false, aplicarBienAlimentado: false }),
+  ebudan: z.object({
+    sueAmanEstado: z.string().default('No Cumplido'),
+    trascendido: z.boolean().default(false),
+  }).default({ sueAmanEstado: 'No Cumplido', trascendido: false }),
+  tuanDalyr: z.object({
+    bonosTransformacion: z.array(z.string()).default(['', '', '', '']),
+    transformado: z.boolean().default(false),
+    faseLunar: z.enum(['Afín', 'Neutra', 'Opuesta']).default('Neutra'),
+  }).default({ bonosTransformacion: ['', '', '', ''], transformado: false, faseLunar: 'Neutra' }),
+  efectosKiPers: z.array(CustomKiEffectSchema).default([]),
+  desventajasKiPers: z.array(z.object({ nombre: z.string(), reduccionCM: z.number().default(0), clase: z.string().default(''), nivel: z.number().default(0) })).default([]),
+  erebus: z.object({
+    demiurgo: z.array(z.string()).default([]),
+    influjo: z.array(z.string()).default([]),
+  }).default({ demiurgo: [], influjo: [] }),
+  elanPers: z.object({
+    menor50: z.string().default(''),
+    mayor50: z.string().default(''),
+    penalizadores: z.string().default(''),
+  }).default({ menor50: '', mayor50: '', penalizadores: '' }),
+  modSinArmas: z.object({
+    turno: z.number().default(0),
+    ha: z.number().default(0),
+    hd: z.number().default(0),
+    dano: z.number().default(0),
+  }).default({ turno: 0, ha: 0, hd: 0, dano: 0 }),
+  tablasArmasPers: z.object({
+    tabla: z.string().default(''),
+    armas: z.array(z.string()).default(['', '', '', '', '']),
+  }).default({ tabla: '', armas: ['', '', '', '', ''] }),
+  invocacionesPers: z.array(z.object({ nombre: z.string(), dif: z.number().default(0), zeon: z.number().default(0) })).default([]),
+  conjurosEspecializados: z.array(z.object({ limite: z.number().default(0), conjuro: z.string().default(''), nivel: z.number().default(0) })).default([]),
+  familiarDemonio: z.object({
+    activo: z.boolean().default(false),
+    dones: z.array(z.string()).default([]),
+  }).default({ activo: false, dones: [] }),
+  patronesMentalesPers: z.array(z.object({
+    nombre: z.string().default(''),
+    coste: z.number().default(0),
+    coste2: z.number().default(0),
+    descripcion: z.string().default(''),
+    bonificadores: z.string().default(''),
+    penalizadores: z.string().default(''),
+  })).default([]),
+  legadosPers: z.array(z.object({ nombre: z.string(), coste: z.number().default(0) })).default([]),
+  arsMagnusPers: z.array(z.object({ nombre: z.string(), pd: z.number().default(0), cm: z.number().default(0) })).default([]),
+  armasNaturalesOpciones: z.array(z.string()).default(['', '', '', '']),
+  sagittariusMagister: z.array(z.string()).default(['', '', '']),
+  cancerMagister: z.array(z.string()).default(['', '', '']),
+  proyExclusivo: z.boolean().default(false),
+  sangreKamiArma: z.string().default(''),
+  sangreKamiBonoKi: z.number().default(0),
+  marionetas: z.array(CustomPuppetSchema).default([
+    { nombre: 'Marioneta 1', tamano: 'Medio', enjambre: false, calidad: 'Medio', pvs: 40, ta: 2, cualidadesDisponibles: 0, agiBase: 0, agiEsp: 0, desBase: 0, desEsp: 0, fueBase: 0, fueEsp: 0, cualidadesExtra: '', arma1: '', arma1Manos: 'A 1 mano', arma2: '', arma2Manos: 'A 1 mano', bonoHA: 0, bonoHD: 0, bonoTurno: 0, bonoDano: 0 },
+    { nombre: 'Marioneta 2', tamano: 'Medio', enjambre: false, calidad: 'Medio', pvs: 0, ta: 0, cualidadesDisponibles: 0, agiBase: 0, agiEsp: 0, desBase: 0, desEsp: 0, fueBase: 0, fueEsp: 0, cualidadesExtra: '', arma1: '', arma1Manos: 'A 1 mano', arma2: '', arma2Manos: 'A 1 mano', bonoHA: 0, bonoHD: 0, bonoTurno: 0, bonoDano: 0 },
+    { nombre: 'Marioneta 3', tamano: 'Medio', enjambre: false, calidad: 'Medio', pvs: 0, ta: 0, cualidadesDisponibles: 0, agiBase: 0, agiEsp: 0, desBase: 0, desEsp: 0, fueBase: 0, fueEsp: 0, cualidadesExtra: '', arma1: '', arma1Manos: 'A 1 mano', arma2: '', arma2Manos: 'A 1 mano', bonoHA: 0, bonoHD: 0, bonoTurno: 0, bonoDano: 0 },
+  ]),
+});
+export type PersonalizacionData = z.infer<typeof PersonalizacionDataSchema>;
+
+export const DEFAULT_PERSONALIZACION: PersonalizacionData = PersonalizacionDataSchema.parse({});
+
 export const CharacterSheetSchema = z.object({
   id: z.string(),
   schemaVersion: z.string().default('8.7.0'),
@@ -384,6 +508,9 @@ export const CharacterSheetSchema = z.object({
     psiquicos: z.string().default(''),
     personalizacion: z.string().default(''),
   }),
+
+  // Datos completos de la hoja Personalización del Excel (opcional para compatibilidad retroactiva)
+  personalizacion: PersonalizacionDataSchema.optional(),
 
   // Configuración de visibilidad / exportación PDF (Resumen BtnKi/BtnMagia/BtnPsiquica/BtnPoderes + ExportPDF flags)
   preferencias: z.object({

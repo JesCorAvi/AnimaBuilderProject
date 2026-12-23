@@ -30,6 +30,7 @@ export type ActiveTab =
   | 'misticos'
   | 'psiquicos'
   | 'elan'
+  | 'personalizacion'
   | 'resumen'
   | 'partida'
   | 'impresion';
