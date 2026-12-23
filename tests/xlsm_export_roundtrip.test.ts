@@ -14,6 +14,7 @@ import path from 'node:path';
 import { unzipSync, strFromU8 } from 'fflate';
 import { describe, expect, it } from 'vitest';
 import {
+  ADVANTAGES_DATA,
   ELAN_DATA,
   EQUIPMENT_DATA,
   MAGIC_DATA,
@@ -163,5 +164,88 @@ describe.skipIf(!hasRef)('Exportador .xlsm quirúrgico (OOXML + Macros VBA)', ()
       expect(reimp.sheet.general.nombre).toBe(s.general.nombre);
       expect(reimp.sheet.categorias).toEqual(s.categorias);
     }
+  });
+
+  it('separa ventajas por sección oficial (Comunes / Don-Psi / Trasfondo / Legados) y Ki por fila de efecto', () => {
+    const readSheetCells = (xlsmBytes: Uint8Array, sheetXmlPath: string): Map<string, string | number> => {
+      const files = unzipSync(xlsmBytes);
+      const ssXml = files['xl/sharedStrings.xml'] ? strFromU8(files['xl/sharedStrings.xml']) : '';
+      const ss: string[] = [];
+      for (const m of ssXml.matchAll(/<si\b[^>]*>([\s\S]*?)<\/si>/g)) {
+        const clean = m[1].replace(/<rPh\b[^>]*>[\s\S]*?<\/rPh>/g, '');
+        let txt = '';
+        for (const tm of clean.matchAll(/<t\b[^>]*>([\s\S]*?)<\/t>/g)) txt += tm[1];
+        ss.push(txt);
+      }
+      const xml = strFromU8(files[sheetXmlPath]);
+      const out = new Map<string, string | number>();
+      for (const m of xml.matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)) {
+        const addr = /\br="([A-Z]+\d+)"/.exec(m[1])?.[1];
+        if (!addr || !m[2]) continue;
+        const t = /\bt="([^"]+)"/.exec(m[1])?.[1] ?? 'n';
+        const v = /<v\b[^>]*>([\s\S]*?)<\/v>/.exec(m[2])?.[1];
+        if (v === undefined) continue;
+        if (t === 's') out.set(addr, ss[parseInt(v, 10)] ?? '');
+        else out.set(addr, Number(v));
+      }
+      return out;
+    };
+
+    // Emma 6: Comunes en C35:C39, Don en C43, y Ki de técnicas separado por fila de efecto
+    const emmaSrc = new Uint8Array(fs.readFileSync(path.join(REF_DIR, 'Ficha Emma 6 - tecnicista.xlsm')));
+    const emmaExp = exportAnimaXlsmWithReport(importAnimaXlsm(emmaSrc).sheet, templateBytes);
+    const emmaP = readSheetCells(emmaExp.bytes, 'xl/worksheets/sheet5.xml');
+    expect(emmaP.get('C35')).toBe('Don');
+    expect(emmaP.get('C39')).toBe('Recuperación de Ki (1)');
+    expect(emmaP.get('C40')).toBeUndefined();
+    expect(emmaP.get('C43')).toBe('Naturaleza mágica (1)');
+
+    const emmaCT = readSheetCells(emmaExp.bytes, 'xl/worksheets/sheet9.xml');
+    // Alma corrupta: fila 16 (DES 6/2, POD 1), fila 17 (POD 5/1)
+    expect(emmaCT.get('D16')).toBe('Primario');
+    expect(emmaCT.get('Z16')).toBe(6);
+    expect(emmaCT.get('AA16')).toBe(2);
+    expect(emmaCT.get('AD16')).toBe(1);
+    expect(emmaCT.get('D17')).toBe('Secundario');
+    expect(emmaCT.get('AD17')).toBe(5);
+    expect(emmaCT.get('AE17')).toBe(1);
+    expect(emmaCT.get('Z17')).toBeUndefined();
+    // Desesperación: fila 50 (AGI 11, POD 12/5), fila 51 (DES 12/2, VOL 2)
+    expect(emmaCT.get('V50')).toBe(11);
+    expect(emmaCT.get('AD50')).toBe(12);
+    expect(emmaCT.get('AE50')).toBe(5);
+    expect(emmaCT.get('Z51')).toBe(12);
+    expect(emmaCT.get('AA51')).toBe(2);
+    expect(emmaCT.get('AF51')).toBe(2);
+    // Alas oscuras: fila 84 (DES 12), fila 85 (AGI 12, POD 5)
+    expect(emmaCT.get('Z84')).toBe(12);
+    expect(emmaCT.get('V85')).toBe(12);
+    expect(emmaCT.get('AD85')).toBe(5);
+
+    // Corvis: 2 Comunes en C35:C36, 5 Don en C43:C47
+    const corvisSrc = new Uint8Array(fs.readFileSync(path.join(REF_DIR, 'Corvis Ul Del Saeros - Hechicero LV 3.xlsm')));
+    const corvisExp = exportAnimaXlsmWithReport(importAnimaXlsm(corvisSrc).sheet, templateBytes);
+    const corvisP = readSheetCells(corvisExp.bytes, 'xl/worksheets/sheet5.xml');
+    expect(corvisP.get('C35')).toBe('Don');
+    expect(corvisP.get('C36')).toBe('Tocado por el Destino');
+    expect(corvisP.get('C37')).toBeUndefined();
+    expect(corvisP.get('C43')).toBe('Des. elemental: Luz');
+    expect(corvisP.get('C47')).toBe('Naturaleza mágica (1)');
+
+    // Ventaja de Trasfondo -> G35:G40 y re-importación simétrica
+    const trasfAdv = ADVANTAGES_DATA.ventajasYDesventajas.find((v) => v.tipo === 'Trasfondo')?.nombre;
+    expect(trasfAdv).toBeDefined();
+    const bgChar = createBlankCharacter();
+    bgChar.ventajas = ['Don', 'Naturaleza mágica (1)', trasfAdv!];
+    bgChar.legados = ['Sangre Eterna'];
+    const bgExp = exportAnimaXlsmWithReport(bgChar, templateBytes);
+    const bgP = readSheetCells(bgExp.bytes, 'xl/worksheets/sheet5.xml');
+    expect(bgP.get('C35')).toBe('Don');
+    expect(bgP.get('C43')).toBe('Naturaleza mágica (1)');
+    expect(bgP.get('G35')).toBe(trasfAdv);
+    expect(bgP.get('G41')).toBe('Sangre Eterna');
+    const bgReimp = importAnimaXlsm(bgExp.bytes);
+    expect(bgReimp.sheet.ventajas).toContain(trasfAdv);
+    expect(bgReimp.sheet.legados).toEqual(['Sangre Eterna']);
   });
 });

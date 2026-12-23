@@ -13,6 +13,7 @@
  */
 import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate';
 import {
+  ADVANTAGES_DATA,
   KI_TECHNIQUES_DATA,
   METAMAGIC_NODES,
   SECONDARY_SKILLS,
@@ -551,6 +552,8 @@ function writeKiTechniqueBlock(
     esPrimario: boolean;
     mantenimientoTipo: string;
     opciones: string[];
+    kiDistribuido?: Record<string, number>;
+    kiMantDistribuido?: Record<string, number>;
   }> = [];
   for (const ef of tech.efectos) {
     let g = grouped.find((x) => normText(x.efecto) === normText(ef.efecto));
@@ -564,43 +567,126 @@ function writeKiTechniqueBlock(
         esPrimario: ef.esPrimario,
         mantenimientoTipo: ef.mantenimientoTipo ?? (tech.mantenida ? 'Mantenido' : '-'),
         opciones: [],
+        ...(ef.kiDistribuido ? { kiDistribuido: { ...ef.kiDistribuido } } : {}),
+        ...(ef.kiMantDistribuido ? { kiMantDistribuido: { ...ef.kiMantDistribuido } } : {}),
       };
       grouped.push(g);
-    } else if (ef.esPrimario) {
-      g.esPrimario = true;
+    } else {
+      if (ef.esPrimario) g.esPrimario = true;
+      if (ef.kiDistribuido) {
+        g.kiDistribuido = g.kiDistribuido ?? {};
+        for (const [st, val] of Object.entries(ef.kiDistribuido)) {
+          g.kiDistribuido[st] = (g.kiDistribuido[st] ?? 0) + val;
+        }
+      }
+      if (ef.kiMantDistribuido) {
+        g.kiMantDistribuido = g.kiMantDistribuido ?? {};
+        for (const [st, val] of Object.entries(ef.kiMantDistribuido)) {
+          g.kiMantDistribuido[st] = (g.kiMantDistribuido[st] ?? 0) + val;
+        }
+      }
     }
     if (ef.opcion && g.opciones.length < 7) {
       g.opciones.push(ef.opcion);
     }
   }
 
+  // Fallback inteligente si una técnica fue creada en la web con distribución solo a nivel de técnica
+  const hasPerEffectKi = grouped.some(
+    (g) =>
+      (g.kiDistribuido && Object.values(g.kiDistribuido).some((v) => v > 0)) ||
+      (g.kiMantDistribuido && Object.values(g.kiMantDistribuido).some((v) => v > 0)),
+  );
+  const allocatePool = (
+    poolSrc: Record<string, number> | undefined,
+    targets: number[],
+  ): Array<Record<string, number>> => {
+    const out: Array<Record<string, number>> = grouped.map(() => ({}));
+    if (!poolSrc) return out;
+    const rem: Record<string, number> = {};
+    for (const st of KI_STAT_KEYS) {
+      const v = poolSrc[st] ?? 0;
+      if (v > 0) rem[st] = v;
+    }
+    grouped.forEach((_, idx) => {
+      let need = Math.max(0, targets[idx] ?? 0);
+      if (need <= 0) return;
+      for (const st of KI_STAT_KEYS) {
+        if (need <= 0) break;
+        const avail = rem[st] ?? 0;
+        if (avail <= 0) continue;
+        const take = Math.min(avail, need);
+        out[idx][st] = (out[idx][st] ?? 0) + take;
+        rem[st] = avail - take;
+        need -= take;
+      }
+    });
+    // Cualquier remanente va a la primera fila
+    if (out.length > 0) {
+      for (const st of KI_STAT_KEYS) {
+        if ((rem[st] ?? 0) > 0) out[0][st] = (out[0][st] ?? 0) + rem[st];
+      }
+    }
+    return out;
+  };
+
+  let fallbackAct: Array<Record<string, number>> = grouped.map(() => ({}));
+  let fallbackMant: Array<Record<string, number>> = grouped.map(() => ({}));
+  if (!hasPerEffectKi && grouped.length > 0) {
+    const mantTargets = grouped.map((g) => {
+      if (g.mantenimientoTipo !== 'Mantenido') return 0;
+      return g.opciones.reduce((sum, op) => {
+        const def = KI_TECHNIQUES_DATA.efectosOpciones.find(
+          (o) => normText(o.efecto) === normText(g.efecto) && normText(o.opcion) === normText(op),
+        );
+        return sum + (def?.mantenimiento ?? 0);
+      }, 0);
+    });
+    const actTargets = grouped.map((g, idx) => {
+      const optsSum = g.opciones.reduce((sum, op) => {
+        const def = KI_TECHNIQUES_DATA.efectosOpciones.find(
+          (o) => normText(o.efecto) === normText(g.efecto) && normText(o.opcion) === normText(op),
+        );
+        if (!def) return sum;
+        const base = g.esPrimario ? def.costeKi1 : def.costeKi2;
+        const sost =
+          g.mantenimientoTipo === 'Sostenimiento Menor'
+            ? def.sostenimientoMenor
+            : g.mantenimientoTipo === 'Sostenimiento Mayor'
+              ? def.sostenimientoMayor
+              : 0;
+        return sum + base + sost;
+      }, 0);
+      return optsSum + mantTargets[idx];
+    });
+    fallbackAct = allocatePool(tech.kiDistribuido, actTargets);
+    fallbackMant = allocatePool(tech.kiMantDistribuido, mantTargets);
+  }
+
   grouped.forEach((g, eIdx) => {
     const er = r + 4 + eIdx;
-    if (g.esPrimario) setCell(ctEdits, `D${er}`, 'Primario');
+    setCell(ctEdits, `D${er}`, g.esPrimario ? 'Primario' : 'Secundario');
     setCell(ctEdits, `F${er}`, g.efecto);
     setCell(ctEdits, `K${er}`, g.mantenimientoTipo || '-');
     const optCol = optCols[eIdx];
     g.opciones.forEach((op, oi) => {
       setCell(ctEdits, `${optCol}${r + 17 + oi}`, op);
     });
-  });
-
-  // Distribución de Ki y Mantenimiento: escribir en la primera fila de efecto (SUM(V16:V20) en Excel)
-  if (grouped.length > 0) {
-    const firstEr = r + 4;
-    if (tech.kiDistribuido) {
+    const rowAct = hasPerEffectKi ? g.kiDistribuido : fallbackAct[eIdx];
+    const rowMant = hasPerEffectKi ? g.kiMantDistribuido : fallbackMant[eIdx];
+    if (rowAct) {
       for (const [col, st] of kiActCols) {
-        const val = tech.kiDistribuido[st];
-        if (val && val > 0) setCell(ctEdits, `${col}${firstEr}`, val);
+        const val = rowAct[st];
+        if (val && val > 0) setCell(ctEdits, `${col}${er}`, val);
       }
     }
-    if (tech.kiMantDistribuido) {
+    if (rowMant) {
       for (const [col, st] of kiMantCols) {
-        const val = tech.kiMantDistribuido[st];
-        if (val && val > 0) setCell(ctEdits, `${col}${firstEr}`, val);
+        const val = rowMant[st];
+        if (val && val > 0) setCell(ctEdits, `${col}${er}`, val);
       }
     }
-  }
+  });
 
   // Desventajas (máx. 3)
   tech.desventajas.slice(0, 3).forEach((dv, dIdx) => {
@@ -829,15 +915,49 @@ function buildAllSheetEdits(
   setCell(wsP, 'J52', sheet.bonosCaractNivel.POD || null);
   setCell(wsP, 'J53', sheet.bonosCaractNivel.VOL || null);
 
-  // Ventajas (C35:C49), Legados (G41:G45), Desventajas (C51:C53)
+  // Ventajas clasificadas en sus secciones oficiales exactas de Principal!C35:J53:
+  // - Comunes (C35:C42, 8 ranuras)
+  // - Don y Psíquicas (C43:C49, 7 ranuras)
+  // - Trasfondo (G35:G40, 6 ranuras)
+  // - Legados de Sangre (G41:G47, 7 ranuras)
+  // - Desventajas (C51:C53, 3 ranuras)
   for (let r = 35; r <= 49; r++) setCell(wsP, `C${r}`, null);
-  sheet.ventajas.slice(0, 15).forEach((v, i) => setCell(wsP, `C${35 + i}`, v));
-  if (sheet.ventajas.length > 15) {
-    warnings.push(`Principal: solo caben 15 ventajas en C35:C49 (hay ${sheet.ventajas.length}).`);
-  }
-  for (let r = 41; r <= 45; r++) setCell(wsP, `G${r}`, null);
-  sheet.legados.slice(0, 5).forEach((l, i) => setCell(wsP, `G${41 + i}`, l));
+  for (let r = 35; r <= 47; r++) setCell(wsP, `G${r}`, null);
   for (let r = 51; r <= 53; r++) setCell(wsP, `C${r}`, null);
+
+  const advComunes: string[] = [];
+  const advDonPsi: string[] = [];
+  const advTrasfondo: string[] = [];
+  for (const v of sheet.ventajas) {
+    const def = ADVANTAGES_DATA.ventajasYDesventajas.find(
+      (item) => normText(item.nombre) === normText(v),
+    );
+    const tipo = def?.tipo ?? 'Comunes';
+    if (tipo === 'Don' || tipo === 'Psiquicos') {
+      advDonPsi.push(v);
+    } else if (tipo === 'Trasfondo') {
+      advTrasfondo.push(v);
+    } else {
+      advComunes.push(v);
+    }
+  }
+
+  advComunes.slice(0, 8).forEach((v, i) => setCell(wsP, `C${35 + i}`, v));
+  if (advComunes.length > 8) {
+    warnings.push(`Principal: solo caben 8 ventajas Comunes en C35:C42 (hay ${advComunes.length}).`);
+  }
+  advDonPsi.slice(0, 7).forEach((v, i) => setCell(wsP, `C${43 + i}`, v));
+  if (advDonPsi.length > 7) {
+    warnings.push(`Principal: solo caben 7 ventajas Don/Psíquicas en C43:C49 (hay ${advDonPsi.length}).`);
+  }
+  advTrasfondo.slice(0, 6).forEach((v, i) => setCell(wsP, `G${35 + i}`, v));
+  if (advTrasfondo.length > 6) {
+    warnings.push(`Principal: solo caben 6 ventajas de Trasfondo en G35:G40 (hay ${advTrasfondo.length}).`);
+  }
+  sheet.legados.slice(0, 7).forEach((l, i) => setCell(wsP, `G${41 + i}`, l));
+  if (sheet.legados.length > 7) {
+    warnings.push(`Principal: solo caben 7 Legados de Sangre en G41:G47 (hay ${sheet.legados.length}).`);
+  }
   sheet.desventajas.slice(0, 3).forEach((d, i) => setCell(wsP, `C${51 + i}`, d));
   if (sheet.desventajas.length > 3) {
     warnings.push(`Principal: solo caben 3 desventajas en C51:C53 (hay ${sheet.desventajas.length}).`);

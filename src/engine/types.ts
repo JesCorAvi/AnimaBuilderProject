@@ -121,6 +121,8 @@ export const KiTechniqueEffectChoiceSchema = z.object({
   esPrimario: z.boolean().default(false),
   esElementoOpcional: z.boolean().default(false),
   mantenimientoTipo: z.enum(['-', 'Mantenido', 'Sostenimiento Menor', 'Sostenimiento Mayor']).optional(),
+  kiDistribuido: z.record(z.string(), z.number().min(0)).optional(),
+  kiMantDistribuido: z.record(z.string(), z.number().min(0)).optional(),
 });
 
 export const KiTechniqueDisadvantageChoiceSchema = z.object({

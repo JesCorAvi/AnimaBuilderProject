@@ -499,6 +499,27 @@ function parseCreatedKiTechniques(
       else if (mantTipo === 'Sostenimiento Mayor') sostTipo = 'Mayor';
       else if (mantTipo === 'Sostenimiento Menor' && sostTipo === 'Ninguno') sostTipo = 'Menor';
 
+      const rowKiAct: Record<string, number> = {};
+      for (const [col, st] of kiActCols) {
+        const val = getNum(wsCT, `${col}${er}`);
+        if (val > 0) {
+          rowKiAct[st] = val;
+          kiDist[st] = (kiDist[st] ?? 0) + val;
+        }
+      }
+      const rowKiMant: Record<string, number> = {};
+      for (const [col, st] of kiMantCols) {
+        const val = getNum(wsCT, `${col}${er}`);
+        if (val > 0) {
+          rowKiMant[st] = val;
+          kiMantDist[st] = (kiMantDist[st] ?? 0) + val;
+        }
+      }
+      const rowExtraKi = {
+        ...(Object.keys(rowKiAct).length > 0 ? { kiDistribuido: rowKiAct } : {}),
+        ...(Object.keys(rowKiMant).length > 0 ? { kiMantDistribuido: rowKiMant } : {}),
+      };
+
       const optCol = optCols[eIdx];
       const opts: string[] = [];
       for (let or = r + 17; or <= r + 23; or++) {
@@ -513,6 +534,7 @@ function parseCreatedKiTechniques(
           esPrimario,
           esElementoOpcional: false,
           mantenimientoTipo: mantTipo,
+          ...rowExtraKi,
         });
       } else {
         opts.forEach((ov, oi) => {
@@ -526,17 +548,9 @@ function parseCreatedKiTechniques(
             esPrimario: esPrimario && oi === 0,
             esElementoOpcional: false,
             mantenimientoTipo: mantTipo,
+            ...(oi === 0 ? rowExtraKi : {}),
           });
         });
-      }
-
-      for (const [col, st] of kiActCols) {
-        const val = getNum(wsCT, `${col}${er}`);
-        if (val > 0) kiDist[st] = (kiDist[st] ?? 0) + val;
-      }
-      for (const [col, st] of kiMantCols) {
-        const val = getNum(wsCT, `${col}${er}`);
-        if (val > 0) kiMantDist[st] = (kiMantDist[st] ?? 0) + val;
       }
     }
 
@@ -840,12 +854,17 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   }
 
   const ventajas: string[] = [];
+  // Comunes (C35:C42) + Don y Psíquicas (C43:C49) + Trasfondo (G35:G40)
   for (let r = 35; r <= 49; r++) {
     const v = getStr(wsP, `C${r}`);
     if (v) ventajas.push(v);
   }
+  for (let r = 35; r <= 40; r++) {
+    const v = getStr(wsP, `G${r}`);
+    if (v) ventajas.push(v);
+  }
   const legados: string[] = [];
-  for (let r = 41; r <= 45; r++) {
+  for (let r = 41; r <= 47; r++) {
     const l = getStr(wsP, `G${r}`);
     if (l) legados.push(l);
   }
