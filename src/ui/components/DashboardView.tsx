@@ -343,7 +343,7 @@ export function DashboardView() {
                   <dl className="grid grid-cols-4 gap-1 py-2 border-y border-border text-center tabular-nums">
                     <div>
                       <dt className="text-[10px] text-muted">PV</dt>
-                      <dd className="text-sm font-semibold text-danger mt-0.5">{c.char.pv.total}</dd>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">{c.char.pv.total}</dd>
                     </div>
                     <div>
                       <dt className="text-[10px] text-muted">Turno</dt>

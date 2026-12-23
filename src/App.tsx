@@ -288,7 +288,7 @@ export function App() {
           >
             <nav
               aria-label="Navegación de hojas"
-              className="max-w-[1600px] mx-auto px-2 sm:px-5 pt-1 flex items-end justify-between gap-2 overflow-x-auto"
+              className="tab-strip max-w-[1600px] mx-auto px-2 sm:px-5 pt-1 flex items-end justify-between gap-2"
             >
               <div className="flex items-end gap-0.5 shrink-0">
                 {sheetTabs.map(({ id, label, book, icon: Icon, activeDot, dotColor }) => {

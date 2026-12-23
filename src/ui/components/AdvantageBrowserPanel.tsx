@@ -511,20 +511,23 @@ export function AdvantageBrowserPanel({
           <div className="flex-1 p-4 flex flex-col justify-between gap-4 overflow-y-auto max-h-72">
             {selectedGroup && activeVariant ? (
               <>
-                <div className="space-y-3">
-                  <div className="space-y-1">
-                    <div className="flex flex-wrap items-start justify-between gap-2">
-                      <h3 className="text-base font-bold text-foreground leading-tight">
-                        {activeVariant.nombre}
-                      </h3>
-                      <Badge variant={activeVariant.esDesventaja ? 'warning' : 'primary'}>
-                        {activeVariant.esDesventaja ? `+${Math.abs(activeVariant.coste)}` : `-${activeVariant.coste}`} PC
-                      </Badge>
-                    </div>
-                    <div className="flex flex-wrap items-center gap-2 text-[11px] text-muted">
-                      <span>{TIPO_LABELS[selectedGroup.tipo] ?? selectedGroup.tipo}</span>
+                <div className="space-y-2.5">
+                  <div>
+                    <h3 className="anima-entry-title !text-[1.12rem]">
+                      {activeVariant.nombre}
+                    </h3>
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-0.5 text-[12px] pt-1.5">
+                      <span>
+                        <strong>Coste:</strong>{' '}
+                        <span className={`tabular-nums font-semibold ${activeVariant.esDesventaja ? 'text-warning' : 'text-foreground'}`}>
+                          {activeVariant.esDesventaja ? `+${Math.abs(activeVariant.coste)}` : `-${activeVariant.coste}`} PC
+                        </span>
+                      </span>
+                      <span>
+                        <strong>Tipo:</strong> {TIPO_LABELS[selectedGroup.tipo] ?? selectedGroup.tipo}
+                      </span>
                       {(formatSource(activeVariant) || selectedGroup.sourceLabel) && (
-                        <span className="inline-flex items-center gap-1">
+                        <span className="inline-flex items-center gap-1 text-muted italic">
                           <BookOpen className="h-3 w-3" aria-hidden="true" />
                           {formatSource(activeVariant) || selectedGroup.sourceLabel}
                         </span>
@@ -534,9 +537,9 @@ export function AdvantageBrowserPanel({
 
                   {/* Selector limpio de variantes/rangos */}
                   {selectedGroup.variants.length > 1 && (
-                    <div className="space-y-1.5 pt-2 border-t border-border">
-                      <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                        Elige rango / variante
+                    <div className="space-y-1.5 pt-2 border-t border-border/70">
+                      <div className="text-[11px] font-bold">
+                        Rango / variante:
                       </div>
                       <div className="flex flex-wrap gap-1.5">
                         {selectedGroup.variants.map((v) => {
@@ -548,10 +551,10 @@ export function AdvantageBrowserPanel({
                               type="button"
                               onClick={() => setSelectedVariantName(v.nombre)}
                               className={cn(
-                                'px-2.5 py-1 rounded-[3px] border text-xs cursor-pointer transition-[background-color,border-color,color] duration-120',
+                                'px-2.5 py-0.5 rounded-[2px] border text-xs cursor-pointer transition-[background-color,border-color,color] duration-120',
                                 chosen
                                   ? 'border-primary bg-primary-soft text-primary font-semibold'
-                                  : 'border-border bg-surface-elevated text-foreground hover:border-border-strong',
+                                  : 'border-border bg-surface text-foreground hover:border-border-strong',
                               )}
                             >
                               {label} ({v.esDesventaja ? `+${Math.abs(v.coste)}` : `-${v.coste}`})
@@ -562,7 +565,8 @@ export function AdvantageBrowserPanel({
                     </div>
                   )}
 
-                  <p className="text-xs leading-relaxed text-foreground/90 pt-2 border-t border-border">
+                  <p className="font-display text-[13.5px] leading-[1.52] text-foreground pt-1">
+                    <strong className="font-sans font-bold text-[12.5px]">Beneficio / Efecto:</strong>{' '}
                     {activeVariant.descripcionPdf ||
                       selectedGroup.description ||
                       'Este rasgo oficial se aplica directamente en la hoja; consulta el manual para el texto narrativo completo.'}
@@ -572,9 +576,9 @@ export function AdvantageBrowserPanel({
                     const elig = getEligibility(activeVariant.nombre);
                     if (!elig || elig.checks.length === 0) return null;
                     return (
-                      <div className="pt-2 border-t border-border space-y-1">
-                        <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                          Requisitos e incompatibilidades
+                      <div className="pt-2 border-t border-border/70 space-y-1">
+                        <div className="text-[11px] font-bold">
+                          Requisitos:
                         </div>
                         <RequirementBadges checks={elig.checks} compact />
                       </div>

@@ -306,7 +306,7 @@ export function CombateView({
                     </div>
                     <div>
                       <div className="text-[10px] text-muted">Ataque</div>
-                      <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} buttonClassName="text-lg font-bold text-primary leading-tight">
+                      <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} buttonClassName="text-lg font-bold text-foreground leading-tight">
                         {comp.haFinal}
                       </BreakdownTip>
                     </div>
@@ -318,7 +318,7 @@ export function CombateView({
                     </div>
                     <div>
                       <div className="text-[10px] text-muted">Daño</div>
-                      <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} buttonClassName="text-lg font-bold text-danger leading-tight">
+                      <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} buttonClassName="text-lg font-bold text-foreground leading-tight">
                         {comp.danoFinal}
                       </BreakdownTip>
                     </div>
@@ -385,10 +385,10 @@ export function CombateView({
                     ))}
                     <td className="text-right text-xs tabular-nums text-muted">Per. {combat.penPercepcionYelmo}</td>
                   </tr>
-                  <tr className="bg-primary-soft/60 font-bold">
-                    <th scope="row" className="text-primary">TOTAL Cuerpo</th>
+                  <tr className="bg-surface-elevated font-bold border-t border-border-strong/60">
+                    <th scope="row" className="text-foreground">TOTAL Cuerpo</th>
                     {DAMAGE_TYPE_KEYS.map((dt) => (
-                      <td key={dt} className="text-center text-base font-bold text-primary tabular-nums">{combat.taCuerpo[dt]}</td>
+                      <td key={dt} className="text-center text-base font-bold text-foreground tabular-nums">{combat.taCuerpo[dt]}</td>
                     ))}
                     <td className="text-right text-xs tabular-nums text-foreground">Req. {combat.armaduraReqTotal}</td>
                   </tr>

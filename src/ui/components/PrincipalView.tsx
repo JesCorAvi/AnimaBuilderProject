@@ -217,11 +217,11 @@ export function PrincipalView({
               <table className="anima-table text-xs">
                 <thead>
                   <tr className="!bg-surface-elevated">
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border">Car.</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Base</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Temp</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Total</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Bono</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border">Car.</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Base</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Temp</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Total</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Bono</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -250,8 +250,10 @@ export function PrincipalView({
                             {st.final}
                           </BreakdownTip>
                         </td>
-                        <td className="!py-1 !px-2 text-right font-semibold text-xs text-primary tabular-nums">
-                          {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
+                        <td className="!py-1 !px-2 text-right font-semibold text-xs tabular-nums">
+                          <span className={st.bonus < 0 ? 'text-danger' : 'text-foreground'}>
+                            {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
+                          </span>
                         </td>
                       </tr>
                     );
@@ -261,14 +263,15 @@ export function PrincipalView({
             </div>
           </AnimaPlate>
 
-          {/* Turno (desglose vertical fiel a `drago_Principal.png` izq-medio) */}
+          {/* Turno (título con filete fino de manual para aliviar fatiga visual) */}
           <AnimaPlate
             title="Turno"
+            headerVariant="rule"
             right={
               <button
                 type="button"
                 onClick={() => setVitalsDrawerOpen(true)}
-                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
+                className="text-[10.5px] text-muted hover:text-primary cursor-pointer"
                 title="Ajustar bonos especiales"
               >
                 <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
@@ -287,12 +290,12 @@ export function PrincipalView({
                   </span>
                 </div>
               ))}
-              <div className="flex items-center justify-between px-2.5 py-1.5 bg-surface-elevated border-t border-border-strong/60">
+              <div className="flex items-center justify-between px-2.5 py-1.5 bg-surface-elevated/80 border-t border-border-strong/60">
                 <span className="font-title text-[11px] font-semibold text-foreground tracking-[0.04em]">Total</span>
                 <BreakdownTip
                   title="Turno Natural"
                   breakdown={computed.char.turnoNatural}
-                  buttonClassName="text-lg font-bold text-primary leading-none"
+                  buttonClassName="text-lg font-bold text-foreground leading-none"
                 >
                   {computed.char.turnoNatural.total}
                 </BreakdownTip>
@@ -303,11 +306,12 @@ export function PrincipalView({
           {/* Resistencias (Pres. Base + RF..RP) */}
           <AnimaPlate
             title="Resistencias"
+            headerVariant="rule"
             right={
               <button
                 type="button"
                 onClick={() => setResDrawerOpen(true)}
-                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer inline-flex items-center gap-1"
+                className="text-[10.5px] text-muted hover:text-primary cursor-pointer inline-flex items-center gap-1"
               >
                 Ajustar
               </button>
@@ -317,10 +321,10 @@ export function PrincipalView({
               <table className="anima-table text-xs">
                 <thead>
                   <tr>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border w-14">Res.</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right">Base</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right">Esp.</th>
-                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-16">Total</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border w-14">Res.</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right">Base</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right">Esp.</th>
+                    <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-16">Total</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -341,7 +345,7 @@ export function PrincipalView({
                         </th>
                         <td className="!py-1 !px-1.5 text-right tabular-nums text-muted">{resPresBase}</td>
                         <td className="!py-1 !px-1.5 text-right tabular-nums text-muted">{esp || '—'}</td>
-                        <td className="!py-1 !px-2 text-right font-bold text-sm text-primary tabular-nums">
+                        <td className="!py-1 !px-2 text-right font-bold text-sm text-foreground tabular-nums">
                           <BreakdownTip title={RES_LABELS[rk]} breakdown={computed.char.resistencias[rk]}>
                             {tot}
                           </BreakdownTip>
@@ -357,8 +361,9 @@ export function PrincipalView({
           {/* Lenguas */}
           <AnimaPlate
             title="Lenguas"
+            headerVariant="italic"
             right={
-              <span className="font-mono text-[10.5px] opacity-90 tabular-nums">
+              <span className="font-mono text-[10.5px] text-muted tabular-nums">
                 {sheet.general.idiomas.length}/{computed.char.idiomasMax}
               </span>
             }
@@ -383,10 +388,10 @@ export function PrincipalView({
 
         {/* COLUMNA 2 (CENTRO): Vitales 2×2 + Habilidades de Combate + Puntos de Creación + Notas/Destino */}
         <div className="lg:col-span-4 xl:col-span-1 space-y-2.5 min-w-0">
-          {/* Fila superior central fiel a `drago_Principal.png`: Regeneración | Puntos de Vida | Movimiento | Cansancio */}
+          {/* Fila superior central fiel a `drago_Principal.png` con encabezados finos de manual */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-            <AnimaPlate title="Puntos de Vida" className="text-center">
-              <div className="py-1.5 px-2">
+            <AnimaPlate title="Puntos de Vida" headerVariant="rule" className="text-center">
+              <div className="py-2 px-2">
                 <BreakdownTip
                   title="Puntos de Vida"
                   breakdown={computed.char.pv}
@@ -394,11 +399,11 @@ export function PrincipalView({
                 >
                   {computed.char.pv.total}
                 </BreakdownTip>
-                <div className="text-[10px] text-muted truncate">Base + CON + Cat.</div>
+                <div className="text-[10px] text-muted truncate mt-0.5">Base + CON + Cat.</div>
               </div>
             </AnimaPlate>
-            <AnimaPlate title="Regeneración" className="text-center">
-              <div className="py-1.5 px-2">
+            <AnimaPlate title="Regeneración" headerVariant="rule" className="text-center">
+              <div className="py-2 px-2">
                 <BreakdownTip
                   title="Regeneración"
                   breakdown={computed.char.regeneracion}
@@ -406,19 +411,19 @@ export function PrincipalView({
                 >
                   {computed.char.regeneracion.total}
                 </BreakdownTip>
-                <div className="text-[10px] text-muted truncate">{computed.char.regeneracionTexto}</div>
+                <div className="text-[10px] text-muted truncate mt-0.5">{computed.char.regeneracionTexto}</div>
               </div>
             </AnimaPlate>
-            <AnimaPlate title="Movimiento" className="text-center">
-              <div className="py-1.5 px-2">
+            <AnimaPlate title="Movimiento" headerVariant="rule" className="text-center">
+              <div className="py-2 px-2">
                 <div className="text-2xl font-bold text-foreground tabular-nums leading-tight">
                   {computed.char.tipoMovimiento.total}
                 </div>
-                <div className="text-[10px] text-muted truncate">{computed.char.movimientoTexto}</div>
+                <div className="text-[10px] text-muted truncate mt-0.5">{computed.char.movimientoTexto}</div>
               </div>
             </AnimaPlate>
-            <AnimaPlate title="Cansancio" className="text-center">
-              <div className="py-1.5 px-2">
+            <AnimaPlate title="Cansancio" headerVariant="rule" className="text-center">
+              <div className="py-2 px-2">
                 <BreakdownTip
                   title="Cansancio"
                   breakdown={computed.char.cansancio}
@@ -426,19 +431,20 @@ export function PrincipalView({
                 >
                   {computed.char.cansancio.total}
                 </BreakdownTip>
-                <div className="text-[10px] text-muted truncate">{computed.char.numAcciones} acc. / turno</div>
+                <div className="text-[10px] text-muted truncate mt-0.5">{computed.char.numAcciones} acc. / turno</div>
               </div>
             </AnimaPlate>
           </div>
 
-          {/* Habilidades de Combate (exacto al centro de `drago_Principal.png`) */}
+          {/* Habilidades de Combate (título con filete fino + cifras unificadas en tinta) */}
           <AnimaPlate
             title="Habilidades de Combate"
+            headerVariant="rule"
             right={
               <button
                 type="button"
                 onClick={() => setActiveTab('combate')}
-                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
+                className="text-[10.5px] text-muted hover:text-primary cursor-pointer"
               >
                 Combate →
               </button>
@@ -447,7 +453,7 @@ export function PrincipalView({
             <div className="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-border tabular-nums">
               <div className="px-3 py-2 text-center">
                 <div className="text-[10.5px] text-muted">H. Ataque</div>
-                <div className="text-xl font-bold text-primary leading-tight mt-0.5">{computed.dev.primarias.HA?.total ?? 0}</div>
+                <div className="text-xl font-bold text-foreground leading-tight mt-0.5">{computed.dev.primarias.HA?.total ?? 0}</div>
               </div>
               <div className="px-3 py-2 text-center">
                 <div className="text-[10.5px] text-muted">H. Parada</div>
@@ -475,16 +481,16 @@ export function PrincipalView({
             </div>
           </AnimaPlate>
 
-          {/* Puntos de Creación (Ventajas, Legados, Desventajas, Bonos a Características — exacto al centro de `drago_Principal.png`!) */}
+          {/* Puntos de Creación (cabecera con aire entre PC libres, + Legado y + Añadir) */}
           <AnimaPlate
             title="Puntos de Creación"
             right={
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
                 <span
-                  className={`font-mono text-[11px] font-bold px-1.5 py-0.5 rounded-[2px] tabular-nums ${
+                  className={`font-mono text-[11px] font-bold px-2 py-0.5 rounded-[2px] tabular-nums ${
                     computed.pcResumen.libres < 0
                       ? 'bg-danger text-primary-foreground'
-                      : 'bg-surface/15 text-[var(--band-fg)]'
+                      : 'bg-surface/15 text-[var(--band-fg)] border border-brass/50'
                   }`}
                 >
                   {computed.pcResumen.libres} PC libres
@@ -492,7 +498,7 @@ export function PrincipalView({
                 <button
                   type="button"
                   onClick={() => setLegacyPickerOpen(true)}
-                  className="text-[10.5px] opacity-90 hover:opacity-100 cursor-pointer underline"
+                  className="text-[11px] px-2 py-0.5 rounded-[2px] opacity-95 hover:opacity-100 cursor-pointer underline underline-offset-2"
                 >
                   + Legado
                 </button>
@@ -501,7 +507,7 @@ export function PrincipalView({
                   onClick={() => setAdvPickerOpen(true)}
                   aria-label="Añadir ventaja / desv."
                   title="Añadir ventaja o desventaja"
-                  className="text-[10.5px] font-semibold bg-surface text-foreground px-2 py-0.5 rounded-[2px] cursor-pointer hover:opacity-90"
+                  className="text-[11px] font-semibold bg-surface text-foreground px-2.5 py-0.5 rounded-[2px] border border-brass cursor-pointer hover:opacity-90"
                 >
                   + Añadir
                 </button>
@@ -607,11 +613,11 @@ export function PrincipalView({
                     <span>Bonos a Características (+1/nv)</span>
                     <span className="font-mono tabular-nums text-foreground">{bonoCaractTotal}</span>
                   </div>
-                  <div className="grid grid-cols-4 gap-x-2 gap-y-0.5 text-[11px] font-mono tabular-nums">
+                    <div className="grid grid-cols-4 gap-x-2 gap-y-0.5 text-[11px] font-mono tabular-nums">
                     {STAT_KEYS.map((k) => (
                       <div key={k} className="flex justify-between border-b border-border/40">
                         <span className="text-muted">{k}</span>
-                        <span className={sheet.bonosCaractNivel[k] ? 'font-bold text-primary' : 'text-muted/60'}>
+                        <span className={sheet.bonosCaractNivel[k] ? 'font-bold text-foreground' : 'text-muted/60'}>
                           {sheet.bonosCaractNivel[k] || '—'}
                         </span>
                       </div>
@@ -623,7 +629,11 @@ export function PrincipalView({
           </AnimaPlate>
 
           {/* Notas Principal y Experiencia / Fama */}
-          <AnimaPlate title="Notas Principal" right={<span className="font-mono text-[10.5px] opacity-85">PX {sheet.general.experienciaActual}</span>}>
+          <AnimaPlate
+            title="Notas Principal"
+            headerVariant="italic"
+            right={<span className="font-mono text-[10.5px] text-muted">PX {sheet.general.experienciaActual}</span>}
+          >
             <div className="p-2.5 flex flex-col gap-2 text-xs">
               <textarea
                 rows={2}
@@ -665,9 +675,9 @@ export function PrincipalView({
             <table className="anima-table text-[11.5px]">
               <thead>
                 <tr>
-                  <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border">Habilidad</th>
-                  <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-11">Pen.</th>
-                  <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-12">Total</th>
+                  <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border">Habilidad</th>
+                  <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-11">Pen.</th>
+                  <th className="!bg-none !bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-12">Total</th>
                 </tr>
               </thead>
               <tbody>
@@ -677,9 +687,9 @@ export function PrincipalView({
                       <th
                         colSpan={3}
                         scope="colgroup"
-                        className="!py-0.5 !px-2.5 !bg-surface-muted/80 font-title text-[10.5px] font-semibold tracking-[0.04em] text-primary border-y border-border"
+                        className="!py-0.5 !px-2.5 !bg-surface-muted/80 font-display text-[11px] font-semibold italic text-primary border-y border-border"
                       >
-                        {group} <span className="font-sans font-normal text-muted ml-1">({items.length})</span>
+                        {group} <span className="font-sans not-italic font-normal text-muted ml-1 text-[10px]">({items.length})</span>
                       </th>
                     </tr>
                     {items.map((sk) => (
@@ -691,7 +701,7 @@ export function PrincipalView({
                         <td className="!py-[2.5px] !px-1.5 text-right tabular-nums text-danger text-[10.5px]">
                           {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : ''}
                         </td>
-                        <td className={`!py-[2.5px] !px-2.5 text-right font-semibold tabular-nums ${sk.total > 0 ? 'text-primary' : 'text-muted'}`}>
+                        <td className={`!py-[2.5px] !px-2.5 text-right font-semibold tabular-nums ${sk.total < 0 ? 'text-danger' : sk.total > 0 ? 'text-foreground' : 'text-muted'}`}>
                           {sk.total}
                         </td>
                       </tr>

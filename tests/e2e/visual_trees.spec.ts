@@ -111,7 +111,7 @@ test('árboles SVG interactivos (Ki, Némesis, Metamagia), Sheele y Elan poblado
   await holocaustoBtn.scrollIntoViewIfNeeded();
   await holocaustoBtn.click();
   await expect(page.getByRole('heading', { level: 3, name: 'Holocausto de luz' })).toBeVisible();
-  await expect(page.getByText('Nivel 100')).toBeVisible();
+  await expect(page.getByText(/Nivel:?\s*100/)).toBeVisible();
 
   // Cero cadenas rotas y cero errores
   const body = await page.locator('body').innerText();

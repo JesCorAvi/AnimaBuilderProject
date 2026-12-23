@@ -865,39 +865,32 @@ export function MagiaView({
               )}
             </div>
 
-            {/* Carta fiel a `Grimorio Magia` (Int. R. | Zeón | Mant. | Efecto + Diario + Vías cerradas) */}
-            <div className="md:col-span-7 md:h-full min-h-0 overflow-y-auto overscroll-contain p-5 space-y-4">
+            {/* Maquetación editorial exacta del manual oficial ("Dominar la Vida") */}
+            <div className="md:col-span-7 md:h-full min-h-0 overflow-y-auto overscroll-contain px-6 py-5 sm:px-8 sm:py-6">
               {selectedSpell ? (
                 (() => {
                   const spKnown = sheet.misticos.conjurosVia.includes(selectedSpell.nombre);
                   const spElig = checkSpellEligibility(selectedSpell.nombre, sheet, computed);
                   const canLearn = spKnown || spElig.available || sheet.permitirOmitirRequisitos;
+                  const mantVals = [
+                    selectedSpell.mantenimiento.base || '—',
+                    selectedSpell.mantenimiento.intermedio || '—',
+                    selectedSpell.mantenimiento.avanzado || '—',
+                    selectedSpell.mantenimiento.arcano || '—',
+                  ];
+                  const hasMant = mantVals.some((v) => v !== '—' && v !== '-' && v !== '0');
                   return (
-                    <div className="space-y-4">
-                      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3">
-                        <div>
-                          <h3 className="text-lg font-bold text-foreground font-display">{selectedSpell.nombre}</h3>
-                          <div className="flex flex-wrap gap-1.5 mt-1 text-[11px]">
-                            <Badge variant="magic">{selectedSpell.via}</Badge>
-                            <Badge variant="neutral">
-                              {selectedSpell.via === 'Libre acceso' ? selectedSpell.seccion : `Nivel ${selectedSpell.nivel}`}
-                            </Badge>
-                            <Badge variant="neutral">{selectedSpell.tipo}</Badge>
-                            <Badge variant="neutral">Acción: {selectedSpell.accion || 'Activa'}</Badge>
-                            <Badge variant={selectedSpell.diario === 'Si' ? 'primary' : 'neutral'}>
-                              Diario: {selectedSpell.diario || 'No'}
-                            </Badge>
-                          </div>
-                          {selectedSpell.viasCerradas.length > 0 && (
-                            <div className="text-[11px] text-warning mt-1.5">
-                              Vías cerradas: <strong>{selectedSpell.viasCerradas.join(', ')}</strong>
-                            </div>
-                          )}
-                        </div>
+                    <article className="max-w-[65ch] space-y-2.5 text-[13.5px] leading-[1.48] text-foreground">
+                      {/* Título siena + filete horizontal continuo (exacto a Dominar la Vida) */}
+                      <div className="flex items-end justify-between gap-3 border-b-[1.5px] border-primary pb-1">
+                        <h3 className="font-display text-[1.28rem] font-semibold leading-tight text-primary">
+                          {selectedSpell.nombre}
+                        </h3>
                         <Button
                           size="sm"
                           disabled={!canLearn}
-                          variant={spKnown ? 'secondary' : 'default'}
+                          variant={spKnown ? 'secondary' : 'outline'}
+                          className="mb-0.5 shrink-0"
                           onClick={() =>
                             updateActive((s) => ({
                               ...s,
@@ -913,47 +906,116 @@ export function MagiaView({
                           {spKnown ? 'Quitar del grimorio' : '+ Añadir al grimorio'}
                         </Button>
                       </div>
+
+                      {/* Fila de metadatos en 3 columnas limpias (sin pills) */}
+                      <div className="grid grid-cols-3 gap-x-4 gap-y-0.5 text-[13px] pt-0.5">
+                        <div>
+                          <strong className="font-bold">Nivel:</strong>{' '}
+                          <span className="tabular-nums">
+                            {selectedSpell.via === 'Libre acceso' ? selectedSpell.seccion : selectedSpell.nivel}
+                          </span>
+                        </div>
+                        <div className="text-center">
+                          <strong className="font-bold">Acción:</strong>{' '}
+                          <span>{selectedSpell.accion || 'Activa'}</span>
+                        </div>
+                        <div className="text-right">
+                          <strong className="font-bold">Tipo:</strong>{' '}
+                          <span>{selectedSpell.tipo}</span>
+                        </div>
+                      </div>
+
+                      {selectedSpell.via && (
+                        <div className="text-[11.5px] text-muted italic">
+                          Vía de {selectedSpell.via}
+                          {selectedSpell.viasCerradas.length > 0 && (
+                            <>
+                              {' · '}
+                              <span className="text-warning not-italic">
+                                <strong>Vías cerradas:</strong> {selectedSpell.viasCerradas.join(', ')}
+                              </span>
+                            </>
+                          )}
+                        </div>
+                      )}
+
                       <RequirementBadges checks={spElig.checks} compact />
-                      <p className="text-sm text-foreground/95 leading-relaxed">
+
+                      {/* Efecto: prosa continua directamente sobre el pergamino */}
+                      <p className="font-display text-[14px] leading-[1.52] text-foreground pt-1">
+                        <strong className="font-sans font-bold text-[13px]">Efecto:</strong>{' '}
                         {selectedSpell.efecto || 'Sin descripción disponible.'}
                       </p>
-                      <div className="table-wrapper border border-border rounded-[3px] overflow-hidden bg-surface">
-                        <table className="anima-table text-xs">
+
+                      {/* Tabla limpia de 4 grados sin rejilla pesada (exacta a Dominar la Vida) */}
+                      <div className="pt-2 pb-1 overflow-x-auto">
+                        <table className="anima-book-table">
                           <thead>
                             <tr>
                               <th>Grado</th>
-                              <th className="text-center">Int. R.</th>
-                              <th className="text-center">Zeón</th>
-                              <th className="text-center">Mant.</th>
-                              <th>Efecto</th>
+                              <th>Base</th>
+                              <th>Intermedio</th>
+                              <th>Avanzado</th>
+                              <th>Arcano</th>
                             </tr>
                           </thead>
                           <tbody>
-                            {(
-                              [
-                                ['base', 'Base'],
-                                ['intermedio', 'Intermedio'],
-                                ['avanzado', 'Avanzado'],
-                                ['arcano', 'Arcano'],
-                              ] as const
-                            ).map(([k, lbl]) => (
-                              <tr key={k}>
-                                <th scope="row">{lbl}</th>
-                                <td className="text-center tabular-nums">{selectedSpell.intReq[k]}</td>
-                                <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon[k]}</td>
-                                <td className="text-center tabular-nums text-muted">{selectedSpell.mantenimiento[k] || '—'}</td>
-                                <td className="text-foreground/85">{selectedSpell.grados[k] || '—'}</td>
-                              </tr>
-                            ))}
+                            <tr>
+                              <td>Zeon</td>
+                              <td>{selectedSpell.zeon.base}</td>
+                              <td>{selectedSpell.zeon.intermedio}</td>
+                              <td>{selectedSpell.zeon.avanzado}</td>
+                              <td>{selectedSpell.zeon.arcano}</td>
+                            </tr>
+                            <tr>
+                              <td>Int. R.</td>
+                              <td>{selectedSpell.intReq.base}</td>
+                              <td>{selectedSpell.intReq.intermedio}</td>
+                              <td>{selectedSpell.intReq.avanzado}</td>
+                              <td>{selectedSpell.intReq.arcano}</td>
+                            </tr>
                           </tbody>
                         </table>
                       </div>
+
+                      {/* Bloque inferior de grados y mantenimiento */}
+                      <div className="space-y-0.5 text-[13px] pt-1 font-display leading-[1.45]">
+                        <div>
+                          <strong className="font-sans font-bold text-[12.5px]">Base:</strong>{' '}
+                          {selectedSpell.grados.base || '—'}
+                        </div>
+                        <div>
+                          <strong className="font-sans font-bold text-[12.5px]">Intermedio:</strong>{' '}
+                          {selectedSpell.grados.intermedio || '—'}
+                        </div>
+                        <div>
+                          <strong className="font-sans font-bold text-[12.5px]">Avanzado:</strong>{' '}
+                          {selectedSpell.grados.avanzado || '—'}
+                        </div>
+                        <div>
+                          <strong className="font-sans font-bold text-[12.5px]">Arcano:</strong>{' '}
+                          {selectedSpell.grados.arcano || '—'}
+                        </div>
+                        {hasMant && (
+                          <div className="pt-1 tabular-nums">
+                            <strong className="font-sans font-bold text-[12.5px]">Mantenimiento:</strong>{' '}
+                            {mantVals.join(' / ')}
+                            {selectedSpell.diario === 'Si' && (
+                              <>
+                                {' '}
+                                <em className="italic">Diario</em>
+                              </>
+                            )}
+                          </div>
+                        )}
+                      </div>
+
                       {(selectedSpell.fuentePdf || selectedSpell.paginaPdf) && (
-                        <div className="text-[11px] text-muted text-right">
+                        <div className="pt-3 border-t border-border/60 text-[11px] text-muted italic text-right">
                           Fuente: {formatSourceBook(selectedSpell.fuentePdf, selectedSpell.paginaPdf)}
                         </div>
                       )}
-                    </div>
+                    </article>
                   );
                 })()
               ) : (

@@ -465,26 +465,23 @@ export function CatalogPickerModal({
             )}
           </div>
 
-          <div className="md:col-span-7 overflow-y-auto p-5 flex flex-col justify-between gap-4">
+          <div className="md:col-span-7 overflow-y-auto px-6 py-5 flex flex-col justify-between gap-4">
             {selected ? (
               <>
-                <div className="space-y-3">
-                  <div className="space-y-0.5">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="font-display text-xl font-medium text-foreground">{selected.title}</h2>
-                      {selected.metaBadge && (
-                        <Badge variant={selected.metaVariant ?? 'primary'} className="tabular-nums">{selected.metaBadge}</Badge>
-                      )}
-                    </div>
-                    {selected.subtitle && <p className="text-xs text-muted">{selected.subtitle}</p>}
+                <div className="space-y-2.5 max-w-[65ch]">
+                  <div>
+                    <h2 className="anima-entry-title">{selected.title}</h2>
+                    {selected.subtitle && (
+                      <p className="text-[12px] text-muted italic mt-1">{selected.subtitle}</p>
+                    )}
                   </div>
 
                   {selected.details && selected.details.length > 0 && (
-                    <dl className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2 py-2.5 border-y border-border text-xs">
+                    <dl className="flex flex-wrap gap-x-5 gap-y-1.5 py-2 border-b border-border/70 text-[12.5px]">
                       {selected.details.map((d) => (
-                        <div key={d.label}>
-                          <dt className="text-muted text-[11px]">{d.label}</dt>
-                          <dd className="font-semibold text-foreground tabular-nums mt-0.5">{d.value}</dd>
+                        <div key={d.label} className="inline-flex items-baseline gap-1">
+                          <dt className="font-bold text-foreground">{d.label}:</dt>
+                          <dd className="text-foreground tabular-nums">{d.value}</dd>
                         </div>
                       ))}
                     </dl>
@@ -492,12 +489,12 @@ export function CatalogPickerModal({
 
                   {selected.eligibility && selected.eligibility.checks.length > 0 && (
                     <div className="space-y-1">
-                      <div className="text-[11px] font-medium text-muted">Prerrequisitos</div>
+                      <div className="text-[11.5px] font-bold text-foreground">Requisitos:</div>
                       <RequirementBadges checks={selected.eligibility.checks} />
                     </div>
                   )}
 
-                  <div className="text-sm leading-relaxed text-foreground/90 whitespace-pre-wrap max-w-[68ch]">
+                  <div className="font-display text-[14px] leading-[1.52] text-foreground whitespace-pre-wrap pt-0.5">
                     {selected.description || 'Sin descripción adicional disponible en los manuales.'}
                   </div>
                 </div>

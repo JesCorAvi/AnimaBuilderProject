@@ -94,6 +94,7 @@
   --color-magic: var(--magic-col);
   --color-psychic: var(--psychic-col);
   --color-elan: var(--elan-col);
+  --color-slate-tech: var(--slate-tech);
   --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-display: "Newsreader", Georgia, "Palatino Linotype", serif;
   --font-title: "Cinzel", "Newsreader", Georgia, serif;
@@ -110,83 +111,105 @@
     color-scheme: dark;
   }
 
-  /* Modo Claro — Pergamino Core Exxet (muestreado de Core/Arcana/Dominus Exxet) */
-  --bg-light: #e7decb;
-  --fg-light: #1d1814;
-  --surface-light: #f7f1e2;
-  --surface-elevated-light: #ede3cf;
-  --surface-muted-light: #dfd2b7;
-  --zebra-light: #ece2cd;
-  --border-light: #c8b89a;
-  --border-strong-light: #8e7959;
-  --inner-frame-light: rgb(142 121 89 / 0.28);
-  --muted-light: #5c5042;
-  --primary-light: #7d2219;
-  --primary-text-light: #7d2219;
-  --primary-solid-light: #6e1f16;
-  --primary-fg-light: #faf4e6;
-  --primary-soft-light: #ebd8cf;
-  --brass-light: #8f6c2e;
-  --accent-light: #2b3154;
-  --accent-fg-light: #faf4e6;
+  /* Modo Claro — Pergamino Oficial Anima: Beyond Fantasy (muestreado de las 3 capturas del manual) */
+  --bg-light: #e5d4b7;
+  --fg-light: #211b16;
+  --surface-light: #f4e8d2;
+  --surface-elevated-light: #ece0c7;
+  --surface-muted-light: #dfd0b1;
+  --zebra-light: #ddd5b6;
+  --border-light: #c6b593;
+  --border-strong-light: #8d7554;
+  --inner-frame-light: rgb(141 117 84 / 0.24);
+  --muted-light: #5a4c3d;
+  --primary-light: #993112;
+  --primary-text-light: #8d2c10;
+  --primary-solid-light: #933214;
+  --primary-fg-light: #faf3e3;
+  --primary-soft-light: #ebd6c8;
+  --brass-light: #947132;
+  --slate-tech-light: #526168;
+  --accent-light: #2c3255;
+  --accent-fg-light: #faf3e3;
   --success-light: #255739;
   --success-soft-light: #dfebe1;
-  --warning-light: #874e12;
-  --warning-soft-light: #f2e2c6;
-  --danger-light: #991f1b;
-  --danger-soft-light: #f4d8d3;
-  --ki-light: #7c3b14;
-  --magic-light: #2b3154;
-  --psychic-light: #1b4a48;
-  --elan-light: #6b501d;
+  --warning-light: #8a4b10;
+  --warning-soft-light: #f1dec0;
+  --danger-light: #9e2214;
+  --danger-soft-light: #f4d6cd;
+  --ki-light: #8a3a14;
+  --magic-light: #2c3255;
+  --psychic-light: #1e4d49;
+  --elan-light: #6e501d;
 
-  /* Bandas de cabecera por libro Exxet (claro) */
-  --band-core-light: #6e1f16;
-  --band-dominus-light: #6b3114;
-  --band-arcana-light: #2b3154;
-  --band-psychic-light: #1b4a48;
-  --band-elan-light: #57411d;
-  --band-fg-light: #faf4e6;
-  --tab-bar-light: #dfd4be;
+  /* Bandas de cabecera por libro Exxet (claro — siena/teja quemado cálido tipo Tabla 2 y Recuadro 1) */
+  --band-core-light: #8c2d10;
+  --band-core-top-light: #a13a18;
+  --band-core-bot-light: #76240c;
+  --band-dominus-light: #7a3513;
+  --band-dominus-top-light: #90421a;
+  --band-dominus-bot-light: #64290e;
+  --band-arcana-light: #2c3255;
+  --band-arcana-top-light: #38406b;
+  --band-arcana-bot-light: #222744;
+  --band-psychic-light: #1e4d49;
+  --band-psychic-top-light: #27625d;
+  --band-psychic-bot-light: #163b38;
+  --band-elan-light: #63481b;
+  --band-elan-top-light: #7a5a23;
+  --band-elan-bot-light: #4e3814;
+  --band-fg-light: #fbf4e4;
+  --tab-bar-light: #ddccb0;
 
-  /* Modo Oscuro — Grimorio Oscuro (obsidiana cálida + bronce antiguo, cero azul SaaS) */
-  --bg-dark: #100e0c;
-  --fg-dark: #efe9dd;
-  --surface-dark: #191613;
-  --surface-elevated-dark: #221e1a;
-  --surface-muted-dark: #2c2722;
-  --zebra-dark: #201c18;
-  --border-dark: #352f28;
-  --border-strong-dark: #5a4d3b;
-  --inner-frame-dark: rgb(196 158 88 / 0.16);
-  --muted-dark: #a89e8e;
-  --primary-dark: #c95a4b;
-  --primary-text-dark: #e28275;
-  --primary-solid-dark: #8c2d23;
-  --primary-fg-dark: #faf4e6;
-  --primary-soft-dark: #2f1f1c;
-  --brass-dark: #c49e58;
-  --accent-dark: #c49e58;
-  --accent-fg-dark: #12100d;
+  /* Modo Oscuro — Grimorio Nocturno (obsidiana cálida + siena cobre + bronce antiguo) */
+  --bg-dark: #110e0b;
+  --fg-dark: #f2e9d8;
+  --surface-dark: #1a1511;
+  --surface-elevated-dark: #231c16;
+  --surface-muted-dark: #2d241c;
+  --zebra-dark: #221d16;
+  --border-dark: #3a3025;
+  --border-strong-dark: #63513b;
+  --inner-frame-dark: rgb(198 158 88 / 0.16);
+  --muted-dark: #b3a48e;
+  --primary-dark: #d26b46;
+  --primary-text-dark: #e68f6b;
+  --primary-solid-dark: #8c3418;
+  --primary-fg-dark: #faf3e3;
+  --primary-soft-dark: #322019;
+  --brass-dark: #c69f58;
+  --slate-tech-dark: #9cb0b8;
+  --accent-dark: #c69f58;
+  --accent-fg-dark: #14100c;
   --success-dark: #74b38b;
-  --success-soft-dark: #1c2820;
-  --warning-dark: #d1a25b;
-  --warning-soft-dark: #2b2217;
-  --danger-dark: #e2756a;
-  --danger-soft-dark: #311d1b;
-  --ki-dark: #d99455;
-  --magic-dark: #9aa7d1;
-  --psychic-dark: #71b3ac;
-  --elan-dark: #d1b062;
+  --success-soft-dark: #1b281f;
+  --warning-dark: #d9a45b;
+  --warning-soft-dark: #2d2215;
+  --danger-dark: #e87a62;
+  --danger-soft-dark: #331e19;
+  --ki-dark: #de9657;
+  --magic-dark: #9ca9d4;
+  --psychic-dark: #74b5ae;
+  --elan-dark: #d4b263;
 
   /* Bandas de cabecera por libro Exxet (oscuro) */
-  --band-core-dark: #451b16;
-  --band-dominus-dark: #3f2314;
-  --band-arcana-dark: #20243b;
-  --band-psychic-dark: #16302f;
-  --band-elan-dark: #362914;
-  --band-fg-dark: #f2ead9;
-  --tab-bar-dark: #15120f;
+  --band-core-dark: #5e2412;
+  --band-core-top-dark: #6f2c16;
+  --band-core-bot-dark: #4c1c0e;
+  --band-dominus-dark: #522914;
+  --band-dominus-top-dark: #623118;
+  --band-dominus-bot-dark: #401f0f;
+  --band-arcana-dark: #232842;
+  --band-arcana-top-dark: #2c3252;
+  --band-arcana-bot-dark: #1b1f35;
+  --band-psychic-dark: #183533;
+  --band-psychic-top-dark: #1f4441;
+  --band-psychic-bot-dark: #122827;
+  --band-elan-dark: #423115;
+  --band-elan-top-dark: #503b1a;
+  --band-elan-bot-dark: #332610;
+  --band-fg-dark: #f4ebd8;
+  --tab-bar-dark: #15110d;
 
   --bg: var(--bg-light);
   --fg: var(--fg-light);
@@ -204,6 +227,7 @@
   --primary-fg: var(--primary-fg-light);
   --primary-soft: var(--primary-soft-light);
   --brass: var(--brass-light);
+  --slate-tech: var(--slate-tech-light);
   --accent: var(--accent-light);
   --accent-fg: var(--accent-fg-light);
   --success: var(--success-light);
@@ -217,12 +241,23 @@
   --psychic-col: var(--psychic-light);
   --elan-col: var(--elan-light);
   --band-core: var(--band-core-light);
+  --band-core-top: var(--band-core-top-light);
+  --band-core-bot: var(--band-core-bot-light);
   --band-dominus: var(--band-dominus-light);
+  --band-dominus-top: var(--band-dominus-top-light);
+  --band-dominus-bot: var(--band-dominus-bot-light);
   --band-arcana: var(--band-arcana-light);
+  --band-arcana-top: var(--band-arcana-top-light);
+  --band-arcana-bot: var(--band-arcana-bot-light);
   --band-psychic: var(--band-psychic-light);
+  --band-psychic-top: var(--band-psychic-top-light);
+  --band-psychic-bot: var(--band-psychic-bot-light);
   --band-elan: var(--band-elan-light);
+  --band-elan-top: var(--band-elan-top-light);
+  --band-elan-bot: var(--band-elan-bot-light);
   --band-fg: var(--band-fg-light);
   --tab-bar: var(--tab-bar-light);
+  --parchment-grain-opacity: 0.042;
 
   @media (prefers-color-scheme: dark) {
     --bg: var(--bg-dark);
@@ -241,6 +276,7 @@
     --primary-fg: var(--primary-fg-dark);
     --primary-soft: var(--primary-soft-dark);
     --brass: var(--brass-dark);
+    --slate-tech: var(--slate-tech-dark);
     --accent: var(--accent-dark);
     --accent-fg: var(--accent-fg-dark);
     --success: var(--success-dark);
@@ -254,12 +290,23 @@
     --psychic-col: var(--psychic-dark);
     --elan-col: var(--elan-dark);
     --band-core: var(--band-core-dark);
+    --band-core-top: var(--band-core-top-dark);
+    --band-core-bot: var(--band-core-bot-dark);
     --band-dominus: var(--band-dominus-dark);
+    --band-dominus-top: var(--band-dominus-top-dark);
+    --band-dominus-bot: var(--band-dominus-bot-dark);
     --band-arcana: var(--band-arcana-dark);
+    --band-arcana-top: var(--band-arcana-top-dark);
+    --band-arcana-bot: var(--band-arcana-bot-dark);
     --band-psychic: var(--band-psychic-dark);
+    --band-psychic-top: var(--band-psychic-top-dark);
+    --band-psychic-bot: var(--band-psychic-bot-dark);
     --band-elan: var(--band-elan-dark);
+    --band-elan-top: var(--band-elan-top-dark);
+    --band-elan-bot: var(--band-elan-bot-dark);
     --band-fg: var(--band-fg-dark);
     --tab-bar: var(--tab-bar-dark);
+    --parchment-grain-opacity: 0.025;
   }
 
   @supports (color: light-dark(white, black)) {
@@ -279,6 +326,7 @@
     --primary-fg: light-dark(var(--primary-fg-light), var(--primary-fg-dark));
     --primary-soft: light-dark(var(--primary-soft-light), var(--primary-soft-dark));
     --brass: light-dark(var(--brass-light), var(--brass-dark));
+    --slate-tech: light-dark(var(--slate-tech-light), var(--slate-tech-dark));
     --accent: light-dark(var(--accent-light), var(--accent-dark));
     --accent-fg: light-dark(var(--accent-fg-light), var(--accent-fg-dark));
     --success: light-dark(var(--success-light), var(--success-dark));
@@ -292,17 +340,32 @@
     --psychic-col: light-dark(var(--psychic-light), var(--psychic-dark));
     --elan-col: light-dark(var(--elan-light), var(--elan-dark));
     --band-core: light-dark(var(--band-core-light), var(--band-core-dark));
+    --band-core-top: light-dark(var(--band-core-top-light), var(--band-core-top-dark));
+    --band-core-bot: light-dark(var(--band-core-bot-light), var(--band-core-bot-dark));
     --band-dominus: light-dark(var(--band-dominus-light), var(--band-dominus-dark));
+    --band-dominus-top: light-dark(var(--band-dominus-top-light), var(--band-dominus-top-dark));
+    --band-dominus-bot: light-dark(var(--band-dominus-bot-light), var(--band-dominus-bot-dark));
     --band-arcana: light-dark(var(--band-arcana-light), var(--band-arcana-dark));
+    --band-arcana-top: light-dark(var(--band-arcana-top-light), var(--band-arcana-top-dark));
+    --band-arcana-bot: light-dark(var(--band-arcana-bot-light), var(--band-arcana-bot-dark));
     --band-psychic: light-dark(var(--band-psychic-light), var(--band-psychic-dark));
+    --band-psychic-top: light-dark(var(--band-psychic-top-light), var(--band-psychic-top-dark));
+    --band-psychic-bot: light-dark(var(--band-psychic-bot-light), var(--band-psychic-bot-dark));
     --band-elan: light-dark(var(--band-elan-light), var(--band-elan-dark));
+    --band-elan-top: light-dark(var(--band-elan-top-light), var(--band-elan-top-dark));
+    --band-elan-bot: light-dark(var(--band-elan-bot-light), var(--band-elan-bot-dark));
     --band-fg: light-dark(var(--band-fg-light), var(--band-fg-dark));
     --tab-bar: light-dark(var(--tab-bar-light), var(--tab-bar-dark));
   }
 
   /* Contexto por defecto del libro activo (sobreescribible por data-book="...") */
   --book-band: var(--band-core);
-  --book-accent: var(--primary);
+  --book-band-top: var(--band-core-top);
+  --book-band-bot: var(--band-core-bot);
+  --book-accent: var(--primary-text);
+
+  /* Textura orgánica de papel pergamino (SVG feTurbulence 100 % offline) */
+  --parchment-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.35'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='0.95'/%3E%3C/svg%3E");
 
   accent-color: var(--primary);
   scrollbar-color: var(--border-strong-col) transparent;
@@ -312,22 +375,32 @@
 
 [data-book="core"] {
   --book-band: var(--band-core);
+  --book-band-top: var(--band-core-top);
+  --book-band-bot: var(--band-core-bot);
   --book-accent: var(--primary-text);
 }
 [data-book="dominus"] {
   --book-band: var(--band-dominus);
+  --book-band-top: var(--band-dominus-top);
+  --book-band-bot: var(--band-dominus-bot);
   --book-accent: var(--ki-col);
 }
 [data-book="arcana"] {
   --book-band: var(--band-arcana);
+  --book-band-top: var(--band-arcana-top);
+  --book-band-bot: var(--band-arcana-bot);
   --book-accent: var(--magic-col);
 }
 [data-book="psychic"] {
   --book-band: var(--band-psychic);
+  --book-band-top: var(--band-psychic-top);
+  --book-band-bot: var(--band-psychic-bot);
   --book-accent: var(--psychic-col);
 }
 [data-book="elan"] {
   --book-band: var(--band-elan);
+  --book-band-top: var(--band-elan-top);
+  --book-band-bot: var(--band-elan-bot);
   --book-accent: var(--elan-col);
 }
 
@@ -343,12 +416,39 @@ a {
 html,
 body {
   background-color: var(--bg);
-  background-image: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--surface) 45%, transparent), transparent 72%);
+  background-image: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--surface) 48%, transparent), transparent 76%);
   color: var(--fg);
   font-family: var(--font-sans);
   min-height: 100dvh;
   overflow-x: clip;
   scroll-padding-top: 8rem;
+}
+
+/* Textura orgánica sutil de papel pergamino (fixed, offline, sin afectar al layout ni eventos) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--parchment-grain);
+  background-size: 220px 220px;
+  opacity: var(--parchment-grain-opacity);
+  mix-blend-mode: multiply;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) body::before {
+  mix-blend-mode: soft-light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body::before {
+    mix-blend-mode: soft-light;
+  }
+}
+
+#root {
+  position: relative;
+  z-index: 1;
 }
 
 /* ============================================================
@@ -358,14 +458,105 @@ body {
 /* Lámina / cuadro con marco doble fino (estilo manual Core/Arcana Exxet) */
 .anima-plate {
   background-color: var(--surface);
+  background-image: linear-gradient(180deg, color-mix(in srgb, #ffffff 10%, transparent) 0%, transparent 100%);
   border: 1px solid var(--border-strong-col);
   border-radius: 2px;
   box-shadow: inset 0 0 0 1px var(--inner-frame);
 }
 
-/* Banda de cabecera de bloque tipo tabla/recuadro de los PDFs Exxet */
+/* Sub-lámina editorial ligera (sin barra sólida siena — título con filete fino de 1px) */
+.anima-rule-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.35rem 0.65rem 0.25rem;
+  border-bottom: 1px solid var(--book-accent);
+  margin: 0 0 0.1rem;
+}
+
+.anima-rule-title {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  color: var(--book-accent);
+}
+
+.anima-rule-title-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+  color: var(--book-accent);
+}
+
+/* Título editorial de Conjuro / Escuela / Técnica (calco exacto del manual impreso) */
+.anima-entry-title {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--book-accent);
+  padding-bottom: 0.22rem;
+  border-bottom: 1.5px solid var(--book-accent);
+}
+
+.anima-school-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.045em;
+  line-height: 1.2;
+  color: var(--primary-text);
+}
+
+.anima-tech-title {
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.045em;
+  line-height: 1.2;
+  color: var(--slate-tech);
+}
+
+/* Tabla limpia sin rejilla pesada (estilo grados de Conjuro "Dominar la Vida") */
+.anima-book-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+.anima-book-table th {
+  font-weight: 700;
+  text-align: center;
+  padding: 0.16rem 0.5rem;
+  color: var(--fg);
+}
+.anima-book-table th:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+.anima-book-table td {
+  text-align: center;
+  padding: 0.14rem 0.5rem;
+  color: var(--fg);
+}
+.anima-book-table td:first-child {
+  text-align: left;
+  font-weight: 700;
+  padding-left: 0;
+}
+
+/* Banda de cabecera de bloque tipo Tabla 2 / Recuadro 1 de los PDFs Exxet */
 .anima-band {
-  background-color: var(--book-band);
+  background: linear-gradient(180deg, var(--book-band-top) 0%, var(--book-band-bot) 100%);
   color: var(--band-fg);
   border-bottom: 1px solid var(--brass);
   padding: 0.3rem 0.65rem;
@@ -423,7 +614,16 @@ body {
     0 6px 24px -18px rgb(0 0 0 / 0.35);
 }
 
-/* Pestañas de hoja tipo libro Excel */
+/* Pestañas de hoja tipo libro Excel (sin barra vertical ni flechas ▲▼ accidentales) */
+.tab-strip {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+.tab-strip::-webkit-scrollbar {
+  display: none;
+}
+
 .sheet-tab {
   position: relative;
   border: 1px solid transparent;
@@ -437,67 +637,67 @@ body {
   border-color: var(--border-strong-col);
   color: var(--fg);
   font-weight: 600;
-  margin-bottom: -1px;
-  padding-bottom: calc(0.45rem + 1px);
   box-shadow: inset 0 2px 0 var(--book-band);
 }
 
-/* Tablas estilo Core / Arcana / Dominus Exxet (cabecera libro + filas cebra) */
-.table-wrapper {
-  overflow-x: auto;
-  max-inline-size: 100%;
-  container-type: inline-size;
-}
+/* Tablas estilo Core / Arcana / Dominus Exxet (Tabla 2: cabecera siena + filas cebra beige-oliva) */
+@layer components {
+  .table-wrapper {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    container-type: inline-size;
+  }
 
-.anima-table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  font-size: 0.785rem;
-}
+  .anima-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.785rem;
+  }
 
-.anima-table thead th {
-  position: sticky;
-  inset-block-start: 0;
-  z-index: 2;
-  background-color: var(--book-band);
-  color: var(--band-fg);
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.74rem;
-  letter-spacing: 0.015em;
-  padding: 0.32rem 0.55rem;
-  border-bottom: 1px solid var(--brass);
-  text-align: left;
-  white-space: nowrap;
-}
+  .anima-table thead th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: linear-gradient(180deg, var(--book-band-top) 0%, var(--book-band-bot) 100%);
+    color: var(--band-fg);
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.76rem;
+    letter-spacing: 0.015em;
+    padding: 0.34rem 0.55rem;
+    border-bottom: 1px solid var(--brass);
+    text-align: left;
+    white-space: nowrap;
+  }
 
-.anima-table tbody td,
-.anima-table tbody th {
-  padding: 0.3rem 0.55rem;
-  border-bottom: 1px solid var(--border-col);
-  vertical-align: middle;
-}
+  .anima-table tbody td,
+  .anima-table tbody th {
+    padding: 0.3rem 0.55rem;
+    border-bottom: 1px solid var(--border-col);
+    vertical-align: middle;
+  }
 
-.anima-table tbody tr:nth-child(even) td,
-.anima-table tbody tr:nth-child(even) th[scope="row"] {
-  background-color: var(--zebra);
-}
+  .anima-table tbody tr:nth-child(even) td,
+  .anima-table tbody tr:nth-child(even) th[scope="row"] {
+    background-color: var(--zebra);
+  }
 
-.anima-table tbody tr:last-child td,
-.anima-table tbody tr:last-child th {
-  border-bottom: none;
-}
+  .anima-table tbody tr:last-child td,
+  .anima-table tbody tr:last-child th {
+    border-bottom: none;
+  }
 
-.anima-table tbody th[scope="row"] {
-  font-weight: 500;
-  text-align: left;
-  color: var(--fg);
-}
+  .anima-table tbody th[scope="row"] {
+    font-weight: 500;
+    text-align: left;
+    color: var(--fg);
+  }
 
-.anima-table tbody tr:hover td,
-.anima-table tbody tr:hover th[scope="row"] {
-  background-color: var(--surface-muted);
+  .anima-table tbody tr:hover td,
+  .anima-table tbody tr:hover th[scope="row"] {
+    background-color: var(--surface-muted);
+  }
 }
 
 /* Native <dialog> modal centered */
@@ -720,6 +920,10 @@ input[type="number"] {
   }
 
   .no-print {
+    display: none !important;
+  }
+
+  body::before {
     display: none !important;
   }
 

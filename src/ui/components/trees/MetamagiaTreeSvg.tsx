@@ -11,7 +11,7 @@ import {
 } from '@/engine';
 import { InteractiveTreeCanvas, type InteractiveTreeCanvasHandle } from '@/ui/primitives/InteractiveTreeCanvas';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
-import { Badge, Button, Input, ToggleSwitch } from '@/ui/primitives/ui';
+import { Button, Input, ToggleSwitch } from '@/ui/primitives/ui';
 
 // Rejilla exacta de la hoja `Metamagia!C10:AG60` (11 columnas: col 3,6,9,...,33; filas 10..60)
 const NODE_W = 136;
@@ -302,20 +302,17 @@ export function MetamagiaTreeSvg({
           </InteractiveTreeCanvas>
         </div>
 
-        {/* Inspector lateral */}
-        <div className="xl:col-span-3 rounded-[3px] border border-border bg-surface p-4 space-y-3">
+        {/* Inspector lateral editorial */}
+        <div className="xl:col-span-3 anima-plate p-4 space-y-2.5">
           {selectedNode ? (
             <>
-              <div className="space-y-1">
-                <div className="flex items-start justify-between gap-2">
-                  <h3 className="font-display text-base font-medium text-foreground leading-snug">{selectedNode.nombre}</h3>
-                  <Badge variant="magic" className="font-mono shrink-0">
-                    {selectedNode.costeNivel} NM
-                  </Badge>
-                </div>
-                <div className="text-[11px] text-muted">
-                  {selectedNode.isEntry ? 'Esfera de entrada' : `Nivel mínimo: ${selectedNode.nivelArquetipo}`} · Nodo{' '}
-                  <code>{selectedNode.nodeId}</code>
+              <div>
+                <h3 className="anima-entry-title !text-[1.08rem]">{selectedNode.nombre}</h3>
+                <div className="flex flex-wrap items-center gap-x-3 text-[12px] pt-1 tabular-nums">
+                  <span><strong>Coste:</strong> {selectedNode.costeNivel} NM</span>
+                  <span className="text-muted italic">
+                    {selectedNode.isEntry ? 'Entrada' : `Nv mín. ${selectedNode.nivelArquetipo}`}
+                  </span>
                 </div>
               </div>
 

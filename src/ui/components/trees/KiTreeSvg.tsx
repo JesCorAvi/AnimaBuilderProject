@@ -395,20 +395,17 @@ export function KiTreeSvg({
           )}
         </div>
 
-        {/* Inspector lateral */}
-        <div className="xl:col-span-4 rounded-[3px] border border-border bg-surface p-4 space-y-3">
+        {/* Inspector lateral editorial */}
+        <div className="xl:col-span-4 anima-plate p-4 space-y-2.5">
           {selectedNode ? (
             <>
-              <div className="space-y-1">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h3 className="font-display text-base font-medium text-foreground">{selectedNode.nombre}</h3>
-                  <Badge variant={variant === 'ki' ? 'ki' : 'danger'} className="font-mono">
-                    {selectedNode.costeCM} CM
-                  </Badge>
-                </div>
-                <div className="text-[11px] text-muted">
-                  {selectedNode.parent ? `Rama de: ${selectedNode.parent}` : 'Nodo raíz del árbol'}
-                  {selectedNode.isSpecialState ? ' · Estado especial (sin CM directo)' : ''}
+              <div>
+                <h3 className="anima-entry-title !text-[1.08rem]">{selectedNode.nombre}</h3>
+                <div className="flex flex-wrap items-center gap-x-4 text-[12px] pt-1 tabular-nums">
+                  <span><strong>Coste:</strong> {selectedNode.costeCM} CM</span>
+                  <span className="text-muted italic">
+                    {selectedNode.parent ? `Rama de ${selectedNode.parent}` : 'Nodo raíz'}
+                  </span>
                 </div>
               </div>
 

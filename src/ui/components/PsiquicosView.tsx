@@ -511,7 +511,7 @@ export function PsiquicosView({
                 })}
               </div>
 
-              <div className="md:col-span-7 md:h-full min-h-0 overflow-y-auto overscroll-contain p-5 space-y-4">
+              <div className="md:col-span-7 md:h-full min-h-0 overflow-y-auto overscroll-contain px-6 py-5 sm:px-8 sm:py-6">
                 {selectedPower ? (
                   (() => {
                     const powEntry = sheet.psiquicos.poderes.find((p) => p.nombre === selectedPower.nombre);
@@ -520,15 +520,13 @@ export function PsiquicosView({
                     const elig = checkPsychicPowerEligibility(selectedPower.nombre, sheet, computed);
                     const canToggle = isKnown || elig.available || sheet.permitirOmitirRequisitos;
                     return (
-                      <div className="space-y-4">
-                        <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3">
-                          <div>
-                            <h3 className="text-lg font-bold text-foreground font-display">{selectedPower.nombre}</h3>
-                            <p className="text-xs text-muted mt-0.5">
-                              {selectedPower.disciplina} · Nivel {selectedPower.nivel} · Acción: {selectedPower.accion} · Mantenido: {selectedPower.mantenido}
-                            </p>
-                          </div>
-                          <div className="flex items-center gap-2">
+                      <article className="max-w-[65ch] space-y-3 text-[13.5px] leading-[1.48]">
+                        {/* Título en color de rama psíquica + filete fino */}
+                        <div className="flex flex-wrap items-end justify-between gap-3 border-b-[1.5px] border-psychic pb-1">
+                          <h3 className="font-display text-[1.28rem] font-semibold leading-tight text-psychic">
+                            {selectedPower.nombre}
+                          </h3>
+                          <div className="flex items-center gap-1.5 mb-0.5">
                             {isKnown && (
                               <Button
                                 size="sm"
@@ -551,17 +549,29 @@ export function PsiquicosView({
                             <Button
                               size="sm"
                               disabled={!canToggle}
-                              variant={isKnown ? 'secondary' : 'default'}
+                              variant={isKnown ? 'secondary' : 'outline'}
                               onClick={() => togglePower(selectedPower.nombre)}
                             >
                               {isKnown ? 'Quitar poder' : '+ Añadir (1 CV)'}
                             </Button>
                           </div>
                         </div>
+
+                        {/* Metadatos en 3 columnas limpias sin pills */}
+                        <div className="grid grid-cols-3 gap-x-4 text-[13px] pt-0.5">
+                          <div><strong>Nivel:</strong> <span className="tabular-nums">{selectedPower.nivel}</span></div>
+                          <div className="text-center"><strong>Acción:</strong> {selectedPower.accion}</div>
+                          <div className="text-right"><strong>Mantenimiento:</strong> {selectedPower.mantenido}</div>
+                        </div>
+                        <div className="text-[11.5px] text-muted italic">
+                          Disciplina de {selectedPower.disciplina}
+                        </div>
+
                         <RequirementBadges checks={elig.checks} compact />
+
                         {powEntry && (
-                          <div className="flex flex-wrap items-center gap-2 text-xs bg-surface rounded-[3px] border border-border px-3 py-2">
-                            <span>CV extra en potencial (máx. 5, Psíquicos!AI17):</span>
+                          <div className="flex flex-wrap items-center gap-2 text-xs border-y border-border/70 py-1.5">
+                            <span className="text-muted">CV extra en potencial (máx. 5):</span>
                             <Input
                               type="number"
                               min={0}
@@ -583,18 +593,32 @@ export function PsiquicosView({
                             />
                           </div>
                         )}
-                        <p className="text-xs text-foreground/90 leading-relaxed">
+
+                        <p className="font-display text-[14px] leading-[1.52] text-foreground pt-0.5">
+                          <strong className="font-sans font-bold text-[13px]">Efecto:</strong>{' '}
                           {selectedPower.descripcionPdf || 'Sin descripción ampliada.'}
                         </p>
-                        <div className="divide-y divide-border border-t border-border text-xs">
-                          {Object.entries(selectedPower.efectos).map(([k, v]) => (
-                            <div key={k} className="py-1.5 flex items-start justify-between gap-4">
-                              <strong className="text-muted shrink-0 font-mono">{k}</strong>
-                              <span className="text-right text-foreground">{String(v)}</span>
-                            </div>
-                          ))}
+
+                        {/* Escala de dificultades estilo Tabla 2 (cabecera sólida + cebreado beige-oliva) */}
+                        <div className="pt-1 overflow-x-auto border border-border-strong/60 rounded-[2px]">
+                          <table className="anima-table text-xs">
+                            <thead>
+                              <tr>
+                                <th className="w-24">Dificultad</th>
+                                <th>Efecto</th>
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {Object.entries(selectedPower.efectos).map(([k, v]) => (
+                                <tr key={k}>
+                                  <th scope="row" className="font-mono font-semibold tabular-nums whitespace-nowrap">{k}</th>
+                                  <td className="font-display text-[13px] leading-snug text-foreground">{String(v)}</td>
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
                         </div>
-                      </div>
+                      </article>
                     );
                   })()
                 ) : (

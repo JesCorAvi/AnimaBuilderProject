@@ -51,23 +51,54 @@ export function AnimaBand({
   );
 }
 
+/** Título ligero de manual con filete horizontal fino de 1px (sin barra sólida). */
+export function AnimaRuleHeader({
+  title,
+  right,
+  book,
+  italic = false,
+  className,
+}: {
+  title: React.ReactNode;
+  right?: React.ReactNode;
+  book?: AnimaBook;
+  italic?: boolean;
+  className?: string;
+}) {
+  return (
+    <div data-book={book} className={cn('anima-rule-header', className)}>
+      <span className={cn(italic ? 'anima-rule-title-italic' : 'anima-rule-title', 'min-w-0 truncate')}>
+        {title}
+      </span>
+      {right && <div className="flex items-center gap-2 shrink-0 text-[11px]">{right}</div>}
+    </div>
+  );
+}
+
 /** Lámina / bloque con doble filete sutil de manual Anima. */
 export function AnimaPlate({
   book,
   title,
   right,
+  headerVariant = 'band',
   className,
   children,
 }: {
   book?: AnimaBook;
   title?: React.ReactNode;
   right?: React.ReactNode;
+  headerVariant?: 'band' | 'rule' | 'italic';
   className?: string;
   children: React.ReactNode;
 }) {
   return (
     <section data-book={book} className={cn('anima-plate overflow-hidden', className)}>
-      {title && <AnimaBand title={title} right={right} />}
+      {title &&
+        (headerVariant === 'band' ? (
+          <AnimaBand title={title} right={right} />
+        ) : (
+          <AnimaRuleHeader title={title} right={right} italic={headerVariant === 'italic'} />
+        ))}
       {children}
     </section>
   );

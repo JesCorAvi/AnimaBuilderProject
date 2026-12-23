@@ -193,18 +193,21 @@ export function VentajasElanView({
                           return (
                             <div key={`${don.fila}-${don.nombre}`} className="py-2.5 flex items-start justify-between gap-3">
                               <div className="space-y-0.5 min-w-0">
-                                <div className="flex flex-wrap items-center gap-1.5">
-                                  <strong className="text-xs text-foreground">{don.nombre}</strong>
-                                  <Badge variant={unlocked ? 'success' : 'danger'} className="text-[10px]">
-                                    Elan {don.elanMin}
-                                  </Badge>
-                                  <Badge variant="neutral" className="text-[10px]">Coste {don.coste}</Badge>
+                                <h4 className="font-display text-[13.5px] font-semibold text-foreground leading-tight" style={{ fontVariantCaps: 'small-caps', color: 'var(--book-accent)' }}>
+                                  {don.nombre}
+                                </h4>
+                                <div className="flex flex-wrap items-center gap-x-4 text-[11.5px] tabular-nums">
+                                  <span>
+                                    <strong>Elan mín.:</strong>{' '}
+                                    <span className={unlocked ? 'text-foreground' : 'text-danger font-semibold'}>{don.elanMin}</span>
+                                  </span>
+                                  <span><strong>Coste:</strong> {don.coste}</span>
                                 </div>
                                 {!active && !elig.available && (
                                   <p className="text-[10.5px] text-danger">{elig.reasons.join(' · ')}</p>
                                 )}
                                 {don.descripcion && (
-                                  <p className="text-[11px] text-muted leading-snug">{don.descripcion}</p>
+                                  <p className="font-display text-[12.5px] text-foreground/90 leading-snug">{don.descripcion}</p>
                                 )}
                               </div>
                               <Button

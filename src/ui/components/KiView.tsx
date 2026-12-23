@@ -46,7 +46,13 @@ export function KiView({
 }) {
   const updateActive = useCharacterStore((s) => s.updateActive);
   const { ki } = computed;
-  const [subTab, setSubTab] = React.useState<'resumen' | 'tecnicas'>('resumen');
+  const [subTab, setSubTab] = React.useState<'resumen' | 'escuelas' | 'tecnicas'>('resumen');
+  const [selectedSchool, setSelectedSchool] = React.useState<string>(
+    () =>
+      PRESET_KI_TECHNIQUES.escuelas.find((e) => e.toLowerCase().includes('meizo')) ??
+      PRESET_KI_TECHNIQUES.escuelas[0] ??
+      '',
+  );
   const [treeTab, setTreeTab] = React.useState<'ki' | 'nemesis'>('ki');
   const [kiPickerOpen, setKiPickerOpen] = React.useState(false);
   const [nemPickerOpen, setNemPickerOpen] = React.useState(false);
@@ -216,30 +222,93 @@ export function KiView({
     return { rawKi, rawMant, hasAny: Object.values(rawKi).some((v) => v > 0) };
   };
 
+  const formatKiItalicCost = (rawKi: Record<string, number>, rawMant: Record<string, number>) => {
+    const act = KI_STAT_KEYS.filter((st) => (rawKi[st] ?? 0) > 0).map((st) => `${st} ${rawKi[st]}`);
+    const mant = KI_STAT_KEYS.filter((st) => (rawMant[st] ?? 0) > 0).map((st) => `${st} ${rawMant[st]}`);
+    return {
+      actText: act.join('  '),
+      mantText: mant.join('  '),
+    };
+  };
+
+  const togglePresetTech = (def: (typeof PRESET_KI_TECHNIQUES.tecnicas)[number]) => {
+    updateActive((s) => {
+      const exists = s.ki.tecnicas.some(
+        (x) => x.nombre.trim().toLowerCase() === def.nombre.trim().toLowerCase(),
+      );
+      if (exists) {
+        return {
+          ...s,
+          ki: {
+            ...s.ki,
+            tecnicas: s.ki.tecnicas.filter(
+              (x) => x.nombre.trim().toLowerCase() !== def.nombre.trim().toLowerCase(),
+            ),
+          },
+        };
+      }
+      const nextTech: KiTechnique = {
+        id: `preset_${def.id}_${Date.now()}`,
+        nombre: def.nombre,
+        nivel: def.nivel,
+        escuela: def.escuela,
+        cmFijo: def.cm,
+        kiFijo: def.kiEstimado ?? 0,
+        descripcion: [
+          def.descripcion,
+          def.efectosTexto ? `Efectos: ${def.efectosTexto}` : '',
+          def.desventajasTexto ? `Desventajas: ${def.desventajasTexto}` : '',
+          def.kiTexto ? `Ki: ${def.kiTexto}` : '',
+        ]
+          .filter(Boolean)
+          .join(' · '),
+        mantenida: /mantenid/i.test(def.tipo + def.efectosTexto),
+        sostenimiento: 'Ninguno',
+        combinable: /combinable/i.test(def.efectosTexto + def.descripcion),
+        ataduraElemental: '',
+        efectos: [],
+        desventajas: [],
+        elementos: [],
+        reduccionCM: 0,
+        reduccionKi: 0,
+        kiDistribuido: def.kiPorStat,
+        kiMantDistribuido: def.kiMantPorStat,
+      };
+      return { ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, nextTech] } };
+    });
+  };
+
+  const schoolTechs = React.useMemo(
+    () => PRESET_KI_TECHNIQUES.tecnicas.filter((t) => t.escuela === selectedSchool),
+    [selectedSchool],
+  );
+  const schoolCmTotal = React.useMemo(
+    () => schoolTechs.reduce((acc, t) => acc + t.cm, 0),
+    [schoolTechs],
+  );
+
   const renderTechStatStrip = (techRaw?: KiTechnique) => {
     const { rawKi, rawMant, hasAny } = getTechKiBreakdown(techRaw);
     if (!hasAny) {
       return (
-        <div className="text-[10px] text-warning bg-warning-soft/50 rounded px-2 py-1">
+        <div className="text-[10px] text-warning bg-warning-soft/50 rounded-[2px] px-2 py-1">
           Sin desglose de Ki por característica asignado.
         </div>
       );
     }
     return (
-      <div className="grid grid-cols-6 gap-1 text-center text-[10px] tabular-nums">
+      <div className="grid grid-cols-6 gap-0.5 text-center text-[10px] tabular-nums border-y border-border/70 py-1">
         {KI_STAT_KEYS.map((st) => {
           const val = rawKi[st] ?? 0;
           const mant = rawMant[st] ?? 0;
           return (
             <div
               key={st}
-              className={`rounded border py-1 px-0.5 ${
-                val > 0 ? 'border-ki/40 bg-warning-soft/50 text-foreground' : 'border-border/60 bg-surface/50 text-muted'
-              }`}
+              className="px-0.5"
               title={mant > 0 ? `${st}: ${val} Ki (Mant. ${mant})` : `${st}: ${val} Ki`}
             >
-              <div className="text-[9px] font-bold text-muted">{st}</div>
-              <div className={`font-bold leading-tight ${val > 0 ? 'text-ki' : ''}`}>
+              <div className="text-[8.5px] font-mono text-muted">{st}</div>
+              <div className={`font-bold leading-tight ${val > 0 ? 'text-foreground' : 'text-muted/45'}`}>
                 {val > 0 ? val : '—'}
               </div>
               {mant > 0 && (
@@ -338,6 +407,7 @@ export function KiView({
         onChange={setSubTab}
         items={[
           { id: 'resumen', label: 'Dominios del Ki y Árboles', count: sheet.ki.habilidadesActivas.length + sheet.ki.nemesisActivas.length },
+          { id: 'escuelas', label: 'Escuelas y Técnicas', count: PRESET_KI_TECHNIQUES.total },
           { id: 'tecnicas', label: 'Creación de Técnicas', count: ki.tecnicas.length },
         ]}
       />
@@ -560,22 +630,32 @@ export function KiView({
                     Elige una de las <strong>{PRESET_KI_TECHNIQUES.total} técnicas oficiales</strong> ({PRESET_KI_TECHNIQUES.escuelas.length} escuelas de Core y Dominus Exxet) o crea una técnica personalizada.
                   </p>
                 ) : (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    {ki.tecnicas.map((t, idx) => (
-                      <div key={t.id} className="rounded-[3px] border border-border bg-surface-elevated/40 p-3 space-y-1.5">
-                        <div className="flex items-start justify-between gap-2">
-                          <div className="min-w-0">
-                            <strong className="text-xs text-foreground block truncate">{t.nombre}</strong>
-                            {sheet.ki.tecnicas[idx]?.escuela && (
-                              <span className="text-[10px] text-muted">{sheet.ki.tecnicas[idx].escuela}</span>
-                            )}
-                          </div>
-                          <div className="flex items-center gap-1 shrink-0">
-                            <Badge variant="ki" className="font-mono text-[10px]">Nv {t.nivel}</Badge>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-4">
+                    {ki.tecnicas.map((t, idx) => {
+                      const raw = sheet.ki.tecnicas[idx];
+                      const { rawKi, rawMant } = getTechKiBreakdown(raw);
+                      const { actText, mantText } = formatKiItalicCost(rawKi, rawMant);
+                      return (
+                        <article
+                          key={t.id}
+                          className="pb-3 border-b border-border/80 space-y-1.5 text-[12.5px] leading-[1.42]"
+                        >
+                          <div className="flex items-start justify-between gap-2">
+                            <div className="min-w-0">
+                              <h4 className="anima-tech-title truncate"><strong>{t.nombre}</strong></h4>
+                              <div className="text-[11.5px] tabular-nums flex flex-wrap gap-x-3 mt-0.5">
+                                <span><strong>Nivel:</strong> {t.nivel}</span>
+                                <span><strong>CM:</strong> {t.cmFinal}</span>
+                                <span><strong>Ki:</strong> {t.costeKiTotal}</span>
+                                {raw?.escuela && (
+                                  <span className="text-muted italic">{raw.escuela}</span>
+                                )}
+                              </div>
+                            </div>
                             <button
                               type="button"
                               aria-label={`Quitar técnica ${t.nombre}`}
-                              className="text-muted hover:text-danger cursor-pointer p-0.5"
+                              className="text-muted hover:text-danger cursor-pointer p-0.5 shrink-0"
                               onClick={() =>
                                 updateActive((s) => ({
                                   ...s,
@@ -583,27 +663,146 @@ export function KiView({
                                 }))
                               }
                             >
-                              <Trash2 className="h-3 w-3" aria-hidden="true" />
+                              <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                             </button>
                           </div>
-                        </div>
-                        <div className="grid grid-cols-3 gap-1 text-center text-[10px] tabular-nums bg-surface rounded border border-border py-1">
-                          <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
-                          <div><div className="text-muted">Ki Total</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
-                          <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>
-                        </div>
-                        {renderTechStatStrip(sheet.ki.tecnicas[idx])}
-                        {sheet.ki.tecnicas[idx]?.descripcion && (
-                          <p className="text-[11px] text-muted line-clamp-2">{sheet.ki.tecnicas[idx].descripcion}</p>
-                        )}
-                      </div>
-                    ))}
+                          {raw?.descripcion && (
+                            <p className="font-display text-[13px] text-foreground/92 line-clamp-3 leading-snug">
+                              {raw.descripcion}
+                            </p>
+                          )}
+                          {(actText || mantText) && (
+                            <div className="font-display italic font-bold text-[12.5px] text-foreground">
+                              {actText}
+                              {mantText ? ` · Mant.: ${mantText}` : ''}
+                            </div>
+                          )}
+                          {renderTechStatStrip(raw)}
+                        </article>
+                      );
+                    })}
                   </div>
                 )}
               </CardContent>
             </Card>
           </div>
         </div>
+      ) : subTab === 'escuelas' ? (
+        /* Vista editorial de Escuelas y Técnicas oficiales — calco exacto de "La Vía de Meizo" (Dominus Exxet) */
+        <Card className="overflow-hidden">
+          <div className="grid grid-cols-1 md:grid-cols-12 md:h-[min(74vh,48rem)] md:overflow-hidden">
+            {/* Índice de 22 escuelas oficiales */}
+            <aside className="md:col-span-4 lg:col-span-3 max-h-64 md:max-h-none md:h-full min-h-0 overflow-y-auto overscroll-contain border-b md:border-b-0 md:border-r border-border divide-y divide-border/60">
+              <div className="px-4 py-2 bg-surface-elevated/70 border-b border-border text-[11px] font-title font-semibold tracking-[0.04em] text-primary">
+                Escuelas Oficiales ({PRESET_KI_TECHNIQUES.escuelas.length})
+              </div>
+              {PRESET_KI_TECHNIQUES.escuelas.map((esc) => {
+                const count = PRESET_KI_TECHNIQUES.tecnicas.filter((t) => t.escuela === esc).length;
+                const active = esc === selectedSchool;
+                return (
+                  <button
+                    key={esc}
+                    type="button"
+                    onClick={() => setSelectedSchool(esc)}
+                    className={`w-full text-left px-4 py-2 flex items-center justify-between gap-2 text-[12.5px] cursor-pointer transition-colors ${
+                      active ? 'bg-primary-soft text-primary font-semibold' : 'text-foreground hover:bg-surface-elevated/70'
+                    }`}
+                  >
+                    <span className="font-display truncate">{esc}</span>
+                    <span className="text-[11px] font-mono text-muted tabular-nums shrink-0">{count}</span>
+                  </button>
+                );
+              })}
+            </aside>
+
+            {/* Lámina del manual: La Vía de Meizo / Ryukanzan / Shoryuzan */}
+            <div className="md:col-span-8 lg:col-span-9 md:h-full min-h-0 overflow-y-auto overscroll-contain px-6 py-5 sm:px-9 sm:py-6">
+              <div className="max-w-[66ch] space-y-5">
+                <header className="space-y-1.5 border-b border-primary/50 pb-3">
+                  <h2 className="anima-school-title">{selectedSchool}</h2>
+                  <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-[13px] tabular-nums text-foreground">
+                    <span><strong>Nº de Técnicas:</strong> {schoolTechs.length}</span>
+                    <span><strong>CM total:</strong> {schoolCmTotal}</span>
+                  </div>
+                </header>
+
+                <div className="space-y-6">
+                  {schoolTechs.map((t) => {
+                    const added = sheet.ki.tecnicas.some(
+                      (x) => x.nombre.trim().toLowerCase() === t.nombre.trim().toLowerCase(),
+                    );
+                    const { actText, mantText } = formatKiItalicCost(t.kiPorStat, t.kiMantPorStat);
+                    // Limpiar "Tipo: ..." o "Ventajas: ..." duplicados si vienen dentro de efectosTexto
+                    const rawEf = t.efectosTexto || '';
+                    const [efPart, afterVent] = rawEf.split(/\s*Ventajas:\s*/i);
+                    const cleanedEf = efPart.replace(/\s*Tipo:\s*[^.]+\.?\s*$/i, '').trim();
+                    const ventPart = afterVent ? afterVent.replace(/\s*Tipo:\s*[^.]+\.?\s*$/i, '').trim() : '';
+
+                    return (
+                      <article
+                        key={t.id}
+                        className="pb-4 border-b border-border/55 last:border-b-0 space-y-1 text-[13.5px] leading-[1.48]"
+                      >
+                        <div className="flex items-baseline justify-between gap-3">
+                          <h3 className="anima-tech-title">{t.nombre}</h3>
+                          <Button
+                            size="sm"
+                            variant={added ? 'secondary' : 'outline'}
+                            className="h-6 text-[11px] px-2 shrink-0"
+                            onClick={() => togglePresetTech(t)}
+                          >
+                            {added ? 'Quitar' : '+ Añadir'}
+                          </Button>
+                        </div>
+
+                        <div className="flex flex-wrap items-center gap-x-6 text-[13px] tabular-nums">
+                          <span><strong>Nivel:</strong> {t.nivel}</span>
+                          <span><strong>CM:</strong> {t.cm}</span>
+                        </div>
+
+                        <p className="font-display text-[14px] leading-[1.52] text-foreground pt-0.5">
+                          {t.descripcion}
+                        </p>
+
+                        {(actText || t.kiTexto || mantText) && (
+                          <div className="font-display italic font-bold text-[13.5px] text-foreground pt-0.5">
+                            {actText || t.kiTexto}
+                            {mantText ? `   Mant.: ${mantText}` : ''}
+                          </div>
+                        )}
+
+                        {cleanedEf && (
+                          <div className="font-display text-[13.5px] leading-[1.44]">
+                            <strong className="font-sans font-bold text-[12.5px]">Efectos:</strong> {cleanedEf}
+                          </div>
+                        )}
+                        {ventPart && (
+                          <div className="font-display text-[13.5px] leading-[1.44]">
+                            <strong className="font-sans font-bold text-[12.5px]">Ventajas:</strong> {ventPart}
+                          </div>
+                        )}
+                        {t.desventajasTexto && (
+                          <div className="font-display text-[13.5px] leading-[1.44]">
+                            <strong className="font-sans font-bold text-[12.5px]">Desventaja:</strong>{' '}
+                            <span className="italic">{t.desventajasTexto}</span>
+                          </div>
+                        )}
+                        {t.tipo && (
+                          <div className="font-display text-[13.5px] leading-[1.44]">
+                            <strong className="font-sans font-bold text-[12.5px]">Tipo:</strong> {t.tipo}.
+                          </div>
+                        )}
+                        <div className="text-[10.5px] text-muted italic pt-0.5">
+                          Fuente: {formatSourceBook(t.fuentePdf, t.paginaPdf)}
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+          </div>
+        </Card>
       ) : (
         /* SUB-PESTAÑA: Creación de Técnicas fiel a `09_Creación_de_Técnicas_p1.png` */
         <div className="space-y-5">
@@ -1032,40 +1231,53 @@ export function KiView({
               {ki.tecnicas.length === 0 ? (
                 <p className="text-sm text-muted">Aún no has creado ninguna técnica de Ki.</p>
               ) : (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                  {ki.tecnicas.map((t, idx) => (
-                    <div key={t.id} className="rounded-[3px] bg-surface-elevated/50 p-4 flex flex-col gap-2">
-                      <div className="flex items-start justify-between gap-2">
-                        <div className="flex flex-wrap items-center gap-1.5">
-                          <strong className="text-sm">{t.nombre}</strong>
-                          <Badge variant="ki">Nv {t.nivel}</Badge>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-5">
+                  {ki.tecnicas.map((t, idx) => {
+                    const raw = sheet.ki.tecnicas[idx];
+                    const { rawKi, rawMant } = getTechKiBreakdown(raw);
+                    const { actText, mantText } = formatKiItalicCost(rawKi, rawMant);
+                    return (
+                      <article key={t.id} className="pb-3.5 border-b border-border/80 flex flex-col gap-1.5 text-[13px]">
+                        <div className="flex items-start justify-between gap-2">
+                          <div>
+                            <h4 className="anima-tech-title"><strong>{t.nombre}</strong></h4>
+                            <div className="text-[12px] tabular-nums flex flex-wrap gap-x-4 mt-0.5">
+                              <span><strong>Nivel:</strong> {t.nivel}</span>
+                              <span><strong>CM:</strong> {t.cmFinal}</span>
+                              <span><strong>Ki:</strong> {t.costeKiTotal}</span>
+                              {t.mantenimiento > 0 && <span><strong>Mant.:</strong> {t.mantenimiento}</span>}
+                              {raw?.sostenimiento && raw.sostenimiento !== 'Ninguno' && (
+                                <span><strong>Sost.:</strong> {raw.sostenimiento}</span>
+                              )}
+                            </div>
+                          </div>
+                          <Button
+                            size="icon"
+                            variant="ghost"
+                            aria-label={`Eliminar técnica ${t.nombre}`}
+                            onClick={() =>
+                              updateActive((s) => ({
+                                ...s,
+                                ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
+                              }))
+                            }
+                          >
+                            <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                          </Button>
                         </div>
-                        <Button
-                          size="icon"
-                          variant="ghost"
-                          aria-label={`Eliminar técnica ${t.nombre}`}
-                          onClick={() =>
-                            updateActive((s) => ({
-                              ...s,
-                              ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
-                            }))
-                          }
-                        >
-                          <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                        </Button>
-                      </div>
-                      <div className="grid grid-cols-4 gap-1.5 text-center text-[10px] tabular-nums border-y border-border/80 py-1.5">
-                        <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
-                        <div><div className="text-muted">Ki Total</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
-                        <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>
-                        <div><div className="text-muted">Sost.</div><div className="font-bold">{sheet.ki.tecnicas[idx]?.sostenimiento ?? 'Ning.'}</div></div>
-                      </div>
-                      {renderTechStatStrip(sheet.ki.tecnicas[idx])}
-                      {sheet.ki.tecnicas[idx]?.descripcion && (
-                        <p className="text-xs text-muted">{sheet.ki.tecnicas[idx].descripcion}</p>
-                      )}
-                    </div>
-                  ))}
+                        {raw?.descripcion && (
+                          <p className="font-display text-[13.5px] text-foreground/92 leading-snug">{raw.descripcion}</p>
+                        )}
+                        {(actText || mantText) && (
+                          <div className="font-display italic font-bold text-[12.5px] text-foreground">
+                            {actText}
+                            {mantText ? ` · Mant.: ${mantText}` : ''}
+                          </div>
+                        )}
+                        {renderTechStatStrip(raw)}
+                      </article>
+                    );
+                  })}
                 </div>
               )}
             </CardContent>
@@ -1103,50 +1315,7 @@ export function KiView({
         onPick={(item) => {
           const def = PRESET_KI_TECHNIQUES.tecnicas.find((t) => t.id === item.id);
           if (!def) return;
-          updateActive((s) => {
-            const exists = s.ki.tecnicas.some(
-              (x) => x.nombre.trim().toLowerCase() === def.nombre.trim().toLowerCase(),
-            );
-            if (exists) {
-              return {
-                ...s,
-                ki: {
-                  ...s.ki,
-                  tecnicas: s.ki.tecnicas.filter(
-                    (x) => x.nombre.trim().toLowerCase() !== def.nombre.trim().toLowerCase(),
-                  ),
-                },
-              };
-            }
-            const nextTech: KiTechnique = {
-              id: `preset_${def.id}_${Date.now()}`,
-              nombre: def.nombre,
-              nivel: def.nivel,
-              escuela: def.escuela,
-              cmFijo: def.cm,
-              kiFijo: def.kiEstimado ?? 0,
-              descripcion: [
-                def.descripcion,
-                def.efectosTexto ? `Efectos: ${def.efectosTexto}` : '',
-                def.desventajasTexto ? `Desventajas: ${def.desventajasTexto}` : '',
-                def.kiTexto ? `Ki: ${def.kiTexto}` : '',
-              ]
-                .filter(Boolean)
-                .join(' · '),
-              mantenida: /mantenid/i.test(def.tipo + def.efectosTexto),
-              sostenimiento: 'Ninguno',
-              combinable: /combinable/i.test(def.efectosTexto + def.descripcion),
-              ataduraElemental: '',
-              efectos: [],
-              desventajas: [],
-              elementos: [],
-              reduccionCM: 0,
-              reduccionKi: 0,
-              kiDistribuido: def.kiPorStat,
-              kiMantDistribuido: def.kiMantPorStat,
-            };
-            return { ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, nextTech] } };
-          });
+          togglePresetTech(def);
         }}
       />
     </div>

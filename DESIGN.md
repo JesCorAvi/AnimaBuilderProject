@@ -18,37 +18,43 @@
 
 ## 2. Paletas Duales Muestreadas de los PDFs (WCAG AA)
 
-| Token | Claro (*Pergamino Core Exxet*) | Oscuro (*Grimorio Oscuro*) | Uso |
+| Token | Claro (*Pergamino Oficial*) | Oscuro (*Grimorio Nocturno*) | Uso |
 |---|---|---|---|
-| `--bg` | `#e7decb` (pergamino envejecido) | `#100e0c` (obsidiana cálida) | Mesa / lienzo exterior con viñeta sutil |
-| `--surface` | `#f7f1e2` (hoja de manual) | `#191613` (página de grimorio) | Láminas y bloques de ficha |
-| `--surface-elevated` | `#ede3cf` (franja arena) | `#221e1a` (elevación cálida) | Cebra de tabla y sub-cabeceras |
-| `--surface-muted` | `#dfd2b7` | `#2c2722` | Tracks y controles inactivos |
-| `--border-col` / `--border-strong-col` | `#c8b89a` / `#8e7959` | `#352f28` / `#5a4d3b` | Filetes sepia/tinta y marcos dobles |
-| `--fg` / `--muted-fg` | `#1d1814` / `#5c5042` | `#efe9dd` / `#a89e8e` | Tinta principal y metadatos |
-| `--primary` / `--primary-text` | `#7d2219` / `#7d2219` | `#c95a4b` / `#e28275` | Acento *Core Exxet* |
-| `--brass` | `#8f6c2e` | `#c49e58` | Oro viejo / bronce para marcos, rombos y SVG |
-| `--zebra` | `#ece2cd` | `#211d19` | Rayado sutil de tabla tipo manual |
+| `--bg` | `#e5d4b7` (pergamino envejecido cálido) | `#110e0b` (obsidiana cálida) | Mesa / lienzo exterior con textura SVG `feTurbulence` (~4,2 % / 2,5 %) |
+| `--surface` | `#f4e8d2` (hoja de manual) | `#1a1511` (página de grimorio) | Láminas y bloques de ficha |
+| `--surface-elevated` | `#ece0c7` (franja arena) | `#231c16` (elevación cálida) | Sub-cabeceras y controles |
+| `--surface-muted` | `#dfd0b1` | `#2d241c` | Tracks y controles inactivos |
+| `--border-col` / `--border-strong-col` | `#c6b593` / `#8d7554` | `#3a3025` / `#63513b` | Filetes sepia/tinta y marcos dobles |
+| `--fg` / `--muted-fg` | `#211b16` / `#5a4c3d` | `#f2e9d8` / `#b3a48e` | Tinta sepia profunda y metadatos |
+| `--primary` / `--primary-text` | `#993112` / `#8d2c10` | `#d26b46` / `#e68f6b` | Siena / teja quemado muestreado de *Tabla 2* y *Dominar la Vida* |
+| `--slate-tech` | `#526168` | `#9cb0b8` | Grafito-pizarra apagado para títulos de técnicas (*Ryukanzan*, *Shoryuzan*) |
+| `--brass` | `#947132` | `#c69f58` | Oro viejo / bronce para marcos, rombos y SVG |
+| `--zebra` | `#ddd5b6` | `#221d16` | Beige-oliva cálido alterno exacto de *Tabla 2* |
 
-### Bandas de cabecera por libro Exxet (texto marfil `#faf4e6`)
+### Bandas de cabecera por libro Exxet (texto marfil `#fbf4e4` con degradado vertical sutil)
 
 | Libro / Hoja | Claro | Oscuro |
 |---|---|---|
-| `core` (`Principal`, `Combate`, `PDs`, `Resumen`, `Dashboard`) | `#6e1f16` (carmesí *Core Exxet*) | `#451b16` (cuero carmesí) |
-| `dominus` (`Ki`, `Creación de Técnicas`) | `#6b3114` (bronce-bermellón *Dominus Exxet*) | `#3f2314` (bronce oscuro) |
-| `arcana` (`Místicos`, `Metamagia`, `Sheele`, `Grimorio`) | `#2b3154` (índigo tinta *Arcana Exxet*) | `#20243b` (noche índigo) |
-| `psychic` (`Psíquicos`, `Grimorio Psíquico`) | `#1b4a48` (verde pizarra psíquico) | `#16302f` (verdigrís oscuro) |
-| `elan` (`Elan`) | `#57411d` (oro viejo ceremonial) | `#362914` (cuero dorado) |
+| `core` (`Principal`, `Combate`, `PDs`, `Resumen`, `Dashboard`) | `#8c2d10` (`#a13a18`→`#76240c`, siena *Core Exxet*) | `#5e2412` (`#6f2c16`→`#4c1c0e`) |
+| `dominus` (`Ki`, `Escuelas`, `Creación de Técnicas`) | `#7a3513` (`#90421a`→`#64290e`) | `#522914` |
+| `arcana` (`Místicos`, `Metamagia`, `Sheele`, `Grimorio`) | `#2c3255` (`#38406b`→`#222744`) | `#232842` |
+| `psychic` (`Psíquicos`, `Grimorio Psíquico`) | `#1e4d49` (`#27625d`→`#163b38`) | `#183533` |
+| `elan` (`Elan`) | `#63481b` (`#7a5a23`→`#4e3814`) | `#423115` |
 
-**Regla de color semántico:** los valores normales van en tinta/marfil; modificadores y bonos en el acento del libro; el **rojo de alerta** se reserva exclusivamente a errores reales, penalizadores y excesos de PC/PD.
+**Regla de color semántico y densidad de bandas:** todas las cifras normales van en tinta/marfil (`--fg`), reservando el siena/alerta únicamente a títulos, etiquetas, penalizadores y errores/excesos reales. En `Principal` solo los 3 bloques mayores (`Características`, `Puntos de Creación`, `Habilidades Secundarias`) llevan barra sólida siena; los bloques secundarios y las 4 cajas de vitales usan **títulos en versalitas/cursiva siena con filete horizontal fino (`1px`)**.
 
 ---
 
 ## 3. Gramática Visual *Anima* (Primitivos)
 
 - **Láminas de manual (`.anima-plate`):** borde exterior `1px solid var(--border-strong-col)` + marco interior fino (`box-shadow: inset 0 0 0 1px var(--inner-frame)`) y esquinas secas (`2px`), sin sombras SaaS difusas ni `rounded-xl`.
-- **Cabeceras de bloque (`.anima-band`):** franja tintada con el color de su libro Exxet (`core`/`dominus`/`arcana`/`psychic`/`elan`), filete dorado inferior de `1px`, pequeño **rombo ornamental SVG (`◆`)** y título en serif editorial (`Cinzel` para títulos mayores / `Newsreader` para encabezados de bloque).
-- **Tablas tipo *Core/Arcana/Dominus Exxet* (`.anima-table`):** cabecera sólida en tono de libro con texto marfil (`#faf4e6`), filas alternas cebra (`--zebra`), filetes horizontales finos sepia y números siempre en `tabular-nums`.
+- **Textura pergamino offline:** capa fija `body::before` con SVG `feTurbulence` data-URI (`--parchment-grain`), oculta automáticamente en `@media print`.
+- **Cabeceras de bloque (`.anima-band` / `.anima-rule-header`):** franja tintada con degradado sutil y filete dorado inferior para bloques mayores, o título en versalitas/cursiva siena con filete fino `1px` para bloques secundarios y vitales.
+- **Entradas exactas de manual:**
+  - **Conjuros (`MagiaView`):** `.anima-entry-title` en siena + filete continuo, fila 3 columnas (`Nivel:` · `Acción:` · `Tipo:`), prosa `Efecto:`, tabla sin rejilla `.anima-book-table` (`Grado / Zeon / Int. R.`), líneas `Base..Arcano` y `Mantenimiento:` con *`Diario`* en cursiva.
+  - **Escuelas y Técnicas de Ki (`KiView`):** `.anima-school-title` siena versalitas (`Nº de Técnicas` / `CM total`) y `.anima-tech-title` pizarra-grafito versalitas, `Nivel` / `CM`, prosa, coste en negrita cursiva (`DES 4 POD 4`), `Efectos:`, `Ventajas:`, `Desventaja:`, `Tipo:`.
+  - **Resto de entradas (`Psíquicos`, `Ventajas`, `Elan`, `CatalogPickerModal`, inspectores SVG):** misma gramática tipográfica de título + filete fino y etiquetas en negrita sin cajas redundantes ni pills.
+- **Tablas tipo *Tabla 2* (`.anima-table` dentro de `@layer components`):** cabecera sólida con degradado sutil y texto marfil, filas cebra beige-oliva (`#ddd5b6`), y especificidad compatible con utilidades `text-right` / `text-center` de Tailwind v4.
 - **Separadores de capítulo (`.anima-rule-diamond`):** línea horizontal `1px` con rombo central dorado/sepia (SVG minimalista).
 - **Desglose transparente:** el **propio valor numérico** dispara `BreakdownTip` (sin columna de iconos `(i)`).
 
