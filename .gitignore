@@ -3,6 +3,8 @@ dist/
 .venv/
 tmp/
 referencia/
+public/templates/*.xlsm
+tmp_export_audit/
 .agents/
 skills-lock.json
 *.log

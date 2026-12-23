@@ -95,6 +95,12 @@ export function computeSecondarySkills(
   const modATA = opts.modATA ?? 0;
   const modFisico = opts.modFisico ?? 0;
   const hasConTodasMaterias = hasAdv(sheet.ventajas, 'Con. de todas las materias');
+  const hasSentidosAgudos = hasAdv(sheet.ventajas, 'Sentidos agudos');
+  const sentidosAgudosBonus = hasSentidosAgudos
+    ? sheet.general.raza === 'Tuan Dalyr'
+      ? 80
+      : 50
+    : 0;
   const modFisicoSkills = new Set(['Acrobacias', 'Atletismo', 'Montar', 'Nadar', 'Trepar', 'Saltar', 'Pilotar']);
   const penNatSkills = new Set(['Acrobacias', 'Atletismo', 'Trepar', 'Saltar', 'P. Fuerza', 'Ocultarse', 'Baile']);
 
@@ -167,6 +173,9 @@ export function computeSecondarySkills(
       sheet.general.aplicarRaicesCulturales === 'Como base (No oficial)' ? bonoRaizCultural : 0;
 
     const bonoEspecial = (sheet.bonoEspSecundarias[def.nombre] ?? 0) + rcAppliedAsSpecial;
+    // PDs!AD143:AD144: ventaja "Sentidos agudos" (+50 Advertir/Buscar, +80 para Tuan Dalyr)
+    const bonoSentidos =
+      def.nombre === 'Advertir' || def.nombre === 'Buscar' ? sentidosAgudosBonus : 0;
 
     // Penalizador por equipo / armadura / yelmo (Principal!O22:O77)
     let penalizadorEquipo = 0;
@@ -193,6 +202,7 @@ export function computeSecondarySkills(
       bonoCaracTotal +
       bonoCatConNovel +
       bonoEspecial +
+      bonoSentidos +
       specBonus +
       unskilledPen +
       modATA +
@@ -217,6 +227,7 @@ export function computeSecondarySkills(
         ? [{ label: `Hab. natural (${habNatCount}×)`, value: bonoHabNatural, source: `PDs!X${def.filaPDs}` }]
         : []),
       ...(bonoEspecial !== 0 ? [{ label: 'Especial / RC', value: bonoEspecial, source: `PDs!Z${def.filaPDs}` }] : []),
+      ...(bonoSentidos !== 0 ? [{ label: 'Sentidos agudos', value: bonoSentidos, source: `PDs!AD${def.filaPDs}` }] : []),
       ...(specBonus !== 0 ? [{ label: `Especialidad (${specText})`, value: specBonus, source: `PDs!I${def.filaPDs}` }] : []),
       ...(unskilledPen !== 0 ? [{ label: 'Sin entrenar (<5 base)', value: unskilledPen, source: `PDs!AA${def.filaPDs}` }] : []),
       ...(penalizadorEquipo !== 0

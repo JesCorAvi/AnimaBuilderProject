@@ -5,6 +5,7 @@ import {
   Brain,
   Check,
   Download,
+  FileSpreadsheet,
   Flame,
   Info,
   Monitor,
@@ -29,6 +30,12 @@ import {
 import type { AnimaBook } from '@/ui/primitives/AnimaOrnament';
 import { Button } from '@/ui/primitives/ui';
 import { ValidationPanel } from '@/ui/components/ValidationPanel';
+import {
+  runXlsmExport,
+  saveTemplateAndExport,
+  XlsmExportDialog,
+  type XlsmExportOutcome,
+} from '@/ui/components/XlsmExportDialog';
 import { DashboardView } from '@/ui/components/DashboardView';
 import { PrincipalView } from '@/ui/components/PrincipalView';
 
@@ -110,6 +117,11 @@ export function App() {
   const setDisclaimerOpen = useCharacterStore((s) => s.setDisclaimerOpen);
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const activeSheet = useCharacterStore(selectActiveSheet);
+  const [xlsmModal, setXlsmModal] = React.useState<{
+    mode: 'missing-template' | 'done';
+    outcome: XlsmExportOutcome | null;
+  } | null>(null);
+  const [xlsmExporting, setXlsmExporting] = React.useState(false);
   const computed = React.useMemo(() => (activeSheet ? computeCached(activeSheet) : null), [activeSheet]);
   const validationReport = React.useMemo(
     () => (activeSheet && computed ? validateCharacterRules(activeSheet, computed) : null),
@@ -135,6 +147,21 @@ export function App() {
     a.download = `${(activeSheet.general.nombre || 'personaje').replace(/[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ_-]+/g, '_')}.anima.json`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 500);
+  };
+
+  const handleExportXlsm = async () => {
+    if (!activeSheet || xlsmExporting) return;
+    setXlsmExporting(true);
+    try {
+      const outcome = await runXlsmExport(activeSheet);
+      if (!outcome) {
+        setXlsmModal({ mode: 'missing-template', outcome: null });
+      } else {
+        setXlsmModal({ mode: 'done', outcome });
+      }
+    } finally {
+      setXlsmExporting(false);
+    }
   };
 
   if (!initialized) {
@@ -251,6 +278,17 @@ export function App() {
             )}
             {inSheet && (
               <>
+                <Button
+                  size="icon"
+                  variant="ghost"
+                  className="hidden sm:inline-flex"
+                  onClick={() => void handleExportXlsm()}
+                  disabled={xlsmExporting}
+                  aria-label="Exportar .xlsm"
+                  title="Exportar Excel (.xlsm)"
+                >
+                  <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
+                </Button>
                 <Button
                   size="icon"
                   variant="ghost"
@@ -414,6 +452,20 @@ export function App() {
         {wizardOpen && <CharacterWizardDialog open={wizardOpen} onClose={() => setWizardOpen(false)} />}
         {disclaimerOpen && <DisclaimerDialog open={disclaimerOpen} onClose={() => setDisclaimerOpen(false)} />}
       </React.Suspense>
+
+      {xlsmModal && activeSheet && (
+        <XlsmExportDialog
+          open
+          mode={xlsmModal.mode}
+          characterName={activeSheet.general.nombre}
+          outcome={xlsmModal.outcome}
+          onClose={() => setXlsmModal(null)}
+          onTemplateSelected={async (file) => {
+            const outcome = await saveTemplateAndExport(file, activeSheet);
+            setXlsmModal({ mode: 'done', outcome });
+          }}
+        />
+      )}
     </div>
   );
 }

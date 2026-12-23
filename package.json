@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "verify:phase3": "tsx scripts/verify_phase3.ts"
+    "verify:phase3": "tsx scripts/verify_phase3.ts",
+    "setup:template": "node scripts/setup_template.mjs"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.4.6",

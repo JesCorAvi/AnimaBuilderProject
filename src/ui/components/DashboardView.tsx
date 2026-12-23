@@ -15,6 +15,12 @@ import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
 import { pluralEs } from '@/ui/lib/formatSource';
 import { XlsmImportDialog } from '@/ui/components/XlsmImportDialog';
+import {
+  runXlsmExport,
+  saveTemplateAndExport,
+  XlsmExportDialog,
+  type XlsmExportOutcome,
+} from '@/ui/components/XlsmExportDialog';
 import { Button, Card, CardContent, Input } from '@/ui/primitives/ui';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 
@@ -44,6 +50,11 @@ export function DashboardView() {
   const [confirmDeleteId, setConfirmDeleteId] = React.useState<string | null>(null);
   const [pendingXlsm, setPendingXlsm] = React.useState<XlsmImportResult | null>(null);
   const [xlsmLoading, setXlsmLoading] = React.useState(false);
+  const [exportModal, setExportModal] = React.useState<{
+    sheet: (typeof characters)[number];
+    mode: 'missing-template' | 'done';
+    outcome: XlsmExportOutcome | null;
+  } | null>(null);
   const [isDragging, setIsDragging] = React.useState(false);
   const dragDepthRef = React.useRef(0);
   const fileRef = React.useRef<HTMLInputElement>(null);
@@ -376,6 +387,24 @@ export function DashboardView() {
                       <Button
                         size="icon"
                         variant="ghost"
+                        title="Exportar Excel (.xlsm)"
+                        aria-label={`Exportar ${pj.general.nombre} a Excel (.xlsm)`}
+                        onClick={() => {
+                          void (async () => {
+                            const outcome = await runXlsmExport(pj);
+                            if (!outcome) {
+                              setExportModal({ sheet: pj, mode: 'missing-template', outcome: null });
+                            } else {
+                              setExportModal({ sheet: pj, mode: 'done', outcome });
+                            }
+                          })();
+                        }}
+                      >
+                        <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
                         title="Exportar JSON"
                         aria-label={`Exportar ${pj.general.nombre} a JSON`}
                         onClick={() => {
@@ -415,6 +444,20 @@ export function DashboardView() {
           setPendingXlsm(null);
         }}
       />
+
+      {exportModal && (
+        <XlsmExportDialog
+          open={Boolean(exportModal)}
+          mode={exportModal.mode}
+          characterName={exportModal.sheet.general.nombre}
+          outcome={exportModal.outcome}
+          onClose={() => setExportModal(null)}
+          onTemplateSelected={async (file) => {
+            const outcome = await saveTemplateAndExport(file, exportModal.sheet);
+            setExportModal({ sheet: exportModal.sheet, mode: 'done', outcome });
+          }}
+        />
+      )}
 
       <ModalDialog
         open={Boolean(deleteTarget)}

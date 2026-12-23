@@ -1,9 +1,15 @@
 import * as React from 'react';
-import { BookOpen, Download, Printer, ScrollText } from 'lucide-react';
+import { BookOpen, Download, FileSpreadsheet, Printer, ScrollText } from 'lucide-react';
 import { ADVANTAGES_DATA, CORE_TABLES } from '@/data';
 import { STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { InventarioView } from '@/ui/components/InventarioView';
+import {
+  runXlsmExport,
+  saveTemplateAndExport,
+  XlsmExportDialog,
+  type XlsmExportOutcome,
+} from '@/ui/components/XlsmExportDialog';
 import { StatCard, SubTabs } from '@/ui/primitives/Layout';
 import {
   Badge,
@@ -32,6 +38,11 @@ export function ResumenGeneralView({
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const [subTab, setSubTab] = React.useState<'resumen' | 'equipo' | 'notas'>('resumen');
   const [newLang, setNewLang] = React.useState('');
+  const [xlsmModal, setXlsmModal] = React.useState<{
+    mode: 'missing-template' | 'done';
+    outcome: XlsmExportOutcome | null;
+  } | null>(null);
+  const [xlsmExporting, setXlsmExporting] = React.useState(false);
 
   const handleExport = () => {
     const raw = exportActiveJson();
@@ -45,6 +56,21 @@ export function ResumenGeneralView({
     setTimeout(() => URL.revokeObjectURL(url), 500);
   };
 
+  const handleExportXlsm = async () => {
+    if (xlsmExporting) return;
+    setXlsmExporting(true);
+    try {
+      const outcome = await runXlsmExport(sheet);
+      if (!outcome) {
+        setXlsmModal({ mode: 'missing-template', outcome: null });
+      } else {
+        setXlsmModal({ mode: 'done', outcome });
+      }
+    } finally {
+      setXlsmExporting(false);
+    }
+  };
+
   return (
     <div className="space-y-4">
       <SectionTitle
@@ -53,6 +79,15 @@ export function ResumenGeneralView({
         meta="Vista ejecutiva, equipo, monedas, idiomas y notas"
         actions={
           <>
+            <Button
+              variant="outline"
+              size="sm"
+              disabled={xlsmExporting}
+              onClick={() => void handleExportXlsm()}
+            >
+              <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
+              {xlsmExporting ? 'Exportando…' : 'Exportar .xlsm'}
+            </Button>
             <Button variant="outline" size="sm" onClick={handleExport}>
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               Exportar JSON
@@ -333,6 +368,19 @@ export function ResumenGeneralView({
             </CardContent>
           </Card>
         </div>
+      )}
+      {xlsmModal && (
+        <XlsmExportDialog
+          open
+          mode={xlsmModal.mode}
+          characterName={sheet.general.nombre}
+          outcome={xlsmModal.outcome}
+          onClose={() => setXlsmModal(null)}
+          onTemplateSelected={async (file) => {
+            const outcome = await saveTemplateAndExport(file, sheet);
+            setXlsmModal({ mode: 'done', outcome });
+          }}
+        />
       )}
     </div>
   );
