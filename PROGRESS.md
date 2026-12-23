@@ -1,7 +1,7 @@
 # PROGRESS.md — Estado de Ejecución Autónoma
 
-- **Fase actual:** COMPLETADO (Fases 0–6 + Rediseño UI/UX + Fases A–F + Auditoría de Prerrequisitos en 3 Pasadas + Emulación Visual y Estructural completa de las 17 hojas Excel)
-- **Último hito completado:** Inspección visual de las 17 hojas de `Ficha Anima v8.7.0.xlsm` (`EXCEL_VISUAL_BLUEPRINT.md`), reconstrucción visual de todos los apartados (`Principal`, `PDs`, `Combate`, `Ki`/`Creación de Técnicas`, `Místicos`, `Metamagia` 68 esferas SVG, `Sheele` 3 columnas, `Grimorio`, `Psíquicos`, `Elan`, `Resumen`), lienzo reutilizable `InteractiveTreeCanvas` (`KiTreeSvg`, `MetamagiaTreeSvg`), auditoría visual iterativa Playwright en escritorio (claro/oscuro) y móvil `390×844`, E2E ampliado (`visual_trees.spec.ts` — 4/4 verdes), `51/51` Vitest, `157/157` paridad, SHA-256 intacto e informe [VISUAL_PARITY_REPORT.md](docs/VISUAL_PARITY_REPORT.md).
+- **Fase actual:** COMPLETADO (Fases 0–6 + Rediseño UI/UX + Fases A–F + Auditoría de Prerrequisitos en 3 Pasadas + Emulación Visual 17 hojas + Técnicas Ki 127 + Orden exacto PDs + Grimorio Nv 100 + Gobernanza Skills / `DESIGN.md` + Pulido Anti-IA y Code-Splitting Vite 8)
+- **Último hito completado:** Integración de las 7 skills en [AGENTS.md](AGENTS.md) y creación de [DESIGN.md](DESIGN.md); pasada de pulido visual/interacción (`@starting-style`, `--ease-out`/`--ease-drawer`, `active:scale-[0.97]`, `prefers-reduced-motion`, cero glassmorphism decorativo, reducción de cajas anidadas en `AdvantageBrowserPanel`/`CombateView`/`MagiaView`/`KiView`/`PsiquicosView`/`CharacterWizardDialog`, limpieza de nombres PDF crudos vía `formatSourceBook` y plurales en español); optimización cliente (selectores granulares Zustand en las 7 vistas principales, `useDeferredValue`, `content-visibility: auto`, `React.lazy` + `Suspense` con skeleton y `codeSplitting` en `vite.config.ts`: chunk principal `2,461 kB → 236 kB` sin warnings).
 - **Siguiente paso exacto:** Ejecutar `npm run dev` para usar la aplicación.
 
 ## Checklist de Fases
@@ -19,3 +19,5 @@
 - [x] Pasada 2: Auditoría cruzada independiente de las 23 hojas (`docs/GAPS_PASS2.md`, 12 brechas adicionales cerradas)
 - [x] Pasada 3: Suite adversarial negativa (`tests/prerequisites_and_rules.test.ts`), E2E (`tests/e2e/prerequisites_audit.spec.ts`), `157/157` paridad, SHA-256 intacto y `docs/PREREQUISITES_AND_GAPS_AUDIT.md`
 - [x] Emulación visual y estructural completa de las 17 hojas (`docs/EXCEL_VISUAL_BLUEPRINT.md`, árboles SVG `Ki`/`Némesis`/`Metamagia`, auditoría visual iterativa Playwright, `tests/e2e/visual_trees.spec.ts` y `docs/VISUAL_PARITY_REPORT.md`)
+- [x] 127 técnicas oficiales de Ki con desglose por característica (`AGI..VOL` + `M:X`), orden exacto de `PDs` (`bd4df24`), scroll real de Grimorios hasta Nv 100 (`202b078`) y consolidación de contexto `AGENTS.md` + `GEMINI.md` + `.agent/rules/project-context.md` (`0fbe01c`)
+- [x] Integración de 7 skills (`AGENTS.md` + `DESIGN.md`), pulido anti-IA/interacción (`emil-design-eng` + `impeccable`) y optimización cliente (`vercel-react-best-practices`: selectores Zustand, `useDeferredValue`, `content-visibility`, `React.lazy`, `codeSplitting` Vite 8)

@@ -18,6 +18,7 @@ import {
   type StatKey,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { pluralEs } from '@/ui/lib/formatSource';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
 import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
@@ -67,7 +68,8 @@ export function PrincipalView({
   sheet: CharacterSheet;
   computed: ComputedCharacter;
 }) {
-  const { updateActive, levelUpActive } = useCharacterStore();
+  const updateActive = useCharacterStore((s) => s.updateActive);
+  const levelUpActive = useCharacterStore((s) => s.levelUpActive);
   const [identityDrawerOpen, setIdentityDrawerOpen] = React.useState(false);
   const [editingStat, setEditingStat] = React.useState<StatKey | null>(null);
   const [vitalsDrawerOpen, setVitalsDrawerOpen] = React.useState(false);
@@ -77,8 +79,8 @@ export function PrincipalView({
   const [creaturePickerMode, setCreaturePickerMode] = React.useState<'esencial' | 'poder' | null>(null);
   const imgRef = React.useRef<HTMLInputElement>(null);
 
-  const baseRaces = RACES.filter((r) => !r.esNephilim);
-  const nephilimRaces = RACES.filter((r) => r.esNephilim);
+  const baseRaces = React.useMemo(() => RACES.filter((r) => !r.esNephilim), []);
+  const nephilimRaces = React.useMemo(() => RACES.filter((r) => r.esNephilim), []);
 
   const legacyItems = React.useMemo<CatalogItem[]>(
     () =>
@@ -162,7 +164,7 @@ export function PrincipalView({
           <AlertTriangle className="h-4 w-4 text-warning shrink-0 mt-0.5" aria-hidden="true" />
           <div className="text-xs text-foreground space-y-1 min-w-0">
             <div className="font-semibold text-warning">
-              {computed.warnings.length} aviso(s) de reglas activo(s)
+              {pluralEs(computed.warnings.length, 'aviso de reglas activo', 'avisos de reglas activos')}
             </div>
             <div className="flex flex-wrap gap-x-4 gap-y-1 text-foreground/85">
               {computed.warnings.slice(0, 4).map((w) => (

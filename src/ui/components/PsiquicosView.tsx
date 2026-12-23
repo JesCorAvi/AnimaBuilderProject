@@ -64,8 +64,9 @@ export function PsiquicosView({
 
   const psiAccess = hasPsychicAccess(sheet);
 
+  const deferredQuery = React.useDeferredValue(query);
   const filteredPowers = React.useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = deferredQuery.trim().toLowerCase();
     return PSYCHIC_DATA.poderes.filter((p) => {
       if (discFilter !== 'Todas' && p.disciplina !== discFilter) return false;
       if (onlyAvailable && !sheet.psiquicos.poderes.some((x) => x.nombre === p.nombre)) {
@@ -74,7 +75,7 @@ export function PsiquicosView({
       if (!q) return true;
       return `${p.nombre} ${p.disciplina} ${p.descripcionPdf ?? ''}`.toLowerCase().includes(q);
     });
-  }, [query, discFilter, onlyAvailable, sheet, computed]);
+  }, [deferredQuery, discFilter, onlyAvailable, sheet, computed]);
 
   const selectedPower =
     filteredPowers.find((p) => `${p.fila}-${p.nombre}` === selectedPowerKey) ??
@@ -492,7 +493,7 @@ export function PsiquicosView({
                       key={key}
                       type="button"
                       onClick={() => setSelectedPowerKey(key)}
-                      className={`w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-colors ${
+                      className={`content-auto w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-[background-color,color] duration-120 ${
                         isSelected ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
                       }`}
                     >
@@ -519,7 +520,7 @@ export function PsiquicosView({
                     const elig = checkPsychicPowerEligibility(selectedPower.nombre, sheet, computed);
                     const canToggle = isKnown || elig.available || sheet.permitirOmitirRequisitos;
                     return (
-                      <div className="rounded-xl border border-psychic/30 bg-surface-elevated/30 p-4 space-y-3">
+                      <div className="space-y-4">
                         <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3">
                           <div>
                             <h3 className="text-lg font-bold text-foreground font-display">{selectedPower.nombre}</h3>

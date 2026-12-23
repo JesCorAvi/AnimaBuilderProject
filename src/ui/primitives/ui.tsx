@@ -3,7 +3,7 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/lib/utils';
 
 export const buttonVariants = cva(
-  'inline-flex items-center justify-center gap-2 rounded-lg text-sm font-medium transition-colors cursor-pointer disabled:pointer-events-none disabled:opacity-45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap',
+  'inline-flex items-center justify-center gap-2 rounded-lg text-sm font-medium transition-[background-color,border-color,color,opacity,transform] duration-150 ease-[var(--ease-out)] active:scale-[0.97] cursor-pointer disabled:pointer-events-none disabled:opacity-45 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap',
   {
     variants: {
       variant: {
@@ -203,7 +203,7 @@ export function ProgressBar({
       aria-valuemax={Math.max(1, Math.round(max))}
     >
       <div
-        className={cn('h-full rounded-full transition-[width] duration-200', colorMap[tone])}
+        className={cn('h-full rounded-full transition-[width] duration-200 ease-[var(--ease-out)]', colorMap[tone])}
         style={{ width: `${pct}%` }}
       />
     </div>
@@ -233,7 +233,7 @@ export function ToggleSwitch({
         onChange={(e) => onChange(e.target.checked)}
         className="sr-only peer"
       />
-      <span className="pointer-events-none relative h-5 w-9 rounded-full bg-surface-muted border border-border-strong transition-colors peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-primary after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:h-3.5 after:w-3.5 after:rounded-full after:bg-white after:shadow after:transition-transform peer-checked:after:translate-x-4" />
+      <span className="pointer-events-none relative h-5 w-9 rounded-full bg-surface-muted border border-border-strong transition-[background-color,border-color] duration-150 peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-primary after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:h-3.5 after:w-3.5 after:rounded-full after:bg-white after:shadow after:transition-transform after:duration-150 after:ease-[var(--ease-out)] peer-checked:after:translate-x-4" />
       <span className="text-foreground font-medium">{label}</span>
     </label>
   );

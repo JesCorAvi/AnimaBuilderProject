@@ -22,7 +22,10 @@ export function ModoPartidaView({
   sheet: CharacterSheet;
   computed: ComputedCharacter;
 }) {
-  const { updateActive, rollAnimaDice, diceLog, clearDiceLog } = useCharacterStore();
+  const updateActive = useCharacterStore((s) => s.updateActive);
+  const rollAnimaDice = useCharacterStore((s) => s.rollAnimaDice);
+  const diceLog = useCharacterStore((s) => s.diceLog);
+  const clearDiceLog = useCharacterStore((s) => s.clearDiceLog);
   const [deltaPV, setDeltaPV] = React.useState(10);
 
   const pvMax = computed.char.pv.total;

@@ -85,7 +85,7 @@ test.describe('Fase E — Auditoría Integral UI + Importador .xlsm + Ventajas/D
 
     // Filtrar por categoría oficial, volver a Todas y añadir Don (en Excel es tipo Comunes)
     await page.getByRole('button', { name: 'Místicas / Con Don', exact: true }).click();
-    await expect(page.getByText('36 rasgo(s)')).toBeVisible();
+    await expect(page.getByText('36 rasgos')).toBeVisible();
     await page.getByRole('button', { name: 'Todas', exact: true }).click();
     await page.getByPlaceholder(/Buscar ventaja/).fill('Don');
     await page.getByRole('button', { name: 'Añadir Don', exact: true }).first().click();

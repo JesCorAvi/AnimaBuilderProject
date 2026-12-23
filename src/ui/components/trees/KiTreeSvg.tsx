@@ -161,7 +161,8 @@ export function KiTreeSvg({
   const selectedElig = selectedNode ? eligMap.get(selectedNode.nombre) : undefined;
   const selectedActive = selectedNode ? activeSet.has(selectedNode.nombre) : false;
 
-  const q = query.trim().toLowerCase();
+  const deferredQuery = React.useDeferredValue(query);
+  const q = deferredQuery.trim().toLowerCase();
   const matches = (name: string) => !q || name.toLowerCase().includes(q);
 
   const accentVar = variant === 'ki' ? 'var(--ki-col)' : 'var(--danger)';
@@ -338,7 +339,7 @@ export function KiTreeSvg({
                       ) : null}
                       <span
                         className={`truncate ${
-                          isActive ? 'font-bold text-foreground' : isAvail ? 'font-medium text-foreground' : 'text-muted'
+                          isActive ? 'font-bold text-foreground' : isAvail ? 'font-medium text-foreground' : 'text-foreground/70'
                         }`}
                       >
                         {node.nombre}
@@ -368,7 +369,7 @@ export function KiTreeSvg({
                       type="button"
                       onClick={() => setSelectedName(node.nombre)}
                       style={{ paddingLeft: `${12 + node.depth * 18}px` }}
-                      className={`w-full pr-3 py-2 flex items-center justify-between gap-2 text-left text-xs cursor-pointer transition-colors ${
+                      className={`content-auto w-full pr-3 py-2 flex items-center justify-between gap-2 text-left text-xs cursor-pointer transition-[background-color,color] duration-120 ${
                         selectedNode?.nombre === node.nombre ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
                       }`}
                     >

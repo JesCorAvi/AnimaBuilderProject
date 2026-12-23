@@ -13,6 +13,7 @@ import {
   type KiTechnique,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { formatSourceBook } from '@/ui/lib/formatSource';
 import { KiTreeSvg } from '@/ui/components/trees/KiTreeSvg';
 import {
   CatalogPickerModal,
@@ -135,7 +136,7 @@ export function KiView({
             ...(t.efectosTexto ? [{ label: 'Efectos', value: t.efectosTexto }] : []),
             ...(t.desventajasTexto ? [{ label: 'Desventajas', value: t.desventajasTexto }] : []),
           ],
-          description: `${t.descripcion}\n\nFuente: ${t.fuentePdf} (pág. ${t.paginaPdf})`,
+          description: `${t.descripcion}\n\nFuente: ${formatSourceBook(t.fuentePdf, t.paginaPdf)}`,
           isAdded: added,
           actionLabel: added ? 'Quitar técnica' : 'Añadir técnica oficial',
         };
@@ -1033,7 +1034,7 @@ export function KiView({
               ) : (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {ki.tecnicas.map((t, idx) => (
-                    <div key={t.id} className="rounded-xl border border-border bg-surface-elevated/35 p-4 flex flex-col gap-2">
+                    <div key={t.id} className="rounded-lg bg-surface-elevated/50 p-4 flex flex-col gap-2">
                       <div className="flex items-start justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <strong className="text-sm">{t.nombre}</strong>
@@ -1053,7 +1054,7 @@ export function KiView({
                           <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
                         </Button>
                       </div>
-                      <div className="grid grid-cols-4 gap-1.5 text-center text-[10px] tabular-nums bg-surface rounded-lg border border-border py-1.5">
+                      <div className="grid grid-cols-4 gap-1.5 text-center text-[10px] tabular-nums border-y border-border/80 py-1.5">
                         <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
                         <div><div className="text-muted">Ki Total</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
                         <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>

@@ -18,7 +18,8 @@ export function ValidationPanel({
 }) {
   const [open, setOpen] = React.useState(false);
   const toggleId = React.useId();
-  const { setActiveTab, updateActive } = useCharacterStore();
+  const setActiveTab = useCharacterStore((s) => s.setActiveTab);
+  const updateActive = useCharacterStore((s) => s.updateActive);
 
   const errCount = report.errors.length;
   const warnCount = report.warnings.length;

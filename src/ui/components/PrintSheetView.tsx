@@ -12,7 +12,9 @@ export function PrintSheetView({
   sheet: CharacterSheet;
   computed: ComputedCharacter;
 }) {
-  const { updateActive, printMode, setPrintMode } = useCharacterStore();
+  const updateActive = useCharacterStore((s) => s.updateActive);
+  const printMode = useCharacterStore((s) => s.printMode);
+  const setPrintMode = useCharacterStore((s) => s.setPrintMode);
   const prefs = sheet.preferencias;
 
   return (

@@ -142,7 +142,7 @@ export function StatCard({
   return (
     <div
       className={cn(
-        'rounded-xl border border-border bg-surface p-4 card-shadow transition-colors flex flex-col justify-between gap-1',
+        'rounded-xl border border-border bg-surface p-4 card-shadow transition-[border-color,background-color] duration-150 flex flex-col justify-between gap-1',
         onClick && 'hover:border-border-strong',
         className,
       )}
@@ -157,7 +157,7 @@ export function StatCard({
         <button
           type="button"
           onClick={onClick}
-          className="text-left w-full cursor-pointer rounded focus-visible:outline-2 focus-visible:outline-primary"
+          className="text-left w-full cursor-pointer rounded active:scale-[0.99] transition-transform duration-120 ease-[var(--ease-out)] focus-visible:outline-2 focus-visible:outline-primary"
         >
           <div className={cn('text-2xl font-bold tabular-nums leading-tight', valueTone[tone])}>
             {value}
@@ -210,7 +210,7 @@ export function CollapsibleSection({
           type="button"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
-          className="flex items-center gap-2.5 text-left min-w-0 flex-1 cursor-pointer group"
+          className="flex items-center gap-2.5 text-left min-w-44 flex-1 cursor-pointer group"
         >
           <ChevronDown
             className={cn(
@@ -436,7 +436,7 @@ export function CatalogPickerModal({
                     type="button"
                     onClick={() => setSelectedId(item.id)}
                     className={cn(
-                      'w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-colors',
+                      'content-auto w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-[background-color,color] duration-120',
                       isActive ? 'bg-primary-soft' : 'hover:bg-surface-elevated',
                       locked && 'opacity-70',
                     )}

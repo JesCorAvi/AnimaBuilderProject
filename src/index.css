@@ -161,6 +161,17 @@
 
   accent-color: var(--primary);
   scrollbar-color: var(--border-strong-col) transparent;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+::selection {
+  background-color: var(--primary-soft);
+  color: var(--primary);
+}
+
+a {
+  text-underline-offset: 0.2em;
 }
 
 html,
@@ -186,6 +197,14 @@ dialog.modal-dialog:modal {
   width: 100%;
   margin: auto;
   padding: 0;
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 180ms var(--ease-out), transform 200ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.96);
+  }
 }
 
 dialog.modal-dialog.modal-dialog-wide:modal {
@@ -210,6 +229,12 @@ dialog.slide-drawer:modal {
   max-height: 100dvh;
   width: min(100vw, 28rem);
   max-width: 100vw;
+  transform: translateX(0);
+  transition: transform 240ms var(--ease-drawer);
+
+  @starting-style {
+    transform: translateX(100%);
+  }
 }
 
 /* Mobile sidebar drawer anchored to left edge */
@@ -226,13 +251,24 @@ dialog.sidebar-drawer:modal {
   max-height: 100dvh;
   width: min(85vw, 17rem);
   max-width: 100vw;
+  transform: translateX(0);
+  transition: transform 220ms var(--ease-drawer);
+
+  @starting-style {
+    transform: translateX(-100%);
+  }
 }
 
 dialog::backdrop {
-  background: rgb(15 20 26 / 0.42);
+  background: rgb(15 20 26 / 0.44);
   backdrop-filter: blur(2px);
   overflow: hidden;
   overscroll-behavior: contain;
+  transition: opacity 180ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+  }
 }
 
 /* Clean hairline tables (no heavy spreadsheet chrome) */
@@ -309,7 +345,7 @@ dialog::backdrop {
   padding: 0.2rem 0.35rem;
   text-align: center;
   font-variant-numeric: tabular-nums;
-  transition: background-color 120ms ease, border-color 120ms ease;
+  transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), color 140ms var(--ease-out);
 }
 
 .inline-num-input:hover {
@@ -345,6 +381,43 @@ input[type="number"] {
   box-shadow: 0 14px 36px -10px rgb(0 0 0 / 0.28);
   padding: 0.875rem;
   max-width: min(92vw, 22rem);
+  transform-origin: top left;
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 140ms var(--ease-out), transform 150ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+/* Long catalog scroll list optimization */
+.content-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 56px;
+}
+
+/* Respect prefers-reduced-motion: suppress spatial movement, keep brief opacity/color cues */
+@media (prefers-reduced-motion: reduce) {
+  dialog.modal-dialog:modal,
+  dialog.slide-drawer:modal,
+  dialog.sidebar-drawer:modal,
+  [popover].breakdown-popover {
+    transform: none !important;
+    transition: opacity 120ms ease !important;
+  }
+
+  button,
+  a,
+  [role="tab"],
+  .inline-num-input {
+    transition-duration: 0ms !important;
+  }
+
+  button:active {
+    transform: none !important;
+  }
 }
 
 @supports (position-area: block-end) {

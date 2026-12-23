@@ -10,6 +10,7 @@ import {
   type ComputedCharacter,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { formatSourceBook } from '@/ui/lib/formatSource';
 import { MetamagiaTreeSvg } from '@/ui/components/trees/MetamagiaTreeSvg';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import {
@@ -80,8 +81,9 @@ export function MagiaView({
     [],
   );
 
+  const deferredSpellQuery = React.useDeferredValue(spellQuery);
   const filteredSpells = React.useMemo(() => {
-    const q = spellQuery.trim().toLowerCase();
+    const q = deferredSpellQuery.trim().toLowerCase();
     const myViaSet = new Set<string>();
     for (const v of sheet.misticos.vias) {
       if (v.via) myViaSet.add(normText(v.via));
@@ -107,7 +109,7 @@ export function MagiaView({
         .toLowerCase()
         .includes(q);
     });
-  }, [spellQuery, spellVia, spellTipo, spellNivelRango, onlyMyVias, onlyAvailSpells, sheet, computed]);
+  }, [deferredSpellQuery, spellVia, spellTipo, spellNivelRango, onlyMyVias, onlyAvailSpells, sheet, computed]);
 
   const selectedSpell =
     filteredSpells.find((s) => spellUid(s) === selectedSpellId) ?? filteredSpells[0] ?? null;
@@ -396,21 +398,21 @@ export function MagiaView({
               </CardHeader>
               <CardContent className="p-4 space-y-3">
                 <div className="grid grid-cols-2 gap-2.5 text-center tabular-nums">
-                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Convocar</div>
-                    <div className="text-xl font-bold">{magic.convocar}</div>
+                    <div className="text-xl font-bold mt-0.5">{magic.convocar}</div>
                   </div>
-                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Dominación</div>
-                    <div className="text-xl font-bold">{magic.controlar}</div>
+                    <div className="text-xl font-bold mt-0.5">{magic.controlar}</div>
                   </div>
-                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Atadura</div>
-                    <div className="text-xl font-bold">{magic.atar}</div>
+                    <div className="text-xl font-bold mt-0.5">{magic.atar}</div>
                   </div>
-                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Desconvocar</div>
-                    <div className="text-xl font-bold">{magic.desconvocar}</div>
+                    <div className="text-xl font-bold mt-0.5">{magic.desconvocar}</div>
                   </div>
                 </div>
                 {sheet.misticos.especialidadConjurador === 'Invocador' && (
@@ -837,7 +839,7 @@ export function MagiaView({
                       key={uid}
                       type="button"
                       onClick={() => setSelectedSpellId(uid)}
-                      className={`w-full text-left px-4 py-2.5 flex items-center justify-between gap-2 cursor-pointer transition-colors ${
+                      className={`content-auto w-full text-left px-4 py-2.5 flex items-center justify-between gap-2 cursor-pointer transition-[background-color,color] duration-120 ${
                         isSelected ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
                       }`}
                     >
@@ -871,7 +873,7 @@ export function MagiaView({
                   const spElig = checkSpellEligibility(selectedSpell.nombre, sheet, computed);
                   const canLearn = spKnown || spElig.available || sheet.permitirOmitirRequisitos;
                   return (
-                    <div className="rounded-xl border border-magic/30 bg-surface-elevated/30 p-4 space-y-3">
+                    <div className="space-y-4">
                       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3">
                         <div>
                           <h3 className="text-lg font-bold text-foreground font-display">{selectedSpell.nombre}</h3>
@@ -947,8 +949,8 @@ export function MagiaView({
                         </table>
                       </div>
                       {(selectedSpell.fuentePdf || selectedSpell.paginaPdf) && (
-                        <div className="text-[10.5px] text-muted text-right">
-                          Fuente: {selectedSpell.fuentePdf} {selectedSpell.paginaPdf ? `· pág. ${selectedSpell.paginaPdf}` : ''}
+                        <div className="text-[11px] text-muted text-right">
+                          Fuente: {formatSourceBook(selectedSpell.fuentePdf, selectedSpell.paginaPdf)}
                         </div>
                       )}
                     </div>

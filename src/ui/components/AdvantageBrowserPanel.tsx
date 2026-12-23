@@ -8,6 +8,7 @@ import {
   type EligibilityResult,
 } from '@/engine';
 import { cn } from '@/lib/utils';
+import { formatSourceBook, pluralEs } from '@/ui/lib/formatSource';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import { Badge, Button, Input } from '@/ui/primitives/ui';
 
@@ -57,20 +58,7 @@ function getVariantLabel(item: AdvantageItem, baseName: string): string {
 }
 
 function formatSource(item: AdvantageItem | undefined): string {
-  if (!item?.fuentePdf) return '';
-  const f = item.fuentePdf;
-  let book = 'Manual oficial';
-  if (f.includes('core-exxet')) book = 'Core Exxet';
-  else if (f.includes('arcana-exxet')) book = 'Arcana Exxet';
-  else if (f.includes('Dominus Exxet')) book = 'Dominus Exxet';
-  else if (f.includes('prometheus')) book = 'Prometheus Exxet';
-  else if (f.includes('Vol_1')) book = 'Complemento Web Vol. 1';
-  else if (f.includes('Vol_2')) book = 'Complemento Web Vol. 2';
-  else if (f.includes('vol3')) book = 'Complemento Web Vol. 3';
-  else if (f.includes('Caminaron')) book = 'Los que Caminaron con Nosotros';
-  else if (f.includes('Gaia_Volumen_I')) book = 'Gaia Vol. I';
-  else if (f.includes('Gaia_Volumen_II')) book = 'Gaia Vol. II';
-  return item.paginaPdf ? `${book} · pág. ${item.paginaPdf}` : book;
+  return formatSourceBook(item?.fuentePdf, item?.paginaPdf);
 }
 
 export function AdvantageBrowserPanel({
@@ -173,9 +161,10 @@ export function AdvantageBrowserPanel({
     setSelectedVariantName(null);
   }, [mode]);
 
+  const deferredQuery = React.useDeferredValue(query);
   const filtered = React.useMemo(() => {
     const pool = mode === 'ventajas' ? advCountGroups : disadvCountGroups;
-    const q = query.trim().toLowerCase();
+    const q = deferredQuery.trim().toLowerCase();
     return pool.filter((g) => {
       if (category !== 'Todas' && g.tipo !== category) return false;
       if (mode === 'ventajas' && onlyAffordable && g.minCost > pcLibres) return false;
@@ -195,7 +184,7 @@ export function AdvantageBrowserPanel({
         .toLowerCase()
         .includes(q);
     });
-  }, [mode, advCountGroups, disadvCountGroups, query, category, onlyAffordable, onlyAvailable, costFilter, pcLibres, sheet, computed, getEligibility, ventajas, desventajas]);
+  }, [mode, advCountGroups, disadvCountGroups, deferredQuery, category, onlyAffordable, onlyAvailable, costFilter, pcLibres, sheet, computed, getEligibility, ventajas, desventajas]);
 
   const selectedGroup = filtered.find((g) => g.key === selectedGroupKey) ?? filtered[0] ?? null;
   const activeVariant =
@@ -350,15 +339,15 @@ export function AdvantageBrowserPanel({
             </button>
           ))}
           <span className="text-[11px] text-muted ml-auto tabular-nums">
-            {filtered.length} rasgo(s)
+            {pluralEs(filtered.length, 'rasgo', 'rasgos')}
           </span>
         </div>
       </div>
 
-      {/* Layout maestro-detalle */}
-      <div className={cn('grid grid-cols-1 lg:grid-cols-12 gap-4', compact ? 'min-h-[22rem]' : 'min-h-[26rem]')}>
+      {/* Layout maestro-detalle en una sola superficie (sin cajas anidadas) */}
+      <div className={cn('grid grid-cols-1 lg:grid-cols-12 rounded-xl border border-border bg-surface overflow-hidden', compact ? 'min-h-[22rem]' : 'min-h-[26rem]')}>
         {/* Panel izquierdo: Catálogo limpio */}
-        <div className="lg:col-span-7 rounded-xl border border-border bg-surface overflow-y-auto max-h-[26rem] divide-y divide-border/70">
+        <div className="lg:col-span-7 overflow-y-auto max-h-[26rem] border-b lg:border-b-0 lg:border-r border-border divide-y divide-border/70">
           {filtered.length === 0 ? (
             <div className="p-8 text-center text-sm text-muted">
               No hay {mode} que coincidan con el filtro actual.
@@ -391,7 +380,7 @@ export function AdvantageBrowserPanel({
                 <div
                   key={g.key}
                   className={cn(
-                    'flex items-center justify-between gap-3 px-4 py-2.5 transition-colors',
+                    'content-auto flex items-center justify-between gap-3 px-4 py-2.5 transition-[background-color,color] duration-120',
                     isSelected ? 'bg-primary-soft/70' : 'hover:bg-surface-elevated',
                     (unaffordable || firstLocked) && 'opacity-70',
                   )}
@@ -467,9 +456,9 @@ export function AdvantageBrowserPanel({
         </div>
 
         {/* Panel derecho: Selección actual + Inspector de detalle */}
-        <div className="lg:col-span-5 flex flex-col gap-3">
+        <div className="lg:col-span-5 flex flex-col divide-y divide-border">
           {/* Selección actual */}
-          <div className="rounded-xl border border-border bg-surface p-4 space-y-2.5">
+          <div className="bg-surface-elevated/45 p-4 space-y-2.5">
             <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wide text-muted">
               <span>Selección actual</span>
               <span className={desventajas.length > 3 ? 'text-danger' : 'text-muted'}>
@@ -519,84 +508,86 @@ export function AdvantageBrowserPanel({
           </div>
 
           {/* Inspector de detalle */}
-          <div className="flex-1 rounded-xl border border-border bg-surface p-4 space-y-3 overflow-y-auto max-h-72">
+          <div className="flex-1 p-4 flex flex-col justify-between gap-4 overflow-y-auto max-h-72">
             {selectedGroup && activeVariant ? (
               <>
-                <div className="space-y-1">
-                  <div className="flex flex-wrap items-start justify-between gap-2">
-                    <h3 className="text-base font-bold text-foreground leading-tight">
-                      {activeVariant.nombre}
-                    </h3>
-                    <Badge variant={activeVariant.esDesventaja ? 'warning' : 'primary'}>
-                      {activeVariant.esDesventaja ? `+${Math.abs(activeVariant.coste)}` : `-${activeVariant.coste}`} PC
-                    </Badge>
-                  </div>
-                  <div className="flex flex-wrap items-center gap-2 text-[11px] text-muted">
-                    <span>{TIPO_LABELS[selectedGroup.tipo] ?? selectedGroup.tipo}</span>
-                    {(formatSource(activeVariant) || selectedGroup.sourceLabel) && (
-                      <span className="inline-flex items-center gap-1">
-                        <BookOpen className="h-3 w-3" aria-hidden="true" />
-                        {formatSource(activeVariant) || selectedGroup.sourceLabel}
-                      </span>
-                    )}
-                  </div>
-                </div>
-
-                {/* Selector limpio de variantes/rangos */}
-                {selectedGroup.variants.length > 1 && (
-                  <div className="space-y-1.5 pt-2 border-t border-border">
-                    <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                      Elige rango / variante
+                <div className="space-y-3">
+                  <div className="space-y-1">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <h3 className="text-base font-bold text-foreground leading-tight">
+                        {activeVariant.nombre}
+                      </h3>
+                      <Badge variant={activeVariant.esDesventaja ? 'warning' : 'primary'}>
+                        {activeVariant.esDesventaja ? `+${Math.abs(activeVariant.coste)}` : `-${activeVariant.coste}`} PC
+                      </Badge>
                     </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {selectedGroup.variants.map((v) => {
-                        const chosen = v.nombre === activeVariant.nombre;
-                        const label = getVariantLabel(v, selectedGroup.baseName);
-                        return (
-                          <button
-                            key={`${v.fila}-${v.nombre}`}
-                            type="button"
-                            onClick={() => setSelectedVariantName(v.nombre)}
-                            className={cn(
-                              'px-2.5 py-1 rounded-lg border text-xs cursor-pointer transition-colors',
-                              chosen
-                                ? 'border-primary bg-primary-soft text-primary font-semibold'
-                                : 'border-border bg-surface-elevated text-foreground hover:border-border-strong',
-                            )}
-                          >
-                            {label} ({v.esDesventaja ? `+${Math.abs(v.coste)}` : `-${v.coste}`})
-                          </button>
-                        );
-                      })}
+                    <div className="flex flex-wrap items-center gap-2 text-[11px] text-muted">
+                      <span>{TIPO_LABELS[selectedGroup.tipo] ?? selectedGroup.tipo}</span>
+                      {(formatSource(activeVariant) || selectedGroup.sourceLabel) && (
+                        <span className="inline-flex items-center gap-1">
+                          <BookOpen className="h-3 w-3" aria-hidden="true" />
+                          {formatSource(activeVariant) || selectedGroup.sourceLabel}
+                        </span>
+                      )}
                     </div>
                   </div>
-                )}
 
-                <p className="text-xs leading-relaxed text-foreground/90 pt-2 border-t border-border">
-                  {activeVariant.descripcionPdf ||
-                    selectedGroup.description ||
-                    'Este rasgo oficial se aplica directamente en la hoja; consulta el manual para el texto narrativo completo.'}
-                </p>
-
-                {(() => {
-                  const elig = getEligibility(activeVariant.nombre);
-                  if (!elig || elig.checks.length === 0) return null;
-                  return (
-                    <div className="pt-2 border-t border-border space-y-1">
+                  {/* Selector limpio de variantes/rangos */}
+                  {selectedGroup.variants.length > 1 && (
+                    <div className="space-y-1.5 pt-2 border-t border-border">
                       <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                        Requisitos e incompatibilidades
+                        Elige rango / variante
                       </div>
-                      <RequirementBadges checks={elig.checks} compact />
+                      <div className="flex flex-wrap gap-1.5">
+                        {selectedGroup.variants.map((v) => {
+                          const chosen = v.nombre === activeVariant.nombre;
+                          const label = getVariantLabel(v, selectedGroup.baseName);
+                          return (
+                            <button
+                              key={`${v.fila}-${v.nombre}`}
+                              type="button"
+                              onClick={() => setSelectedVariantName(v.nombre)}
+                              className={cn(
+                                'px-2.5 py-1 rounded-lg border text-xs cursor-pointer transition-[background-color,border-color,color] duration-120',
+                                chosen
+                                  ? 'border-primary bg-primary-soft text-primary font-semibold'
+                                  : 'border-border bg-surface-elevated text-foreground hover:border-border-strong',
+                              )}
+                            >
+                              {label} ({v.esDesventaja ? `+${Math.abs(v.coste)}` : `-${v.coste}`})
+                            </button>
+                          );
+                        })}
+                      </div>
                     </div>
-                  );
-                })()}
+                  )}
 
-                {selectedGroup.esDesventaja && isDisLimitReached && !desventajas.includes(activeVariant.nombre) && (
-                  <div className="text-[11px] text-warning flex items-center gap-1.5">
-                    <AlertTriangle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    Ya tienes 3 desventajas elegidas (el reglamento limita a 3).
-                  </div>
-                )}
+                  <p className="text-xs leading-relaxed text-foreground/90 pt-2 border-t border-border">
+                    {activeVariant.descripcionPdf ||
+                      selectedGroup.description ||
+                      'Este rasgo oficial se aplica directamente en la hoja; consulta el manual para el texto narrativo completo.'}
+                  </p>
+
+                  {(() => {
+                    const elig = getEligibility(activeVariant.nombre);
+                    if (!elig || elig.checks.length === 0) return null;
+                    return (
+                      <div className="pt-2 border-t border-border space-y-1">
+                        <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
+                          Requisitos e incompatibilidades
+                        </div>
+                        <RequirementBadges checks={elig.checks} compact />
+                      </div>
+                    );
+                  })()}
+
+                  {selectedGroup.esDesventaja && isDisLimitReached && !desventajas.includes(activeVariant.nombre) && (
+                    <div className="text-[11px] text-warning flex items-center gap-1.5">
+                      <AlertTriangle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      Ya tienes 3 desventajas elegidas (el reglamento limita a 3).
+                    </div>
+                  )}
+                </div>
 
                 {(() => {
                   const alreadyIn = (activeVariant.esDesventaja ? desventajas : ventajas).includes(activeVariant.nombre);
@@ -608,7 +599,7 @@ export function AdvantageBrowserPanel({
                       !allowOverride,
                   );
                   return (
-                    <div className="pt-2 flex justify-end">
+                    <div className="pt-3 border-t border-border flex justify-end">
                       <Button size="sm" disabled={hardBlocked} onClick={() => handleToggleItem(activeVariant)}>
                         {alreadyIn && !activeVariant.nombre.startsWith('+1 a característica')
                           ? `Quitar ${activeVariant.nombre}`

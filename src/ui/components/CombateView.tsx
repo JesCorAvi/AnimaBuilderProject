@@ -357,8 +357,8 @@ export function CombateView({
         }
       >
         <div className="p-5 space-y-5">
-          <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
-            <div className="xl:col-span-9 table-wrapper border border-border rounded-lg overflow-hidden" role="region" tabIndex={0} aria-label="Tabla TA combinada">
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+            <div className="xl:col-span-9 table-wrapper border-y border-border" role="region" tabIndex={0} aria-label="Tabla TA combinada">
               <table className="anima-table text-xs">
                 <thead>
                   <tr>
@@ -401,7 +401,7 @@ export function CombateView({
             </div>
 
             {/* Calculadora de daño (`Combate!AY:BE` en `07_Combate.png`) */}
-            <div className="xl:col-span-3 rounded-xl border border-border bg-surface-elevated/40 p-3.5 space-y-2.5">
+            <div className="xl:col-span-3 rounded-lg bg-surface-elevated/55 p-3.5 space-y-2.5">
               <div className="text-[11px] font-bold uppercase tracking-wider text-muted">
                 Calculadora de daño
               </div>

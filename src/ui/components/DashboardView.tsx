@@ -15,6 +15,7 @@ import {
 import { createBlankCharacter, createStarterPresets } from '@/engine';
 import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter';
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
+import { pluralEs } from '@/ui/lib/formatSource';
 import { XlsmImportDialog } from '@/ui/components/XlsmImportDialog';
 import { Badge, Button, Card, CardContent, Input } from '@/ui/primitives/ui';
 import { ModalDialog } from '@/ui/primitives/Dialog';
@@ -30,17 +31,15 @@ function triggerDownload(filename: string, content: string) {
 }
 
 export function DashboardView() {
-  const {
-    characters,
-    activeId,
-    selectCharacter,
-    createCharacter,
-    duplicateCharacterById,
-    deleteCharacter,
-    exportCharacterByIdJson,
-    importJson,
-    setWizardOpen,
-  } = useCharacterStore();
+  const characters = useCharacterStore((s) => s.characters);
+  const activeId = useCharacterStore((s) => s.activeId);
+  const selectCharacter = useCharacterStore((s) => s.selectCharacter);
+  const createCharacter = useCharacterStore((s) => s.createCharacter);
+  const duplicateCharacterById = useCharacterStore((s) => s.duplicateCharacterById);
+  const deleteCharacter = useCharacterStore((s) => s.deleteCharacter);
+  const exportCharacterByIdJson = useCharacterStore((s) => s.exportCharacterByIdJson);
+  const importJson = useCharacterStore((s) => s.importJson);
+  const setWizardOpen = useCharacterStore((s) => s.setWizardOpen);
 
   const [query, setQuery] = React.useState('');
   const [importError, setImportError] = React.useState<string | null>(null);
@@ -156,7 +155,7 @@ export function DashboardView() {
       {isDragging && (
         <div
           aria-live="polite"
-          className="pointer-events-none fixed inset-4 z-50 rounded-2xl border-2 border-dashed border-primary bg-surface/92 backdrop-blur-sm flex flex-col items-center justify-center gap-2 text-center shadow-xl"
+          className="pointer-events-none fixed inset-4 z-50 rounded-2xl border-2 border-dashed border-primary bg-surface/95 flex flex-col items-center justify-center gap-2 text-center shadow-md"
         >
           <FileSpreadsheet className="h-10 w-10 text-primary" aria-hidden="true" />
           <p className="text-lg font-bold text-foreground">
@@ -175,7 +174,7 @@ export function DashboardView() {
             Mis Personajes
           </h1>
           <p className="text-sm text-muted mt-1">
-            {characters.length} ficha(s) guardada(s) · Arrastra{' '}
+            {pluralEs(characters.length, 'ficha guardada', 'fichas guardadas')} · Arrastra{' '}
             <span className="font-mono text-xs">.xlsm</span> o <span className="font-mono text-xs">.json</span>{' '}
             · Paridad <span className="font-mono text-xs">v8.7.0</span>
           </p>
@@ -296,9 +295,7 @@ export function DashboardView() {
             return (
               <Card
                 key={pj.id}
-                className={`group flex flex-col justify-between transition-colors ${
-                  isSelected ? 'border-primary/60' : 'hover:border-border-strong'
-                }`}
+                className="group flex flex-col justify-between transition-[border-color,background-color] duration-150 hover:border-border-strong"
               >
                 <CardContent className="p-5 space-y-4">
                   {/* Avatar + título */}
@@ -325,6 +322,7 @@ export function DashboardView() {
                       <div className="flex flex-wrap items-center gap-1.5 mt-2">
                         <Badge variant="primary">Nv {c.resumen.nivelTexto}</Badge>
                         <span className="text-xs text-muted truncate">{c.resumen.categoriasTexto}</span>
+                        {isSelected && <Badge variant="neutral">Reciente</Badge>}
                       </div>
                     </div>
                   </div>
@@ -357,7 +355,7 @@ export function DashboardView() {
 
                   {c.warnings.length > 0 && (
                     <div className="text-xs text-warning font-medium">
-                      {c.warnings.length} aviso(s) de reglas pendiente(s)
+                      {pluralEs(c.warnings.length, 'aviso de reglas pendiente', 'avisos de reglas pendientes')}
                     </div>
                   )}
 

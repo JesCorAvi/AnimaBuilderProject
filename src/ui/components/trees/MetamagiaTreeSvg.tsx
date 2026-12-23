@@ -94,10 +94,12 @@ export function MetamagiaTreeSvg({
   const selectedElig = selectedNode ? eligMap.get(selectedNode.nodeId) : undefined;
   const selectedActive = selectedNode ? activeIds.has(selectedNode.nodeId) : false;
 
-  const q = query.trim().toLowerCase();
+  const deferredQuery = React.useDeferredValue(query);
+  const q = deferredQuery.trim().toLowerCase();
   const focusSearchHit = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (e.key !== 'Enter' || !q) return;
-    const hit = METAMAGIC_GRAPH.find((n) => n.nombre.toLowerCase().includes(q));
+    const liveQ = e.currentTarget.value.trim().toLowerCase();
+    if (e.key !== 'Enter' || !liveQ) return;
+    const hit = METAMAGIC_GRAPH.find((n) => n.nombre.toLowerCase().includes(liveQ));
     if (hit) {
       setSelectedId(hit.nodeId);
       const p = nodePos(hit);
@@ -185,7 +187,7 @@ export function MetamagiaTreeSvg({
             {/* Bloque central flotante: Nivel de Magia (Metamagia!P35:U37) */}
             <div
               style={{ left: CENTER_BOX.x, top: CENTER_BOX.y, width: CENTER_BOX.w, height: CENTER_BOX.h }}
-              className="absolute rounded-xl border-2 border-magic/40 bg-surface/95 backdrop-blur px-3 py-2 flex flex-col justify-center items-center shadow-sm"
+              className="absolute rounded-xl border border-magic/50 bg-surface px-3 py-2 flex flex-col justify-center items-center card-shadow"
             >
               <div className="text-[10px] font-bold uppercase tracking-wider text-magic mb-1">
                 Nivel de Magia

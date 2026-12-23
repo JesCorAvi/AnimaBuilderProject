@@ -248,15 +248,15 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
                   <div className="text-[10px] text-muted uppercase">PD Totales</div>
                   <div className="font-semibold tabular-nums">{preview.dev.pdTotales}</div>
                 </div>
-                <div className="rounded-lg bg-surface p-2 border border-border">
+                <div className="rounded-lg bg-surface p-2.5">
                   <div className="text-[10px] text-muted uppercase">PV</div>
                   <div className="font-semibold tabular-nums">{preview.char.pv.total}</div>
                 </div>
-                <div className="rounded-lg bg-surface p-2 border border-border">
+                <div className="rounded-lg bg-surface p-2.5">
                   <div className="text-[10px] text-muted uppercase">Turno Nat.</div>
                   <div className="font-semibold tabular-nums">{preview.char.turnoNatural.total}</div>
                 </div>
-                <div className="rounded-lg bg-surface p-2 border border-border">
+                <div className="rounded-lg bg-surface p-2.5">
                   <div className="text-[10px] text-muted uppercase">PC Libres</div>
                   <div className="font-semibold tabular-nums">{preview.pcResumen.libres}</div>
                 </div>

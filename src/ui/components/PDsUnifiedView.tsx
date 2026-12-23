@@ -158,8 +158,9 @@ export function PDsUnifiedView({
 
   const secGroups = React.useMemo(() => ['Todas', ...SECONDARY_GROUP_ORDER], []);
 
+  const deferredSecQuery = React.useDeferredValue(secQuery);
   const filteredSec = React.useMemo(() => {
-    const q = secQuery.trim().toLowerCase();
+    const q = deferredSecQuery.trim().toLowerCase();
     return secondary.skills.filter((sk) => {
       const hasAnyPD = sk.pdPorCat.some((v) => v > 0);
       const hasNatural = (sheet.bonoNatSecundarias[sk.nombre] ?? 0) > 0;
@@ -170,7 +171,7 @@ export function PDsUnifiedView({
       if (!q) return true;
       return `${sk.nombre} ${normGroup} ${sk.especialidad} ${sk.caracteristica}`.toLowerCase().includes(q);
     });
-  }, [secondary.skills, onlyTrained, secQuery, secGroup, sheet.bonoNatSecundarias, sheet.bonoEspSecundarias]);
+  }, [secondary.skills, onlyTrained, deferredSecQuery, secGroup, sheet.bonoNatSecundarias, sheet.bonoEspSecundarias]);
 
   const groupedFilteredSec = React.useMemo(
     () => groupSecondarySkills(filteredSec),
@@ -236,12 +237,12 @@ export function PDsUnifiedView({
                     </th>
                     {cats.map((_, idx) => (
                       <td key={idx} className="text-center">
-                        <div className="inline-flex items-center gap-1">
+                        <div className="inline-flex items-center justify-center gap-0.5">
                           <input
                             type="number"
                             min={0}
                             step={5}
-                            className="inline-num-input w-14 text-xs"
+                            className="inline-num-input w-12 text-right text-xs"
                             value={p.pdPorCat[idx] ?? 0}
                             aria-label={`${label} PD categoría ${idx + 1}`}
                             onChange={(e) => setPrimaryPD(key, idx, Number(e.target.value) || 0)}
@@ -307,7 +308,7 @@ export function PDsUnifiedView({
       />
 
       {/* Barra fija de anclas rápidas + límites visuales */}
-      <div className="sticky top-14 z-20 -mx-1 px-1 py-2.5 bg-background/95 backdrop-blur border-b border-border/80 space-y-2.5">
+      <div className="sticky top-14 z-20 -mx-1 px-1 py-2.5 bg-background border-b border-border space-y-2.5">
         <nav aria-label="Anclas de PDs" className="flex items-center gap-1.5 overflow-x-auto">
           {ANCHORS.map((a) => (
             <a
@@ -364,7 +365,7 @@ export function PDsUnifiedView({
       <CollapsibleSection
         id="pds-desarrollo"
         title="Categorías y Cambio de categoría"
-        subtitle={`Nivel total ${dev.nivelTotal} · Cambio de categoría: ${dev.pdMulticlase} PD · PDs base: ${dev.pdTotales}`}
+        subtitle="Progresión multiclase y regla de límites primarios"
         badge={<Badge variant={dev.pdLibres < 0 ? 'danger' : 'success'}>{dev.pdLibres} PD libres</Badge>}
         rightSlot={
           <Button
@@ -441,8 +442,8 @@ export function PDsUnifiedView({
             ))}
           </div>
 
-          <div className="pt-3 border-t border-border max-w-xs">
-            <Field label="Límite Habilidades Primarias">
+          <div className="pt-3 border-t border-border flex flex-wrap items-end justify-between gap-4">
+            <Field label="Límite Habilidades Primarias" className="w-full sm:w-64">
               <Select
                 value={sheet.reglaLimitePrimarias}
                 onChange={(e) =>
@@ -458,6 +459,11 @@ export function PDsUnifiedView({
                 <option value="Individual">Individual</option>
               </Select>
             </Field>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-muted pb-1.5 tabular-nums">
+              <span>Nivel total: <strong className="text-foreground">{dev.nivelTotal}</strong></span>
+              <span>Cambio de cat.: <strong className="text-foreground">{dev.pdMulticlase} PD</strong></span>
+              <span>PDs base: <strong className="text-foreground">{dev.pdTotales}</strong></span>
+            </div>
           </div>
         </div>
       </CollapsibleSection>
@@ -770,12 +776,12 @@ export function PDsUnifiedView({
                             <td className="text-xs text-muted whitespace-nowrap">{normalizeSecondaryGroup(sk.grupo)}</td>
                             {cats.map((_, idx) => (
                               <td key={idx} className="text-center">
-                                <div className="inline-flex items-center gap-1">
+                                <div className="inline-flex items-center justify-center gap-0.5">
                                   <input
                                     type="number"
                                     min={0}
                                     step={5}
-                                    className="inline-num-input w-14 text-xs"
+                                    className="inline-num-input w-12 text-right text-xs"
                                     value={sk.pdPorCat[idx] ?? 0}
                                     aria-label={`${sk.nombre} PD categoría ${idx + 1}`}
                                     onChange={(e) => setSkillPD(realKey, idx, Number(e.target.value) || 0)}

@@ -31,17 +31,51 @@ import { Badge, Button } from '@/ui/primitives/ui';
 import { ValidationPanel } from '@/ui/components/ValidationPanel';
 import { DashboardView } from '@/ui/components/DashboardView';
 import { PrincipalView } from '@/ui/components/PrincipalView';
-import { PDsUnifiedView } from '@/ui/components/PDsUnifiedView';
-import { CombateView } from '@/ui/components/CombateView';
-import { KiView } from '@/ui/components/KiView';
-import { MagiaView } from '@/ui/components/MagiaView';
-import { PsiquicosView } from '@/ui/components/PsiquicosView';
-import { VentajasElanView } from '@/ui/components/VentajasElanView';
-import { ResumenGeneralView } from '@/ui/components/ResumenGeneralView';
-import { ModoPartidaView } from '@/ui/components/ModoPartidaView';
-import { PrintSheetView } from '@/ui/components/PrintSheetView';
-import { CharacterWizardDialog } from '@/ui/components/CharacterWizardDialog';
-import { DisclaimerDialog } from '@/ui/components/DisclaimerDialog';
+
+const PDsUnifiedView = React.lazy(() =>
+  import('@/ui/components/PDsUnifiedView').then((m) => ({ default: m.PDsUnifiedView })),
+);
+const CombateView = React.lazy(() =>
+  import('@/ui/components/CombateView').then((m) => ({ default: m.CombateView })),
+);
+const KiView = React.lazy(() =>
+  import('@/ui/components/KiView').then((m) => ({ default: m.KiView })),
+);
+const MagiaView = React.lazy(() =>
+  import('@/ui/components/MagiaView').then((m) => ({ default: m.MagiaView })),
+);
+const PsiquicosView = React.lazy(() =>
+  import('@/ui/components/PsiquicosView').then((m) => ({ default: m.PsiquicosView })),
+);
+const VentajasElanView = React.lazy(() =>
+  import('@/ui/components/VentajasElanView').then((m) => ({ default: m.VentajasElanView })),
+);
+const ResumenGeneralView = React.lazy(() =>
+  import('@/ui/components/ResumenGeneralView').then((m) => ({ default: m.ResumenGeneralView })),
+);
+const ModoPartidaView = React.lazy(() =>
+  import('@/ui/components/ModoPartidaView').then((m) => ({ default: m.ModoPartidaView })),
+);
+const PrintSheetView = React.lazy(() =>
+  import('@/ui/components/PrintSheetView').then((m) => ({ default: m.PrintSheetView })),
+);
+const CharacterWizardDialog = React.lazy(() =>
+  import('@/ui/components/CharacterWizardDialog').then((m) => ({ default: m.CharacterWizardDialog })),
+);
+const DisclaimerDialog = React.lazy(() =>
+  import('@/ui/components/DisclaimerDialog').then((m) => ({ default: m.DisclaimerDialog })),
+);
+
+function ViewSkeleton() {
+  return (
+    <div className="space-y-4" aria-busy="true" aria-label="Cargando sección">
+      <div className="h-7 w-44 rounded-lg bg-surface-elevated" />
+      <div className="h-4 w-72 rounded bg-surface-elevated" />
+      <div className="h-48 rounded-xl border border-border bg-surface" />
+      <div className="h-64 rounded-xl border border-border bg-surface" />
+    </div>
+  );
+}
 
 interface SidebarItem {
   id: ActiveTab;
@@ -52,20 +86,18 @@ interface SidebarItem {
 }
 
 export function App() {
-  const {
-    initialized,
-    init,
-    activeTab,
-    setActiveTab,
-    saveStatus,
-    themePref,
-    setThemePref,
-    wizardOpen,
-    setWizardOpen,
-    disclaimerOpen,
-    setDisclaimerOpen,
-    exportActiveJson,
-  } = useCharacterStore();
+  const initialized = useCharacterStore((s) => s.initialized);
+  const init = useCharacterStore((s) => s.init);
+  const activeTab = useCharacterStore((s) => s.activeTab);
+  const setActiveTab = useCharacterStore((s) => s.setActiveTab);
+  const saveStatus = useCharacterStore((s) => s.saveStatus);
+  const themePref = useCharacterStore((s) => s.themePref);
+  const setThemePref = useCharacterStore((s) => s.setThemePref);
+  const wizardOpen = useCharacterStore((s) => s.wizardOpen);
+  const setWizardOpen = useCharacterStore((s) => s.setWizardOpen);
+  const disclaimerOpen = useCharacterStore((s) => s.disclaimerOpen);
+  const setDisclaimerOpen = useCharacterStore((s) => s.setDisclaimerOpen);
+  const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const activeSheet = useCharacterStore(selectActiveSheet);
   const computed = React.useMemo(() => (activeSheet ? computeCached(activeSheet) : null), [activeSheet]);
   const validationReport = React.useMemo(
@@ -230,7 +262,7 @@ export function App() {
   return (
     <div className="min-h-dvh flex flex-col bg-background text-foreground">
       {/* Cabecera superior compacta (~56px, sticky) */}
-      <header className="no-print sticky top-0 z-30 h-14 border-b border-border bg-surface/95 backdrop-blur">
+      <header className="no-print sticky top-0 z-30 h-14 border-b border-border bg-surface">
         <div className="h-full px-3 sm:px-5 flex items-center justify-between gap-3">
           {/* Izquierda: Volver / Marca / Identidad */}
           <div className="flex items-center gap-2.5 min-w-0">
@@ -283,13 +315,13 @@ export function App() {
           {/* Centro: Píldoras de estado siempre visibles en ficha */}
           {inSheet && activeSheet && computed && (
             <div className="hidden md:flex items-center gap-2 shrink-0">
-              <Badge variant={computed.dev.pdLibres < 0 ? 'danger' : 'neutral'} className="font-mono">
+              <Badge variant={computed.dev.pdLibres < 0 ? 'danger' : 'neutral'} className="tabular-nums">
                 PDs: {computed.dev.pdGastadosTotal}/{computed.dev.pdTotales}
               </Badge>
-              <Badge variant="danger" className="font-mono">
+              <Badge variant="danger" className="tabular-nums">
                 PV: {computed.char.pv.total}
               </Badge>
-              <Badge variant="primary" className="font-mono">
+              <Badge variant="primary" className="tabular-nums">
                 Turno: {computed.char.turnoNatural.total}
               </Badge>
             </div>
@@ -369,24 +401,28 @@ export function App() {
               <DashboardView />
             ) : activeTab === 'principal' ? (
               <PrincipalView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'pds' ? (
-              <PDsUnifiedView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'combate' ? (
-              <CombateView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'ki' ? (
-              <KiView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'misticos' ? (
-              <MagiaView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'psiquicos' ? (
-              <PsiquicosView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'elan' ? (
-              <VentajasElanView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'resumen' ? (
-              <ResumenGeneralView sheet={activeSheet} computed={computed} />
-            ) : activeTab === 'partida' ? (
-              <ModoPartidaView sheet={activeSheet} computed={computed} />
             ) : (
-              <PrintSheetView sheet={activeSheet} computed={computed} />
+              <React.Suspense fallback={<ViewSkeleton />}>
+                {activeTab === 'pds' ? (
+                  <PDsUnifiedView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'combate' ? (
+                  <CombateView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'ki' ? (
+                  <KiView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'misticos' ? (
+                  <MagiaView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'psiquicos' ? (
+                  <PsiquicosView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'elan' ? (
+                  <VentajasElanView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'resumen' ? (
+                  <ResumenGeneralView sheet={activeSheet} computed={computed} />
+                ) : activeTab === 'partida' ? (
+                  <ModoPartidaView sheet={activeSheet} computed={computed} />
+                ) : (
+                  <PrintSheetView sheet={activeSheet} computed={computed} />
+                )}
+              </React.Suspense>
             )}
           </div>
         </main>
@@ -416,8 +452,10 @@ export function App() {
         {renderSidebarLinks(false)}
       </dialog>
 
-      <CharacterWizardDialog open={wizardOpen} onClose={() => setWizardOpen(false)} />
-      <DisclaimerDialog open={disclaimerOpen} onClose={() => setDisclaimerOpen(false)} />
+      <React.Suspense fallback={null}>
+        {wizardOpen && <CharacterWizardDialog open={wizardOpen} onClose={() => setWizardOpen(false)} />}
+        {disclaimerOpen && <DisclaimerDialog open={disclaimerOpen} onClose={() => setDisclaimerOpen(false)} />}
+      </React.Suspense>
     </div>
   );
 }

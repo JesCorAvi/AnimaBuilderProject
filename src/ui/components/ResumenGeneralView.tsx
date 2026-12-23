@@ -27,7 +27,9 @@ export function ResumenGeneralView({
   sheet: CharacterSheet;
   computed: ComputedCharacter;
 }) {
-  const { updateActive, setActiveTab, exportActiveJson } = useCharacterStore();
+  const updateActive = useCharacterStore((s) => s.updateActive);
+  const setActiveTab = useCharacterStore((s) => s.setActiveTab);
+  const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const [subTab, setSubTab] = React.useState<'resumen' | 'equipo' | 'notas'>('resumen');
   const [newLang, setNewLang] = React.useState('');
 

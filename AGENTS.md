@@ -1,6 +1,6 @@
 # AGENTS.md — Manual Maestro de Contexto (Anima: Beyond Fantasy Web Sheet)
 
-> Fuente única de contexto operativo del repositorio. Al iniciar una sesión, leer este archivo (cargado automáticamente) y `PROGRESS.md` solo si hace falta histórico; abrir los documentos de `docs/` únicamente bajo demanda según la sección 8.
+> Fuente única de contexto operativo del repositorio. Al iniciar una sesión, leer este archivo (cargado automáticamente) y `PROGRESS.md` solo si hace falta histórico; abrir los documentos de `docs/` únicamente bajo demanda según la sección 9.
 
 **Estado actual:** Paridad completa con `Ficha Anima v8.7.0.xlsm` (157/157 ítems), importador `.xlsm`/`.xlsx` client-side, motor de prerrequisitos en 3 pasadas, emulación visual de las 17 hojas visibles con árboles SVG interactivos, 127 técnicas oficiales de Ki con coste por característica (`AGI..VOL` + `M:X`), `PDs` en orden exacto del Excel y grimorios con scroll real hasta nivel 100. Último commit base antes de esta actualización: `202b078`.
 
@@ -40,7 +40,7 @@
 | `scripts/` | `verify_phase3.ts` (Zod + conteos), `verify_parity_complete.py` (157/157 ítems), `update_parity_matrix.py`, `reverse_engineer/` (auditoría inicial + `generate_golden_masters.py`), `extract_data/` (`extract_all_tables.py`, `enrich_from_pdfs.py`, `extract_preset_ki_techniques.py`), `audit_pdfs/`, `deep_audit/` (auditoría OOXML en 2 pasadas + `fix_metamagic_json.py`), `visual_audit/` (`render_all_excel_sheets.py`, `capture_web_renders.mjs`). |
 | `analysis/` | Volcados forenses del `.xlsm`: `01_sheets_inventory.json`, `02_vba_macros/`, `03*`, `04*`, `05*`, `specs/` (13 hojas `.md`), `deep_audit/` (formato condicional, validaciones, controles, comentarios, prerrequisitos), `visual_audit/sheets_layout_geometry.json`, auditorías PDF. |
 | `tests/` | Vitest: `engine/golden_masters.test.ts` (11), `engine/subsystems.test.ts` (6), `engine/mechanics.test.ts` (5), `prerequisites_and_rules.test.ts` (19 negativos), `xlsm_roundtrip.test.ts` (3 reales), `stress_and_edge_cases.test.ts` (7 fuzzing) = **51 tests**. `golden/` (11 JSON Excel COM). E2E Playwright (`e2e/`): `app.spec.ts`, `full_audit.spec.ts`, `prerequisites_audit.spec.ts`, `visual_trees.spec.ts` = **4 specs**. |
-| `docs/` | Ver índice de lectura bajo demanda en sección 8. |
+| `docs/` | Ver índice de lectura bajo demanda en sección 9. |
 
 ---
 
@@ -131,7 +131,22 @@
 
 ---
 
-## 6. Higiene técnica en Windows
+## 6. Skills del proyecto (`.agents/skills/`)
+
+Reglas de uso y límites para mantener la coherencia con `Ficha Anima v8.7.0.xlsm` y [DESIGN.md](DESIGN.md):
+
+| Skill | Cuándo usarla y límites |
+|---|---|
+| `impeccable` + `emil-design-eng` | En cualquier cambio, pulido o auditoría de UI/UX. Obedecer siempre `DESIGN.md` (modo `Operate`/`Read`) y la topología de hojas del Excel; si algún binario auxiliar falla en Windows, usar el fallback directo leyendo `AGENTS.md` + `DESIGN.md`. |
+| `vercel-react-best-practices` | Aplicar **solo** reglas de rendimiento cliente para esta SPA Vite + React + Zustand (selectores granulares, memoización de catálogos/árboles SVG, `React.lazy`/chunks en Vite, `content-visibility`). **Ignorar** reglas de Next.js, SSR, `RSC` o Server Actions. |
+| `grill-with-docs` | Obligatorio antes de añadir o cambiar reglas, catálogos o prerrequisitos, contrastando siempre contra `./referencia/` y `analysis/`. |
+| `agent-browser` | Herramienta preferente para inspeccionar vistas reales, scroll, responsive y capturas en navegador (si el CLI no está instalado, usar Playwright vía `.mjs` limpio contra `dist/`). |
+| `systematic-debugging` | Obligatorio ante fallos de tests, discrepancias de renderizado o bugs de UI: investigar la causa raíz con evidencia antes de parchear (prohibido iterar a ciegas). |
+| `verification-before-completion` | Obligatorio antes de afirmar que algo funciona o cerrar una tarea: re-ejecutar las comprobaciones completas tras el último cambio y confirmar salida y código `0`. |
+
+---
+
+## 7. Higiene técnica en Windows
 
 - **PowerShell 5.1:** no usar `&&`, `||` ni utilidades POSIX (`grep`, `head`, `tail`, `rm -rf`). Encadenar con `;` y comprobar `$LASTEXITCODE`.
 - **Scripts temporales de Node / Playwright:** evitar `node -e "..."` multilínea largos combinados con `taskkill /T /F /PID` (Windows Defender puede bloquear `node.exe` por falso positivo y PowerShell rompe el escapado). Preferir escribir un archivo temporal `.mjs`, arrancar `node node_modules/vite/bin/vite.js preview ...` y cerrar limpiamente con `child.kill()` / `browser.close()`.
@@ -140,7 +155,7 @@
 
 ---
 
-## 7. Protocolo de automantenimiento
+## 8. Protocolo de automantenimiento
 
 Al concluir **cualquier** nueva funcionalidad, corrección de reglas/datos, cambio de layout o nueva decisión técnica:
 1. Actualizar las secciones afectadas de **`AGENTS.md`** (rutas, conteos, layout real, comandos o tabla `DEC-*`) manteniendo el archivo compacto (`< 24 KB`, ideal 200–350 líneas).
@@ -150,7 +165,7 @@ Al concluir **cualquier** nueva funcionalidad, corrección de reglas/datos, camb
 
 ---
 
-## 8. Documentación extendida (leer solo bajo demanda)
+## 9. Documentación extendida (leer solo bajo demanda)
 
 | Archivo | Cuándo abrirlo |
 |---|---|
