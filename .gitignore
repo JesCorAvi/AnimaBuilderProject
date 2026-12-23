@@ -3,6 +3,8 @@ dist/
 .venv/
 tmp/
 referencia/
+.agents/
+skills-lock.json
 *.log
 .DS_Store
 Thumbs.db
