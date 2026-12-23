@@ -216,6 +216,11 @@ export function KiView({
 
           {/* Tabla Ki / Acum por característica */}
           <Card>
+            {sheet.ki.unificacion === 'Sí' && (
+              <div className="px-4 py-2 border-b border-border text-[11px] text-muted">
+                Nota (Ki!G24): Con Unificación del Ki no se unifican las acumulaciones.
+              </div>
+            )}
             <CardContent className="p-0">
               <div className="table-wrapper" role="region" tabIndex={0} aria-label="Ki y Acumulaciones por característica">
                 <table className="anima-table">

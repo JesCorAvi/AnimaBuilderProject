@@ -5,6 +5,7 @@ import {
   DAMAGE_TYPE_KEYS,
   checkArsMagnusEligibility,
   checkMartialArtEligibility,
+  checkMartialArtWeaponTableEligibility,
   checkWeaponEligibility,
   getMaxMartialArtsAllowed,
   normText,
@@ -47,6 +48,7 @@ export function CombateView({
   const [armorPickerOpen, setArmorPickerOpen] = React.useState(false);
   const [artPickerOpen, setArtPickerOpen] = React.useState(false);
   const [arsPickerOpen, setArsPickerOpen] = React.useState(false);
+  const [amWpnPickerOpen, setAmWpnPickerOpen] = React.useState(false);
   const [editingWeaponId, setEditingWeaponId] = React.useState<string | null>(null);
   const [customWeaponDrawer, setCustomWeaponDrawer] = React.useState(false);
 
@@ -146,6 +148,22 @@ export function CombateView({
         eligibility: checkArsMagnusEligibility(a.nombre, sheet, computed),
       })),
     [sheet, computed],
+  );
+
+  const amWpnCatalog = React.useMemo<CatalogItem[]>(
+    () =>
+      COMBAT_ARTS_DATA.tablasArmasAM.map((t) => ({
+        id: `amw-${t.nombre}`,
+        title: t.nombre,
+        group: t.categoria || 'Armas AM',
+        subtitle: `${t.arteMarcial || 'General'} · ${t.coste} PD`,
+        metaBadge: `${t.coste} PD`,
+        metaVariant: 'ki',
+        description: t.descripcion || `Tabla de arma de Artes Marciales. Requiere: ${t.arteMarcial || '—'}.`,
+        isAdded: sheet.combate.tablasArmasAM.includes(t.nombre),
+        eligibility: checkMartialArtWeaponTableEligibility(t.nombre, sheet),
+      })),
+    [sheet],
   );
 
   const maxMA = getMaxMartialArtsAllowed(computed);
@@ -260,6 +278,7 @@ export function CombateView({
                         </div>
                         <div className="text-[11px] text-muted mt-0.5">
                           {eq.manos} · {eq.tamano} · Ent {comp.entereza} / Rot {comp.rotura}
+                          {eq.calidad > 0 ? ` · TA def.: -${eq.calidad / 5}` : ''}
                         </div>
                       </th>
                       <td className="text-right font-bold tabular-nums">
@@ -465,6 +484,9 @@ export function CombateView({
             <Button size="sm" variant="outline" onClick={() => setArsPickerOpen(true)}>
               + Ars Magnus
             </Button>
+            <Button size="sm" variant="outline" onClick={() => setAmWpnPickerOpen(true)}>
+              + Arma AM
+            </Button>
           </>
         }
       >
@@ -562,6 +584,35 @@ export function CombateView({
               )}
             </div>
           </div>
+          {sheet.combate.tablasArmasAM.length > 0 && (
+            <div className="pt-3 border-t border-border space-y-2">
+              <div className="text-xs font-semibold uppercase tracking-wide text-muted">
+                Tablas de Armas de Artes Marciales ({sheet.combate.tablasArmasAM.length})
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {sheet.combate.tablasArmasAM.map((n) => (
+                  <Badge key={n} variant="neutral" className="gap-1">
+                    {n}
+                    <button
+                      type="button"
+                      className="cursor-pointer hover:text-danger"
+                      onClick={() =>
+                        updateActive((s) => ({
+                          ...s,
+                          combate: {
+                            ...s.combate,
+                            tablasArmasAM: s.combate.tablasArmasAM.filter((x) => x !== n),
+                          },
+                        }))
+                      }
+                    >
+                      ×
+                    </button>
+                  </Badge>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </CollapsibleSection>
 
@@ -969,6 +1020,27 @@ export function CombateView({
               arsMagnus: s.combate.arsMagnus.includes(item.title)
                 ? s.combate.arsMagnus.filter((x) => x !== item.title)
                 : [...s.combate.arsMagnus, item.title],
+            },
+          }));
+        }}
+      />
+
+      <CatalogPickerModal
+        open={amWpnPickerOpen}
+        onClose={() => setAmWpnPickerOpen(false)}
+        title={`Tablas de Armas de Artes Marciales (${COMBAT_ARTS_DATA.tablasArmasAM.length})`}
+        items={amWpnCatalog}
+        groups={Array.from(new Set(amWpnCatalog.map((a) => a.group ?? 'Armas AM')))}
+        showOnlyAvailableToggle
+        allowOverride={sheet.permitirOmitirRequisitos}
+        onPick={(item) => {
+          updateActive((s) => ({
+            ...s,
+            combate: {
+              ...s.combate,
+              tablasArmasAM: s.combate.tablasArmasAM.includes(item.title)
+                ? s.combate.tablasArmasAM.filter((x) => x !== item.title)
+                : [...s.combate.tablasArmasAM, item.title],
             },
           }));
         }}

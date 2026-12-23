@@ -960,9 +960,30 @@ export function checkMentalPatternEligibility(
 export function canUseNaturalWeapons(sheet: CharacterSheet): boolean {
   const raza = sheet.general.raza;
   const neph = sheet.general.nephilim;
-  if (['Jayán', 'Daimah', 'Turak'].includes(raza) || neph === 'Nephilim Turak') return true;
+  if (['Jayán', 'Daimah', 'Turak', 'Tuan Dalyr'].includes(raza) || neph === 'Nephilim Turak') return true;
   if (raza === 'Ebudan' && sheet.general.sueAman) return true;
   return sheet.poderesCriatura.some((p) => normText(p.nombre).includes('armas naturales'));
+}
+
+export function checkMartialArtWeaponTableEligibility(
+  tableNombre: string,
+  sheet: CharacterSheet,
+): EligibilityResult {
+  const def = COMBAT_ARTS_DATA.tablasArmasAM.find((t) => normText(t.nombre) === normText(tableNombre));
+  if (!def) return makeEligibility([]);
+  const checks: PrerequisiteCheck[] = [];
+  if (def.arteMarcial) {
+    const reqArts = def.arteMarcial.split(/[,/]| o /i).map((x) => x.trim()).filter(Boolean);
+    const ok = reqArts.some((r) =>
+      sheet.combate.artesMarciales.some((am) => normText(am).includes(normText(r))),
+    );
+    checks.push({
+      label: `Arte Marcial: ${def.arteMarcial}`,
+      met: ok,
+      detail: ok ? undefined : 'Requiere dominar el arte marcial asociada (PDs!V78:V80).',
+    });
+  }
+  return makeEligibility(checks);
 }
 
 export function checkWeaponEligibility(
@@ -1140,6 +1161,87 @@ export function validateCharacterRules(
       });
     }
   }
+  // Ventajas Apto / Aprendizaje innato sin habilidad vinculada (Personalización!I16)
+  for (const v of sheet.ventajas) {
+    if (v.includes('Apto en una materia') || v.includes('Apr. innato')) {
+      if (!sheet.ventajasHabilidades[v]?.length) {
+        push({
+          id: `adv-skill-missing-${normText(v)}`,
+          gapRef: 'GAP2-010',
+          severity: 'warning',
+          module: 'Principal',
+          targetTab: 'principal',
+          source: 'Personalización!I16',
+          message: `Selecciona la habilidad asociada a la ventaja «${v}» en Datos generales.`,
+        });
+      }
+    }
+  }
+  // Notas automáticas de tipo de criatura y Desequilibrio elemental (Principal!AD24, AT32:AT33)
+  const tc = sheet.general.tipoCriatura;
+  if (['Entre mundos, Creación', 'No muerto, Creación'].includes(tc)) {
+    push({
+      id: 'creature-trait-creacion',
+      gapRef: 'GAP2-005',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AD24',
+      message: `${tc}: Exención Física, Regeneración 0, Inmune a Convocatoria.`,
+    });
+  } else if (['Ánima', 'Ánima, Elemental'].includes(tc)) {
+    push({
+      id: 'creature-trait-anima',
+      gapRef: 'GAP2-005',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AD24',
+      message: `${tc}: Invisibilidad, Intangibilidad, Exención Física, Sin Entre la vida y la muerte.`,
+    });
+  } else if (tc === 'No muerto, Espectro') {
+    push({
+      id: 'creature-trait-espectro',
+      gapRef: 'GAP2-005',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AD24',
+      message: 'No muerto, Espectro: Invisibilidad, Intangibilidad, Exención Física, Cuerpo espectral por 25 PD.',
+    });
+  } else if (tc === 'No muerto') {
+    push({
+      id: 'creature-trait-nomuerto',
+      gapRef: 'GAP2-005',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AD24',
+      message: 'No muerto: Exención Física, Regeneración 0.',
+    });
+  }
+  if (['Entre mundos, Elemental', 'Ánima, Elemental'].includes(tc)) {
+    push({
+      id: 'creature-trait-elemental',
+      gapRef: 'GAP2-005',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AT33',
+      message: '+20 Resistencias afines y -20 opuestas: Elemental.',
+    });
+  }
+  if (sheet.ventajas.some((v) => normText(v).includes('desequilibrio elemental'))) {
+    push({
+      id: 'adv-trait-deseq-elem',
+      gapRef: 'GAP2-005',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AT32',
+      message: '+20 RM afín y -20 RM opuesta: Desequilibrio elemental.',
+    });
+  }
   // Idiomas > INT
   if (sheet.general.idiomas.length > computed.char.idiomasMax) {
     push({
@@ -1202,6 +1304,25 @@ export function validateCharacterRules(
       source: 'PDs!Z29',
       message: `Exceso de PDs en Combate: ${combatSpent} / ${dev.limites.combate}.`,
     });
+  }
+  // Límite individual de PDs por categoría (PDs!T194: K194>J194, M194>L194, ...)
+  for (let i = 0; i < dev.categorias.length; i++) {
+    const cat = dev.categorias[i];
+    const catBudget = (i === 0 ? 500 : 0) + Math.max(0, cat.nivel) * 100;
+    const catSpentPrim = Object.values(dev.primarias).reduce((s, p) => s + (p.pdPorCat[i] ?? 0), 0);
+    const catSpentSec = secondary.skills.reduce((s, sk) => s + (sk.pdPorCat[i] ?? 0), 0);
+    const catSpentTotal = catSpentPrim + catSpentSec;
+    if (dev.categorias.length > 1 && catSpentTotal > catBudget && catBudget > 0) {
+      push({
+        id: `pd-cat-budget-${i}`,
+        gapRef: 'GAP2-011',
+        severity: 'warning',
+        module: 'PDs',
+        targetTab: 'pds',
+        source: 'PDs!T194',
+        message: `Límite por categoría excedido en ${cat.nombre} (Cat. ${i + 1}): ${catSpentTotal} / ${catBudget} PD.`,
+      });
+    }
   }
   // PDs!Z29: |HA - HD| <= 50 (sobre valores comprados/finales sin equipo)
   const haPd = dev.primarias.HA.comprado;
@@ -1495,7 +1616,37 @@ export function validateCharacterRules(
     }
     seenStyles.add(k);
   }
-  // Artes Marciales límite & requisitos
+  // Artes Marciales límite, duplicados & requisitos (PDs!V59, V86)
+  const seenMA = new Set<string>();
+  for (const am of sheet.combate.artesMarciales) {
+    const k = normText(am);
+    if (seenMA.has(k)) {
+      push({
+        id: `ma-dup-${k}`,
+        gapRef: 'GAP2-004',
+        severity: 'error',
+        module: 'Combate',
+        targetTab: 'combate',
+        source: 'PDs!V59',
+        message: `ARTE MARCIAL REPETIDA: «${am}» está duplicada.`,
+      });
+    }
+    seenMA.add(k);
+  }
+  for (const amw of sheet.combate.tablasArmasAM) {
+    const elig = checkMartialArtWeaponTableEligibility(amw, sheet);
+    for (const r of elig.reasons) {
+      push({
+        id: `am-wpn-req-${normText(amw)}`,
+        gapRef: 'GAP2-003',
+        severity: 'error',
+        module: 'Combate',
+        targetTab: 'combate',
+        source: 'PDs!V78:V80',
+        message: `Tabla de arma AM «${amw}»: ${r}.`,
+      });
+    }
+  }
   const maxMA = getMaxMartialArtsAllowed(computed);
   if (sheet.combate.artesMarciales.length > maxMA) {
     push({
@@ -1552,15 +1703,20 @@ export function validateCharacterRules(
       message: `Exceso de CM: usado ${computed.ki.cmUsado} / disponible ${computed.ki.cmTotal} CM.`,
     });
   }
-  if (superCfg?.accesoCM !== null && superCfg?.accesoCM !== undefined && computed.ki.cmTotal > dev.pdTotales * superCfg.accesoCM * 2) {
+  if (
+    superCfg?.accesoCM !== null &&
+    superCfg?.accesoCM !== undefined &&
+    computed.ki.cmTotal > 0 &&
+    computed.ki.cmUsado > computed.ki.cmTotal * superCfg.accesoCM
+  ) {
     push({
-      id: 'ki-cm-supernatural-info',
-      gapRef: 'GAP-021',
-      severity: 'info',
+      id: 'ki-cm-supernatural-cap',
+      gapRef: 'GAP2-009',
+      severity: 'error',
       module: 'Ki',
       targetTab: 'ki',
-      source: 'Tablas!S9:X12',
-      message: `Nivel Sobrenatural «${sheet.nivelSobrenatural}»: revisa tu acceso máximo de CM (${Math.round(superCfg.accesoCM * 100)} %).`,
+      source: 'Ki!C31',
+      message: `Exceso de CM inicial (Nivel Sobrenatural «${sheet.nivelSobrenatural}»): ${computed.ki.cmUsado} / ${excelTrunc(computed.ki.cmTotal * superCfg.accesoCM)} CM.`,
     });
   }
   for (const kh of sheet.ki.habilidadesActivas) {
@@ -1754,6 +1910,44 @@ export function validateCharacterRules(
         });
       }
     }
+  }
+  if (
+    superCfg?.pctNivelMagia !== null &&
+    superCfg?.pctNivelMagia !== undefined &&
+    computed.magic.nivelMagiaMax > 0 &&
+    computed.magic.nivelMagiaUsado > computed.magic.nivelMagiaMax * superCfg.pctNivelMagia
+  ) {
+    push({
+      id: 'magic-nmag-initial-cap',
+      gapRef: 'GAP2-008',
+      severity: 'error',
+      module: 'Místicos',
+      targetTab: 'misticos',
+      source: 'Místicos!C29',
+      message: `Exceso de Nivel de Magia inicial (Nivel Sobrenatural «${sheet.nivelSobrenatural}»): usado ${computed.magic.nivelMagiaUsado} / ${excelTrunc(computed.magic.nivelMagiaMax * superCfg.pctNivelMagia)}.`,
+    });
+  }
+  if (sheet.misticos.especialidadConjurador === 'Invocador' && sheet.misticos.invocaciones.length > 0) {
+    push({
+      id: 'invocador-no-summon',
+      gapRef: 'GAP2-001',
+      severity: 'error',
+      module: 'Místicos',
+      targetTab: 'misticos',
+      source: 'Místicos!N27',
+      message: 'Invocador: No puede convocar criaturas.',
+    });
+  }
+  if (sheet.misticos.especialidadConjurador === 'Elementalismo') {
+    push({
+      id: 'elementalismo-info',
+      gapRef: 'GAP2-001',
+      severity: 'info',
+      module: 'Místicos',
+      targetTab: 'misticos',
+      source: 'Místicos!N27',
+      message: 'Elementalismo: +30 sobre seres afines, -30 sobre el resto, -60 sobre opuestos.',
+    });
   }
   if (
     superCfg?.maxInvocaciones !== null &&
@@ -1971,4 +2165,14 @@ export function validateCharacterRules(
     all: alerts,
     overrideActive: sheet.permitirOmitirRequisitos,
   };
+}
+
+/**
+ * Experiencia necesaria para subir al siguiente nivel (General!AA12 / Tabla_ExpNecesaria).
+ */
+export function getNextLevelExpRequired(computed: ComputedCharacter): number | null {
+  const row = CORE_TABLES.expNecesaria.find((e) => e.nivel === computed.dev.nivelTotal);
+  if (!row) return null;
+  const adjIdx = Math.max(0, Math.min(10, computed.char.ajusteNivel.total));
+  return row.porAjuste[adjIdx] ?? null;
 }

@@ -11,6 +11,7 @@ import {
 import { ADVANTAGES_DATA, CATEGORIES_DATA, CORE_TABLES, CREATURES_DATA, RACES, SECONDARY_SKILLS } from '@/data';
 import {
   STAT_KEYS,
+  getNextLevelExpRequired,
   type CharacterSheet,
   type ComputedCharacter,
   type ResistanceKey,
@@ -712,7 +713,13 @@ export function PrincipalView({
                 onChange={(e) => updateActive((s) => ({ ...s, general: { ...s.general, fama: Number(e.target.value) || 0 } }))}
               />
             </Field>
-            <Field label="Experiencia">
+            <Field
+              label="Experiencia"
+              hint={(() => {
+                const req = getNextLevelExpRequired(computed);
+                return req ? `Sig. nivel: ${req} PX` : undefined;
+              })()}
+            >
               <Input
                 type="number"
                 value={sheet.general.experienciaActual}

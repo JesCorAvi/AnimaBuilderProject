@@ -313,7 +313,10 @@ export function MagiaView({
                 <Button
                   size="sm"
                   variant="secondary"
-                  disabled={!donActive && !sheet.permitirOmitirRequisitos}
+                  disabled={
+                    (!donActive || sheet.misticos.especialidadConjurador === 'Invocador') &&
+                    !sheet.permitirOmitirRequisitos
+                  }
                   onClick={() => {
                     if (!newInvocacion || sheet.misticos.invocaciones.includes(newInvocacion)) return;
                     updateActive((s) => ({
@@ -326,6 +329,16 @@ export function MagiaView({
                 </Button>
               </div>
             </CardHeader>
+            {sheet.misticos.especialidadConjurador === 'Invocador' && (
+              <div className="px-5 py-2 border-b border-border bg-danger-soft text-[11px] text-danger">
+                Invocador: No puede convocar criaturas (Místicos!N27).
+              </div>
+            )}
+            {sheet.misticos.especialidadConjurador === 'Elementalismo' && (
+              <div className="px-5 py-2 border-b border-border bg-surface-elevated text-[11px] text-muted">
+                Elementalismo: +30 sobre seres afines, -30 sobre el resto, -60 sobre opuestos (Místicos!N27).
+              </div>
+            )}
             {sheet.misticos.invocaciones.length > 0 && (
               <CardContent className="flex flex-wrap gap-1.5">
                 {sheet.misticos.invocaciones.map((inv) => (
