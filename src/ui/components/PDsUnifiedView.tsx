@@ -3,6 +3,11 @@ import { Pencil, Plus, Search, Trash2 } from 'lucide-react';
 import { CATEGORIES_DATA } from '@/data';
 import { type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import {
+  SECONDARY_GROUP_ORDER,
+  groupSecondarySkills,
+  normalizeSecondaryGroup,
+} from '@/ui/lib/secondaryGroups';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { CollapsibleSection, SlideOverDrawer } from '@/ui/primitives/Layout';
 import {
@@ -114,10 +119,7 @@ export function PDsUnifiedView({
     });
   };
 
-  const secGroups = React.useMemo(() => {
-    const set = new Set<string>(secondary.skills.map((s) => s.grupo || 'Extra'));
-    return ['Todas', ...Array.from(set)];
-  }, [secondary.skills]);
+  const secGroups = React.useMemo(() => ['Todas', ...SECONDARY_GROUP_ORDER], []);
 
   const filteredSec = React.useMemo(() => {
     const q = secQuery.trim().toLowerCase();
@@ -126,11 +128,17 @@ export function PDsUnifiedView({
       const hasNatural = (sheet.bonoNatSecundarias[sk.nombre] ?? 0) > 0;
       const hasEsp = (sheet.bonoEspSecundarias[sk.nombre] ?? 0) !== 0;
       if (onlyTrained && !hasAnyPD && !hasNatural && !hasEsp && sk.bonoCat === 0) return false;
-      if (secGroup !== 'Todas' && (sk.grupo || 'Extra') !== secGroup) return false;
+      const normGroup = normalizeSecondaryGroup(sk.grupo);
+      if (secGroup !== 'Todas' && normGroup !== secGroup) return false;
       if (!q) return true;
-      return `${sk.nombre} ${sk.grupo} ${sk.especialidad} ${sk.caracteristica}`.toLowerCase().includes(q);
+      return `${sk.nombre} ${normGroup} ${sk.especialidad} ${sk.caracteristica}`.toLowerCase().includes(q);
     });
   }, [secondary.skills, onlyTrained, secQuery, secGroup, sheet.bonoNatSecundarias, sheet.bonoEspSecundarias]);
+
+  const groupedFilteredSec = React.useMemo(
+    () => groupSecondarySkills(filteredSec),
+    [filteredSec],
+  );
 
   const trainedCount = React.useMemo(
     () =>
@@ -545,7 +553,7 @@ export function PDsUnifiedView({
               </tr>
             </thead>
             <tbody>
-              {filteredSec.length === 0 ? (
+              {groupedFilteredSec.length === 0 ? (
                 <tr>
                   <td colSpan={cats.length + 8} className="text-center py-8 text-sm text-muted">
                     Ninguna habilidad secundaria coincide con el filtro.{' '}
@@ -561,71 +569,84 @@ export function PDsUnifiedView({
                   </td>
                 </tr>
               ) : (
-                filteredSec.map((sk) => {
-                  const customIdx = sk.orden - 52;
-                  const realKey =
-                    Object.keys(sheet.pdSecundarias).find((k) => k === sk.nombre) ?? sk.nombre;
-                  return (
-                    <tr key={`${sk.orden}-${sk.nombre}`}>
-                      <th scope="row" className="min-w-44">
-                        <div className="flex items-center gap-2">
-                          <span className="font-medium text-foreground">
-                            {sk.oficial ? sk.nombre : sheet.nombresSecundariasExtra[customIdx] || sk.nombre}
-                          </span>
-                          <span className="text-[10px] font-mono text-muted">{sk.caracteristica}</span>
-                        </div>
-                        {sk.especialidad && (
-                          <div className="text-[11px] text-muted">{sk.especialidad}</div>
-                        )}
+                groupedFilteredSec.map(({ group, items }) => (
+                  <React.Fragment key={group}>
+                    <tr className="bg-surface-elevated/85">
+                      <th
+                        colSpan={cats.length + 8}
+                        scope="colgroup"
+                        className="py-2 px-4 text-[11px] font-bold uppercase tracking-wider text-primary border-y border-border"
+                      >
+                        {group} <span className="font-normal text-muted ml-1.5">({items.length})</span>
                       </th>
-                      <td className="text-xs text-muted whitespace-nowrap">{sk.grupo || 'Extra'}</td>
-                      {cats.map((_, idx) => (
-                        <td key={idx} className="text-center">
-                          <div className="inline-flex items-center gap-1">
-                            <input
-                              type="number"
-                              min={0}
-                              step={5}
-                              className="inline-num-input w-14 text-sm"
-                              value={sk.pdPorCat[idx] ?? 0}
-                              aria-label={`${sk.nombre} PD categoría ${idx + 1}`}
-                              onChange={(e) => setSkillPD(realKey, idx, Number(e.target.value) || 0)}
-                            />
-                            <span className="text-[11px] text-muted tabular-nums">/{sk.costesPorCat[idx] ?? 2}</span>
-                          </div>
-                        </td>
-                      ))}
-                      <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
-                        {sheet.bonoNatSecundarias[sk.nombre] || '—'}
-                      </td>
-                      <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
-                        {sheet.habNatSecundarias[sk.nombre] || '—'}
-                      </td>
-                      <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
-                        {sheet.bonoNovelSecundarias[sk.nombre] || '—'}
-                      </td>
-                      <td className="text-right text-xs tabular-nums text-warning">
-                        {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
-                      </td>
-                      <td className="text-right font-bold text-base text-primary tabular-nums">
-                        {sk.total}
-                      </td>
-                      <td className="text-right">
-                        <div className="inline-flex items-center gap-0.5">
-                          <BreakdownTip title={sk.nombre} breakdown={sk.breakdown} />
-                          <button
-                            type="button"
-                            aria-label={`Editar opciones de ${sk.nombre}`}
-                            onClick={() => setEditingSecName(sk.nombre)}
-                            className="inline-flex h-6 w-6 items-center justify-center rounded-md text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
-                          >
-                            <Pencil className="h-3 w-3" aria-hidden="true" />
-                          </button>
-                        </div>
-                      </td>
                     </tr>
-                  );
-                })
+                    {items.map((sk) => {
+                      const customIdx = sk.orden - 52;
+                      const realKey =
+                        Object.keys(sheet.pdSecundarias).find((k) => k === sk.nombre) ?? sk.nombre;
+                      return (
+                        <tr key={`${sk.orden}-${sk.nombre}`}>
+                          <th scope="row" className="min-w-44">
+                            <div className="flex items-center gap-2">
+                              <span className="font-medium text-foreground">
+                                {sk.oficial ? sk.nombre : sheet.nombresSecundariasExtra[customIdx] || sk.nombre}
+                              </span>
+                              <span className="text-[10px] font-mono text-muted">{sk.caracteristica}</span>
+                            </div>
+                            {sk.especialidad && (
+                              <div className="text-[11px] text-muted">{sk.especialidad}</div>
+                            )}
+                          </th>
+                          <td className="text-xs text-muted whitespace-nowrap">{normalizeSecondaryGroup(sk.grupo)}</td>
+                          {cats.map((_, idx) => (
+                            <td key={idx} className="text-center">
+                              <div className="inline-flex items-center gap-1">
+                                <input
+                                  type="number"
+                                  min={0}
+                                  step={5}
+                                  className="inline-num-input w-14 text-sm"
+                                  value={sk.pdPorCat[idx] ?? 0}
+                                  aria-label={`${sk.nombre} PD categoría ${idx + 1}`}
+                                  onChange={(e) => setSkillPD(realKey, idx, Number(e.target.value) || 0)}
+                                />
+                                <span className="text-[11px] text-muted tabular-nums">/{sk.costesPorCat[idx] ?? 2}</span>
+                              </div>
+                            </td>
+                          ))}
+                          <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
+                            {sheet.bonoNatSecundarias[sk.nombre] || '—'}
+                          </td>
+                          <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
+                            {sheet.habNatSecundarias[sk.nombre] || '—'}
+                          </td>
+                          <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
+                            {sheet.bonoNovelSecundarias[sk.nombre] || '—'}
+                          </td>
+                          <td className="text-right text-xs tabular-nums text-warning">
+                            {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
+                          </td>
+                          <td className="text-right font-bold text-base text-primary tabular-nums">
+                            {sk.total}
+                          </td>
+                          <td className="text-right">
+                            <div className="inline-flex items-center gap-0.5">
+                              <BreakdownTip title={sk.nombre} breakdown={sk.breakdown} />
+                              <button
+                                type="button"
+                                aria-label={`Editar opciones de ${sk.nombre}`}
+                                onClick={() => setEditingSecName(sk.nombre)}
+                                className="inline-flex h-6 w-6 items-center justify-center rounded-md text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
+                              >
+                                <Pencil className="h-3 w-3" aria-hidden="true" />
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </React.Fragment>
+                ))
               )}
             </tbody>
           </table>

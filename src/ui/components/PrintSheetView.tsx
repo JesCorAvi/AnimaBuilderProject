@@ -2,6 +2,7 @@ import { Printer } from 'lucide-react';
 import { MAGIC_DATA, PSYCHIC_DATA } from '@/data';
 import { DAMAGE_TYPE_KEYS, STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
 import { Button, Card, CardContent, SectionTitle, ToggleSwitch } from '@/ui/primitives/ui';
 
 export function PrintSheetView({
@@ -205,13 +206,20 @@ export function PrintSheetView({
               </section>
             )}
 
-            <section className="text-xs print-avoid-break">
-              <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px] mb-1">Habilidades Secundarias</h2>
-              <div className="grid grid-cols-3 gap-x-4 gap-y-0.5">
-                {computed.secondary.skills.filter((s) => s.oficial).map((sk) => (
-                  <div key={sk.orden} className="flex justify-between border-b border-dotted border-neutral-300">
-                    <span>{sk.nombre}</span>
-                    <strong className="tabular-nums">{sk.total}</strong>
+            <section className="text-xs print-avoid-break space-y-2">
+              <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Habilidades Secundarias</h2>
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2">
+                {groupSecondarySkills(computed.secondary.skills.filter((s) => s.oficial)).map(({ group, items }) => (
+                  <div key={group} className="print-avoid-break">
+                    <div className="font-bold uppercase text-[9.5px] tracking-wider border-b border-neutral-400 mb-0.5">
+                      {group}
+                    </div>
+                    {items.map((sk) => (
+                      <div key={sk.orden} className="flex justify-between border-b border-dotted border-neutral-300 text-[10.5px]">
+                        <span>{sk.nombre}</span>
+                        <strong className="tabular-nums">{sk.total}</strong>
+                      </div>
+                    ))}
                   </div>
                 ))}
               </div>
@@ -270,9 +278,36 @@ export function PrintSheetView({
                 {sheet.misticos.conjurosVia.map((name) => {
                   const sp = MAGIC_DATA.conjuros.find((c) => c.nombre === name);
                   return (
-                    <div key={name} className="border border-neutral-400 rounded p-2 print-avoid-break">
-                      <strong>{name}</strong> {sp ? `(${sp.via} · Nv ${sp.nivel} · ${sp.tipo})` : ''}
-                      {sp && <p className="text-neutral-700 mt-0.5">{sp.efecto || sp.descripcionPdf}</p>}
+                    <div key={name} className="border border-neutral-400 rounded p-2 print-avoid-break space-y-1">
+                      <div className="flex justify-between gap-2">
+                        <strong>{name}</strong>
+                        {sp && <span className="text-neutral-600">{sp.via} · Nv {sp.nivel} · {sp.tipo} · {sp.accion || 'Activa'}</span>}
+                      </div>
+                      {sp && <p className="text-neutral-700">{sp.efecto}</p>}
+                      {sp && (
+                        <table className="w-full text-[10px] border-t border-neutral-300 mt-1">
+                          <thead>
+                            <tr className="text-left text-neutral-600">
+                              <th className="pr-2">Grado</th>
+                              <th className="pr-2">Int. R.</th>
+                              <th className="pr-2">Zeón</th>
+                              <th className="pr-2">Mant.</th>
+                              <th>Efecto</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {(['base', 'intermedio', 'avanzado', 'arcano'] as const).map((g) => (
+                              <tr key={g} className="border-t border-dotted border-neutral-300">
+                                <td className="font-semibold capitalize pr-2">{g}</td>
+                                <td className="pr-2 tabular-nums">{sp.intReq[g]}</td>
+                                <td className="pr-2 tabular-nums">{sp.zeon[g]}</td>
+                                <td className="pr-2 tabular-nums">{sp.mantenimiento[g] || '—'}</td>
+                                <td>{sp.grados[g] || '—'}</td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      )}
                     </div>
                   );
                 })}

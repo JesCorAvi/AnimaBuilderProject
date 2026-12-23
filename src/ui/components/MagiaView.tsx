@@ -58,33 +58,55 @@ export function MagiaView({
   const [viaPickerOpen, setViaPickerOpen] = React.useState(false);
   const [spellQuery, setSpellQuery] = React.useState('');
   const [spellVia, setSpellVia] = React.useState('Todas');
+  const [spellNivelRango, setSpellNivelRango] = React.useState('Todos');
+  const [spellTipo, setSpellTipo] = React.useState('Todos');
   const [onlyAvailSpells, setOnlyAvailSpells] = React.useState(false);
+  const [onlyMyVias, setOnlyMyVias] = React.useState(false);
   const [selectedSpellId, setSelectedSpellId] = React.useState<string | null>(null);
   const [newInvocacion, setNewInvocacion] = React.useState(MAGIC_DATA.invocaciones[0]?.nombre ?? '');
+
+  // Identificador único garantizado (evita las 110 colisiones `Libre acceso2/12/...` de magic.json)
+  const spellUid = React.useCallback(
+    (sp: (typeof MAGIC_DATA.conjuros)[number]) => `${sp.via}::${sp.fila}::${sp.nombre}`,
+    [],
+  );
 
   const uniqueSpellVias = React.useMemo(
     () => ['Todas', ...Array.from(new Set(MAGIC_DATA.conjuros.map((c) => c.via).filter(Boolean)))],
     [],
   );
+  const uniqueSpellTipos = React.useMemo(
+    () => ['Todos', ...Array.from(new Set(MAGIC_DATA.conjuros.map((c) => c.tipo).filter(Boolean)))],
+    [],
+  );
 
   const filteredSpells = React.useMemo(() => {
     const q = spellQuery.trim().toLowerCase();
-    return MAGIC_DATA.conjuros
-      .filter((sp) => {
-        if (spellVia !== 'Todas' && sp.via !== spellVia) return false;
-        if (onlyAvailSpells && !sheet.misticos.conjurosVia.includes(sp.nombre)) {
-          if (!checkSpellEligibility(sp.nombre, sheet, computed).available) return false;
-        }
-        if (!q) return true;
-        return `${sp.nombre} ${sp.via} ${sp.tipo} ${sp.efecto} ${sp.descripcionPdf ?? ''}`
-          .toLowerCase()
-          .includes(q);
-      })
-      .slice(0, 100);
-  }, [spellQuery, spellVia, onlyAvailSpells, sheet, computed]);
+    const myViaSet = new Set(sheet.misticos.vias.map((v) => normText(v.via)));
+    return MAGIC_DATA.conjuros.filter((sp) => {
+      if (spellVia !== 'Todas' && sp.via !== spellVia) return false;
+      if (spellTipo !== 'Todos' && sp.tipo !== spellTipo) return false;
+      if (spellNivelRango !== 'Todos') {
+        const [minS, maxS] = spellNivelRango.split('-').map(Number);
+        if (sp.nivel < minS || sp.nivel > maxS) return false;
+      }
+      if (onlyMyVias) {
+        const isKnown = sheet.misticos.conjurosVia.includes(sp.nombre);
+        const inVia = myViaSet.has(normText(sp.via)) || normText(sp.via) === 'libre acceso';
+        if (!isKnown && !inVia) return false;
+      }
+      if (onlyAvailSpells && !sheet.misticos.conjurosVia.includes(sp.nombre)) {
+        if (!checkSpellEligibility(sp.nombre, sheet, computed).available) return false;
+      }
+      if (!q) return true;
+      return `${sp.nombre} ${sp.via} ${sp.seccion} ${sp.tipo} ${sp.efecto}`
+        .toLowerCase()
+        .includes(q);
+    });
+  }, [spellQuery, spellVia, spellTipo, spellNivelRango, onlyMyVias, onlyAvailSpells, sheet, computed]);
 
   const selectedSpell =
-    filteredSpells.find((s) => s.id === selectedSpellId) ?? filteredSpells[0] ?? null;
+    filteredSpells.find((s) => spellUid(s) === selectedSpellId) ?? filteredSpells[0] ?? null;
 
   const donActive = hasDon(sheet);
   const subviaNames = React.useMemo(
@@ -736,28 +758,53 @@ export function MagiaView({
 
       {subTab === 'grimorio' && (
         <Card className="overflow-hidden">
-          <div className="flex flex-wrap items-center gap-3 px-5 py-3.5 border-b border-border bg-surface-elevated/40">
+          <div className="flex flex-wrap items-center gap-2.5 px-4 py-3 border-b border-border bg-surface-elevated/40">
             <BookOpen className="h-4 w-4 text-magic shrink-0" aria-hidden="true" />
-            <div className="relative flex-1 min-w-52 max-w-md">
+            <div className="relative flex-1 min-w-48 max-w-sm">
               <Search className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" />
               <Input
                 type="search"
                 value={spellQuery}
                 onChange={(e) => setSpellQuery(e.target.value)}
-                placeholder="Buscar entre los 640 conjuros..."
+                placeholder={`Buscar entre los ${MAGIC_DATA.conjuros.length} conjuros...`}
                 className="pl-9 h-8 text-xs bg-surface"
               />
             </div>
-            <Select className="w-44 h-8 text-xs bg-surface" value={spellVia} onChange={(e) => setSpellVia(e.target.value)}>
+            <Select className="w-36 h-8 text-xs bg-surface" aria-label="Filtrar por vía" value={spellVia} onChange={(e) => setSpellVia(e.target.value)}>
               {uniqueSpellVias.map((v) => (
                 <option key={v} value={v}>{v}</option>
               ))}
             </Select>
+            <Select className="w-28 h-8 text-xs bg-surface" aria-label="Filtrar por rango de nivel" value={spellNivelRango} onChange={(e) => setSpellNivelRango(e.target.value)}>
+              <option value="Todos">Todos Nv</option>
+              <option value="1-20">Nv 1–20</option>
+              <option value="22-40">Nv 22–40</option>
+              <option value="42-60">Nv 42–60</option>
+              <option value="62-80">Nv 62–80</option>
+              <option value="82-100">Nv 82–100</option>
+            </Select>
+            <Select className="w-32 h-8 text-xs bg-surface" aria-label="Filtrar por tipo de conjuro" value={spellTipo} onChange={(e) => setSpellTipo(e.target.value)}>
+              {uniqueSpellTipos.map((t) => (
+                <option key={t} value={t}>{t === 'Todos' ? 'Todos tipos' : t}</option>
+              ))}
+            </Select>
+            <button
+              type="button"
+              onClick={() => setOnlyMyVias((v) => !v)}
+              aria-pressed={onlyMyVias}
+              className={`h-8 px-2.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+                onlyMyVias
+                  ? 'border-magic bg-primary-soft text-magic'
+                  : 'border-border bg-surface text-muted hover:text-foreground'
+              }`}
+            >
+              Mis vías
+            </button>
             <button
               type="button"
               onClick={() => setOnlyAvailSpells((v) => !v)}
               aria-pressed={onlyAvailSpells}
-              className={`h-8 px-3 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+              className={`h-8 px-2.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
                 onlyAvailSpells
                   ? 'border-success bg-success-soft text-success'
                   : 'border-border bg-surface text-muted hover:text-foreground'
@@ -765,37 +812,54 @@ export function MagiaView({
             >
               Solo disponibles
             </button>
+            <span className="text-[11px] text-muted ml-auto tabular-nums">
+              {filteredSpells.length} / {MAGIC_DATA.conjuros.length}
+            </span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 min-h-[28rem] max-h-[68vh]">
             <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
-              {filteredSpells.map((sp) => {
-                const isSelected = selectedSpell?.id === sp.id;
-                const isKnown = sheet.misticos.conjurosVia.includes(sp.nombre);
-                return (
-                  <button
-                    key={sp.id}
-                    type="button"
-                    onClick={() => setSelectedSpellId(sp.id)}
-                    className={`w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-colors ${
-                      isSelected ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
-                    }`}
-                  >
-                    <div className="min-w-0">
-                      <div className={`text-sm font-medium truncate ${isSelected ? 'text-primary' : 'text-foreground'}`}>
-                        {sp.nombre}
+              {filteredSpells.length === 0 ? (
+                <div className="p-6 text-center text-xs text-muted">
+                  Ningún conjuro coincide con los filtros actuales.
+                </div>
+              ) : (
+                filteredSpells.map((sp) => {
+                  const uid = spellUid(sp);
+                  const isSelected = selectedSpell ? spellUid(selectedSpell) === uid : false;
+                  const isKnown = sheet.misticos.conjurosVia.includes(sp.nombre);
+                  return (
+                    <button
+                      key={uid}
+                      type="button"
+                      onClick={() => setSelectedSpellId(uid)}
+                      className={`w-full text-left px-4 py-2.5 flex items-center justify-between gap-2 cursor-pointer transition-colors ${
+                        isSelected ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <div className={`text-sm font-medium truncate ${isSelected ? 'text-primary' : 'text-foreground'}`}>
+                          {sp.nombre}
+                        </div>
+                        <div className="text-[11px] text-muted truncate">
+                          {sp.via === 'Libre acceso' ? sp.seccion : sp.via} · Nv {sp.nivel} · {sp.tipo}
+                        </div>
                       </div>
-                      <div className="text-xs text-muted truncate">
-                        {sp.via} · Nv {sp.nivel} · {sp.tipo}
+                      <div className="flex items-center gap-1 shrink-0">
+                        {sp.diario === 'Si' && (
+                          <span className="text-[9.5px] px-1.5 py-0.5 rounded bg-surface-elevated text-muted font-medium">
+                            Diario
+                          </span>
+                        )}
+                        {isKnown && <Badge variant="success">Aprendido</Badge>}
                       </div>
-                    </div>
-                    {isKnown && <Badge variant="success">Aprendido</Badge>}
-                  </button>
-                );
-              })}
+                    </button>
+                  );
+                })
+              )}
             </div>
 
-            {/* Carta fiel a `21_Grimorio_Magia.png` / `22_Grimorio_de_Vía_p1.png` */}
+            {/* Carta fiel a `Grimorio Magia` (Int. R. | Zeón | Mant. | Efecto + Diario + Vías cerradas) */}
             <div className="md:col-span-7 overflow-y-auto p-5 space-y-4">
               {selectedSpell ? (
                 (() => {
@@ -809,10 +873,20 @@ export function MagiaView({
                           <h3 className="text-lg font-bold text-foreground font-display">{selectedSpell.nombre}</h3>
                           <div className="flex flex-wrap gap-1.5 mt-1 text-[11px]">
                             <Badge variant="magic">{selectedSpell.via}</Badge>
-                            <Badge variant="neutral">Nivel {selectedSpell.nivel}</Badge>
+                            <Badge variant="neutral">
+                              {selectedSpell.via === 'Libre acceso' ? selectedSpell.seccion : `Nivel ${selectedSpell.nivel}`}
+                            </Badge>
                             <Badge variant="neutral">{selectedSpell.tipo}</Badge>
                             <Badge variant="neutral">Acción: {selectedSpell.accion || 'Activa'}</Badge>
+                            <Badge variant={selectedSpell.diario === 'Si' ? 'primary' : 'neutral'}>
+                              Diario: {selectedSpell.diario || 'No'}
+                            </Badge>
                           </div>
+                          {selectedSpell.viasCerradas.length > 0 && (
+                            <div className="text-[11px] text-warning mt-1.5">
+                              Vías cerradas: <strong>{selectedSpell.viasCerradas.join(', ')}</strong>
+                            </div>
+                          )}
                         </div>
                         <Button
                           size="sm"
@@ -834,8 +908,8 @@ export function MagiaView({
                         </Button>
                       </div>
                       <RequirementBadges checks={spElig.checks} compact />
-                      <p className="text-xs text-foreground/90 leading-relaxed">
-                        {selectedSpell.descripcionPdf || selectedSpell.efecto || 'Sin descripción ampliada.'}
+                      <p className="text-sm text-foreground/95 leading-relaxed">
+                        {selectedSpell.efecto || 'Sin descripción disponible.'}
                       </p>
                       <div className="table-wrapper border border-border rounded-lg overflow-hidden bg-surface">
                         <table className="anima-table text-xs">
@@ -844,37 +918,35 @@ export function MagiaView({
                               <th>Grado</th>
                               <th className="text-center">Int. R.</th>
                               <th className="text-center">Zeón</th>
+                              <th className="text-center">Mant.</th>
                               <th>Efecto</th>
                             </tr>
                           </thead>
                           <tbody>
-                            <tr>
-                              <th scope="row">Base</th>
-                              <td className="text-center tabular-nums">{selectedSpell.intReq.base}</td>
-                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.base}</td>
-                              <td className="text-muted">{selectedSpell.grados.base || '—'}</td>
-                            </tr>
-                            <tr>
-                              <th scope="row">Intermedio</th>
-                              <td className="text-center tabular-nums">{selectedSpell.intReq.intermedio}</td>
-                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.intermedio}</td>
-                              <td className="text-muted">{selectedSpell.grados.intermedio || '—'}</td>
-                            </tr>
-                            <tr>
-                              <th scope="row">Avanzado</th>
-                              <td className="text-center tabular-nums">{selectedSpell.intReq.avanzado}</td>
-                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.avanzado}</td>
-                              <td className="text-muted">{selectedSpell.grados.avanzado || '—'}</td>
-                            </tr>
-                            <tr>
-                              <th scope="row">Arcano</th>
-                              <td className="text-center tabular-nums">{selectedSpell.intReq.arcano}</td>
-                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.arcano}</td>
-                              <td className="text-muted">{selectedSpell.grados.arcano || '—'}</td>
-                            </tr>
+                            {(
+                              [
+                                ['base', 'Base'],
+                                ['intermedio', 'Intermedio'],
+                                ['avanzado', 'Avanzado'],
+                                ['arcano', 'Arcano'],
+                              ] as const
+                            ).map(([k, lbl]) => (
+                              <tr key={k}>
+                                <th scope="row">{lbl}</th>
+                                <td className="text-center tabular-nums">{selectedSpell.intReq[k]}</td>
+                                <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon[k]}</td>
+                                <td className="text-center tabular-nums text-muted">{selectedSpell.mantenimiento[k] || '—'}</td>
+                                <td className="text-foreground/85">{selectedSpell.grados[k] || '—'}</td>
+                              </tr>
+                            ))}
                           </tbody>
                         </table>
                       </div>
+                      {(selectedSpell.fuentePdf || selectedSpell.paginaPdf) && (
+                        <div className="text-[10.5px] text-muted text-right">
+                          Fuente: {selectedSpell.fuentePdf} {selectedSpell.paginaPdf ? `· pág. ${selectedSpell.paginaPdf}` : ''}
+                        </div>
+                      )}
                     </div>
                   );
                 })()

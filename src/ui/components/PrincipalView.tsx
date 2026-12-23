@@ -18,6 +18,7 @@ import {
   type StatKey,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
 import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { ModalDialog } from '@/ui/primitives/Dialog';
@@ -422,22 +423,33 @@ export function PrincipalView({
                 </tr>
               </thead>
               <tbody>
-                {computed.secondary.skills
-                  .filter((sk) => sk.oficial)
-                  .map((sk) => (
-                    <tr key={sk.orden}>
-                      <th scope="row" className="py-1 font-normal">
-                        <span className="text-foreground font-medium">{sk.nombre}</span>{' '}
-                        <span className="text-[10px] font-mono text-muted">({sk.caracteristica})</span>
+                {groupSecondarySkills(computed.secondary.skills.filter((sk) => sk.oficial)).map(({ group, items }) => (
+                  <React.Fragment key={group}>
+                    <tr className="bg-surface-elevated/80">
+                      <th
+                        colSpan={3}
+                        scope="colgroup"
+                        className="py-1.5 px-3 text-[10px] font-bold uppercase tracking-wider text-primary"
+                      >
+                        {group} <span className="font-normal text-muted ml-1">({items.length})</span>
                       </th>
-                      <td className="py-1 text-center tabular-nums text-warning text-[11px]">
-                        {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
-                      </td>
-                      <td className={`py-1 text-right font-bold tabular-nums ${sk.total > 0 ? 'text-primary' : 'text-muted'}`}>
-                        {sk.total}
-                      </td>
                     </tr>
-                  ))}
+                    {items.map((sk) => (
+                      <tr key={sk.orden}>
+                        <th scope="row" className="py-1 font-normal">
+                          <span className="text-foreground font-medium">{sk.nombre}</span>{' '}
+                          <span className="text-[10px] font-mono text-muted">({sk.caracteristica})</span>
+                        </th>
+                        <td className="py-1 text-center tabular-nums text-warning text-[11px]">
+                          {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
+                        </td>
+                        <td className={`py-1 text-right font-bold tabular-nums ${sk.total > 0 ? 'text-primary' : 'text-muted'}`}>
+                          {sk.total}
+                        </td>
+                      </tr>
+                    ))}
+                  </React.Fragment>
+                ))}
               </tbody>
             </table>
           </div>

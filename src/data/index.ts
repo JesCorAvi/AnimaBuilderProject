@@ -14,6 +14,8 @@ import psychicRaw from './psychic.json';
 import creaturesRaw from './creatures.json';
 import elanRaw from './elan.json';
 import prerequisitesRulesRaw from './prerequisites_rules.json';
+import presetKiTechniquesRaw from './preset_ki_techniques.json';
+import { z } from 'zod';
 
 import {
   AdvantagesSchema,
@@ -66,5 +68,30 @@ export const PSYCHIC_DATA: PsychicData = PsychicSchema.parse(psychicRaw);
 export const CREATURES_DATA: CreaturesData = CreaturesSchema.parse(creaturesRaw);
 export const ELAN_DATA: ElanData = ElanSchema.parse(elanRaw);
 export const PREREQUISITES_RULES: PrerequisitesRulesData = PrerequisitesRulesSchema.parse(prerequisitesRulesRaw);
+
+const PresetKiTechniqueSchema = z.object({
+  id: z.string(),
+  escuela: z.string(),
+  nombre: z.string(),
+  nivel: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  cm: z.number(),
+  kiEstimado: z.number().nullable(),
+  tipo: z.string(),
+  descripcion: z.string(),
+  efectosTexto: z.string(),
+  desventajasTexto: z.string(),
+  kiTexto: z.string(),
+  fuentePdf: z.string(),
+  paginaPdf: z.number(),
+});
+
+const PresetKiTechniquesCatalogSchema = z.object({
+  total: z.number(),
+  escuelas: z.array(z.string()),
+  tecnicas: z.array(PresetKiTechniqueSchema),
+});
+
+export type PresetKiTechnique = z.infer<typeof PresetKiTechniqueSchema>;
+export const PRESET_KI_TECHNIQUES = PresetKiTechniquesCatalogSchema.parse(presetKiTechniquesRaw);
 
 export * from './schemas';

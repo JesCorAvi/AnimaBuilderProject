@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { Check, Flame, Plus, Sparkles, Trash2, X } from 'lucide-react';
-import { CORE_TABLES, KI_TECHNIQUES_DATA } from '@/data';
+import { CORE_TABLES, KI_TECHNIQUES_DATA, PRESET_KI_TECHNIQUES } from '@/data';
 import {
   KI_STAT_KEYS,
   checkDragonSealEligibility,
@@ -49,6 +49,7 @@ export function KiView({
   const [treeTab, setTreeTab] = React.useState<'ki' | 'nemesis'>('ki');
   const [kiPickerOpen, setKiPickerOpen] = React.useState(false);
   const [nemPickerOpen, setNemPickerOpen] = React.useState(false);
+  const [presetTechPickerOpen, setPresetTechPickerOpen] = React.useState(false);
 
   const [techName, setTechName] = React.useState('');
   const [techLevel, setTechLevel] = React.useState<1 | 2 | 3>(1);
@@ -77,13 +78,61 @@ export function KiView({
   const [sealElem, setSealElem] = React.useState('Fuego');
   const [sealLvl, setSealLvl] = React.useState<'Menor' | 'Mayor'>('Menor');
 
-  const uniqueEffects = React.useMemo(
-    () => Array.from(new Set(KI_TECHNIQUES_DATA.efectosOpciones.map((e) => e.efecto))),
-    [],
+  const effectGroups = React.useMemo(() => {
+    const map = new Map<string, string[]>();
+    const defByName = new Map(
+      KI_TECHNIQUES_DATA.efectosDefs.map((d) => [d.nombre.trim().toLowerCase(), d]),
+    );
+    const seen = new Set<string>();
+    for (const o of KI_TECHNIQUES_DATA.efectosOpciones) {
+      if (seen.has(o.efecto)) continue;
+      seen.add(o.efecto);
+      const def = defByName.get(o.efecto.trim().toLowerCase());
+      const cat = def?.categoria || 'OTROS EFECTOS';
+      if (!map.has(cat)) map.set(cat, []);
+      map.get(cat)!.push(o.efecto);
+    }
+    return Array.from(map.entries()).map(([categoria, efectos]) => ({ categoria, efectos }));
+  }, []);
+  const selectedEffectDef = React.useMemo(
+    () =>
+      KI_TECHNIQUES_DATA.efectosDefs.find(
+        (d) => d.nombre.trim().toLowerCase() === selectedEffect.trim().toLowerCase(),
+      ) ?? null,
+    [selectedEffect],
   );
   const effectOptionsForSelected = React.useMemo(
     () => KI_TECHNIQUES_DATA.efectosOpciones.filter((e) => e.efecto === selectedEffect),
     [selectedEffect],
+  );
+
+  const presetTechCatalog = React.useMemo<CatalogItem[]>(
+    () =>
+      PRESET_KI_TECHNIQUES.tecnicas.map((t) => {
+        const added = sheet.ki.tecnicas.some(
+          (x) => x.nombre.trim().toLowerCase() === t.nombre.trim().toLowerCase(),
+        );
+        return {
+          id: t.id,
+          title: t.nombre,
+          group: t.escuela,
+          subtitle: `${t.escuela} · Nivel ${t.nivel}${t.tipo ? ` · ${t.tipo}` : ''}`,
+          metaBadge: `${t.cm} CM`,
+          metaVariant: t.nivel === 3 ? 'danger' : t.nivel === 2 ? 'warning' : 'ki',
+          details: [
+            { label: 'Nivel', value: String(t.nivel) },
+            { label: 'CM oficial', value: `${t.cm} CM` },
+            { label: 'Ki estimado', value: t.kiEstimado !== null ? String(t.kiEstimado) : '—' },
+            ...(t.kiTexto ? [{ label: 'Coste Ki', value: t.kiTexto }] : []),
+            ...(t.efectosTexto ? [{ label: 'Efectos', value: t.efectosTexto }] : []),
+            ...(t.desventajasTexto ? [{ label: 'Desventajas', value: t.desventajasTexto }] : []),
+          ],
+          description: `${t.descripcion}\n\nFuente: ${t.fuentePdf} (pág. ${t.paginaPdf})`,
+          isAdded: added,
+          actionLabel: added ? 'Quitar técnica' : 'Añadir técnica oficial',
+        };
+      }),
+    [sheet.ki.tecnicas],
   );
   const uniqueDisadvs = React.useMemo(
     () => Array.from(new Set(KI_TECHNIQUES_DATA.desventajasOpciones.map((d) => d.desventaja))),
@@ -420,21 +469,52 @@ export function KiView({
 
             <Card className="lg:col-span-7">
               <CardHeader className="py-3">
-                <CardTitle>Técnicas de Dominio ({ki.tecnicas.length})</CardTitle>
-                <Button size="sm" variant="outline" onClick={() => setSubTab('tecnicas')}>
-                  Abrir creador
-                </Button>
+                <CardTitle className="flex items-center gap-2">
+                  <span>Técnicas de Dominio ({ki.tecnicas.length})</span>
+                  <Badge variant="ki" className="font-mono">{ki.cmTecnicas} CM</Badge>
+                </CardTitle>
+                <div className="flex flex-wrap items-center gap-2">
+                  <Button size="sm" onClick={() => setPresetTechPickerOpen(true)}>
+                    <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                    Elegir técnica oficial ({PRESET_KI_TECHNIQUES.total})
+                  </Button>
+                  <Button size="sm" variant="outline" onClick={() => setSubTab('tecnicas')}>
+                    Crear personalizada
+                  </Button>
+                </div>
               </CardHeader>
               <CardContent className="p-4">
                 {ki.tecnicas.length === 0 ? (
-                  <p className="text-xs text-muted">Aún no has creado técnicas de dominio.</p>
+                  <p className="text-xs text-muted">
+                    Elige una de las <strong>{PRESET_KI_TECHNIQUES.total} técnicas oficiales</strong> ({PRESET_KI_TECHNIQUES.escuelas.length} escuelas de Core y Dominus Exxet) o crea una técnica personalizada.
+                  </p>
                 ) : (
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     {ki.tecnicas.map((t, idx) => (
                       <div key={t.id} className="rounded-lg border border-border bg-surface-elevated/40 p-3 space-y-1.5">
                         <div className="flex items-start justify-between gap-2">
-                          <strong className="text-xs text-foreground">{t.nombre}</strong>
-                          <Badge variant="ki" className="font-mono text-[10px]">Nv {t.nivel}</Badge>
+                          <div className="min-w-0">
+                            <strong className="text-xs text-foreground block truncate">{t.nombre}</strong>
+                            {sheet.ki.tecnicas[idx]?.escuela && (
+                              <span className="text-[10px] text-muted">{sheet.ki.tecnicas[idx].escuela}</span>
+                            )}
+                          </div>
+                          <div className="flex items-center gap-1 shrink-0">
+                            <Badge variant="ki" className="font-mono text-[10px]">Nv {t.nivel}</Badge>
+                            <button
+                              type="button"
+                              aria-label={`Quitar técnica ${t.nombre}`}
+                              className="text-muted hover:text-danger cursor-pointer p-0.5"
+                              onClick={() =>
+                                updateActive((s) => ({
+                                  ...s,
+                                  ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
+                                }))
+                              }
+                            >
+                              <Trash2 className="h-3 w-3" aria-hidden="true" />
+                            </button>
+                          </div>
                         </div>
                         <div className="grid grid-cols-3 gap-1 text-center text-[10px] tabular-nums bg-surface rounded border border-border py-1">
                           <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
@@ -463,7 +543,11 @@ export function KiView({
                   <Sparkles className="h-4 w-4 text-ki" aria-hidden="true" />
                   Creador de Técnicas de Ki
                 </CardTitle>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
+                  <Button size="sm" variant="outline" onClick={() => setPresetTechPickerOpen(true)}>
+                    <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                    Elegir técnica oficial ({PRESET_KI_TECHNIQUES.total})
+                  </Button>
                   <Badge variant={draftEval.esValida ? 'success' : 'danger'} className="font-mono">
                     CM: {draftEval.cmFinal} (base {draftEval.cmBase})
                   </Badge>
@@ -548,7 +632,8 @@ export function KiView({
                   </div>
                   <div className="flex flex-wrap gap-2">
                     <Select
-                      className="h-8 text-xs flex-1 min-w-40"
+                      className="h-8 text-xs flex-1 min-w-44"
+                      aria-label="Seleccionar efecto de técnica"
                       value={selectedEffect}
                       onChange={(e) => {
                         const ef = e.target.value;
@@ -557,8 +642,12 @@ export function KiView({
                         setSelectedEffectOpt(first?.opcion ?? '');
                       }}
                     >
-                      {uniqueEffects.map((e) => (
-                        <option key={e} value={e}>{e}</option>
+                      {effectGroups.map((g) => (
+                        <optgroup key={g.categoria} label={g.categoria}>
+                          {g.efectos.map((e) => (
+                            <option key={e} value={e}>{e}</option>
+                          ))}
+                        </optgroup>
                       ))}
                     </Select>
                     <Select
@@ -591,6 +680,17 @@ export function KiView({
                       + Efecto
                     </Button>
                   </div>
+                  {selectedEffectDef && (
+                    <div className="text-[11px] text-muted bg-surface-elevated/50 rounded-md px-2.5 py-1.5 flex flex-wrap gap-x-3 gap-y-0.5">
+                      <span><strong>{selectedEffectDef.categoria}</strong></span>
+                      <span>Tipo: {selectedEffectDef.tipo}</span>
+                      <span>Clase: {selectedEffectDef.clase}</span>
+                      <span>Car.: {selectedEffectDef.caracteristicas}</span>
+                      {selectedEffectDef.elementos.length > 0 && (
+                        <span>Elem.: {selectedEffectDef.elementos.join(', ')}</span>
+                      )}
+                    </div>
+                  )}
 
                   {draftEffects.length > 0 && (
                     <div className="table-wrapper border border-border rounded-lg overflow-hidden">
@@ -895,6 +995,62 @@ export function KiView({
         showOnlyAvailableToggle
         allowOverride={sheet.permitirOmitirRequisitos}
         onPick={(item) => toggleNemesis(item.title)}
+      />
+
+      <CatalogPickerModal
+        open={presetTechPickerOpen}
+        onClose={() => setPresetTechPickerOpen(false)}
+        title={`Técnicas de Dominio oficiales (${PRESET_KI_TECHNIQUES.total} · Core y Dominus Exxet)`}
+        searchPlaceholder="Buscar técnica, escuela o efecto..."
+        items={presetTechCatalog}
+        groups={PRESET_KI_TECHNIQUES.escuelas}
+        onPick={(item) => {
+          const def = PRESET_KI_TECHNIQUES.tecnicas.find((t) => t.id === item.id);
+          if (!def) return;
+          updateActive((s) => {
+            const exists = s.ki.tecnicas.some(
+              (x) => x.nombre.trim().toLowerCase() === def.nombre.trim().toLowerCase(),
+            );
+            if (exists) {
+              return {
+                ...s,
+                ki: {
+                  ...s.ki,
+                  tecnicas: s.ki.tecnicas.filter(
+                    (x) => x.nombre.trim().toLowerCase() !== def.nombre.trim().toLowerCase(),
+                  ),
+                },
+              };
+            }
+            const nextTech: KiTechnique = {
+              id: `preset_${def.id}_${Date.now()}`,
+              nombre: def.nombre,
+              nivel: def.nivel,
+              escuela: def.escuela,
+              cmFijo: def.cm,
+              kiFijo: def.kiEstimado ?? 0,
+              descripcion: [
+                def.descripcion,
+                def.efectosTexto ? `Efectos: ${def.efectosTexto}` : '',
+                def.desventajasTexto ? `Desventajas: ${def.desventajasTexto}` : '',
+                def.kiTexto ? `Ki: ${def.kiTexto}` : '',
+              ]
+                .filter(Boolean)
+                .join(' · '),
+              mantenida: /mantenid/i.test(def.tipo + def.efectosTexto),
+              sostenimiento: 'Ninguno',
+              combinable: /combinable/i.test(def.efectosTexto + def.descripcion),
+              ataduraElemental: '',
+              efectos: [],
+              desventajas: [],
+              elementos: [],
+              reduccionCM: 0,
+              reduccionKi: 0,
+              kiDistribuido: {},
+            };
+            return { ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, nextTech] } };
+          });
+        }}
       />
     </div>
   );

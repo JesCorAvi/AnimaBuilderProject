@@ -139,6 +139,9 @@ export const KiTechniqueSchema = z.object({
   reduccionCM: z.number().default(0),
   reduccionKi: z.number().default(0),
   kiDistribuido: z.record(z.string(), z.number().min(0)).optional(),
+  escuela: z.string().optional(),
+  cmFijo: z.number().optional(),
+  kiFijo: z.number().optional(),
 });
 export type KiTechnique = z.infer<typeof KiTechniqueSchema>;
 

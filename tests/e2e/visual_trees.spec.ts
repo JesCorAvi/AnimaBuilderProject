@@ -66,6 +66,41 @@ test('árboles SVG interactivos (Ki, Némesis, Metamagia), Sheele y Elan poblado
   await expect(page.getByText('Penalizadores', { exact: true })).toBeVisible();
   await expect(page.getByText(/Poderes de Elan adquiridos/i)).toBeVisible();
 
+  // 5. Verificar Técnicas de Ki oficiales (127 de Core y Dominus Exxet)
+  await navClick(page, 'Ki');
+  await page.getByRole('button', { name: /Elegir técnica oficial \(127\)/i }).click();
+  const techModal = page.getByRole('dialog');
+  await expect(techModal).toBeVisible();
+  await techModal.getByRole('searchbox').fill('Feuer');
+  await techModal.getByRole('button', { name: /Feuer/i }).first().click();
+  await techModal.getByRole('button', { name: /Añadir técnica oficial/i }).click();
+  await techModal.getByRole('button', { name: 'Cerrar selector' }).click();
+  await expect(techModal).toBeHidden();
+  await expect(page.getByText('Feuer').first()).toBeVisible();
+  await expect(page.getByText('Ignis (Core Exxet)', { exact: true }).first()).toBeVisible();
+
+  // 6. Verificar Habilidades Secundarias agrupadas en Principal y PDs
+  await navClick(page, 'Principal');
+  for (const grp of ['Atléticas', 'Sociales', 'Perceptivas', 'Intelectuales', 'Vigor', 'Subterfugio', 'Creativas']) {
+    await expect(page.locator('th[scope="colgroup"]', { hasText: grp }).first()).toBeVisible();
+  }
+  await navClick(page, 'PDs');
+  for (const grp of ['Atléticas', 'Sociales', 'Perceptivas', 'Intelectuales', 'Vigor', 'Subterfugio', 'Creativas', 'Extra']) {
+    await expect(page.locator('th[scope="colgroup"]', { hasText: grp }).first()).toBeVisible();
+  }
+
+  // 7. Verificar Grimorio de hechizos reparado (640/640, Libre Acceso sin colisiones ID, Mant., Diario, Vías cerradas)
+  await navClick(page, 'Místicos');
+  await page.getByRole('tab', { name: /Grimorio/i }).click();
+  await expect(page.getByText('640 / 640')).toBeVisible();
+  await page.getByLabel('Filtrar por vía').selectOption('Libre acceso');
+  await expect(page.getByText('120 / 640')).toBeVisible();
+  await page.getByRole('button', { name: /Apertura/i }).first().click();
+  await expect(page.getByRole('heading', { level: 3, name: 'Apertura' })).toBeVisible();
+  await expect(page.getByText(/Vías cerradas:/i)).toBeVisible();
+  await page.getByRole('button', { name: /Mover objetos/i }).first().click();
+  await expect(page.getByRole('heading', { level: 3, name: 'Mover objetos' })).toBeVisible();
+
   // Cero cadenas rotas y cero errores
   const body = await page.locator('body').innerText();
   expect(body).not.toMatch(BROKEN_TEXT_RE);

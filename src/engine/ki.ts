@@ -41,6 +41,23 @@ export interface KiResult {
 }
 
 export function evaluateKiTechnique(tech: KiTechnique): KiTechniqueOutput {
+  if (tech.cmFijo !== undefined) {
+    return {
+      id: tech.id,
+      nombre: tech.nombre,
+      nivel: tech.nivel,
+      cmBase: tech.cmFijo,
+      cmReducido: tech.cmFijo,
+      cmFinal: tech.cmFijo,
+      costeKiTotal: Math.max(0, tech.kiFijo ?? 0),
+      mantenimiento: 0,
+      sostenimientoMenor: 0,
+      sostenimientoMayor: 0,
+      esValida: true,
+      errores: [],
+    };
+  }
+
   let cmEfectos = 0;
   let costeKi = 0;
   let mantenimiento = 0;
