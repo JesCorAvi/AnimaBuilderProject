@@ -17,6 +17,7 @@ export function ValidationPanel({
   report: CharacterValidationReport;
 }) {
   const [open, setOpen] = React.useState(false);
+  const toggleId = React.useId();
   const { setActiveTab, updateActive } = useCharacterStore();
 
   const errCount = report.errors.length;
@@ -81,7 +82,7 @@ export function ValidationPanel({
               {sheet.permitirOmitirRequisitos && <Badge variant="warning">Activo</Badge>}
             </div>
             <ToggleSwitch
-              id="dj-override-toggle"
+              id={toggleId}
               label="Permitir omitir requisitos (regla de DJ)"
               checked={sheet.permitirOmitirRequisitos}
               onChange={(next) =>

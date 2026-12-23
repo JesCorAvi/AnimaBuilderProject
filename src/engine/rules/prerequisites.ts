@@ -137,6 +137,8 @@ export function hasDon(sheet: CharacterSheet): boolean {
 
 export function hasPsychicAccess(sheet: CharacterSheet): boolean {
   return (
+    hasAdv(sheet.ventajas, 'Acceso libre a dis. psiquicas') ||
+    hasAdv(sheet.ventajas, 'Acceso a 1 disciplina psiquica') ||
     hasAdv(sheet.ventajas, 'Acceso a poderes psíquicos') ||
     hasAdv(sheet.ventajas, 'Acceso a una disciplina psíquica') ||
     sheet.categorias.some((c) => c.nombre === 'Mentalista' || c.nombre === 'Hechicero Mentalista')
@@ -201,6 +203,8 @@ export function checkAdvantageEligibility(
   if (
     def.tipo === 'Psiquicos' &&
     !def.esDesventaja &&
+    normText(nombre) !== 'acceso libre a dis. psiquicas' &&
+    normText(nombre) !== 'acceso a 1 disciplina psiquica' &&
     normText(nombre) !== 'acceso a poderes psíquicos' &&
     !normText(nombre).startsWith('acceso a una disciplina')
   ) {
@@ -208,7 +212,7 @@ export function checkAdvantageEligibility(
     checks.push({
       label: 'Requiere Acceso psíquico',
       met: ok,
-      detail: ok ? undefined : 'Debes poseer «Acceso a poderes psíquicos» o ser Mentalista.',
+      detail: ok ? undefined : 'Debes poseer «Acceso libre a dis. psiquicas» / «Acceso a 1 disciplina psiquica» o ser Mentalista.',
     });
   }
 
@@ -249,13 +253,13 @@ export function checkAdvantageEligibility(
         });
       }
     } else if (
-      normText(nombre) === 'acceso a poderes psíquicos' &&
-      pool.some((x) => normText(x) === 'acceso a poderes psíquicos')
+      (normText(nombre) === 'acceso libre a dis. psiquicas' || normText(nombre) === 'don') &&
+      pool.some((x) => normText(x) === normText(nombre))
     ) {
       checks.push({
         label: 'No repetible',
         met: false,
-        detail: 'Ya posees Acceso a poderes psíquicos.',
+        detail: `Ya posees ${nombre}.`,
       });
     }
   }
@@ -896,7 +900,7 @@ export function checkPsychicDisciplineEligibility(
   checks.push({
     label: 'Acceso a poderes psíquicos',
     met: hasPsychicAccess(sheet),
-    detail: hasPsychicAccess(sheet) ? undefined : 'Requiere ventaja «Acceso a poderes psíquicos» o ser Mentalista.',
+    detail: hasPsychicAccess(sheet) ? undefined : 'Requiere «Acceso libre a dis. psiquicas» / «Acceso a 1 disciplina psiquica» o ser Mentalista.',
   });
   const isActive = sheet.psiquicos.disciplinas.some((d) => normText(d) === normText(discNombre));
   if (!isActive && computed.psychic.cvLibres < 1) {
@@ -917,7 +921,7 @@ export function checkPsychicPowerEligibility(
   checks.push({
     label: 'Acceso a poderes psíquicos',
     met: hasPsychicAccess(sheet),
-    detail: hasPsychicAccess(sheet) ? undefined : 'Requiere ventaja «Acceso a poderes psíquicos» o ser Mentalista.',
+    detail: hasPsychicAccess(sheet) ? undefined : 'Requiere «Acceso libre a dis. psiquicas» / «Acceso a 1 disciplina psiquica» o ser Mentalista.',
   });
   const hasDisc = sheet.psiquicos.disciplinas.some((d) => normText(d) === normText(pow.disciplina));
   checks.push({

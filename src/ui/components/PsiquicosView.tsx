@@ -125,7 +125,7 @@ export function PsiquicosView({
         <div className="rounded-xl border border-danger/40 bg-danger-soft px-4 py-3 text-xs text-danger flex items-center gap-2">
           <Lock className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>
-            <strong>Sin Acceso psíquico:</strong> necesitas «Acceso a poderes psíquicos» en Principal o categoría Mentalista para adquirir disciplinas y poderes (Psíquicos!C22).
+            <strong>Sin Acceso psíquico:</strong> necesitas «Acceso libre a dis. psiquicas» / «Acceso a 1 disciplina psiquica» en Principal o categoría Mentalista para adquirir disciplinas y poderes (Psíquicos!C22).
           </span>
         </div>
       )}

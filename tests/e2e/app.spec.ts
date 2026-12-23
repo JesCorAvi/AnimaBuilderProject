@@ -28,8 +28,12 @@ test.describe('Anima: Beyond Fantasy Web Sheet — Rediseño Nivel20/Pathbuilder
     await page.getByRole('button', { name: 'Elegir →' }).first().click();
     await page.getByRole('button', { name: 'Añadir Difícil de matar (1)' }).click();
     await page.getByRole('tab', { name: /Desventajas/ }).click();
+    // Endeble es incompatible con Difícil de matar (1) y debe estar bloqueada
     await page.getByPlaceholder(/Buscar desventaja/).fill('Endeble');
-    await page.getByRole('button', { name: 'Añadir Endeble' }).first().click();
+    await expect(page.getByRole('button', { name: 'Añadir Endeble' }).first()).toBeDisabled();
+    // Elegimos una desventaja compatible (Miopía)
+    await page.getByPlaceholder(/Buscar desventaja/).fill('Miopía');
+    await page.getByRole('button', { name: 'Añadir Miopía' }).first().click();
     await page.getByRole('button', { name: 'Siguiente' }).click();
     await page.getByRole('button', { name: 'Crear personaje' }).click();
 

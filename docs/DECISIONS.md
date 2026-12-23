@@ -65,3 +65,16 @@ Este archivo documenta las decisiones de arquitectura, ambigüedades resueltas y
 
 ### DEC-014: Rediseño maestro-detalle de Ventajas y Desventajas (`AdvantageBrowserPanel`)
 - **Decisión:** Separar explícitamente `Ventajas` y `Desventajas` (`X/3`), agrupar rangos/variantes (`(1)/(2)/(3)` y `: AGI/...`), añadir búsqueda limpia (sin coincidir por clave interna `tipo: 'Don'`), renombrar el chip `Don` a `Místicas / Con Don` y compartir el componente entre el Paso 3 del Asistente guiado y la hoja `Principal` dentro de `.modal-dialog-wide`.
+
+## Auditoría Exhaustiva de Prerrequisitos y Funciones Perdidas (3 Pasadas)
+
+### DEC-015: Corrección de 23 nodos de `src/data/metamagic.json` y Grafo exacto de 68 esferas (*Arcana Shephirah*)
+- **Hallazgo:** Al inspeccionar directamente las 68 celdas referenciadas por `Metamagia!T37` en `Ficha Anima v8.7.0.xlsm`, 23 nodos en `src/data/metamagic.json` presentaban costes o niveles de arquetipo desplazados (p. ej., `Doble daño`, `Alta Magia`, `Mantenimiento añadido` y `Zeón ilimitado` tenían `costeNivel: 10` en lugar de `20`; `Maximización de conjuros` y `Erudición ofensiva` tenían `5` en lugar de `10`). Además, `drawing9.xml` no contenía las líneas visuales del árbol, por lo que las aristas no dirigidas se verificaron directamente sobre la ilustración oficial de *Arcana Exxet* pág. 21 (PDF p. 23).
+- **Decisión:** Regenerar `src/data/metamagic.json` desde `Metamagia!T37` (`scripts/deep_audit/fix_metamagic_json.py`, 68 nodos exactos), codificar las aristas verificadas en `src/engine/rules/metamagicGraph.ts` y soportar tanto IDs posicionales (`"fila_col"`) como nombres legados en `computeMagic()`.
+
+### DEC-016: Motor de Prerrequisitos Desacoplado (`src/engine/rules/`) y Override de Director de Juego
+- **Decisión:** Mantener intacta la aritmética validada de `computeCharacter()` (11/11 Golden Masters sin cambios) e implementar el motor puro de elegibilidad y validación global en `src/engine/rules/prerequisites.ts` (`validateCharacterRules`, 15 evaluadores por ítem, 11 reglas exactas de Creación de Técnicas `AM33:AM43` y `getNextLevelExpRequired`). Usar siempre características y habilidades **permanentes** (excluyendo `stats.mod`, `modATA` y `modFisico`, conforme a los comentarios `Personalización!C44` y `I49`). Exponer el toggle `permitirOmitirRequisitos` (desactivado por defecto) en `ValidationPanel` y `PrincipalView`, manteniendo visibles todas las alertas de forma trazable.
+
+### DEC-017: Normalización de nombres oficiales de `advantages.json` en reglas de incompatibilidad y acceso psíquico
+- **Hallazgo:** La suite adversarial (`tests/prerequisites_and_rules.test.ts`) detectó que en `Tabla_Ventajas` del Excel los nombres oficiales exactos son `Acceso libre a dis. psiquicas`, `Acceso a 1 disciplina psiquica`, `Salud enfermiza`, `Don incompleto`, `Buena suerte` / `Mala suerte` y `Espada a dos manos` (no aproximaciones de memoria).
+- **Decisión:** Reemplazar `advantageIncompatibilities` en `src/data/prerequisites_rules.json` únicamente con pares verificados contra `src/data/advantages.json` (10 pares oficiales) y actualizar `hasPsychicAccess()` y `checkAdvantageEligibility()` para reconocer los nombres oficiales exactos del Excel.

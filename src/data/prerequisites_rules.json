@@ -3057,19 +3057,9 @@
   },
   "advantageIncompatibilities": [
     {
-      "a": "Don",
-      "b": "Nulo",
-      "reason": "No puedes poseer el Don y ser Nulo sobrenatural."
-    },
-    {
-      "a": "Don",
-      "b": "Incapacidad mágica",
-      "reason": "Incapacidad mágica es incompatible con el Don."
-    },
-    {
       "a": "Difícil de matar",
-      "b": "Enfermizo",
-      "reason": "No se puede combinar Difícil de matar con Enfermizo."
+      "b": "Salud enfermiza",
+      "reason": "No se puede combinar Difícil de matar con Salud enfermiza."
     },
     {
       "a": "Difícil de matar",
@@ -3092,19 +3082,9 @@
       "reason": "No puedes ser Afortunado y Desafortunado a la vez."
     },
     {
-      "a": "Salud de hierro",
-      "b": "Susceptibilidad a los venenos",
-      "reason": "Salud de hierro contradice la susceptibilidad."
-    },
-    {
-      "a": "Atractivo",
-      "b": "Feo",
-      "reason": "Atractivo y Feo son mutuamente excluyentes."
-    },
-    {
-      "a": "Recuperación de Ki",
-      "b": "Sin regeneración de Ki",
-      "reason": "Recuperación y falta de regeneración de Ki son incompatibles."
+      "a": "Buena suerte",
+      "b": "Mala suerte",
+      "reason": "No puedes tener Buena suerte y Mala suerte a la vez."
     },
     {
       "a": "Rec. superior de magia",
@@ -3117,14 +3097,14 @@
       "reason": "Magia estanca impide recuperar Zeón."
     },
     {
-      "a": "Recuperación de CVs",
-      "b": "Lenta recuperación psíquica",
-      "reason": "Recuperación de CVs y lenta recuperación psíquica son incompatibles."
+      "a": "Don",
+      "b": "Don incompleto",
+      "reason": "Poseer el Don completo es incompatible con Don incompleto."
     },
     {
-      "a": "Acumulación plena",
-      "b": "Incapacidad de Ki",
-      "reason": "Acumulación plena exige acceso al Ki."
+      "a": "Acceso libre a dis. psiquicas",
+      "b": "Acceso a 1 disciplina psiquica",
+      "reason": "Ya tienes acceso libre a disciplinas psíquicas."
     }
   ],
   "armaExclusivaBannedClasses": [

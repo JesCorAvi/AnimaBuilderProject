@@ -292,16 +292,13 @@ export function App() {
               <Badge variant="primary" className="font-mono">
                 Turno: {computed.char.turnoNatural.total}
               </Badge>
-              {validationReport && <ValidationPanel sheet={activeSheet} report={validationReport} />}
             </div>
           )}
 
           {/* Derecha: alternar Ficha / Modo Partida + utilidades */}
           <div className="flex items-center gap-1 shrink-0">
             {inSheet && activeSheet && validationReport && (
-              <div className="md:hidden">
-                <ValidationPanel sheet={activeSheet} report={validationReport} />
-              </div>
+              <ValidationPanel sheet={activeSheet} report={validationReport} />
             )}
             {inSheet && (
               <>
