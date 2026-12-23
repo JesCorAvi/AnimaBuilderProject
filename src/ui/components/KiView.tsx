@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Check, Flame, Plus, Sparkles, Trash2, X } from 'lucide-react';
+import { Check, Flame, Pencil, Plus, Sparkles, Trash2, X } from 'lucide-react';
 import { CORE_TABLES, KI_TECHNIQUES_DATA, PRESET_KI_TECHNIQUES } from '@/data';
 import {
   KI_STAT_KEYS,
@@ -85,6 +85,15 @@ export function KiView({
   const [draftDisadvs, setDraftDisadvs] = React.useState<KiTechnique['desventajas']>([]);
   const [sealElem, setSealElem] = React.useState('Fuego');
   const [sealLvl, setSealLvl] = React.useState<'Menor' | 'Mayor'>('Menor');
+  const [editingTechId, setEditingTechId] = React.useState<string | null>(null);
+  const [editingMeta, setEditingMeta] = React.useState<Pick<
+    KiTechnique,
+    'escuela' | 'equipada' | 'modKiDistribuido' | 'elementos'
+  > | null>(null);
+  const [editingAsFixed, setEditingAsFixed] = React.useState(false);
+  const [editingCmFijo, setEditingCmFijo] = React.useState<number>(0);
+  const [editingKiFijo, setEditingKiFijo] = React.useState<number>(0);
+  const creatorRef = React.useRef<HTMLDivElement>(null);
 
   const effectGroups = React.useMemo(() => {
     const map = new Map<string, string[]>();
@@ -160,7 +169,7 @@ export function KiView({
 
   const draftTech: KiTechnique = React.useMemo(
     () => ({
-      id: 'draft',
+      id: editingTechId ?? 'draft',
       nombre: techName || 'Técnica sin nombre',
       nivel: techLevel,
       descripcion: techDesc,
@@ -170,13 +179,24 @@ export function KiView({
       ataduraElemental: techAtadura,
       efectos: draftEffects,
       desventajas: draftDisadvs,
-      elementos: techAtadura ? [techAtadura] : [],
+      elementos: techAtadura
+        ? Array.from(new Set([techAtadura, ...(editingMeta?.elementos ?? [])]))
+        : (editingMeta?.elementos ?? []),
       reduccionCM: techRedCM,
       reduccionKi: techRedKi,
       kiDistribuido: techKiDist,
       kiMantDistribuido: techKiMantDist,
+      ...(editingMeta?.escuela ? { escuela: editingMeta.escuela } : {}),
+      ...(editingMeta?.equipada !== undefined ? { equipada: editingMeta.equipada } : {}),
+      ...(editingMeta?.modKiDistribuido ? { modKiDistribuido: editingMeta.modKiDistribuido } : {}),
+      ...(editingAsFixed ? { cmFijo: editingCmFijo, kiFijo: editingKiFijo } : {}),
     }),
     [
+      editingTechId,
+      editingMeta,
+      editingAsFixed,
+      editingCmFijo,
+      editingKiFijo,
       techName,
       techLevel,
       techDesc,
@@ -220,6 +240,95 @@ export function KiView({
         ? techRaw.kiMantDistribuido
         : (presetFallback?.kiMantPorStat ?? {});
     return { rawKi, rawMant, hasAny: Object.values(rawKi).some((v) => v > 0) };
+  };
+
+  const resetTechDraft = () => {
+    setEditingTechId(null);
+    setEditingMeta(null);
+    setEditingAsFixed(false);
+    setEditingCmFijo(0);
+    setEditingKiFijo(0);
+    setTechName('');
+    setTechLevel(1);
+    setTechDesc('');
+    setDraftEffects([]);
+    setDraftDisadvs([]);
+    setTechMantenida(false);
+    setTechSostenimiento('Ninguno');
+    setTechCombinable(false);
+    setTechAtadura('');
+    setTechRedCM(0);
+    setTechRedKi(0);
+    setTechKiDist({});
+    setTechKiMantDist({});
+  };
+
+  const startEditTech = (techRaw?: KiTechnique) => {
+    if (!techRaw) return;
+    const { rawKi, rawMant } = getTechKiBreakdown(techRaw);
+    setEditingTechId(techRaw.id);
+    setEditingMeta({
+      escuela: techRaw.escuela,
+      equipada: techRaw.equipada,
+      modKiDistribuido: techRaw.modKiDistribuido,
+      elementos: techRaw.elementos,
+    });
+    const isFixed = techRaw.cmFijo !== undefined;
+    setEditingAsFixed(isFixed);
+    setEditingCmFijo(techRaw.cmFijo ?? 0);
+    setEditingKiFijo(
+      techRaw.kiFijo ??
+        Object.values(rawKi).reduce((a, b) => a + (Number(b) || 0), 0),
+    );
+    setTechName(techRaw.nombre);
+    setTechLevel((Math.max(1, Math.min(3, techRaw.nivel)) || 1) as 1 | 2 | 3);
+    setTechDesc(techRaw.descripcion ?? '');
+    setDraftEffects(techRaw.efectos.map((e) => ({ ...e })));
+    setDraftDisadvs(techRaw.desventajas.map((d) => ({ ...d })));
+    setTechMantenida(Boolean(techRaw.mantenida));
+    setTechSostenimiento(techRaw.sostenimiento ?? 'Ninguno');
+    setTechCombinable(Boolean(techRaw.combinable));
+    setTechAtadura(techRaw.ataduraElemental ?? '');
+    setTechRedCM(techRaw.reduccionCM ?? 0);
+    setTechRedKi(techRaw.reduccionKi ?? 0);
+    setTechKiDist({ ...rawKi });
+    setTechKiMantDist({ ...rawMant });
+    setSubTab('tecnicas');
+    setTimeout(() => creatorRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 40);
+  };
+
+  const saveDraftTech = () => {
+    const cleanName = techName.trim() || 'Nueva Técnica';
+    if (editingTechId) {
+      const updated: KiTechnique = {
+        ...draftTech,
+        id: editingTechId,
+        nombre: cleanName,
+      };
+      updateActive((s) => ({
+        ...s,
+        ki: {
+          ...s.ki,
+          tecnicas: s.ki.tecnicas.map((x) => (x.id === editingTechId ? updated : x)),
+        },
+      }));
+    } else {
+      const next: KiTechnique = {
+        ...draftTech,
+        id: `tech_${Date.now()}`,
+        nombre: cleanName,
+      };
+      updateActive((s) => ({ ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, next] } }));
+    }
+    resetTechDraft();
+  };
+
+  const deleteTechById = (techId: string) => {
+    if (editingTechId === techId) resetTechDraft();
+    updateActive((s) => ({
+      ...s,
+      ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== techId) },
+    }));
   };
 
   const formatKiItalicCost = (rawKi: Record<string, number>, rawMant: Record<string, number>) => {
@@ -683,14 +792,18 @@ export function KiView({
                               </button>
                               <button
                                 type="button"
+                                aria-label={`Editar técnica ${t.nombre}`}
+                                title="Editar técnica"
+                                className="text-muted hover:text-primary cursor-pointer p-0.5 shrink-0"
+                                onClick={() => startEditTech(raw)}
+                              >
+                                <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                              </button>
+                              <button
+                                type="button"
                                 aria-label={`Quitar técnica ${t.nombre}`}
                                 className="text-muted hover:text-danger cursor-pointer p-0.5 shrink-0"
-                                onClick={() =>
-                                  updateActive((s) => ({
-                                    ...s,
-                                    ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
-                                  }))
-                                }
+                                onClick={() => deleteTechById(t.id)}
                               >
                                 <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                               </button>
@@ -838,17 +951,29 @@ export function KiView({
         <div className="space-y-5">
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
             {/* Bloque izquierdo: Cabecera + Efectos + Desventajas + Descripción */}
-            <Card className="xl:col-span-8">
+            <div ref={creatorRef} className="xl:col-span-8 scroll-anchor">
+            <Card>
               <CardHeader className="py-3.5">
                 <CardTitle className="flex items-center gap-2">
-                  <Sparkles className="h-4 w-4 text-ki" aria-hidden="true" />
-                  Creador de Técnicas de Ki
+                  {editingTechId ? (
+                    <Pencil className="h-4 w-4 text-ki" aria-hidden="true" />
+                  ) : (
+                    <Sparkles className="h-4 w-4 text-ki" aria-hidden="true" />
+                  )}
+                  {editingTechId ? `Editando: ${techName.trim() || 'Técnica'}` : 'Creador de Técnicas de Ki'}
                 </CardTitle>
                 <div className="flex flex-wrap items-center gap-2">
-                  <Button size="sm" variant="outline" onClick={() => setPresetTechPickerOpen(true)}>
-                    <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                    Elegir técnica oficial ({PRESET_KI_TECHNIQUES.total})
-                  </Button>
+                  {editingTechId ? (
+                    <Button size="sm" variant="ghost" onClick={resetTechDraft}>
+                      <X className="h-3.5 w-3.5" aria-hidden="true" />
+                      Cancelar edición
+                    </Button>
+                  ) : (
+                    <Button size="sm" variant="outline" onClick={() => setPresetTechPickerOpen(true)}>
+                      <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                      Elegir técnica oficial ({PRESET_KI_TECHNIQUES.total})
+                    </Button>
+                  )}
                   <Badge variant={draftEval.esValida ? 'success' : 'danger'} className="font-mono">
                     CM: {draftEval.cmFinal} (base {draftEval.cmBase})
                   </Badge>
@@ -856,6 +981,44 @@ export function KiView({
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
+                {editingAsFixed && (
+                  <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-[3px] border border-border-strong/60 bg-surface-elevated/70 px-3 py-2 text-xs">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="text-foreground/90">
+                        <strong>Técnica oficial (valores fijos):</strong> ajusta CM/Ki o texto directamente, o conviértela para editar efectos.
+                      </span>
+                      <label className="inline-flex items-center gap-1.5">
+                        <span className="text-muted">CM:</span>
+                        <input
+                          type="number"
+                          min={0}
+                          aria-label="CM fijo"
+                          className="inline-num-input w-14 text-xs"
+                          value={editingCmFijo}
+                          onChange={(e) => setEditingCmFijo(Math.max(0, Number(e.target.value) || 0))}
+                        />
+                      </label>
+                      <label className="inline-flex items-center gap-1.5">
+                        <span className="text-muted">Ki:</span>
+                        <input
+                          type="number"
+                          min={0}
+                          aria-label="Ki fijo"
+                          className="inline-num-input w-14 text-xs"
+                          value={editingKiFijo}
+                          onChange={(e) => setEditingKiFijo(Math.max(0, Number(e.target.value) || 0))}
+                        />
+                      </label>
+                    </div>
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={() => setEditingAsFixed(false)}
+                    >
+                      Convertir a editable por efectos
+                    </Button>
+                  </div>
+                )}
                 <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
                   <Field label="Nombre de la técnica" className="sm:col-span-2">
                     <Input
@@ -873,30 +1036,20 @@ export function KiView({
                   </Field>
                   <Button
                     className="w-full"
-                    disabled={!draftRules.valid && !sheet.permitirOmitirRequisitos}
-                    onClick={() => {
-                      const next: KiTechnique = {
-                        ...draftTech,
-                        id: `tech_${Date.now()}`,
-                        nombre: techName.trim() || 'Nueva Técnica',
-                      };
-                      updateActive((s) => ({ ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, next] } }));
-                      setTechName('');
-                      setTechDesc('');
-                      setDraftEffects([]);
-                      setDraftDisadvs([]);
-                      setTechMantenida(false);
-                      setTechSostenimiento('Ninguno');
-                      setTechCombinable(false);
-                      setTechAtadura('');
-                      setTechRedCM(0);
-                      setTechRedKi(0);
-                      setTechKiDist({});
-                      setTechKiMantDist({});
-                    }}
+                    disabled={!editingAsFixed && !draftRules.valid && !sheet.permitirOmitirRequisitos}
+                    onClick={saveDraftTech}
                   >
-                    <Plus className="h-4 w-4" aria-hidden="true" />
-                    Guardar técnica
+                    {editingTechId ? (
+                      <>
+                        <Check className="h-4 w-4" aria-hidden="true" />
+                        Guardar cambios
+                      </>
+                    ) : (
+                      <>
+                        <Plus className="h-4 w-4" aria-hidden="true" />
+                        Guardar técnica
+                      </>
+                    )}
                   </Button>
                 </div>
 
@@ -1121,6 +1274,7 @@ export function KiView({
                 </Field>
               </CardContent>
             </Card>
+            </div>
 
             {/* Bloque derecho fiel a `09_Creación_de_Técnicas_p1.png`: Matriz AGI..VOL + Reducción CM/Ki + AM33:AM43 */}
             <div className="xl:col-span-4 space-y-4">
@@ -1215,37 +1369,49 @@ export function KiView({
                   <CardTitle className="text-xs uppercase tracking-[0.02em] text-muted">
                     Validaciones AM33:AM43
                   </CardTitle>
-                  <Badge variant={draftRules.valid ? 'success' : 'danger'}>
-                    {draftRules.rules.filter((r) => r.passed).length} / 11
-                  </Badge>
+                  {editingAsFixed ? (
+                    <Badge variant="neutral">Valores fijos</Badge>
+                  ) : (
+                    <Badge variant={draftRules.valid ? 'success' : 'danger'}>
+                      {draftRules.rules.filter((r) => r.passed).length} / 11
+                    </Badge>
+                  )}
                 </CardHeader>
                 <CardContent className="p-3">
-                  <ul className="space-y-1 text-[11px]">
-                    {draftRules.rules.map((r) => (
-                      <li
-                        key={r.code}
-                        className={`flex items-start gap-1.5 rounded px-2 py-1 ${
-                          r.passed ? 'bg-success-soft text-success' : 'bg-danger-soft text-danger'
-                        }`}
-                      >
-                        {r.passed ? (
-                          <Check className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
-                        ) : (
-                          <X className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
-                        )}
-                        <span>
-                          <strong className="font-mono">{r.code}:</strong> {r.label}
-                          {r.detail ? ` — ${r.detail}` : ''}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                  {!draftEval.esValida && (
-                    <ul className="mt-2 text-[11px] text-danger list-disc pl-4 space-y-0.5">
-                      {draftEval.errores.map((er, i) => (
-                        <li key={i}>{er}</li>
-                      ))}
-                    </ul>
+                  {editingAsFixed ? (
+                    <p className="text-[11px] text-muted leading-snug">
+                      Esta técnica conserva valores fijos oficiales (CM y Ki). Usa <strong>Convertir a editable por efectos</strong> si deseas añadir/quitar efectos y validarla bajo las 11 reglas <code>AM33:AM43</code>.
+                    </p>
+                  ) : (
+                    <>
+                      <ul className="space-y-1 text-[11px]">
+                        {draftRules.rules.map((r) => (
+                          <li
+                            key={r.code}
+                            className={`flex items-start gap-1.5 rounded px-2 py-1 ${
+                              r.passed ? 'bg-success-soft text-success' : 'bg-danger-soft text-danger'
+                            }`}
+                          >
+                            {r.passed ? (
+                              <Check className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+                            ) : (
+                              <X className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+                            )}
+                            <span>
+                              <strong className="font-mono">{r.code}:</strong> {r.label}
+                              {r.detail ? ` — ${r.detail}` : ''}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                      {!draftEval.esValida && (
+                        <ul className="mt-2 text-[11px] text-danger list-disc pl-4 space-y-0.5">
+                          {draftEval.errores.map((er, i) => (
+                            <li key={i}>{er}</li>
+                          ))}
+                        </ul>
+                      )}
+                    </>
                   )}
                 </CardContent>
               </Card>
@@ -1266,11 +1432,20 @@ export function KiView({
                     const raw = sheet.ki.tecnicas[idx];
                     const { rawKi, rawMant } = getTechKiBreakdown(raw);
                     const { actText, mantText } = formatKiItalicCost(rawKi, rawMant);
+                    const isEditing = editingTechId === t.id;
                     return (
-                      <article key={t.id} className="pb-3.5 border-b border-border/80 flex flex-col gap-1.5 text-[13px]">
+                      <article
+                        key={t.id}
+                        className={`pb-3.5 border-b border-border/80 flex flex-col gap-1.5 text-[13px] ${
+                          isEditing ? 'rounded-[3px] bg-primary-soft/45 px-2.5 pt-2 -mx-2.5 border-l-2 border-l-ki' : ''
+                        }`}
+                      >
                         <div className="flex items-start justify-between gap-2">
                           <div>
-                            <h4 className="anima-tech-title"><strong>{t.nombre}</strong></h4>
+                            <div className="flex items-center gap-1.5">
+                              <h4 className="anima-tech-title"><strong>{t.nombre}</strong></h4>
+                              {isEditing && <Badge variant="ki" className="text-[10px]">Editando</Badge>}
+                            </div>
                             <div className="text-[12px] tabular-nums flex flex-wrap gap-x-4 mt-0.5">
                               <span><strong>Nivel:</strong> {t.nivel}</span>
                               <span><strong>CM:</strong> {t.cmFinal}</span>
@@ -1281,19 +1456,25 @@ export function KiView({
                               )}
                             </div>
                           </div>
-                          <Button
-                            size="icon"
-                            variant="ghost"
-                            aria-label={`Eliminar técnica ${t.nombre}`}
-                            onClick={() =>
-                              updateActive((s) => ({
-                                ...s,
-                                ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
-                              }))
-                            }
-                          >
-                            <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                          </Button>
+                          <div className="flex items-center gap-0.5 shrink-0">
+                            <Button
+                              size="icon"
+                              variant="ghost"
+                              aria-label={`Editar técnica ${t.nombre}`}
+                              title="Editar técnica"
+                              onClick={() => startEditTech(raw)}
+                            >
+                              <Pencil className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
+                            </Button>
+                            <Button
+                              size="icon"
+                              variant="ghost"
+                              aria-label={`Eliminar técnica ${t.nombre}`}
+                              onClick={() => deleteTechById(t.id)}
+                            >
+                              <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                            </Button>
+                          </div>
                         </div>
                         {raw?.descripcion && (
                           <p className="font-display text-[13.5px] text-foreground/92 leading-snug">{raw.descripcion}</p>
