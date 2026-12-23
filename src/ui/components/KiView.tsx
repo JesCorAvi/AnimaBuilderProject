@@ -215,15 +215,17 @@ export function KiView({
   const draftEval = React.useMemo(() => evaluateKiTechnique(draftTech), [draftTech]);
   const draftRules = React.useMemo(() => checkKiTechniqueRules(draftTech), [draftTech]);
   const kiAsignado = React.useMemo(
-    () => Object.values(techKiDist).reduce((a, b) => a + (Number(b) || 0), 0),
-    [techKiDist],
+    () =>
+      Object.values(techKiDist).reduce((a, b) => a + (Number(b) || 0), 0) +
+      Object.values(editingMeta?.modKiDistribuido ?? {}).reduce((a, b) => a + (Number(b) || 0), 0),
+    [techKiDist, editingMeta],
   );
   const mantAsignado = React.useMemo(
     () => Object.values(techKiMantDist).reduce((a, b) => a + (Number(b) || 0), 0),
     [techKiMantDist],
   );
-  const kiSinRepartir = draftEval.costeKiTotal - kiAsignado;
-  const mantSinRepartir = draftEval.mantenimiento - mantAsignado;
+  const kiSinRepartir = (draftRules.costeKiFinal || draftEval.costeKiTotal) - kiAsignado;
+  const mantSinRepartir = (draftRules.mantRequerido || draftEval.mantenimiento) - mantAsignado;
 
   const getTechKiBreakdown = (techRaw?: KiTechnique) => {
     const presetFallback = techRaw

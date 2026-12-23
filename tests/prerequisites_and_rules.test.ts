@@ -3,6 +3,9 @@
  * Intenta violar deliberadamente cada subsistema de Ficha Anima v8.7.0.xlsm y
  * comprueba que el motor puro (`src/engine/rules/`) lo detecta, bloquea o avisa.
  */
+import fs from 'node:fs';
+import path from 'node:path';
+import { importAnimaXlsm } from '@/importers/xlsmImporter';
 import { describe, expect, it } from 'vitest';
 import {
   KI_TECHNIQUES_DATA,
@@ -278,6 +281,23 @@ describe('Prerrequisitos — Árboles de Ki, Némesis, Sellos y las 11 reglas de
     expect(res.valid).toBe(false);
     const failed = res.rules.filter((r) => !r.passed).map((r) => r.code);
     expect(failed).toEqual(expect.arrayContaining(['AM34', 'AM35', 'AM36', 'AM38', 'AM40', 'AM42', 'AM43']));
+  });
+
+  it('valida 11/11 todas las técnicas reales de Emma 6 y Drago 2 (misma paridad que Excel CT!AM33:AM43)', () => {
+    const refDir = path.resolve(import.meta.dirname, '../referencia');
+    for (const file of ['Ficha Emma 6 - tecnicista.xlsm', 'Drago 2.xlsm']) {
+      const fp = path.join(refDir, file);
+      if (!fs.existsSync(fp)) continue;
+      const imp = importAnimaXlsm(fs.readFileSync(fp));
+      for (const t of imp.sheet.ki.tecnicas) {
+        const res = checkKiTechniqueRules(t);
+        expect(
+          res.rules.filter((r) => !r.passed),
+          `${file} -> ${t.nombre}`,
+        ).toEqual([]);
+        expect(res.valid, `${file} -> ${t.nombre}`).toBe(true);
+      }
+    }
   });
 });
 

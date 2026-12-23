@@ -671,6 +671,17 @@ export interface KiTechRuleCheck {
   detail?: string;
 }
 
+function parseOptionalStatPenalties(caracteristicasStr: string | undefined): Record<string, number> {
+  const out: Record<string, number> = {};
+  if (!caracteristicasStr) return out;
+  const re = /\b(AGI|CON|DES|FUE|POD|VOL)\s*\+\s*(\d+)/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(caracteristicasStr)) !== null) {
+    out[m[1].toUpperCase()] = Number(m[2]);
+  }
+  return out;
+}
+
 export function checkKiTechniqueRules(tech: KiTechnique): {
   valid: boolean;
   rules: KiTechRuleCheck[];
@@ -683,36 +694,105 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
   costeKiBase: number;
   costeKiFinal: number;
   kiDistribuidoTotal: number;
+  mantRequerido: number;
+  modKiSum: number;
 } {
   const maxCM = tech.nivel === 1 ? 50 : tech.nivel === 2 ? 100 : 200;
   const minCMBase = tech.nivel === 1 ? 20 : tech.nivel === 2 ? 40 : 60;
 
   let cmEfectos = 0;
   let costeKiBase = 0;
+  let mantRequerido = 0;
+  let auTotal = 0;
+  let avTotal = 0;
   let maxEffectLvl = 0;
   let primaryCount = 0;
-  const usesSustained = (tech.sostenimiento ?? 'Ninguno') !== 'Ninguno';
+  const hasMant = tech.mantenida || tech.efectos.some((e) => e.mantenimientoTipo === 'Mantenido');
+  const hasSMe =
+    tech.sostenimiento === 'Menor' ||
+    tech.efectos.some((e) => e.mantenimientoTipo === 'Sostenimiento Menor');
+  const hasSMa =
+    tech.sostenimiento === 'Mayor' ||
+    tech.efectos.some((e) => e.mantenimientoTipo === 'Sostenimiento Mayor');
+  const usesSustained = hasSMe || hasSMa;
   let hasLvl3Effect = false;
   let compatAtadura = true;
   const badElementNames: string[] = [];
+
+  // Agrupar efectos para replicar CT!AT16:AV20 y AU16:AU20 (recargo por característica opcional)
+  const effectGroups = new Map<
+    string,
+    {
+      efecto: string;
+      esPrimario: boolean;
+      mantTipo: string;
+      estadoCount: number;
+      rowKiAct: Record<string, number>;
+    }
+  >();
 
   for (const ef of tech.efectos) {
     if (ef.esPrimario) primaryCount += 1;
     const def = KI_TECHNIQUES_DATA.efectosOpciones.find(
       (o) => normText(o.efecto) === normText(ef.efecto) && normText(o.opcion) === normText(ef.opcion),
     );
+    const gk = normText(ef.efecto);
+    const grp = effectGroups.get(gk) ?? {
+      efecto: ef.efecto,
+      esPrimario: ef.esPrimario,
+      mantTipo: ef.mantenimientoTipo ?? (tech.mantenida ? 'Mantenido' : '-'),
+      estadoCount: 0,
+      rowKiAct: {},
+    };
+    if (ef.esPrimario) grp.esPrimario = true;
+    if (normText(ef.opcion).includes('estado añadido:')) grp.estadoCount += 1;
+    if (ef.kiDistribuido) {
+      for (const [st, val] of Object.entries(ef.kiDistribuido)) {
+        if (val > 0) grp.rowKiAct[st.toUpperCase()] = (grp.rowKiAct[st.toUpperCase()] ?? 0) + val;
+      }
+    }
+    effectGroups.set(gk, grp);
+
     if (!def) continue;
     cmEfectos += def.cm;
+    const effMant = ef.mantenimientoTipo ?? (tech.mantenida ? 'Mantenido' : '-');
     costeKiBase += ef.esPrimario ? def.costeKi1 : def.costeKi2;
+    if (effMant === 'Mantenido') {
+      mantRequerido += def.mantenimiento;
+    } else if (effMant === 'Sostenimiento Menor') {
+      costeKiBase += def.sostenimientoMenor;
+    } else if (effMant === 'Sostenimiento Mayor') {
+      costeKiBase += def.sostenimientoMayor;
+    }
     maxEffectLvl = Math.max(maxEffectLvl, def.nivelMinimo);
     if (def.nivelMinimo >= 3) hasLvl3Effect = true;
-    if (tech.ataduraElemental) {
-      const atadura = tech.ataduraElemental;
+    const boundElements =
+      tech.elementos.length > 0
+        ? tech.elementos.filter(Boolean)
+        : tech.ataduraElemental
+          ? [tech.ataduraElemental]
+          : [];
+    if (boundElements.length > 0) {
       const eDef = KI_TECHNIQUES_DATA.efectosDefs.find((d) => normText(d.nombre) === normText(ef.efecto));
-      if (eDef && eDef.elementos.length > 0 && !eDef.elementos.some((el) => normText(el) === normText(atadura))) {
+      if (
+        eDef &&
+        eDef.elementos.length > 0 &&
+        !boundElements.some((el) => eDef.elementos.some((allowed) => normText(allowed) === normText(el)))
+      ) {
         compatAtadura = false;
-        badElementNames.push(ef.efecto);
+        if (!badElementNames.includes(ef.efecto)) badElementNames.push(ef.efecto);
       }
+    }
+  }
+
+  for (const grp of effectGroups.values()) {
+    // CT!AV16: (COUNTIF("*Estado añadido:*") - 1) * COUNTIF("*Estado añadido:*")
+    if (grp.estadoCount > 1) avTotal += (grp.estadoCount - 1) * grp.estadoCount;
+    // CT!AU16: recargo por característica opcional usada en ese efecto
+    const eDef = KI_TECHNIQUES_DATA.efectosDefs.find((d) => normText(d.nombre) === normText(grp.efecto));
+    const optPens = parseOptionalStatPenalties(eDef?.caracteristicas);
+    for (const [st, val] of Object.entries(grp.rowKiAct)) {
+      if (val > 0 && optPens[st]) auTotal += optPens[st];
     }
   }
 
@@ -726,6 +806,15 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
     cmDesventajas += def.cm; // negativo
     maxDisadvLvl = Math.max(maxDisadvLvl, def.nivelMinimo);
   }
+
+  // Extras globales exactos de CT!U12 y CT!AL29
+  const extraCombinableCM = tech.combinable ? 10 * tech.nivel : 0;
+  const extraMantCM = hasMant ? 10 * tech.nivel : 0;
+  const extraSostCM = (hasSMe ? 20 * tech.nivel : 0) + (hasSMa ? 30 * tech.nivel : 0);
+  const cmRedAbs = Math.abs(Math.min(0, tech.reduccionCM));
+  const extraRedKiCM = -10 * Math.min(0, tech.reduccionKi); // CT!U12: -10 * Y21
+  const redKiForCM = Math.round((cmRedAbs * 2) / 5); // CT!AL29: ABS(AC21 * 2 / 5)
+  const combExtraKi = tech.combinable ? 3 * tech.nivel : 0; // CT!AL29: 3 * P12
 
   // AM33: CM efectos no excede máximo por nivel (50/100/200)
   const r1: KiTechRuleCheck = {
@@ -745,7 +834,7 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
   const r3: KiTechRuleCheck = {
     code: 'AM35',
     label: 'No mezclar Mantenido y Sostenimiento',
-    passed: !(tech.mantenida && usesSustained),
+    passed: !(hasMant && usesSustained),
   };
   // AM36: No usar Sostenimiento en Nv 1 ni con efectos de Nv 3
   const r4: KiTechRuleCheck = {
@@ -768,13 +857,18 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
     label: 'Reducción de Ki permitida (mín. 3 efectos o stats implicadas)',
     passed: kiRed === 0 || tech.efectos.length >= 3 || Object.values(kiDistObj).filter((v) => v > 0).length >= 3,
   };
+  // Coste Ki exacto CT!AL29 = SUM(AT16:AT20) + ABS(AC21*2/5) + (AM38 ? 0 : Y21) + (combinable ? 3*P12 : 0)
+  const costeKiAtSum = costeKiBase + mantRequerido + auTotal + avTotal;
+  const costeKiFinal =
+    tech.efectos.length === 0
+      ? 0
+      : Math.max(0, costeKiAtSum + redKiForCM) + (r6.passed ? -kiRed : 0) + combExtraKi;
   // AM39: No reducir Ki por debajo de la mitad de su coste original
-  const kiMinHalf = excelTrunc(costeKiBase / 2);
-  const costeKiFinal = tech.efectos.length === 0 ? 0 : Math.max(1, costeKiBase - kiRed);
+  const kiMinHalf = excelTrunc(costeKiAtSum / 2);
   const r7: KiTechRuleCheck = {
     code: 'AM39',
     label: 'Coste de Ki final ≥ mitad del coste original',
-    passed: tech.efectos.length === 0 || costeKiBase - kiRed >= Math.max(1, kiMinHalf),
+    passed: tech.efectos.length === 0 || costeKiAtSum - kiRed >= Math.max(1, kiMinHalf),
     detail: tech.efectos.length === 0 ? undefined : `Mínimo ${Math.max(1, kiMinHalf)} Ki (actual ${costeKiFinal})`,
   };
   // AM40: Exactamente 1 efecto Primario cuando hay efectos
@@ -784,16 +878,20 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
     passed: tech.efectos.length === 0 || primaryCount === 1,
     detail: `Marcados como primario: ${primaryCount}`,
   };
-  // AM41: Reducción de CM no deja la técnica por debajo de la mitad de CM de efectos ni del mínimo (20/40/60)
-  const cmRedAbs = Math.abs(Math.min(0, tech.reduccionCM));
-  const cmAfterDisadv = cmEfectos + cmDesventajas;
-  const cmMinHalf = Math.max(minCMBase, excelTrunc(cmEfectos / 2));
-  const cmFinal = tech.efectos.length === 0 ? 0 : Math.max(minCMBase, cmAfterDisadv - cmRedAbs);
+  // AM41 (fórmula real CT!AM43): Desventajas no bajan el CM por debajo de la mitad del total antes de desventajas
+  const cmBeforeDisadv =
+    cmEfectos + extraRedKiCM - cmRedAbs + extraCombinableCM + extraMantCM + extraSostCM;
+  const cmAfterDisadv = cmBeforeDisadv + cmDesventajas;
+  const cmMinHalf = Math.max(minCMBase, excelTrunc(cmBeforeDisadv / 2));
+  const cmFinal = tech.efectos.length === 0 ? 0 : Math.max(minCMBase, cmAfterDisadv);
   const r9: KiTechRuleCheck = {
     code: 'AM41',
     label: 'Desventajas no bajan el CM por debajo de la mitad / mínimo',
-    passed: tech.efectos.length === 0 || cmAfterDisadv >= excelTrunc(cmEfectos / 2),
-    detail: tech.efectos.length === 0 ? undefined : `${cmAfterDisadv} CM (mín. ½ efectos: ${excelTrunc(cmEfectos / 2)})`,
+    passed: tech.efectos.length === 0 || Math.abs(cmDesventajas) <= cmBeforeDisadv / 2,
+    detail:
+      tech.efectos.length === 0
+        ? undefined
+        : `${cmAfterDisadv} CM (desv. -${Math.abs(cmDesventajas)} / máx. -${excelTrunc(cmBeforeDisadv / 2)})`,
   };
   // AM42: Máximo 3 desventajas (y 3.ª solo en técnica Nv 3)
   const r10: KiTechRuleCheck = {
@@ -802,15 +900,19 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
     passed: tech.desventajas.length <= (tech.nivel === 3 ? 3 : 2),
     detail: `${tech.desventajas.length} / ${tech.nivel === 3 ? 3 : 2}`,
   };
-  // AM43: Ki distribuido coincide con coste necesario (si se especificó distribución manual)
+  // AM43 (fórmula real CT!AL29 - AL30): Ki distribuido (+ modKi) coincide con coste requerido
   const kiDistValues = Object.values(kiDistObj);
-  const kiDistribuidoTotal = kiDistValues.reduce((a, b) => a + b, 0);
+  const modKiSum = Object.values(tech.modKiDistribuido ?? {}).reduce((a, b) => a + (Number(b) || 0), 0);
+  const kiDistribuidoTotal = kiDistValues.reduce((a, b) => a + (Number(b) || 0), 0) + modKiSum;
   const expectedKiForPreset = tech.cmFijo !== undefined ? (tech.kiFijo ?? kiDistribuidoTotal) : costeKiFinal;
   const r11: KiTechRuleCheck = {
     code: 'AM43',
     label: 'Distribución de Ki coincide con el coste requerido',
-    passed: kiDistribuidoTotal === 0 || kiDistribuidoTotal === expectedKiForPreset,
-    detail: kiDistribuidoTotal === 0 ? 'Sin distribución manual' : `${kiDistribuidoTotal} / ${expectedKiForPreset} Ki`,
+    passed: kiDistValues.reduce((a, b) => a + (Number(b) || 0), 0) === 0 || kiDistribuidoTotal === expectedKiForPreset,
+    detail:
+      kiDistValues.reduce((a, b) => a + (Number(b) || 0), 0) === 0
+        ? 'Sin distribución manual'
+        : `${kiDistribuidoTotal} / ${expectedKiForPreset} Ki`,
   };
 
   const rules = [r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11];
@@ -819,13 +921,15 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
     rules,
     cmEfectos,
     cmDesventajas,
-    cmBase: Math.max(0, cmAfterDisadv),
+    cmBase: Math.max(0, cmEfectos + cmDesventajas),
     cmMinimo: cmMinHalf,
     cmMaximo: maxCM,
     cmFinal,
     costeKiBase,
     costeKiFinal,
     kiDistribuidoTotal,
+    mantRequerido,
+    modKiSum,
   };
 }
 
