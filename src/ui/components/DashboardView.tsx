@@ -167,10 +167,10 @@ export function DashboardView() {
         </div>
       )}
 
-      {/* Cabecera editorial compacta */}
-      <div className="flex flex-wrap items-end justify-between gap-3 pb-3 border-b border-border">
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h1 className="font-display text-[1.85rem] font-medium tracking-[-0.02em] text-foreground leading-none">
+      {/* Cabecera editorial de biblioteca de grimorios */}
+      <div className="anima-plate px-4 py-3 flex flex-wrap items-center justify-between gap-3 border-b-2" style={{ borderBottomColor: 'var(--band-core)' }}>
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+          <h1 className="font-title text-[1.4rem] font-semibold tracking-[0.06em] text-primary leading-none">
             Mis Personajes
           </h1>
           <span className="text-xs text-muted">
@@ -291,38 +291,51 @@ export function DashboardView() {
           {filtered.map((pj) => {
             const c = computeCached(pj);
             const isSelected = pj.id === activeId;
+            const book =
+              pj.misticos.vias.length > 0 || pj.ventajas.includes('Don')
+                ? 'arcana'
+                : pj.psiquicos.disciplinas.length > 0
+                  ? 'psychic'
+                  : pj.ki.tecnicas.length > 0 || pj.ki.habilidadesActivas.length > 2
+                    ? 'dominus'
+                    : 'core';
             return (
               <Card
                 key={pj.id}
-                className="group flex flex-col transition-[border-color] duration-140 hover:border-border-strong"
+                data-book={book}
+                className="group overflow-hidden flex flex-col transition-[border-color] duration-140 hover:border-border-strong"
               >
-                <CardContent className="p-4 flex flex-col flex-1 gap-3">
+                <div className="anima-band !py-1.5">
+                  <span className="font-title text-[11px] font-semibold tracking-[0.05em] truncate text-[var(--band-fg)]">
+                    {c.resumen.categoriasTexto} · Nv {c.resumen.nivelTexto}
+                  </span>
+                  {isSelected && (
+                    <span className="text-[10px] text-brass font-medium shrink-0">Reciente</span>
+                  )}
+                </div>
+                <CardContent className="p-3.5 flex flex-col flex-1 gap-2.5">
                   {/* Avatar + título tipográfico limpio */}
                   <div className="flex items-start gap-3">
                     {pj.general.retratoDataUrl ? (
                       <img
                         src={pj.general.retratoDataUrl}
                         alt={`Retrato de ${pj.general.nombre}`}
-                        className="h-12 w-12 rounded-[2px] border border-border object-cover shrink-0 bg-surface-elevated"
+                        className="h-12 w-12 rounded-[2px] border border-brass/70 object-cover shrink-0 bg-surface-elevated"
                       />
                     ) : (
-                      <div className="h-12 w-12 rounded-[2px] border border-brass/50 bg-primary-soft text-primary flex items-center justify-center font-display text-xl font-medium shrink-0">
+                      <div className="h-12 w-12 rounded-[2px] border border-brass/70 bg-primary-soft text-primary flex items-center justify-center font-title text-xl font-semibold shrink-0">
                         {(pj.general.nombre || '?').slice(0, 1).toUpperCase()}
                       </div>
                     )}
                     <div className="min-w-0 flex-1">
-                      <h2 className="font-display text-[1.12rem] font-medium text-foreground truncate leading-snug">
+                      <h2 className="font-display text-[1.15rem] font-semibold text-foreground truncate leading-snug">
                         {c.resumen.nombre}
                       </h2>
                       <p className="text-[11px] text-muted truncate">
                         {pj.general.raza}
-                        {pj.general.nephilim ? ` · ${pj.general.nephilim}` : ''} · {c.resumen.categoriasTexto} Nv {c.resumen.nivelTexto}
+                        {pj.general.nephilim ? ` · ${pj.general.nephilim}` : ''}
+                        {pj.general.region ? ` · ${pj.general.region}` : ''}
                       </p>
-                      {isSelected && (
-                        <div className="text-[10.5px] text-primary font-medium mt-0.5">
-                          Abierta recientemente
-                        </div>
-                      )}
                     </div>
                   </div>
 

@@ -1,7 +1,7 @@
 # PROGRESS.md — Estado de Ejecución Autónoma
 
-- **Fase actual:** COMPLETADO (Fases 0–6 + Rediseño UI/UX + Fases A–F + Auditoría de Prerrequisitos en 3 Pasadas + Emulación Visual 17 hojas + Técnicas Ki 127 + Orden exacto PDs + Grimorio Nv 100 + Gobernanza Skills / `DESIGN.md` + Pulido Anti-IA + Transformación Editorial Papel/Grafito)
-- **Último hito completado:** Transformación de dirección artística y densidad editorial (`DESIGN.md`, `src/index.css`, `index.html`, tipografías autoalojadas `Newsreader`/`IBM Plex Sans`/`JetBrains Mono` en `public/fonts/`), eliminación de los 7 tics SaaS-IA en `App.tsx`, primitivos (`BreakdownTip` numérico sin iconos `(i)`, `ui.tsx`, `Layout.tsx`, `InteractiveTreeCanvas.tsx`), todas las vistas (`Principal` sin scroll en `1440×900`/`1920×1080`, `PDs`, `Combate`, `Ki`, `Místicos`/`Grimorio`, `Psíquicos`, `Elan`, `Resumen`, `Dashboard`, `Modo Partida`, diálogos) y árboles SVG estilo grabado (`KiTreeSvg`, `MetamagiaTreeSvg`). Corrección del puntero en `GEMINI.md` (sección 9).
+- **Fase actual:** COMPLETADO (Rediseño integral *Anima: Beyond Fantasy* 1:1 al Excel + paleta muestreada de PDFs oficiales *Core/Arcana/Dominus Exxet*)
+- **Último hito completado:** Extracción e inspección real de `./referencia/` (11 páginas PDF + 9 hojas Excel COM), sustitución de la barra lateral por **pestañas horizontales tipo libro Excel** (`max-w-[1600px]`), sistema visual *Anima* (`Pergamino Core Exxet` / `Grimorio Oscuro`, bandas `data-book` por libro Exxet, tablas cebra, marcos dobles `.anima-plate`, rombos `◆`, `Cinzel` + `Newsreader` + `IBM Plex Sans` + `JetBrains Mono` offline), reconstrucción **3 columnas ~1:1** de `Principal` (`drago_Principal.png`), tarjetas de armas/folios por libro y árboles SVG (`Dominus Exxet` y *Arcana Shephirah*). Auditoría visual completa (`1440×900`, `1920×1080`, `390×844`).
 - **Siguiente paso exacto:** Ejecutar `npm run dev` para usar la aplicación.
 
 ## Checklist de Fases

@@ -251,7 +251,7 @@ export function KiTreeSvg({
               ariaLabel={variant === 'ki' ? 'Árbol interactivo de Habilidades del Ki' : 'Árbol interactivo de Némesis'}
               className={variant === 'ki' ? 'h-[480px] sm:h-[600px]' : 'h-[440px] sm:h-[520px]'}
               toolbarLeft={
-                <span className="font-display text-[13px] font-medium text-foreground">
+                <span className="font-title text-[11.5px] font-semibold tracking-[0.04em] text-[var(--band-fg)]">
                   {variant === 'ki' ? 'Uso del Ki (40 CM) — Jerarquía Excel' : 'Uso del Némesis (70 CM) — Jerarquía Excel'}
                 </span>
               }

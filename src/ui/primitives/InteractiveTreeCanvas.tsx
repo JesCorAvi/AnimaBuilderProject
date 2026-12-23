@@ -145,12 +145,12 @@ export const InteractiveTreeCanvas = React.forwardRef<
   };
 
   return (
-    <div className={cn('rounded-[3px] border border-border bg-background overflow-hidden flex flex-col', className)}>
-      <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 border-b border-border bg-surface-elevated/70">
-        <div className="flex flex-wrap items-center gap-2 min-w-0">{toolbarLeft}</div>
+    <div className={cn('anima-plate overflow-hidden flex flex-col', className)}>
+      <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 border-b border-brass/70" style={{ backgroundColor: 'var(--book-band)', color: 'var(--band-fg)' }}>
+        <div className="flex flex-wrap items-center gap-2 min-w-0 font-title text-[11.5px] tracking-[0.04em]">{toolbarLeft}</div>
         <div className="flex items-center gap-1 shrink-0">
           {toolbarRight}
-          <div className="flex items-center rounded-[2px] border border-border bg-surface">
+          <div className="flex items-center rounded-[2px] border border-brass/50 bg-surface text-foreground">
             <button
               type="button"
               onClick={() => zoomBy(0.84)}

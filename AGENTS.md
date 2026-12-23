@@ -115,14 +115,14 @@
 
 ## 5. Directrices de diseño UI/UX y fidelidad visual
 
-- **Estética editorial de hoja de rol (`DESIGN.md`):** cero aspecto SaaS azul-pizarra ni cajas `rounded-xl` flotantes.
-  - **Modo claro (protagonista, papel cálido):** lienzo `#F3EFE6`, superficie `#FBF9F4`, secundaria `#EAE4D7`, filetes `#D8D0C0`, tinta `#1A1816`, secundaria `#5E584F`, acento carmesí `#8A2432`.
-  - **Modo oscuro (grafito/tinta cálida, cero tinte azul):** lienzo `#121110`, superficie `#1A1816`, elevación `#22201D`, bordes `#2E2B27`/`#423E38`, texto marfil `#ECE7DF`, secundario `#9A9287`, acento carmesí `#C95A52`/`#A83F38` (texto AA `#DE7B72`) y bronce `#C8A060` solo para detalles puntuales.
-  - **Tipografía autoalojada (`public/fonts/*.woff2`, offline):** `Newsreader` (serif editorial en encabezados y nombres de personaje), `IBM Plex Sans` (cuerpo y tablas con `tabular-nums`) y `JetBrains Mono` (abreviaturas de característica, referencias Excel y dados).
-  - **Geometría y densidad:** radios arquitectónicos `2px–4px` (`rounded-[2px]`/`rounded-[3px]`), filetes `1px`, contenedor `max-w-[1440px] px-4 lg:px-6`, cabecera fija `48px`, sidebar `204px`, `BreakdownTip` disparado directamente por el propio valor numérico (subrayado punteado sutil, sin columna de iconos `(i)`).
-- **Navegación lateral fiel al Excel:** `Principal`, `PDs`, `Combate`, `Ki`, `Místicos` (incl. `Metamagia`, `Sheele`, `Grimorio`), `Psíquicos`, `Elan`, `Resumen` (incl. Equipo y Notas), más `Modo Partida` y `PDF / Impresión`.
-- **Estructura vigente de cada hoja clave:**
-  - **`Principal`:** banda superior unificada (nombre serif, metadatos separados por `·`, `Gnosis/Presencia/PC libres`, `Editar datos`, `Subir +1 nivel` — sin cabecera redundante ni banner ámbar duplicado), spread 7/5 sin scroll en `1440×900`/`1920×1080` (`Características` compactas `py-1.5` sin mini-cajas en `AGI..VOL`, banda unificada `Vitales + HA/HP/HE/Ll. Arm.` y matriz `Resistencias` en 5 columnas junto a `Habilidades Secundarias` alineadas al ras), más `Ventajas/Desventajas/Legados`, `Personalización` (drawer) y criaturas.
+- **Estética *Anima: Beyond Fantasy* (`DESIGN.md` — muestreada de PDFs de `./referencia/`):** sin barra lateral SaaS. Navegación superior tipo **libro Excel** (`44px` cabecera + `36px` tira horizontal de pestañas `Principal..Resumen`, `Modo Partida`, `PDF / Imprimir`, liberando ~210px de ancho hasta `max-w-[1600px]`).
+  - **Modo claro (protagonista, *Pergamino Core Exxet*):** mesa `#E7DECB`, lámina `#F7F1E2`, cebra `#ECE2CD`, filetes `#C8B89A`/`#8E7959`, tinta `#1D1814`, acento *Core* `#6E1F16`, oro viejo `#8F6C2E`.
+  - **Modo oscuro (*Grimorio Oscuro*, cero azul SaaS):** mesa `#100E0C`, lámina `#191613`, cebra `#201C18`, filetes `#352F28`/`#5A4D3B`, marfil `#EFE9DD`, bronce `#C49E58`.
+  - **Bandas por libro Exxet (`data-book`):** `core` carmesí (`#6E1F16`/`#451B16`), `dominus` bronce-bermellón (`#6B3114`/`#3F2314`), `arcana` índigo tinta (`#2B3154`/`#20243B`), `psychic` verde pizarra (`#1B4A48`/`#16302F`), `elan` oro ceremonial (`#57411D`/`#362914`).
+  - **Tipografía autoalojada (`public/fonts/*.woff2`, offline):** `Cinzel` (títulos mayores y bandas), `Newsreader` (nombres/subtítulos/encabezados de tabla), `IBM Plex Sans` (cuerpo y `tabular-nums`), `JetBrains Mono` (abreviaturas/códigos).
+  - **Gramática impresa:** primitivos [AnimaOrnament.tsx](src/ui/primitives/AnimaOrnament.tsx) (`AnimaPlate` con marco doble fino, `AnimaBand` con rombo SVG `◆`, `AnimaSheetHeader`, `AnimaDiamondRule`), tablas con cabecera de libro + rayado cebra, `BreakdownTip` disparado por el propio número total (sin columna `(i)`).
+- **Layout ~1:1 del Excel por hoja:**
+  - **`Principal` (`drago_Principal.png`):** cabecera `ANIMA` + retrato + 3 columnas exactas (`Características → Turno → Resistencias → Lenguas` | `PV/Regen/Mov/Cansancio → Combate → Puntos de Creación → Notas Principal` | `Habilidades Secundarias` vertical completa) + pág. 2 `Capacidades Innatas y Criaturas`.
   - **`PDs` (orden exacto del Excel tras `bd4df24`):**
     1. `Categorías y Cambio de categoría` (`PDs!O4:AA21`).
     2. **`1. Habilidades Primarias`** (todas abiertas por defecto): `Habilidades de Combate` (`Base`, `Puntos de KI`, `Acumulación de KI`, `CM`, resumen `Tablas de Armas`/`Estilos`/`Artes Marciales`/`Ars Magnus`, pie límite) → `Místicas` (`Base` incl. `Múltiplo de regeneración`, `Conv.`, `Tablas Sobrenatural 1/2`, pie límite) → `Psíquicas` (`Base`, `Tabla Psíquica`, resumen `Patrones Mentales`, pie límite).

@@ -211,9 +211,9 @@ export function CollapsibleSection({
   return (
     <section
       id={id}
-      className={cn('rounded-[3px] border border-border bg-surface scroll-anchor', className)}
+      className={cn('anima-plate overflow-hidden scroll-anchor', className)}
     >
-      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5">
+      <div className="anima-band !py-1.5">
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
@@ -222,24 +222,26 @@ export function CollapsibleSection({
         >
           <ChevronDown
             className={cn(
-              'h-3.5 w-3.5 text-muted transition-transform duration-140 shrink-0',
+              'h-3.5 w-3.5 text-brass transition-transform duration-140 shrink-0',
               !open && '-rotate-90',
             )}
             aria-hidden="true"
           />
-          <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-2">
-              <h2 className="text-[13px] font-semibold text-foreground group-hover:text-primary transition-colors">
-                {title}
-              </h2>
-              {badge}
-            </div>
-            {subtitle && <p className="text-[11px] text-muted mt-0.5 truncate">{subtitle}</p>}
+          <div className="min-w-0 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+            <h2 className="font-title text-[12px] font-semibold tracking-[0.045em] text-[var(--band-fg)] group-hover:opacity-90 transition-opacity">
+              {title}
+            </h2>
+            {subtitle && (
+              <span className="text-[10.5px] text-[var(--band-fg)]/75 truncate">
+                {subtitle}
+              </span>
+            )}
+            {badge}
           </div>
         </button>
         {rightSlot && <div className="flex flex-wrap items-center gap-1.5 shrink-0">{rightSlot}</div>}
       </div>
-      {open && <div className="border-t border-border">{children}</div>}
+      {open && <div className="bg-surface">{children}</div>}
     </section>
   );
 }

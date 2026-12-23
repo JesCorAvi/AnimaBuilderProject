@@ -1,77 +1,85 @@
-# DESIGN.md — Sistema de Diseño Editorial (Anima: Beyond Fantasy Web Sheet)
+# DESIGN.md — Dirección Artística *Anima: Beyond Fantasy* + Plano 1:1 del Excel
 
-> Guía visual y de interacción permanente para `impeccable` y `emil-design-eng`. En caso de conflicto, la fidelidad matemática, de prerrequisitos y de organización de hojas respecto a `./referencia/Ficha Anima v8.7.0.xlsm` **siempre prevalece**.
-
----
-
-## 1. Dirección artística: Hoja de Rol Editorial (Modo `Operate` / `Read`)
-
-- **Propósito:** hoja de personaje impresa reinterpretada para web — densa, táctil, sobria y legible de un vistazo (cercana a *Nivel20* y *Pathbuilder*, respetando la topología de `Ficha Anima v8.7.0.xlsm`).
-- **Anti-referencia explícita:** queda terminantemente descartada la estética de dashboard SaaS genérico (azul-pizarra Tailwind `#0f141a`/`#161d26`, cajas `rounded-xl` flotantes con mucho margen muerto, lluvia de cápsulas de colores, iconos `(i)` repetidos por fila o cabeceras con título gigante y subtítulo tutorial).
-- **Principio compositivo:** una sola hoja de papel cálido (claro, protagonista) o grafito tinta cálida (oscuro, sin tinte azul), articulada en **bandas y rejillas arquitectónicas separadas por filetes finos (`1px`)**, con aprovechamiento pleno de pantallas anchas (`max-w-[1440px]`, `px-4 lg:px-6`).
-- **Idioma y terminología:** 100 % español oficial de *Anima: Beyond Fantasy*.
+> Guía visual y estructural permanente. Extraída directamente de los PDFs oficiales de `./referencia/` (*Core Exxet*, *Arcana Exxet*, *Dominus Exxet*, *Gaia Vol. I*) y de los volcados reales de `Ficha Anima v8.7.0.xlsm` (`Drago 2`, `Ryden 5`, `Emma 6`). En caso de conflicto, la fidelidad matemática y de organización de hojas respecto al `.xlsm` **siempre prevalece**.
 
 ---
 
-## 2. Prohibiciones anti-IA explícitas
+## 1. Filosofía: Hoja de Rol *Anima* 1:1 (Sin Barra Lateral SaaS)
 
-1. **Cero bordes gruesos de acento lateral («side-stripe»):** no usar `border-l-2`/`border-l-4` de color en tarjetas o alertas. Usar borde fino completo (`1px`), tinte sutil o filete horizontal (`border-b`/`border-t`).
-2. **Cero burbujas `rounded-xl` / `rounded-2xl`:** radios arquitectónicos secos (`2px`–`4px`: `rounded-[2px]`, `rounded-[3px]`, `rounded-sm`). Cápsulas reservadas únicamente para switches o puntos indicadores mínimos.
-3. **Cero glassmorphism decorativo ni sombras flotantes:** nada de `backdrop-blur` en barras/tarjetas ni `box-shadow` inflados. La jerarquía nace del contraste de superficie, filetes de `1px`, tipografía y espacio. (`::backdrop` de `<dialog>` admite un velo sobrio).
-4. **Cero cajas anidadas dentro de cajas con borde:** máximo 1 nivel de marco. Dentro de una sección, estructurar con `divide-x`, `divide-y`, `border-t`/`border-b` o banda tonal (`bg-surface-elevated`).
-5. **Cero lluvia de badges/pills ni iconos `(i)` repetidos:** metadatos de identidad como prosa tipográfica separada por puntos (`·`). Etiquetas con color estrictamente para errores, advertencias o estados interactivos. En tablas y vitales, el **propio número total** dispara `BreakdownTip` (subrayado punteado discreto al pasar el cursor y `cursor-help`).
-6. **Cero cabeceras redundantes ni texto tutorial:** prohibidos bloques de 80px con título enorme + descripción larga o muletillas tipo *«Pulsa una fila para editar»*. Integrar título de hoja (`<h1>`) y acciones clave en una banda compacta (`~40px`).
-7. **Cero abuso de `UPPERCASE tracking-widest`:** evitar etiquetas gritonas en mayúsculas espaciadas sobre cada micro-bloque; preferir `sentence case` o mayúsculas mínimas muy contenidas (`tracking-[0.03em]`) con peso `500–600`.
+- **Navegación tipo libro Excel:** sin barra lateral izquierda. La interfaz usa una **barra superior compacta (~44px)** con la marca grabada `ANIMA`, identidad del personaje, ledger (`PDs · PV · Turno`), estado de validación, `Modo Partida`, `Imprimir`, `JSON` y tema; inmediatamente debajo, una **tira horizontal de pestañas de hojas** (`Principal`, `PDs`, `Combate`, `Ki`, `Místicos`, `Psíquicos`, `Elan`, `Resumen`) que libera ~210px de ancho horizontal para emular las láminas completas del Excel (`max-w-[1600px]`).
+- **Inspiración real en los PDFs oficiales de `./referencia/`:**
+  - *Core Exxet* (pág. 13, *Recuadro II* y pág. 327): pergamino cálido `#F6EFE0` / `#F0E0C0`, cabeceras carmesí-óxido `#6E1F16` / `#962A10` con texto marfil en versalitas serif y doble filete dorado/sepia.
+  - *Arcana Exxet* (pág. 19 y 21, *Arcana Shephirah*): tablas con **barra de cabecera sólida terracotta/índigo + filas cebra alternas marfil/arena (`#F7F0DC` / `#E9DEC8`)**, marcos dobles en oro viejo `#8D824E` / `#B38F4C`.
+  - *Dominus Exxet* (pág. 14, *Tabla 6*): cabeceras granate/bronce oscuro `#6E2412` / `#8F1711`, filas cebra cálidas y acentos bronce/ámbar.
+  - *Psíquicos*: acento verde pizarra / turquesa oscuro `#1B4A48`.
+  - *Elan*: acento dorado ceremonial `#57411D` / `#A88332`.
 
 ---
 
-## 3. Sistema visual y tokens (`src/index.css`)
+## 2. Paletas Duales Muestreadas de los PDFs (WCAG AA)
 
-### Paletas duales (contraste WCAG AA mínimo 4.5:1 en texto de cuerpo y acciones)
-
-| Token | Claro (*Papel Editorial*, protagonista) | Oscuro (*Grafito Cálido*, cero azul) | Uso |
+| Token | Claro (*Pergamino Core Exxet*) | Oscuro (*Grimorio Oscuro*) | Uso |
 |---|---|---|---|
-| `--bg` | `#f3efe6` | `#121110` | Lienzo principal |
-| `--surface` | `#fbf9f4` | `#1a1816` | Superficie de hoja, tablas, sidebar |
-| `--surface-elevated` | `#eae4d7` | `#22201d` | Franjas de sección, hover de fila |
-| `--surface-muted` | `#dfd7c6` | `#2c2925` | Tracks de progreso, controles inactivos |
-| `--border-col` / `--border-strong-col` | `#d8d0c0` / `#b9ae9a` | `#2e2b27` / `#423e38` | Filetes `1px` y bordes de foco |
-| `--fg` / `--muted-fg` | `#1a1816` / `#5e584f` | `#ece7df` / `#9a9287` | Tinta principal y metadatos secundarios |
-| `--primary` / `--primary-text` | `#8a2432` / `#8a2432` | `#c95a52` / `#de7b72` | Acento carmesí (borde/marca y texto AA) |
-| `--primary-solid` / `--primary-fg` | `#8a2432` / `#fbf9f4` | `#a83f38` / `#faf6f0` | Botón primario (contraste ≥5.6:1) |
-| `--primary-soft` | `#efe1df` | `#2d211f` | Selección activa sutil |
-| `--brass` | `#7a5924` | `#c8a060` | Bronce puntual para detalles grabados/SVG |
-| `--success` / `--warning` / `--danger` | `#285c3e` / `#8a5412` / `#9e2a2b` | `#73b089` / `#cfa25e` / `#e0746b` | Estados de validación y requisitos |
-| `--ki-col` / `--magic-col` / `--psychic-col` | `#824414` / `#33436e` / `#1d5955` | `#d49456` / `#9ba7cc` / `#76b0a9` | Tintas sobrias de rama |
+| `--bg` | `#e7decb` (pergamino envejecido) | `#100e0c` (obsidiana cálida) | Mesa / lienzo exterior con viñeta sutil |
+| `--surface` | `#f7f1e2` (hoja de manual) | `#191613` (página de grimorio) | Láminas y bloques de ficha |
+| `--surface-elevated` | `#ede3cf` (franja arena) | `#221e1a` (elevación cálida) | Cebra de tabla y sub-cabeceras |
+| `--surface-muted` | `#dfd2b7` | `#2c2722` | Tracks y controles inactivos |
+| `--border-col` / `--border-strong-col` | `#c8b89a` / `#8e7959` | `#352f28` / `#5a4d3b` | Filetes sepia/tinta y marcos dobles |
+| `--fg` / `--muted-fg` | `#1d1814` / `#5c5042` | `#efe9dd` / `#a89e8e` | Tinta principal y metadatos |
+| `--primary` / `--primary-text` | `#7d2219` / `#7d2219` | `#c95a4b` / `#e28275` | Acento *Core Exxet* |
+| `--brass` | `#8f6c2e` | `#c49e58` | Oro viejo / bronce para marcos, rombos y SVG |
+| `--zebra` | `#ece2cd` | `#211d19` | Rayado sutil de tabla tipo manual |
 
-### Tipografía autoalojada (`public/fonts/*.woff2`, 100 % offline)
+### Bandas de cabecera por libro Exxet (texto marfil `#faf4e6`)
 
-- **Encabezados de ficha, nombre de personaje y monograma:** `"Newsreader", Georgia, "Palatino Linotype", serif` (pesos `500–600`, variable `.woff2`).
-- **Cuerpo, etiquetas, botones y tablas densas:** `"IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif` (variable `.woff2`), con `tabular-nums` obligatorio en toda cifra numérica.
-- **Códigos técnicos breves (abreviaturas de característica, referencias Excel, dados):** `"JetBrains Mono", "Cascadia Code", ui-monospace, monospace` (variable `.woff2`).
+| Libro / Hoja | Claro | Oscuro |
+|---|---|---|
+| `core` (`Principal`, `Combate`, `PDs`, `Resumen`, `Dashboard`) | `#6e1f16` (carmesí *Core Exxet*) | `#451b16` (cuero carmesí) |
+| `dominus` (`Ki`, `Creación de Técnicas`) | `#6b3114` (bronce-bermellón *Dominus Exxet*) | `#3f2314` (bronce oscuro) |
+| `arcana` (`Místicos`, `Metamagia`, `Sheele`, `Grimorio`) | `#2b3154` (índigo tinta *Arcana Exxet*) | `#20243b` (noche índigo) |
+| `psychic` (`Psíquicos`, `Grimorio Psíquico`) | `#1b4a48` (verde pizarra psíquico) | `#16302f` (verdigrís oscuro) |
+| `elan` (`Elan`) | `#57411d` (oro viejo ceremonial) | `#362914` (cuero dorado) |
 
-### Geometría y densidad
-
-- **Contenedor principal:** `max-w-[1440px] mx-auto` con `px-4 lg:px-6 py-4`.
-- **Cabecera fija:** `48px` (`h-12`), sin `backdrop-blur`, con identidad en línea, ledger tipográfico `PDs · PV · Turno`, indicador de validación y cambio de tema.
-- **Sidebar escritorio:** `204px` (`w-[204px]`), filete `1px` derecho, sin sombras, pestaña activa marcada con fondo `bg-primary-soft` y filete inferior/punto discreto.
-- **Hoja `Principal` sin scroll en `1440×900` / `1920×1080`:** banda de identidad compacta + columna izquierda (`Características` en `py-1.5` sin mini-cajas en `AGI..VOL`, banda unificada `Vitales + HA/HP/HE/Ll. Arm.` y matriz `Resistencias`) + columna derecha (`Secundarias Resumen` compacta con scroll interno si excede altura).
-- **Tablas densas (`.anima-table`):** filetes horizontales de `1px`, encabezados `sticky`, sin rejilla de hoja de cálculo gruesa, `overflow-x: auto` aislado en `.table-wrapper`.
-
-### Árboles SVG interactivos (`Metamagia`, `Ki`, `Némesis`)
-
-- Estética de **grabado/diagrama de grimorio**: lámina cálida papel/grafito con sutil retícula punteada, conectores nítidos en tinta/bronce/carmesí/rama y placas rectangulares secas (`rounded-[2px]`), conservando íntegras las coordenadas exactas del Excel / *Arcana Exxet*.
+**Regla de color semántico:** los valores normales van en tinta/marfil; modificadores y bonos en el acento del libro; el **rojo de alerta** se reserva exclusivamente a errores reales, penalizadores y excesos de PC/PD.
 
 ---
 
-## 4. Interacción y movimiento (`emil-design-eng`)
+## 3. Gramática Visual *Anima* (Primitivos)
 
-- **Curvas compartidas:**
-  - `--ease-out: cubic-bezier(0.23, 1, 0.32, 1)` (`120–180ms`) para botones, popovers y controles.
-  - `--ease-drawer: cubic-bezier(0.32, 0.72, 0, 1)` (`200–260ms`) para drawers y modales.
-- **Reglas estrictas:**
-  1. Nunca `transition: all`; enumerar propiedades exactas.
-  2. Respuesta táctil `active:scale-[0.97]` en botones accionables; nunca animar desde `scale(0)` (`@starting-style` desde `scale(0.96)` + `opacity: 0`).
-  3. Sin animaciones en cambios frecuentes de pestaña ni acciones por teclado.
-  4. Cero CLS (`tabular-nums`, alturas reservadas `md:h-[min(70vh,42rem)]` en grimorios).
-  5. Respeto estricto a `@media (prefers-reduced-motion: reduce)` y foco visible `focus-visible:outline-2 outline-primary`.
+- **Láminas de manual (`.anima-plate`):** borde exterior `1px solid var(--border-strong-col)` + marco interior fino (`box-shadow: inset 0 0 0 1px var(--inner-frame)`) y esquinas secas (`2px`), sin sombras SaaS difusas ni `rounded-xl`.
+- **Cabeceras de bloque (`.anima-band`):** franja tintada con el color de su libro Exxet (`core`/`dominus`/`arcana`/`psychic`/`elan`), filete dorado inferior de `1px`, pequeño **rombo ornamental SVG (`◆`)** y título en serif editorial (`Cinzel` para títulos mayores / `Newsreader` para encabezados de bloque).
+- **Tablas tipo *Core/Arcana/Dominus Exxet* (`.anima-table`):** cabecera sólida en tono de libro con texto marfil (`#faf4e6`), filas alternas cebra (`--zebra`), filetes horizontales finos sepia y números siempre en `tabular-nums`.
+- **Separadores de capítulo (`.anima-rule-diamond`):** línea horizontal `1px` con rombo central dorado/sepia (SVG minimalista).
+- **Desglose transparente:** el **propio valor numérico** dispara `BreakdownTip` (sin columna de iconos `(i)`).
+
+---
+
+## 4. Tipografía Autoalojada (`public/fonts/*.woff2`, 100 % offline)
+
+- **Títulos de hoja, marca y cabeceras mayores:** `"Cinzel", "Newsreader", Georgia, serif` (pesos `500–700`, evocando el carácter editorial clásico de *Anima: Beyond Fantasy*).
+- **Nombres de personaje, subtítulos de bloque y citas:** `"Newsreader", Georgia, serif`.
+- **Cuerpo, tablas y formularios:** `"IBM Plex Sans", "Segoe UI", system-ui, sans-serif` con `tabular-nums`.
+- **Abreviaturas y códigos (`AGI`, `PDs!AA94`, `d100`):** `"JetBrains Mono", ui-monospace, monospace`.
+
+---
+
+## 5. Mapa Espacial ~1:1 del Excel por Hoja
+
+| Hoja | Estructura espacial exacta replicada |
+|---|---|
+| `Principal` | **3 columnas exactas de `drago_Principal.png`:** (1) Izq.: `Características` → `Turno` desglosado (`Base + AGI+DES + Cat. + Armad. + Sin arma + Esp. = Total`) → `Resistencias` (`Pres. Base \| RF..RP`) → `Lenguas`; (2) Centro: fila compacta `Puntos de Vida \| Regeneración \| Movimiento \| Cansancio` → `Habilidades de Combate` (`HA, HP, HE, Ll. Arm., Arma des., Acciones`) → `Puntos de Creación` (`Ventajas, Legados, Desventajas, Bonos Caract., PC libres`) → `Notas Principal` & `Puntos de Destino`; (3) Dcha.: `Habilidades Secundarias` vertical completa. Debajo (*Pág. 2 Capacidades Innatas*): `Tipo de Criatura`, `Ajustes de nivel`, `Habilidades Esenciales`, `Poderes de Criatura`. |
+| `PDs` | Arriba: `Categorías` + `Cambio de categoría` lado a lado (`drago_PDs.png`) → `1. Habilidades Primarias` (`Habilidades de Combate`, `Místicas`, `Psíquicas`) → `2. Habilidades Secundarias y Múltiplos de Vida` al final, con barras de límite estilo manual. |
+| `Combate` | Arriba: `Armadura` (matriz 7 TA + `Cabeza` + `TOTAL` + `Rest. Mov. / Req. / Pen.`) emparejada con `Calculadora de daño`. Medio: `Desarmado` + `Críticos / Armas adicionales` + `Modificadores`. Cuerpo: **cuadrícula 2 columnas de Tarjetas de Arma** (`Turno \| At. \| Def. \| Daño` + `Ent/Rot/Pres/FUE min/TA def`). Abajo: `Capacidades de Combate` (`Tablas de Armas`, `Estilos`, `Artes Marciales`, `Ars Magnus`, `Notas`). |
+| `Ki` | **Spread fiel a `drago_Ki.png`:** izq. `Puntos de Ki / Acumulaciones` (`Acu. \| Mitad \| Ki \| Actual`) + `Puntos de CM` + `Sellos Dragón` + `Detección / Ocultación Ki` + `Límite` + árbol `Uso del Némesis`; dcha. árbol `Uso del Ki` (alternables también en pestaña/lista para pantallas estrechas). Debajo: cuadrícula 2 columnas de `Técnicas de Dominio` (`AGI..VOL` + `M:X`). Sub-pestaña `Creación de Técnicas` fiel a `Creación de Técnicas!AM33:AM43`. |
+| `Místicos` | **3 columnas de `ryden_Misticos.png`:** `Nivel de Magia + Vías` | `Acumulación + Proyección Mágica + Zeón + Convocatoria + Invocaciones` | `Dificultades` ref. `Metamagia`: lámina completa **11 columnas *Arcana Shephirah*** (esferas con doble filete oro/índigo y cartucho central dorado). `Sheele`: 3 columnas. `Grimorio`: carta de 4 grados con scroll real hasta Nv 100. |
+| `Psíquicos` | **2 páginas de `emma_Psiquicos.png`:** izq. `Tabla general de CVs` + `Potencial` + `Proyección` + `Concentración` + `Disciplinas afines` + `Patrones Mentales` + `Dificultades`; dcha. `Poderes` ordenados por nivel + `Innatos activos`. |
+| `Elan` | **Exacto a `ryden_Elan.png`:** paneles de deidades lado a lado (`Elan` + `Modificadores <50 / >50 / Penalizadores`) + tabla inferior a ancho completo `Poderes de Elan adquiridos \| Descripción`. |
+| `Resumen` | Lámina compacta de mesa estilo `drago_Resumen.png` + sub-pestañas `Equipo y Monedas` / `Idiomas y Notas`. |
+| `Dashboard` | Biblioteca de fichas/grimorios sobre pergamino con marcos dobles y botón de importación `.xlsm`/`.json`. |
+
+---
+
+## 6. Interacción y Movimiento (`emil-design-eng`)
+
+- `--ease-out: cubic-bezier(0.23, 1, 0.32, 1)` (`120–180ms`) y `--ease-drawer: cubic-bezier(0.32, 0.72, 0, 1)` (`200–260ms`).
+- Nunca `transition: all`, nunca `scale(0)`, `active:scale-[0.97]` en botones, `@starting-style` en modales/drawers/popovers, respeto estricto a `prefers-reduced-motion` y foco visible `focus-visible:outline-2 outline-primary`.

@@ -249,44 +249,34 @@ export function CombateView({
               return (
                 <div
                   key={eq.id}
-                  className="rounded-[3px] border border-border bg-surface-elevated/35 p-3 space-y-2 flex flex-col justify-between"
+                  className="anima-plate overflow-hidden flex flex-col justify-between"
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <strong className="font-display text-[15px] font-medium text-foreground">{comp.nombre}</strong>
-                        {eq.calidad > 0 && <span className="font-mono text-xs text-primary">+{eq.calidad}</span>}
-                        <Badge
-                          variant={
-                            comp.conocida === 'Conocida'
-                              ? 'success'
-                              : comp.conocida === 'Distinta'
-                                ? 'danger'
-                                : 'warning'
-                          }
-                          className="text-[10px]"
-                        >
-                          {comp.conocida}
-                        </Badge>
-                        {comp.penFUE < 0 && <Badge variant="danger" className="text-[10px]">FUE {comp.penFUE}</Badge>}
-                      </div>
-                      <div className="text-[11px] text-muted mt-0.5">
-                        {eq.manos} · Tam. {eq.tamano} · Crít.: {comp.critico1}
-                        {comp.critico2 !== '-' ? `/${comp.critico2}` : ''}
-                      </div>
+                  <div className="anima-band !py-1.5">
+                    <div className="min-w-0 flex flex-wrap items-center gap-1.5">
+                      <strong className="font-title text-[12px] font-semibold tracking-[0.04em] text-[var(--band-fg)] truncate">
+                        {comp.nombre}
+                      </strong>
+                      {eq.calidad > 0 && <span className="font-mono text-[11px] text-brass font-semibold">+{eq.calidad}</span>}
+                      <span className="text-[10px] px-1.5 py-0.5 rounded-[2px] border border-brass/40 bg-surface/15 text-[var(--band-fg)]">
+                        {comp.conocida}
+                      </span>
+                      {comp.penFUE < 0 && (
+                        <span className="text-[10px] px-1.5 py-0.5 rounded-[2px] bg-danger text-primary-foreground">
+                          FUE {comp.penFUE}
+                        </span>
+                      )}
                     </div>
                     <div className="inline-flex items-center gap-0.5 shrink-0">
-                      <Button
-                        size="icon"
-                        variant="ghost"
+                      <button
+                        type="button"
                         aria-label={`Editar ${comp.nombre}`}
                         onClick={() => setEditingWeaponId(eq.id)}
+                        className="h-6 w-6 inline-flex items-center justify-center rounded-[2px] text-[var(--band-fg)]/80 hover:text-[var(--band-fg)] hover:bg-surface/15 cursor-pointer"
                       >
-                        <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Button>
-                      <Button
-                        size="icon"
-                        variant="ghost"
+                        <Pencil className="h-3 w-3" aria-hidden="true" />
+                      </button>
+                      <button
+                        type="button"
                         aria-label={`Quitar arma ${comp.nombre}`}
                         onClick={() =>
                           updateActive((s) => ({
@@ -294,35 +284,41 @@ export function CombateView({
                             combate: { ...s.combate, armas: s.combate.armas.filter((w) => w.id !== eq.id) },
                           }))
                         }
+                        className="h-6 w-6 inline-flex items-center justify-center rounded-[2px] text-[var(--band-fg)]/80 hover:text-[var(--band-fg)] hover:bg-surface/15 cursor-pointer"
                       >
-                        <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                      </Button>
+                        <Trash2 className="h-3 w-3" aria-hidden="true" />
+                      </button>
                     </div>
                   </div>
+                  <div className="p-2.5 space-y-2">
+                    <div className="text-[11px] text-muted">
+                      {eq.manos} · Tam. {eq.tamano} · Crít.: {comp.critico1}
+                      {comp.critico2 !== '-' ? `/${comp.critico2}` : ''}
+                    </div>
 
                   {/* Fila de stats principales — el número dispara BreakdownTip */}
-                  <div className="grid grid-cols-4 divide-x divide-border text-center rounded-[2px] border border-border bg-surface py-1.5 tabular-nums">
+                  <div className="grid grid-cols-4 divide-x divide-border text-center rounded-[2px] border border-border-strong/50 bg-zebra py-1.5 tabular-nums">
                     <div>
                       <div className="text-[10px] text-muted">Turno</div>
-                      <BreakdownTip title={`Turno ${comp.nombre}`} breakdown={comp.breakdown.turno} buttonClassName="text-lg font-semibold leading-tight">
+                      <BreakdownTip title={`Turno ${comp.nombre}`} breakdown={comp.breakdown.turno} buttonClassName="text-lg font-bold leading-tight">
                         {comp.turnoFinal}
                       </BreakdownTip>
                     </div>
                     <div>
                       <div className="text-[10px] text-muted">Ataque</div>
-                      <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} buttonClassName="text-lg font-semibold text-primary leading-tight">
+                      <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} buttonClassName="text-lg font-bold text-primary leading-tight">
                         {comp.haFinal}
                       </BreakdownTip>
                     </div>
                     <div>
                       <div className="text-[10px] text-muted">{comp.defensaTipo}</div>
-                      <BreakdownTip title={`HD ${comp.nombre}`} breakdown={comp.breakdown.hd} buttonClassName="text-lg font-semibold leading-tight">
+                      <BreakdownTip title={`HD ${comp.nombre}`} breakdown={comp.breakdown.hd} buttonClassName="text-lg font-bold leading-tight">
                         {comp.hdFinal}
                       </BreakdownTip>
                     </div>
                     <div>
                       <div className="text-[10px] text-muted">Daño</div>
-                      <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} buttonClassName="text-lg font-semibold text-danger leading-tight">
+                      <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} buttonClassName="text-lg font-bold text-danger leading-tight">
                         {comp.danoFinal}
                       </BreakdownTip>
                     </div>
@@ -335,6 +331,7 @@ export function CombateView({
                     <div><span className="block text-[9px] uppercase">Pres</span><strong className="text-foreground">{comp.presencia}</strong></div>
                     <div><span className="block text-[9px] uppercase">FUE min</span><strong className="text-foreground">{comp.fueRequerida}</strong></div>
                     <div><span className="block text-[9px] uppercase">TA def</span><strong className="text-foreground">{eq.calidad > 0 ? `-${eq.calidad / 5}` : '0'}</strong></div>
+                  </div>
                   </div>
                 </div>
               );

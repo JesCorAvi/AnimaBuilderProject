@@ -19,6 +19,7 @@ import {
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
 import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
+import { AnimaDiamondRule, AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 import {
@@ -134,78 +135,17 @@ export function PrincipalView({
     sheet.habilidadesEsenciales.length > 0 ||
     sheet.poderesCriatura.length > 0;
 
-  // Metadatos tipográficos limpios separados por puntos (sin cápsulas chillonas)
-  const metaParts: string[] = [
-    sheet.general.raza,
-    ...(sheet.general.nephilim ? [sheet.general.nephilim] : []),
-    `${computed.resumen.categoriasTexto} Nv ${computed.resumen.nivelTexto}`,
-    ...(sheet.general.region ? [sheet.general.region] : []),
-    ...(sheet.general.claseSocial ? [sheet.general.claseSocial] : []),
-    ...(sheet.general.aplicarRaicesCulturales !== 'No'
-      ? [`RC: ${sheet.general.aplicarRaicesCulturales}`]
-      : []),
-  ];
-
-  // Ocultar columnas Niv./Temp. vacías si ningún atributo las usa para reducir ruido visual
-  const hasAnyNivelBonus = STAT_KEYS.some((k) => sheet.bonosCaractNivel[k] !== 0);
-  const hasAnyTempMod = STAT_KEYS.some((k) => sheet.stats[k].mod !== 0);
+  const bonoCaractTotal = STAT_KEYS.reduce((acc, k) => acc + (sheet.bonosCaractNivel[k] || 0), 0);
+  const resPresBase = computed.char.presencia.total;
 
   return (
-    <div className="space-y-4">
-      {/* Banda superior unificada de identidad y hoja (reemplaza cabecera redundante + banner ámbar duplicado) */}
-      <section className="rounded-[3px] border border-border bg-surface px-4 py-3 flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <div className="flex items-center gap-3.5 min-w-0">
-          {sheet.general.retratoDataUrl ? (
-            <img
-              src={sheet.general.retratoDataUrl}
-              alt={`Retrato de ${sheet.general.nombre}`}
-              className="h-12 w-12 rounded-[2px] border border-border object-cover shrink-0 bg-surface-elevated"
-            />
-          ) : (
-            <div className="h-12 w-12 rounded-[2px] border border-brass/50 bg-primary-soft text-primary flex items-center justify-center font-display text-2xl font-medium shrink-0">
-              {(sheet.general.nombre || '?').slice(0, 1).toUpperCase()}
-            </div>
-          )}
-          <div className="min-w-0">
-            <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
-              <h2 className="font-display text-[1.4rem] font-medium tracking-[-0.015em] text-foreground leading-tight truncate">
-                {computed.resumen.nombre}
-              </h2>
-              <h1 className="text-[11px] font-medium text-muted border-l border-border pl-2">
-                Principal
-              </h1>
-            </div>
-            <p className="text-xs text-muted truncate mt-0.5">
-              {metaParts.join(' · ')}
-            </p>
-          </div>
-        </div>
-
-        <div className="flex flex-wrap items-center justify-between md:justify-end gap-4 shrink-0">
-          <dl className="flex items-center gap-4 text-center tabular-nums">
-            <div>
-              <dt className="text-[11px] text-muted">Gnosis</dt>
-              <dd className="text-[15px] font-semibold text-foreground leading-tight">{sheet.general.gnosis}</dd>
-            </div>
-            <span className="h-6 w-px bg-border" aria-hidden="true" />
-            <div>
-              <dt className="text-[11px] text-muted">Presencia</dt>
-              <dd className="text-[15px] font-semibold text-foreground leading-tight">{computed.char.presencia.total}</dd>
-            </div>
-            <span className="h-6 w-px bg-border" aria-hidden="true" />
-            <div>
-              <dt className="text-[11px] text-muted">PC libres</dt>
-              <dd
-                className={`text-[15px] font-semibold leading-tight ${
-                  computed.pcResumen.libres < 0 ? 'text-danger' : 'text-primary'
-                }`}
-              >
-                {computed.pcResumen.libres}
-              </dd>
-            </div>
-          </dl>
-
-          <div className="flex items-center gap-1.5 border-l border-border pl-3">
+    <div className="space-y-3" data-book="core">
+      {/* Cabecera exacta tipo `drago_Principal.png` (Emblema ANIMA + Datos de personaje + Retrato + Acciones) */}
+      <AnimaSheetHeader
+        sheetTitle="Principal"
+        book="core"
+        actions={
+          <>
             <Button variant="outline" size="sm" onClick={() => setIdentityDrawerOpen(true)}>
               <Pencil className="h-3 w-3" aria-hidden="true" />
               Editar datos
@@ -214,76 +154,103 @@ export function PrincipalView({
               <ArrowUpCircle className="h-3 w-3" aria-hidden="true" />
               Subir +1 nivel
             </Button>
+          </>
+        }
+      >
+        <div className="flex items-center gap-3 min-w-0">
+          {sheet.general.retratoDataUrl ? (
+            <img
+              src={sheet.general.retratoDataUrl}
+              alt={`Retrato de ${sheet.general.nombre}`}
+              className="h-11 w-11 rounded-[2px] border border-brass/70 object-cover shrink-0 bg-surface-elevated"
+            />
+          ) : (
+            <div className="h-11 w-11 rounded-[2px] border border-brass/70 bg-primary-soft text-primary flex items-center justify-center font-title text-lg font-semibold shrink-0">
+              {(sheet.general.nombre || '?').slice(0, 1).toUpperCase()}
+            </div>
+          )}
+          <div className="min-w-0 flex-1 grid grid-cols-1 md:grid-cols-[minmax(0,1.4fr)_auto] gap-x-5 gap-y-0.5 items-center">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-baseline gap-x-2">
+                <h2 className="font-display text-[1.25rem] font-semibold text-foreground leading-tight truncate">
+                  {computed.resumen.nombre}
+                </h2>
+                <h1 className="text-[11px] font-title tracking-[0.06em] text-primary border-l border-border-strong/50 pl-2">
+                  Principal
+                </h1>
+              </div>
+              <div className="text-[11px] text-muted truncate">
+                <strong className="text-foreground/80">Categoría:</strong> {computed.resumen.categoriasTexto}
+                <span className="mx-1.5 text-brass">·</span>
+                <strong className="text-foreground/80">Clase:</strong> {sheet.general.raza}
+                {sheet.general.nephilim ? ` (${sheet.general.nephilim})` : ''}
+                {sheet.general.region ? ` · ${sheet.general.region}` : ''}
+                {sheet.general.aplicarRaicesCulturales !== 'No' ? ` · RC: ${sheet.general.aplicarRaicesCulturales}` : ''}
+              </div>
+            </div>
+            <dl className="flex flex-wrap items-center gap-x-4 gap-y-0.5 text-[11px] tabular-nums">
+              <div><dt className="text-muted inline mr-1">Nivel:</dt><dd className="font-semibold text-foreground inline">{computed.resumen.nivelTexto}</dd></div>
+              <div><dt className="text-muted inline mr-1">Tamaño:</dt><dd className="font-semibold text-foreground inline">{computed.char.tamano.total}</dd></div>
+              <div><dt className="text-muted inline mr-1">Gnosis:</dt><dd className="font-semibold text-foreground inline">{sheet.general.gnosis}</dd></div>
+              <div><dt className="text-muted inline mr-1">Pres.:</dt><dd className="font-semibold text-foreground inline">{resPresBase}</dd></div>
+            </dl>
           </div>
         </div>
-      </section>
+      </AnimaSheetHeader>
 
-      {/* Rejilla editorial 7/5: todo lo esencial visible sin scroll en 1440×900 y 1920×1080 */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-        {/* Columna izquierda: Características + Vitales/Combate + Resistencias */}
-        <div className="lg:col-span-7 space-y-3">
-          {/* Características compactas (sin mini-cajas en AGI..VOL ni columna de iconos (i)) */}
-          <section className="rounded-[3px] border border-border bg-surface overflow-hidden">
-            <div className="flex items-center justify-between px-3.5 py-2 border-b border-border bg-surface-elevated/60">
-              <h3 className="text-xs font-semibold text-foreground">
-                Características
-                <span className="font-normal text-muted ml-2 tabular-nums">
-                  {computed.char.statPointsUsed} pts
-                </span>
-              </h3>
-              <button
-                type="button"
-                onClick={() => setEditingStat('AGI')}
-                className="text-[11px] text-muted hover:text-primary cursor-pointer"
-              >
-                Editar valores →
-              </button>
-            </div>
+      {/* ========================================================================
+          SPREAD 1:1 DE `drago_Principal.png` (3 columnas: Izq | Centro | Dcha)
+          ======================================================================== */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 xl:grid-cols-[292px_minmax(0,1fr)_336px] gap-3 items-start">
+        {/* COLUMNA 1 (IZQUIERDA): Características -> Turno -> Resistencias -> Lenguas */}
+        <div className="lg:col-span-4 xl:col-span-1 space-y-2.5 min-w-0">
+          {/* Características */}
+          <AnimaPlate
+            title={`Características`}
+            right={
+              <span className="font-mono text-[10.5px] opacity-90 tabular-nums">
+                {computed.char.statPointsUsed} pts
+              </span>
+            }
+          >
             <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla de características">
-              <table className="anima-table text-[13px]">
+              <table className="anima-table text-xs">
                 <thead>
-                  <tr>
-                    <th>Característica</th>
-                    <th className="text-right w-14">Base</th>
-                    {hasAnyNivelBonus && <th className="text-right w-14">Niv.</th>}
-                    {hasAnyTempMod && <th className="text-right w-14">Temp.</th>}
-                    <th className="text-right w-16">Total</th>
-                    <th className="text-right w-16">Bono</th>
+                  <tr className="!bg-surface-elevated">
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border">Car.</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Base</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Temp</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Total</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10.5px] !py-1 !border-border text-right">Bono</th>
                   </tr>
                 </thead>
                 <tbody>
                   {STAT_KEYS.map((key) => {
                     const st = computed.char.stats[key];
+                    const temp = (sheet.bonosCaractNivel[key] || 0) + (sheet.stats[key].mod || 0);
                     return (
                       <tr key={key}>
-                        <th scope="row" className="!py-1.5">
+                        <th scope="row" className="!py-1 !px-2">
                           <button
                             type="button"
                             onClick={() => setEditingStat(key)}
                             aria-label={`Editar ${STAT_LABELS[key]} (${key})`}
-                            className="font-medium text-foreground hover:text-primary cursor-pointer inline-flex items-baseline gap-2"
+                            className="inline-flex items-center gap-1.5 cursor-pointer hover:text-primary"
                           >
-                            <span className="font-mono text-[11px] font-semibold text-muted w-7 text-left">{key}</span>
-                            <span>{STAT_LABELS[key]}</span>
+                            <span className="font-mono text-[11px] font-bold text-foreground w-7 text-left">{key}</span>
+                            <span className="text-[11px] text-muted hidden sm:inline xl:hidden">{STAT_LABELS[key]}</span>
                           </button>
                         </th>
-                        <td className="!py-1.5 text-right tabular-nums text-muted">{sheet.stats[key].base}</td>
-                        {hasAnyNivelBonus && (
-                          <td className="!py-1.5 text-right tabular-nums text-muted">
-                            {sheet.bonosCaractNivel[key] ? `+${sheet.bonosCaractNivel[key]}` : '—'}
-                          </td>
-                        )}
-                        {hasAnyTempMod && (
-                          <td className="!py-1.5 text-right tabular-nums text-muted">
-                            {sheet.stats[key].mod || '—'}
-                          </td>
-                        )}
-                        <td className="!py-1.5 text-right font-semibold text-[15px] tabular-nums">
+                        <td className="!py-1 !px-1.5 text-right tabular-nums text-muted">{sheet.stats[key].base}</td>
+                        <td className="!py-1 !px-1.5 text-right tabular-nums text-muted">
+                          {temp !== 0 ? (temp > 0 ? `+${temp}` : temp) : '—'}
+                        </td>
+                        <td className="!py-1 !px-1.5 text-right font-bold text-[13.5px] tabular-nums">
                           <BreakdownTip title={STAT_LABELS[key]} breakdown={st.breakdown}>
                             {st.final}
                           </BreakdownTip>
                         </td>
-                        <td className="!py-1.5 text-right font-semibold text-sm text-primary tabular-nums">
+                        <td className="!py-1 !px-2 text-right font-semibold text-xs text-primary tabular-nums">
                           {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
                         </td>
                       </tr>
@@ -292,190 +259,439 @@ export function PrincipalView({
                 </tbody>
               </table>
             </div>
-          </section>
+          </AnimaPlate>
 
-          {/* Banda arquitectónica unificada: Vitales + Habilidades de Combate */}
-          <section className="rounded-[3px] border border-border bg-surface overflow-hidden">
-            <div className="flex items-center justify-between px-3.5 py-2 border-b border-border bg-surface-elevated/60">
-              <h3 className="text-xs font-semibold text-foreground">Vitales y Combate</h3>
+          {/* Turno (desglose vertical fiel a `drago_Principal.png` izq-medio) */}
+          <AnimaPlate
+            title="Turno"
+            right={
               <button
                 type="button"
                 onClick={() => setVitalsDrawerOpen(true)}
-                className="inline-flex items-center gap-1 text-[11px] text-muted hover:text-primary cursor-pointer"
+                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
+                title="Ajustar bonos especiales"
               >
                 <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
-                Bonos especiales
               </button>
-            </div>
-            <div className="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-border">
-              <div className="px-3.5 py-2.5">
-                <div className="text-[11px] text-muted">Puntos de Vida</div>
-                <div className="mt-0.5">
-                  <BreakdownTip
-                    title="Puntos de Vida"
-                    breakdown={computed.char.pv}
-                    buttonClassName="text-xl font-semibold text-danger tabular-nums leading-tight"
-                  >
-                    {computed.char.pv.total}
-                  </BreakdownTip>
+            }
+          >
+            <div className="divide-y divide-border/70 text-xs tabular-nums">
+              {computed.char.turnoNatural.items.map((it, idx) => (
+                <div
+                  key={`${it.label}-${idx}`}
+                  className={`flex items-center justify-between px-2.5 py-1 ${idx % 2 === 1 ? 'bg-zebra' : ''}`}
+                >
+                  <span className="text-muted truncate pr-2">{it.label}</span>
+                  <span className={`font-medium shrink-0 ${it.value < 0 ? 'text-danger' : 'text-foreground'}`}>
+                    {it.value > 0 && idx > 0 ? `+${it.value}` : it.value}
+                  </span>
                 </div>
-                <div className="text-[11px] text-muted truncate mt-0.5">Base + CON + Cat.</div>
-              </div>
-              <div className="px-3.5 py-2.5">
-                <div className="text-[11px] text-muted">Regeneración</div>
-                <div className="mt-0.5">
-                  <BreakdownTip
-                    title="Regeneración"
-                    breakdown={computed.char.regeneracion}
-                    buttonClassName="text-xl font-semibold text-foreground tabular-nums leading-tight"
-                  >
-                    {computed.char.regeneracion.total}
-                  </BreakdownTip>
-                </div>
-                <div className="text-[11px] text-muted truncate mt-0.5">{computed.char.regeneracionTexto}</div>
-              </div>
-              <div className="px-3.5 py-2.5">
-                <div className="text-[11px] text-muted">Cansancio</div>
-                <div className="mt-0.5">
-                  <BreakdownTip
-                    title="Cansancio"
-                    breakdown={computed.char.cansancio}
-                    buttonClassName="text-xl font-semibold text-foreground tabular-nums leading-tight"
-                  >
-                    {computed.char.cansancio.total}
-                  </BreakdownTip>
-                </div>
-                <div className="text-[11px] text-muted truncate mt-0.5">
-                  Mov. {computed.char.tipoMovimiento.total} ({computed.char.movimientoTexto})
-                </div>
-              </div>
-              <div className="px-3.5 py-2.5">
-                <div className="text-[11px] text-muted">Turno Natural</div>
-                <div className="mt-0.5">
-                  <BreakdownTip
-                    title="Turno Natural"
-                    breakdown={computed.char.turnoNatural}
-                    buttonClassName="text-xl font-semibold text-primary tabular-nums leading-tight"
-                  >
-                    {computed.char.turnoNatural.total}
-                  </BreakdownTip>
-                </div>
-                <div className="text-[11px] text-muted truncate mt-0.5">
-                  Tam. {computed.char.tamano.total} · {computed.char.numAcciones} acc.
-                </div>
+              ))}
+              <div className="flex items-center justify-between px-2.5 py-1.5 bg-surface-elevated border-t border-border-strong/60">
+                <span className="font-title text-[11px] font-semibold text-foreground tracking-[0.04em]">Total</span>
+                <BreakdownTip
+                  title="Turno Natural"
+                  breakdown={computed.char.turnoNatural}
+                  buttonClassName="text-lg font-bold text-primary leading-none"
+                >
+                  {computed.char.turnoNatural.total}
+                </BreakdownTip>
               </div>
             </div>
-            <div className="border-t border-border bg-surface-elevated/35 grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-border tabular-nums">
-              <div className="px-3.5 py-2 flex items-baseline justify-between gap-2">
-                <span className="text-[11px] font-medium text-muted">HA</span>
-                <span className="text-base font-semibold text-primary">{computed.dev.primarias.HA?.total ?? 0}</span>
-              </div>
-              <div className="px-3.5 py-2 flex items-baseline justify-between gap-2">
-                <span className="text-[11px] font-medium text-muted">HP (Parada)</span>
-                <span className="text-base font-semibold text-foreground">{computed.dev.primarias.HP?.total ?? 0}</span>
-              </div>
-              <div className="px-3.5 py-2 flex items-baseline justify-between gap-2">
-                <span className="text-[11px] font-medium text-muted">HE (Esquiva)</span>
-                <span className="text-base font-semibold text-foreground">{computed.dev.primarias.HE?.total ?? 0}</span>
-              </div>
-              <div className="px-3.5 py-2 flex items-baseline justify-between gap-2">
-                <span className="text-[11px] font-medium text-muted">Ll. Armadura</span>
-                <span className="text-base font-semibold text-foreground">{computed.dev.primarias.LlevarArmadura?.total ?? 0}</span>
-              </div>
-            </div>
-          </section>
+          </AnimaPlate>
 
-          {/* Matriz horizontal compacta de Resistencias (RF..RP en 5 columnas con filetes) */}
-          <section className="rounded-[3px] border border-border bg-surface overflow-hidden">
-            <div className="flex items-center justify-between px-3.5 py-2 border-b border-border bg-surface-elevated/60">
-              <h3 className="text-xs font-semibold text-foreground">
-                Resistencias
-                <span className="font-normal text-muted ml-2 tabular-nums">
-                  Presencia base {computed.char.presencia.total}
-                </span>
-              </h3>
+          {/* Resistencias (Pres. Base + RF..RP) */}
+          <AnimaPlate
+            title="Resistencias"
+            right={
               <button
                 type="button"
                 onClick={() => setResDrawerOpen(true)}
-                className="inline-flex items-center gap-1 text-[11px] text-muted hover:text-primary cursor-pointer"
+                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer inline-flex items-center gap-1"
               >
-                <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
                 Ajustar
               </button>
+            }
+          >
+            <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla de resistencias">
+              <table className="anima-table text-xs">
+                <thead>
+                  <tr>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border w-14">Res.</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right">Base</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right">Esp.</th>
+                    <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-16">Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {(['RF', 'RE', 'RV', 'RM', 'RP'] as ResistanceKey[]).map((rk) => {
+                    const esp = sheet.bonoEspecialResistencias[rk] || 0;
+                    const tot = computed.char.resistencias[rk].total;
+                    return (
+                      <tr key={rk}>
+                        <th scope="row" className="!py-1 !px-2">
+                          <button
+                            type="button"
+                            onClick={() => setResDrawerOpen(true)}
+                            className="font-mono font-bold text-foreground hover:text-primary cursor-pointer"
+                            title={RES_LABELS[rk]}
+                          >
+                            {rk}
+                          </button>
+                        </th>
+                        <td className="!py-1 !px-1.5 text-right tabular-nums text-muted">{resPresBase}</td>
+                        <td className="!py-1 !px-1.5 text-right tabular-nums text-muted">{esp || '—'}</td>
+                        <td className="!py-1 !px-2 text-right font-bold text-sm text-primary tabular-nums">
+                          <BreakdownTip title={RES_LABELS[rk]} breakdown={computed.char.resistencias[rk]}>
+                            {tot}
+                          </BreakdownTip>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
             </div>
-            <div className="grid grid-cols-5 divide-x divide-border text-center tabular-nums">
-              {(['RF', 'RE', 'RV', 'RM', 'RP'] as ResistanceKey[]).map((rk) => (
-                <div key={rk} className="px-2 py-2.5 flex flex-col items-center gap-0.5">
-                  <span className="font-mono text-[11px] font-semibold text-muted" title={RES_LABELS[rk]}>
-                    {rk}
-                  </span>
-                  <BreakdownTip
-                    title={RES_LABELS[rk]}
-                    breakdown={computed.char.resistencias[rk]}
-                    buttonClassName="text-lg font-semibold text-primary leading-tight"
-                  >
-                    {computed.char.resistencias[rk].total}
-                  </BreakdownTip>
-                  {sheet.bonoEspecialResistencias[rk] !== 0 && (
-                    <span className="text-[10px] text-muted">
-                      esp. {sheet.bonoEspecialResistencias[rk] > 0 ? '+' : ''}
-                      {sheet.bonoEspecialResistencias[rk]}
-                    </span>
-                  )}
-                </div>
-              ))}
+          </AnimaPlate>
+
+          {/* Lenguas */}
+          <AnimaPlate
+            title="Lenguas"
+            right={
+              <span className="font-mono text-[10.5px] opacity-90 tabular-nums">
+                {sheet.general.idiomas.length}/{computed.char.idiomasMax}
+              </span>
+            }
+          >
+            <div className="p-2 text-xs">
+              {sheet.general.idiomas.length === 0 ? (
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('resumen')}
+                  className="text-muted hover:text-primary cursor-pointer"
+                >
+                  Sin idiomas registrados · editar en Resumen →
+                </button>
+              ) : (
+                <p className="text-foreground leading-snug">
+                  {sheet.general.idiomas.join(', ')}
+                </p>
+              )}
             </div>
-          </section>
+          </AnimaPlate>
         </div>
 
-        {/* Columna derecha: Habilidades Secundarias (Resumen) alineada al ras con la izquierda */}
-        <section className="lg:col-span-5 rounded-[3px] border border-border bg-surface overflow-hidden">
-          <div className="flex items-center justify-between px-3.5 py-2 border-b border-border bg-surface-elevated/60">
-            <h3 className="text-xs font-semibold text-foreground">Habilidades Secundarias</h3>
+        {/* COLUMNA 2 (CENTRO): Vitales 2×2 + Habilidades de Combate + Puntos de Creación + Notas/Destino */}
+        <div className="lg:col-span-4 xl:col-span-1 space-y-2.5 min-w-0">
+          {/* Fila superior central fiel a `drago_Principal.png`: Regeneración | Puntos de Vida | Movimiento | Cansancio */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <AnimaPlate title="Puntos de Vida" className="text-center">
+              <div className="py-1.5 px-2">
+                <BreakdownTip
+                  title="Puntos de Vida"
+                  breakdown={computed.char.pv}
+                  buttonClassName="text-2xl font-bold text-foreground tabular-nums leading-tight"
+                >
+                  {computed.char.pv.total}
+                </BreakdownTip>
+                <div className="text-[10px] text-muted truncate">Base + CON + Cat.</div>
+              </div>
+            </AnimaPlate>
+            <AnimaPlate title="Regeneración" className="text-center">
+              <div className="py-1.5 px-2">
+                <BreakdownTip
+                  title="Regeneración"
+                  breakdown={computed.char.regeneracion}
+                  buttonClassName="text-2xl font-bold text-foreground tabular-nums leading-tight"
+                >
+                  {computed.char.regeneracion.total}
+                </BreakdownTip>
+                <div className="text-[10px] text-muted truncate">{computed.char.regeneracionTexto}</div>
+              </div>
+            </AnimaPlate>
+            <AnimaPlate title="Movimiento" className="text-center">
+              <div className="py-1.5 px-2">
+                <div className="text-2xl font-bold text-foreground tabular-nums leading-tight">
+                  {computed.char.tipoMovimiento.total}
+                </div>
+                <div className="text-[10px] text-muted truncate">{computed.char.movimientoTexto}</div>
+              </div>
+            </AnimaPlate>
+            <AnimaPlate title="Cansancio" className="text-center">
+              <div className="py-1.5 px-2">
+                <BreakdownTip
+                  title="Cansancio"
+                  breakdown={computed.char.cansancio}
+                  buttonClassName="text-2xl font-bold text-foreground tabular-nums leading-tight"
+                >
+                  {computed.char.cansancio.total}
+                </BreakdownTip>
+                <div className="text-[10px] text-muted truncate">{computed.char.numAcciones} acc. / turno</div>
+              </div>
+            </AnimaPlate>
+          </div>
+
+          {/* Habilidades de Combate (exacto al centro de `drago_Principal.png`) */}
+          <AnimaPlate
+            title="Habilidades de Combate"
+            right={
+              <button
+                type="button"
+                onClick={() => setActiveTab('combate')}
+                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
+              >
+                Combate →
+              </button>
+            }
+          >
+            <div className="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-border tabular-nums">
+              <div className="px-3 py-2 text-center">
+                <div className="text-[10.5px] text-muted">H. Ataque</div>
+                <div className="text-xl font-bold text-primary leading-tight mt-0.5">{computed.dev.primarias.HA?.total ?? 0}</div>
+              </div>
+              <div className="px-3 py-2 text-center">
+                <div className="text-[10.5px] text-muted">H. Parada</div>
+                <div className="text-xl font-bold text-foreground leading-tight mt-0.5">{computed.dev.primarias.HP?.total ?? 0}</div>
+              </div>
+              <div className="px-3 py-2 text-center">
+                <div className="text-[10.5px] text-muted">H. Esquiva</div>
+                <div className="text-xl font-bold text-foreground leading-tight mt-0.5">{computed.dev.primarias.HE?.total ?? 0}</div>
+              </div>
+              <div className="px-3 py-2 text-center">
+                <div className="text-[10.5px] text-muted">Ll. Armadura</div>
+                <div className="text-xl font-bold text-foreground leading-tight mt-0.5">{computed.dev.primarias.LlevarArmadura?.total ?? 0}</div>
+              </div>
+            </div>
+            <div className="border-t border-border bg-surface-elevated/55 px-3 py-1.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span>
+                <span className="text-muted">Arma desarrollada:</span>{' '}
+                <strong className="font-display font-semibold text-foreground">
+                  {sheet.armaDesarrollada || 'Desarmado'}
+                </strong>
+              </span>
+              <span className="text-muted tabular-nums">
+                Acciones por turno: <strong className="text-foreground">{computed.char.numAcciones}</strong>
+              </span>
+            </div>
+          </AnimaPlate>
+
+          {/* Puntos de Creación (Ventajas, Legados, Desventajas, Bonos a Características — exacto al centro de `drago_Principal.png`!) */}
+          <AnimaPlate
+            title="Puntos de Creación"
+            right={
+              <div className="flex items-center gap-2">
+                <span
+                  className={`font-mono text-[11px] font-bold px-1.5 py-0.5 rounded-[2px] tabular-nums ${
+                    computed.pcResumen.libres < 0
+                      ? 'bg-danger text-primary-foreground'
+                      : 'bg-surface/15 text-[var(--band-fg)]'
+                  }`}
+                >
+                  {computed.pcResumen.libres} PC libres
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setLegacyPickerOpen(true)}
+                  className="text-[10.5px] opacity-90 hover:opacity-100 cursor-pointer underline"
+                >
+                  + Legado
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setAdvPickerOpen(true)}
+                  aria-label="Añadir ventaja / desv."
+                  title="Añadir ventaja o desventaja"
+                  className="text-[10.5px] font-semibold bg-surface text-foreground px-2 py-0.5 rounded-[2px] cursor-pointer hover:opacity-90"
+                >
+                  + Añadir
+                </button>
+              </div>
+            }
+          >
+            <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border">
+              {/* Ventajas + Legados */}
+              <div className="p-2.5 space-y-2">
+                <div>
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5 mb-1">
+                    <span>Ventajas ({sheet.ventajas.length})</span>
+                    <span className="tabular-nums font-normal">Base {computed.pcResumen.base} PC</span>
+                  </div>
+                  {sheet.ventajas.length === 0 ? (
+                    <p className="text-xs text-muted py-1">Ninguna ventaja seleccionada.</p>
+                  ) : (
+                    <ul className="divide-y divide-border/50">
+                      {sheet.ventajas.map((v, i) => (
+                        <li key={`${v}-${i}`} className="py-1 flex items-center justify-between gap-2 text-xs">
+                          <span className="truncate font-medium text-foreground">{v}</span>
+                          <button
+                            type="button"
+                            aria-label={`Quitar ventaja ${v}`}
+                            onClick={() =>
+                              updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, idx) => idx !== i) }))
+                            }
+                            className="text-muted hover:text-danger cursor-pointer shrink-0"
+                          >
+                            <Trash2 className="h-3 w-3" aria-hidden="true" />
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+
+                <div>
+                  <div className="text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5 mb-1">
+                    Legados de Sangre ({sheet.legados.length})
+                  </div>
+                  {sheet.legados.length === 0 ? (
+                    <p className="text-xs text-muted py-0.5">Sin legados.</p>
+                  ) : (
+                    <ul className="divide-y divide-border/50">
+                      {sheet.legados.map((l) => (
+                        <li key={l} className="py-1 flex items-center justify-between gap-2 text-xs italic text-foreground/90">
+                          <span className="truncate">{l}</span>
+                          <button
+                            type="button"
+                            aria-label={`Quitar legado ${l}`}
+                            onClick={() =>
+                              updateActive((s) => ({ ...s, legados: s.legados.filter((x) => x !== l) }))
+                            }
+                            className="text-muted hover:text-danger cursor-pointer shrink-0 not-italic"
+                          >
+                            <Trash2 className="h-3 w-3" aria-hidden="true" />
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              </div>
+
+              {/* Desventajas + Bonos a Características por nivel */}
+              <div className="p-2.5 flex flex-col justify-between gap-2">
+                <div>
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5 mb-1">
+                    <span>Desventajas</span>
+                    <span className={`tabular-nums ${sheet.desventajas.length > 3 ? 'text-danger' : 'font-normal'}`}>
+                      {sheet.desventajas.length}/3 (+{computed.pcResumen.desventajas} PC)
+                    </span>
+                  </div>
+                  {sheet.desventajas.length === 0 ? (
+                    <p className="text-xs text-muted py-1">Ninguna desventaja.</p>
+                  ) : (
+                    <ul className="divide-y divide-border/50">
+                      {sheet.desventajas.map((v, i) => (
+                        <li key={`${v}-${i}`} className="py-1 flex items-center justify-between gap-2 text-xs">
+                          <span className="truncate text-foreground">{v}</span>
+                          <button
+                            type="button"
+                            aria-label={`Quitar desventaja ${v}`}
+                            onClick={() =>
+                              updateActive((s) => ({
+                                ...s,
+                                desventajas: s.desventajas.filter((_, idx) => idx !== i),
+                              }))
+                            }
+                            className="text-muted hover:text-danger cursor-pointer shrink-0"
+                          >
+                            <Trash2 className="h-3 w-3" aria-hidden="true" />
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+
+                <div className="pt-2 border-t border-border">
+                  <div className="flex items-center justify-between text-[10.5px] font-semibold text-muted mb-1">
+                    <span>Bonos a Características (+1/nv)</span>
+                    <span className="font-mono tabular-nums text-foreground">{bonoCaractTotal}</span>
+                  </div>
+                  <div className="grid grid-cols-4 gap-x-2 gap-y-0.5 text-[11px] font-mono tabular-nums">
+                    {STAT_KEYS.map((k) => (
+                      <div key={k} className="flex justify-between border-b border-border/40">
+                        <span className="text-muted">{k}</span>
+                        <span className={sheet.bonosCaractNivel[k] ? 'font-bold text-primary' : 'text-muted/60'}>
+                          {sheet.bonosCaractNivel[k] || '—'}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </AnimaPlate>
+
+          {/* Notas Principal y Experiencia / Fama */}
+          <AnimaPlate title="Notas Principal" right={<span className="font-mono text-[10.5px] opacity-85">PX {sheet.general.experienciaActual}</span>}>
+            <div className="p-2.5 flex flex-col gap-2 text-xs">
+              <textarea
+                rows={2}
+                value={sheet.notas.principal}
+                onChange={(e) =>
+                  updateActive((s) => ({ ...s, notas: { ...s.notas, principal: e.target.value } }))
+                }
+                placeholder="Anotaciones de la hoja Principal…"
+                className="w-full bg-surface-elevated/40 border border-border rounded-[2px] px-2 py-1 text-xs text-foreground placeholder:text-muted/70 focus-visible:outline-1 focus-visible:outline-primary"
+              />
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted border-t border-border/70 pt-1.5 tabular-nums">
+                <span>Fama: <strong className="text-foreground">{sheet.general.fama}</strong> ({computed.char.famaReconocimiento})</span>
+                <span>Salud mental: <strong className="text-foreground">{computed.char.saludMental}</strong> ({computed.char.umbralCordura})</span>
+              </div>
+            </div>
+          </AnimaPlate>
+        </div>
+
+        {/* COLUMNA 3 (DERECHA): Habilidades Secundarias completas (exacto a `drago_Principal.png`!) */}
+        <AnimaPlate
+          title="Habilidades Secundarias"
+          className="lg:col-span-4 xl:col-span-1"
+          right={
             <button
               type="button"
               onClick={() => setActiveTab('pds')}
-              className="text-[11px] text-muted hover:text-primary cursor-pointer"
+              className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
             >
               Editar en PDs →
             </button>
-          </div>
+          }
+        >
           <div
-            className="max-h-[540px] lg:max-h-[536px] overflow-y-auto table-wrapper"
+            className="max-h-[588px] overflow-y-auto table-wrapper"
             role="region"
             tabIndex={0}
             aria-label="Resumen de habilidades secundarias"
           >
-            <table className="anima-table text-xs">
+            <table className="anima-table text-[11.5px]">
               <thead>
                 <tr>
-                  <th>Habilidad</th>
-                  <th className="text-right w-12">Pen.</th>
-                  <th className="text-right w-14">Total</th>
+                  <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border">Habilidad</th>
+                  <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-11">Pen.</th>
+                  <th className="!bg-surface-elevated !text-muted !font-sans !text-[10px] !py-1 !border-border text-right w-12">Total</th>
                 </tr>
               </thead>
               <tbody>
                 {groupSecondarySkills(computed.secondary.skills.filter((sk) => sk.oficial)).map(({ group, items }) => (
                   <React.Fragment key={group}>
-                    <tr className="bg-surface-elevated/75">
+                    <tr className="!bg-surface-muted/80">
                       <th
                         colSpan={3}
                         scope="colgroup"
-                        className="!py-1 !px-2.5 text-[11px] font-semibold text-primary"
+                        className="!py-0.5 !px-2.5 !bg-surface-muted/80 font-title text-[10.5px] font-semibold tracking-[0.04em] text-primary border-y border-border"
                       >
-                        {group} <span className="font-normal text-muted ml-1 tabular-nums">({items.length})</span>
+                        {group} <span className="font-sans font-normal text-muted ml-1">({items.length})</span>
                       </th>
                     </tr>
                     {items.map((sk) => (
                       <tr key={sk.orden}>
-                        <th scope="row" className="!py-[3px] !px-2.5 font-normal">
+                        <th scope="row" className="!py-[2.5px] !px-2.5 font-normal">
                           <span className="text-foreground">{sk.nombre}</span>{' '}
-                          <span className="text-[10px] font-mono text-muted">{sk.caracteristica}</span>
+                          <span className="text-[9.5px] font-mono text-muted">{sk.caracteristica}</span>
                         </th>
-                        <td className="!py-[3px] !px-2 text-right tabular-nums text-warning text-[11px]">
-                          {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
+                        <td className="!py-[2.5px] !px-1.5 text-right tabular-nums text-danger text-[10.5px]">
+                          {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : ''}
                         </td>
-                        <td className={`!py-[3px] !px-2.5 text-right font-semibold tabular-nums ${sk.total > 0 ? 'text-primary' : 'text-muted'}`}>
+                        <td className={`!py-[2.5px] !px-2.5 text-right font-semibold tabular-nums ${sk.total > 0 ? 'text-primary' : 'text-muted'}`}>
                           {sk.total}
                         </td>
                       </tr>
@@ -485,150 +701,41 @@ export function PrincipalView({
               </tbody>
             </table>
           </div>
-        </section>
+        </AnimaPlate>
       </div>
 
-      {/* Ventajas, Desventajas y Legados de Sangre */}
+      {/* Separador de capítulo estilo Anima hacia Página 2: Capacidades Innatas */}
+      <AnimaDiamondRule className="pt-1" />
+
       <CollapsibleSection
-        title="Ventajas, Desventajas y Legados de Sangre"
-        subtitle={`Base ${computed.pcResumen.base} PC + Desventajas ${computed.pcResumen.desventajas} PC − Gastados ${computed.pcResumen.gastados} PC`}
-        badge={
-          <div className="flex flex-wrap items-center gap-1.5">
-            <Badge variant={computed.pcResumen.libres < 0 ? 'danger' : 'neutral'} className="tabular-nums">
-              {computed.pcResumen.libres} PC libres
-            </Badge>
-            <Badge variant={sheet.desventajas.length > 3 ? 'danger' : 'neutral'} className="tabular-nums">
-              Desv. {sheet.desventajas.length}/3
-            </Badge>
-          </div>
-        }
-        rightSlot={
-          <>
-            <Button size="sm" variant="outline" onClick={() => setLegacyPickerOpen(true)}>
-              + Legado
-            </Button>
-            <Button size="sm" onClick={() => setAdvPickerOpen(true)}>
-              <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-              Añadir ventaja / desv.
-            </Button>
-          </>
-        }
-      >
-        <div className="p-4 grid grid-cols-1 md:grid-cols-3 gap-5 divide-y md:divide-y-0 md:divide-x divide-border">
-          <div className="space-y-1.5">
-            <div className="text-[11px] font-semibold text-muted">
-              Ventajas ({sheet.ventajas.length})
-            </div>
-            {sheet.ventajas.length === 0 ? (
-              <p className="text-xs text-muted">Ninguna ventaja seleccionada.</p>
-            ) : (
-              <ul className="divide-y divide-border/60">
-                {sheet.ventajas.map((v, i) => (
-                  <li key={`${v}-${i}`} className="py-1 flex items-center justify-between gap-2 text-[13px]">
-                    <span className="truncate">{v}</span>
-                    <button
-                      type="button"
-                      aria-label={`Quitar ventaja ${v}`}
-                      onClick={() =>
-                        updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, idx) => idx !== i) }))
-                      }
-                      className="text-muted hover:text-danger cursor-pointer shrink-0"
-                    >
-                      <Trash2 className="h-3 w-3" aria-hidden="true" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-
-          <div className="pt-3 md:pt-0 md:pl-5 space-y-1.5">
-            <div className="text-[11px] font-semibold text-muted">
-              Desventajas ({sheet.desventajas.length})
-            </div>
-            {sheet.desventajas.length === 0 ? (
-              <p className="text-xs text-muted">Ninguna desventaja seleccionada.</p>
-            ) : (
-              <ul className="divide-y divide-border/60">
-                {sheet.desventajas.map((v, i) => (
-                  <li key={`${v}-${i}`} className="py-1 flex items-center justify-between gap-2 text-[13px]">
-                    <span className="truncate">{v}</span>
-                    <button
-                      type="button"
-                      aria-label={`Quitar desventaja ${v}`}
-                      onClick={() =>
-                        updateActive((s) => ({
-                          ...s,
-                          desventajas: s.desventajas.filter((_, idx) => idx !== i),
-                        }))
-                      }
-                      className="text-muted hover:text-danger cursor-pointer shrink-0"
-                    >
-                      <Trash2 className="h-3 w-3" aria-hidden="true" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-
-          <div className="pt-3 md:pt-0 md:pl-5 space-y-1.5">
-            <div className="text-[11px] font-semibold text-muted">
-              Legados de Sangre ({sheet.legados.length})
-            </div>
-            {sheet.legados.length === 0 ? (
-              <p className="text-xs text-muted">Sin legados de sangre.</p>
-            ) : (
-              <ul className="divide-y divide-border/60">
-                {sheet.legados.map((l) => (
-                  <li key={l} className="py-1 flex items-center justify-between gap-2 text-[13px]">
-                    <span className="truncate">{l}</span>
-                    <button
-                      type="button"
-                      aria-label={`Quitar legado ${l}`}
-                      onClick={() =>
-                        updateActive((s) => ({ ...s, legados: s.legados.filter((x) => x !== l) }))
-                      }
-                      className="text-muted hover:text-danger cursor-pointer shrink-0"
-                    >
-                      <Trash2 className="h-3 w-3" aria-hidden="true" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-        </div>
-      </CollapsibleSection>
-
-      {/* Criaturas: Habilidades Esenciales y Poderes */}
-      <CollapsibleSection
-        title="Habilidades Esenciales y Poderes de Criatura"
-        subtitle="Solo para seres no naturales, espíritus, elementales o criaturas"
+        title="Capacidades Innatas y Criaturas (Página 2)"
+        subtitle={`Tipo: ${sheet.general.tipoCriatura || 'Natural'} · Gnosis ${sheet.general.gnosis}`}
         defaultOpen={showCreatureSection}
         badge={
-          <Badge variant="neutral" className="tabular-nums">
+          <Badge variant="neutral" className="tabular-nums bg-surface/15 text-[var(--band-fg)] border-brass/40">
             {computed.creatures.pcEsenciales} PC · {computed.creatures.pdPoderes} PD
           </Badge>
         }
         rightSlot={
           <>
-            <Button size="sm" variant="outline" onClick={() => setCreaturePickerMode('esencial')}>
-              + Esencial
+            <Button size="sm" variant="secondary" onClick={() => setCreaturePickerMode('esencial')}>
+              <Plus className="h-3 w-3" aria-hidden="true" />
+              Esencial
             </Button>
-            <Button size="sm" variant="outline" onClick={() => setCreaturePickerMode('poder')}>
-              + Poder criatura
+            <Button size="sm" variant="secondary" onClick={() => setCreaturePickerMode('poder')}>
+              <Plus className="h-3 w-3" aria-hidden="true" />
+              Poder criatura
             </Button>
           </>
         }
       >
-        <div className="p-4 grid grid-cols-1 md:grid-cols-2 gap-5 divide-y md:divide-y-0 md:divide-x divide-border text-sm">
+        <div className="p-3.5 grid grid-cols-1 md:grid-cols-2 gap-4 divide-y md:divide-y-0 md:divide-x divide-border text-xs">
           <div className="space-y-1.5">
             <div className="text-[11px] font-semibold text-muted">
               Habilidades Esenciales ({sheet.habilidadesEsenciales.length})
             </div>
             {sheet.habilidadesEsenciales.length === 0 ? (
-              <p className="text-muted text-xs">Ninguna asignada.</p>
+              <p className="text-muted">Ninguna asignada.</p>
             ) : (
               <div className="flex flex-wrap gap-1.5">
                 {sheet.habilidadesEsenciales.map((h, i) => (
@@ -651,12 +758,12 @@ export function PrincipalView({
               </div>
             )}
           </div>
-          <div className="pt-3 md:pt-0 md:pl-5 space-y-1.5">
+          <div className="pt-3 md:pt-0 md:pl-4 space-y-1.5">
             <div className="text-[11px] font-semibold text-muted">
               Poderes de Criatura ({sheet.poderesCriatura.length})
             </div>
             {sheet.poderesCriatura.length === 0 ? (
-              <p className="text-muted text-xs">Ninguno asignado.</p>
+              <p className="text-muted">Ninguno asignado.</p>
             ) : (
               <div className="flex flex-wrap gap-1.5">
                 {sheet.poderesCriatura.map((p, i) => (

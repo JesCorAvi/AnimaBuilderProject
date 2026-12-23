@@ -150,7 +150,7 @@ export function MetamagiaTreeSvg({
             ariaLabel="Árbol de Metamagia Arcana Shephirah (68 esferas)"
             className="h-[320px] sm:h-[560px]"
             toolbarLeft={
-              <span className="font-display text-[13px] font-medium text-foreground">
+              <span className="font-title text-[11.5px] font-semibold tracking-[0.04em] text-[var(--band-fg)]">
                 Arcana Shephirah — 68 esferas (geometría exacta Excel 11 columnas)
               </span>
             }
@@ -183,28 +183,30 @@ export function MetamagiaTreeSvg({
               })}
             </svg>
 
-            {/* Bloque central de Nivel de Magia — cartucho de grimorio */}
+            {/* Bloque central de Nivel de Magia — cartucho dorado Arcana Shephirah */}
             <div
               style={{ left: CENTER_BOX.x, top: CENTER_BOX.y, width: CENTER_BOX.w, height: CENTER_BOX.h }}
-              className="absolute rounded-[3px] border border-brass/70 bg-surface px-3 py-2 flex flex-col justify-center items-center"
+              className="absolute anima-plate overflow-hidden flex flex-col"
             >
-              <div className="font-display text-xs font-medium text-brass mb-1">
-                Nivel de Magia
+              <div className="anima-band !py-0.5 justify-center" data-book="arcana">
+                <span className="font-title text-[10px] font-semibold tracking-[0.06em] text-[var(--band-fg)]">
+                  Nivel de Magia
+                </span>
               </div>
-              <div className="grid grid-cols-3 gap-2 w-full text-center text-xs tabular-nums">
+              <div className="grid grid-cols-3 divide-x divide-border flex-1 items-center text-center text-xs tabular-nums bg-surface">
                 <div>
-                  <div className="text-[10px] text-muted">Máximo</div>
-                  <div className="font-semibold text-foreground">{magic.nivelMagiaMax}</div>
+                  <div className="text-[9.5px] text-muted">Máximo</div>
+                  <div className="font-bold text-foreground">{magic.nivelMagiaMax}</div>
                 </div>
                 <div>
-                  <div className="text-[10px] text-muted">Usado</div>
-                  <div className={`font-semibold ${magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : 'text-foreground'}`}>
+                  <div className="text-[9.5px] text-muted">Usado</div>
+                  <div className={`font-bold ${magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : 'text-foreground'}`}>
                     {magic.nivelMagiaUsado}
                   </div>
                 </div>
                 <div>
-                  <div className="text-[10px] text-muted">Metamagia</div>
-                  <div className="font-semibold text-magic">{magic.nivelMagiaMetamagia}</div>
+                  <div className="text-[9.5px] text-muted">Metamagia</div>
+                  <div className="font-bold text-magic">{magic.nivelMagiaMetamagia}</div>
                 </div>
               </div>
             </div>
@@ -223,12 +225,12 @@ export function MetamagiaTreeSvg({
                 !(hideLowerLvl && computed.dev.nivelTotal >= node.nivelArquetipo);
 
               const borderCol = isActive
-                ? 'var(--primary)'
+                ? 'var(--magic-col)'
                 : isSelected
                   ? 'var(--brass)'
                   : isAvail
                     ? 'var(--success)'
-                    : 'var(--border-col)';
+                    : 'var(--border-strong-col)';
 
               return (
                 <button
@@ -248,30 +250,31 @@ export function MetamagiaTreeSvg({
                     width: NODE_W,
                     height: NODE_H,
                     borderColor: borderCol,
+                    boxShadow: isActive ? 'inset 0 0 0 1px var(--brass)' : 'inset 0 0 0 1px var(--inner-frame)',
                   }}
                   className={`absolute rounded-[2px] border px-2 py-1 text-left flex flex-col justify-between transition-[border-color,background-color] duration-120 ${
                     isActive
                       ? 'bg-primary-soft text-foreground'
                       : isAvail
                         ? 'bg-surface hover:bg-success-soft/60 text-foreground cursor-pointer'
-                        : 'bg-surface-elevated text-muted cursor-not-allowed'
+                        : 'bg-zebra text-muted cursor-not-allowed'
                   } ${isSelected ? 'ring-1 ring-brass z-10' : ''} ${
                     !matchSearch || dimForAvail ? 'opacity-20' : ''
                   }`}
                   title={`${node.nombre} · ${node.costeNivel} NM${node.nivelArquetipo ? ` · Nv ${node.nivelArquetipo}` : ' · Inicio'}`}
                 >
                   <div className="flex items-start justify-between gap-1">
-                    <span className="text-[10.5px] font-medium leading-tight line-clamp-2 min-w-0">
+                    <span className="font-display text-[10.5px] font-semibold leading-tight line-clamp-2 min-w-0 text-foreground">
                       {node.nombre}
                     </span>
-                    <span className="shrink-0 font-mono text-[9.5px] font-semibold px-1 rounded-[1px] border border-border bg-background/85 text-magic tabular-nums">
+                    <span className="shrink-0 font-mono text-[9.5px] font-semibold px-1 rounded-[1px] border border-brass/50 bg-surface text-magic tabular-nums">
                       {node.costeNivel}
                     </span>
                   </div>
                   <div className="flex items-center justify-between text-[9px]">
                     <span className="inline-flex items-center gap-0.5 text-muted">
                       {isActive ? (
-                        <span className="text-primary font-semibold inline-flex items-center gap-0.5">
+                        <span className="text-magic font-semibold inline-flex items-center gap-0.5">
                           <Check className="h-2.5 w-2.5" aria-hidden="true" /> Activa
                         </span>
                       ) : !isAvail ? (
@@ -285,7 +288,10 @@ export function MetamagiaTreeSvg({
                       )}
                     </span>
                     {showLvlBadge && (
-                      <span className="px-1 rounded-[1px] bg-foreground text-background font-semibold tabular-nums">
+                      <span
+                        className="px-1 rounded-[1px] font-semibold tabular-nums"
+                        style={{ backgroundColor: 'var(--band-arcana)', color: 'var(--band-fg)' }}
+                      >
                         Nv {node.nivelArquetipo}
                       </span>
                     )}

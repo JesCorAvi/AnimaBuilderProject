@@ -302,14 +302,14 @@ export function PDsUnifiedView({
   const totalBonosNovel = Object.values(sheet.bonoNovelSecundarias).reduce((a, b) => a + b, 0);
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-3" data-book="core">
       <SectionTitle
         title="PDs"
         meta={`${dev.pdGastadosTotal} / ${dev.pdTotales} PD usados · Nivel ${dev.nivelTotal}`}
       />
 
-      {/* Barra fija de anclas rápidas + límites visuales */}
-      <div className="sticky top-12 z-20 -mx-1 px-1 py-2 bg-background border-b border-border space-y-2">
+      {/* Barra fija de anclas rápidas + límites visuales (flush debajo del ribbon de hojas) */}
+      <div className="sticky top-[4.85rem] z-20 -mx-1 px-1 py-2 bg-background border-b border-border space-y-1.5">
         <nav aria-label="Anclas de PDs" className="flex items-center gap-1 overflow-x-auto">
           {ANCHORS.map((a) => (
             <a
