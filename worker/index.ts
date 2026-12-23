@@ -5,6 +5,7 @@ import { handleAuthRoutes } from './auth/googleAuth.ts';
 import type { Env } from './env.ts';
 import { errorResponse } from './http.ts';
 import { handleApiRoutes } from './routes/characters.ts';
+import { handleCampaignRoutes } from './routes/campaigns.ts';
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -14,6 +15,9 @@ export default {
     try {
       if (pathname.startsWith('/auth/')) {
         return await handleAuthRoutes(request, env, pathname);
+      }
+      if (pathname.startsWith('/api/campaigns')) {
+        return await handleCampaignRoutes(request, env, pathname);
       }
       if (pathname.startsWith('/api/')) {
         return await handleApiRoutes(request, env, pathname);

@@ -26,6 +26,7 @@ import {
   Sun,
   Swords,
   UserCheck,
+  Users,
   Wand2,
 } from 'lucide-react';
 import { validateCharacterRules } from '@/engine';
@@ -38,6 +39,7 @@ import {
 import type { AnimaBook } from '@/ui/primitives/AnimaOrnament';
 import { Button } from '@/ui/primitives/ui';
 import { AuthDialog } from '@/ui/components/AuthDialog';
+import { CampaignInviteDialog } from '@/ui/components/CampaignInviteDialog';
 import { ShareSheetDialog } from '@/ui/components/ShareSheetDialog';
 import { ValidationPanel } from '@/ui/components/ValidationPanel';
 import {
@@ -84,6 +86,9 @@ const CharacterWizardDialog = React.lazy(() =>
 );
 const DisclaimerDialog = React.lazy(() =>
   import('@/ui/components/DisclaimerDialog').then((m) => ({ default: m.DisclaimerDialog })),
+);
+const CampaignsView = React.lazy(() =>
+  import('@/ui/components/CampaignsView').then((m) => ({ default: m.CampaignsView })),
 );
 
 function ViewSkeleton() {
@@ -137,6 +142,11 @@ export function App() {
   const sharedView = useCharacterStore((s) => s.sharedView);
   const copySharedToLibrary = useCharacterStore((s) => s.copySharedToLibrary);
   const exitSharedView = useCharacterStore((s) => s.exitSharedView);
+  const masterReadOnlyView = useCharacterStore((s) => s.masterReadOnlyView);
+  const exitMasterReadOnlySheet = useCharacterStore((s) => s.exitMasterReadOnlySheet);
+  const pendingInviteCode = useCharacterStore((s) => s.pendingInviteCode);
+  const clearPendingInvite = useCharacterStore((s) => s.clearPendingInvite);
+  const setActiveCampaignId = useCharacterStore((s) => s.setActiveCampaignId);
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const activeSheet = useCharacterStore(selectActiveSheet);
   const [xlsmModal, setXlsmModal] = React.useState<{
@@ -149,6 +159,9 @@ export function App() {
 
   const isSharedMode = Boolean(sharedView);
   const isSharedReady = sharedView?.status === 'ready' && Boolean(sharedView.sheet);
+  const isMasterReadOnly = Boolean(masterReadOnlyView);
+  const isReadOnlySheet = isSharedReady || isMasterReadOnly;
+  const isAnyReadOnlyMode = isSharedMode || isMasterReadOnly;
 
   const computed = React.useMemo(() => (activeSheet ? computeCached(activeSheet) : null), [activeSheet]);
   const validationReport = React.useMemo(
@@ -160,9 +173,9 @@ export function App() {
     void init();
   }, [init]);
 
-  // En vista compartida de solo lectura, bloquear controles de edición manteniendo pestañas y consultas activas.
+  // En vista compartida o vista de Máster de solo lectura, bloquear controles de edición manteniendo pestañas y consultas activas.
   React.useEffect(() => {
-    if (!isSharedReady || !sharedScopeRef.current) return;
+    if (!isReadOnlySheet || !sharedScopeRef.current) return;
     const container = sharedScopeRef.current;
     const lockInputs = () => {
       container.querySelectorAll('input, textarea, select').forEach((el) => {
@@ -175,7 +188,7 @@ export function App() {
     const obs = new MutationObserver(lockInputs);
     obs.observe(container, { childList: true, subtree: true });
     return () => obs.disconnect();
-  }, [isSharedReady, activeTab]);
+  }, [isReadOnlySheet, activeTab]);
 
   const cycleTheme = () => {
     const next = themePref === 'light' ? 'dark' : themePref === 'dark' ? 'system' : 'light';
@@ -217,7 +230,9 @@ export function App() {
     );
   }
 
-  const inSheet = (isSharedReady || (activeTab !== 'dashboard' && Boolean(activeSheet))) && Boolean(computed);
+  const inSheet =
+    (isReadOnlySheet || (activeTab !== 'dashboard' && activeTab !== 'campaigns' && Boolean(activeSheet))) &&
+    Boolean(computed);
   const activeBook = getBookForTab(activeTab);
 
   const hasKiActive = Boolean(
@@ -268,7 +283,7 @@ export function App() {
         <div className="max-w-[1600px] mx-auto h-11 px-3 sm:px-5 flex items-center justify-between gap-3">
           {/* Izquierda: volver / marca / identidad */}
           <div className="flex items-center gap-2.5 min-w-0">
-            {inSheet && !isSharedMode && (
+            {inSheet && !isAnyReadOnlyMode && (
               <Button
                 size="sm"
                 variant="ghost"
@@ -294,6 +309,31 @@ export function App() {
                 </span>
               )}
             </div>
+
+            {!isAnyReadOnlyMode && !inSheet && (
+              <nav aria-label="Secciones principales" className="flex items-center gap-1 pl-2 border-l border-border">
+                <Button
+                  size="sm"
+                  variant={activeTab === 'dashboard' ? 'secondary' : 'ghost'}
+                  className="h-7 px-2 text-xs"
+                  onClick={() => setActiveTab('dashboard')}
+                >
+                  Personajes
+                </Button>
+                <Button
+                  size="sm"
+                  variant={activeTab === 'campaigns' ? 'secondary' : 'ghost'}
+                  className="h-7 px-2 text-xs"
+                  onClick={() => {
+                    setActiveCampaignId(null);
+                    setActiveTab('campaigns');
+                  }}
+                >
+                  <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Campañas</span>
+                </Button>
+              </nav>
+            )}
 
             {inSheet && activeSheet && computed && (
               <div className="hidden md:flex items-baseline gap-2 pl-2.5 border-l border-border min-w-0">
@@ -329,10 +369,10 @@ export function App() {
 
           {/* Derecha: validación + utilidades + sincronización + sesión */}
           <div className="flex items-center gap-1 shrink-0">
-            {inSheet && activeSheet && validationReport && !isSharedMode && (
+            {inSheet && activeSheet && validationReport && !isAnyReadOnlyMode && (
               <ValidationPanel sheet={activeSheet} report={validationReport} />
             )}
-            {inSheet && activeSheet && !isSharedMode && (
+            {inSheet && activeSheet && !isAnyReadOnlyMode && (
               <Button
                 size="sm"
                 variant="ghost"
@@ -370,7 +410,7 @@ export function App() {
               </>
             )}
 
-            {inSheet && !isSharedMode && (
+            {inSheet && !isAnyReadOnlyMode && (
               authUser && saveStatus === 'error' ? (
                 <button
                   type="button"
@@ -396,7 +436,7 @@ export function App() {
               )
             )}
 
-            {!isSharedMode && (
+            {!isAnyReadOnlyMode && (
               authUser ? (
                 <div className="hidden sm:inline-flex items-center gap-1 pl-1.5 ml-1 border-l border-border">
                   {authUser.avatarUrl && (
@@ -451,6 +491,42 @@ export function App() {
             </Button>
           </div>
         </div>
+
+        {/* Banda editorial superior para vista de Máster de solo lectura */}
+        {isMasterReadOnly && masterReadOnlyView && computed && (
+          <div
+            data-testid="master-readonly-banner"
+            className="border-t border-brass/70 bg-surface-elevated"
+          >
+            <div className="max-w-[1600px] mx-auto px-3 sm:px-5 py-1.5 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-xs text-foreground min-w-0">
+                <Users className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
+                <span className="font-display font-semibold truncate">
+                  Vista de Máster (solo lectura) · {computed.resumen.nombre} (de {masterReadOnlyView.ownerName}) · {masterReadOnlyView.campaignName}
+                </span>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Button size="sm" onClick={exitMasterReadOnlySheet}>
+                  <ArrowLeft className="h-3 w-3" aria-hidden="true" />
+                  Volver a la campaña
+                </Button>
+                <Button
+                  size="sm"
+                  variant="outline"
+                  disabled={xlsmExporting}
+                  onClick={() => void handleExportXlsm()}
+                >
+                  <FileSpreadsheet className="h-3 w-3" aria-hidden="true" />
+                  Exportar .xlsm
+                </Button>
+                <Button size="sm" variant="outline" onClick={() => setActiveTab('impresion')}>
+                  <Printer className="h-3 w-3" aria-hidden="true" />
+                  PDF / Impresión
+                </Button>
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* Banda editorial superior para enlaces compartidos en solo lectura */}
         {isSharedReady && activeSheet && computed && (
@@ -536,7 +612,7 @@ export function App() {
               </div>
 
               <div className="flex items-end gap-0.5 shrink-0 pl-2 border-l border-border/70">
-                {!isSharedMode && (
+                {!isAnyReadOnlyMode && (
                   <button
                     type="button"
                     data-book="core"
@@ -615,12 +691,16 @@ export function App() {
             </div>
           ) : activeLoading ? (
             <ViewSkeleton />
+          ) : activeTab === 'campaigns' && !isReadOnlySheet ? (
+            <React.Suspense fallback={<ViewSkeleton />}>
+              <CampaignsView />
+            </React.Suspense>
           ) : !inSheet || !activeSheet || !computed ? (
             <DashboardView />
           ) : (
             <div
-              ref={isSharedReady ? sharedScopeRef : undefined}
-              data-shared-readonly={isSharedReady ? 'true' : undefined}
+              ref={isReadOnlySheet ? sharedScopeRef : undefined}
+              data-shared-readonly={isReadOnlySheet ? 'true' : undefined}
             >
               {activeTab === 'principal' ? (
                 <PrincipalView sheet={activeSheet} computed={computed} />
@@ -642,7 +722,7 @@ export function App() {
                     <PersonalizacionView sheet={activeSheet} computed={computed} />
                   ) : activeTab === 'resumen' ? (
                     <ResumenGeneralView sheet={activeSheet} computed={computed} />
-                  ) : activeTab === 'partida' && !isSharedMode ? (
+                  ) : activeTab === 'partida' && !isAnyReadOnlyMode ? (
                     <ModoPartidaView sheet={activeSheet} computed={computed} />
                   ) : (
                     <PrintSheetView sheet={activeSheet} computed={computed} />
@@ -678,6 +758,16 @@ export function App() {
       </React.Suspense>
 
       <AuthDialog open={authDialogOpen} onClose={() => setAuthDialogOpen(false)} />
+
+      <CampaignInviteDialog
+        inviteCode={authUser ? pendingInviteCode : null}
+        onClose={clearPendingInvite}
+        onJoined={(campaignId) => {
+          clearPendingInvite();
+          setActiveCampaignId(campaignId);
+          setActiveTab('campaigns');
+        }}
+      />
 
       <ShareSheetDialog
         characterId={shareDialogCharacterId}

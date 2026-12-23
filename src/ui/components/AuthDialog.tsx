@@ -39,12 +39,15 @@ export function AuthDialog({
 }) {
   const googleAuthEnabled = useCharacterStore((s) => s.googleAuthEnabled);
   const sharedView = useCharacterStore((s) => s.sharedView);
+  const pendingInviteCode = useCharacterStore((s) => s.pendingInviteCode);
 
   const handleGoogleSignIn = () => {
     const returnTo =
       sharedView?.status === 'auth_required' && sharedView.shareId
         ? `/?s=${encodeURIComponent(sharedView.shareId)}`
-        : '';
+        : pendingInviteCode
+          ? `/?invite=${encodeURIComponent(pendingInviteCode)}`
+          : '';
     window.location.assign(returnTo ? `/auth/google?returnTo=${encodeURIComponent(returnTo)}` : '/auth/google');
   };
 
@@ -59,7 +62,9 @@ export function AuthDialog({
         <p className="font-display text-[15px] leading-relaxed text-foreground">
           {sharedView?.status === 'auth_required'
             ? 'Para consultar esta ficha compartida necesitas iniciar sesión con Google. Así protegemos la base de datos frente a accesos anónimos.'
-            : 'Inicia sesión con tu cuenta de Google para sincronizar tus personajes entre dispositivos y compartir enlaces de consulta en solo lectura.'}
+            : pendingInviteCode
+              ? 'Inicia sesión con Google para ver la invitación de campaña y unir uno de tus personajes en la nube.'
+              : 'Inicia sesión con tu cuenta de Google para sincronizar tus personajes entre dispositivos y compartir enlaces de consulta en solo lectura.'}
         </p>
 
         <div className="rounded-[2px] border border-border-strong/60 bg-surface-elevated/70 p-3 space-y-2 text-xs text-muted">

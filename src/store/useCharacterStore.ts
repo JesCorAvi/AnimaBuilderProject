@@ -16,6 +16,9 @@ import {
 } from '@/engine';
 import { deleteCharacterById, listCharacters, saveCharacter } from '@/db/charactersDb';
 import {
+  getCampaignCharacterSheetApi,
+} from '@/services/campaignsApi';
+import {
   deleteCloudCharacter,
   fetchAuthMe,
   getCloudCharacter,
@@ -39,6 +42,7 @@ import {
 
 export type ActiveTab =
   | 'dashboard'
+  | 'campaigns'
   | 'principal'
   | 'pds'
   | 'combate'
@@ -71,6 +75,13 @@ export interface SharedViewState {
   errorMessage: string | null;
 }
 
+export interface MasterReadOnlyViewState {
+  campaignId: string;
+  campaignName: string;
+  ownerName: string;
+  sheet: CharacterSheet;
+}
+
 interface CharacterStoreState {
   initialized: boolean;
   characters: CharacterSheet[];
@@ -97,9 +108,16 @@ interface CharacterStoreState {
   shareDialogCharacterId: string | null;
   importingLocal: boolean;
   sharedView: SharedViewState | null;
+  pendingInviteCode: string | null;
+  activeCampaignId: string | null;
+  masterReadOnlyView: MasterReadOnlyViewState | null;
 
   init: () => Promise<void>;
   setActiveTab: (tab: ActiveTab) => void;
+  setActiveCampaignId: (id: string | null) => void;
+  clearPendingInvite: () => void;
+  openMasterReadOnlySheet: (campaignId: string, characterId: string) => Promise<void>;
+  exitMasterReadOnlySheet: () => void;
   setWizardOpen: (open: boolean) => void;
   setDisclaimerOpen: (open: boolean) => void;
   setPrintMode: (mode: 'ficha' | 'grimorio') => void;
@@ -269,10 +287,42 @@ function getSharedIdFromUrl(): string | null {
   return s && /^[A-Za-z0-9_-]{6,32}$/.test(s) ? s : null;
 }
 
+function getInviteCodeFromUrl(): string | null {
+  if (typeof window === 'undefined') return null;
+  const params = new URLSearchParams(window.location.search);
+  const code = params.get('invite')?.trim();
+  return code && /^[A-Za-z0-9_-]{6,32}$/.test(code) ? code : null;
+}
+
+function getPendingInviteFromStorage(): string | null {
+  try {
+    const val = sessionStorage.getItem('anima_pending_invite')?.trim();
+    return val && /^[A-Za-z0-9_-]{6,32}$/.test(val) ? val : null;
+  } catch {
+    return null;
+  }
+}
+
+function setPendingInviteInStorage(code: string | null): void {
+  try {
+    if (code) sessionStorage.setItem('anima_pending_invite', code);
+    else sessionStorage.removeItem('anima_pending_invite');
+  } catch {
+    // ignorar si sessionStorage está restringido
+  }
+}
+
 function removeShareParamFromUrl(): void {
   if (typeof window === 'undefined') return;
   const url = new URL(window.location.href);
   url.searchParams.delete('s');
+  window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
+}
+
+function removeInviteParamFromUrl(): void {
+  if (typeof window === 'undefined') return;
+  const url = new URL(window.location.href);
+  url.searchParams.delete('invite');
   window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
 }
 
@@ -357,11 +407,15 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   shareDialogCharacterId: null,
   importingLocal: false,
   sharedView: null,
+  pendingInviteCode: null,
+  activeCampaignId: null,
+  masterReadOnlyView: null,
 
   init: async () => {
     if (get().initialized) return;
 
     const shareId = getSharedIdFromUrl();
+    const inviteCode = getInviteCodeFromUrl() ?? getPendingInviteFromStorage();
     if (shareId) {
       set({
         sharedView: { shareId, status: 'loading', sheet: null, updatedAt: null, errorMessage: null },
@@ -444,6 +498,29 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       return;
     }
 
+    if (inviteCode) {
+      setPendingInviteInStorage(inviteCode);
+      if (!authUser) {
+        await hydrateLocalLibrary(set);
+        set({
+          pendingInviteCode: inviteCode,
+          authDialogOpen: true,
+          activeTab: 'campaigns',
+        });
+        return;
+      }
+      try {
+        await hydrateCloudLibrary(set);
+      } catch {
+        await hydrateLocalLibrary(set);
+      }
+      set({
+        pendingInviteCode: inviteCode,
+        activeTab: 'campaigns',
+      });
+      return;
+    }
+
     if (authUser) {
       try {
         await hydrateCloudLibrary(set);
@@ -457,6 +534,46 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   setActiveTab: (tab) => set({ activeTab: tab }),
+  setActiveCampaignId: (id) => set({ activeCampaignId: id }),
+  clearPendingInvite: () => {
+    setPendingInviteInStorage(null);
+    removeInviteParamFromUrl();
+    set({ pendingInviteCode: null });
+  },
+  openMasterReadOnlySheet: async (campaignId, characterId) => {
+    if (!get().authUser) {
+      set({ authDialogOpen: true });
+      return;
+    }
+    set({ activeLoading: true, lastError: null });
+    try {
+      const res = await getCampaignCharacterSheetApi(campaignId, characterId);
+      const clean = sanitizeCharacterPortraits(res.sheet).sheet;
+      set({
+        masterReadOnlyView: {
+          campaignId,
+          campaignName: res.campaignName,
+          ownerName: res.ownerName,
+          sheet: clean,
+        },
+        activeTab: 'principal',
+        activeLoading: false,
+      });
+    } catch (err: unknown) {
+      set({
+        activeLoading: false,
+        lastError: err instanceof Error ? err.message : 'No se pudo abrir la ficha del jugador.',
+      });
+    }
+  },
+  exitMasterReadOnlySheet: () => {
+    const campaignId = get().masterReadOnlyView?.campaignId ?? get().activeCampaignId;
+    set({
+      masterReadOnlyView: null,
+      activeCampaignId: campaignId,
+      activeTab: 'campaigns',
+    });
+  },
   setWizardOpen: (open) => set({ wizardOpen: open }),
   setDisclaimerOpen: (open) => set({ disclaimerOpen: open }),
   setPrintMode: (mode) => set({ printMode: mode }),
@@ -624,7 +741,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   updateActive: (updater) => {
-    if (get().sharedView) return; // Solo lectura
+    if (get().sharedView || get().masterReadOnlyView) return; // Solo lectura
     const { activeId, characters, authUser } = get();
     if (!activeId) return;
     const idx = characters.findIndex((c) => c.id === activeId);
@@ -645,7 +762,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   updateActiveVitals: (updater, patch) => {
-    if (get().sharedView) return; // Solo lectura
+    if (get().sharedView || get().masterReadOnlyView) return; // Solo lectura
     const { activeId, characters, authUser } = get();
     if (!activeId) return;
     const idx = characters.findIndex((c) => c.id === activeId);
@@ -692,6 +809,8 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   exportActiveJson: () => {
+    const masterView = get().masterReadOnlyView;
+    if (masterView?.sheet) return exportCharacterJson(masterView.sheet);
     const shared = get().sharedView;
     if (shared?.status === 'ready' && shared.sheet) {
       return exportCharacterJson(shared.sheet);
@@ -815,6 +934,9 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       authUser: null,
       activeTab: 'dashboard',
       activeId: null,
+      activeCampaignId: null,
+      masterReadOnlyView: null,
+      pendingInviteCode: null,
       shareDialogCharacterId: null,
       cloudSummaries: [],
       cloudMetaById: {},
@@ -859,6 +981,9 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
 }));
 
 export function selectActiveSheet(state: CharacterStoreState): CharacterSheet | null {
+  if (state.masterReadOnlyView?.sheet) {
+    return state.masterReadOnlyView.sheet;
+  }
   if (state.sharedView?.status === 'ready' && state.sharedView.sheet) {
     return state.sharedView.sheet;
   }

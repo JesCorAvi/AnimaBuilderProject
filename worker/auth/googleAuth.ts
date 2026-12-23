@@ -84,8 +84,8 @@ export function isEmailAllowed(email: string, allowedEmailsEnv: string | undefin
 function sanitizeReturnTo(raw: string | null): string {
   if (!raw) return '/';
   const trimmed = raw.trim();
-  // Solo permite rutas internas seguras (raíz o enlace compartido `/?s=<id>`)
-  if (/^\/\?s=[A-Za-z0-9_-]{6,32}$/.test(trimmed)) return trimmed;
+  // Solo permite rutas internas seguras (raíz, enlace compartido `/?s=<id>` o invitación `/?invite=<code>`)
+  if (/^\/\?(s|invite)=[A-Za-z0-9_-]{6,32}$/.test(trimmed)) return trimmed;
   return '/';
 }
 

@@ -8,6 +8,8 @@ import {
 } from '../worker/auth/googleAuth.ts';
 import type { Env } from '../worker/env.ts';
 import { handleApiRoutes } from '../worker/routes/characters.ts';
+import { handleCampaignRoutes } from '../worker/routes/campaigns.ts';
+import { CampaignError, validateHandoutExternalUrl } from '../worker/db/campaignRepository.ts';
 
 function createPoisonEnv(overrides: Partial<Env> = {}): { env: Env; getDbCalls: () => number } {
   let calls = 0;
@@ -130,5 +132,53 @@ describe('D1 zero-trust session lock and ALLOWED_EMAILS whitelist', () => {
     );
     expect(denied.status).toBe(403);
     expect(getDbCalls()).toBe(0);
+  });
+
+  it('returns 401 on EVERY /api/campaigns* and handout endpoint with 0 D1 queries without valid session', async () => {
+    const { env, getDbCalls } = createPoisonEnv();
+    const endpoints: Array<{ method: string; path: string; body?: string }> = [
+      { method: 'GET', path: '/api/campaigns' },
+      { method: 'POST', path: '/api/campaigns', body: '{"name":"Test"}' },
+      { method: 'GET', path: '/api/campaigns/cmp_123' },
+      { method: 'PATCH', path: '/api/campaigns/cmp_123', body: '{"name":"Test"}' },
+      { method: 'DELETE', path: '/api/campaigns/cmp_123' },
+      { method: 'GET', path: '/api/campaigns/invite/AbCdEf123456' },
+      { method: 'POST', path: '/api/campaigns/invite/AbCdEf123456/join', body: '{"characterId":"pj_1"}' },
+      { method: 'PATCH', path: '/api/campaigns/cmp_123/members/mem_1/visibility', body: '{"isRevealed":false}' },
+      { method: 'DELETE', path: '/api/campaigns/cmp_123/members/mem_1' },
+      { method: 'GET', path: '/api/campaigns/cmp_123/characters/pj_1' },
+      { method: 'POST', path: '/api/campaigns/cmp_123/handouts', body: '{"title":"T","type":"note"}' },
+      { method: 'PATCH', path: '/api/campaigns/cmp_123/handouts/hnd_1', body: '{"isRevealed":true}' },
+      { method: 'DELETE', path: '/api/campaigns/cmp_123/handouts/hnd_1' },
+    ];
+
+    for (const ep of endpoints) {
+      for (const cookieHeader of ['', 'anima_session=malformed']) {
+        const url = `https://anima.test${ep.path}`;
+        const req = new Request(url, {
+          method: ep.method,
+          headers: {
+            ...(cookieHeader ? { Cookie: cookieHeader } : {}),
+            ...(ep.body ? { 'Content-Type': 'application/json' } : {}),
+          },
+          body: ep.body,
+        });
+        const res = await handleCampaignRoutes(req, env, new URL(url).pathname);
+        expect(res.status, `${ep.method} ${ep.path}`).toBe(401);
+      }
+    }
+
+    expect(getDbCalls()).toBe(0);
+  });
+
+  it('validates handout external URLs strictly (https only)', () => {
+    expect(validateHandoutExternalUrl('https://cdn.example.com/mapa.webp')).toBe(
+      'https://cdn.example.com/mapa.webp',
+    );
+    expect(validateHandoutExternalUrl('')).toBeNull();
+    expect(() => validateHandoutExternalUrl('data:image/png;base64,AAAA')).toThrow(CampaignError);
+    expect(() => validateHandoutExternalUrl('blob:https://example.com/123')).toThrow(CampaignError);
+    expect(() => validateHandoutExternalUrl('http://example.com/file.pdf')).toThrow(CampaignError);
+    expect(() => validateHandoutExternalUrl('javascript:alert(1)')).toThrow(CampaignError);
   });
 });
