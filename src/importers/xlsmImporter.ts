@@ -4,16 +4,24 @@
  *
  * - Usa `fflate` (ZIP en memoria, sin servidor, compatible con navegador y Node/Vitest).
  * - Parser OOXML propio y determinista (cero dependencias de DOM).
- * - Extrae tanto entradas (inputs) hacia `CharacterSheet` como salidas cacheadas
- *   para mostrar verificación instantánea de coincidencia al importar.
+ * - Cubre las 23 hojas del libro: identidad, equipo/artefactos/dinero/fama/textos,
+ *   imágenes ancladas (`drawing.xml`), filas ocultas de `Resumen` (ToggleButtons ActiveX),
+ *   idiomas y notas, Tablas de Armas/Estilos/AM/Ars Magnus, los 8 slots de armas/escudos
+ *   + munición + combate con armas adicionales, Ki/Némesis/Sellos/Técnicas creadas
+ *   (`Creación de Técnicas` bloques 1–5), Místicos/Libre Acceso/Metamagia/Grimorios,
+ *   Sheele, Psíquicos, Elan y Personalización (`L11:P15`, `C30:G33`, `W31:AC38`, etc.).
  */
 import { unzipSync, strFromU8 } from 'fflate';
 import { EQUIPMENT_DATA, KI_TECHNIQUES_DATA, SECONDARY_SKILLS } from '@/data';
 import {
+  DEFAULT_PERSONALIZACION,
+  KI_STAT_KEYS,
   computeCharacter,
   createBlankCharacter,
+  normText,
   type CharacterSheet,
   type ComputedCharacter,
+  type KiTechnique,
   type StatKey,
 } from '@/engine';
 
@@ -21,7 +29,10 @@ export type CellScalar = string | number | boolean | null;
 
 export interface ParsedSheet {
   name: string;
+  state: 'visible' | 'hidden' | 'veryHidden';
+  path: string;
   cells: Map<string, CellScalar>;
+  hiddenRows: Set<number>;
 }
 
 export interface XlsmCachedOutputs {
@@ -57,6 +68,7 @@ export interface XlsmCachedOutputs {
     regZeonFinal: number | null;
     actFinal: number | null;
     nivelMagiaMax: number | null;
+    nivelMagiaUsado: number | null;
     proyMagOf: number | null;
     proyMagDef: number | null;
   };
@@ -98,13 +110,35 @@ function decodeXmlEntities(s: string): string {
     .replace(/&amp;/g, '&');
 }
 
+function normalizeZipPath(baseDir: string, target: string): string {
+  if (target.startsWith('/')) return target.replace(/^\/+/, '');
+  const parts = `${baseDir}/${target}`.split('/');
+  const out: string[] = [];
+  for (const part of parts) {
+    if (!part || part === '.') continue;
+    if (part === '..') out.pop();
+    else out.push(part);
+  }
+  return out.join('/');
+}
+
+function dirnameZip(p: string): string {
+  const idx = p.lastIndexOf('/');
+  return idx >= 0 ? p.slice(0, idx) : '';
+}
+
+function basenameZip(p: string): string {
+  const idx = p.lastIndexOf('/');
+  return idx >= 0 ? p.slice(idx + 1) : p;
+}
+
 function parseSharedStrings(xml: string): string[] {
   const out: string[] = [];
   const siRe = /<si\b[^>]*>([\s\S]*?)<\/si>/g;
   let siMatch: RegExpExecArray | null;
   while ((siMatch = siRe.exec(xml)) !== null) {
     const inner = siMatch[1];
-    // Concat all <t> elements inside <si> (ignore phonetic <rPh> blocks)
+    // Concatenar todos los <t> dentro de <si> ignorando bloques fonéticos <rPh>
     const noPh = inner.replace(/<rPh\b[^>]*>[\s\S]*?<\/rPh>/g, '');
     let text = '';
     const tRe = /<t\b[^>]*>([\s\S]*?)<\/t>/g;
@@ -117,8 +151,24 @@ function parseSharedStrings(xml: string): string[] {
   return out;
 }
 
-function parseSheetCells(xml: string, sharedStrings: string[]): Map<string, CellScalar> {
+function parseSheetCells(xml: string, sharedStrings: string[]): {
+  cells: Map<string, CellScalar>;
+  hiddenRows: Set<number>;
+} {
   const cells = new Map<string, CellScalar>();
+  const hiddenRows = new Set<number>();
+
+  const rowRe = /<row\b([^>]*)>/g;
+  let rowM: RegExpExecArray | null;
+  while ((rowM = rowRe.exec(xml)) !== null) {
+    const rattrs = rowM[1];
+    const hidM = /\bhidden="(1|true)"/i.exec(rattrs);
+    if (hidM) {
+      const rnM = /\br="(\d+)"/.exec(rattrs);
+      if (rnM) hiddenRows.add(parseInt(rnM[1], 10));
+    }
+  }
+
   const cRe = /<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g;
   let cMatch: RegExpExecArray | null;
 
@@ -157,13 +207,29 @@ function parseSheetCells(xml: string, sharedStrings: string[]): Map<string, Cell
     } else {
       const num = Number(rawVal);
       if (Number.isFinite(num)) {
-        cells.set(addr, Number.isInteger(num) ? num : num);
+        cells.set(addr, num);
       } else {
         cells.set(addr, rawVal);
       }
     }
   }
-  return cells;
+  return { cells, hiddenRows };
+}
+
+function parseRelsXml(xml: string): Map<string, { target: string; type: string }> {
+  const relMap = new Map<string, { target: string; type: string }>();
+  const relRe = /<Relationship\b[^>]*>/g;
+  let rm: RegExpExecArray | null;
+  while ((rm = relRe.exec(xml)) !== null) {
+    const tag = rm[0];
+    const idM = /\bId="([^"]+)"/.exec(tag);
+    const tgtM = /\bTarget="([^"]+)"/.exec(tag);
+    const typM = /\bType="([^"]+)"/.exec(tag);
+    if (idM && tgtM) {
+      relMap.set(idM[1], { target: decodeXmlEntities(tgtM[1]), type: typM ? typM[1] : '' });
+    }
+  }
+  return relMap;
 }
 
 function parseWorkbookSheets(files: Record<string, Uint8Array>): Map<string, ParsedSheet> {
@@ -176,21 +242,7 @@ function parseWorkbookSheets(files: Record<string, Uint8Array>): Map<string, Par
 
   const sharedBytes = files['xl/sharedStrings.xml'];
   const sharedStrings = sharedBytes ? parseSharedStrings(strFromU8(sharedBytes)) : [];
-
-  const relMap = new Map<string, string>();
-  const relsXml = strFromU8(relsBytes);
-  const relRe = /<Relationship\b[^>]*>/g;
-  let rm: RegExpExecArray | null;
-  while ((rm = relRe.exec(relsXml)) !== null) {
-    const tag = rm[0];
-    const idM = /\bId="([^"]+)"/.exec(tag);
-    const tgtM = /\bTarget="([^"]+)"/.exec(tag);
-    if (idM && tgtM) {
-      let target = tgtM[1].replace(/^\/+/, '');
-      if (!target.startsWith('xl/')) target = `xl/${target}`;
-      relMap.set(idM[1], target);
-    }
-  }
+  const wbRels = parseRelsXml(strFromU8(relsBytes));
 
   const wbXml = strFromU8(wbBytes);
   const sheetRe = /<sheet\b[^>]*>/g;
@@ -199,12 +251,21 @@ function parseWorkbookSheets(files: Record<string, Uint8Array>): Map<string, Par
     const tag = sm[0];
     const nameM = /\bname="([^"]+)"/.exec(tag);
     const ridM = /\br:id="([^"]+)"/.exec(tag);
+    const stM = /\bstate="([^"]+)"/.exec(tag);
     if (!nameM || !ridM) continue;
     const name = decodeXmlEntities(nameM[1]);
-    const path = relMap.get(ridM[1]);
-    if (!path || !files[path]) continue;
-    const cells = parseSheetCells(strFromU8(files[path]), sharedStrings);
-    result.set(name, { name, cells });
+    const rel = wbRels.get(ridM[1]);
+    if (!rel) continue;
+    const path = normalizeZipPath('xl', rel.target);
+    if (!files[path]) continue;
+    const state =
+      stM?.[1] === 'hidden'
+        ? 'hidden'
+        : stM?.[1] === 'veryHidden'
+          ? 'veryHidden'
+          : 'visible';
+    const { cells, hiddenRows } = parseSheetCells(strFromU8(files[path]), sharedStrings);
+    result.set(name, { name, state, path, cells, hiddenRows });
   }
   return result;
 }
@@ -212,7 +273,11 @@ function parseWorkbookSheets(files: Record<string, Uint8Array>): Map<string, Par
 function getStr(sh: ParsedSheet | undefined, addr: string): string {
   const v = sh?.cells.get(addr);
   if (v === null || v === undefined) return '';
-  return String(v).trim();
+  const s = String(v).trim();
+  if (s === '#N/A' || s === '#REF!' || s === '#VALUE!' || s === '#DIV/0!' || s === '#NAME?' || s === '#NUM!') {
+    return '';
+  }
+  return s;
 }
 
 function getNum(sh: ParsedSheet | undefined, addr: string, warnings?: string[], label?: string): number {
@@ -250,29 +315,21 @@ function getBool(sh: ParsedSheet | undefined, addr: string): boolean {
   return false;
 }
 
-// Tamaños exactos de imágenes/logos de plantilla presentes en toda Ficha Anima v8.x
-const TEMPLATE_MEDIA_SIZES = new Set([53248, 52930, 22061, 19417]);
+function getYesNo(sh: ParsedSheet | undefined, addr: string, fallback: boolean): boolean {
+  const s = getStr(sh, addr).toLowerCase();
+  if (!s) return fallback;
+  if (s === 'sí' || s === 'si' || s === 'true' || s === '1') return true;
+  if (s === 'no' || s === 'false' || s === '0') return false;
+  return fallback;
+}
 
-function tryExtractPortrait(files: Record<string, Uint8Array>): string {
-  // Buscar retrato personalizado del personaje incrustado en xl/media (excluyendo logos de plantilla)
-  const mediaEntries = Object.entries(files)
-    .filter(
-      ([k, bytes]) =>
-        /^xl\/media\/image\d+\.(png|jpe?g|webp)$/i.test(k) &&
-        bytes.byteLength > 4000 &&
-        bytes.byteLength < 1_500_000 &&
-        !TEMPLATE_MEDIA_SIZES.has(bytes.byteLength),
-    )
-    .sort((a, b) => b[1].byteLength - a[1].byteLength);
-  if (mediaEntries.length === 0) return '';
-  const chosen = mediaEntries[0];
-  const [fname, bytes] = chosen;
-  const ext = fname.toLowerCase().endsWith('.png')
+function bytesToDataUrl(fname: string, bytes: Uint8Array): string {
+  const lower = fname.toLowerCase();
+  const ext = lower.endsWith('.png')
     ? 'image/png'
-    : fname.toLowerCase().endsWith('.webp')
+    : lower.endsWith('.webp')
       ? 'image/webp'
       : 'image/jpeg';
-  // Base64 compatible con navegador y Node
   let binary = '';
   for (let i = 0; i < bytes.byteLength; i++) {
     binary += String.fromCharCode(bytes[i]);
@@ -281,11 +338,275 @@ function tryExtractPortrait(files: Record<string, Uint8Array>): string {
   return `data:${ext};base64,${b64}`;
 }
 
+// Tamaños exactos de imágenes/logos de plantilla presentes en toda Ficha Anima v8.x
+const TEMPLATE_MEDIA_SIZES = new Set([53248, 52930, 22061, 19417]);
+
+/**
+ * Extrae imágenes reales de la hoja `General` respetando sus anclajes en `drawing.xml`:
+ * - Zona superior (`row < 20`, alrededor de `M4:R15`) → retrato principal (`retratoDataUrl`).
+ * - Zona inferior (`row >= 25`, alrededor de `M30:T52`) → imagen adicional (`imagenAdicionalDataUrl`).
+ */
+function extractGeneralImages(
+  files: Record<string, Uint8Array>,
+  generalSheet: ParsedSheet | undefined,
+): { retratoDataUrl: string; imagenAdicionalDataUrl: string } {
+  let retratoDataUrl = '';
+  let imagenAdicionalDataUrl = '';
+
+  if (generalSheet) {
+    const sDir = dirnameZip(generalSheet.path);
+    const sName = basenameZip(generalSheet.path);
+    const sRelsBytes = files[`${sDir}/_rels/${sName}.rels`];
+    if (sRelsBytes) {
+      const sRels = parseRelsXml(strFromU8(sRelsBytes));
+      for (const rel of sRels.values()) {
+        if (!rel.type.includes('/drawing')) continue;
+        const drPath = normalizeZipPath(sDir, rel.target);
+        const drBytes = files[drPath];
+        if (!drBytes) continue;
+        const drDir = dirnameZip(drPath);
+        const drName = basenameZip(drPath);
+        const drRelsBytes = files[`${drDir}/_rels/${drName}.rels`];
+        if (!drRelsBytes) continue;
+        const drRels = parseRelsXml(strFromU8(drRelsBytes));
+        const drXml = strFromU8(drBytes);
+
+        const anchorRe = /<xdr:(?:twoCellAnchor|oneCellAnchor)\b[^>]*>([\s\S]*?)<\/xdr:(?:twoCellAnchor|oneCellAnchor)>/g;
+        let am: RegExpExecArray | null;
+        while ((am = anchorRe.exec(drXml)) !== null) {
+          const blk = am[1];
+          const embM = /\br:embed="([^"]+)"/.exec(blk);
+          if (!embM) continue;
+          const irel = drRels.get(embM[1]);
+          if (!irel) continue;
+          const mp = normalizeZipPath(drDir, irel.target);
+          if (!/\.(png|jpe?g|webp)$/i.test(mp)) continue;
+          const bytes = files[mp];
+          if (!bytes || bytes.byteLength < 4000 || bytes.byteLength > 2_500_000) continue;
+          if (TEMPLATE_MEDIA_SIZES.has(bytes.byteLength)) continue;
+
+          const fromM = /<xdr:from>([\s\S]*?)<\/xdr:from>/.exec(blk);
+          const fRowM = fromM ? /<xdr:row>(\d+)<\/xdr:row>/.exec(fromM[1]) : null;
+          const fRow = fRowM ? parseInt(fRowM[1], 10) : 0;
+          const dataUrl = bytesToDataUrl(mp, bytes);
+
+          if (fRow >= 25 && !imagenAdicionalDataUrl) {
+            imagenAdicionalDataUrl = dataUrl;
+          } else if (!retratoDataUrl) {
+            retratoDataUrl = dataUrl;
+          } else if (!imagenAdicionalDataUrl) {
+            imagenAdicionalDataUrl = dataUrl;
+          }
+        }
+      }
+    }
+  }
+
+  // Fallback si no hubo XML de anclajes o no se asignó ninguna imagen
+  if (!retratoDataUrl && !imagenAdicionalDataUrl) {
+    const mediaEntries = Object.entries(files)
+      .filter(
+        ([k, bytes]) =>
+          /^xl\/media\/image\d+\.(png|jpe?g|webp)$/i.test(k) &&
+          bytes.byteLength > 4000 &&
+          bytes.byteLength < 2_500_000 &&
+          !TEMPLATE_MEDIA_SIZES.has(bytes.byteLength),
+      )
+      .sort((a, b) => b[1].byteLength - a[1].byteLength);
+    if (mediaEntries.length > 0) {
+      retratoDataUrl = bytesToDataUrl(mediaEntries[0][0], mediaEntries[0][1]);
+      if (mediaEntries.length > 1) {
+        imagenAdicionalDataUrl = bytesToDataUrl(mediaEntries[1][0], mediaEntries[1][1]);
+      }
+    }
+  }
+
+  return { retratoDataUrl, imagenAdicionalDataUrl };
+}
+
+function parseMaintenanceKind(
+  raw: string,
+): '-' | 'Mantenido' | 'Sostenimiento Menor' | 'Sostenimiento Mayor' {
+  const k = normText(raw);
+  if (k === 'mantenido') return 'Mantenido';
+  if (k.includes('sostenimiento menor')) return 'Sostenimiento Menor';
+  if (k.includes('sostenimiento mayor')) return 'Sostenimiento Mayor';
+  return '-';
+}
+
+/**
+ * Parsea los 5 bloques de técnicas personalizadas de `Creación de Técnicas` (stride 34: filas 12, 46, 80, 114, 148).
+ */
+function parseCreatedKiTechniques(
+  wsCT: ParsedSheet | undefined,
+  equippedTechNames: Set<string>,
+): KiTechnique[] {
+  if (!wsCT) return [];
+  const results: KiTechnique[] = [];
+  const optCols = ['D', 'J', 'P', 'V', 'AB'];
+  const kiActCols: Array<[string, (typeof KI_STAT_KEYS)[number]]> = [
+    ['V', 'AGI'],
+    ['X', 'CON'],
+    ['Z', 'DES'],
+    ['AB', 'FUE'],
+    ['AD', 'POD'],
+    ['AF', 'VOL'],
+  ];
+  const kiMantCols: Array<[string, (typeof KI_STAT_KEYS)[number]]> = [
+    ['W', 'AGI'],
+    ['Y', 'CON'],
+    ['AA', 'DES'],
+    ['AC', 'FUE'],
+    ['AE', 'POD'],
+    ['AG', 'VOL'],
+  ];
+
+  // Índices canónicos para normalizar mayúsculas/minúsculas respecto a KI_TECHNIQUES_DATA
+  const effectNameCanon = new Map<string, string>();
+  for (const e of KI_TECHNIQUES_DATA.efectosOpciones) {
+    const k = normText(e.efecto);
+    if (!effectNameCanon.has(k)) effectNameCanon.set(k, e.efecto);
+  }
+  const disadvNameCanon = new Map<string, string>();
+  for (const d of KI_TECHNIQUES_DATA.desventajasOpciones) {
+    const k = normText(d.desventaja);
+    if (!disadvNameCanon.has(k)) disadvNameCanon.set(k, d.desventaja);
+  }
+
+  for (const [blockIdx, r] of ([12, 46, 80, 114, 148] as const).entries()) {
+    const nombre = getStr(wsCT, `D${r}`);
+    if (!nombre || nombre === 'Nombre de la técnica') continue;
+
+    const lvlRaw = Math.round(getNum(wsCT, `P${r}`) || 1);
+    const nivel = (lvlRaw >= 3 ? 3 : lvlRaw === 2 ? 2 : 1) as 1 | 2 | 3;
+    const combinable = getStr(wsCT, `S${r}`).toLowerCase().startsWith('s');
+    const descripcion = getStr(wsCT, `D${r + 25}`);
+
+    const efectos: KiTechnique['efectos'] = [];
+    const kiDist: Record<string, number> = {};
+    const kiMantDist: Record<string, number> = {};
+    let hasMant = false;
+    let sostTipo: 'Ninguno' | 'Menor' | 'Mayor' = 'Ninguno';
+
+    for (let eIdx = 0; eIdx < 5; eIdx++) {
+      const er = r + 4 + eIdx;
+      const effRaw = getStr(wsCT, `F${er}`);
+      if (!effRaw) continue;
+      const effCanon = effectNameCanon.get(normText(effRaw)) ?? effRaw;
+      const esPrimario = normText(getStr(wsCT, `D${er}`)) === 'primario';
+      const mantTipo = parseMaintenanceKind(getStr(wsCT, `K${er}`));
+      if (mantTipo === 'Mantenido') hasMant = true;
+      else if (mantTipo === 'Sostenimiento Mayor') sostTipo = 'Mayor';
+      else if (mantTipo === 'Sostenimiento Menor' && sostTipo === 'Ninguno') sostTipo = 'Menor';
+
+      const optCol = optCols[eIdx];
+      const opts: string[] = [];
+      for (let or = r + 17; or <= r + 23; or++) {
+        const ov = getStr(wsCT, `${optCol}${or}`);
+        if (ov) opts.push(ov);
+      }
+      if (opts.length === 0) {
+        efectos.push({
+          id: `imp_ct_${blockIdx + 1}_e${eIdx + 1}_0`,
+          efecto: effCanon,
+          opcion: '',
+          esPrimario,
+          esElementoOpcional: false,
+          mantenimientoTipo: mantTipo,
+        });
+      } else {
+        opts.forEach((ov, oi) => {
+          const optMatch = KI_TECHNIQUES_DATA.efectosOpciones.find(
+            (o) => normText(o.efecto) === normText(effCanon) && normText(o.opcion) === normText(ov),
+          );
+          efectos.push({
+            id: `imp_ct_${blockIdx + 1}_e${eIdx + 1}_${oi}`,
+            efecto: effCanon,
+            opcion: optMatch?.opcion ?? ov,
+            esPrimario: esPrimario && oi === 0,
+            esElementoOpcional: false,
+            mantenimientoTipo: mantTipo,
+          });
+        });
+      }
+
+      for (const [col, st] of kiActCols) {
+        const val = getNum(wsCT, `${col}${er}`);
+        if (val > 0) kiDist[st] = (kiDist[st] ?? 0) + val;
+      }
+      for (const [col, st] of kiMantCols) {
+        const val = getNum(wsCT, `${col}${er}`);
+        if (val > 0) kiMantDist[st] = (kiMantDist[st] ?? 0) + val;
+      }
+    }
+
+    const desventajas: KiTechnique['desventajas'] = [];
+    const elementos: string[] = [];
+    let ataduraElemental: string | undefined;
+    for (let dIdx = 0; dIdx < 3; dIdx++) {
+      const dr = r + 9 + dIdx;
+      const dRaw = getStr(wsCT, `F${dr}`);
+      if (!dRaw) continue;
+      const dCanon = disadvNameCanon.get(normText(dRaw)) ?? dRaw;
+      const dOpt = getStr(wsCT, `K${dr}`);
+      const dOptMatch = KI_TECHNIQUES_DATA.desventajasOpciones.find(
+        (o) => normText(o.desventaja) === normText(dCanon) && normText(o.opcion) === normText(dOpt),
+      );
+      desventajas.push({
+        id: `imp_ct_${blockIdx + 1}_d${dIdx + 1}`,
+        desventaja: dCanon,
+        opcion: dOptMatch?.opcion ?? dOpt,
+      });
+      if (normText(dCanon).includes('atadura elemental')) {
+        const el1 = getStr(wsCT, `O${dr}`);
+        const el2 = getStr(wsCT, `Q${dr}`);
+        if (el1 && !elementos.includes(el1)) elementos.push(el1);
+        if (el2 && !elementos.includes(el2)) elementos.push(el2);
+        if (el1 && !ataduraElemental) ataduraElemental = el1;
+      }
+    }
+
+    const reduccionKi = getNum(wsCT, `Y${r + 9}`);
+    const reduccionCM = getNum(wsCT, `AC${r + 9}`);
+
+    const modKiDistribuido: Record<string, number> = {};
+    for (const [col, st] of kiActCols) {
+      const mv = getNum(wsCT, `${col}${r + 11}`);
+      if (mv !== 0) modKiDistribuido[st] = mv;
+    }
+
+    const equipped = equippedTechNames.has(normText(nombre));
+
+    results.push({
+      id: `imp_tech_${blockIdx + 1}`,
+      nombre,
+      nivel,
+      descripcion,
+      mantenida: hasMant,
+      sostenimiento: sostTipo,
+      combinable,
+      ...(ataduraElemental ? { ataduraElemental } : {}),
+      efectos,
+      desventajas,
+      elementos,
+      reduccionCM,
+      reduccionKi,
+      ...(Object.keys(kiDist).length > 0 ? { kiDistribuido: kiDist } : {}),
+      ...(Object.keys(kiMantDist).length > 0 ? { kiMantDistribuido: kiMantDist } : {}),
+      ...(Object.keys(modKiDistribuido).length > 0 ? { modKiDistribuido } : {}),
+      equipada: equipped,
+    });
+  }
+
+  return results;
+}
+
 export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportResult {
   const bytes = buffer instanceof Uint8Array ? buffer : new Uint8Array(buffer);
   const files = unzipSync(bytes);
   const sheets = parseWorkbookSheets(files);
 
+  const wsRes = sheets.get('Resumen');
   const wsG = sheets.get('General');
   const wsP = sheets.get('Principal');
   const wsPDs = sheets.get('PDs');
@@ -298,7 +619,8 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const wsPers = sheets.get('Personalización');
   const wsCT = sheets.get('Creación de Técnicas');
   const wsMeta = sheets.get('Metamagia');
-  const wsTablas = sheets.get('Tablas');
+  const wsGrimVia = sheets.get('Grimorio de Vía');
+  const wsGrimMag = sheets.get('Grimorio Magia');
   const wsD = sheets.get('DISCLAIMER');
 
   if (!wsP || !wsPDs || !wsG) {
@@ -308,6 +630,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   }
 
   const warnings: string[] = [];
+  const extraExcel: Array<{ hoja: string; celda: string; valor: string }> = [];
 
   // Detectar versión aproximada desde DISCLAIMER o metadata
   let detectedVersion = '8.x';
@@ -327,6 +650,32 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
 
   const base = createBlankCharacter();
 
+  // 0. Resumen y estado de ToggleButtons ActiveX (Sheet10.cls oculta filas + pestañas)
+  const hasHiddenInRange = (s: ParsedSheet | undefined, from: number, to: number): boolean => {
+    if (!s) return false;
+    for (let r = from; r <= to; r++) {
+      if (s.hiddenRows.has(r)) return true;
+    }
+    return false;
+  };
+  const preferencias: CharacterSheet['preferencias'] = {
+    mostrarKi: !(hasHiddenInRange(wsRes, 34, 45) || wsKi?.state === 'hidden'),
+    mostrarMagia: !(hasHiddenInRange(wsRes, 47, 57) || wsM?.state === 'hidden'),
+    mostrarPsiquica: !(hasHiddenInRange(wsRes, 59, 70) || wsPsi?.state === 'hidden'),
+    mostrarPoderes: !hasHiddenInRange(wsRes, 83, 90),
+    pdfAhorrarTinta: getYesNo(wsRes, 'AS11', base.preferencias.pdfAhorrarTinta),
+    pdfMostrarNotas: getYesNo(wsRes, 'AP13', base.preferencias.pdfMostrarNotas),
+    pdfMostrarEquipo: getYesNo(wsRes, 'AS13', base.preferencias.pdfMostrarEquipo),
+    pdfMostrarIdiomas: getYesNo(wsRes, 'AP15', base.preferencias.pdfMostrarIdiomas),
+    pdfMostrarSheele: getYesNo(wsRes, 'AS15', base.preferencias.pdfMostrarSheele),
+    mostrarCombateDesarmado: getYesNo(wsRes, 'AN29', true),
+    mostrarLibreAcceso: getYesNo(wsRes, 'AP50', true),
+    mostrarConjurosSeleccionados: getYesNo(wsRes, 'AP54', true),
+    mostrarMetamagia: getYesNo(wsRes, 'AP56', true),
+    ordenSecundarias: getStr(wsRes, 'AN99') || 'Por Campos',
+    mostrarTodasSecundarias: getYesNo(wsRes, 'AN102', false),
+  };
+
   // 1. General
   const nombre = getStr(wsG, 'F22') || 'Personaje Importado';
   const raza = getStr(wsG, 'F23') || 'Humano';
@@ -338,32 +687,129 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const edad = getStr(wsG, 'F26');
   const altura = getStr(wsG, 'I24');
   const peso = getStr(wsG, 'L24');
-  const apariencia = Math.max(0, Math.min(10, Math.round(getNum(wsG, 'P24') || 5)));
+
+  const aparienciaRaw = getStr(wsG, 'P24');
+  const aparienciaNumParsed = aparienciaRaw ? Number(aparienciaRaw.replace(',', '.')) : NaN;
+  const apariencia =
+    aparienciaRaw === ''
+      ? 5
+      : Number.isFinite(aparienciaNumParsed)
+        ? Math.max(0, Math.min(10, Math.round(aparienciaNumParsed)))
+        : 0;
+  const aparienciaTexto =
+    aparienciaRaw !== '' && !Number.isFinite(aparienciaNumParsed) ? aparienciaRaw : undefined;
+
   const tez = getStr(wsG, 'F25');
   const ojos = getStr(wsG, 'I25');
   const pelo = getStr(wsG, 'N25');
-  const titulos = getStr(wsG, 'X56');
-  const contactos = getStr(wsG, 'AF56');
-  const monedasOro = getNum(wsG, 'Y59', warnings, 'Monedas de Oro');
-  const monedasPlata = getNum(wsG, 'Y61', warnings, 'Monedas de Plata');
-  const monedasCobre = getNum(wsG, 'Y63', warnings, 'Monedas de Cobre');
-  const retratoDataUrl = tryExtractPortrait(files);
 
-  // Inventario en General!X4:AL54 (si tiene filas rellenas)
+  const experienciaActual = getNum(wsG, 'X12');
+  const expIncremental = getYesNo(wsG, 'AD10', true);
+
+  // Dinero (con preservación literal si contiene texto/expresión como '35 + (20)')
+  const parseCoin = (addr: string, label: string): { num: number; raw?: string } => {
+    const raw = wsG.cells.get(addr);
+    if (raw === null || raw === undefined || raw === '') return { num: 0 };
+    if (typeof raw === 'number' && Number.isFinite(raw)) return { num: raw };
+    const s = String(raw).trim();
+    const parsed = Number(s.replace(',', '.'));
+    if (Number.isFinite(parsed)) return { num: parsed };
+    warnings.push(`${label} (${addr}): texto literal "${s}" conservado sin evaluar.`);
+    return { num: 0, raw: s };
+  };
+  const oro = parseCoin('Y59', 'Monedas de Oro');
+  const plata = parseCoin('Y61', 'Monedas de Plata');
+  const cobre = parseCoin('Y63', 'Monedas de Cobre');
+
+  const joyasLines: string[] = [];
+  for (let r = 59; r <= 64; r++) {
+    const jv = getStr(wsG, `AB${r}`);
+    if (jv) joyasLines.push(jv);
+  }
+  const joyasYOtros = joyasLines.join('\n') || undefined;
+
+  // Fama y Reconocimiento
+  const famaAudacia = getNum(wsG, 'AI58');
+  const famaCobardia = getNum(wsG, 'AL58');
+  const famaHonorabilidad = getNum(wsG, 'AI59');
+  const famaInfamia = getNum(wsG, 'AL59');
+  const famaHabilidad = getNum(wsG, 'AI60');
+  const fama = getNum(wsG, 'AF59');
+
+  // Imágenes ancladas (`M4` retrato y `M30` imagen adicional)
+  const { retratoDataUrl, imagenAdicionalDataUrl } = extractGeneralImages(files, wsG);
+
+  // Inventario REAL (sin cabeceras de sección)
   const inventario: CharacterSheet['inventario'] = [];
-  for (let r = 4; r <= 54; r++) {
-    const itemName = getStr(wsG, `X${r}`);
+  // a) Equipo variado: AF11:AI30, loc AJ11:AK30, peso AL11:AL30
+  for (let r = 11; r <= 30; r++) {
+    const itemName = getStr(wsG, `AF${r}`);
     if (!itemName) continue;
     inventario.push({
-      id: `imp_it_${r}`,
+      id: `imp_var_${r}`,
       nombre: itemName,
-      cantidad: getNum(wsG, `AF${r}`) || 1,
-      peso: getNum(wsG, `AI${r}`),
-      calidad: getStr(wsG, `AK${r}`),
-      ubicacion: 'Mochila',
+      cantidad: 1,
+      peso: getNum(wsG, `AL${r}`),
+      calidad: '',
+      ubicacion: getStr(wsG, `AJ${r}`) || 'Mochila',
       notas: '',
     });
   }
+  // b) Equipo de combate: X16:AA24, loc AB16:AC24, peso AD16:AD24
+  for (let r = 16; r <= 24; r++) {
+    const itemName = getStr(wsG, `X${r}`);
+    if (!itemName) continue;
+    inventario.push({
+      id: `imp_eqc_${r}`,
+      nombre: itemName,
+      cantidad: 1,
+      peso: getNum(wsG, `AD${r}`),
+      calidad: '',
+      ubicacion: getStr(wsG, `AB${r}`) || 'Equipo de combate',
+      notas: '',
+    });
+  }
+  // c) Vestimenta / Complementos / Accesorios: X26:AC33, peso AD26:AD33
+  for (let r = 26; r <= 33; r++) {
+    const itemName = getStr(wsG, `X${r}`);
+    if (!itemName) continue;
+    inventario.push({
+      id: `imp_vest_${r}`,
+      nombre: itemName,
+      cantidad: 1,
+      peso: getNum(wsG, `AD${r}`),
+      calidad: '',
+      ubicacion: 'Vestimenta',
+      notas: '',
+    });
+  }
+
+  // d) Artefactos: X35:Z44 (filas 35, 37, 39, 41, 43) + descripción AA35:AL44
+  const artefactos: Array<{ id: string; nombre: string; descripcion: string }> = [];
+  for (const r of [35, 37, 39, 41, 43]) {
+    const an = getStr(wsG, `X${r}`);
+    const ad = getStr(wsG, `AA${r}`);
+    if (!an && !ad) continue;
+    artefactos.push({ id: `imp_art_${r}`, nombre: an || `Artefacto ${r}`, descripcion: ad });
+  }
+
+  // e) Títulos y Posesiones (X47:AD54) y Contactos (AF47:AL54)
+  const titulosLines: string[] = [];
+  const contactosLines: string[] = [];
+  for (let r = 47; r <= 54; r++) {
+    const t = getStr(wsG, `X${r}`);
+    if (t) titulosLines.push(t);
+    const c = getStr(wsG, `AF${r}`);
+    if (c) contactosLines.push(c);
+  }
+  const titulos = titulosLines.join('\n');
+  const contactos = contactosLines.join('\n');
+
+  // f) Cuadros de texto libres de la columna izquierda
+  const particularidades = getStr(wsG, 'C31') || undefined;
+  const personalidad = getStr(wsG, 'C36') || undefined;
+  const suenos = getStr(wsG, 'C46') || undefined;
+  const historia = getStr(wsG, 'C56') || undefined;
 
   // 2. Principal: Stats, bonos nivel, ventajas, legados, desventajas, especiales, idiomas
   const statKeys: StatKey[] = ['AGI', 'CON', 'DES', 'FUE', 'INT', 'PER', 'POD', 'VOL'];
@@ -386,6 +832,13 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     VOL: Math.max(0, Math.round(getNum(wsP, 'J53'))),
   };
 
+  // Celda libre sin etiqueta junto a PV (p. ej. Emma Principal!P11=165)
+  const p11Raw = getStr(wsP, 'P11');
+  if (p11Raw) {
+    extraExcel.push({ hoja: 'Principal', celda: 'P11', valor: p11Raw });
+    warnings.push(`Principal!P11: anotación libre "${p11Raw}" (sin etiqueta en plantilla) conservada en notas extra.`);
+  }
+
   const ventajas: string[] = [];
   for (let r = 35; r <= 49; r++) {
     const v = getStr(wsP, `C${r}`);
@@ -396,23 +849,34 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     const l = getStr(wsP, `G${r}`);
     if (l) legados.push(l);
   }
-  // IMPORTANTE: solo C51:C53 son celdas de entrada de desventajas (C55 es el texto resumen concatenado)
+  // IMPORTANTE: solo C51:C53 son entradas de desventajas (C55 es el TEXTJOIN concatenado)
   const desventajas: string[] = [];
   for (let r = 51; r <= 53; r++) {
     const d = getStr(wsP, `C${r}`);
     if (d) desventajas.push(d);
   }
 
+  // Lenguas REALES en Principal!D68:D75 y notas en G68:G75 (con fallback O65:P75 solo si D vacío)
   const idiomas: string[] = [];
-  for (let r = 65; r <= 75; r++) {
-    const lang = getStr(wsP, `O${r}`) || getStr(wsP, `P${r}`);
+  const idiomasNotasList: string[] = [];
+  for (let r = 68; r <= 75; r++) {
+    const lang = getStr(wsP, `D${r}`);
     if (lang && !idiomas.includes(lang)) idiomas.push(lang);
+    const note = getStr(wsP, `G${r}`);
+    if (note) idiomasNotasList.push(note);
   }
+  if (idiomas.length === 0) {
+    for (let r = 65; r <= 75; r++) {
+      const lang = getStr(wsP, `O${r}`) || getStr(wsP, `P${r}`);
+      if (lang && !idiomas.includes(lang)) idiomas.push(lang);
+    }
+  }
+  const idiomasNotas = idiomasNotasList.join('\n');
 
   const armaDesarrollada = getStr(wsP, 'F31') || 'Desarmado';
   const tipoCriatura = getStr(wsP, 'Y11') || 'Natural';
 
-  // Personalización!E12: Raíces Culturales ('No' | 'Como bono Especial' | 'Como base (No oficial)')
+  // 3. Personalización (leída ANTES de secundarias y armaduras para que computeCharacter sea exacto)
   const rcRaw = getStr(wsPers, 'E12').toLowerCase();
   const aplicarRaicesCulturales: CharacterSheet['general']['aplicarRaicesCulturales'] =
     rcRaw.includes('base')
@@ -420,7 +884,6 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       : rcRaw.includes('especial')
         ? 'Como bono Especial'
         : 'No';
-  // Personalización!F6 / F9 / O6 / O7
   const nsRaw = getStr(wsPers, 'F6');
   const nivelSobrenatural: CharacterSheet['nivelSobrenatural'] =
     nsRaw === 'Bajo' || nsRaw === 'Medio' || nsRaw === 'Alto' ? nsRaw : 'No aplicar';
@@ -428,7 +891,131 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const sinAjusteArtefactos = getStr(wsPers, 'O6').toLowerCase().startsWith('s') || getBool(wsPers, 'O6');
   const sinAjustePDs = getStr(wsPers, 'O7').toLowerCase().startsWith('s') || getBool(wsPers, 'O7');
 
-  // 3. PDs: categorías multiclase + primarias + secundarias
+  // Ventajas en Secundarias (Personalización!L11:P15)
+  const ventajasHabilidades: Record<string, string[]> = {};
+  const ventSecRows: Array<[string, number]> = [
+    ['Apto en m. (1)', 11],
+    ['Apto en m. (2)', 12],
+    ['Apr. innato (1)', 13],
+    ['Apr. innato (2)', 14],
+    ['Apr. innato (3)', 15],
+  ];
+  for (const [slotKey, r] of ventSecRows) {
+    const vals = ['L', 'N', 'P'].map((c) => getStr(wsPers, `${c}${r}`));
+    if (vals.some(Boolean)) ventajasHabilidades[slotKey] = vals;
+  }
+
+  // Ventajas Personalizadas (Personalización!C30:C33 y G30:G33)
+  const ventajasPers: Array<{ nombre: string; coste: number }> = [];
+  for (let r = 30; r <= 33; r++) {
+    const vn = getStr(wsPers, `C${r}`);
+    if (vn) ventajasPers.push({ nombre: vn, coste: getNum(wsPers, `G${r}`) });
+  }
+  const incluirVentajasEspeciales = getYesNo(wsPers, 'G34', false);
+
+  // Modificadores Sin Armas (Personalización!Y7:Y10)
+  const modSinArmas = {
+    turno: getNum(wsPers, 'Y7'),
+    ha: getNum(wsPers, 'Y8'),
+    hd: getNum(wsPers, 'Y9'),
+    dano: getNum(wsPers, 'Y10'),
+  };
+
+  // Armaduras personalizadas definidas en Personalización!W31:AC38 y AD31:AJ38
+  const armadurasPersonalizadas: CharacterSheet['combate']['armadurasPersonalizadas'] = [];
+  const customArmorSpecs: Array<{
+    id: string;
+    nameCol: string;
+    reqCol: string;
+    penCol: string;
+    movCol: string;
+    taCols: [string, string, string, string, string, string, string];
+    tipoCol: string;
+    locCol: string;
+    entCol: string;
+    presCol: string;
+  }> = [
+    {
+      id: 'imp_pers_arm_1',
+      nameCol: 'Y',
+      reqCol: 'X',
+      penCol: 'Z',
+      movCol: 'AC',
+      taCols: ['W', 'X', 'Y', 'Z', 'AA', 'AB', 'AC'],
+      tipoCol: 'Y',
+      locCol: 'Y',
+      entCol: 'AC',
+      presCol: 'AC',
+    },
+    {
+      id: 'imp_pers_arm_2',
+      nameCol: 'AF',
+      reqCol: 'AE',
+      penCol: 'AG',
+      movCol: 'AJ',
+      taCols: ['AD', 'AE', 'AF', 'AG', 'AH', 'AI', 'AJ'],
+      tipoCol: 'AF',
+      locCol: 'AF',
+      entCol: 'AJ',
+      presCol: 'AJ',
+    },
+  ];
+  for (const spec of customArmorSpecs) {
+    const an = getStr(wsPers, `${spec.nameCol}31`);
+    if (!an) continue;
+    const rawTipo = getStr(wsPers, `${spec.tipoCol}37`);
+    const clase: 'Blanda' | 'Dura' | 'Natural' =
+      rawTipo === 'Dura' || rawTipo === 'Natural' ? rawTipo : 'Blanda';
+    armadurasPersonalizadas.push({
+      id: spec.id,
+      nombre: an,
+      clase,
+      localizacion: getStr(wsPers, `${spec.locCol}38`) || 'Completa',
+      requerimiento: getNum(wsPers, `${spec.reqCol}33`),
+      penNatural: getNum(wsPers, `${spec.penCol}33`),
+      restMovimiento: getNum(wsPers, `${spec.movCol}33`),
+      entereza: getNum(wsPers, `${spec.entCol}37`),
+      presencia: getNum(wsPers, `${spec.presCol}38`),
+      ta: {
+        FIL: getNum(wsPers, `${spec.taCols[0]}35`),
+        CON: getNum(wsPers, `${spec.taCols[1]}35`),
+        PEN: getNum(wsPers, `${spec.taCols[2]}35`),
+        CAL: getNum(wsPers, `${spec.taCols[3]}35`),
+        ELE: getNum(wsPers, `${spec.taCols[4]}35`),
+        FRI: getNum(wsPers, `${spec.taCols[5]}35`),
+        ENE: getNum(wsPers, `${spec.taCols[6]}35`),
+      },
+    });
+  }
+
+  const personalizacion = {
+    ...DEFAULT_PERSONALIZACION,
+    ventajasPers,
+    incluirVentajasEspeciales,
+    modSinArmas,
+    armasNaturalesCrit1: getStr(wsPers, 'F36') || '-',
+    armasNaturalesCrit2: getStr(wsPers, 'F37') || '-',
+    vetala: {
+      atributoExtasis: getStr(wsPers, 'G45'),
+      aplicarExtasis: getYesNo(wsPers, 'G46', false),
+      aplicarNocturno: getYesNo(wsPers, 'G47', false),
+      aplicarBienAlimentado: getYesNo(wsPers, 'G48', false),
+    },
+    ebudan: {
+      sueAmanEstado: getStr(wsPers, 'E50') || 'No Cumplido',
+      trascendido: getYesNo(wsPers, 'E52', false),
+    },
+    tuanDalyr: {
+      bonosTransformacion: DEFAULT_PERSONALIZACION.tuanDalyr.bonosTransformacion,
+      transformado: getYesNo(wsPers, 'L50', false),
+      faseLunar: ((): 'Afín' | 'Neutra' | 'Opuesta' => {
+        const fl = getStr(wsPers, 'P50');
+        return fl === 'Afín' || fl === 'Opuesta' ? fl : 'Neutra';
+      })(),
+    },
+  };
+
+  // 4. PDs: categorías multiclase + primarias + tablas + secundarias
   const categorias: CharacterSheet['categorias'] = [];
   for (const row of [7, 9, 11, 13, 15]) {
     const cName = getStr(wsPDs, `O${row}`);
@@ -469,15 +1056,11 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const bonoEspSecundarias: Record<string, number> = {};
   const especialidadesSecundarias: Record<string, string> = {};
   const nombresSecundariasExtra = ['#1', '#2', '#3', '#4', '#5'];
+  const atributosSecundariasExtra = ['', '', '', '', ''];
 
   for (const def of SECONDARY_SKILLS) {
     const r = def.filaPDs;
     pdSecundarias[def.nombre] = pdSecCols.map((c) => getNum(wsPDs, `${c}${r}`));
-    // Fórmula exacta v8.7.0 PDs!U129/V129/AA129:
-    //   W = Bono Natural (multiplica bono característica)
-    //   X = Habilidades Naturales (+10 cada una, dentro del tope 100)
-    //   Y = Bono de Novel (+10 cada una)
-    //   Z = Bono Especial, AD = Bono Especial adicional/equipo
     const bonNat = Math.max(0, Math.round(getNum(wsPDs, `W${r}`)));
     if (bonNat > 0) bonoNatSecundarias[def.nombre] = bonNat;
     const habNat = Math.max(0, Math.round(getNum(wsPDs, `X${r}`)));
@@ -491,34 +1074,33 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     if (!def.oficial && def.orden >= 52 && def.orden <= 56) {
       const customName = getStr(wsPDs, `E${r}`);
       if (customName) nombresSecundariasExtra[def.orden - 52] = customName;
-      const customAttr = getStr(wsPDs, `H${r}`);
-      if (customName && customAttr) {
-        warnings.push(
-          `PDs!H${r} (${customName}): característica personalizada "${customAttr}" detectada (revisa su bono en Secundarias).`,
-        );
-      }
-    }
-    // Detectar asignaciones de Apto en una materia / Aprendizaje innato en Tablas!O/Q/X(281..336)
-    const tabRow = 281 + (def.orden - 1);
-    const apto1 = getNum(wsTablas, `O${tabRow}`);
-    const apto2 = getNum(wsTablas, `Q${tabRow}`);
-    const aprInnato = getNum(wsTablas, `X${tabRow}`);
-    if (apto1 > 0 || apto2 > 0 || aprInnato > 0) {
-      const parts: string[] = [];
-      if (apto1 > 0) parts.push(`Apto (${apto1})`);
-      if (apto2 > 0) parts.push(`Apto+ (${apto2})`);
-      if (aprInnato > 0) parts.push(`Aprendizaje innato +${aprInnato}/nv`);
-      warnings.push(
-        `Tablas!${tabRow} (${def.nombre}): ventaja asignada [${parts.join(', ')}]; puedes reflejarla como bono especial si aplica.`,
-      );
+      const customAttr = getStr(wsPDs, `H${r}`).toUpperCase();
+      if (customAttr) atributosSecundariasExtra[def.orden - 52] = customAttr;
     }
   }
 
-  // Tablas de Estilos (PDs!E49:E58), Artes Marciales (PDs!E59:E80) y Ars Magnus (PDs!E81:E85)
+  // Tablas de Armas (PDs!E43:E48, PDs M..U, opción Y43:Y48)
+  const tablasArmas: CharacterSheet['combate']['tablasArmas'] = [];
+  for (let r = 43; r <= 48; r++) {
+    const nm = getStr(wsPDs, `E${r}`);
+    if (!nm) continue;
+    const pds = pdPrimCols.map((c) => getNum(wsPDs, `${c}${r}`));
+    const firstIdx = Math.max(0, pds.findIndex((v) => v > 0));
+    tablasArmas.push({
+      tabla: nm,
+      opcion: getStr(wsPDs, `Y${r}`),
+      catIdx: firstIdx,
+      pdPorCat: pds,
+    });
+  }
+  // Tablas de Estilos (PDs!E49:E58, PDs M..U)
   const tablasEstilo: CharacterSheet['combate']['tablasEstilo'] = [];
   for (let r = 49; r <= 58; r++) {
     const nm = getStr(wsPDs, `E${r}`);
-    if (nm) tablasEstilo.push({ nombre: nm, cantidad: 1, catIdx: 0 });
+    if (!nm) continue;
+    const pds = pdPrimCols.map((c) => getNum(wsPDs, `${c}${r}`));
+    const firstIdx = Math.max(0, pds.findIndex((v) => v > 0));
+    tablasEstilo.push({ nombre: nm, cantidad: 1, catIdx: firstIdx, pdPorCat: pds });
   }
   const artesMarciales: string[] = [];
   for (let r = 59; r <= 80; r++) {
@@ -531,9 +1113,8 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     if (nm && !arsMagnus.includes(nm)) arsMagnus.push(nm);
   }
 
-  // 4. Combate: armaduras (incl. personalizadas añadidas en la ficha), yelmo, armas y mods
+  // 5. Combate: armaduras, yelmo, equipo AM, los 8 slots de armas/escudos + munición + armas adicionales
   const armaduras: CharacterSheet['combate']['armaduras'] = [];
-  const armadurasPersonalizadas: CharacterSheet['combate']['armadurasPersonalizadas'] = [];
   for (const r of [12, 13, 14]) {
     const an = getStr(wsC, `C${r}`);
     if (!an) continue;
@@ -541,7 +1122,10 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     const knownInCatalog = EQUIPMENT_DATA.armaduras.some(
       (a) => a.nombre.toLowerCase() === an.toLowerCase(),
     );
-    if (!knownInCatalog) {
+    const knownInCustom = armadurasPersonalizadas.some(
+      (a) => a.nombre.toLowerCase() === an.toLowerCase(),
+    );
+    if (!knownInCatalog && !knownInCustom) {
       const taFIL = getNum(wsC, `I${r}`);
       const taCON = getNum(wsC, `J${r}`);
       const taPEN = getNum(wsC, `K${r}`);
@@ -549,7 +1133,6 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       const taELE = getNum(wsC, `M${r}`);
       const taFRI = getNum(wsC, `N${r}`);
       const taENE = getNum(wsC, `O${r}`);
-      // Si el Excel también aplica esta TA a la cabeza con yelmo vacío, se comporta como Natural
       const headMatches =
         !getStr(wsC, 'C15') &&
         taFIL > 0 &&
@@ -584,24 +1167,58 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   }
   const yelmo = getStr(wsC, 'C15');
   const yelmoCalidad = getNum(wsC, 'H15');
+  const equipoArtesMarciales = getStr(wsC, 'E20') || 'Sin equipo';
 
+  // Los 8 slots de Combate: izquierda (1,3,5,7) y derecha (2,4,6,8)
+  const weaponSlots: Array<{
+    slot: number;
+    nameCell: string;
+    handsCell: string;
+    sizeCell: string;
+    qualCell: string;
+    ammoCell?: string;
+    ammoQualCell?: string;
+  }> = [
+    { slot: 1, nameCell: 'E28', handsCell: 'C28', sizeCell: 'F29', qualCell: 'J31' },
+    { slot: 2, nameCell: 'P28', handsCell: 'N28', sizeCell: 'Q29', qualCell: 'U31' },
+    { slot: 3, nameCell: 'E35', handsCell: 'C35', sizeCell: 'F36', qualCell: 'J38' },
+    { slot: 4, nameCell: 'P35', handsCell: 'N35', sizeCell: 'Q36', qualCell: 'U38' },
+    { slot: 5, nameCell: 'E42', handsCell: 'C42', sizeCell: 'F43', qualCell: 'J45' },
+    { slot: 6, nameCell: 'P42', handsCell: 'N42', sizeCell: 'Q43', qualCell: 'U45' },
+    { slot: 7, nameCell: 'E49', handsCell: 'C49', sizeCell: 'F51', qualCell: 'J52', ammoCell: 'E50', ammoQualCell: 'J53' },
+    { slot: 8, nameCell: 'P49', handsCell: 'N49', sizeCell: 'Q51', qualCell: 'U52', ammoCell: 'P50', ammoQualCell: 'U53' },
+  ];
   const armas: CharacterSheet['combate']['armas'] = [];
-  // Slots cuerpo a cuerpo: 28, 35, 42; Slot distancia: 49
-  for (const [r, qRow] of [[28, 31], [35, 38], [42, 45], [49, 53]] as Array<[number, number]>) {
-    const wn = getStr(wsC, `E${r}`);
-    if (!wn) continue;
-    const manosRaw = getStr(wsC, `C${r}`);
+  for (const ws of weaponSlots) {
+    const wn = getStr(wsC, ws.nameCell);
+    if (!wn) {
+      // Detectar calidad residual sin arma equipada (ej. Emma Combate!J31=10 con E28 vacío)
+      const orphanQ = getNumOrNull(wsC, ws.qualCell);
+      if (orphanQ !== null && orphanQ !== 0) {
+        extraExcel.push({ hoja: 'Combate', celda: ws.qualCell, valor: String(orphanQ) });
+        warnings.push(`Combate!${ws.qualCell}: calidad residual (${orphanQ}) sin arma en ${ws.nameCell}, conservada en notas extra.`);
+      }
+      continue;
+    }
+    const manosRaw = getStr(wsC, ws.handsCell);
     const manos: 'A una mano' | 'A dos manos' = manosRaw.toLowerCase().includes('dos')
       ? 'A dos manos'
       : 'A una mano';
-    const tamRaw = getStr(wsC, `F${r === 49 ? 51 : r + 1}`);
+    const tamRaw = getStr(wsC, ws.sizeCell);
     const tamano: 'Normal' | 'Enorme' | 'Gigante' =
       tamRaw === 'Enorme' || tamRaw === 'Gigante' ? tamRaw : 'Normal';
+    const eqDef = EQUIPMENT_DATA.armasYEscudos.find(
+      (a) => normText(a.nombre) === normText(wn),
+    );
+    const esEscudo = eqDef ? normText(eqDef.tipologia1).includes('escudo') : false;
+    const municion = ws.ammoCell ? getStr(wsC, ws.ammoCell) : '';
+    const calidadMunicion = ws.ammoQualCell ? getNum(wsC, ws.ammoQualCell) : 0;
+
     armas.push({
-      id: `imp_wpn_${r}`,
+      id: `imp_wpn_${ws.slot}`,
       nombre: wn,
       manos,
-      calidad: getNum(wsC, `J${qRow}`),
+      calidad: getNum(wsC, ws.qualCell),
       tamano,
       conocidaOverride: 'Auto',
       manoTorpe: false,
@@ -609,13 +1226,25 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       bonoEspecialHA: 0,
       bonoEspecialHD: 0,
       bonoEspecialDano: 0,
+      slotExcel: ws.slot,
+      ...(municion ? { municion } : {}),
+      ...(calidadMunicion ? { calidadMunicion } : {}),
+      ...(esEscudo ? { esEscudo } : {}),
     });
+  }
+
+  // Combate con armas adicionales (Combate!R22:U25)
+  const combateArmasAdicionales: Array<{ manoHabil: string; manoTorpe: string }> = [];
+  for (let r = 22; r <= 25; r++) {
+    const mh = getStr(wsC, `R${r}`);
+    const mt = getStr(wsC, `U${r}`);
+    if (mh || mt) combateArmasAdicionales.push({ manoHabil: mh, manoTorpe: mt });
   }
 
   const modATA = getNum(wsC, 'AD14');
   const modFisico = getNum(wsC, 'AF14');
 
-  // 5. Ki y Némesis
+  // 6. Ki, Némesis, Sellos del Dragón, Límites y Técnicas de `Creación de Técnicas`
   const unificacion: 'Sí' | 'No' = getStr(wsKi, 'I10').toLowerCase() === 'no' ? 'No' : 'Sí';
   const habilidadesActivas: string[] = [];
   for (const h of KI_TECHNIQUES_DATA.habilidadesKi) {
@@ -631,7 +1260,6 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     }
   }
   const nemesisActivas: string[] = [];
-  // Uso del Némesis está en Ki!I43 (70 CM) o H43 === '-'
   if (getNum(wsKi, 'I43') > 0 || getStr(wsKi, 'H43') === '-') {
     nemesisActivas.push('Uso del Némesis');
   }
@@ -641,23 +1269,44 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       nemesisActivas.push(h.nombre);
     }
   }
-  // Advertir sobre Técnicas creadas en la hoja 'Creación de Técnicas' (si existen nombres reales)
-  if (wsCT) {
-    const techNames: string[] = [];
-    for (const r of [12, 46, 80, 114, 148, 182]) {
-      const tn = getStr(wsCT, `D${r}`);
-      if (tn && tn !== 'Nombre de la técnica') techNames.push(tn);
+
+  const limites: string[] = [];
+  for (const r of [40, 41]) {
+    const lim = getStr(wsKi, `C${r}`);
+    if (lim) limites.push(lim);
+  }
+  const sellosDragon: CharacterSheet['ki']['sellosDragon'] = [];
+  for (const r of [11, 13, 15, 17, 19]) {
+    const elem = getStr(wsKi, `V${r}`);
+    if (!elem) continue;
+    if (getNum(wsKi, `X${r}`) > 0 || getBool(wsKi, `X${r}`)) {
+      sellosDragon.push({ elemento: elem, nivel: 'Menor' });
     }
-    if (techNames.length > 0) {
-      warnings.push(
-        `Creación de Técnicas: se detectaron ${techNames.length} técnica(s) personalizada(s) (${techNames.join(', ')}). Revisa sus efectos en la pestaña Ki para reflejar su CM exacto.`,
-      );
+    if (getNum(wsKi, `Y${r}`) > 0 || getBool(wsKi, `Y${r}`)) {
+      sellosDragon.push({ elemento: elem, nivel: 'Mayor' });
     }
   }
+
+  const equippedTechNames = new Set<string>();
+  for (const col of ['V', 'AD']) {
+    for (const r of [26, 34, 42, 50, 58, 66]) {
+      const tn = getStr(wsKi, `${col}${r}`);
+      if (tn) equippedTechNames.add(normText(tn));
+    }
+  }
+  const tecnicas = parseCreatedKiTechniques(wsCT, equippedTechNames);
+  const unequippedCount = tecnicas.filter((t) => t.equipada === false).length;
+  if (unequippedCount > 0) {
+    const names = tecnicas.filter((t) => t.equipada === false).map((t) => t.nombre).join(', ');
+    warnings.push(
+      `Creación de Técnicas: ${unequippedCount} técnica(s) importada(s) en reserva (no seleccionadas en Ki!V26:AD66): ${names}.`,
+    );
+  }
+
   const espDeteccionKi = getNum(wsKi, 'E35');
   const espOcultacionKi = getNum(wsKi, 'E36');
 
-  // 6. Místicos & Metamagia
+  // 7. Místicos, Libre Acceso, Metamagia y Grimorios
   const vias: CharacterSheet['misticos']['vias'] = [];
   for (let r = 15; r <= 25; r++) {
     const vn = getStr(wsM, `C${r}`);
@@ -669,15 +1318,48 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     });
   }
   const conjurosVia: string[] = [];
+  const conjurosViaDetalle: Array<{ via: string; nombre: string; nivel: number }> = [];
   for (let r = 12; r <= 50; r++) {
     const sp = getStr(wsM, `Y${r}`);
-    if (sp && !conjurosVia.includes(sp)) conjurosVia.push(sp);
+    if (!sp) continue;
+    const spVia = getStr(wsM, `W${r}`);
+    const spLvl = getNum(wsM, `AC${r}`);
+    if (!conjurosVia.includes(sp)) conjurosVia.push(sp);
+    conjurosViaDetalle.push({ via: spVia, nombre: sp, nivel: spLvl });
   }
-  const teorema = getStr(wsM, 'AP44') || getStr(wsM, 'AT10') || 'General';
+  const conjurosLibreAcceso: CharacterSheet['misticos']['conjurosLibreAcceso'] = [];
+  for (let r = 12; r <= 50; r++) {
+    const spName = getStr(wsM, `AG${r}`);
+    if (!spName) continue;
+    conjurosLibreAcceso.push({
+      via: getStr(wsM, `AE${r}`),
+      nombre: spName,
+      nivelVia: getNum(wsM, `AK${r}`),
+    });
+  }
+  const conjurosActivos: Array<{ nombre: string; zeonDiario: number }> = [];
+  const invocacionesDetalle: Array<{ nombre: string; zeon: number }> = [];
+  for (let r = 33; r <= 60; r++) {
+    const ca = getStr(wsM, `C${r}`);
+    const hz = getNum(wsM, `H${r}`);
+    if (ca || hz > 0) conjurosActivos.push({ nombre: ca, zeonDiario: hz });
+    const inv = getStr(wsM, `J${r}`);
+    const iz = getNum(wsM, `Q${r}`);
+    if (inv || iz > 0) invocacionesDetalle.push({ nombre: inv, zeon: iz });
+  }
+
+  const teorema = getStr(wsM, 'AT10') || getStr(wsM, 'AP44') || 'General';
   const especialidadConjurador = getStr(wsM, 'AS32');
   const desequilibrioOfensivo = getNum(wsM, 'Q14');
+  const contenedorZeon = getNum(wsM, 'L20');
+  const amplificadorZeon = getNum(wsM, 'L21');
+  const bonoEspConvocar = getNum(wsM, 'L26');
+  const bonoEspControlar = getNum(wsM, 'L27');
+  const bonoEspAtar = getNum(wsM, 'L28');
+  const bonoEspDesconvocar = getNum(wsM, 'L29');
   const mantenimientosActivos = getNum(wsM, 'H61');
-  // Metamagia: comprobar las 68 celdas de entrada referenciadas en Metamagia!T37
+
+  // Metamagia: 68 celdas referenciadas en Metamagia!T37 (Nota: Metamagia!R6 es solo el filtro visual "Ocultar Nv Inferiores")
   const metamagiaActiva: string[] = [];
   if (wsMeta) {
     const metaCoords: Array<[string, string]> = [
@@ -698,13 +1380,25 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     }
   }
 
-  // 7. Sheele
+  const grimorioViaSeleccionada = getStr(wsGrimVia, 'J6') || undefined;
+  const grimorioViaSubvia = getStr(wsGrimVia, 'J7') || undefined;
+  const grimorioViaColores = getYesNo(wsGrimVia, 'P7', true);
+  const grimorioMagiaConjuro = getStr(wsGrimMag, 'C11') || undefined;
+
+  // 8. Sheele
   const shVincRaw = getStr(wsSh, 'O5');
   const vinculada: CharacterSheet['sheele']['vinculada'] =
     shVincRaw === 'Sí (Familiar)' ? 'Sí (Familiar)' : shVincRaw === 'Sí' ? 'Sí' : 'No';
   const sheeleTipo = getStr(wsSh, 'M5') || 'Aire';
+  const bonoEspStats: Record<string, number> = {};
+  statKeys.forEach((st, i) => {
+    const v = getNum(wsSh, `F${9 + i}`);
+    if (v !== 0) bonoEspStats[st] = v;
+  });
+  const bonoEspRegen = getNum(wsSh, 'L16');
+  const bonoEspMov = getNum(wsSh, 'L25');
 
-  // 8. Psíquicos
+  // 9. Psíquicos
   const disciplinas: string[] = [];
   for (const r of [25, 27, 29, 31, 33, 35]) {
     const d = getStr(wsPsi, `C${r}`);
@@ -718,17 +1412,23 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     if (pn) poderes.push({ nombre: pn, cvBonus: getNum(wsPsi, `AA${r}`) });
   }
 
-  // 9. Elan
+  // 10. Elan (2 ranuras de deidad + dones)
   const elanEntradas: CharacterSheet['elan']['entradas'] = [];
-  const elanDeidad1 = getStr(wsEl, 'C11');
-  if (elanDeidad1) {
-    elanEntradas.push({ deidad: elanDeidad1, valor: getNum(wsEl, 'G11'), dones: [] });
+  for (const [dCol, vCol] of [['C', 'G'], ['U', 'Y']] as Array<[string, string]>) {
+    const deidad = getStr(wsEl, `${dCol}11`);
+    if (!deidad) continue;
+    const dones: string[] = [];
+    for (let r = 13; r <= 24; r++) {
+      const dn = getStr(wsEl, `${dCol}${r}`);
+      if (dn) dones.push(dn);
+    }
+    elanEntradas.push({ deidad, valor: getNum(wsEl, `${vCol}11`), dones });
   }
 
-  // 10. Notas
+  // 11. Notas (sin confundir la etiqueta Principal!C67='Lenguas')
   const notas: CharacterSheet['notas'] = {
-    principal: getStr(wsG, 'C56') || getStr(wsG, 'C31'),
-    poderes: getStr(wsP, 'C67'),
+    principal: historia || particularidades || '',
+    poderes: '',
     pds: '',
     equipoCombate: getStr(wsC, 'C67'),
     capacidadesCombate: getStr(wsC, 'AB67'),
@@ -737,6 +1437,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     sheele: '',
     psiquicos: getStr(wsPsi, 'C67'),
     personalizacion: '',
+    ...(extraExcel.length > 0 ? { extraExcel } : {}),
   };
 
   const sheet: CharacterSheet = {
@@ -751,6 +1452,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       altura,
       peso,
       apariencia,
+      ...(aparienciaTexto ? { aparienciaTexto } : {}),
       tez,
       ojos,
       pelo,
@@ -760,11 +1462,30 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       aplicarRaicesCulturales,
       titulos,
       contactos,
-      monedasOro,
-      monedasPlata,
-      monedasCobre,
+      monedasOro: oro.num,
+      monedasPlata: plata.num,
+      monedasCobre: cobre.num,
+      ...(oro.raw ? { monedasOroTexto: oro.raw } : {}),
+      ...(plata.raw ? { monedasPlataTexto: plata.raw } : {}),
+      ...(cobre.raw ? { monedasCobreTexto: cobre.raw } : {}),
+      ...(joyasYOtros ? { joyasYOtros } : {}),
       retratoDataUrl,
+      ...(imagenAdicionalDataUrl ? { imagenAdicionalDataUrl } : {}),
       idiomas: idiomas.length > 0 ? idiomas : ['Latín'],
+      idiomasNotas,
+      experienciaActual,
+      expIncremental,
+      ...(particularidades ? { particularidades } : {}),
+      ...(personalidad ? { personalidad } : {}),
+      ...(suenos ? { suenos } : {}),
+      ...(historia ? { historia } : {}),
+      ...(artefactos.length > 0 ? { artefactos } : {}),
+      fama,
+      famaAudacia,
+      famaCobardia,
+      famaHonorabilidad,
+      famaInfamia,
+      famaHabilidad,
       tipoCriatura,
       gnosis: 10,
     },
@@ -774,6 +1495,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     sinAjustePDs,
     nivelSobrenatural,
     criaturaConPCs,
+    ventajasHabilidades,
     armaDesarrollada,
     categorias,
     ventajas,
@@ -791,6 +1513,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     bonoEspSecundarias,
     especialidadesSecundarias,
     nombresSecundariasExtra,
+    atributosSecundariasExtra,
     combate: {
       ...base.combate,
       armaduras,
@@ -798,9 +1521,12 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       yelmo,
       yelmoCalidad,
       armas,
+      tablasArmas,
       tablasEstilo,
       artesMarciales,
       arsMagnus,
+      ...(combateArmasAdicionales.length > 0 ? { combateArmasAdicionales } : {}),
+      equipoArtesMarciales,
       modATA,
       modFisico,
     },
@@ -809,23 +1535,44 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       unificacion,
       habilidadesActivas,
       nemesisActivas,
+      limites,
+      sellosDragon,
       espDeteccionKi,
       espOcultacionKi,
+      tecnicas,
     },
     misticos: {
       ...base.misticos,
       vias,
       conjurosVia,
+      ...(conjurosViaDetalle.length > 0 ? { conjurosViaDetalle } : {}),
+      conjurosLibreAcceso,
+      ...(conjurosActivos.length > 0 ? { conjurosActivos } : {}),
+      invocaciones: invocacionesDetalle.map((x) => x.nombre).filter(Boolean),
+      ...(invocacionesDetalle.length > 0 ? { invocacionesDetalle } : {}),
       teorema,
       especialidadConjurador,
       desequilibrioOfensivo,
+      bonoEspConvocar,
+      bonoEspControlar,
+      bonoEspAtar,
+      bonoEspDesconvocar,
+      contenedorZeon,
+      amplificadorZeon,
       mantenimientosActivos,
       metamagiaActiva,
+      ...(grimorioViaSeleccionada ? { grimorioViaSeleccionada } : {}),
+      ...(grimorioViaSubvia ? { grimorioViaSubvia } : {}),
+      grimorioViaColores,
+      ...(grimorioMagiaConjuro ? { grimorioMagiaConjuro } : {}),
     },
     sheele: {
       ...base.sheele,
       vinculada,
       tipo: sheeleTipo,
+      bonoEspStats,
+      bonoEspRegen,
+      bonoEspMov,
     },
     psiquicos: {
       ...base.psiquicos,
@@ -840,6 +1587,8 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     },
     inventario,
     notas,
+    personalizacion,
+    preferencias,
   };
 
   // Extraer salidas cacheadas del Excel para verificación instantánea
@@ -882,6 +1631,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       regZeonFinal: getNumOrNull(wsM, 'J9'),
       actFinal: getNumOrNull(wsM, 'L12'),
       nivelMagiaMax: getNumOrNull(wsM, 'C12'),
+      nivelMagiaUsado: getNumOrNull(wsM, 'E12'),
       proyMagOf: getNumOrNull(wsM, 'P12'),
       proyMagDef: getNumOrNull(wsM, 'Q12'),
     },

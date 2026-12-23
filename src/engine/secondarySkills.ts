@@ -6,7 +6,7 @@ import { CULTURAL_ROOTS, SECONDARY_SKILLS } from '@/data';
 import { excelTrunc, getCategoryNum, hasAdv, normText, sumCategoryBonus } from './helpers';
 import type { CharacteristicsResult } from './characteristics';
 import type { CategoryComputed } from './development';
-import type { CharacterSheet, StatBreakdown, StatKey, ValidationWarning } from './types';
+import { STAT_KEYS, type CharacterSheet, type StatBreakdown, type StatKey, type ValidationWarning } from './types';
 
 export interface SecondarySkillComputed {
   orden: number;
@@ -61,6 +61,12 @@ function getSkillCost(catName: string, skillName: string, group: string): number
   return 2;
 }
 
+function countAdvantageSkill(sheet: CharacterSheet, slotKey: string, skillName: string): number {
+  const arr = sheet.ventajasHabilidades?.[slotKey] ?? [];
+  const target = normText(skillName);
+  return arr.filter((x) => x && normText(x) === target).length;
+}
+
 export function computeSecondarySkills(
   sheet: CharacterSheet,
   char: CharacteristicsResult,
@@ -104,7 +110,23 @@ export function computeSecondarySkills(
     const pdArr = (sheet.pdSecundarias[def.nombre] ?? []).slice(0, 5);
     while (pdArr.length < 5) pdArr.push(0);
 
-    const costesPorCat = categorias.map((c) => getSkillCost(c.nombre, def.nombre, def.grupo));
+    // Ventajas en Secundarias (Personalización!L11:P15 → Tablas!O/Q/X)
+    const apto1 = countAdvantageSkill(sheet, 'Apto en m. (1)', def.nombre);
+    const apto2 = countAdvantageSkill(sheet, 'Apto en m. (2)', def.nombre);
+    const apr1 = countAdvantageSkill(sheet, 'Apr. innato (1)', def.nombre);
+    const apr2 = countAdvantageSkill(sheet, 'Apr. innato (2)', def.nombre);
+    const apr3 = countAdvantageSkill(sheet, 'Apr. innato (3)', def.nombre);
+    const aprPerLevel = 10 * apr1 + 20 * apr2 + 30 * apr3;
+    const bonoAprInnato = aprPerLevel * nivelTotal;
+
+    // PDs!J151: MAX(MIN(baseCost - apto1 - 2*apto2, 3), 1)
+    const costesPorCat = categorias.map((c) => {
+      const baseCost = getSkillCost(c.nombre, def.nombre, def.grupo);
+      if (apto1 > 0 || apto2 > 0) {
+        return Math.max(Math.min(baseCost - apto1 - 2 * apto2, 3), 1);
+      }
+      return baseCost;
+    });
     let base = 0;
     for (let i = 0; i < categorias.length; i++) {
       const pd = pdArr[i] ?? 0;
@@ -113,7 +135,12 @@ export function computeSecondarySkills(
       if (cost > 0 && pd > 0) base += excelTrunc(pd / cost);
     }
 
-    const attrKey = def.caracteristica as StatKey;
+    const customAttrRaw = !def.oficial ? (sheet.atributosSecundariasExtra?.[customIdx] ?? '').trim().toUpperCase() : '';
+    const attrKey = (
+      customAttrRaw && (STAT_KEYS as string[]).includes(customAttrRaw)
+        ? customAttrRaw
+        : def.caracteristica
+    ) as StatKey;
     const bonoCarac = char.stats[attrKey]?.bonus ?? 0;
     const bonoCat = sumCategoryBonus(categorias, def.nombre);
 
@@ -126,7 +153,7 @@ export function computeSecondarySkills(
     const bonoNaturalNivel = natCount * bonoCarac;
     const bonoHabNatural = habNatCount * 10;
     const bonoNovel = novelCount * 10;
-    const bonoCatConNovel = bonoCat + bonoNovel;
+    const bonoCatConNovel = bonoCat + bonoNovel + bonoAprInnato;
     const bonoCaracTotal = Math.min(
       100,
       bonoCarac + bonoNaturalNivel + (hasConTodasMaterias ? 10 : 0) + bonoHabNatural,
@@ -178,9 +205,10 @@ export function computeSecondarySkills(
       ...(rcAppliedAsBase !== 0
         ? [{ label: 'Raíz Cultural (base)', value: rcAppliedAsBase, source: 'Tabla_RaicesCulturales' }]
         : []),
-      { label: `Bono ${def.caracteristica}`, value: bonoCarac, source: `PDs!U${def.filaPDs}` },
+      { label: `Bono ${attrKey}`, value: bonoCarac, source: `PDs!U${def.filaPDs}` },
       ...(hasConTodasMaterias ? [{ label: 'Con. de todas las materias', value: 10, source: 'Tablas!G310' }] : []),
       ...(bonoCat !== 0 ? [{ label: 'Categoría × Nivel', value: bonoCat, source: `PDs!V${def.filaPDs}` }] : []),
+      ...(bonoAprInnato !== 0 ? [{ label: `Aprendizaje innato (+${aprPerLevel}/nv)`, value: bonoAprInnato, source: `Personalización!L13:P15` }] : []),
       ...(bonoNovel !== 0 ? [{ label: `Bono de Novel (${novelCount}×)`, value: bonoNovel, source: `PDs!Y${def.filaPDs}` }] : []),
       ...(bonoNaturalNivel !== 0
         ? [{ label: `Bono natural (${natCount}×)`, value: bonoNaturalNivel, source: `PDs!W${def.filaPDs}` }]
@@ -203,7 +231,7 @@ export function computeSecondarySkills(
       nombre: displayName,
       oficial: def.oficial,
       grupo: def.grupo,
-      caracteristica: def.caracteristica,
+      caracteristica: attrKey,
       especialidad: specText,
       costesPorCat,
       pdPorCat: pdArr,

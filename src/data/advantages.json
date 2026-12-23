@@ -3157,6 +3157,36 @@
       "nombre": "Armas Naturales (2)",
       "coste": 1,
       "descripcion": ""
+    },
+    {
+      "fila": 258,
+      "nombre": "Sangre de los Muertos",
+      "coste": 1,
+      "descripcion": ", Sacrificio de Sangre, Marionetas de Sangre, Técnicas a través de Marionetas"
+    },
+    {
+      "fila": 259,
+      "nombre": "Sangre de Kami: Genus Loci",
+      "coste": 1,
+      "descripcion": ", Sangre divina, Genus Loci"
+    },
+    {
+      "fila": 260,
+      "nombre": "Sangre Kami: Sr. de la Guerra",
+      "coste": 1,
+      "descripcion": ", Sangre divina, Señor de la Guerra"
+    },
+    {
+      "fila": 261,
+      "nombre": "Sangre de El Dragón",
+      "coste": 1,
+      "descripcion": ", Sangre de El Dragón"
+    },
+    {
+      "fila": 262,
+      "nombre": "Sangre Latente",
+      "coste": 1,
+      "descripcion": ", Sangre Latente"
     }
   ]
 }

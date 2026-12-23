@@ -193,6 +193,12 @@ export function PrincipalView({
               <div><dt className="text-muted inline mr-1">Tamaño:</dt><dd className="font-semibold text-foreground inline">{computed.char.tamano.total}</dd></div>
               <div><dt className="text-muted inline mr-1">Gnosis:</dt><dd className="font-semibold text-foreground inline">{sheet.general.gnosis}</dd></div>
               <div><dt className="text-muted inline mr-1">Pres.:</dt><dd className="font-semibold text-foreground inline">{resPresBase}</dd></div>
+              {sheet.general.aparienciaTexto && (
+                <div className="hidden sm:block max-w-44 truncate" title={sheet.general.aparienciaTexto}>
+                  <dt className="text-muted inline mr-1">Apar.:</dt>
+                  <dd className="italic text-foreground inline">{sheet.general.aparienciaTexto}</dd>
+                </div>
+              )}
             </dl>
           </div>
         </div>
@@ -380,6 +386,11 @@ export function PrincipalView({
               ) : (
                 <p className="text-foreground leading-snug">
                   {sheet.general.idiomas.join(', ')}
+                </p>
+              )}
+              {sheet.general.idiomasNotas && (
+                <p className="text-[11px] text-muted italic mt-1 whitespace-pre-line">
+                  {sheet.general.idiomasNotas}
                 </p>
               )}
             </div>

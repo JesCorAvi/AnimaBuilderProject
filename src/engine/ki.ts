@@ -101,16 +101,44 @@ export function evaluateKiTechnique(tech: KiTechnique): KiTechniqueOutput {
     }
   }
 
+  const extraCombinable = tech.combinable ? 10 * tech.nivel : 0;
+  const hasMant =
+    tech.mantenida || tech.efectos.some((e) => e.mantenimientoTipo === 'Mantenido');
+  const hasSMe =
+    tech.sostenimiento === 'Menor' ||
+    tech.efectos.some((e) => e.mantenimientoTipo === 'Sostenimiento Menor');
+  const hasSMa =
+    tech.sostenimiento === 'Mayor' ||
+    tech.efectos.some((e) => e.mantenimientoTipo === 'Sostenimiento Mayor');
+  const extraMant = hasMant ? 10 * tech.nivel : 0;
+  const extraSost = (hasSMe ? 20 * tech.nivel : 0) + (hasSMa ? 30 * tech.nivel : 0);
+  // CT!U12: -10 * Y21 (reduccionKi es negativo cuando reduce Ki e incrementa CM)
+  const extraRedKiCM = -10 * tech.reduccionKi;
+
   const cmBase = Math.max(0, cmEfectos + cmDesventajas);
-  const cmReducido = Math.max(0, cmBase + tech.reduccionCM); // reduccionCM is negative (0, -5, -10, -15, -20)
+  const cmReducido = Math.max(
+    0,
+    cmEfectos + cmDesventajas + extraCombinable + extraMant + extraSost + extraRedKiCM + tech.reduccionCM,
+  ); // reduccionCM is negative (0, -5, -10, -15, -20)
   const minCM = tech.nivel === 1 ? 20 : tech.nivel === 2 ? 40 : 60;
   const maxCM = tech.nivel === 1 ? 50 : tech.nivel === 2 ? 100 : 200;
   const cmFinal = Math.max(minCM, cmReducido);
 
-  if (cmBase > maxCM) {
-    errores.push(`La técnica supera el CM máximo de Nivel ${tech.nivel} (${cmBase}/${maxCM} CM).`);
+  if (cmFinal > maxCM) {
+    errores.push(`La técnica supera el CM máximo de Nivel ${tech.nivel} (${cmFinal}/${maxCM} CM).`);
   }
-  const costeKiTotal = Math.max(1, costeKi + tech.reduccionKi);
+  const kiDistSum = tech.kiDistribuido
+    ? Object.values(tech.kiDistribuido).reduce((a, b) => a + (Number(b) || 0), 0)
+    : 0;
+  const modKiSum = tech.modKiDistribuido
+    ? Object.values(tech.modKiDistribuido).reduce((a, b) => a + (Number(b) || 0), 0)
+    : 0;
+  const costeKiTotal =
+    kiDistSum > 0 ? Math.max(1, kiDistSum + modKiSum) : Math.max(1, costeKi + tech.reduccionKi);
+  const mantDistSum = tech.kiMantDistribuido
+    ? Object.values(tech.kiMantDistribuido).reduce((a, b) => a + (Number(b) || 0), 0)
+    : 0;
+  const mantenimientoFinal = mantDistSum > 0 ? mantDistSum : mantenimiento;
 
   return {
     id: tech.id,
@@ -120,7 +148,7 @@ export function evaluateKiTechnique(tech: KiTechnique): KiTechniqueOutput {
     cmReducido,
     cmFinal,
     costeKiTotal,
-    mantenimiento,
+    mantenimiento: mantenimientoFinal,
     sostenimientoMenor: sostMenor,
     sostenimientoMayor: sostMayor,
     esValida: errores.length === 0,
@@ -210,9 +238,12 @@ export function computeKi(
     0,
   );
 
-  // Técnicas creadas
+  // Técnicas creadas (solo las equipadas en Ki!V26:AD66 suman a cmUsado; `equipada === undefined` equivale a equipada)
   const tecnicas = ki.tecnicas.map(evaluateKiTechnique);
-  const cmTecnicas = tecnicas.reduce((s, t) => s + t.cmFinal, 0);
+  const cmTecnicas = tecnicas.reduce(
+    (s, t, idx) => s + (ki.tecnicas[idx]?.equipada === false ? 0 : t.cmFinal),
+    0,
+  );
   const cmArtesYArs = opts.cmArtesYArs ?? 0;
 
   const cmUsado = cmHabilidadesKi + cmNemesis + cmLimites + cmSellos + cmTecnicas + cmArtesYArs;

@@ -67,6 +67,10 @@ export const WeaponEquippedSchema = z.object({
   bonoEspecialHA: z.number().default(0),
   bonoEspecialHD: z.number().default(0),
   bonoEspecialDano: z.number().default(0),
+  slotExcel: z.number().int().min(1).max(8).optional(),
+  municion: z.string().optional(),
+  calidadMunicion: z.number().optional(),
+  esEscudo: z.boolean().optional(),
 });
 export type WeaponEquipped = z.infer<typeof WeaponEquippedSchema>;
 
@@ -116,6 +120,7 @@ export const KiTechniqueEffectChoiceSchema = z.object({
   opcion: z.string(),
   esPrimario: z.boolean().default(false),
   esElementoOpcional: z.boolean().default(false),
+  mantenimientoTipo: z.enum(['-', 'Mantenido', 'Sostenimiento Menor', 'Sostenimiento Mayor']).optional(),
 });
 
 export const KiTechniqueDisadvantageChoiceSchema = z.object({
@@ -140,6 +145,8 @@ export const KiTechniqueSchema = z.object({
   reduccionKi: z.number().default(0),
   kiDistribuido: z.record(z.string(), z.number().min(0)).optional(),
   kiMantDistribuido: z.record(z.string(), z.number().min(0)).optional(),
+  modKiDistribuido: z.record(z.string(), z.number()).optional(),
+  equipada: z.boolean().optional(),
   escuela: z.string().optional(),
   cmFijo: z.number().optional(),
   kiFijo: z.number().optional(),
@@ -304,6 +311,7 @@ export const CharacterSheetSchema = z.object({
     altura: z.string().default(''),
     peso: z.string().default(''),
     apariencia: z.number().min(0).max(10).default(5),
+    aparienciaTexto: z.string().optional(),
     tez: z.string().default(''),
     ojos: z.string().default(''),
     pelo: z.string().default(''),
@@ -316,11 +324,27 @@ export const CharacterSheetSchema = z.object({
     monedasOro: z.number().default(0),
     monedasPlata: z.number().default(0),
     monedasCobre: z.number().default(0),
+    monedasOroTexto: z.string().optional(),
+    monedasPlataTexto: z.string().optional(),
+    monedasCobreTexto: z.string().optional(),
+    joyasYOtros: z.string().optional(),
     retratoDataUrl: z.string().default(''),
+    imagenAdicionalDataUrl: z.string().optional(),
     idiomas: z.array(z.string()).default(['Latín']),
     idiomasNotas: z.string().default(''),
     experienciaActual: z.number().default(0),
+    expIncremental: z.boolean().optional(),
+    particularidades: z.string().optional(),
+    personalidad: z.string().optional(),
+    suenos: z.string().optional(),
+    historia: z.string().optional(),
+    artefactos: z.array(z.object({ id: z.string(), nombre: z.string(), descripcion: z.string().default('') })).optional(),
     fama: z.number().default(0),
+    famaAudacia: z.number().optional(),
+    famaCobardia: z.number().optional(),
+    famaHonorabilidad: z.number().optional(),
+    famaInfamia: z.number().optional(),
+    famaHabilidad: z.number().optional(),
     gnosis: z.number().default(10),
     usarGnosisComoPD: z.boolean().default(false),
     tipoCriatura: z.string().default('Natural'),
@@ -408,6 +432,7 @@ export const CharacterSheetSchema = z.object({
   bonoEspSecundarias: z.record(z.string(), z.number()).default({}),
   especialidadesSecundarias: z.record(z.string(), z.string()).default({}),
   nombresSecundariasExtra: z.array(z.string()).default(['#1', '#2', '#3', '#4', '#5']),
+  atributosSecundariasExtra: z.array(z.string()).optional(),
 
   // Combate, Armas, Armaduras, Tablas, Artes Marciales, Ars Magnus
   combate: z.object({
@@ -417,11 +442,12 @@ export const CharacterSheetSchema = z.object({
     armas: z.array(WeaponEquippedSchema).default([]),
     armasPersonalizadas: z.array(CustomWeaponSchema).default([]),
     armadurasPersonalizadas: z.array(CustomArmorSchema).default([]),
-    tablasArmas: z.array(z.object({ tabla: z.string(), opcion: z.string().default(''), catIdx: z.number().default(0) })).default([]),
-    tablasEstilo: z.array(z.object({ nombre: z.string(), cantidad: z.number().default(1), catIdx: z.number().default(0) })).default([]),
+    tablasArmas: z.array(z.object({ tabla: z.string(), opcion: z.string().default(''), catIdx: z.number().default(0), pdPorCat: z.array(z.number().min(0)).optional() })).default([]),
+    tablasEstilo: z.array(z.object({ nombre: z.string(), cantidad: z.number().default(1), catIdx: z.number().default(0), pdPorCat: z.array(z.number().min(0)).optional() })).default([]),
     artesMarciales: z.array(z.string()).default([]),
     tablasArmasAM: z.array(z.string()).default([]),
     arsMagnus: z.array(z.string()).default([]),
+    combateArmasAdicionales: z.array(z.object({ manoHabil: z.string(), manoTorpe: z.string() })).optional(),
     equipoArtesMarciales: z.string().default('Sin equipo'),
     calidadEquipoAM: z.number().default(0),
     modATA: z.number().default(0),
@@ -444,10 +470,13 @@ export const CharacterSheetSchema = z.object({
   misticos: z.object({
     vias: z.array(MagicPathEntrySchema).default([]),
     conjurosVia: z.array(z.string()).default([]),
+    conjurosViaDetalle: z.array(z.object({ via: z.string(), nombre: z.string(), nivel: z.number() })).optional(),
     conjurosLibreAcceso: z.array(z.object({ via: z.string(), nombre: z.string(), nivelVia: z.number() })).default([]),
+    conjurosActivos: z.array(z.object({ nombre: z.string(), zeonDiario: z.number() })).optional(),
     especialidadConjurador: z.string().default(''),
     teorema: z.string().default('General'),
     invocaciones: z.array(z.string()).default([]),
+    invocacionesDetalle: z.array(z.object({ nombre: z.string(), zeon: z.number() })).optional(),
     desequilibrioOfensivo: z.number().default(0), // Místicos!Q14 (-30..+30)
     bonoEspZeon: z.number().default(0),
     bonoEspACT: z.number().default(0),
@@ -455,10 +484,16 @@ export const CharacterSheetSchema = z.object({
     bonoEspControlar: z.number().default(0),
     bonoEspAtar: z.number().default(0),
     bonoEspDesconvocar: z.number().default(0),
+    contenedorZeon: z.number().optional(),
+    amplificadorZeon: z.number().optional(),
     usarMetamagia: z.boolean().default(true),
     metamagiaActiva: z.array(z.string()).default([]),
     zeonOfudas: z.number().default(0),
     mantenimientosActivos: z.number().default(0),
+    grimorioViaSeleccionada: z.string().optional(),
+    grimorioViaSubvia: z.string().optional(),
+    grimorioViaColores: z.boolean().optional(),
+    grimorioMagiaConjuro: z.string().optional(),
   }),
 
   // Sheele (Arcana Exxet)
@@ -507,6 +542,7 @@ export const CharacterSheetSchema = z.object({
     sheele: z.string().default(''),
     psiquicos: z.string().default(''),
     personalizacion: z.string().default(''),
+    extraExcel: z.array(z.object({ hoja: z.string(), celda: z.string(), valor: z.string() })).optional(),
   }),
 
   // Datos completos de la hoja Personalización del Excel (opcional para compatibilidad retroactiva)
@@ -523,6 +559,12 @@ export const CharacterSheetSchema = z.object({
     pdfMostrarEquipo: z.boolean().default(true),
     pdfMostrarSheele: z.boolean().default(false),
     pdfAhorrarTinta: z.boolean().default(false),
+    mostrarCombateDesarmado: z.boolean().optional(),
+    mostrarLibreAcceso: z.boolean().optional(),
+    mostrarConjurosSeleccionados: z.boolean().optional(),
+    mostrarMetamagia: z.boolean().optional(),
+    ordenSecundarias: z.string().optional(),
+    mostrarTodasSecundarias: z.boolean().optional(),
   }),
 
   // Estado dinámico de Modo Partida en vivo (no afecta cálculos base salvo fatiga/penalizadores si se sincroniza)

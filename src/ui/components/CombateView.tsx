@@ -291,9 +291,20 @@ export function CombateView({
                     </div>
                   </div>
                   <div className="p-2.5 space-y-2">
-                    <div className="text-[11px] text-muted">
-                      {eq.manos} · Tam. {eq.tamano} · Crít.: {comp.critico1}
-                      {comp.critico2 !== '-' ? `/${comp.critico2}` : ''}
+                    <div className="text-[11px] text-muted flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                      <span>
+                        {eq.manos} · Tam. {eq.tamano} · Crít.: {comp.critico1}
+                        {comp.critico2 !== '-' ? `/${comp.critico2}` : ''}
+                      </span>
+                      {eq.esEscudo && (
+                        <Badge variant="neutral" className="text-[9.5px] py-0 px-1.5">Escudo</Badge>
+                      )}
+                      {eq.municion && (
+                        <span className="text-foreground/85 font-medium">
+                          · Munición: {eq.municion}
+                          {eq.calidadMunicion ? ` +${eq.calidadMunicion}` : ''}
+                        </span>
+                      )}
                     </div>
 
                   {/* Fila de stats principales — el número dispara BreakdownTip */}
@@ -336,6 +347,18 @@ export function CombateView({
                 </div>
               );
             })}
+          </div>
+        )}
+        {(sheet.combate.combateArmasAdicionales?.length ?? 0) > 0 && (
+          <div className="px-4 pb-3 pt-2 border-t border-border/70 text-xs flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span className="font-semibold text-muted uppercase text-[10px] tracking-wide">
+              Combate con armas adicionales
+            </span>
+            {sheet.combate.combateArmasAdicionales?.map((pair, i) => (
+              <span key={i} className="text-foreground">
+                <strong>Hábil:</strong> {pair.manoHabil || '—'} · <strong>Torpe:</strong> {pair.manoTorpe || '—'}
+              </span>
+            ))}
           </div>
         )}
       </CollapsibleSection>

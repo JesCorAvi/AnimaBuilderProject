@@ -54,9 +54,15 @@ function computeAdvantagePCs(sheet: CharacterSheet): {
   desventajasPC: number;
 } {
   let ventajasPC = 0;
+  const customAdvantages = sheet.personalizacion?.ventajasPers ?? [];
   for (const name of sheet.ventajas) {
     const def = ADVANTAGES_DATA.ventajasYDesventajas.find((v) => normText(v.nombre) === normText(name));
-    if (def) ventajasPC += def.coste;
+    if (def) {
+      ventajasPC += def.coste;
+    } else {
+      const custom = customAdvantages.find((c) => normText(c.nombre) === normText(name));
+      if (custom) ventajasPC += custom.coste;
+    }
   }
   let legadosPC = 0;
   for (const name of sheet.legados) {

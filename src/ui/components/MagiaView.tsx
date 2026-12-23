@@ -520,6 +520,46 @@ export function MagiaView({
                   )}
                 </CardContent>
               </Card>
+
+              <Card>
+                <CardHeader className="py-3">
+                  <CardTitle className="text-sm">
+                    Conjuros de Libre Acceso ({sheet.misticos.conjurosLibreAcceso.length}/{magic.cupoConjurosLA})
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="p-4">
+                  {sheet.misticos.conjurosLibreAcceso.length === 0 ? (
+                    <p className="text-xs text-muted">Sin conjuros de libre acceso seleccionados.</p>
+                  ) : (
+                    <div className="flex flex-wrap gap-1.5">
+                      {sheet.misticos.conjurosLibreAcceso.map((sp, i) => (
+                        <Badge key={`${sp.via}-${sp.nombre}-${i}`} variant="neutral" className="gap-1.5">
+                          <span className="font-semibold text-foreground">{sp.nombre}</span>
+                          <span className="text-muted text-[10px]">
+                            {sp.via ? `${sp.via} ` : ''}Nv {sp.nivelVia}
+                          </span>
+                          <button
+                            type="button"
+                            className="cursor-pointer hover:text-danger"
+                            aria-label={`Quitar conjuro de libre acceso ${sp.nombre}`}
+                            onClick={() =>
+                              updateActive((s) => ({
+                                ...s,
+                                misticos: {
+                                  ...s.misticos,
+                                  conjurosLibreAcceso: s.misticos.conjurosLibreAcceso.filter((_, idx) => idx !== i),
+                                },
+                              }))
+                            }
+                          >
+                            ×
+                          </button>
+                        </Badge>
+                      ))}
+                    </div>
+                  )}
+                </CardContent>
+              </Card>
             </div>
 
             {/* Tabla rápida de Dificultades / Proyección Mágica (Místicos!p1 + Místicos!M67:M73) */}

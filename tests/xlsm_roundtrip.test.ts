@@ -1,6 +1,16 @@
 /**
- * Fase B — Prueba Round-Trip integral con las 3 fichas reales de ./referencia/
+ * Prueba Round-Trip EXHAUSTIVA con las 4 fichas reales de ./referencia/
  * usando EXACTAMENTE el mismo importador client-side `importAnimaXlsm()` del navegador.
+ *
+ * Verifica:
+ * - 24/24 checks base (Nivel, PDs, PV, Reg, Cansancio, Tamaño, Movimiento, Presencia, 8 Stats, 5 Res, HA/HP/HE)
+ * - 56/56 habilidades secundarias sin NINGUNA discrepancia (incl. Apto/Apr. innato y atributos extra)
+ * - TA Cuerpo/Cabeza en los 7 tipos de daño (FIL..ENE)
+ * - Ki, Némesis y las técnicas creadas en `Creación de Técnicas` (equipadas y en reserva)
+ * - Místicos, conjuros seleccionados, conjuros de Libre Acceso, Metamagia y grimorios
+ * - PC libres exactos (incl. ventajas personalizadas y los 27 legados oficiales)
+ * - Identidad, idiomas + notas, inventario limpio (sin cabeceras), artefactos, títulos, imágenes ancladas,
+ *   escudos, munición, tablas de armas, armas adicionales, preferencias de Resumen y notas extra.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,29 +22,31 @@ const REF_DIR = path.resolve(import.meta.dirname, '../referencia');
 
 const REAL_SHEETS = [
   {
+    file: 'Corvis Ul Del Saeros - Hechicero LV 3.xlsm',
+    expectedName: 'Corvis Ul Del Saeros',
+    expectedPcLibres: -3,
+    allowKiCmDiff: false,
+    expectedMinWarnings: 0,
+  },
+  {
     file: 'Drago 2.xlsm',
     expectedName: 'Drago Zekros',
-    // Diferencias explicadas explícitamente por advertencias de importación (no bugs silenciosos):
-    // - Tactica: Tablas!O303/X303 (Apto + Aprendizaje innato asignados en hoja oculta)
-    // - Mitos de Moth: PDs!H180 característica personalizada INT
-    // - ki.cmUsado: Ki!Q27 guardado como texto '10' + técnica 'Decreto carmesi' (20 CM)
-    allowedSkillDiffs: new Set(['Tactica', 'Mitos de Moth']),
+    expectedPcLibres: -3,
+    // Ki!Q27 ('Eliminación de peso') guardado como texto "10": Excel lo ignora (130), app suma 140 real + warning.
     allowKiCmDiff: true,
-    expectedMinWarnings: 4,
+    expectedMinWarnings: 2,
   },
   {
     file: 'Ficha Emma 6 - tecnicista.xlsm',
     expectedName: 'Emma Fiore',
-    // - Ocultismo: Tablas!X307 (Aprendizaje innato +10/nv)
-    // - ki.cmUsado: 3 técnicas en 'Creación de Técnicas' (20+60+50 = 130 CM)
-    allowedSkillDiffs: new Set(['Ocultismo']),
-    allowKiCmDiff: true,
+    expectedPcLibres: -4,
+    allowKiCmDiff: false,
     expectedMinWarnings: 3,
   },
   {
     file: 'Ficha Ryden 5.xlsm',
     expectedName: 'Ryden',
-    allowedSkillDiffs: new Set<string>(),
+    expectedPcLibres: 0,
     allowKiCmDiff: false,
     expectedMinWarnings: 0,
   },
@@ -58,9 +70,9 @@ function assertNoBrokenNumbers(obj: unknown, trail = 'root'): void {
   }
 }
 
-describe('Round-Trip Importador Client-Side .xlsm (Fichas reales ./referencia/)', () => {
+describe('Round-Trip Importador Client-Side .xlsm (4 fichas reales ./referencia/)', () => {
   for (const entry of REAL_SHEETS) {
-    it(`importa y recalcula con fidelidad ${entry.file}`, () => {
+    it(`importa y recalcula al 100 % ${entry.file}`, () => {
       const bytes = fs.readFileSync(path.join(REF_DIR, entry.file));
       const res = importAnimaXlsm(bytes);
 
@@ -68,12 +80,15 @@ describe('Round-Trip Importador Client-Side .xlsm (Fichas reales ./referencia/)'
       expect(res.totalChecks).toBeGreaterThanOrEqual(24);
       expect(res.warnings.length).toBeGreaterThanOrEqual(entry.expectedMinWarnings);
 
-      // 0 discrepancias en los 24 checks base (Nivel, PDs, PV, Reg, Cansancio, Tam, Mov, Pres, 8 Stats, 5 Res, HA/HP/HE comprado)
+      // 0 discrepancias en los 24 checks base
       const mismatches = res.checks.filter((c) => !c.match);
       expect(
         mismatches,
         `Discrepancias base en ${entry.file}: ${JSON.stringify(mismatches)}`,
       ).toHaveLength(0);
+
+      // PC Libres exactos (Principal!J34)
+      expect(res.computed.pcResumen.libres, `${entry.file} pcResumen.libres`).toBe(entry.expectedPcLibres);
 
       // TA Cuerpo y Cabeza por los 7 tipos de daño (FIL..ENE)
       DAMAGE_TYPE_KEYS.forEach((dt, idx) => {
@@ -94,21 +109,32 @@ describe('Round-Trip Importador Client-Side .xlsm (Fichas reales ./referencia/)'
         }
       }
 
-      // 56 Habilidades Secundarias (PDs!AA === totalSinEquipo)
+      // 56/56 Habilidades Secundarias EXACTAS (sin excepciones!)
       expect(res.computed.secondary.skills).toHaveLength(56);
       const secDiffs: Array<{ nombre: string; excel: number; app: number }> = [];
       res.cached.secundarias.forEach((s, idx) => {
         const skill = res.computed.secondary.skills[idx];
         if (s.total !== null && skill && s.total !== skill.totalSinEquipo) {
-          if (!entry.allowedSkillDiffs.has(skill.nombre)) {
-            secDiffs.push({ nombre: skill.nombre, excel: s.total, app: skill.totalSinEquipo });
-          }
+          secDiffs.push({ nombre: skill.nombre, excel: s.total, app: skill.totalSinEquipo });
         }
       });
       expect(
         secDiffs,
-        `Discrepancias no documentadas en secundarias de ${entry.file}: ${JSON.stringify(secDiffs)}`,
+        `Discrepancias en secundarias de ${entry.file}: ${JSON.stringify(secDiffs)}`,
       ).toHaveLength(0);
+
+      // Ninguna cabecera basura en el inventario
+      const bannedHeaders = new Set([
+        'Experiencia',
+        'Exp actual',
+        'Equipo de combate',
+        'Vestimenta / Complementos / Accesorios',
+        'Artefactos',
+        'Títulos y Posesiones',
+      ]);
+      for (const item of res.sheet.inventario) {
+        expect(bannedHeaders.has(item.nombre), `${entry.file} cabecera basura en inventario: ${item.nombre}`).toBe(false);
+      }
 
       // Ki / Místicos / Psíquicos
       if (res.cached.ki.cmTotal !== null) {
@@ -135,6 +161,15 @@ describe('Round-Trip Importador Client-Side .xlsm (Fichas reales ./referencia/)'
       if (res.cached.misticos.nivelMagiaMax !== null) {
         expect(res.computed.magic.nivelMagiaMax, `${entry.file} magic.nivelMagiaMax`).toBe(res.cached.misticos.nivelMagiaMax);
       }
+      if (res.cached.misticos.nivelMagiaUsado !== null) {
+        expect(res.computed.magic.nivelMagiaUsado, `${entry.file} magic.nivelMagiaUsado`).toBe(res.cached.misticos.nivelMagiaUsado);
+      }
+      if (res.cached.misticos.proyMagOf !== null) {
+        expect(res.computed.magic.proyMagOfensiva, `${entry.file} magic.proyMagOf`).toBe(res.cached.misticos.proyMagOf);
+      }
+      if (res.cached.misticos.proyMagDef !== null) {
+        expect(res.computed.magic.proyMagDefensiva, `${entry.file} magic.proyMagDef`).toBe(res.cached.misticos.proyMagDef);
+      }
       if (res.cached.psiquicos.cvFinal !== null) {
         expect(res.computed.psychic.cvFinal, `${entry.file} psychic.cvFinal`).toBe(res.cached.psiquicos.cvFinal);
       }
@@ -151,19 +186,101 @@ describe('Round-Trip Importador Client-Side .xlsm (Fichas reales ./referencia/)'
       assertNoBrokenNumbers(res.computed.psychic, `${entry.file}.psychic`);
       assertNoBrokenNumbers(res.computed.sheele, `${entry.file}.sheele`);
 
+      // Aserciones exhaustivas específicas de cada arquetipo/ficha
+      if (entry.file.includes('Corvis')) {
+        expect(res.sheet.general.idiomas).toEqual(["Ultwe'alariel", 'Latín', 'Yamato', 'Lileth', 'Ailish']);
+        expect(res.sheet.general.aparienciaTexto).toBe('Lánguido y algo pálido');
+        expect(res.sheet.inventario).toHaveLength(19);
+        expect(res.sheet.general.artefactos).toHaveLength(3);
+        expect(res.sheet.general.artefactos?.[0].descripcion).toContain('750 de Zeón');
+        expect(res.sheet.misticos.teorema).toBe('Shamanica');
+        expect(res.sheet.misticos.vias).toHaveLength(2);
+        expect(res.sheet.misticos.conjurosVia).toEqual(['Cambio de aspecto']);
+        expect(res.sheet.misticos.conjurosViaDetalle?.[0]).toEqual({ via: 'Libre Acceso', nombre: 'Cambio de aspecto', nivel: 32 });
+        expect(res.sheet.misticos.conjurosLibreAcceso).toHaveLength(5);
+        expect(res.sheet.misticos.metamagiaActiva).toEqual(['11_6', '15_9', '11_24']);
+        expect(res.sheet.misticos.grimorioViaSeleccionada).toBe('Luz');
+        expect(res.sheet.misticos.grimorioMagiaConjuro).toBe('Alterar apariencia');
+        expect(res.sheet.preferencias.mostrarPsiquica).toBe(false);
+        expect(res.sheet.nivelSobrenatural).toBe('Alto');
+        expect(res.sheet.ki.habilidadesActivas).toEqual(['Uso del Ki']);
+        expect(res.computed.ki.cmUsado).toBe(40);
+      }
+
       if (entry.file.includes('Drago')) {
-        expect(res.sheet.combate.armas.length).toBeGreaterThanOrEqual(1);
-        expect(res.sheet.ki.habilidadesActivas.length).toBeGreaterThanOrEqual(4);
+        expect(res.sheet.general.idiomas).toEqual(['Latín', 'Ogashima', 'Arkes', 'Tarazv']);
+        expect(res.sheet.general.retratoDataUrl.startsWith('data:image/png;base64,')).toBe(true);
+        expect(res.sheet.general.imagenAdicionalDataUrl?.startsWith('data:image/jpeg;base64,')).toBe(true);
+        expect(res.sheet.inventario).toHaveLength(19);
+        expect(res.sheet.general.artefactos?.[0]).toMatchObject({ nombre: 'Bresna', descripcion: 'Claymore +5' });
+        expect(res.sheet.general.titulos).toBe('Ex-conde de Moth :(');
+        expect(res.sheet.combate.armas.map((a) => a.nombre)).toEqual(['Claymore', 'Rodela', 'Arco corto']);
+        expect(res.sheet.combate.armas[1].esEscudo).toBe(true);
+        expect(res.sheet.combate.armas[2].municion).toBe('Flechas de mella');
+        expect(res.sheet.combate.tablasArmas).toHaveLength(1);
         expect(res.sheet.combate.tablasEstilo).toHaveLength(1);
+        expect(res.sheet.ki.habilidadesActivas).toHaveLength(6);
+        expect(res.sheet.ki.tecnicas.map((t) => ({ nombre: t.nombre, equipada: t.equipada }))).toEqual([
+          { nombre: 'Decreto carmesi', equipada: true },
+          { nombre: 'Defensa', equipada: false },
+        ]);
+        expect(res.computed.ki.tecnicas.map((t) => t.cmFinal)).toEqual([20, 20]);
+        expect(res.sheet.ki.tecnicas[0].descripcion).toContain('maldición de los Zekros');
+        expect(res.computed.ki.cmUsado).toBe(140); // 110 Ki + 10 ('10' texto Q27) + 20 Decreto carmesi
+        expect(res.sheet.atributosSecundariasExtra?.[0]).toBe('INT');
+        expect(res.computed.secondary.skills.find((s) => s.nombre === 'Mitos de Moth')?.totalSinEquipo).toBe(140);
+        expect(res.computed.secondary.skills.find((s) => s.nombre === 'Tactica')?.totalSinEquipo).toBe(45);
+        expect(res.sheet.legados).toEqual(['Sangre Eterna', 'Sangre de los Muertos']);
       }
+
       if (entry.file.includes('Emma')) {
-        expect(res.sheet.misticos.vias.length).toBeGreaterThanOrEqual(1);
-        expect(res.sheet.ki.nemesisActivas.length).toBeGreaterThanOrEqual(7); // Uso del Némesis + 6 habilidades
+        expect(res.sheet.general.idiomas).toEqual(['Latín', 'Jashú']);
+        expect(res.sheet.general.idiomasNotas).toBe('Conocimientos de S´lish');
+        expect(res.sheet.general.retratoDataUrl).toBe('');
+        expect(res.sheet.general.imagenAdicionalDataUrl?.startsWith('data:image/jpeg;base64,')).toBe(true);
+        expect(res.sheet.general.monedasOroTexto).toBe('35 + (20)');
+        expect(res.sheet.general.particularidades).toBe('9 de noviembre');
+        expect(res.sheet.inventario).toHaveLength(17);
+        expect(res.sheet.combate.tablasArmas).toHaveLength(1);
+        expect(res.sheet.combate.armadurasPersonalizadas.map((a) => a.nombre)).toContain('Tecnica');
+        expect(res.sheet.misticos.vias).toHaveLength(1);
+        expect(res.sheet.misticos.conjurosLibreAcceso).toHaveLength(8);
+        expect(res.sheet.misticos.grimorioViaSeleccionada).toBe('Nigromancia');
+        expect(res.sheet.ki.nemesisActivas).toHaveLength(7);
+        expect(res.sheet.ki.tecnicas.map((t) => t.nombre)).toEqual([
+          'Alma corrupta',
+          'Desesperación',
+          'Alas oscuras',
+        ]);
+        expect(res.computed.ki.tecnicas.map((t) => t.cmFinal)).toEqual([20, 60, 50]);
+        expect(res.sheet.ki.tecnicas.every((t) => t.equipada === true)).toBe(true);
+        expect(res.sheet.notas.ki).toContain('anti-esencia');
+        expect(res.computed.ki.cmUsado).toBe(340);
+        expect(res.computed.secondary.skills.find((s) => s.nombre === 'Ocultismo')?.totalSinEquipo).toBe(200);
+        expect(res.sheet.preferencias.mostrarCombateDesarmado).toBe(false);
+        expect(res.sheet.preferencias.mostrarConjurosSeleccionados).toBe(false);
+        expect(res.sheet.preferencias.mostrarTodasSecundarias).toBe(true);
+        expect(res.sheet.notas.extraExcel).toEqual([
+          { hoja: 'Principal', celda: 'P11', valor: '165' },
+          { hoja: 'Combate', celda: 'J31', valor: '10' },
+        ]);
       }
+
       if (entry.file.includes('Ryden')) {
-        expect(res.sheet.combate.armas.length).toBeGreaterThanOrEqual(1);
+        expect(res.sheet.general.idiomas).toEqual(['Latín', 'Yamato']);
+        expect(res.sheet.inventario).toHaveLength(19);
+        expect(res.sheet.general.titulos).toBe('Caballo');
+        expect(res.sheet.combate.armas.map((a) => a.nombre)).toEqual(['Espada bastarda', 'Ballesta de repetición']);
+        expect(res.sheet.combate.armas[1].municion).toBe('Saetas');
         expect(res.sheet.combate.yelmo).toBe('Coronilla');
         expect(res.sheet.combate.arsMagnus).toEqual(['Técnica característica']);
+        expect(res.sheet.combate.tablasArmas).toHaveLength(1);
+        expect(res.sheet.combate.tablasEstilo).toHaveLength(2);
+        expect(res.sheet.combate.combateArmasAdicionales).toEqual([
+          { manoHabil: '1. Espada bastarda', manoTorpe: '7. Ballesta de repetición' },
+        ]);
+        expect(res.sheet.personalizacion?.ventajasPers).toEqual([{ nombre: 'Sangre Corrupta', coste: 1 }]);
+        expect(res.sheet.notas.capacidadesCombate).toContain('tecnica caracteristica');
         expect(res.computed.ki.cmUsado).toBe(30);
       }
     });

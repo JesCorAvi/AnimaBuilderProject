@@ -73,6 +73,18 @@ export function InventarioView({
                 onChange={(e) => updateActive((s) => ({ ...s, general: { ...s.general, monedasCobre: Number(e.target.value) || 0 } }))}
               />
             </Field>
+            {(sheet.general.monedasOroTexto || sheet.general.monedasPlataTexto || sheet.general.monedasCobreTexto) && (
+              <p className="col-span-3 text-[11px] text-warning">
+                Texto literal importado de Excel:{' '}
+                {[
+                  sheet.general.monedasOroTexto ? `Oro "${sheet.general.monedasOroTexto}"` : '',
+                  sheet.general.monedasPlataTexto ? `Plata "${sheet.general.monedasPlataTexto}"` : '',
+                  sheet.general.monedasCobreTexto ? `Cobre "${sheet.general.monedasCobreTexto}"` : '',
+                ]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </p>
+            )}
           </CardContent>
         </Card>
 
@@ -204,6 +216,80 @@ export function InventarioView({
           )}
         </CardContent>
       </Card>
+
+      {(sheet.general.artefactos?.length ?? 0) > 0 && (
+        <Card>
+          <CardHeader>
+            <CardTitle>Artefactos ({sheet.general.artefactos?.length})</CardTitle>
+          </CardHeader>
+          <CardContent className="space-y-2.5 text-xs">
+            {sheet.general.artefactos?.map((art) => (
+              <div key={art.id} className="pb-2 border-b border-border/60 last:border-b-0 last:pb-0">
+                <div className="font-semibold text-foreground">{art.nombre}</div>
+                {art.descripcion && (
+                  <p className="text-muted leading-snug mt-0.5 whitespace-pre-line">{art.descripcion}</p>
+                )}
+              </div>
+            ))}
+          </CardContent>
+        </Card>
+      )}
+
+      {(sheet.general.titulos || sheet.general.contactos || sheet.general.joyasYOtros || sheet.general.particularidades || sheet.general.imagenAdicionalDataUrl) && (
+        <Card>
+          <CardHeader><CardTitle>Títulos, contactos, particularidades y notas de General</CardTitle></CardHeader>
+          <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+            {sheet.general.titulos && (
+              <div>
+                <div className="font-semibold text-muted uppercase text-[10px]">Títulos y Posesiones</div>
+                <p className="whitespace-pre-line text-foreground mt-0.5">{sheet.general.titulos}</p>
+              </div>
+            )}
+            {sheet.general.contactos && (
+              <div>
+                <div className="font-semibold text-muted uppercase text-[10px]">Contactos</div>
+                <p className="whitespace-pre-line text-foreground mt-0.5">{sheet.general.contactos}</p>
+              </div>
+            )}
+            {sheet.general.joyasYOtros && (
+              <div>
+                <div className="font-semibold text-muted uppercase text-[10px]">Joyas y otros</div>
+                <p className="whitespace-pre-line text-foreground mt-0.5">{sheet.general.joyasYOtros}</p>
+              </div>
+            )}
+            {sheet.general.particularidades && (
+              <div>
+                <div className="font-semibold text-muted uppercase text-[10px]">Particularidades</div>
+                <p className="whitespace-pre-line text-foreground mt-0.5">{sheet.general.particularidades}</p>
+              </div>
+            )}
+            {sheet.general.imagenAdicionalDataUrl && (
+              <div className="md:col-span-2">
+                <div className="font-semibold text-muted uppercase text-[10px] mb-1">Imagen adicional (General!M30)</div>
+                <img
+                  src={sheet.general.imagenAdicionalDataUrl}
+                  alt={`Imagen adicional de ${sheet.general.nombre}`}
+                  className="max-h-56 rounded-[3px] border border-border object-contain bg-surface-elevated"
+                />
+              </div>
+            )}
+          </CardContent>
+        </Card>
+      )}
+
+      {(sheet.notas.extraExcel?.length ?? 0) > 0 && (
+        <Card>
+          <CardHeader><CardTitle>Anotaciones libres importadas de Excel</CardTitle></CardHeader>
+          <CardContent className="text-xs space-y-1">
+            {sheet.notas.extraExcel?.map((ex, i) => (
+              <div key={`${ex.hoja}-${ex.celda}-${i}`} className="flex items-baseline gap-2">
+                <span className="font-mono text-[11px] text-muted">{ex.hoja}!{ex.celda}</span>
+                <span className="text-foreground">{ex.valor}</span>
+              </div>
+            ))}
+          </CardContent>
+        </Card>
+      )}
 
       <Card>
         <CardHeader><CardTitle>Notas de equipo y combate</CardTitle></CardHeader>

@@ -642,7 +642,12 @@ export function KiView({
                         >
                           <div className="flex items-start justify-between gap-2">
                             <div className="min-w-0">
-                              <h4 className="anima-tech-title truncate"><strong>{t.nombre}</strong></h4>
+                              <div className="flex items-center gap-1.5 min-w-0">
+                                <h4 className="anima-tech-title truncate"><strong>{t.nombre}</strong></h4>
+                                {raw?.equipada === false && (
+                                  <Badge variant="neutral" className="text-[10px] shrink-0">En reserva</Badge>
+                                )}
+                              </div>
                               <div className="text-[11.5px] tabular-nums flex flex-wrap gap-x-3 mt-0.5">
                                 <span><strong>Nivel:</strong> {t.nivel}</span>
                                 <span><strong>CM:</strong> {t.cmFinal}</span>
@@ -652,19 +657,44 @@ export function KiView({
                                 )}
                               </div>
                             </div>
-                            <button
-                              type="button"
-                              aria-label={`Quitar técnica ${t.nombre}`}
-                              className="text-muted hover:text-danger cursor-pointer p-0.5 shrink-0"
-                              onClick={() =>
-                                updateActive((s) => ({
-                                  ...s,
-                                  ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
-                                }))
-                              }
-                            >
-                              <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
-                            </button>
+                            <div className="flex items-center gap-1 shrink-0">
+                              <button
+                                type="button"
+                                aria-label={raw?.equipada === false ? `Equipar ${t.nombre}` : `Poner en reserva ${t.nombre}`}
+                                title={raw?.equipada === false ? 'Equipar (contabilizar CM)' : 'Mover a reserva (no contabilizar CM)'}
+                                className={`text-[10px] px-1.5 py-0.5 rounded-[2px] border cursor-pointer ${
+                                  raw?.equipada === false
+                                    ? 'border-ki/40 text-ki hover:bg-warning-soft'
+                                    : 'border-border text-muted hover:text-foreground hover:bg-surface-elevated'
+                                }`}
+                                onClick={() =>
+                                  updateActive((s) => ({
+                                    ...s,
+                                    ki: {
+                                      ...s.ki,
+                                      tecnicas: s.ki.tecnicas.map((x) =>
+                                        x.id === t.id ? { ...x, equipada: x.equipada === false ? true : false } : x,
+                                      ),
+                                    },
+                                  }))
+                                }
+                              >
+                                {raw?.equipada === false ? 'Equipar' : 'Reserva'}
+                              </button>
+                              <button
+                                type="button"
+                                aria-label={`Quitar técnica ${t.nombre}`}
+                                className="text-muted hover:text-danger cursor-pointer p-0.5 shrink-0"
+                                onClick={() =>
+                                  updateActive((s) => ({
+                                    ...s,
+                                    ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
+                                  }))
+                                }
+                              >
+                                <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                              </button>
+                            </div>
                           </div>
                           {raw?.descripcion && (
                             <p className="font-display text-[13px] text-foreground/92 line-clamp-3 leading-snug">
