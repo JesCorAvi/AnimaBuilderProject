@@ -61,6 +61,7 @@ export function KiView({
   const [techRedCM, setTechRedCM] = React.useState(0);
   const [techRedKi, setTechRedKi] = React.useState(0);
   const [techKiDist, setTechKiDist] = React.useState<Record<string, number>>({});
+  const [techKiMantDist, setTechKiMantDist] = React.useState<Record<string, number>>({});
   const [selectedEffect, setSelectedEffect] = React.useState(
     KI_TECHNIQUES_DATA.efectosOpciones[0]?.efecto ?? '',
   );
@@ -122,8 +123,15 @@ export function KiView({
           details: [
             { label: 'Nivel', value: String(t.nivel) },
             { label: 'CM oficial', value: `${t.cm} CM` },
-            { label: 'Ki estimado', value: t.kiEstimado !== null ? String(t.kiEstimado) : '—' },
-            ...(t.kiTexto ? [{ label: 'Coste Ki', value: t.kiTexto }] : []),
+            { label: 'Ki total', value: t.kiEstimado !== null ? String(t.kiEstimado) : '—' },
+            ...KI_STAT_KEYS.map((st) => {
+              const v = t.kiPorStat[st];
+              const m = t.kiMantPorStat[st];
+              return {
+                label: `Ki ${st}`,
+                value: v ? `${v}${m ? ` (Mant. ${m})` : ''}` : '—',
+              };
+            }),
             ...(t.efectosTexto ? [{ label: 'Efectos', value: t.efectosTexto }] : []),
             ...(t.desventajasTexto ? [{ label: 'Desventajas', value: t.desventajasTexto }] : []),
           ],
@@ -159,6 +167,7 @@ export function KiView({
       reduccionCM: techRedCM,
       reduccionKi: techRedKi,
       kiDistribuido: techKiDist,
+      kiMantDistribuido: techKiMantDist,
     }),
     [
       techName,
@@ -173,6 +182,7 @@ export function KiView({
       techRedCM,
       techRedKi,
       techKiDist,
+      techKiMantDist,
     ],
   );
   const draftEval = React.useMemo(() => evaluateKiTechnique(draftTech), [draftTech]);
@@ -181,7 +191,67 @@ export function KiView({
     () => Object.values(techKiDist).reduce((a, b) => a + (Number(b) || 0), 0),
     [techKiDist],
   );
+  const mantAsignado = React.useMemo(
+    () => Object.values(techKiMantDist).reduce((a, b) => a + (Number(b) || 0), 0),
+    [techKiMantDist],
+  );
   const kiSinRepartir = draftEval.costeKiTotal - kiAsignado;
+  const mantSinRepartir = draftEval.mantenimiento - mantAsignado;
+
+  const getTechKiBreakdown = (techRaw?: KiTechnique) => {
+    const presetFallback = techRaw
+      ? PRESET_KI_TECHNIQUES.tecnicas.find(
+          (p) => p.nombre.trim().toLowerCase() === techRaw.nombre.trim().toLowerCase(),
+        )
+      : undefined;
+    const rawKi =
+      techRaw?.kiDistribuido && Object.values(techRaw.kiDistribuido).some((v) => v > 0)
+        ? techRaw.kiDistribuido
+        : (presetFallback?.kiPorStat ?? {});
+    const rawMant =
+      techRaw?.kiMantDistribuido && Object.values(techRaw.kiMantDistribuido).some((v) => v > 0)
+        ? techRaw.kiMantDistribuido
+        : (presetFallback?.kiMantPorStat ?? {});
+    return { rawKi, rawMant, hasAny: Object.values(rawKi).some((v) => v > 0) };
+  };
+
+  const renderTechStatStrip = (techRaw?: KiTechnique) => {
+    const { rawKi, rawMant, hasAny } = getTechKiBreakdown(techRaw);
+    if (!hasAny) {
+      return (
+        <div className="text-[10px] text-warning bg-warning-soft/50 rounded px-2 py-1">
+          Sin desglose de Ki por característica asignado.
+        </div>
+      );
+    }
+    return (
+      <div className="grid grid-cols-6 gap-1 text-center text-[10px] tabular-nums">
+        {KI_STAT_KEYS.map((st) => {
+          const val = rawKi[st] ?? 0;
+          const mant = rawMant[st] ?? 0;
+          return (
+            <div
+              key={st}
+              className={`rounded border py-1 px-0.5 ${
+                val > 0 ? 'border-ki/40 bg-warning-soft/50 text-foreground' : 'border-border/60 bg-surface/50 text-muted'
+              }`}
+              title={mant > 0 ? `${st}: ${val} Ki (Mant. ${mant})` : `${st}: ${val} Ki`}
+            >
+              <div className="text-[9px] font-bold text-muted">{st}</div>
+              <div className={`font-bold leading-tight ${val > 0 ? 'text-ki' : ''}`}>
+                {val > 0 ? val : '—'}
+              </div>
+              {mant > 0 && (
+                <div className="text-[8.5px] font-semibold text-primary leading-tight">
+                  M:{mant}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    );
+  };
 
   const kiCatalog = React.useMemo<CatalogItem[]>(
     () =>
@@ -518,9 +588,10 @@ export function KiView({
                         </div>
                         <div className="grid grid-cols-3 gap-1 text-center text-[10px] tabular-nums bg-surface rounded border border-border py-1">
                           <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
-                          <div><div className="text-muted">Ki</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
+                          <div><div className="text-muted">Ki Total</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
                           <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>
                         </div>
+                        {renderTechStatStrip(sheet.ki.tecnicas[idx])}
                         {sheet.ki.tecnicas[idx]?.descripcion && (
                           <p className="text-[11px] text-muted line-clamp-2">{sheet.ki.tecnicas[idx].descripcion}</p>
                         )}
@@ -591,6 +662,7 @@ export function KiView({
                       setTechRedCM(0);
                       setTechRedKi(0);
                       setTechKiDist({});
+                      setTechKiMantDist({});
                     }}
                   >
                     <Plus className="h-4 w-4" aria-hidden="true" />
@@ -851,7 +923,8 @@ export function KiView({
                         <tr>
                           <th>Car.</th>
                           <th className="text-center">Activar</th>
-                          <th className="text-center">Acu. Disp.</th>
+                          <th className="text-center">Mant.</th>
+                          <th className="text-center">Acu.</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -871,17 +944,38 @@ export function KiView({
                                 }
                               />
                             </td>
+                            <td className="text-center">
+                              <input
+                                type="number"
+                                min={0}
+                                max={99}
+                                aria-label={`Ki mantenimiento asignado a ${st}`}
+                                className="inline-num-input w-12 text-xs"
+                                value={techKiMantDist[st] ?? 0}
+                                onChange={(e) =>
+                                  setTechKiMantDist((prev) => ({ ...prev, [st]: Math.max(0, Number(e.target.value) || 0) }))
+                                }
+                              />
+                            </td>
                             <td className="text-center tabular-nums text-muted">{ki.acumPorStat[st]}</td>
                           </tr>
                         ))}
                       </tbody>
                     </table>
                   </div>
-                  <div className={`flex items-center justify-between text-xs px-2 py-1.5 rounded ${
-                    kiSinRepartir === 0 ? 'bg-success-soft text-success' : 'bg-warning-soft text-warning'
-                  }`}>
-                    <span className="font-semibold">Ki sin repartir</span>
-                    <span className="font-mono font-bold tabular-nums">{kiSinRepartir}</span>
+                  <div className="grid grid-cols-2 gap-2">
+                    <div className={`flex items-center justify-between text-[11px] px-2 py-1.5 rounded ${
+                      kiSinRepartir === 0 ? 'bg-success-soft text-success' : 'bg-warning-soft text-warning'
+                    }`}>
+                      <span className="font-semibold">Ki libre</span>
+                      <span className="font-mono font-bold tabular-nums">{kiSinRepartir}</span>
+                    </div>
+                    <div className={`flex items-center justify-between text-[11px] px-2 py-1.5 rounded ${
+                      mantSinRepartir === 0 ? 'bg-success-soft text-success' : 'bg-warning-soft text-warning'
+                    }`}>
+                      <span className="font-semibold">Mant. libre</span>
+                      <span className="font-mono font-bold tabular-nums">{mantSinRepartir}</span>
+                    </div>
                   </div>
                 </CardContent>
               </Card>
@@ -961,10 +1055,11 @@ export function KiView({
                       </div>
                       <div className="grid grid-cols-4 gap-1.5 text-center text-[10px] tabular-nums bg-surface rounded-lg border border-border py-1.5">
                         <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
-                        <div><div className="text-muted">Ki</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
+                        <div><div className="text-muted">Ki Total</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
                         <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>
                         <div><div className="text-muted">Sost.</div><div className="font-bold">{sheet.ki.tecnicas[idx]?.sostenimiento ?? 'Ning.'}</div></div>
                       </div>
+                      {renderTechStatStrip(sheet.ki.tecnicas[idx])}
                       {sheet.ki.tecnicas[idx]?.descripcion && (
                         <p className="text-xs text-muted">{sheet.ki.tecnicas[idx].descripcion}</p>
                       )}
@@ -1046,7 +1141,8 @@ export function KiView({
               elementos: [],
               reduccionCM: 0,
               reduccionKi: 0,
-              kiDistribuido: {},
+              kiDistribuido: def.kiPorStat,
+              kiMantDistribuido: def.kiMantPorStat,
             };
             return { ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, nextTech] } };
           });

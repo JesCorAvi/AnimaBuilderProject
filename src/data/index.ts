@@ -81,6 +81,8 @@ const PresetKiTechniqueSchema = z.object({
   efectosTexto: z.string(),
   desventajasTexto: z.string(),
   kiTexto: z.string(),
+  kiPorStat: z.record(z.string(), z.number()).default({}),
+  kiMantPorStat: z.record(z.string(), z.number()).default({}),
   fuentePdf: z.string(),
   paginaPdf: z.number(),
 });

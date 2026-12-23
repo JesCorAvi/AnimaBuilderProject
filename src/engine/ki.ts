@@ -42,6 +42,15 @@ export interface KiResult {
 
 export function evaluateKiTechnique(tech: KiTechnique): KiTechniqueOutput {
   if (tech.cmFijo !== undefined) {
+    const mantSum = tech.kiMantDistribuido
+      ? Object.values(tech.kiMantDistribuido).reduce((a, b) => a + (Number(b) || 0), 0)
+      : 0;
+    const kiSum =
+      tech.kiFijo !== undefined
+        ? tech.kiFijo
+        : tech.kiDistribuido
+          ? Object.values(tech.kiDistribuido).reduce((a, b) => a + (Number(b) || 0), 0)
+          : 0;
     return {
       id: tech.id,
       nombre: tech.nombre,
@@ -49,8 +58,8 @@ export function evaluateKiTechnique(tech: KiTechnique): KiTechniqueOutput {
       cmBase: tech.cmFijo,
       cmReducido: tech.cmFijo,
       cmFinal: tech.cmFijo,
-      costeKiTotal: Math.max(0, tech.kiFijo ?? 0),
-      mantenimiento: 0,
+      costeKiTotal: Math.max(0, kiSum),
+      mantenimiento: mantSum,
       sostenimientoMenor: 0,
       sostenimientoMayor: 0,
       esValida: true,

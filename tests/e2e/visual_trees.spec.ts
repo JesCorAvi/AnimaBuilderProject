@@ -76,8 +76,12 @@ test('árboles SVG interactivos (Ki, Némesis, Metamagia), Sheele y Elan poblado
   await techModal.getByRole('button', { name: /Añadir técnica oficial/i }).click();
   await techModal.getByRole('button', { name: 'Cerrar selector' }).click();
   await expect(techModal).toBeHidden();
-  await expect(page.getByText('Feuer').first()).toBeVisible();
+  await expect(page.locator('strong', { hasText: 'Feuer' }).first()).toBeVisible();
   await expect(page.getByText('Ignis (Core Exxet)', { exact: true }).first()).toBeVisible();
+  // Verificar desglose por característica en la tarjeta de Feuer (FUE 3 Mant 1, POD 1, VOL 5 Mant 1)
+  await expect(page.locator('[title="FUE: 3 Ki (Mant. 1)"]').first()).toBeVisible();
+  await expect(page.locator('[title="POD: 1 Ki"]').first()).toBeVisible();
+  await expect(page.locator('[title="VOL: 5 Ki (Mant. 1)"]').first()).toBeVisible();
 
   // 6. Verificar Habilidades Secundarias agrupadas en Principal y PDs
   await navClick(page, 'Principal');

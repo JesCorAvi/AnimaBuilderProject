@@ -308,17 +308,54 @@ def main() -> None:
     ]
     all_techs = core_presets + all_techs
 
+    # Extract structured per-characteristic Ki costs (AGI/CON/DES/FUE/POD/VOL + Mant./Sost.)
+    stat_re = re.compile(
+        r"\b(AGI|CON|DES|FUE|POD|VOL)\s*:?\s*(\d+)(?:\s*\(\s*(?:Mant|Sost)\.?\s*(\d+)\s*\))?",
+        re.I,
+    )
+    tail_block_re = re.compile(
+        r"(?:\s*\b(?:AGI|CON|DES|FUE|POD|VOL)\s*:?\s*\d+(?:\s*\(\s*(?:Mant|Sost)\.?\s*\d+\s*\))?[,;\s]*)+\s*$",
+        re.I,
+    )
+    STATS_ORDER = ["AGI", "CON", "DES", "FUE", "POD", "VOL"]
+    for t in all_techs:
+        source_str = t.get("kiTexto") or ""
+        if not source_str:
+            m_tail = tail_block_re.search(t.get("descripcion") or "")
+            if m_tail:
+                source_str = m_tail.group(0).strip()
+                t["descripcion"] = (t["descripcion"][: m_tail.start()]).strip()
+            else:
+                source_str = t.get("descripcion") or ""
+        ki_map: dict[str, int] = {}
+        mant_map: dict[str, int] = {}
+        for stat, val_s, mant_s in stat_re.findall(source_str):
+            sk = stat.upper()
+            ki_map[sk] = int(val_s)
+            if mant_s:
+                mant_map[sk] = int(mant_s)
+        t["kiPorStat"] = {k: ki_map[k] for k in STATS_ORDER if k in ki_map}
+        t["kiMantPorStat"] = {k: mant_map[k] for k in STATS_ORDER if k in mant_map}
+        if t["kiPorStat"]:
+            t["kiEstimado"] = sum(t["kiPorStat"].values())
+            parts = []
+            for k in STATS_ORDER:
+                if k in t["kiPorStat"]:
+                    m_part = f" (Mant. {t['kiMantPorStat'][k]})" if k in t["kiMantPorStat"] else ""
+                    parts.append(f"{k} {t['kiPorStat'][k]}{m_part}")
+            t["kiTexto"] = ", ".join(parts)
+
     payload = {
         "total": len(all_techs),
         "escuelas": sorted(set(t["escuela"] for t in all_techs)),
         "tecnicas": all_techs,
     }
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"EXTRACTED {len(all_techs)} techniques across {len(payload['escuelas'])} schools:")
-    for t in all_techs[:25]:
-        print(f"  [{t['escuela']}] {t['nombre']} (Nv {t['nivel']}, {t['cm']} CM, Ki={t['kiEstimado']}) p.{t['paginaPdf']}")
-    print("  ...")
-    print("SCHOOLS:", payload["escuelas"])
+    with_stats = sum(1 for t in all_techs if t.get("kiPorStat"))
+    with_mant = sum(1 for t in all_techs if t.get("kiMantPorStat"))
+    print(f"EXTRACTED {len(all_techs)} techniques | kiPorStat={with_stats}/{len(all_techs)} | kiMantPorStat={with_mant}")
+    for t in all_techs[:3] + all_techs[10:18]:
+        print(f"  [{t['escuela']}] {t['nombre']} (Nv {t['nivel']}, {t['cm']} CM) -> {t['kiTexto']} (Total={t['kiEstimado']})")
 
 
 if __name__ == "__main__":

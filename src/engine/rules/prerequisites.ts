@@ -733,11 +733,12 @@ export function checkKiTechniqueRules(tech: KiTechnique): {
   // AM43: Ki distribuido coincide con coste necesario (si se especificó distribución manual)
   const kiDistValues = Object.values(kiDistObj);
   const kiDistribuidoTotal = kiDistValues.reduce((a, b) => a + b, 0);
+  const expectedKiForPreset = tech.cmFijo !== undefined ? (tech.kiFijo ?? kiDistribuidoTotal) : costeKiFinal;
   const r11: KiTechRuleCheck = {
     code: 'AM43',
     label: 'Distribución de Ki coincide con el coste requerido',
-    passed: kiDistribuidoTotal === 0 || kiDistribuidoTotal === costeKiFinal,
-    detail: kiDistribuidoTotal === 0 ? 'Sin distribución manual' : `${kiDistribuidoTotal} / ${costeKiFinal} Ki`,
+    passed: kiDistribuidoTotal === 0 || kiDistribuidoTotal === expectedKiForPreset,
+    detail: kiDistribuidoTotal === 0 ? 'Sin distribución manual' : `${kiDistribuidoTotal} / ${expectedKiForPreset} Ki`,
   };
 
   const rules = [r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11];

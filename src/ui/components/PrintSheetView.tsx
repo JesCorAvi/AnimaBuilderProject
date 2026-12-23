@@ -263,12 +263,26 @@ export function PrintSheetView({
             {sheet.ki.tecnicas.length > 0 && (
               <section className="space-y-2">
                 <h2 className="font-bold border-b border-neutral-500 pb-0.5 uppercase">Técnicas de Ki</h2>
-                {computed.ki.tecnicas.map((t, i) => (
-                  <div key={t.id} className="border border-neutral-400 rounded p-2 print-avoid-break">
-                    <strong>{t.nombre}</strong> (Nv {t.nivel} · {t.cmFinal} CM · {t.costeKiTotal} Ki)
-                    <p className="text-neutral-700 mt-0.5">{sheet.ki.tecnicas[i]?.descripcion}</p>
-                  </div>
-                ))}
+                {computed.ki.tecnicas.map((t, i) => {
+                  const raw = sheet.ki.tecnicas[i];
+                  const kiParts = raw?.kiDistribuido
+                    ? Object.entries(raw.kiDistribuido)
+                        .filter(([, v]) => v > 0)
+                        .map(([k, v]) => {
+                          const m = raw.kiMantDistribuido?.[k] ?? 0;
+                          return `${k} ${v}${m > 0 ? ` (Mant. ${m})` : ''}`;
+                        })
+                        .join(' · ')
+                    : '';
+                  return (
+                    <div key={t.id} className="border border-neutral-400 rounded p-2 print-avoid-break">
+                      <strong>{t.nombre}</strong> (Nv {t.nivel} · {t.cmFinal} CM · Ki Total: {t.costeKiTotal}
+                      {t.mantenimiento > 0 ? ` · Mant.: ${t.mantenimiento}` : ''})
+                      {kiParts && <div className="text-[10.5px] font-semibold text-neutral-800 mt-0.5">Coste Ki: {kiParts}</div>}
+                      <p className="text-neutral-700 mt-0.5">{raw?.descripcion}</p>
+                    </div>
+                  );
+                })}
               </section>
             )}
 
