@@ -223,12 +223,15 @@ export async function importBatchCloudCharacters(
 
 export async function getPublicSharedCharacter(
   shareId: string,
-): Promise<PublicSharedCharacter | { notFound: true }> {
+): Promise<PublicSharedCharacter | { notFound: true } | { unauthorized: true }> {
   const res = await fetch(`/api/public/characters/${encodeURIComponent(shareId)}`, {
     method: 'GET',
-    credentials: 'omit',
+    credentials: 'same-origin',
     headers: { Accept: 'application/json' },
   });
+  if (res.status === 401) {
+    return { unauthorized: true };
+  }
   if (res.status === 404) {
     return { notFound: true };
   }

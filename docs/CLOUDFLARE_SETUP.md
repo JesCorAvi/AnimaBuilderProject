@@ -71,7 +71,15 @@ npx wrangler secret put GOOGLE_CLIENT_ID
 npx wrangler secret put GOOGLE_CLIENT_SECRET
 ```
 
+6. *(Opcional — doble capa de lista blanca)* Para restringir el acceso únicamente a correos concretos, define `ALLOWED_EMAILS` con la lista separada por comas (cualquier otro correo recibirá `403 Forbidden` sin crear usuario ni sesión en D1):
+
+```powershell
+npx wrangler secret put ALLOWED_EMAILS
+# Ejemplo de valor: tu@gmail.com,amigo@gmail.com
+```
+
 > [!IMPORTANT]
+> **Bloqueo total de D1 sin sesión:** todas las rutas de `/api/*` (incluido `/api/public/characters/:shareId`) exigen una sesión válida de Google y devuelven `401 Unauthorized` sin ejecutar consultas a D1 cuando falta la cookie o el token no cumple el formato exacto.
 > **NO** definas `ENABLE_DEV_AUTH` en producción. El endpoint `/auth/dev-login` solo existe cuando `ENABLE_DEV_AUTH === "true"` en `.dev.vars` local; en producción devuelve `404`.
 
 ---

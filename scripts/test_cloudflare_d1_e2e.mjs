@@ -187,6 +187,14 @@ async function main() {
     const unauthRes = await fetch(`${BASE_URL}/api/characters`);
     assert.equal(unauthRes.status, 401, 'Sin sesión /api/characters debe devolver 401');
 
+    const unauthPubProbe = await fetch(`${BASE_URL}/api/public/characters/AbCdEf1234`);
+    assert.equal(unauthPubProbe.status, 401, 'Sin sesión /api/public/characters/:shareId debe devolver 401');
+
+    const malformedRes = await fetch(`${BASE_URL}/api/characters`, {
+      headers: { Cookie: 'anima_session=formato-invalido' },
+    });
+    assert.equal(malformedRes.status, 401, 'Con cookie malformada /api/characters debe devolver 401');
+
     const meAnon = await (await fetch(`${BASE_URL}/auth/me`)).json();
     assert.equal(meAnon.authenticated, false);
     assert.equal(meAnon.devAuthEnabled, true);
@@ -293,7 +301,14 @@ async function main() {
     assert.equal(shareOn.isPublic, true);
     assert.ok(typeof shareOn.shareId === 'string' && shareOn.shareId.length === 10);
 
-    const pubRes = await fetch(`${BASE_URL}/api/public/characters/${shareOn.shareId}`);
+    // Verificar que un usuario anónimo recibe 401 en /api/public/characters/:shareId
+    const pubAnon = await fetch(`${BASE_URL}/api/public/characters/${shareOn.shareId}`);
+    assert.equal(pubAnon.status, 401, 'Sin sesión /api/public/characters/:shareId debe devolver 401');
+
+    // Con sesión Google válida, sí devuelve 200 sin exponer user_id ni email propietario
+    const pubRes = await fetch(`${BASE_URL}/api/public/characters/${shareOn.shareId}`, {
+      headers: { Cookie: sessionCookie },
+    });
     assert.equal(pubRes.status, 200);
     const pubText = await pubRes.text();
     assert.ok(!pubText.includes('user_id'), 'La respuesta pública no debe incluir user_id');
@@ -301,7 +316,7 @@ async function main() {
     const pubData = JSON.parse(pubText);
     assert.equal(pubData.sheet.general.nombre, realSheets[0].sheet.general.nombre);
 
-    // Revocar enlace público
+    // Revocar enlace compartido
     const shareOff = await (
       await fetch(`${BASE_URL}/api/characters/${encodeURIComponent(targetId)}/share`, {
         method: 'PATCH',
@@ -310,8 +325,10 @@ async function main() {
       })
     ).json();
     assert.equal(shareOff.isPublic, false);
-    const pubAfterOff = await fetch(`${BASE_URL}/api/public/characters/${shareOn.shareId}`);
-    assert.equal(pubAfterOff.status, 404, 'Un enlace revocado debe devolver 404');
+    const pubAfterOff = await fetch(`${BASE_URL}/api/public/characters/${shareOn.shareId}`, {
+      headers: { Cookie: sessionCookie },
+    });
+    assert.equal(pubAfterOff.status, 404, 'Un enlace revocado debe devolver 404 incluso con sesión');
 
     // Reactivar conservando el mismo shareId
     const shareBack = await (
@@ -389,19 +406,46 @@ async function main() {
     assert.equal(ownerErrors.length, 0, `Errores en contexto propietario: ${ownerErrors.join('; ')}`);
     await ownerCtx.close();
 
-    // Contexto limpio (sin cookies ni IndexedDB)
-    const guestCtx = await browser.newContext();
-    const guestPage = await guestCtx.newPage();
-    const guestErrors = [];
-    guestPage.on('pageerror', (e) => guestErrors.push(e.message));
-    await guestPage.goto(sharedUrl, { waitUntil: 'networkidle' });
-    await guestPage.getByTestId('shared-readonly-banner').waitFor({ timeout: 10000 });
-    const bannerText = await guestPage.getByTestId('shared-readonly-banner').innerText();
+    // Contexto anónimo (sin cookies ni IndexedDB): abrir /?s=<shareId> debe abrir AuthDialog
+    // y NO realizar ninguna llamada a /api/*
+    const anonCtx = await browser.newContext();
+    const anonPage = await anonCtx.newPage();
+    const anonApiRequests = [];
+    const anonErrors = [];
+    anonPage.on('pageerror', (e) => anonErrors.push(e.message));
+    anonPage.on('request', (req) => {
+      if (new URL(req.url()).pathname.startsWith('/api/')) {
+        anonApiRequests.push(req.url());
+      }
+    });
+    await anonPage.goto(sharedUrl, { waitUntil: 'networkidle' });
+    await anonPage.getByTestId('shared-auth-required').waitFor({ timeout: 10000 });
+    await anonPage.getByRole('heading', { name: 'Acceder al Grimorio en la Nube' }).waitFor({ timeout: 10000 });
+    assert.equal(anonApiRequests.length, 0, `Usuario anónimo no debe llamar a /api/*: ${anonApiRequests.join(', ')}`);
+    assert.equal(anonErrors.length, 0, `Errores en contexto anónimo: ${anonErrors.join('; ')}`);
+
+    // Comprobar que al ir a biblioteca local (modo invitado) tampoco se llama a /api/*
+    await anonPage.keyboard.press('Escape');
+    await anonPage.getByRole('button', { name: 'Ir a mi biblioteca local' }).click();
+    await anonPage.getByRole('heading', { name: 'Mis Personajes' }).waitFor({ timeout: 10000 });
+    assert.equal(anonApiRequests.length, 0, `Modo invitado no debe llamar a /api/*: ${anonApiRequests.join(', ')}`);
+
+    // Ahora iniciar sesión con un segundo usuario autenticado en el contexto y abrir /?s=<shareId>
+    await anonPage.evaluate(async () => {
+      await fetch('/auth/dev-login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: 'viewer-cloud@anima.local', displayName: 'Lector E2E' }),
+      });
+    });
+    await anonPage.goto(sharedUrl, { waitUntil: 'networkidle' });
+    await anonPage.getByTestId('shared-readonly-banner').waitFor({ timeout: 10000 });
+    const bannerText = await anonPage.getByTestId('shared-readonly-banner').innerText();
     assert.ok(bannerText.includes('solo lectura'), 'Falta etiqueta solo lectura en la banda compartida');
 
     // Comprobar que inputs dentro del área solo lectura están deshabilitados
-    await guestPage.getByRole('button', { name: 'Combate', exact: true }).click();
-    const hasEnabledEditable = await guestPage.evaluate(() => {
+    await anonPage.getByRole('button', { name: 'Combate', exact: true }).click();
+    const hasEnabledEditable = await anonPage.evaluate(() => {
       const root = document.querySelector('[data-shared-readonly="true"]');
       if (!root) return false;
       const controls = Array.from(root.querySelectorAll('input, textarea, select'));
@@ -409,17 +453,17 @@ async function main() {
     });
     assert.equal(hasEnabledEditable, false, 'Hay controles editables habilitados en vista solo lectura');
 
-    // Guardar copia en biblioteca local (invitado)
-    await guestPage.getByRole('button', { name: 'Guardar copia en mi biblioteca' }).click();
-    await guestPage.waitForFunction(() => !window.location.search.includes('s='), { timeout: 10000 });
-    await guestPage.getByRole('button', { name: 'Volver a Mis Personajes' }).waitFor({ timeout: 10000 });
+    // Guardar copia en la biblioteca en la nube del segundo usuario
+    await anonPage.getByRole('button', { name: 'Guardar copia en mi biblioteca' }).click();
+    await anonPage.waitForFunction(() => !window.location.search.includes('s='), { timeout: 10000 });
+    await anonPage.getByRole('button', { name: 'Volver a Mis Personajes' }).waitFor({ timeout: 10000 });
     assert.equal(
-      await guestPage.getByTestId('shared-readonly-banner').count(),
+      await anonPage.getByTestId('shared-readonly-banner').count(),
       0,
       'La banda de solo lectura debe desaparecer tras guardar copia',
     );
-    assert.equal(guestErrors.length, 0, `Errores en contexto invitado: ${guestErrors.join('; ')}`);
-    await guestCtx.close();
+    assert.equal(anonErrors.length, 0, `Errores en contexto lector: ${anonErrors.join('; ')}`);
+    await anonCtx.close();
 
     if (stderrBuf.trim()) {
       console.log('      (Avisos stderr wrangler dev):', stderrBuf.trim().split('\n').slice(0, 4).join(' | '));

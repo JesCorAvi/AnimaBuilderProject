@@ -4,5 +4,9 @@
 GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=
 
+# Opcional: lista blanca de correos Google separados por comas (si está vacía, permite cualquier cuenta Google verificada).
+# En producción usa: npx wrangler secret put ALLOWED_EMAILS
+ALLOWED_EMAILS=
+
 # Solo para pruebas automatizadas locales con wrangler dev --local. NUNCA activar en producción.
 ENABLE_DEV_AUTH=false

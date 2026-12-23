@@ -18,5 +18,5 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["worker/**/*.ts"]
+  "include": ["worker/**/*.ts", "tests/worker_security.test.ts"]
 }

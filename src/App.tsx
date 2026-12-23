@@ -575,7 +575,30 @@ export function App() {
       {/* Lienzo completo de hoja */}
       <main className="flex-1 min-w-0 px-2.5 sm:px-4 lg:px-5 py-3">
         <div className="max-w-[1600px] mx-auto">
-          {sharedView && (sharedView.status === 'not_found' || sharedView.status === 'error') ? (
+          {sharedView && sharedView.status === 'auth_required' ? (
+            <div
+              data-testid="shared-auth-required"
+              className="max-w-lg mx-auto my-12 anima-plate p-6 text-center space-y-3"
+            >
+              <Globe className="h-8 w-8 text-primary mx-auto" aria-hidden="true" />
+              <h1 className="font-title text-xl font-semibold text-foreground">
+                Sesión requerida
+              </h1>
+              <p className="text-sm text-muted leading-relaxed">
+                Debes iniciar sesión con Google para abrir esta ficha compartida en solo lectura.
+                Tus fichas locales en este navegador siguen disponibles en modo invitado.
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+                <Button onClick={() => setAuthDialogOpen(true)}>
+                  <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
+                  Iniciar sesión con Google
+                </Button>
+                <Button variant="secondary" onClick={() => void exitSharedView()}>
+                  Ir a mi biblioteca local
+                </Button>
+              </div>
+            </div>
+          ) : sharedView && (sharedView.status === 'not_found' || sharedView.status === 'error') ? (
             <div className="max-w-lg mx-auto my-12 anima-plate p-6 text-center space-y-3">
               <AlertCircle className="h-8 w-8 text-danger mx-auto" aria-hidden="true" />
               <h1 className="font-title text-xl font-semibold text-foreground">

@@ -45,7 +45,25 @@ export async function handleApiRoutes(request: Request, env: Env, pathname: stri
     return errorResponse(403, 'Origen de petición no autorizado.', 'CSRF_ORIGIN_MISMATCH');
   }
 
-  // Ruta pública solo lectura (sin login)
+  // Bloqueo total de D1 sin sesión: absolutamente toda ruta /api/* que consulte o escriba en env.DB
+  // exige sesión Google válida (incluido /api/public/characters/:shareId).
+  const isKnownApiRoute =
+    pathname.startsWith('/api/characters') ||
+    /^\/api\/public\/characters\/[A-Za-z0-9_-]{6,32}$/.test(pathname);
+  if (!isKnownApiRoute) {
+    return errorResponse(404, 'Ruta API no encontrada.');
+  }
+
+  const session = await resolveSessionUser(request, env);
+  if (!session) {
+    return errorResponse(
+      401,
+      'Debes iniciar sesión con Google para acceder a los datos en la nube.',
+      'UNAUTHORIZED',
+    );
+  }
+
+  // Enlace compartido en solo lectura (requiere sesión Google válida; jamás expone user_id)
   const publicMatch = pathname.match(/^\/api\/public\/characters\/([A-Za-z0-9_-]{6,32})$/);
   if (publicMatch && method === 'GET') {
     const shareId = publicMatch[1];
@@ -53,17 +71,7 @@ export async function handleApiRoutes(request: Request, env: Env, pathname: stri
     if (!pub) {
       return errorResponse(404, 'Enlace público no disponible o revocado.', 'NOT_FOUND');
     }
-    return jsonResponse(pub, { headers: { 'Cache-Control': 'public, max-age=15' } });
-  }
-
-  // Todas las demás rutas /api/characters* requieren sesión válida
-  if (!pathname.startsWith('/api/characters')) {
-    return errorResponse(404, 'Ruta API no encontrada.');
-  }
-
-  const session = await resolveSessionUser(request, env);
-  if (!session) {
-    return errorResponse(401, 'Debes iniciar sesión con Google para acceder a tus personajes en la nube.', 'UNAUTHORIZED');
+    return jsonResponse(pub, { headers: { 'Cache-Control': 'private, no-store' } });
   }
 
   try {

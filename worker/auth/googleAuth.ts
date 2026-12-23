@@ -1,6 +1,10 @@
 /**
  * Autenticación exclusiva con Google OAuth 2.0 (PKCE S256 + state en cookie HttpOnly)
  * y sesiones opacas almacenadas como hash SHA-256 en Cloudflare D1.
+ *
+ * Seguridad:
+ * - Ninguna petición sin cookie de sesión válida y bien formada toca D1.
+ * - Soporta lista blanca opcional `ALLOWED_EMAILS` (correos separados por comas).
  */
 import type { AuthUser, Env } from '../env.ts';
 import {
@@ -25,6 +29,11 @@ export const OAUTH_STATE_COOKIE_NAME = 'anima_oauth_state';
 const SESSION_TTL_SECONDS = 30 * 24 * 60 * 60; // 30 días
 const OAUTH_STATE_TTL_SECONDS = 10 * 60; // 10 minutos
 
+/**
+ * `randomToken(32)` codificado en base64url sin padding produce exactamente 43 caracteres.
+ */
+export const SESSION_TOKEN_REGEX = /^[A-Za-z0-9_-]{43}$/;
+
 interface UserDbRow {
   id: string;
   google_sub: string;
@@ -45,9 +54,75 @@ export function isGoogleAuthConfigured(env: Env): boolean {
   return Boolean(env.GOOGLE_CLIENT_ID?.trim() && env.GOOGLE_CLIENT_SECRET?.trim());
 }
 
+export function isValidSessionTokenFormat(token: string | undefined | null): token is string {
+  return typeof token === 'string' && SESSION_TOKEN_REGEX.test(token);
+}
+
+/**
+ * Extrae el token de la cookie de sesión y valida su formato estricto sin tocar D1.
+ */
+export function extractValidSessionToken(request: Request): string | null {
+  const cookies = parseCookies(request);
+  const token = cookies[SESSION_COOKIE_NAME];
+  return isValidSessionTokenFormat(token) ? token : null;
+}
+
+/**
+ * Comprueba la lista blanca opcional `ALLOWED_EMAILS` (separada por comas).
+ * Si no está definida o está vacía, permite cualquier correo verificado por Google.
+ */
+export function isEmailAllowed(email: string, allowedEmailsEnv: string | undefined): boolean {
+  if (!allowedEmailsEnv || !allowedEmailsEnv.trim()) return true;
+  const allowList = allowedEmailsEnv
+    .split(',')
+    .map((item) => item.trim().toLowerCase())
+    .filter(Boolean);
+  if (allowList.length === 0) return true;
+  return allowList.includes(email.trim().toLowerCase());
+}
+
+function sanitizeReturnTo(raw: string | null): string {
+  if (!raw) return '/';
+  const trimmed = raw.trim();
+  // Solo permite rutas internas seguras (raíz o enlace compartido `/?s=<id>`)
+  if (/^\/\?s=[A-Za-z0-9_-]{6,32}$/.test(trimmed)) return trimmed;
+  return '/';
+}
+
 function getCallbackUrl(request: Request): string {
   const url = new URL(request.url);
   return `${url.origin}/auth/google/callback`;
+}
+
+function forbiddenAccessResponse(clearCookie: string, message: string, wantsJson: boolean): Response {
+  const headers = new Headers({
+    'Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff',
+  });
+  headers.append('Set-Cookie', clearCookie);
+
+  if (wantsJson) {
+    headers.set('Content-Type', 'application/json; charset=utf-8');
+    return new Response(JSON.stringify({ error: message, code: 'EMAIL_NOT_ALLOWED' }), {
+      status: 403,
+      headers,
+    });
+  }
+
+  headers.set('Content-Type', 'text/html; charset=utf-8');
+  const escaped = message.replace(/[<>&"']/g, (ch) => {
+    switch (ch) {
+      case '<': return '&lt;';
+      case '>': return '&gt;';
+      case '&': return '&amp;';
+      case '"': return '&quot;';
+      default: return '&#39;';
+    }
+  });
+  return new Response(
+    `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Acceso denegado — Anima</title></head><body style="font-family:Georgia,serif;background:#e5d4b7;color:#211b16;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px;"><main style="max-width:440px;background:#f4e8d2;border:1px solid #8d7554;padding:24px;border-radius:2px;"><h1 style="margin:0 0 12px;color:#8d2c10;font-size:22px;">Acceso no autorizado</h1><p style="line-height:1.5;font-size:15px;">${escaped}</p><a href="/" style="display:inline-block;margin-top:12px;padding:8px 14px;background:#933214;color:#faf3e3;text-decoration:none;border-radius:2px;font-family:sans-serif;font-size:13px;">Volver al inicio</a></main></body></html>`,
+    { status: 403, headers },
+  );
 }
 
 export async function createSession(
@@ -70,13 +145,16 @@ export async function createSession(
   return { token, expiresAt };
 }
 
+/**
+ * Resuelve la sesión del usuario.
+ * Garantiza 0 consultas a D1 si falta la cookie o el token no cumple el formato exacto de 43 chars base64url.
+ */
 export async function resolveSessionUser(
   request: Request,
   env: Env,
 ): Promise<{ user: AuthUser; tokenHash: string } | null> {
-  const cookies = parseCookies(request);
-  const token = cookies[SESSION_COOKIE_NAME];
-  if (!token || token.length < 20) return null;
+  const token = extractValidSessionToken(request);
+  if (!token) return null;
 
   const tokenHash = await sha256Hex(token);
   const nowIso = new Date().toISOString();
@@ -154,12 +232,19 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
   const secure = isHttpsRequest(request);
 
   if (pathname === '/auth/me' && method === 'GET') {
+    const baseFlags = {
+      googleAuthEnabled: isGoogleAuthConfigured(env),
+      devAuthEnabled: env.ENABLE_DEV_AUTH === 'true',
+    };
+    // Cortocircuito estricto: sin cookie o formato inválido -> 0 consultas a D1
+    if (!extractValidSessionToken(request)) {
+      return jsonResponse({ authenticated: false, user: null, ...baseFlags });
+    }
     const resolved = await resolveSessionUser(request, env);
     return jsonResponse({
       authenticated: Boolean(resolved),
       user: resolved?.user ?? null,
-      googleAuthEnabled: isGoogleAuthConfigured(env),
-      devAuthEnabled: env.ENABLE_DEV_AUTH === 'true',
+      ...baseFlags,
     });
   }
 
@@ -167,8 +252,8 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
     if (!verifyCsrfOrigin(request)) {
       return errorResponse(403, 'Origen de petición no autorizado.', 'CSRF_ORIGIN_MISMATCH');
     }
-    const cookies = parseCookies(request);
-    const token = cookies[SESSION_COOKIE_NAME];
+    const token = extractValidSessionToken(request);
+    // Solo toca D1 si la cookie tenía un token válido en formato
     if (token) {
       const tokenHash = await sha256Hex(token);
       await env.DB.prepare(`DELETE FROM sessions WHERE token_hash = ?`).bind(tokenHash).run();
@@ -193,9 +278,11 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
       );
     }
 
+    const reqUrl = new URL(request.url);
+    const returnTo = sanitizeReturnTo(reqUrl.searchParams.get('returnTo'));
     const state = randomToken(16);
     const { verifier, challenge } = await createPkcePair();
-    const stateCookiePayload = JSON.stringify({ state, verifier });
+    const stateCookiePayload = JSON.stringify({ state, verifier, returnTo });
 
     const authUrl = new URL('https://accounts.google.com/o/oauth2/v2/auth');
     authUrl.searchParams.set('client_id', env.GOOGLE_CLIENT_ID!.trim());
@@ -242,9 +329,9 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
       return redirectResponse('/?auth_error=invalid_state', [clearStateCookie]);
     }
 
-    let savedState: { state: string; verifier: string };
+    let savedState: { state: string; verifier: string; returnTo?: string };
     try {
-      savedState = JSON.parse(rawStateCookie) as { state: string; verifier: string };
+      savedState = JSON.parse(rawStateCookie) as { state: string; verifier: string; returnTo?: string };
     } catch {
       return redirectResponse('/?auth_error=invalid_state', [clearStateCookie]);
     }
@@ -295,6 +382,16 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
       return redirectResponse('/?auth_error=email_unverified', [clearStateCookie]);
     }
 
+    // Doble capa de seguridad: lista blanca opcional ALLOWED_EMAILS (0 escritura en D1 si no está autorizado)
+    if (!isEmailAllowed(profile.email, env.ALLOWED_EMAILS)) {
+      const wantsJson = (request.headers.get('Accept') ?? '').includes('application/json');
+      return forbiddenAccessResponse(
+        clearStateCookie,
+        'Tu cuenta de Google no está autorizada para acceder a este servidor privado.',
+        wantsJson,
+      );
+    }
+
     const user = await upsertGoogleUser(env.DB, {
       sub: profile.sub,
       email: profile.email,
@@ -303,8 +400,9 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
     });
 
     const session = await createSession(env.DB, user.id);
+    const destination = sanitizeReturnTo(savedState.returnTo ?? null);
 
-    return redirectResponse('/', [
+    return redirectResponse(destination, [
       clearStateCookie,
       buildCookieHeader(SESSION_COOKIE_NAME, session.token, {
         maxAge: SESSION_TTL_SECONDS,
@@ -331,6 +429,14 @@ export async function handleAuthRoutes(request: Request, env: Env, pathname: str
     }
 
     const email = (body.email ?? 'dev-tester@anima.local').trim().toLowerCase();
+    if (!isEmailAllowed(email, env.ALLOWED_EMAILS)) {
+      return errorResponse(
+        403,
+        'Tu cuenta no está incluida en ALLOWED_EMAILS.',
+        'EMAIL_NOT_ALLOWED',
+      );
+    }
+
     const displayName = (body.displayName ?? 'Cronista de Prueba').trim().slice(0, 120);
     const sub = `dev-local:${email}`;
     const nowIso = new Date().toISOString();

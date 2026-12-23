@@ -38,9 +38,14 @@ export function AuthDialog({
   onClose: () => void;
 }) {
   const googleAuthEnabled = useCharacterStore((s) => s.googleAuthEnabled);
+  const sharedView = useCharacterStore((s) => s.sharedView);
 
   const handleGoogleSignIn = () => {
-    window.location.assign('/auth/google');
+    const returnTo =
+      sharedView?.status === 'auth_required' && sharedView.shareId
+        ? `/?s=${encodeURIComponent(sharedView.shareId)}`
+        : '';
+    window.location.assign(returnTo ? `/auth/google?returnTo=${encodeURIComponent(returnTo)}` : '/auth/google');
   };
 
   return (
@@ -52,8 +57,9 @@ export function AuthDialog({
     >
       <div className="space-y-4 text-sm">
         <p className="font-display text-[15px] leading-relaxed text-foreground">
-          Inicia sesión con tu cuenta de Google para sincronizar tus personajes entre dispositivos y
-          publicar enlaces de consulta en solo lectura.
+          {sharedView?.status === 'auth_required'
+            ? 'Para consultar esta ficha compartida necesitas iniciar sesión con Google. Así protegemos la base de datos frente a accesos anónimos.'
+            : 'Inicia sesión con tu cuenta de Google para sincronizar tus personajes entre dispositivos y compartir enlaces de consulta en solo lectura.'}
         </p>
 
         <div className="rounded-[2px] border border-border-strong/60 bg-surface-elevated/70 p-3 space-y-2 text-xs text-muted">

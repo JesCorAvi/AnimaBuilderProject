@@ -65,7 +65,7 @@ export interface DiceRollEntry {
 
 export interface SharedViewState {
   shareId: string;
-  status: 'loading' | 'ready' | 'not_found' | 'error';
+  status: 'loading' | 'auth_required' | 'ready' | 'not_found' | 'error';
   sheet: CharacterSheet | null;
   updatedAt: string | null;
   errorMessage: string | null;
@@ -379,9 +379,38 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     });
 
     if (shareId) {
+      // Bloqueo en cliente: sin sesión válida NO llamamos a /api/public/characters/:shareId
+      if (!authUser) {
+        set({
+          initialized: true,
+          authDialogOpen: true,
+          sharedView: {
+            shareId,
+            status: 'auth_required',
+            sheet: null,
+            updatedAt: null,
+            errorMessage: null,
+          },
+        });
+        return;
+      }
+
       try {
         const res = await getPublicSharedCharacter(shareId);
-        if ('notFound' in res) {
+        if ('unauthorized' in res) {
+          set({
+            initialized: true,
+            authUser: null,
+            authDialogOpen: true,
+            sharedView: {
+              shareId,
+              status: 'auth_required',
+              sheet: null,
+              updatedAt: null,
+              errorMessage: null,
+            },
+          });
+        } else if ('notFound' in res) {
           set({
             initialized: true,
             sharedView: { shareId, status: 'not_found', sheet: null, updatedAt: null, errorMessage: null },
@@ -730,6 +759,10 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   toggleShareForCharacter: async (id, isPublic) => {
+    if (!get().authUser) {
+      set({ authDialogOpen: true });
+      return { isPublic: false, shareId: null };
+    }
     const res = await setCloudCharacterSharing(id, isPublic);
     set((state) => {
       const prev = state.cloudMetaById[id];

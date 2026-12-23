@@ -97,7 +97,7 @@ export function ShareSheetDialog({
         <div className="space-y-4 text-sm">
           <div className="rounded-[2px] border border-border-strong/60 bg-surface-elevated/60 p-3.5 space-y-2">
             <ToggleSwitch
-              label="Enlace público de solo lectura"
+              label="Enlace compartido de solo lectura"
               checked={isPublic}
               onChange={(next) => {
                 if (!busy) void handleToggle(next);
@@ -105,7 +105,7 @@ export function ShareSheetDialog({
             />
             <p className="text-[11px] text-muted leading-snug">
               {isPublic
-                ? 'Cualquier persona con el enlace podrá consultar la ficha completa en solo lectura o guardar su propia copia. Si editas la ficha, el enlace refleja los cambios al instante.'
+                ? 'Cualquier usuario que inicie sesión con Google y tenga este enlace podrá consultar la ficha en solo lectura o guardar su propia copia. Si editas la ficha, el enlace refleja los cambios al instante.'
                 : 'Actualmente esta ficha es privada y solo es visible para tu cuenta.'}
             </p>
           </div>
