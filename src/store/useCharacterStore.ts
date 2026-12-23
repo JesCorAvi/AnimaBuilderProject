@@ -1,6 +1,7 @@
 /**
  * Store principal Zustand.
  * Desacoplamiento absoluto: toda la matemática se delega a `computeCharacter` (src/engine/).
+ * Soporta modo invitado local (IndexedDB / Dexie) y modo nube (Cloudflare Workers + D1).
  */
 import { create } from 'zustand';
 import {
@@ -14,6 +15,22 @@ import {
   type ComputedCharacter,
 } from '@/engine';
 import { deleteCharacterById, listCharacters, saveCharacter } from '@/db/charactersDb';
+import {
+  deleteCloudCharacter,
+  fetchAuthMe,
+  getCloudCharacter,
+  getPublicSharedCharacter,
+  importBatchCloudCharacters,
+  listCloudCharacters,
+  logoutCloud,
+  patchCloudVitals,
+  saveCloudCharacter,
+  setCloudCharacterSharing,
+  type CloudCharacterMeta,
+  type CloudUser,
+  type CloudVitalsPatch,
+} from '@/services/cloudApi';
+import { sanitizeCharacterPortraits } from '@/ui/lib/portraitUrl';
 import {
   applyThemePreference,
   getStoredThemePreference,
@@ -46,10 +63,22 @@ export interface DiceRollEntry {
   isOpen: boolean;
 }
 
+export interface SharedViewState {
+  shareId: string;
+  status: 'loading' | 'ready' | 'not_found' | 'error';
+  sheet: CharacterSheet | null;
+  updatedAt: string | null;
+  errorMessage: string | null;
+}
+
 interface CharacterStoreState {
   initialized: boolean;
   characters: CharacterSheet[];
+  cloudSummaries: CloudCharacterMeta[];
+  cloudMetaById: Record<string, CloudCharacterMeta>;
+  localPendingIds: string[];
   activeId: string | null;
+  activeLoading: boolean;
   activeTab: ActiveTab;
   saveStatus: 'idle' | 'saving' | 'saved' | 'error';
   lastError: string | null;
@@ -59,35 +88,77 @@ interface CharacterStoreState {
   disclaimerOpen: boolean;
   printMode: 'ficha' | 'grimorio';
 
+  // Estado de nube y autenticación (solo Google OAuth)
+  authChecked: boolean;
+  authUser: CloudUser | null;
+  googleAuthEnabled: boolean;
+  devAuthEnabled: boolean;
+  authDialogOpen: boolean;
+  shareDialogCharacterId: string | null;
+  importingLocal: boolean;
+  sharedView: SharedViewState | null;
+
   init: () => Promise<void>;
   setActiveTab: (tab: ActiveTab) => void;
   setWizardOpen: (open: boolean) => void;
   setDisclaimerOpen: (open: boolean) => void;
   setPrintMode: (mode: 'ficha' | 'grimorio') => void;
   setThemePref: (pref: ThemePreference) => void;
+  setAuthDialogOpen: (open: boolean) => void;
+  setShareDialogCharacterId: (id: string | null) => void;
 
   selectCharacter: (id: string, tab?: ActiveTab) => void;
   createCharacter: (sheet?: CharacterSheet, openTab?: ActiveTab) => Promise<void>;
   duplicateCharacterById: (id: string) => Promise<void>;
   deleteCharacter: (id: string) => Promise<void>;
   updateActive: (updater: (sheet: CharacterSheet) => CharacterSheet) => void;
+  updateActiveVitals: (updater: (sheet: CharacterSheet) => CharacterSheet, patch: CloudVitalsPatch) => void;
+  retryCloudSync: () => Promise<void>;
   levelUpActive: (categoryName?: string) => void;
   exportActiveJson: () => string | null;
-  exportCharacterByIdJson: (id: string) => string | null;
+  exportCharacterByIdJson: (id: string) => Promise<string | null>;
+  loadFullCharacterById: (id: string) => Promise<CharacterSheet | null>;
   importJson: (raw: string) => Promise<CharacterSheet>;
+  importLocalCharactersToCloud: () => Promise<number>;
+  toggleShareForCharacter: (id: string, isPublic: boolean) => Promise<{ isPublic: boolean; shareId: string | null }>;
+  copySharedToLibrary: () => Promise<void>;
+  exitSharedView: () => Promise<void>;
+  logout: () => Promise<void>;
   rollAnimaDice: (label: string, modifier: number, openEnded?: boolean) => DiceRollEntry;
   clearDiceLog: () => void;
 }
 
-let saveTimer: ReturnType<typeof setTimeout> | null = null;
+let localSaveTimer: ReturnType<typeof setTimeout> | null = null;
+let cloudSaveTimer: ReturnType<typeof setTimeout> | null = null;
+let cloudVitalsTimer: ReturnType<typeof setTimeout> | null = null;
 let pendingSaveId: string | null = null;
+let pendingCloudSheet: CharacterSheet | null = null;
+let pendingVitalsPatch: { id: string; patch: CloudVitalsPatch } | null = null;
 
-function scheduleSave(sheet: CharacterSheet, set: (partial: Partial<CharacterStoreState>) => void): void {
+function clearAllPendingTimers() {
+  if (localSaveTimer) {
+    clearTimeout(localSaveTimer);
+    localSaveTimer = null;
+  }
+  if (cloudSaveTimer) {
+    clearTimeout(cloudSaveTimer);
+    cloudSaveTimer = null;
+  }
+  if (cloudVitalsTimer) {
+    clearTimeout(cloudVitalsTimer);
+    cloudVitalsTimer = null;
+  }
+  pendingSaveId = null;
+  pendingCloudSheet = null;
+  pendingVitalsPatch = null;
+}
+
+function scheduleLocalSave(sheet: CharacterSheet, set: (partial: Partial<CharacterStoreState>) => void): void {
   set({ saveStatus: 'saving' });
-  if (saveTimer) clearTimeout(saveTimer);
+  if (localSaveTimer) clearTimeout(localSaveTimer);
   pendingSaveId = sheet.id;
-  saveTimer = setTimeout(() => {
-    saveTimer = null;
+  localSaveTimer = setTimeout(() => {
+    localSaveTimer = null;
     pendingSaveId = null;
     void saveCharacter(sheet)
       .then(() => set({ saveStatus: 'saved', lastError: null }))
@@ -100,10 +171,174 @@ function scheduleSave(sheet: CharacterSheet, set: (partial: Partial<CharacterSto
   }, 120);
 }
 
+function scheduleCloudSave(
+  sheet: CharacterSheet,
+  set: (partial: Partial<CharacterStoreState> | ((s: CharacterStoreState) => Partial<CharacterStoreState>)) => void,
+): void {
+  set({ saveStatus: 'saving', lastError: null });
+  pendingSaveId = sheet.id;
+  pendingCloudSheet = sheet;
+  if (cloudSaveTimer) clearTimeout(cloudSaveTimer);
+  cloudSaveTimer = setTimeout(() => {
+    const toSave = pendingCloudSheet;
+    cloudSaveTimer = null;
+    if (!toSave) return;
+    pendingCloudSheet = null;
+    pendingSaveId = null;
+    void saveCloudCharacter(toSave)
+      .then((meta) => {
+        set((state) => ({
+          saveStatus: 'saved',
+          lastError: null,
+          cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+          cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+        }));
+      })
+      .catch((err: unknown) => {
+        pendingCloudSheet = toSave;
+        set({
+          saveStatus: 'error',
+          lastError: err instanceof Error ? err.message : 'Error al sincronizar con la nube',
+        });
+      });
+  }, 1800);
+}
+
+function scheduleCloudVitalsPatch(
+  id: string,
+  patch: CloudVitalsPatch,
+  sheetSnapshot: CharacterSheet,
+  set: (partial: Partial<CharacterStoreState> | ((s: CharacterStoreState) => Partial<CharacterStoreState>)) => void,
+): void {
+  // Si ya hay un guardado completo pendiente, actualizarlo para no perder los cambios de vitales
+  if (pendingCloudSheet && pendingCloudSheet.id === id) {
+    pendingCloudSheet = sheetSnapshot;
+  }
+  const mergedPatch: CloudVitalsPatch = {
+    ...(pendingVitalsPatch?.id === id ? pendingVitalsPatch.patch : {}),
+    ...patch,
+  };
+  pendingVitalsPatch = { id, patch: mergedPatch };
+  set({ saveStatus: 'saving', lastError: null });
+  if (cloudVitalsTimer) clearTimeout(cloudVitalsTimer);
+  cloudVitalsTimer = setTimeout(() => {
+    const target = pendingVitalsPatch;
+    cloudVitalsTimer = null;
+    pendingVitalsPatch = null;
+    if (!target) return;
+    void patchCloudVitals(target.id, target.patch)
+      .then(({ updatedAt }) => {
+        set((state) => {
+          const prevMeta = state.cloudMetaById[target.id];
+          if (!prevMeta) return { saveStatus: 'saved', lastError: null };
+          const updatedMeta: CloudCharacterMeta = {
+            ...prevMeta,
+            updatedAt,
+            ...(target.patch.currentHp !== undefined ? { currentHp: target.patch.currentHp } : {}),
+            ...(target.patch.currentFatigue !== undefined ? { currentFatigue: target.patch.currentFatigue } : {}),
+            ...(target.patch.currentKi !== undefined ? { currentKi: target.patch.currentKi } : {}),
+            ...(target.patch.currentZeon !== undefined ? { currentZeon: target.patch.currentZeon } : {}),
+            ...(target.patch.currentCv !== undefined ? { currentCv: target.patch.currentCv } : {}),
+          };
+          return {
+            saveStatus: 'saved',
+            lastError: null,
+            cloudMetaById: { ...state.cloudMetaById, [target.id]: updatedMeta },
+            cloudSummaries: upsertSummary(state.cloudSummaries, updatedMeta),
+          };
+        });
+      })
+      .catch((err: unknown) => {
+        set({
+          saveStatus: 'error',
+          lastError: err instanceof Error ? err.message : 'Error al sincronizar vitales',
+        });
+      });
+  }, 500);
+}
+
+function upsertSummary(list: CloudCharacterMeta[], meta: CloudCharacterMeta): CloudCharacterMeta[] {
+  const rest = list.filter((x) => x.id !== meta.id);
+  return [meta, ...rest].sort((a, b) => (a.updatedAt < b.updatedAt ? 1 : -1));
+}
+
+function getSharedIdFromUrl(): string | null {
+  if (typeof window === 'undefined') return null;
+  const params = new URLSearchParams(window.location.search);
+  const s = params.get('s')?.trim();
+  return s && /^[A-Za-z0-9_-]{6,32}$/.test(s) ? s : null;
+}
+
+function removeShareParamFromUrl(): void {
+  if (typeof window === 'undefined') return;
+  const url = new URL(window.location.href);
+  url.searchParams.delete('s');
+  window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
+}
+
+async function hydrateCloudLibrary(
+  set: (partial: Partial<CharacterStoreState>) => void,
+): Promise<void> {
+  const [summaries, localChars] = await Promise.all([
+    listCloudCharacters(),
+    listCharacters().catch(() => [] as CharacterSheet[]),
+  ]);
+  const metaById: Record<string, CloudCharacterMeta> = {};
+  for (const s of summaries) metaById[s.id] = s;
+  const localPendingIds = localChars.filter((c) => !metaById[c.id]).map((c) => c.id);
+
+  set({
+    initialized: true,
+    cloudSummaries: summaries,
+    cloudMetaById: metaById,
+    localPendingIds,
+    characters: [],
+    activeId: null,
+    activeLoading: false,
+    saveStatus: 'saved',
+    lastError: null,
+  });
+}
+
+async function hydrateLocalLibrary(
+  set: (partial: Partial<CharacterStoreState>) => void,
+): Promise<void> {
+  try {
+    const chars = await listCharacters();
+    set({
+      initialized: true,
+      characters: chars,
+      cloudSummaries: [],
+      cloudMetaById: {},
+      localPendingIds: [],
+      activeId: chars[0]?.id ?? null,
+      activeLoading: false,
+      saveStatus: 'saved',
+      lastError: null,
+    });
+  } catch (err: unknown) {
+    set({
+      initialized: true,
+      characters: [],
+      cloudSummaries: [],
+      cloudMetaById: {},
+      localPendingIds: [],
+      activeId: null,
+      activeLoading: false,
+      saveStatus: 'error',
+      lastError: err instanceof Error ? err.message : 'IndexedDB no disponible; modo memoria activo',
+    });
+  }
+}
+
 export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   initialized: false,
   characters: [],
+  cloudSummaries: [],
+  cloudMetaById: {},
+  localPendingIds: [],
   activeId: null,
+  activeLoading: false,
   activeTab: 'dashboard',
   saveStatus: 'idle',
   lastError: null,
@@ -113,25 +348,81 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   disclaimerOpen: false,
   printMode: 'ficha',
 
+  authChecked: false,
+  authUser: null,
+  googleAuthEnabled: false,
+  devAuthEnabled: false,
+  authDialogOpen: false,
+  shareDialogCharacterId: null,
+  importingLocal: false,
+  sharedView: null,
+
   init: async () => {
     if (get().initialized) return;
-    try {
-      const chars = await listCharacters();
+
+    const shareId = getSharedIdFromUrl();
+    if (shareId) {
       set({
-        initialized: true,
-        characters: chars,
-        activeId: chars[0]?.id ?? null,
-        saveStatus: 'saved',
+        sharedView: { shareId, status: 'loading', sheet: null, updatedAt: null, errorMessage: null },
+        activeTab: 'principal',
       });
-    } catch (err: unknown) {
-      // Fallback en memoria si IndexedDB estuviese bloqueado
-      set({
-        initialized: true,
-        characters: [],
-        activeId: null,
-        saveStatus: 'error',
-        lastError: err instanceof Error ? err.message : 'IndexedDB no disponible; modo memoria activo',
-      });
+    }
+
+    const me = await fetchAuthMe();
+    const authUser = me?.authenticated && me.user ? me.user : null;
+    set({
+      authChecked: true,
+      authUser,
+      googleAuthEnabled: me?.googleAuthEnabled ?? false,
+      devAuthEnabled: me?.devAuthEnabled ?? false,
+    });
+
+    if (shareId) {
+      try {
+        const res = await getPublicSharedCharacter(shareId);
+        if ('notFound' in res) {
+          set({
+            initialized: true,
+            sharedView: { shareId, status: 'not_found', sheet: null, updatedAt: null, errorMessage: null },
+          });
+        } else {
+          const clean = sanitizeCharacterPortraits(res.sheet).sheet;
+          set({
+            initialized: true,
+            sharedView: {
+              shareId: res.shareId,
+              status: 'ready',
+              sheet: clean,
+              updatedAt: res.updatedAt,
+              errorMessage: null,
+            },
+            activeTab: 'principal',
+          });
+        }
+      } catch (err: unknown) {
+        set({
+          initialized: true,
+          sharedView: {
+            shareId,
+            status: 'error',
+            sheet: null,
+            updatedAt: null,
+            errorMessage: err instanceof Error ? err.message : 'Error al cargar la ficha compartida.',
+          },
+        });
+      }
+      return;
+    }
+
+    if (authUser) {
+      try {
+        await hydrateCloudLibrary(set);
+      } catch {
+        // Fallback seguro si fallara D1
+        await hydrateLocalLibrary(set);
+      }
+    } else {
+      await hydrateLocalLibrary(set);
     }
   },
 
@@ -139,6 +430,8 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   setWizardOpen: (open) => set({ wizardOpen: open }),
   setDisclaimerOpen: (open) => set({ disclaimerOpen: open }),
   setPrintMode: (mode) => set({ printMode: mode }),
+  setAuthDialogOpen: (open) => set({ authDialogOpen: open }),
+  setShareDialogCharacterId: (id) => set({ shareDialogCharacterId: id }),
 
   setThemePref: (pref) => {
     applyThemePreference(pref);
@@ -146,14 +439,77 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   selectCharacter: (id, tab) => {
-    set({
-      activeId: id,
-      activeTab: tab ?? (get().activeTab === 'dashboard' ? 'principal' : get().activeTab),
-    });
+    const nextTab = tab ?? (get().activeTab === 'dashboard' ? 'principal' : get().activeTab);
+    const { authUser, characters } = get();
+    const alreadyLoaded = characters.find((c) => c.id === id);
+
+    if (!authUser || alreadyLoaded) {
+      set({ activeId: id, activeTab: nextTab, activeLoading: false });
+      return;
+    }
+
+    set({ activeId: id, activeTab: nextTab, activeLoading: true });
+    void getCloudCharacter(id)
+      .then(({ character, meta }) => {
+        const clean = sanitizeCharacterPortraits(character).sheet;
+        set((state) => ({
+          characters: [clean, ...state.characters.filter((c) => c.id !== clean.id)],
+          cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+          cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+          activeLoading: false,
+          lastError: null,
+        }));
+      })
+      .catch((err: unknown) => {
+        set({
+          activeLoading: false,
+          activeTab: 'dashboard',
+          lastError: err instanceof Error ? err.message : 'No se pudo abrir la ficha.',
+        });
+      });
+  },
+
+  loadFullCharacterById: async (id) => {
+    const existing = get().characters.find((c) => c.id === id);
+    if (existing) return existing;
+    if (!get().authUser) return null;
+    try {
+      const { character, meta } = await getCloudCharacter(id);
+      const clean = sanitizeCharacterPortraits(character).sheet;
+      set((state) => ({
+        characters: [clean, ...state.characters.filter((c) => c.id !== clean.id)],
+        cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+        cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+      }));
+      return clean;
+    } catch {
+      return null;
+    }
   },
 
   createCharacter: async (sheet, openTab = 'principal') => {
-    const newSheet = sheet ?? createBlankCharacter();
+    const newSheet = sanitizeCharacterPortraits(sheet ?? createBlankCharacter()).sheet;
+    if (get().authUser) {
+      set({ saveStatus: 'saving', lastError: null });
+      try {
+        const meta = await saveCloudCharacter(newSheet);
+        set((state) => ({
+          characters: [newSheet, ...state.characters.filter((c) => c.id !== newSheet.id)],
+          cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+          cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+          activeId: newSheet.id,
+          activeTab: openTab,
+          saveStatus: 'saved',
+        }));
+      } catch (err: unknown) {
+        set({
+          saveStatus: 'error',
+          lastError: err instanceof Error ? err.message : 'No se pudo crear la ficha en la nube.',
+        });
+      }
+      return;
+    }
+
     await saveCharacter(newSheet).catch(() => undefined);
     set((state) => ({
       characters: [newSheet, ...state.characters],
@@ -164,9 +520,29 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   duplicateCharacterById: async (id) => {
-    const orig = get().characters.find((c) => c.id === id);
+    const orig = await get().loadFullCharacterById(id);
     if (!orig) return;
-    const copy = duplicateCharacter(orig);
+    const copy = sanitizeCharacterPortraits(duplicateCharacter(orig)).sheet;
+    if (get().authUser) {
+      set({ saveStatus: 'saving', lastError: null });
+      try {
+        const meta = await saveCloudCharacter(copy);
+        set((state) => ({
+          characters: [copy, ...state.characters],
+          cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+          cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+          activeId: copy.id,
+          saveStatus: 'saved',
+        }));
+      } catch (err: unknown) {
+        set({
+          saveStatus: 'error',
+          lastError: err instanceof Error ? err.message : 'Error al duplicar en la nube.',
+        });
+      }
+      return;
+    }
+
     await saveCharacter(copy).catch(() => undefined);
     set((state) => ({
       characters: [copy, ...state.characters],
@@ -176,11 +552,35 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   deleteCharacter: async (id) => {
-    if (saveTimer && pendingSaveId === id) {
-      clearTimeout(saveTimer);
-      saveTimer = null;
-      pendingSaveId = null;
+    if (pendingSaveId === id) {
+      clearAllPendingTimers();
     }
+    if (get().authUser) {
+      try {
+        await deleteCloudCharacter(id);
+        set((state) => {
+          const remainingChars = state.characters.filter((c) => c.id !== id);
+          const remainingSummaries = state.cloudSummaries.filter((c) => c.id !== id);
+          const nextMeta = { ...state.cloudMetaById };
+          delete nextMeta[id];
+          const nextActive = state.activeId === id ? (remainingSummaries[0]?.id ?? null) : state.activeId;
+          return {
+            characters: remainingChars,
+            cloudSummaries: remainingSummaries,
+            cloudMetaById: nextMeta,
+            activeId: nextActive,
+            activeTab: remainingSummaries.length === 0 ? 'dashboard' : state.activeTab,
+          };
+        });
+      } catch (err: unknown) {
+        set({
+          saveStatus: 'error',
+          lastError: err instanceof Error ? err.message : 'No se pudo eliminar la ficha en la nube.',
+        });
+      }
+      return;
+    }
+
     await deleteCharacterById(id).catch(() => undefined);
     set((state) => {
       const remaining = state.characters.filter((c) => c.id !== id);
@@ -194,7 +594,29 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   updateActive: (updater) => {
-    const { activeId, characters } = get();
+    if (get().sharedView) return; // Solo lectura
+    const { activeId, characters, authUser } = get();
+    if (!activeId) return;
+    const idx = characters.findIndex((c) => c.id === activeId);
+    if (idx === -1) return;
+    const updatedRaw: CharacterSheet = {
+      ...updater(characters[idx]),
+      updatedAt: new Date().toISOString(),
+    };
+    const next = sanitizeCharacterPortraits(updatedRaw).sheet;
+    const nextList = [...characters];
+    nextList[idx] = next;
+    set({ characters: nextList });
+    if (authUser) {
+      scheduleCloudSave(next, set);
+    } else {
+      scheduleLocalSave(next, set);
+    }
+  },
+
+  updateActiveVitals: (updater, patch) => {
+    if (get().sharedView) return; // Solo lectura
+    const { activeId, characters, authUser } = get();
     if (!activeId) return;
     const idx = characters.findIndex((c) => c.id === activeId);
     if (idx === -1) return;
@@ -205,7 +627,34 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     const nextList = [...characters];
     nextList[idx] = next;
     set({ characters: nextList });
-    scheduleSave(next, set);
+    if (authUser) {
+      scheduleCloudVitalsPatch(next.id, patch, next, set);
+    } else {
+      scheduleLocalSave(next, set);
+    }
+  },
+
+  retryCloudSync: async () => {
+    const { authUser, activeId, characters } = get();
+    if (!authUser) return;
+    const target = pendingCloudSheet ?? characters.find((c) => c.id === activeId);
+    if (!target) return;
+    set({ saveStatus: 'saving', lastError: null });
+    try {
+      const meta = await saveCloudCharacter(target);
+      pendingCloudSheet = null;
+      set((state) => ({
+        saveStatus: 'saved',
+        lastError: null,
+        cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+        cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+      }));
+    } catch (err: unknown) {
+      set({
+        saveStatus: 'error',
+        lastError: err instanceof Error ? err.message : 'Error al sincronizar con la nube',
+      });
+    }
   },
 
   levelUpActive: (categoryName) => {
@@ -213,17 +662,35 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   exportActiveJson: () => {
+    const shared = get().sharedView;
+    if (shared?.status === 'ready' && shared.sheet) {
+      return exportCharacterJson(shared.sheet);
+    }
     const active = get().characters.find((c) => c.id === get().activeId);
     return active ? exportCharacterJson(active) : null;
   },
 
-  exportCharacterByIdJson: (id) => {
-    const target = get().characters.find((c) => c.id === id);
+  exportCharacterByIdJson: async (id) => {
+    const target = await get().loadFullCharacterById(id);
     return target ? exportCharacterJson(target) : null;
   },
 
   importJson: async (raw) => {
-    const sheet = importCharacterJson(raw);
+    const sheet = sanitizeCharacterPortraits(importCharacterJson(raw)).sheet;
+    if (get().authUser) {
+      set({ saveStatus: 'saving', lastError: null });
+      const meta = await saveCloudCharacter(sheet);
+      set((state) => ({
+        characters: [sheet, ...state.characters.filter((c) => c.id !== sheet.id)],
+        cloudSummaries: upsertSummary(state.cloudSummaries, meta),
+        cloudMetaById: { ...state.cloudMetaById, [meta.id]: meta },
+        activeId: sheet.id,
+        activeTab: 'principal',
+        saveStatus: 'saved',
+      }));
+      return sheet;
+    }
+
     await saveCharacter(sheet).catch(() => undefined);
     set((state) => ({
       characters: [sheet, ...state.characters],
@@ -232,6 +699,94 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       saveStatus: 'saved',
     }));
     return sheet;
+  },
+
+  importLocalCharactersToCloud: async () => {
+    const { authUser, cloudMetaById } = get();
+    if (!authUser) return 0;
+    set({ importingLocal: true, lastError: null });
+    try {
+      const localChars = await listCharacters();
+      const pending = localChars
+        .filter((c) => !cloudMetaById[c.id])
+        .map((c) => sanitizeCharacterPortraits(c).sheet);
+      if (pending.length === 0) {
+        set({ localPendingIds: [], importingLocal: false });
+        return 0;
+      }
+      const results = await importBatchCloudCharacters(pending);
+      const okCount = results.filter((r) => r.status === 'ok').length;
+      await hydrateCloudLibrary(set);
+      set({ importingLocal: false });
+      return okCount;
+    } catch (err: unknown) {
+      set({
+        importingLocal: false,
+        lastError: err instanceof Error ? err.message : 'Error al importar fichas locales.',
+      });
+      return 0;
+    }
+  },
+
+  toggleShareForCharacter: async (id, isPublic) => {
+    const res = await setCloudCharacterSharing(id, isPublic);
+    set((state) => {
+      const prev = state.cloudMetaById[id];
+      if (!prev) return state;
+      const updatedMeta: CloudCharacterMeta = {
+        ...prev,
+        isPublic: res.isPublic,
+        shareId: res.shareId,
+      };
+      return {
+        cloudMetaById: { ...state.cloudMetaById, [id]: updatedMeta },
+        cloudSummaries: upsertSummary(state.cloudSummaries, updatedMeta),
+      };
+    });
+    return res;
+  },
+
+  copySharedToLibrary: async () => {
+    const shared = get().sharedView;
+    if (!shared?.sheet) return;
+    const copy = sanitizeCharacterPortraits(duplicateCharacter(shared.sheet)).sheet;
+    removeShareParamFromUrl();
+    set({ sharedView: null });
+    if (get().authUser) {
+      await hydrateCloudLibrary(set).catch(() => undefined);
+    } else {
+      await hydrateLocalLibrary(set).catch(() => undefined);
+    }
+    await get().createCharacter(copy, 'principal');
+  },
+
+  exitSharedView: async () => {
+    removeShareParamFromUrl();
+    set({ sharedView: null, activeTab: 'dashboard', activeId: null });
+    if (get().authUser) {
+      await hydrateCloudLibrary(set).catch(() => undefined);
+    } else {
+      await hydrateLocalLibrary(set).catch(() => undefined);
+    }
+  },
+
+  logout: async () => {
+    clearAllPendingTimers();
+    try {
+      await logoutCloud();
+    } catch {
+      // Ignorar fallo de red al cerrar sesión
+    }
+    set({
+      authUser: null,
+      activeTab: 'dashboard',
+      activeId: null,
+      shareDialogCharacterId: null,
+      cloudSummaries: [],
+      cloudMetaById: {},
+      localPendingIds: [],
+    });
+    await hydrateLocalLibrary(set);
   },
 
   rollAnimaDice: (label, modifier, openEnded = true) => {
@@ -270,6 +825,9 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
 }));
 
 export function selectActiveSheet(state: CharacterStoreState): CharacterSheet | null {
+  if (state.sharedView?.status === 'ready' && state.sharedView.sheet) {
+    return state.sharedView.sheet;
+  }
   if (!state.activeId) return null;
   return state.characters.find((c) => c.id === state.activeId) ?? null;
 }

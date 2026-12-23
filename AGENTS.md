@@ -2,7 +2,7 @@
 
 > Fuente única de contexto operativo del repositorio. Al iniciar una sesión, leer este archivo (cargado automáticamente) y `PROGRESS.md` solo si hace falta histórico; abrir los documentos de `docs/` únicamente bajo demanda según la sección 9.
 
-**Estado actual:** Paridad completa con `Ficha Anima v8.7.0.xlsm` (157/157 ítems), importador `.xlsm`/`.xlsx` client-side, motor de prerrequisitos en 3 pasadas, emulación visual de las 17 hojas visibles con árboles SVG interactivos, 127 técnicas oficiales de Ki con coste por característica (`AGI..VOL` + `M:X`), `PDs` en orden exacto del Excel y grimorios con scroll real hasta nivel 100. Último commit base antes de esta actualización: `202b078`.
+**Estado actual:** Arquitectura completa en **Cloudflare Workers (Static Assets) + D1 relacional pragmático + Google OAuth 2.0 + enlaces compartidos solo lectura + retratos solo por URL externa (`https://`)**, manteniendo paridad exacta con `Ficha Anima v8.7.0.xlsm` (157/157 ítems), modo invitado 100 % local en IndexedDB (`Dexie`), exportador/importador `.xlsm` client-side, 75/75 tests Vitest y 5/5 E2E Playwright. Rama de respaldo congelada previa a la migración: `backup/pre-cloudflare-d1` (`76b97104cd1baad816925a4b69d98ca517a31bab`).
 
 ---
 
@@ -22,8 +22,9 @@
 
 ## 2. Stack y arquitectura (mapa real del repositorio)
 
-- **Frontend:** React 19 + Vite 8 + TypeScript 7 (`strict`) + Tailwind CSS v4 (`@tailwindcss/vite`) + primitivos Radix/shadcn-style (`class-variance-authority`, `clsx`, `tailwind-merge`, `lucide-react`) + Zustand 5 + Dexie.js 4 (`IndexedDB`) + Zod 4 + `fflate` (importación `.xlsm` offline).
-- **QA y tooling:** Vitest 5 (unitarios + 11 Golden Masters + round-trip `.xlsm` + fuzzing + tests negativos) + Playwright (E2E Chromium) + Python 3 en `.venv/` (`openpyxl`, `pymupdf`, `pywin32`/COM, `oletools`).
+- **Frontend:** React 19 + Vite 8 + TypeScript 7 (`strict`) + Tailwind CSS v4 (`@tailwindcss/vite`) + primitivos Radix/shadcn-style (`class-variance-authority`, `clsx`, `tailwind-merge`, `lucide-react`) + Zustand 5 + Dexie.js 4 (`IndexedDB`) + Zod 4 + `fflate` (importación/exportación `.xlsm` offline).
+- **Cloudflare Backend (opcional / producción):** Cloudflare Workers (Static Assets, `worker/index.ts`) + Cloudflare D1 SQLite relacional pragmático (`migrations/0001_initial_schema.sql`) + Google OAuth 2.0 exclusivo (PKCE S256 + sesiones SHA-256 en D1). Sin iniciar sesión funciona 100 % local en IndexedDB.
+- **QA y tooling:** Vitest 5 (unitarios + 11 Golden Masters + round-trip `.xlsm` + mapper D1 + fuzzing + tests negativos) + Playwright (E2E Chromium) + Wrangler local D1 E2E (`scripts/test_cloudflare_d1_e2e.mjs`) + Python 3 en `.venv/` (`openpyxl`, `pymupdf`, `pywin32`/COM, `oletools`).
 
 ### Carpetas y archivos clave
 

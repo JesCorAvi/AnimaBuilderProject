@@ -3,6 +3,7 @@ import { ADVANTAGES_DATA, MAGIC_DATA, PSYCHIC_DATA } from '@/data';
 import { DAMAGE_TYPE_KEYS, STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
+import { PortraitAvatar } from '@/ui/primitives/PortraitAvatar';
 import { Button, Card, CardContent, SectionTitle, ToggleSwitch } from '@/ui/primitives/ui';
 
 export function PrintSheetView({
@@ -99,13 +100,13 @@ export function PrintSheetView({
               </p>
             )}
           </div>
-          {sheet.general.retratoDataUrl && (
-            <img
-              src={sheet.general.retratoDataUrl}
-              alt={computed.resumen.nombre}
-              className="h-20 w-16 object-contain border border-neutral-400"
-            />
-          )}
+          <PortraitAvatar
+            url={sheet.general.retratoDataUrl}
+            name={computed.resumen.nombre}
+            hideWhenEmpty
+            className="h-20 w-16 border-neutral-400"
+            imgClassName="object-contain"
+          />
         </header>
 
         {printMode === 'ficha' ? (

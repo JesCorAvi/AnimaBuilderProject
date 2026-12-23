@@ -1,18 +1,26 @@
 import * as React from 'react';
 import {
+  AlertCircle,
   ArrowLeft,
   BarChart3,
   Brain,
   Check,
+  Cloud,
+  Copy,
   Download,
   FileSpreadsheet,
   Flame,
+  Globe,
   Info,
+  LogIn,
+  LogOut,
   Monitor,
   Moon,
   Play,
   Printer,
+  RefreshCw,
   ScrollText,
+  Share2,
   SlidersHorizontal,
   Star,
   Sun,
@@ -29,6 +37,8 @@ import {
 } from '@/store/useCharacterStore';
 import type { AnimaBook } from '@/ui/primitives/AnimaOrnament';
 import { Button } from '@/ui/primitives/ui';
+import { AuthDialog } from '@/ui/components/AuthDialog';
+import { ShareSheetDialog } from '@/ui/components/ShareSheetDialog';
 import { ValidationPanel } from '@/ui/components/ValidationPanel';
 import {
   runXlsmExport,
@@ -108,13 +118,25 @@ export function App() {
   const init = useCharacterStore((s) => s.init);
   const activeTab = useCharacterStore((s) => s.activeTab);
   const setActiveTab = useCharacterStore((s) => s.setActiveTab);
+  const activeLoading = useCharacterStore((s) => s.activeLoading);
   const saveStatus = useCharacterStore((s) => s.saveStatus);
+  const lastError = useCharacterStore((s) => s.lastError);
+  const retryCloudSync = useCharacterStore((s) => s.retryCloudSync);
   const themePref = useCharacterStore((s) => s.themePref);
   const setThemePref = useCharacterStore((s) => s.setThemePref);
   const wizardOpen = useCharacterStore((s) => s.wizardOpen);
   const setWizardOpen = useCharacterStore((s) => s.setWizardOpen);
   const disclaimerOpen = useCharacterStore((s) => s.disclaimerOpen);
   const setDisclaimerOpen = useCharacterStore((s) => s.setDisclaimerOpen);
+  const authUser = useCharacterStore((s) => s.authUser);
+  const authDialogOpen = useCharacterStore((s) => s.authDialogOpen);
+  const setAuthDialogOpen = useCharacterStore((s) => s.setAuthDialogOpen);
+  const shareDialogCharacterId = useCharacterStore((s) => s.shareDialogCharacterId);
+  const setShareDialogCharacterId = useCharacterStore((s) => s.setShareDialogCharacterId);
+  const logout = useCharacterStore((s) => s.logout);
+  const sharedView = useCharacterStore((s) => s.sharedView);
+  const copySharedToLibrary = useCharacterStore((s) => s.copySharedToLibrary);
+  const exitSharedView = useCharacterStore((s) => s.exitSharedView);
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const activeSheet = useCharacterStore(selectActiveSheet);
   const [xlsmModal, setXlsmModal] = React.useState<{
@@ -122,6 +144,12 @@ export function App() {
     outcome: XlsmExportOutcome | null;
   } | null>(null);
   const [xlsmExporting, setXlsmExporting] = React.useState(false);
+  const [copyingShared, setCopyingShared] = React.useState(false);
+  const sharedScopeRef = React.useRef<HTMLDivElement>(null);
+
+  const isSharedMode = Boolean(sharedView);
+  const isSharedReady = sharedView?.status === 'ready' && Boolean(sharedView.sheet);
+
   const computed = React.useMemo(() => (activeSheet ? computeCached(activeSheet) : null), [activeSheet]);
   const validationReport = React.useMemo(
     () => (activeSheet && computed ? validateCharacterRules(activeSheet, computed) : null),
@@ -131,6 +159,23 @@ export function App() {
   React.useEffect(() => {
     void init();
   }, [init]);
+
+  // En vista compartida de solo lectura, bloquear controles de edición manteniendo pestañas y consultas activas.
+  React.useEffect(() => {
+    if (!isSharedReady || !sharedScopeRef.current) return;
+    const container = sharedScopeRef.current;
+    const lockInputs = () => {
+      container.querySelectorAll('input, textarea, select').forEach((el) => {
+        if (!el.closest('[data-allow-readonly]')) {
+          (el as HTMLInputElement).disabled = true;
+        }
+      });
+    };
+    lockInputs();
+    const obs = new MutationObserver(lockInputs);
+    obs.observe(container, { childList: true, subtree: true });
+    return () => obs.disconnect();
+  }, [isSharedReady, activeTab]);
 
   const cycleTheme = () => {
     const next = themePref === 'light' ? 'dark' : themePref === 'dark' ? 'system' : 'light';
@@ -172,7 +217,7 @@ export function App() {
     );
   }
 
-  const inSheet = activeTab !== 'dashboard' && Boolean(activeSheet) && Boolean(computed);
+  const inSheet = (isSharedReady || (activeTab !== 'dashboard' && Boolean(activeSheet))) && Boolean(computed);
   const activeBook = getBookForTab(activeTab);
 
   const hasKiActive = Boolean(
@@ -192,7 +237,6 @@ export function App() {
   );
   const hasElanActive = Boolean(activeSheet && activeSheet.elan.entradas.length > 0);
 
-  // Orden exacto de pestañas de libro de Ficha Anima v8.7.0.xlsm
   const sheetTabs: SheetTabItem[] = [
     { id: 'principal', label: 'Principal', book: 'core', icon: UserCheck },
     { id: 'pds', label: 'PDs', book: 'core', icon: BarChart3 },
@@ -205,6 +249,18 @@ export function App() {
     { id: 'resumen', label: 'Resumen', book: 'core', icon: ScrollText },
   ];
 
+  const syncLabel = !authUser
+    ? saveStatus === 'saving'
+      ? 'Guardando…'
+      : saveStatus === 'error'
+        ? 'Error local'
+        : 'Local'
+    : saveStatus === 'saving'
+      ? 'Guardando…'
+      : saveStatus === 'error'
+        ? 'Error al sincronizar'
+        : 'En la nube';
+
   return (
     <div data-book={activeBook} className="min-h-dvh flex flex-col bg-background text-foreground">
       {/* Barra superior sobria estilo libro impreso (~44px) */}
@@ -212,7 +268,7 @@ export function App() {
         <div className="max-w-[1600px] mx-auto h-11 px-3 sm:px-5 flex items-center justify-between gap-3">
           {/* Izquierda: volver / marca / identidad */}
           <div className="flex items-center gap-2.5 min-w-0">
-            {inSheet && (
+            {inSheet && !isSharedMode && (
               <Button
                 size="sm"
                 variant="ghost"
@@ -271,10 +327,22 @@ export function App() {
             </div>
           )}
 
-          {/* Derecha: validación + utilidades */}
+          {/* Derecha: validación + utilidades + sincronización + sesión */}
           <div className="flex items-center gap-1 shrink-0">
-            {inSheet && activeSheet && validationReport && (
+            {inSheet && activeSheet && validationReport && !isSharedMode && (
               <ValidationPanel sheet={activeSheet} report={validationReport} />
+            )}
+            {inSheet && activeSheet && !isSharedMode && (
+              <Button
+                size="sm"
+                variant="ghost"
+                className="hidden sm:inline-flex px-2"
+                onClick={() => setShareDialogCharacterId(activeSheet.id)}
+                title="Compartir enlace público de solo lectura"
+              >
+                <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="hidden md:inline">Compartir</span>
+              </Button>
             )}
             {inSheet && (
               <>
@@ -299,12 +367,73 @@ export function App() {
                 >
                   <Download className="h-3.5 w-3.5" aria-hidden="true" />
                 </Button>
-                <span className="hidden xl:inline-flex items-center gap-1 px-1.5 text-[10.5px] text-muted">
-                  <Check className="h-3 w-3 text-success" aria-hidden="true" />
-                  {saveStatus === 'saving' ? 'Guardando…' : saveStatus === 'error' ? 'Error' : 'Local'}
-                </span>
               </>
             )}
+
+            {inSheet && !isSharedMode && (
+              authUser && saveStatus === 'error' ? (
+                <button
+                  type="button"
+                  onClick={() => void retryCloudSync()}
+                  title={lastError ?? 'Reintentar sincronización'}
+                  className="inline-flex items-center gap-1 px-2 py-0.5 rounded-[2px] border border-danger/35 bg-danger-soft text-[10.5px] font-medium text-danger cursor-pointer"
+                >
+                  <RefreshCw className="h-3 w-3" aria-hidden="true" />
+                  <span className="hidden sm:inline">Reintentar</span>
+                </button>
+              ) : (
+                <span
+                  className="hidden xl:inline-flex items-center gap-1 px-1.5 text-[10.5px] text-muted"
+                  title={lastError ?? undefined}
+                >
+                  {authUser ? (
+                    <Cloud className={`h-3 w-3 ${saveStatus === 'saving' ? 'text-warning' : 'text-success'}`} aria-hidden="true" />
+                  ) : (
+                    <Check className="h-3 w-3 text-success" aria-hidden="true" />
+                  )}
+                  {syncLabel}
+                </span>
+              )
+            )}
+
+            {!isSharedMode && (
+              authUser ? (
+                <div className="hidden sm:inline-flex items-center gap-1 pl-1.5 ml-1 border-l border-border">
+                  {authUser.avatarUrl && (
+                    <img
+                      src={authUser.avatarUrl}
+                      alt={authUser.displayName}
+                      referrerPolicy="no-referrer"
+                      loading="lazy"
+                      className="h-5 w-5 rounded-full border border-brass/60 object-cover"
+                    />
+                  )}
+                  <span className="text-[11px] font-medium text-foreground max-w-28 truncate hidden md:inline">
+                    {authUser.displayName}
+                  </span>
+                  <Button
+                    size="icon"
+                    variant="ghost"
+                    onClick={() => void logout()}
+                    aria-label="Cerrar sesión"
+                    title="Cerrar sesión"
+                  >
+                    <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Button>
+                </div>
+              ) : (
+                <Button
+                  size="sm"
+                  variant="outline"
+                  className="hidden sm:inline-flex ml-1 h-7 px-2 text-[11px]"
+                  onClick={() => setAuthDialogOpen(true)}
+                >
+                  <LogIn className="h-3 w-3" aria-hidden="true" />
+                  <span>Iniciar sesión</span>
+                </Button>
+              )
+            )}
+
             <Button
               size="icon"
               variant="ghost"
@@ -323,12 +452,55 @@ export function App() {
           </div>
         </div>
 
+        {/* Banda editorial superior para enlaces compartidos en solo lectura */}
+        {isSharedReady && activeSheet && computed && (
+          <div
+            data-testid="shared-readonly-banner"
+            className="border-t border-brass/70 bg-surface-elevated"
+          >
+            <div className="max-w-[1600px] mx-auto px-3 sm:px-5 py-1.5 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-xs text-foreground min-w-0">
+                <Globe className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
+                <span className="font-display font-semibold truncate">
+                  Ficha compartida (solo lectura) · {computed.resumen.nombre}
+                </span>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Button
+                  size="sm"
+                  disabled={copyingShared}
+                  onClick={() => {
+                    setCopyingShared(true);
+                    void copySharedToLibrary().finally(() => setCopyingShared(false));
+                  }}
+                >
+                  <Copy className="h-3 w-3" aria-hidden="true" />
+                  {copyingShared ? 'Guardando copia…' : 'Guardar copia en mi biblioteca'}
+                </Button>
+                <Button
+                  size="sm"
+                  variant="outline"
+                  disabled={xlsmExporting}
+                  onClick={() => void handleExportXlsm()}
+                >
+                  <FileSpreadsheet className="h-3 w-3" aria-hidden="true" />
+                  Exportar .xlsm
+                </Button>
+                <Button size="sm" variant="outline" onClick={() => setActiveTab('impresion')}>
+                  <Printer className="h-3 w-3" aria-hidden="true" />
+                  PDF / Impresión
+                </Button>
+                <Button size="sm" variant="ghost" onClick={() => void exitSharedView()}>
+                  Ir a mi biblioteca
+                </Button>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* Tira horizontal de pestañas de hojas tipo libro Excel (sin barra lateral) */}
         {inSheet && (
-          <div
-            className="border-t border-border"
-            style={{ backgroundColor: 'var(--tab-bar)' }}
-          >
+          <div className="border-t border-border" style={{ backgroundColor: 'var(--tab-bar)' }}>
             <nav
               aria-label="Navegación de hojas"
               className="tab-strip max-w-[1600px] mx-auto px-2 sm:px-5 pt-1 flex items-end justify-between gap-2"
@@ -364,20 +536,22 @@ export function App() {
               </div>
 
               <div className="flex items-end gap-0.5 shrink-0 pl-2 border-l border-border/70">
-                <button
-                  type="button"
-                  data-book="core"
-                  onClick={() => setActiveTab('partida')}
-                  aria-current={activeTab === 'partida' ? 'page' : undefined}
-                  className={`sheet-tab flex items-center gap-1.5 px-2.5 py-1.5 text-[12px] cursor-pointer whitespace-nowrap shrink-0 ${
-                    activeTab === 'partida'
-                      ? 'text-foreground'
-                      : 'text-success hover:bg-surface/45 font-medium'
-                  }`}
-                >
-                  <Play className="h-3 w-3 shrink-0" aria-hidden="true" />
-                  <span>Modo Partida</span>
-                </button>
+                {!isSharedMode && (
+                  <button
+                    type="button"
+                    data-book="core"
+                    onClick={() => setActiveTab('partida')}
+                    aria-current={activeTab === 'partida' ? 'page' : undefined}
+                    className={`sheet-tab flex items-center gap-1.5 px-2.5 py-1.5 text-[12px] cursor-pointer whitespace-nowrap shrink-0 ${
+                      activeTab === 'partida'
+                        ? 'text-foreground'
+                        : 'text-success hover:bg-surface/45 font-medium'
+                    }`}
+                  >
+                    <Play className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    <span>Modo Partida</span>
+                  </button>
+                )}
                 <button
                   type="button"
                   data-book="core"
@@ -398,45 +572,72 @@ export function App() {
         )}
       </header>
 
-      {/* Lienzo completo de hoja (sin sidebar, hasta 1600px de ancho) */}
+      {/* Lienzo completo de hoja */}
       <main className="flex-1 min-w-0 px-2.5 sm:px-4 lg:px-5 py-3">
         <div className="max-w-[1600px] mx-auto">
-          {!inSheet || !activeSheet || !computed ? (
+          {sharedView && (sharedView.status === 'not_found' || sharedView.status === 'error') ? (
+            <div className="max-w-lg mx-auto my-12 anima-plate p-6 text-center space-y-3">
+              <AlertCircle className="h-8 w-8 text-danger mx-auto" aria-hidden="true" />
+              <h1 className="font-title text-xl font-semibold text-foreground">
+                Enlace no disponible
+              </h1>
+              <p className="text-sm text-muted leading-relaxed">
+                {sharedView.status === 'not_found'
+                  ? 'Esta ficha compartida no existe o su propietario ha desactivado el enlace público.'
+                  : sharedView.errorMessage ?? 'No se pudo recuperar la ficha compartida.'}
+              </p>
+              <div className="pt-2">
+                <Button onClick={() => void exitSharedView()}>Ir a mi biblioteca</Button>
+              </div>
+            </div>
+          ) : activeLoading ? (
+            <ViewSkeleton />
+          ) : !inSheet || !activeSheet || !computed ? (
             <DashboardView />
-          ) : activeTab === 'principal' ? (
-            <PrincipalView sheet={activeSheet} computed={computed} />
           ) : (
-            <React.Suspense fallback={<ViewSkeleton />}>
-              {activeTab === 'pds' ? (
-                <PDsUnifiedView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'combate' ? (
-                <CombateView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'ki' ? (
-                <KiView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'misticos' ? (
-                <MagiaView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'psiquicos' ? (
-                <PsiquicosView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'elan' ? (
-                <VentajasElanView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'personalizacion' ? (
-                <PersonalizacionView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'resumen' ? (
-                <ResumenGeneralView sheet={activeSheet} computed={computed} />
-              ) : activeTab === 'partida' ? (
-                <ModoPartidaView sheet={activeSheet} computed={computed} />
+            <div
+              ref={isSharedReady ? sharedScopeRef : undefined}
+              data-shared-readonly={isSharedReady ? 'true' : undefined}
+            >
+              {activeTab === 'principal' ? (
+                <PrincipalView sheet={activeSheet} computed={computed} />
               ) : (
-                <PrintSheetView sheet={activeSheet} computed={computed} />
+                <React.Suspense fallback={<ViewSkeleton />}>
+                  {activeTab === 'pds' ? (
+                    <PDsUnifiedView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'combate' ? (
+                    <CombateView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'ki' ? (
+                    <KiView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'misticos' ? (
+                    <MagiaView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'psiquicos' ? (
+                    <PsiquicosView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'elan' ? (
+                    <VentajasElanView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'personalizacion' ? (
+                    <PersonalizacionView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'resumen' ? (
+                    <ResumenGeneralView sheet={activeSheet} computed={computed} />
+                  ) : activeTab === 'partida' && !isSharedMode ? (
+                    <ModoPartidaView sheet={activeSheet} computed={computed} />
+                  ) : (
+                    <PrintSheetView sheet={activeSheet} computed={computed} />
+                  )}
+                </React.Suspense>
               )}
-            </React.Suspense>
+            </div>
           )}
         </div>
       </main>
 
-      {/* Pie discreto con créditos (equivalente hoja DISCLAIMER) */}
+      {/* Pie discreto con créditos */}
       <footer className="no-print border-t border-border/60 py-2 px-4 text-[11px] text-muted">
         <div className="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2">
-          <span>Ficha Anima: Beyond Fantasy · Paridad exacta con v8.7.0 · Guardado local en IndexedDB</span>
+          <span>
+            Ficha Anima: Beyond Fantasy · Paridad exacta con v8.7.0 ·{' '}
+            {authUser ? 'Sincronizado en Cloudflare D1' : 'Guardado local en IndexedDB'}
+          </span>
           <button
             type="button"
             onClick={() => setDisclaimerOpen(true)}
@@ -452,6 +653,13 @@ export function App() {
         {wizardOpen && <CharacterWizardDialog open={wizardOpen} onClose={() => setWizardOpen(false)} />}
         {disclaimerOpen && <DisclaimerDialog open={disclaimerOpen} onClose={() => setDisclaimerOpen(false)} />}
       </React.Suspense>
+
+      <AuthDialog open={authDialogOpen} onClose={() => setAuthDialogOpen(false)} />
+
+      <ShareSheetDialog
+        characterId={shareDialogCharacterId}
+        onClose={() => setShareDialogCharacterId(null)}
+      />
 
       {xlsmModal && activeSheet && (
         <XlsmExportDialog

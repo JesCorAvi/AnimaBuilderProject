@@ -1,6 +1,8 @@
 node_modules/
 dist/
 .venv/
+.wrangler/
+.dev.vars
 tmp/
 referencia/
 public/templates/*.xlsm

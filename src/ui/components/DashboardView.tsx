@@ -1,19 +1,25 @@
 import * as React from 'react';
 import {
+  CloudUpload,
   Copy,
   Download,
   FileSpreadsheet,
+  Globe,
+  LogIn,
   Play,
   Plus,
   Search,
+  Share2,
   Trash2,
   Upload,
   Wand2,
 } from 'lucide-react';
-import { createBlankCharacter } from '@/engine';
+import { createBlankCharacter, type CharacterSheet } from '@/engine';
 import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter';
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
 import { pluralEs } from '@/ui/lib/formatSource';
+import { sanitizeCharacterPortraits } from '@/ui/lib/portraitUrl';
+import { PortraitAvatar } from '@/ui/primitives/PortraitAvatar';
 import { XlsmImportDialog } from '@/ui/components/XlsmImportDialog';
 import {
   runXlsmExport,
@@ -36,22 +42,32 @@ function triggerDownload(filename: string, content: string) {
 
 export function DashboardView() {
   const characters = useCharacterStore((s) => s.characters);
+  const cloudSummaries = useCharacterStore((s) => s.cloudSummaries);
+  const cloudMetaById = useCharacterStore((s) => s.cloudMetaById);
+  const localPendingIds = useCharacterStore((s) => s.localPendingIds);
+  const importingLocal = useCharacterStore((s) => s.importingLocal);
+  const authUser = useCharacterStore((s) => s.authUser);
   const activeId = useCharacterStore((s) => s.activeId);
   const selectCharacter = useCharacterStore((s) => s.selectCharacter);
   const createCharacter = useCharacterStore((s) => s.createCharacter);
   const duplicateCharacterById = useCharacterStore((s) => s.duplicateCharacterById);
   const deleteCharacter = useCharacterStore((s) => s.deleteCharacter);
   const exportCharacterByIdJson = useCharacterStore((s) => s.exportCharacterByIdJson);
+  const loadFullCharacterById = useCharacterStore((s) => s.loadFullCharacterById);
   const importJson = useCharacterStore((s) => s.importJson);
+  const importLocalCharactersToCloud = useCharacterStore((s) => s.importLocalCharactersToCloud);
   const setWizardOpen = useCharacterStore((s) => s.setWizardOpen);
+  const setAuthDialogOpen = useCharacterStore((s) => s.setAuthDialogOpen);
+  const setShareDialogCharacterId = useCharacterStore((s) => s.setShareDialogCharacterId);
 
   const [query, setQuery] = React.useState('');
   const [importError, setImportError] = React.useState<string | null>(null);
+  const [importNotice, setImportNotice] = React.useState<string | null>(null);
   const [confirmDeleteId, setConfirmDeleteId] = React.useState<string | null>(null);
   const [pendingXlsm, setPendingXlsm] = React.useState<XlsmImportResult | null>(null);
   const [xlsmLoading, setXlsmLoading] = React.useState(false);
   const [exportModal, setExportModal] = React.useState<{
-    sheet: (typeof characters)[number];
+    sheet: CharacterSheet;
     mode: 'missing-template' | 'done';
     outcome: XlsmExportOutcome | null;
   } | null>(null);
@@ -60,7 +76,10 @@ export function DashboardView() {
   const fileRef = React.useRef<HTMLInputElement>(null);
   const xlsmRef = React.useRef<HTMLInputElement>(null);
 
-  const filtered = React.useMemo(() => {
+  const isCloudMode = Boolean(authUser);
+
+  const filteredLocal = React.useMemo(() => {
+    if (isCloudMode) return [];
     const q = query.trim().toLowerCase();
     if (!q) return characters;
     return characters.filter((c) => {
@@ -69,11 +88,24 @@ export function DashboardView() {
         .toLowerCase()
         .includes(q);
     });
-  }, [characters, query]);
+  }, [isCloudMode, characters, query]);
+
+  const filteredCloud = React.useMemo(() => {
+    if (!isCloudMode) return [];
+    const q = query.trim().toLowerCase();
+    if (!q) return cloudSummaries;
+    return cloudSummaries.filter((c) =>
+      `${c.name} ${c.race} ${c.category}`.toLowerCase().includes(q),
+    );
+  }, [isCloudMode, cloudSummaries, query]);
+
+  const totalCount = isCloudMode ? cloudSummaries.length : characters.length;
+  const visibleCount = isCloudMode ? filteredCloud.length : filteredLocal.length;
 
   const processXlsmFile = async (file: File) => {
     setXlsmLoading(true);
     setImportError(null);
+    setImportNotice(null);
     try {
       const buf = await file.arrayBuffer();
       const result = importAnimaXlsm(buf);
@@ -151,11 +183,31 @@ export function DashboardView() {
     }
   };
 
-  const deleteTarget = characters.find((c) => c.id === confirmDeleteId);
+  const handleExportXlsmById = async (id: string) => {
+    const full = await loadFullCharacterById(id);
+    if (!full) return;
+    const outcome = await runXlsmExport(full);
+    if (!outcome) {
+      setExportModal({ sheet: full, mode: 'missing-template', outcome: null });
+    } else {
+      setExportModal({ sheet: full, mode: 'done', outcome });
+    }
+  };
+
+  const handleExportJsonById = async (id: string, nameHint: string) => {
+    const raw = await exportCharacterByIdJson(id);
+    if (!raw) return;
+    const safeName = nameHint.replace(/[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ_-]+/g, '_') || 'personaje';
+    triggerDownload(`${safeName}.anima.json`, raw);
+  };
+
+  const deleteTargetName = isCloudMode
+    ? cloudMetaById[confirmDeleteId ?? '']?.name
+    : characters.find((c) => c.id === confirmDeleteId)?.general.nombre;
 
   return (
     <div
-      className="relative max-w-6xl mx-auto space-y-6 py-2"
+      className="relative max-w-6xl mx-auto space-y-5 py-2"
       onDragEnter={handleDragEnter}
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
@@ -177,13 +229,17 @@ export function DashboardView() {
       )}
 
       {/* Cabecera editorial de biblioteca de grimorios */}
-      <div className="anima-plate px-4 py-3 flex flex-wrap items-center justify-between gap-3 border-b-2" style={{ borderBottomColor: 'var(--band-core)' }}>
+      <div
+        className="anima-plate px-4 py-3 flex flex-wrap items-center justify-between gap-3 border-b-2"
+        style={{ borderBottomColor: 'var(--band-core)' }}
+      >
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
           <h1 className="font-title text-[1.4rem] font-semibold tracking-[0.06em] text-primary leading-none">
             Mis Personajes
           </h1>
           <span className="text-xs text-muted">
-            {pluralEs(characters.length, 'ficha guardada', 'fichas guardadas')} · Arrastra{' '}
+            {pluralEs(totalCount, 'ficha guardada', 'fichas guardadas')} ·{' '}
+            {isCloudMode ? 'Sincronizado en la nube' : 'Guardado local'} · Arrastra{' '}
             <span className="font-mono">.xlsm</span> o <span className="font-mono">.json</span>
           </span>
         </div>
@@ -204,6 +260,12 @@ export function DashboardView() {
             className="hidden"
             aria-label="Importar archivo JSON de personaje"
           />
+          {!isCloudMode && (
+            <Button variant="ghost" size="sm" onClick={() => setAuthDialogOpen(true)}>
+              <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
+              Iniciar sesión
+            </Button>
+          )}
           <Button
             variant="outline"
             size="sm"
@@ -231,6 +293,46 @@ export function DashboardView() {
           </Button>
         </div>
       </div>
+
+      {/* Banda discreta para importar fichas locales a la cuenta en la nube */}
+      {isCloudMode && localPendingIds.length > 0 && (
+        <div className="anima-plate px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 bg-surface-elevated/80 border-brass/70">
+          <div className="flex items-center gap-2 text-xs text-foreground">
+            <CloudUpload className="h-4 w-4 text-primary shrink-0" aria-hidden="true" />
+            <span>
+              Se encontraron <strong>{pluralEs(localPendingIds.length, 'ficha local', 'fichas locales')}</strong>{' '}
+              en este navegador que aún no están en tu cuenta.
+            </span>
+          </div>
+          <Button
+            size="sm"
+            variant="secondary"
+            disabled={importingLocal}
+            onClick={() => {
+              void importLocalCharactersToCloud().then((count) => {
+                if (count > 0) {
+                  setImportNotice(
+                    `Se ${count === 1 ? 'importó' : 'importaron'} ${pluralEs(count, 'ficha', 'fichas')} a tu cuenta en la nube.`,
+                  );
+                }
+              });
+            }}
+          >
+            {importingLocal
+              ? 'Importando…'
+              : `Importar ${localPendingIds.length} ${localPendingIds.length === 1 ? 'ficha local' : 'fichas locales'} a mi cuenta`}
+          </Button>
+        </div>
+      )}
+
+      {importNotice && (
+        <div
+          role="status"
+          className="rounded-[2px] border border-success/35 bg-success-soft px-3.5 py-2 text-xs text-success"
+        >
+          {importNotice}
+        </div>
+      )}
 
       {importError && (
         <div
@@ -260,11 +362,11 @@ export function DashboardView() {
       </div>
 
       {/* Cuadrícula editorial densa */}
-      {filtered.length === 0 ? (
+      {visibleCount === 0 ? (
         <Card>
           <CardContent className="py-12 text-center space-y-3">
             <p className="text-sm text-muted">
-              {characters.length === 0
+              {totalCount === 0
                 ? 'Aún no tienes fichas guardadas. Crea un personaje nuevo o importa un archivo .xlsm / .json.'
                 : 'No se encontraron personajes con ese criterio.'}
             </p>
@@ -274,9 +376,145 @@ export function DashboardView() {
             </Button>
           </CardContent>
         </Card>
+      ) : isCloudMode ? (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
+          {filteredCloud.map((meta) => {
+            const isSelected = meta.id === activeId;
+            return (
+              <Card
+                key={meta.id}
+                data-book="core"
+                className="group overflow-hidden flex flex-col transition-[border-color] duration-140 hover:border-border-strong"
+              >
+                <div className="anima-band !py-1.5">
+                  <span className="font-title text-[11px] font-semibold tracking-[0.05em] truncate text-[var(--band-fg)]">
+                    {meta.category} · Nv {meta.level}
+                  </span>
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    {meta.isPublic && (
+                      <span
+                        className="inline-flex items-center gap-0.5 text-[10px] text-[var(--band-fg)] opacity-90"
+                        title="Enlace público activo"
+                      >
+                        <Globe className="h-3 w-3" aria-hidden="true" />
+                        Pública
+                      </span>
+                    )}
+                    {isSelected && (
+                      <span className="text-[10px] text-brass font-medium">Reciente</span>
+                    )}
+                  </div>
+                </div>
+                <CardContent className="p-3.5 flex flex-col flex-1 gap-2.5">
+                  <div className="flex items-start gap-3">
+                    <PortraitAvatar url={meta.portraitUrl} name={meta.name} className="h-12 w-12" />
+                    <div className="min-w-0 flex-1">
+                      <h2 className="font-display text-[1.15rem] font-semibold text-foreground truncate leading-snug">
+                        {meta.name}
+                      </h2>
+                      <p className="text-[11px] text-muted truncate">
+                        {meta.race} · Gnosis {meta.gnosis}
+                      </p>
+                    </div>
+                  </div>
+
+                  <dl className="grid grid-cols-4 gap-1 py-2 border-y border-border text-center tabular-nums">
+                    <div>
+                      <dt className="text-[10px] text-muted">PV</dt>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">
+                        {meta.currentHp ?? '—'}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt className="text-[10px] text-muted">Cans.</dt>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">
+                        {meta.currentFatigue ?? '—'}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt className="text-[10px] text-muted">Ki</dt>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">
+                        {meta.currentKi ?? '—'}
+                      </dd>
+                    </div>
+                    <div>
+                      <dt className="text-[10px] text-muted">Zeón</dt>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">
+                        {meta.currentZeon ?? '—'}
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div className="mt-auto flex items-center justify-between gap-1.5 pt-0.5">
+                    <div className="flex items-center gap-1.5">
+                      <Button size="sm" onClick={() => selectCharacter(meta.id, 'principal')}>
+                        Abrir
+                      </Button>
+                      <Button
+                        size="sm"
+                        variant="secondary"
+                        onClick={() => selectCharacter(meta.id, 'partida')}
+                      >
+                        <Play className="h-3 w-3" aria-hidden="true" />
+                        Partida
+                      </Button>
+                    </div>
+                    <div className="flex items-center gap-0.5">
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        title="Compartir enlace público"
+                        aria-label={`Compartir ${meta.name}`}
+                        onClick={() => setShareDialogCharacterId(meta.id)}
+                      >
+                        <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        title="Duplicar personaje"
+                        aria-label={`Duplicar ${meta.name}`}
+                        onClick={() => void duplicateCharacterById(meta.id)}
+                      >
+                        <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        title="Exportar Excel (.xlsm)"
+                        aria-label={`Exportar ${meta.name} a Excel (.xlsm)`}
+                        onClick={() => void handleExportXlsmById(meta.id)}
+                      >
+                        <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        title="Exportar JSON"
+                        aria-label={`Exportar ${meta.name} a JSON`}
+                        onClick={() => void handleExportJsonById(meta.id, meta.name)}
+                      >
+                        <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        title="Eliminar personaje"
+                        aria-label={`Eliminar ${meta.name}`}
+                        onClick={() => setConfirmDeleteId(meta.id)}
+                      >
+                        <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                      </Button>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            );
+          })}
+        </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
-          {filtered.map((pj) => {
+          {filteredLocal.map((pj) => {
             const c = computeCached(pj);
             const isSelected = pj.id === activeId;
             const book =
@@ -302,19 +540,12 @@ export function DashboardView() {
                   )}
                 </div>
                 <CardContent className="p-3.5 flex flex-col flex-1 gap-2.5">
-                  {/* Avatar + título tipográfico limpio */}
                   <div className="flex items-start gap-3">
-                    {pj.general.retratoDataUrl ? (
-                      <img
-                        src={pj.general.retratoDataUrl}
-                        alt={`Retrato de ${pj.general.nombre}`}
-                        className="h-12 w-12 rounded-[2px] border border-brass/70 object-cover shrink-0 bg-surface-elevated"
-                      />
-                    ) : (
-                      <div className="h-12 w-12 rounded-[2px] border border-brass/70 bg-primary-soft text-primary flex items-center justify-center font-title text-xl font-semibold shrink-0">
-                        {(pj.general.nombre || '?').slice(0, 1).toUpperCase()}
-                      </div>
-                    )}
+                    <PortraitAvatar
+                      url={pj.general.retratoDataUrl}
+                      name={pj.general.nombre}
+                      className="h-12 w-12"
+                    />
                     <div className="min-w-0 flex-1">
                       <h2 className="font-display text-[1.15rem] font-semibold text-foreground truncate leading-snug">
                         {c.resumen.nombre}
@@ -327,7 +558,6 @@ export function DashboardView() {
                     </div>
                   </div>
 
-                  {/* Línea de estadísticas separadas por filete */}
                   <dl className="grid grid-cols-4 gap-1 py-2 border-y border-border text-center tabular-nums">
                     <div>
                       <dt className="text-[10px] text-muted">PV</dt>
@@ -359,8 +589,7 @@ export function DashboardView() {
                     </div>
                   )}
 
-                  {/* Acciones */}
-                  <div className="mt-auto flex items-center justify-between gap-2 pt-0.5">
+                  <div className="mt-auto flex items-center justify-between gap-1.5 pt-0.5">
                     <div className="flex items-center gap-1.5">
                       <Button size="sm" onClick={() => selectCharacter(pj.id, 'principal')}>
                         Abrir
@@ -378,6 +607,15 @@ export function DashboardView() {
                       <Button
                         size="icon"
                         variant="ghost"
+                        title="Compartir enlace público"
+                        aria-label={`Compartir ${pj.general.nombre}`}
+                        onClick={() => setShareDialogCharacterId(pj.id)}
+                      >
+                        <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
                         title="Duplicar personaje"
                         aria-label={`Duplicar ${pj.general.nombre}`}
                         onClick={() => void duplicateCharacterById(pj.id)}
@@ -389,16 +627,7 @@ export function DashboardView() {
                         variant="ghost"
                         title="Exportar Excel (.xlsm)"
                         aria-label={`Exportar ${pj.general.nombre} a Excel (.xlsm)`}
-                        onClick={() => {
-                          void (async () => {
-                            const outcome = await runXlsmExport(pj);
-                            if (!outcome) {
-                              setExportModal({ sheet: pj, mode: 'missing-template', outcome: null });
-                            } else {
-                              setExportModal({ sheet: pj, mode: 'done', outcome });
-                            }
-                          })();
-                        }}
+                        onClick={() => void handleExportXlsmById(pj.id)}
                       >
                         <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
                       </Button>
@@ -407,14 +636,7 @@ export function DashboardView() {
                         variant="ghost"
                         title="Exportar JSON"
                         aria-label={`Exportar ${pj.general.nombre} a JSON`}
-                        onClick={() => {
-                          const raw = exportCharacterByIdJson(pj.id);
-                          if (raw) {
-                            const safeName =
-                              pj.general.nombre.replace(/[^a-zA-Z0-9áéíóúÁÉÍÓÚñÑ_-]+/g, '_') || 'personaje';
-                            triggerDownload(`${safeName}.anima.json`, raw);
-                          }
-                        }}
+                        onClick={() => void handleExportJsonById(pj.id, pj.general.nombre)}
                       >
                         <Download className="h-3.5 w-3.5" aria-hidden="true" />
                       </Button>
@@ -440,7 +662,13 @@ export function DashboardView() {
         result={pendingXlsm}
         onClose={() => setPendingXlsm(null)}
         onConfirm={(res) => {
-          void createCharacter(res.sheet, 'principal');
+          const sanitized = sanitizeCharacterPortraits(res.sheet);
+          if (sanitized.strippedPortrait || sanitized.strippedAdditional) {
+            setImportNotice(
+              'La imagen incrustada del archivo Excel se omitió. Puedes añadir un enlace externo https:// desde «Editar datos».',
+            );
+          }
+          void createCharacter(sanitized.sheet, 'principal');
           setPendingXlsm(null);
         }}
       />
@@ -460,14 +688,14 @@ export function DashboardView() {
       )}
 
       <ModalDialog
-        open={Boolean(deleteTarget)}
+        open={Boolean(confirmDeleteId)}
         onClose={() => setConfirmDeleteId(null)}
         title="Confirmar eliminación"
         className="modal-dialog-sm"
       >
         <div className="space-y-4">
           <p className="text-sm text-foreground">
-            ¿Eliminar permanentemente la ficha de <strong>{deleteTarget?.general.nombre}</strong>? Puedes
+            ¿Eliminar permanentemente la ficha de <strong>{deleteTargetName}</strong>? Puedes
             exportarla a JSON antes de borrarla.
           </p>
           <div className="flex justify-end gap-2">

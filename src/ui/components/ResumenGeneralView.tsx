@@ -10,6 +10,7 @@ import {
   XlsmExportDialog,
   type XlsmExportOutcome,
 } from '@/ui/components/XlsmExportDialog';
+import { PortraitAvatar } from '@/ui/primitives/PortraitAvatar';
 import { StatCard, SubTabs } from '@/ui/primitives/Layout';
 import {
   Badge,
@@ -142,6 +143,22 @@ export function ResumenGeneralView({
           {/* Vista ejecutiva fiel a `02_Resumen_p1.png`: Identidad/Stats/Resistencias + Combate/TA + Ki/Magia/Psíquica + Secundarias compactas */}
           <Card className="overflow-hidden">
             <CardContent className="p-4 space-y-4">
+              <div className="flex items-center gap-3 pb-3 border-b border-border">
+                <PortraitAvatar
+                  url={sheet.general.retratoDataUrl}
+                  name={computed.resumen.nombre}
+                  className="h-12 w-12"
+                />
+                <div className="min-w-0">
+                  <h2 className="font-display text-lg font-semibold text-foreground truncate leading-tight">
+                    {computed.resumen.nombre}
+                  </h2>
+                  <p className="text-xs text-muted truncate">
+                    {sheet.general.raza}
+                    {sheet.general.nephilim ? ` · ${sheet.general.nephilim}` : ''} — {computed.resumen.categoriasTexto} · Nv {computed.resumen.nivelTexto}
+                  </p>
+                </div>
+              </div>
               <div className="grid grid-cols-4 sm:grid-cols-8 gap-2 text-center border-b border-border pb-3">
                 {STAT_KEYS.map((key) => {
                   const st = computed.char.stats[key];

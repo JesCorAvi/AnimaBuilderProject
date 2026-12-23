@@ -3,7 +3,9 @@ import { CATEGORIES_DATA, CORE_TABLES, RACES } from '@/data';
 import { createBlankCharacter, computeCharacter, STAT_KEYS, type StatKey } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
+import { sanitizePortraitUrl } from '@/ui/lib/portraitUrl';
 import { ModalDialog } from '@/ui/primitives/Dialog';
+import { PortraitUrlField } from '@/ui/primitives/PortraitAvatar';
 import { Badge, Button, Field, Input, Select } from '@/ui/primitives/ui';
 
 export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
@@ -11,6 +13,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
   const [step, setStep] = React.useState(0);
   const [nombre, setNombre] = React.useState('');
   const [jugador, setJugador] = React.useState('');
+  const [retratoUrl, setRetratoUrl] = React.useState('');
   const [raza, setRaza] = React.useState('Humano');
   const [nephilim, setNephilim] = React.useState('');
   const [sexo, setSexo] = React.useState('Hombre');
@@ -30,6 +33,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
     if (open) {
       setStep(0);
       setNombre('');
+      setRetratoUrl('');
       setVentajas([]);
       setDesventajas([]);
       setLegados([]);
@@ -50,6 +54,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
         sexo,
         region,
         claseSocial,
+        retratoDataUrl: sanitizePortraitUrl(retratoUrl),
       },
       categorias: [{ nombre: categoria, nivel: Math.max(0, nivel) }],
       stats: {
@@ -67,7 +72,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
       legados,
       ajusteLegadosComoNivel,
     };
-  }, [nombre, jugador, raza, nephilim, sexo, region, claseSocial, categoria, nivel, stats, ventajas, desventajas, legados, ajusteLegadosComoNivel]);
+  }, [nombre, jugador, retratoUrl, raza, nephilim, sexo, region, claseSocial, categoria, nivel, stats, ventajas, desventajas, legados, ajusteLegadosComoNivel]);
 
   const preview = React.useMemo(() => computeCharacter(draft), [draft]);
 
@@ -109,7 +114,14 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
         </div>
 
         {step === 0 && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div className="space-y-3.5">
+            <PortraitUrlField
+              value={retratoUrl}
+              name={nombre || 'Personaje'}
+              onChange={setRetratoUrl}
+              compact
+            />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
             <Field label="Nombre del personaje">
               <Input
                 value={nombre}
@@ -176,6 +188,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
                 ))}
               </Select>
             </Field>
+          </div>
           </div>
         )}
 

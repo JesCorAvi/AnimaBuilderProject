@@ -4,6 +4,7 @@
  */
 import Dexie, { type Table } from 'dexie';
 import { CharacterSheetSchema, type CharacterSheet } from '@/engine';
+import { sanitizeCharacterPortraits } from '@/ui/lib/portraitUrl';
 
 export class AnimaDatabase extends Dexie {
   characters!: Table<CharacterSheet, string>;
@@ -22,13 +23,15 @@ export async function listCharacters(): Promise<CharacterSheet[]> {
   const rows = await db.characters.orderBy('updatedAt').reverse().toArray();
   return rows.map((r) => {
     const parsed = CharacterSheetSchema.safeParse(r);
-    return parsed.success ? parsed.data : r;
+    const sheet = parsed.success ? parsed.data : r;
+    return sanitizeCharacterPortraits(sheet).sheet;
   });
 }
 
 export async function saveCharacter(sheet: CharacterSheet): Promise<void> {
+  const clean = sanitizeCharacterPortraits(sheet).sheet;
   const stamped: CharacterSheet = {
-    ...sheet,
+    ...clean,
     updatedAt: new Date().toISOString(),
   };
   await db.characters.put(stamped);

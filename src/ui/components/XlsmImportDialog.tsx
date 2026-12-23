@@ -1,5 +1,6 @@
-import { AlertTriangle, CheckCircle2, FileSpreadsheet } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, FileSpreadsheet, ImageOff } from 'lucide-react';
 import type { XlsmImportResult } from '@/importers/xlsmImporter';
+import { isForbiddenImageScheme } from '@/ui/lib/portraitUrl';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 import { Badge, Button } from '@/ui/primitives/ui';
 
@@ -16,6 +17,9 @@ export function XlsmImportDialog({
   const pct =
     result.totalChecks > 0 ? Math.round((result.matchedChecks / result.totalChecks) * 100) : 100;
   const mismatches = result.checks.filter((c) => !c.match);
+  const hasEmbeddedImage =
+    isForbiddenImageScheme(result.sheet.general.retratoDataUrl) ||
+    isForbiddenImageScheme(result.sheet.general.imagenAdicionalDataUrl);
 
   return (
     <ModalDialog
@@ -68,6 +72,17 @@ export function XlsmImportDialog({
             <dd className="font-bold text-base tabular-nums">{result.sheet.combate.armaduras.length}</dd>
           </div>
         </dl>
+
+        {hasEmbeddedImage && (
+          <div className="rounded-[3px] border border-border bg-surface-elevated/80 p-3 text-xs flex items-start gap-2">
+            <ImageOff className="h-4 w-4 text-muted shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="text-foreground/85 leading-snug">
+              El archivo Excel incluye imágenes incrustadas. Por política de almacenamiento no se guardan
+              imágenes locales ni en la nube: se omitirán al importar y podrás añadir un enlace externo{' '}
+              <code>https://</code> después.
+            </p>
+          </div>
+        )}
 
         {result.warnings.length > 0 && (
           <div className="rounded-[3px] border border-warning/35 bg-warning-soft p-3 text-xs space-y-1">

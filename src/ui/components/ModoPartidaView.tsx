@@ -47,6 +47,7 @@ export function ModoPartidaView({
   computed: ComputedCharacter;
 }) {
   const updateActive = useCharacterStore((s) => s.updateActive);
+  const updateActiveVitals = useCharacterStore((s) => s.updateActiveVitals);
   const setActiveTab = useCharacterStore((s) => s.setActiveTab);
   const rollAnimaDice = useCharacterStore((s) => s.rollAnimaDice);
   const diceLog = useCharacterStore((s) => s.diceLog);
@@ -73,44 +74,79 @@ export function ModoPartidaView({
   const tempATA = sheet.partida.modTemporalATA;
   const tempFis = sheet.partida.modTemporalFisico;
 
-  const setPV = (val: number) =>
-    updateActive((s) => ({ ...s, partida: { ...s.partida, pvActual: Math.max(-200, Math.min(pvMax, val)) } }));
-  const setFat = (val: number) =>
-    updateActive((s) => ({ ...s, partida: { ...s.partida, cansancioActual: Math.max(0, Math.min(fatMax, val)) } }));
-  const setZeon = (val: number) =>
-    updateActive((s) => ({ ...s, partida: { ...s.partida, zeonActual: Math.max(0, Math.min(zeonMax, val)) } }));
-  const setKi = (val: number) =>
-    updateActive((s) => ({ ...s, partida: { ...s.partida, kiActual: Math.max(0, Math.min(kiMax, val)) } }));
+  const setPV = (val: number) => {
+    const nextVal = Math.max(-200, Math.min(pvMax, val));
+    updateActiveVitals(
+      (s) => ({ ...s, partida: { ...s.partida, pvActual: nextVal } }),
+      { currentHp: nextVal },
+    );
+  };
+  const setFat = (val: number) => {
+    const nextVal = Math.max(0, Math.min(fatMax, val));
+    updateActiveVitals(
+      (s) => ({ ...s, partida: { ...s.partida, cansancioActual: nextVal } }),
+      { currentFatigue: nextVal },
+    );
+  };
+  const setZeon = (val: number) => {
+    const nextVal = Math.max(0, Math.min(zeonMax, val));
+    updateActiveVitals(
+      (s) => ({ ...s, partida: { ...s.partida, zeonActual: nextVal } }),
+      { currentZeon: nextVal },
+    );
+  };
+  const setKi = (val: number) => {
+    const nextVal = Math.max(0, Math.min(kiMax, val));
+    updateActiveVitals(
+      (s) => ({ ...s, partida: { ...s.partida, kiActual: nextVal } }),
+      { currentKi: nextVal },
+    );
+  };
   const setKiStat = (st: string, val: number) => {
     const maxVal = computed.ki.kiPorStat[st as (typeof KI_STAT_KEYS)[number]] ?? 0;
-    updateActive((s) => ({
-      ...s,
-      partida: {
-        ...s.partida,
-        kiPorStatActual: {
-          ...s.partida.kiPorStatActual,
-          [st]: Math.max(0, Math.min(maxVal, val)),
+    const clamped = Math.max(0, Math.min(maxVal, val));
+    const nextMap = { ...sheet.partida.kiPorStatActual, [st]: clamped };
+    updateActiveVitals(
+      (s) => ({
+        ...s,
+        partida: {
+          ...s.partida,
+          kiPorStatActual: nextMap,
         },
-      },
-    }));
+      }),
+      { kiPorStatActual: nextMap },
+    );
   };
 
-  const fullRest = () =>
-    updateActive((s) => ({
-      ...s,
-      partida: {
-        ...s.partida,
-        pvActual: pvMax,
-        cansancioActual: fatMax,
-        zeonActual: zeonMax,
-        kiActual: kiMax,
-        kiPorStatActual: Object.fromEntries(
-          KI_STAT_KEYS.map((st) => [st, computed.ki.kiPorStat[st] ?? 0]),
-        ),
+  const fullRest = () => {
+    const fullKiMap = Object.fromEntries(
+      KI_STAT_KEYS.map((st) => [st, computed.ki.kiPorStat[st] ?? 0]),
+    );
+    updateActiveVitals(
+      (s) => ({
+        ...s,
+        partida: {
+          ...s.partida,
+          pvActual: pvMax,
+          cansancioActual: fatMax,
+          zeonActual: zeonMax,
+          kiActual: kiMax,
+          kiPorStatActual: fullKiMap,
+          modTemporalATA: 0,
+          modTemporalFisico: 0,
+        },
+      }),
+      {
+        currentHp: pvMax,
+        currentFatigue: fatMax,
+        currentZeon: zeonMax,
+        currentKi: kiMax,
+        kiPorStatActual: fullKiMap,
         modTemporalATA: 0,
         modTemporalFisico: 0,
       },
-    }));
+    );
+  };
 
   const hasMagic =
     hasDon(sheet) ||

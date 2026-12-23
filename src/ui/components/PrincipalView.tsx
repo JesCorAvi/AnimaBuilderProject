@@ -1,7 +1,6 @@
 import * as React from 'react';
 import {
   ArrowUpCircle,
-  ImagePlus,
   Pencil,
   Plus,
   SlidersHorizontal,
@@ -18,6 +17,7 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
+import { PortraitAvatar, PortraitUrlField } from '@/ui/primitives/PortraitAvatar';
 import {
   AdvantageBrowserPanel,
   type AdvantageBrowserTab,
@@ -78,7 +78,6 @@ export function PrincipalView({
   const [advInitialTab, setAdvInitialTab] = React.useState<AdvantageBrowserTab>('ventajas');
   const [advInitialSection, setAdvInitialSection] = React.useState<AdvantageSubSection>('Comunes');
   const [creaturePickerMode, setCreaturePickerMode] = React.useState<'esencial' | 'poder' | null>(null);
-  const imgRef = React.useRef<HTMLInputElement>(null);
 
   const openAdvantagesAt = (tab: AdvantageBrowserTab, section: AdvantageSubSection = 'Comunes') => {
     setAdvInitialTab(tab);
@@ -132,18 +131,6 @@ export function PrincipalView({
     return [];
   }, [creaturePickerMode]);
 
-  const handlePortraitUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    e.target.value = '';
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const dataUrl = typeof reader.result === 'string' ? reader.result : '';
-      updateActive((s) => ({ ...s, general: { ...s.general, retratoDataUrl: dataUrl } }));
-    };
-    reader.readAsDataURL(file);
-  };
-
   const showCreatureSection =
     sheet.general.raza === 'Criatura' ||
     sheet.habilidadesEsenciales.length > 0 ||
@@ -172,17 +159,11 @@ export function PrincipalView({
         }
       >
         <div className="flex items-center gap-3 min-w-0">
-          {sheet.general.retratoDataUrl ? (
-            <img
-              src={sheet.general.retratoDataUrl}
-              alt={`Retrato de ${sheet.general.nombre}`}
-              className="h-11 w-11 rounded-[2px] border border-brass/70 object-cover shrink-0 bg-surface-elevated"
-            />
-          ) : (
-            <div className="h-11 w-11 rounded-[2px] border border-brass/70 bg-primary-soft text-primary flex items-center justify-center font-title text-lg font-semibold shrink-0">
-              {(sheet.general.nombre || '?').slice(0, 1).toUpperCase()}
-            </div>
-          )}
+          <PortraitAvatar
+            url={sheet.general.retratoDataUrl}
+            name={sheet.general.nombre}
+            className="h-11 w-11"
+          />
           <div className="min-w-0 flex-1 grid grid-cols-1 md:grid-cols-[minmax(0,1.4fr)_auto] gap-x-5 gap-y-0.5 items-center">
             <div className="min-w-0">
               <div className="flex flex-wrap items-baseline gap-x-2">
@@ -976,30 +957,11 @@ export function PrincipalView({
         subtitle="Hoja General / Principal — raza, raíces culturales, retrato y naturaleza del ser"
       >
         <div className="space-y-4">
-          <div className="flex items-center gap-3 pb-3 border-b border-border">
-            <div className="h-14 w-14 rounded-[2px] border border-border bg-surface-elevated overflow-hidden flex items-center justify-center shrink-0">
-              {sheet.general.retratoDataUrl ? (
-                <img src={sheet.general.retratoDataUrl} alt="Retrato" className="h-full w-full object-contain" />
-              ) : (
-                <ImagePlus className="h-5 w-5 text-muted" aria-hidden="true" />
-              )}
-            </div>
-            <input ref={imgRef} type="file" accept="image/*" onChange={handlePortraitUpload} className="hidden" />
-            <div className="flex flex-col gap-1.5">
-              <Button size="sm" variant="secondary" onClick={() => imgRef.current?.click()}>
-                Subir retrato
-              </Button>
-              {sheet.general.retratoDataUrl && (
-                <Button
-                  size="sm"
-                  variant="ghost"
-                  onClick={() => updateActive((s) => ({ ...s, general: { ...s.general, retratoDataUrl: '' } }))}
-                >
-                  Quitar imagen
-                </Button>
-              )}
-            </div>
-          </div>
+          <PortraitUrlField
+            value={sheet.general.retratoDataUrl}
+            name={sheet.general.nombre}
+            onChange={(url) => updateActive((s) => ({ ...s, general: { ...s.general, retratoDataUrl: url } }))}
+          />
 
           <Field label="Nombre">
             <Input

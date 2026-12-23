@@ -2,6 +2,7 @@ import * as React from 'react';
 import { Backpack, Coins, Plus, Trash2 } from 'lucide-react';
 import { type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { validatePortraitUrl } from '@/ui/lib/portraitUrl';
 import {
   Badge,
   Button,
@@ -235,7 +236,7 @@ export function InventarioView({
         </Card>
       )}
 
-      {(sheet.general.titulos || sheet.general.contactos || sheet.general.joyasYOtros || sheet.general.particularidades || sheet.general.imagenAdicionalDataUrl) && (
+      {(sheet.general.titulos || sheet.general.contactos || sheet.general.joyasYOtros || sheet.general.particularidades || validatePortraitUrl(sheet.general.imagenAdicionalDataUrl).valid && Boolean(sheet.general.imagenAdicionalDataUrl)) && (
         <Card>
           <CardHeader><CardTitle>Títulos, contactos, particularidades y notas de General</CardTitle></CardHeader>
           <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
@@ -263,12 +264,17 @@ export function InventarioView({
                 <p className="whitespace-pre-line text-foreground mt-0.5">{sheet.general.particularidades}</p>
               </div>
             )}
-            {sheet.general.imagenAdicionalDataUrl && (
+            {sheet.general.imagenAdicionalDataUrl && validatePortraitUrl(sheet.general.imagenAdicionalDataUrl).valid && (
               <div className="md:col-span-2">
-                <div className="font-semibold text-muted uppercase text-[10px] mb-1">Imagen adicional (General!M30)</div>
+                <div className="font-semibold text-muted uppercase text-[10px] mb-1">Imagen adicional (enlace externo)</div>
                 <img
                   src={sheet.general.imagenAdicionalDataUrl}
                   alt={`Imagen adicional de ${sheet.general.nombre}`}
+                  referrerPolicy="no-referrer"
+                  loading="lazy"
+                  onError={(e) => {
+                    (e.currentTarget as HTMLImageElement).style.display = 'none';
+                  }}
                   className="max-h-56 rounded-[3px] border border-border object-contain bg-surface-elevated"
                 />
               </div>
