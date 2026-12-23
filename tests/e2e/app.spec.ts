@@ -14,8 +14,8 @@ test.describe('Anima: Beyond Fantasy Web Sheet — Rediseño Nivel20/Pathbuilder
 
     await page.goto('/');
     await expect(page.getByRole('heading', { name: 'Mis Personajes' })).toBeVisible();
-    await expect(page.getByText('Valkor de Abel')).toBeVisible();
-    await expect(page.getByText('Lyra Solarys')).toBeVisible();
+    await expect(page.getByText('Valkor de Abel')).toHaveCount(0);
+    await expect(page.getByText('Lyra Solarys')).toHaveCount(0);
 
     // 1. Crear personaje desde Asistente guiado
     await page.getByRole('button', { name: 'Nuevo personaje' }).click();
@@ -35,7 +35,7 @@ test.describe('Anima: Beyond Fantasy Web Sheet — Rediseño Nivel20/Pathbuilder
     await page.getByPlaceholder(/Buscar desventaja/).fill('Miopía');
     await page.getByRole('button', { name: 'Añadir Miopía' }).first().click();
     await page.getByRole('button', { name: 'Siguiente' }).click();
-    await page.getByRole('button', { name: 'Crear personaje' }).click();
+    await page.getByRole('button', { name: 'Crear personaje', exact: true }).click();
 
     // 2. Principal (hoja unificada) + BreakdownTip + Drawer de edición de característica
     await expect(page.getByRole('heading', { level: 1, name: 'Principal' })).toBeVisible();

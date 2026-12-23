@@ -6,13 +6,11 @@ import {
   Play,
   Plus,
   Search,
-  Sparkles,
-  Swords,
   Trash2,
   Upload,
   Wand2,
 } from 'lucide-react';
-import { createBlankCharacter, createStarterPresets } from '@/engine';
+import { createBlankCharacter } from '@/engine';
 import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter';
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
 import { pluralEs } from '@/ui/lib/formatSource';
@@ -232,7 +230,7 @@ export function DashboardView() {
         </div>
       )}
 
-      {/* Buscador + ejemplos rápidos */}
+      {/* Buscador */}
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <div className="relative flex-1 min-w-60 max-w-md">
           <Search
@@ -248,38 +246,17 @@ export function DashboardView() {
             aria-label="Buscar personajes"
           />
         </div>
-        <div className="flex items-center gap-1.5">
-          <span className="text-[11px] text-muted hidden sm:inline mr-1">Ejemplos:</span>
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => {
-              const presets = createStarterPresets();
-              void createCharacter(presets[0], 'principal');
-            }}
-          >
-            <Swords className="h-3 w-3" aria-hidden="true" />
-            Guerrero
-          </Button>
-          <Button
-            variant="outline"
-            size="sm"
-            onClick={() => {
-              const presets = createStarterPresets();
-              void createCharacter(presets[1], 'principal');
-            }}
-          >
-            <Sparkles className="h-3 w-3" aria-hidden="true" />
-            Hechicera
-          </Button>
-        </div>
       </div>
 
       {/* Cuadrícula editorial densa */}
       {filtered.length === 0 ? (
         <Card>
           <CardContent className="py-12 text-center space-y-3">
-            <p className="text-sm text-muted">No se encontraron personajes con ese criterio.</p>
+            <p className="text-sm text-muted">
+              {characters.length === 0
+                ? 'Aún no tienes fichas guardadas. Crea un personaje nuevo o importa un archivo .xlsm / .json.'
+                : 'No se encontraron personajes con ese criterio.'}
+            </p>
             <Button onClick={() => setWizardOpen(true)}>
               <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
               Crear personaje guiado

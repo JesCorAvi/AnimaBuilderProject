@@ -119,7 +119,7 @@ test.describe('Fase E — Auditoría Integral UI + Importador .xlsm + Ventajas/D
     // Volver a escritorio y confirmar creación
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.getByRole('button', { name: 'Siguiente' }).click();
-    await page.getByRole('button', { name: 'Crear personaje' }).click();
+    await page.getByRole('button', { name: 'Crear personaje', exact: true }).click();
     await expect(page.getByRole('heading', { level: 1, name: 'Principal' })).toBeVisible();
     await assertCleanDom(page, 'Aria Principal');
 

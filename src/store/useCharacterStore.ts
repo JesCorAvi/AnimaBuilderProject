@@ -6,7 +6,6 @@ import { create } from 'zustand';
 import {
   computeCharacter,
   createBlankCharacter,
-  createStarterPresets,
   duplicateCharacter,
   exportCharacterJson,
   importCharacterJson,
@@ -81,11 +80,15 @@ interface CharacterStoreState {
 }
 
 let saveTimer: ReturnType<typeof setTimeout> | null = null;
+let pendingSaveId: string | null = null;
 
 function scheduleSave(sheet: CharacterSheet, set: (partial: Partial<CharacterStoreState>) => void): void {
   set({ saveStatus: 'saving' });
   if (saveTimer) clearTimeout(saveTimer);
+  pendingSaveId = sheet.id;
   saveTimer = setTimeout(() => {
+    saveTimer = null;
+    pendingSaveId = null;
     void saveCharacter(sheet)
       .then(() => set({ saveStatus: 'saved', lastError: null }))
       .catch((err: unknown) =>
@@ -113,14 +116,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   init: async () => {
     if (get().initialized) return;
     try {
-      let chars = await listCharacters();
-      if (chars.length === 0) {
-        const presets = createStarterPresets();
-        for (const p of presets) {
-          await saveCharacter(p);
-        }
-        chars = await listCharacters();
-      }
+      const chars = await listCharacters();
       set({
         initialized: true,
         characters: chars,
@@ -129,11 +125,10 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       });
     } catch (err: unknown) {
       // Fallback en memoria si IndexedDB estuviese bloqueado
-      const presets = createStarterPresets();
       set({
         initialized: true,
-        characters: presets,
-        activeId: presets[0]?.id ?? null,
+        characters: [],
+        activeId: null,
         saveStatus: 'error',
         lastError: err instanceof Error ? err.message : 'IndexedDB no disponible; modo memoria activo',
       });
@@ -181,6 +176,11 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   deleteCharacter: async (id) => {
+    if (saveTimer && pendingSaveId === id) {
+      clearTimeout(saveTimer);
+      saveTimer = null;
+      pendingSaveId = null;
+    }
     await deleteCharacterById(id).catch(() => undefined);
     set((state) => {
       const remaining = state.characters.filter((c) => c.id !== id);
