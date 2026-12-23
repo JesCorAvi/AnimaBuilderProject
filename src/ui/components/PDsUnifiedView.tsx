@@ -517,8 +517,11 @@ export function PDsUnifiedView({
               <option key={g} value={g}>{g}</option>
             ))}
           </Select>
-          <span className="text-xs text-muted ml-auto">
-            Mostrando {filteredSec.length} de {secondary.skills.length}
+          <span className="text-xs text-muted ml-auto tabular-nums">
+            Bonos Nat.: <strong>{Object.values(sheet.bonoNatSecundarias).reduce((a, b) => a + b, 0)}</strong> · Hab. Nat.:{' '}
+            <strong>{Object.values(sheet.habNatSecundarias).reduce((a, b) => a + b, 0)}</strong> · Novel:{' '}
+            <strong>{Object.values(sheet.bonoNovelSecundarias).reduce((a, b) => a + b, 0)}</strong> ·{' '}
+            {filteredSec.length}/{secondary.skills.length}
           </span>
         </div>
 
@@ -533,6 +536,9 @@ export function PDsUnifiedView({
                     PD {c.nombre}
                   </th>
                 ))}
+                <th className="text-center hidden xl:table-cell">Nat.</th>
+                <th className="text-center hidden xl:table-cell">Hab.</th>
+                <th className="text-center hidden xl:table-cell">Nov.</th>
                 <th className="text-right">Pen. Eq.</th>
                 <th className="text-right">Total</th>
                 <th className="w-20 text-right">Detalle</th>
@@ -541,7 +547,7 @@ export function PDsUnifiedView({
             <tbody>
               {filteredSec.length === 0 ? (
                 <tr>
-                  <td colSpan={cats.length + 5} className="text-center py-8 text-sm text-muted">
+                  <td colSpan={cats.length + 8} className="text-center py-8 text-sm text-muted">
                     Ninguna habilidad secundaria coincide con el filtro.{' '}
                     {onlyTrained && (
                       <button
@@ -589,6 +595,15 @@ export function PDsUnifiedView({
                           </div>
                         </td>
                       ))}
+                      <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
+                        {sheet.bonoNatSecundarias[sk.nombre] || '—'}
+                      </td>
+                      <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
+                        {sheet.habNatSecundarias[sk.nombre] || '—'}
+                      </td>
+                      <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
+                        {sheet.bonoNovelSecundarias[sk.nombre] || '—'}
+                      </td>
                       <td className="text-right text-xs tabular-nums text-warning">
                         {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
                       </td>

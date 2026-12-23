@@ -13,10 +13,10 @@ import {
   type KiTechnique,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { KiTreeSvg } from '@/ui/components/trees/KiTreeSvg';
 import {
   CatalogPickerModal,
   CollapsibleSection,
-  StatCard,
   SubTabs,
   type CatalogItem,
 } from '@/ui/primitives/Layout';
@@ -46,6 +46,7 @@ export function KiView({
   const updateActive = useCharacterStore((s) => s.updateActive);
   const { ki } = computed;
   const [subTab, setSubTab] = React.useState<'resumen' | 'tecnicas'>('resumen');
+  const [treeTab, setTreeTab] = React.useState<'ki' | 'nemesis'>('ki');
   const [kiPickerOpen, setKiPickerOpen] = React.useState(false);
   const [nemPickerOpen, setNemPickerOpen] = React.useState(false);
 
@@ -58,6 +59,7 @@ export function KiView({
   const [techAtadura, setTechAtadura] = React.useState('');
   const [techRedCM, setTechRedCM] = React.useState(0);
   const [techRedKi, setTechRedKi] = React.useState(0);
+  const [techKiDist, setTechKiDist] = React.useState<Record<string, number>>({});
   const [selectedEffect, setSelectedEffect] = React.useState(
     KI_TECHNIQUES_DATA.efectosOpciones[0]?.efecto ?? '',
   );
@@ -107,7 +109,7 @@ export function KiView({
       elementos: techAtadura ? [techAtadura] : [],
       reduccionCM: techRedCM,
       reduccionKi: techRedKi,
-      kiDistribuido: {},
+      kiDistribuido: techKiDist,
     }),
     [
       techName,
@@ -121,10 +123,16 @@ export function KiView({
       draftDisadvs,
       techRedCM,
       techRedKi,
+      techKiDist,
     ],
   );
   const draftEval = React.useMemo(() => evaluateKiTechnique(draftTech), [draftTech]);
   const draftRules = React.useMemo(() => checkKiTechniqueRules(draftTech), [draftTech]);
+  const kiAsignado = React.useMemo(
+    () => Object.values(techKiDist).reduce((a, b) => a + (Number(b) || 0), 0),
+    [techKiDist],
+  );
+  const kiSinRepartir = draftEval.costeKiTotal - kiAsignado;
 
   const kiCatalog = React.useMemo<CatalogItem[]>(
     () =>
@@ -161,18 +169,46 @@ export function KiView({
     [sealElem, sealLvl, sheet],
   );
 
+  const toggleKi = (name: string) =>
+    updateActive((s) => ({
+      ...s,
+      ki: {
+        ...s.ki,
+        habilidadesActivas: s.ki.habilidadesActivas.includes(name)
+          ? s.ki.habilidadesActivas.filter((h) => h !== name)
+          : [...s.ki.habilidadesActivas, name],
+      },
+    }));
+
+  const toggleNemesis = (name: string) =>
+    updateActive((s) => ({
+      ...s,
+      ki: {
+        ...s.ki,
+        nemesisActivas: s.ki.nemesisActivas.includes(name)
+          ? s.ki.nemesisActivas.filter((h) => h !== name)
+          : [...s.ki.nemesisActivas, name],
+      },
+    }));
+
   return (
     <div className="space-y-5">
       <SectionTitle
         icon={<Flame className="h-5 w-5 text-ki" aria-hidden="true" />}
         title="Ki"
-        subtitle="Dominios del Ki, Némesis, Sellos del Dragón y Creación de Técnicas"
+        subtitle="Hoja Ki y Creación de Técnicas — matriz de acumulaciones, árboles conectados SVG, sellos y técnicas"
         actions={
-          <ToggleSwitch
-            label="Unificación del Ki"
-            checked={sheet.ki.unificacion === 'Sí'}
-            onChange={(v) => updateActive((s) => ({ ...s, ki: { ...s.ki, unificacion: v ? 'Sí' : 'No' } }))}
-          />
+          <div className="flex flex-wrap items-center gap-2">
+            <ToggleSwitch
+              label="Unificación del Ki"
+              checked={sheet.ki.unificacion === 'Sí'}
+              onChange={(v) => updateActive((s) => ({ ...s, ki: { ...s.ki, unificacion: v ? 'Sí' : 'No' } }))}
+            />
+            <Button size="sm" variant="outline" onClick={() => setKiPickerOpen(true)}>
+              <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+              Añadir / gestionar
+            </Button>
+          </div>
         }
       />
 
@@ -181,335 +217,335 @@ export function KiView({
         active={subTab}
         onChange={setSubTab}
         items={[
-          { id: 'resumen', label: 'Resumen y Árboles', count: sheet.ki.habilidadesActivas.length + sheet.ki.nemesisActivas.length },
+          { id: 'resumen', label: 'Dominios del Ki y Árboles', count: sheet.ki.habilidadesActivas.length + sheet.ki.nemesisActivas.length },
           { id: 'tecnicas', label: 'Creación de Técnicas', count: ki.tecnicas.length },
         ]}
       />
 
       {subTab === 'resumen' ? (
         <div className="space-y-5">
-          {/* KPIs */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCard
-              label="Reserva de Ki"
-              value={ki.kiTotal}
-              sublabel={sheet.ki.unificacion === 'Sí' ? 'Unificado' : 'Por característica'}
-              breakdown={ki.breakdown.kiTotal}
-              tone="ki"
-            />
-            <StatCard label="Acumulación Total" value={ki.acumTotal} sublabel="Por turno" />
-            <div className="rounded-xl border border-border bg-surface p-4 card-shadow space-y-2">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                Conocimiento Marcial
+          {/* Bloque superior fiel a la columna izquierda de `08_Ki.png` */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+            {/* Matriz Puntos de Ki y Acumulaciones (Acu. | ½ | Ki | Actual) */}
+            <Card className="lg:col-span-7 overflow-hidden">
+              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 border-b border-border bg-surface-elevated/60">
+                <span className="text-xs font-bold uppercase tracking-wider text-ki">Puntos de Ki y Acumulaciones</span>
+                <span className="text-[11px] font-mono tabular-nums text-foreground">
+                  KI Total: <strong className="text-ki">{ki.kiTotal}</strong> · Acum: <strong>{ki.acumTotal}</strong>
+                </span>
               </div>
-              <div className={`text-2xl font-bold tabular-nums ${ki.excesoCM ? 'text-danger' : 'text-foreground'}`}>
-                {ki.cmUsado} / {ki.cmTotal}
-              </div>
-              <ProgressBar value={ki.cmUsado} max={ki.cmTotal} tone={ki.excesoCM ? 'danger' : 'ki'} />
-            </div>
-            <StatCard
-              label="Detección / Ocultación"
-              value={`${ki.deteccionKi ?? '—'} / ${ki.ocultacionKi ?? '—'}`}
-              sublabel="Según habilidades"
-            />
-          </div>
-
-          {/* Tabla Ki / Acum por característica */}
-          <Card>
-            {sheet.ki.unificacion === 'Sí' && (
-              <div className="px-4 py-2 border-b border-border text-[11px] text-muted">
-                Nota (Ki!G24): Con Unificación del Ki no se unifican las acumulaciones.
-              </div>
-            )}
-            <CardContent className="p-0">
-              <div className="table-wrapper" role="region" tabIndex={0} aria-label="Ki y Acumulaciones por característica">
-                <table className="anima-table">
+              {sheet.ki.unificacion === 'Sí' && (
+                <div className="px-4 py-1.5 border-b border-border text-[11px] text-muted bg-warning-soft/40">
+                  Nota (Ki!G24): Con Unificación del Ki no se unifican las acumulaciones.
+                </div>
+              )}
+              <div className="table-wrapper" role="region" tabIndex={0} aria-label="Matriz de Puntos de Ki y Acumulaciones">
+                <table className="anima-table text-xs">
                   <thead>
                     <tr>
-                      <th>Característica</th>
-                      {KI_STAT_KEYS.map((st) => (
-                        <th key={st} className="text-center">{st}</th>
-                      ))}
+                      <th>Car.</th>
+                      <th className="text-center">Acu.</th>
+                      <th className="text-center">Mitad</th>
+                      <th className="text-center">Ki Máx.</th>
+                      <th className="text-center">Ki Actual</th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr>
-                      <th scope="row">Puntos de Ki</th>
-                      {KI_STAT_KEYS.map((st) => (
-                        <td key={st} className="text-center font-bold tabular-nums text-ki">
+                    {KI_STAT_KEYS.map((st) => (
+                      <tr key={st}>
+                        <th scope="row" className="font-semibold">{st}</th>
+                        <td className="text-center tabular-nums font-medium">{ki.acumPorStat[st]}</td>
+                        <td className="text-center tabular-nums text-muted">{ki.acumMitadPorStat[st]}</td>
+                        <td className="text-center tabular-nums font-bold text-ki">
                           {ki.kiPorStat[st] ?? 'Unif.'}
                         </td>
-                      ))}
-                    </tr>
-                    <tr>
-                      <th scope="row">Acumulación (½)</th>
-                      {KI_STAT_KEYS.map((st) => (
-                        <td key={st} className="text-center tabular-nums">
-                          <strong>{ki.acumPorStat[st]}</strong>{' '}
-                          <span className="text-xs text-muted">({ki.acumMitadPorStat[st]})</span>
+                        <td className="text-center tabular-nums text-muted">
+                          {sheet.ki.unificacion === 'Sí' ? '—' : (ki.kiPorStat[st] ?? 0)}
                         </td>
-                      ))}
-                    </tr>
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>
+            </Card>
+
+            {/* Columna derecha superior: Puntos de CM, Detección/Ocultación, Límite, Sellos Dragón */}
+            <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
+              <Card>
+                <CardContent className="p-4 space-y-2">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="font-bold uppercase tracking-wider text-muted">Puntos de CM</span>
+                    <span className={`font-mono font-bold tabular-nums ${ki.excesoCM ? 'text-danger' : 'text-foreground'}`}>
+                      Usado {ki.cmUsado} / Total {ki.cmTotal}
+                    </span>
+                  </div>
+                  <ProgressBar value={ki.cmUsado} max={ki.cmTotal} tone={ki.excesoCM ? 'danger' : 'ki'} />
+                  <div className="grid grid-cols-4 gap-2 pt-1 text-[10px] text-center tabular-nums">
+                    <div><div className="text-muted">Hab. Ki</div><div className="font-semibold">{ki.cmHabilidadesKi}</div></div>
+                    <div><div className="text-muted">Némesis</div><div className="font-semibold">{ki.cmNemesis}</div></div>
+                    <div><div className="text-muted">Técnicas</div><div className="font-semibold">{ki.cmTecnicas}</div></div>
+                    <div><div className="text-muted">AM/Ars</div><div className="font-semibold">{ki.cmArtesYArs}</div></div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <div className="grid grid-cols-2 gap-3">
+                <Card>
+                  <CardContent className="p-3.5 text-center">
+                    <div className="text-[10px] font-bold uppercase text-muted">Detección Ki</div>
+                    <div className="text-2xl font-bold tabular-nums mt-0.5">{ki.deteccionKi ?? '—'}</div>
+                  </CardContent>
+                </Card>
+                <Card>
+                  <CardContent className="p-3.5 text-center">
+                    <div className="text-[10px] font-bold uppercase text-muted">Ocultación Ki</div>
+                    <div className="text-2xl font-bold tabular-nums mt-0.5">{ki.ocultacionKi ?? '—'}</div>
+                  </CardContent>
+                </Card>
+              </div>
+
+              <Card>
+                <CardContent className="p-3.5 flex items-center justify-between gap-2 text-xs">
+                  <span className="font-semibold text-muted">Límite / Sellos Dragón</span>
+                  <div className="flex items-center gap-2">
+                    <Badge variant="neutral">Lím. libres: {Math.max(0, 1 - (ki.cmLimites > 0 ? 1 : 0))}</Badge>
+                    <Badge variant="ki">{sheet.ki.sellosDragon.length} sellos</Badge>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+
+          {/* Árboles SVG interactivos fieles a `08_Ki.png` (Uso del Ki + Uso del Némesis) */}
+          <Card>
+            <CardHeader className="py-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setTreeTab('ki')}
+                  aria-pressed={treeTab === 'ki'}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors ${
+                    treeTab === 'ki' ? 'bg-warning-soft text-ki' : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+                  }`}
+                >
+                  Uso del Ki (40 CM) · {sheet.ki.habilidadesActivas.length}/{KI_TECHNIQUES_DATA.habilidadesKi.length}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setTreeTab('nemesis')}
+                  aria-pressed={treeTab === 'nemesis'}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors ${
+                    treeTab === 'nemesis' ? 'bg-danger-soft text-danger' : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+                  }`}
+                >
+                  Uso del Némesis (70 CM) · {sheet.ki.nemesisActivas.length}/{KI_TECHNIQUES_DATA.habilidadesNemesis.length}
+                </button>
+              </div>
+              <div className="flex items-center gap-2">
+                <Button size="sm" variant="ghost" onClick={() => (treeTab === 'ki' ? setKiPickerOpen(true) : setNemPickerOpen(true))}>
+                  Catálogo {treeTab === 'ki' ? 'Ki' : 'Némesis'}
+                </Button>
+              </div>
+            </CardHeader>
+            <CardContent className="p-4">
+              {treeTab === 'ki' ? (
+                <KiTreeSvg variant="ki" sheet={sheet} computed={computed} onToggle={toggleKi} />
+              ) : (
+                <KiTreeSvg variant="nemesis" sheet={sheet} computed={computed} onToggle={toggleNemesis} />
+              )}
             </CardContent>
           </Card>
 
-          {/* Habilidades del Ki */}
-          <CollapsibleSection
-            title="Habilidades del Ki"
-            badge={<Badge variant="ki">{sheet.ki.habilidadesActivas.length} / {KI_TECHNIQUES_DATA.habilidadesKi.length}</Badge>}
-            rightSlot={
-              <Button size="sm" onClick={() => setKiPickerOpen(true)}>
-                <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                Añadir / gestionar
-              </Button>
-            }
-          >
-            <div className="p-5">
-              {sheet.ki.habilidadesActivas.length === 0 ? (
-                <p className="text-sm text-muted">Ninguna habilidad de Ki activa.</p>
-              ) : (
-                <ul className="divide-y divide-border">
-                  {sheet.ki.habilidadesActivas.map((name) => {
-                    const def = KI_TECHNIQUES_DATA.habilidadesKi.find((h) => h.nombre === name);
-                    return (
-                      <li key={name} className="py-2.5 flex items-start justify-between gap-3">
-                        <div className="min-w-0">
-                          <div className="font-medium text-sm text-foreground flex items-center gap-2">
-                            {name}
-                            {def && <Badge variant="ki">{def.costeCM} CM</Badge>}
-                          </div>
-                          {def?.descripcionPdf && (
-                            <p className="text-xs text-muted mt-0.5 line-clamp-2">{def.descripcionPdf}</p>
-                          )}
-                        </div>
-                        <Button
-                          size="icon"
-                          variant="ghost"
-                          aria-label={`Quitar ${name}`}
-                          onClick={() =>
-                            updateActive((s) => ({
-                              ...s,
-                              ki: { ...s.ki, habilidadesActivas: s.ki.habilidadesActivas.filter((h) => h !== name) },
-                            }))
-                          }
-                        >
-                          <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                        </Button>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </div>
-          </CollapsibleSection>
-
-          {/* Némesis */}
-          <CollapsibleSection
-            title="Habilidades de Némesis"
-            defaultOpen={sheet.ki.nemesisActivas.length > 0}
-            badge={<Badge variant="danger">{sheet.ki.nemesisActivas.length} / {KI_TECHNIQUES_DATA.habilidadesNemesis.length}</Badge>}
-            rightSlot={
-              <Button size="sm" variant="outline" onClick={() => setNemPickerOpen(true)}>
-                <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                Añadir Némesis
-              </Button>
-            }
-          >
-            <div className="p-5">
-              {sheet.ki.nemesisActivas.length === 0 ? (
-                <p className="text-sm text-muted">Ninguna habilidad de Némesis adquirida.</p>
-              ) : (
-                <div className="flex flex-wrap gap-2">
-                  {sheet.ki.nemesisActivas.map((name) => (
-                    <Badge key={name} variant="danger" className="gap-1.5">
-                      {name}
-                      <button
-                        type="button"
-                        className="cursor-pointer"
-                        onClick={() =>
-                          updateActive((s) => ({
-                            ...s,
-                            ki: { ...s.ki, nemesisActivas: s.ki.nemesisActivas.filter((h) => h !== name) },
-                          }))
-                        }
-                      >
-                        ×
-                      </button>
-                    </Badge>
-                  ))}
-                </div>
-              )}
-            </div>
-          </CollapsibleSection>
-
-          {/* Sellos del Dragón */}
-          <CollapsibleSection
-            title="Sellos del Dragón y Límites"
-            defaultOpen={sheet.ki.sellosDragon.length > 0}
-            badge={<Badge variant="neutral">{sheet.ki.sellosDragon.length}</Badge>}
-          >
-            <div className="p-5 space-y-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <Select className="h-8 text-xs w-32" value={sealElem} onChange={(e) => setSealElem(e.target.value)}>
-                  {CORE_TABLES.elementosKi.map((el) => (
-                    <option key={el.elemento} value={el.elemento}>{el.elemento}</option>
-                  ))}
-                </Select>
-                <Select className="h-8 text-xs w-36" value={sealLvl} onChange={(e) => setSealLvl(e.target.value as 'Menor' | 'Mayor')}>
-                  <option value="Menor">Menor (30 CM)</option>
-                  <option value="Mayor">Mayor (60 CM)</option>
-                </Select>
-                <Button
-                  size="sm"
-                  variant="secondary"
-                  disabled={!sealElig.available && !sheet.permitirOmitirRequisitos}
-                  onClick={() =>
-                    updateActive((s) => ({
-                      ...s,
-                      ki: { ...s.ki, sellosDragon: [...s.ki.sellosDragon, { elemento: sealElem, nivel: sealLvl }] },
-                    }))
-                  }
-                >
-                  + Añadir sello
-                </Button>
-                {!sealElig.available && (
-                  <span className="text-[11px] text-danger">{sealElig.reasons[0]}</span>
-                )}
-              </div>
-              <div className="flex flex-wrap gap-2">
-                {sheet.ki.sellosDragon.length === 0 ? (
-                  <span className="text-sm text-muted">Sin sellos del Dragón activos.</span>
-                ) : (
-                  sheet.ki.sellosDragon.map((seal, i) => (
-                    <Badge key={i} variant="ki" className="gap-1.5">
-                      {seal.elemento} ({seal.nivel})
-                      <button
-                        type="button"
-                        className="cursor-pointer hover:text-danger"
-                        onClick={() =>
-                          updateActive((s) => ({
-                            ...s,
-                            ki: { ...s.ki, sellosDragon: s.ki.sellosDragon.filter((_, idx) => idx !== i) },
-                          }))
-                        }
-                      >
-                        ×
-                      </button>
-                    </Badge>
-                  ))
-                )}
-              </div>
-            </div>
-          </CollapsibleSection>
-        </div>
-      ) : (
-        /* SUB-PESTAÑA: Creación de Técnicas */
-        <div className="space-y-5">
-          <Card>
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <Sparkles className="h-4 w-4 text-ki" aria-hidden="true" />
-                Creador de Técnicas de Ki
-              </CardTitle>
-              <div className="flex items-center gap-2">
-                <Badge variant={draftEval.esValida ? 'success' : 'danger'}>
-                  CM: {draftEval.cmFinal} (base {draftEval.cmBase})
-                </Badge>
-                <Badge variant="ki">Coste Ki: {draftEval.costeKiTotal}</Badge>
-              </div>
-            </CardHeader>
-            <CardContent className="space-y-5">
-              <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
-                <Field label="Nombre de la técnica" className="sm:col-span-2">
-                  <Input
-                    value={techName}
-                    onChange={(e) => setTechName(e.target.value)}
-                    placeholder="Ej. Corte Carmesí"
-                  />
-                </Field>
-                <Field label="Nivel">
-                  <Select value={techLevel} onChange={(e) => setTechLevel(Number(e.target.value) as 1 | 2 | 3)}>
-                    <option value={1}>Nivel 1 (20–50 CM)</option>
-                    <option value={2}>Nivel 2 (40–100 CM)</option>
-                    <option value={3}>Nivel 3 (60–200 CM)</option>
-                  </Select>
-                </Field>
-                <Button
-                  className="w-full"
-                  disabled={!draftRules.valid && !sheet.permitirOmitirRequisitos}
-                  onClick={() => {
-                    const next: KiTechnique = {
-                      ...draftTech,
-                      id: `tech_${Date.now()}`,
-                      nombre: techName.trim() || 'Nueva Técnica',
-                    };
-                    updateActive((s) => ({ ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, next] } }));
-                    setTechName('');
-                    setTechDesc('');
-                    setDraftEffects([]);
-                    setDraftDisadvs([]);
-                    setTechMantenida(false);
-                    setTechSostenimiento('Ninguno');
-                    setTechCombinable(false);
-                    setTechAtadura('');
-                    setTechRedCM(0);
-                    setTechRedKi(0);
-                  }}
-                >
-                  <Plus className="h-4 w-4" aria-hidden="true" />
-                  Guardar técnica
-                </Button>
-              </div>
-
-              {/* Opciones avanzadas de Creación de Técnicas (Creación de Técnicas!AM33:AM43) */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-border items-end">
-                <div className="space-y-2">
-                  <ToggleSwitch label="Mantenida" checked={techMantenida} onChange={setTechMantenida} />
-                  <ToggleSwitch label="Combinable" checked={techCombinable} onChange={setTechCombinable} />
-                </div>
-                <Field label="Sostenimiento">
-                  <Select
-                    className="h-8 text-xs"
-                    value={techSostenimiento}
-                    onChange={(e) => setTechSostenimiento(e.target.value as 'Ninguno' | 'Menor' | 'Mayor')}
-                  >
-                    <option value="Ninguno">Ninguno</option>
-                    <option value="Menor">Menor</option>
-                    <option value="Mayor">Mayor</option>
-                  </Select>
-                </Field>
-                <Field label="Atadura elemental">
-                  <Select className="h-8 text-xs" value={techAtadura} onChange={(e) => setTechAtadura(e.target.value)}>
-                    <option value="">Ninguna</option>
+          {/* Sellos del Dragón & Resumen de Técnicas de Dominio (Página 2 de `08_Ki.png`) */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+            <CollapsibleSection
+              className="lg:col-span-5"
+              title="Sellos del Dragón"
+              defaultOpen
+              badge={<Badge variant="ki">{sheet.ki.sellosDragon.length}</Badge>}
+            >
+              <div className="p-4 space-y-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <Select className="h-8 text-xs w-28" value={sealElem} onChange={(e) => setSealElem(e.target.value)}>
                     {CORE_TABLES.elementosKi.map((el) => (
                       <option key={el.elemento} value={el.elemento}>{el.elemento}</option>
                     ))}
                   </Select>
-                </Field>
-                <div className="grid grid-cols-2 gap-2">
-                  <Field label="Red. CM">
-                    <Select className="h-8 text-xs" value={techRedCM} onChange={(e) => setTechRedCM(Number(e.target.value))}>
-                      {KI_TECHNIQUES_DATA.reduccionCM.map((v) => (
-                        <option key={v} value={v}>{v}</option>
-                      ))}
-                    </Select>
-                  </Field>
-                  <Field label="Red. Ki">
-                    <Select className="h-8 text-xs" value={techRedKi} onChange={(e) => setTechRedKi(Number(e.target.value))}>
-                      {KI_TECHNIQUES_DATA.reduccionKi.map((v) => (
-                        <option key={v} value={v}>{v}</option>
-                      ))}
-                    </Select>
-                  </Field>
+                  <Select className="h-8 text-xs w-32" value={sealLvl} onChange={(e) => setSealLvl(e.target.value as 'Menor' | 'Mayor')}>
+                    <option value="Menor">Menor (30 CM)</option>
+                    <option value="Mayor">Mayor (60 CM)</option>
+                  </Select>
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    disabled={!sealElig.available && !sheet.permitirOmitirRequisitos}
+                    onClick={() =>
+                      updateActive((s) => ({
+                        ...s,
+                        ki: { ...s.ki, sellosDragon: [...s.ki.sellosDragon, { elemento: sealElem, nivel: sealLvl }] },
+                      }))
+                    }
+                  >
+                    + Sello
+                  </Button>
+                </div>
+                {!sealElig.available && (
+                  <p className="text-[11px] text-danger">{sealElig.reasons[0]}</p>
+                )}
+                <div className="flex flex-wrap gap-1.5">
+                  {sheet.ki.sellosDragon.length === 0 ? (
+                    <span className="text-xs text-muted">Sin sellos del Dragón activos.</span>
+                  ) : (
+                    sheet.ki.sellosDragon.map((seal, i) => (
+                      <Badge key={i} variant="ki" className="gap-1.5">
+                        {seal.elemento} ({seal.nivel})
+                        <button
+                          type="button"
+                          className="cursor-pointer hover:text-danger"
+                          onClick={() =>
+                            updateActive((s) => ({
+                              ...s,
+                              ki: { ...s.ki, sellosDragon: s.ki.sellosDragon.filter((_, idx) => idx !== i) },
+                            }))
+                          }
+                        >
+                          ×
+                        </button>
+                      </Badge>
+                    ))
+                  )}
                 </div>
               </div>
+            </CollapsibleSection>
 
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-3 border-t border-border">
-                <div className="space-y-2.5">
-                  <div className="text-xs font-semibold uppercase tracking-wide text-muted">Efectos</div>
+            <Card className="lg:col-span-7">
+              <CardHeader className="py-3">
+                <CardTitle>Técnicas de Dominio ({ki.tecnicas.length})</CardTitle>
+                <Button size="sm" variant="outline" onClick={() => setSubTab('tecnicas')}>
+                  Abrir creador
+                </Button>
+              </CardHeader>
+              <CardContent className="p-4">
+                {ki.tecnicas.length === 0 ? (
+                  <p className="text-xs text-muted">Aún no has creado técnicas de dominio.</p>
+                ) : (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {ki.tecnicas.map((t, idx) => (
+                      <div key={t.id} className="rounded-lg border border-border bg-surface-elevated/40 p-3 space-y-1.5">
+                        <div className="flex items-start justify-between gap-2">
+                          <strong className="text-xs text-foreground">{t.nombre}</strong>
+                          <Badge variant="ki" className="font-mono text-[10px]">Nv {t.nivel}</Badge>
+                        </div>
+                        <div className="grid grid-cols-3 gap-1 text-center text-[10px] tabular-nums bg-surface rounded border border-border py-1">
+                          <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
+                          <div><div className="text-muted">Ki</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
+                          <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>
+                        </div>
+                        {sheet.ki.tecnicas[idx]?.descripcion && (
+                          <p className="text-[11px] text-muted line-clamp-2">{sheet.ki.tecnicas[idx].descripcion}</p>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      ) : (
+        /* SUB-PESTAÑA: Creación de Técnicas fiel a `09_Creación_de_Técnicas_p1.png` */
+        <div className="space-y-5">
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+            {/* Bloque izquierdo: Cabecera + Efectos + Desventajas + Descripción */}
+            <Card className="xl:col-span-8">
+              <CardHeader className="py-3.5">
+                <CardTitle className="flex items-center gap-2">
+                  <Sparkles className="h-4 w-4 text-ki" aria-hidden="true" />
+                  Creador de Técnicas de Ki
+                </CardTitle>
+                <div className="flex items-center gap-2">
+                  <Badge variant={draftEval.esValida ? 'success' : 'danger'} className="font-mono">
+                    CM: {draftEval.cmFinal} (base {draftEval.cmBase})
+                  </Badge>
+                  <Badge variant="ki" className="font-mono">Ki: {draftEval.costeKiTotal}</Badge>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 items-end">
+                  <Field label="Nombre de la técnica" className="sm:col-span-2">
+                    <Input
+                      value={techName}
+                      onChange={(e) => setTechName(e.target.value)}
+                      placeholder="Ej. Corte Carmesí"
+                    />
+                  </Field>
+                  <Field label="Nivel">
+                    <Select value={techLevel} onChange={(e) => setTechLevel(Number(e.target.value) as 1 | 2 | 3)}>
+                      <option value={1}>Nivel 1 (20–50 CM)</option>
+                      <option value={2}>Nivel 2 (40–100 CM)</option>
+                      <option value={3}>Nivel 3 (60–200 CM)</option>
+                    </Select>
+                  </Field>
+                  <Button
+                    className="w-full"
+                    disabled={!draftRules.valid && !sheet.permitirOmitirRequisitos}
+                    onClick={() => {
+                      const next: KiTechnique = {
+                        ...draftTech,
+                        id: `tech_${Date.now()}`,
+                        nombre: techName.trim() || 'Nueva Técnica',
+                      };
+                      updateActive((s) => ({ ...s, ki: { ...s.ki, tecnicas: [...s.ki.tecnicas, next] } }));
+                      setTechName('');
+                      setTechDesc('');
+                      setDraftEffects([]);
+                      setDraftDisadvs([]);
+                      setTechMantenida(false);
+                      setTechSostenimiento('Ninguno');
+                      setTechCombinable(false);
+                      setTechAtadura('');
+                      setTechRedCM(0);
+                      setTechRedKi(0);
+                      setTechKiDist({});
+                    }}
+                  >
+                    <Plus className="h-4 w-4" aria-hidden="true" />
+                    Guardar técnica
+                  </Button>
+                </div>
+
+                {/* Opciones de cabecera (Mantenida, Combinable, Sostenimiento, Atadura) */}
+                <div className="flex flex-wrap items-center gap-4 pt-2 border-t border-border">
+                  <ToggleSwitch label="Mantenida" checked={techMantenida} onChange={setTechMantenida} />
+                  <ToggleSwitch label="Combinable" checked={techCombinable} onChange={setTechCombinable} />
+                  <div className="flex items-center gap-1.5 text-xs">
+                    <span className="text-muted">Sostenimiento</span>
+                    <Select
+                      className="h-8 text-xs w-28"
+                      value={techSostenimiento}
+                      onChange={(e) => setTechSostenimiento(e.target.value as 'Ninguno' | 'Menor' | 'Mayor')}
+                    >
+                      <option value="Ninguno">Ninguno</option>
+                      <option value="Menor">Menor</option>
+                      <option value="Mayor">Mayor</option>
+                    </Select>
+                  </div>
+                  <div className="flex items-center gap-1.5 text-xs">
+                    <span className="text-muted">Atadura elem.</span>
+                    <Select className="h-8 text-xs w-28" value={techAtadura} onChange={(e) => setTechAtadura(e.target.value)}>
+                      <option value="">Ninguna</option>
+                      {CORE_TABLES.elementosKi.map((el) => (
+                        <option key={el.elemento} value={el.elemento}>{el.elemento}</option>
+                      ))}
+                    </Select>
+                  </div>
+                </div>
+
+                {/* Tabla de Efectos */}
+                <div className="space-y-2 pt-2 border-t border-border">
+                  <div className="text-xs font-bold uppercase tracking-wide text-muted">
+                    Efectos (Primario / Secundario)
+                  </div>
                   <div className="flex flex-wrap gap-2">
                     <Select
                       className="h-8 text-xs flex-1 min-w-40"
@@ -526,7 +562,7 @@ export function KiView({
                       ))}
                     </Select>
                     <Select
-                      className="h-8 text-xs w-36"
+                      className="h-8 text-xs w-40"
                       value={selectedEffectOpt}
                       onChange={(e) => setSelectedEffectOpt(e.target.value)}
                     >
@@ -552,39 +588,73 @@ export function KiView({
                         ])
                       }
                     >
-                      Añadir
+                      + Efecto
                     </Button>
                   </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {draftEffects.map((e) => (
-                      <Badge key={e.id} variant={e.esPrimario ? 'ki' : 'primary'} className="gap-1.5">
-                        <button
-                          type="button"
-                          title="Alternar efecto Primario (solo 1 permitido)"
-                          onClick={() =>
-                            setDraftEffects((prev) =>
-                              prev.map((x) => (x.id === e.id ? { ...x, esPrimario: !x.esPrimario } : x)),
-                            )
-                          }
-                          className="cursor-pointer underline decoration-dotted text-[10px] font-bold"
-                        >
-                          {e.esPrimario ? 'PRIM' : 'sec'}
-                        </button>
-                        <span>{e.efecto} ({e.opcion})</span>
-                        <button
-                          type="button"
-                          className="cursor-pointer hover:text-danger"
-                          onClick={() => setDraftEffects((prev) => prev.filter((x) => x.id !== e.id))}
-                        >
-                          ×
-                        </button>
-                      </Badge>
-                    ))}
-                  </div>
+
+                  {draftEffects.length > 0 && (
+                    <div className="table-wrapper border border-border rounded-lg overflow-hidden">
+                      <table className="anima-table text-xs">
+                        <thead>
+                          <tr>
+                            <th>Tipo</th>
+                            <th>Efecto</th>
+                            <th>Opción</th>
+                            <th className="text-center">CM</th>
+                            <th className="text-center">Ki</th>
+                            <th className="w-8" />
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {draftEffects.map((e) => {
+                            const def = KI_TECHNIQUES_DATA.efectosOpciones.find(
+                              (o) => o.efecto === e.efecto && o.opcion === e.opcion,
+                            );
+                            return (
+                              <tr key={e.id}>
+                                <td>
+                                  <button
+                                    type="button"
+                                    onClick={() =>
+                                      setDraftEffects((prev) =>
+                                        prev.map((x) => (x.id === e.id ? { ...x, esPrimario: !x.esPrimario } : x)),
+                                      )
+                                    }
+                                    className={`px-1.5 py-0.5 rounded text-[10px] font-bold cursor-pointer ${
+                                      e.esPrimario ? 'bg-warning-soft text-ki' : 'bg-surface-elevated text-muted'
+                                    }`}
+                                  >
+                                    {e.esPrimario ? 'Primario' : 'Secundario'}
+                                  </button>
+                                </td>
+                                <td className="font-medium">{e.efecto}</td>
+                                <td className="text-muted">{e.opcion}</td>
+                                <td className="text-center tabular-nums font-semibold">{def?.cm ?? 0}</td>
+                                <td className="text-center tabular-nums text-ki font-semibold">
+                                  {e.esPrimario ? (def?.costeKi1 ?? 0) : (def?.costeKi2 ?? 0)}
+                                </td>
+                                <td>
+                                  <button
+                                    type="button"
+                                    aria-label={`Quitar ${e.efecto}`}
+                                    className="text-muted hover:text-danger cursor-pointer"
+                                    onClick={() => setDraftEffects((prev) => prev.filter((x) => x.id !== e.id))}
+                                  >
+                                    ×
+                                  </button>
+                                </td>
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                 </div>
 
-                <div className="space-y-2.5">
-                  <div className="text-xs font-semibold uppercase tracking-wide text-muted">Desventajas</div>
+                {/* Desventajas */}
+                <div className="space-y-2 pt-2 border-t border-border">
+                  <div className="text-xs font-bold uppercase tracking-wide text-muted">Desventajas</div>
                   <div className="flex flex-wrap gap-2">
                     <Select
                       className="h-8 text-xs flex-1 min-w-40"
@@ -601,7 +671,7 @@ export function KiView({
                       ))}
                     </Select>
                     <Select
-                      className="h-8 text-xs w-36"
+                      className="h-8 text-xs w-40"
                       value={selectedDisadvOpt}
                       onChange={(e) => setSelectedDisadvOpt(e.target.value)}
                     >
@@ -625,7 +695,7 @@ export function KiView({
                         ])
                       }
                     >
-                      Añadir
+                      + Desventaja
                     </Button>
                   </div>
                   <div className="flex flex-wrap gap-1.5">
@@ -643,91 +713,164 @@ export function KiView({
                     ))}
                   </div>
                 </div>
-              </div>
 
-              <Field label="Descripción de la técnica">
-                <Textarea rows={2} value={techDesc} onChange={(e) => setTechDesc(e.target.value)} />
-              </Field>
+                <Field label="Descripción de la técnica">
+                  <Textarea rows={2} value={techDesc} onChange={(e) => setTechDesc(e.target.value)} />
+                </Field>
+              </CardContent>
+            </Card>
 
-              {/* Checklist en vivo de las 11 reglas oficiales (Creación de Técnicas!AM33:AM43) */}
-              <div className="pt-3 border-t border-border space-y-2">
-                <div className="flex items-center justify-between text-xs">
-                  <span className="font-semibold uppercase tracking-wide text-muted">
-                    Validaciones de Creación de Técnicas (11 reglas Excel AM33:AM43)
-                  </span>
+            {/* Bloque derecho fiel a `09_Creación_de_Técnicas_p1.png`: Matriz AGI..VOL + Reducción CM/Ki + AM33:AM43 */}
+            <div className="xl:col-span-4 space-y-4">
+              <Card>
+                <CardHeader className="py-3">
+                  <CardTitle className="text-xs uppercase tracking-wider text-muted">
+                    Distribución de Ki y Reducciones
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="p-4 space-y-3">
+                  <div className="grid grid-cols-2 gap-2">
+                    <Field label="Red. CM">
+                      <Select className="h-8 text-xs" value={techRedCM} onChange={(e) => setTechRedCM(Number(e.target.value))}>
+                        {KI_TECHNIQUES_DATA.reduccionCM.map((v) => (
+                          <option key={v} value={v}>{v}</option>
+                        ))}
+                      </Select>
+                    </Field>
+                    <Field label="Red. Ki">
+                      <Select className="h-8 text-xs" value={techRedKi} onChange={(e) => setTechRedKi(Number(e.target.value))}>
+                        {KI_TECHNIQUES_DATA.reduccionKi.map((v) => (
+                          <option key={v} value={v}>{v}</option>
+                        ))}
+                      </Select>
+                    </Field>
+                  </div>
+                  <div className="table-wrapper border border-border rounded-lg overflow-hidden">
+                    <table className="anima-table text-xs">
+                      <thead>
+                        <tr>
+                          <th>Car.</th>
+                          <th className="text-center">Activar</th>
+                          <th className="text-center">Acu. Disp.</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {KI_STAT_KEYS.map((st) => (
+                          <tr key={st}>
+                            <th scope="row" className="font-semibold">{st}</th>
+                            <td className="text-center">
+                              <input
+                                type="number"
+                                min={0}
+                                max={99}
+                                aria-label={`Ki asignado a ${st}`}
+                                className="inline-num-input w-12 text-xs"
+                                value={techKiDist[st] ?? 0}
+                                onChange={(e) =>
+                                  setTechKiDist((prev) => ({ ...prev, [st]: Math.max(0, Number(e.target.value) || 0) }))
+                                }
+                              />
+                            </td>
+                            <td className="text-center tabular-nums text-muted">{ki.acumPorStat[st]}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <div className={`flex items-center justify-between text-xs px-2 py-1.5 rounded ${
+                    kiSinRepartir === 0 ? 'bg-success-soft text-success' : 'bg-warning-soft text-warning'
+                  }`}>
+                    <span className="font-semibold">Ki sin repartir</span>
+                    <span className="font-mono font-bold tabular-nums">{kiSinRepartir}</span>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader className="py-3">
+                  <CardTitle className="text-xs uppercase tracking-wider text-muted">
+                    Validaciones AM33:AM43
+                  </CardTitle>
                   <Badge variant={draftRules.valid ? 'success' : 'danger'}>
-                    {draftRules.rules.filter((r) => r.passed).length} / 11 OK
+                    {draftRules.rules.filter((r) => r.passed).length} / 11
                   </Badge>
-                </div>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-1.5 text-[11px]">
-                  {draftRules.rules.map((r) => (
-                    <li
-                      key={r.code}
-                      className={`flex items-start gap-1.5 rounded-md px-2.5 py-1.5 ${
-                        r.passed ? 'bg-success-soft text-success' : 'bg-danger-soft text-danger'
-                      }`}
-                    >
-                      {r.passed ? (
-                        <Check className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
-                      ) : (
-                        <X className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
-                      )}
-                      <span>
-                        <strong className="font-mono">{r.code}:</strong> {r.label}
-                        {r.detail ? ` — ${r.detail}` : ''}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              {!draftEval.esValida && (
-                <ul className="text-xs text-danger list-disc pl-5 space-y-0.5">
-                  {draftEval.errores.map((er, i) => (
-                    <li key={i}>{er}</li>
-                  ))}
-                </ul>
-              )}
-            </CardContent>
-          </Card>
+                </CardHeader>
+                <CardContent className="p-3">
+                  <ul className="space-y-1 text-[11px]">
+                    {draftRules.rules.map((r) => (
+                      <li
+                        key={r.code}
+                        className={`flex items-start gap-1.5 rounded px-2 py-1 ${
+                          r.passed ? 'bg-success-soft text-success' : 'bg-danger-soft text-danger'
+                        }`}
+                      >
+                        {r.passed ? (
+                          <Check className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+                        ) : (
+                          <X className="h-3.5 w-3.5 shrink-0 mt-0.5" aria-hidden="true" />
+                        )}
+                        <span>
+                          <strong className="font-mono">{r.code}:</strong> {r.label}
+                          {r.detail ? ` — ${r.detail}` : ''}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  {!draftEval.esValida && (
+                    <ul className="mt-2 text-[11px] text-danger list-disc pl-4 space-y-0.5">
+                      {draftEval.errores.map((er, i) => (
+                        <li key={i}>{er}</li>
+                      ))}
+                    </ul>
+                  )}
+                </CardContent>
+              </Card>
+            </div>
+          </div>
 
+          {/* Cuadrícula 2 columnas de Técnicas guardadas */}
           <Card>
-            <CardHeader>
+            <CardHeader className="py-3">
               <CardTitle>Técnicas guardadas ({ki.tecnicas.length})</CardTitle>
             </CardHeader>
             <CardContent>
               {ki.tecnicas.length === 0 ? (
                 <p className="text-sm text-muted">Aún no has creado ninguna técnica de Ki.</p>
               ) : (
-                <ul className="divide-y divide-border">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {ki.tecnicas.map((t, idx) => (
-                    <li key={t.id} className="py-3 flex items-start justify-between gap-3">
-                      <div className="space-y-1">
-                        <div className="flex flex-wrap items-center gap-2">
+                    <div key={t.id} className="rounded-xl border border-border bg-surface-elevated/35 p-4 flex flex-col gap-2">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="flex flex-wrap items-center gap-1.5">
                           <strong className="text-sm">{t.nombre}</strong>
                           <Badge variant="ki">Nv {t.nivel}</Badge>
-                          <Badge variant="neutral">{t.cmFinal} CM</Badge>
-                          <Badge variant="primary">{t.costeKiTotal} Ki</Badge>
                         </div>
-                        {sheet.ki.tecnicas[idx]?.descripcion && (
-                          <p className="text-xs text-muted">{sheet.ki.tecnicas[idx].descripcion}</p>
-                        )}
+                        <Button
+                          size="icon"
+                          variant="ghost"
+                          aria-label={`Eliminar técnica ${t.nombre}`}
+                          onClick={() =>
+                            updateActive((s) => ({
+                              ...s,
+                              ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
+                            }))
+                          }
+                        >
+                          <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                        </Button>
                       </div>
-                      <Button
-                        size="icon"
-                        variant="ghost"
-                        aria-label={`Eliminar técnica ${t.nombre}`}
-                        onClick={() =>
-                          updateActive((s) => ({
-                            ...s,
-                            ki: { ...s.ki, tecnicas: s.ki.tecnicas.filter((x) => x.id !== t.id) },
-                          }))
-                        }
-                      >
-                        <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                      </Button>
-                    </li>
+                      <div className="grid grid-cols-4 gap-1.5 text-center text-[10px] tabular-nums bg-surface rounded-lg border border-border py-1.5">
+                        <div><div className="text-muted">CM</div><div className="font-bold">{t.cmFinal}</div></div>
+                        <div><div className="text-muted">Ki</div><div className="font-bold text-ki">{t.costeKiTotal}</div></div>
+                        <div><div className="text-muted">Mant.</div><div className="font-bold">{t.mantenimiento}</div></div>
+                        <div><div className="text-muted">Sost.</div><div className="font-bold">{sheet.ki.tecnicas[idx]?.sostenimiento ?? 'Ning.'}</div></div>
+                      </div>
+                      {sheet.ki.tecnicas[idx]?.descripcion && (
+                        <p className="text-xs text-muted">{sheet.ki.tecnicas[idx].descripcion}</p>
+                      )}
+                    </div>
                   ))}
-                </ul>
+                </div>
               )}
             </CardContent>
           </Card>
@@ -741,17 +884,7 @@ export function KiView({
         items={kiCatalog}
         showOnlyAvailableToggle
         allowOverride={sheet.permitirOmitirRequisitos}
-        onPick={(item) => {
-          updateActive((s) => ({
-            ...s,
-            ki: {
-              ...s.ki,
-              habilidadesActivas: s.ki.habilidadesActivas.includes(item.title)
-                ? s.ki.habilidadesActivas.filter((h) => h !== item.title)
-                : [...s.ki.habilidadesActivas, item.title],
-            },
-          }));
-        }}
+        onPick={(item) => toggleKi(item.title)}
       />
 
       <CatalogPickerModal
@@ -761,17 +894,7 @@ export function KiView({
         items={nemCatalog}
         showOnlyAvailableToggle
         allowOverride={sheet.permitirOmitirRequisitos}
-        onPick={(item) => {
-          updateActive((s) => ({
-            ...s,
-            ki: {
-              ...s.ki,
-              nemesisActivas: s.ki.nemesisActivas.includes(item.title)
-                ? s.ki.nemesisActivas.filter((h) => h !== item.title)
-                : [...s.ki.nemesisActivas, item.title],
-            },
-          }));
-        }}
+        onPick={(item) => toggleNemesis(item.title)}
       />
     </div>
   );

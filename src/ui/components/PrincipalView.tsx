@@ -230,111 +230,218 @@ export function PrincipalView({
         </CardContent>
       </Card>
 
-      {/* Características: fila limpia de 8 tarjetas clickables */}
-      <div className="space-y-2.5">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">
-            Características · {computed.char.statPointsUsed} pts invertidos
-          </h2>
-          <span className="text-xs text-muted">Pulsa una característica para editar</span>
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
-          {STAT_KEYS.map((key) => {
-            const st = computed.char.stats[key];
-            return (
-              <div
-                key={key}
-                className="rounded-xl border border-border bg-surface p-3.5 text-center card-shadow hover:border-primary/60 transition-colors group"
-              >
-                <div className="flex items-center justify-between text-[11px] font-semibold text-muted mb-1">
-                  <span>{key}</span>
-                  <BreakdownTip title={STAT_LABELS[key]} breakdown={st.breakdown} />
+      {/* Spread principal fiel a `05_Principal.png`: Izquierda (Características + Vitales + Turno/Combate + Resistencias), Derecha (Habilidades Secundarias resumidas) */}
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+        <div className="xl:col-span-7 space-y-5">
+          {/* Tabla compacta de Características fiel al Excel (Car. | Base | Mod. | Niv. | Total | Bono) */}
+          <Card className="overflow-hidden">
+            <div className="flex items-center justify-between px-4 py-2.5 border-b border-border bg-surface-elevated/50">
+              <span className="text-xs font-bold uppercase tracking-wider text-muted">
+                Características · {computed.char.statPointsUsed} pts invertidos
+              </span>
+              <span className="text-[11px] text-muted">Pulsa una fila para editar</span>
+            </div>
+            <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla de características">
+              <table className="anima-table text-xs">
+                <thead>
+                  <tr>
+                    <th>Característica</th>
+                    <th className="text-center">Base</th>
+                    <th className="text-center">Niv.</th>
+                    <th className="text-center">Temp.</th>
+                    <th className="text-center">Total</th>
+                    <th className="text-center">Bono</th>
+                    <th className="w-16 text-right">Det.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {STAT_KEYS.map((key) => {
+                    const st = computed.char.stats[key];
+                    return (
+                      <tr key={key}>
+                        <th scope="row">
+                          <button
+                            type="button"
+                            onClick={() => setEditingStat(key)}
+                            aria-label={`Editar ${STAT_LABELS[key]} (${key})`}
+                            className="font-semibold text-foreground hover:text-primary cursor-pointer inline-flex items-center gap-1.5"
+                          >
+                            <span className="font-mono text-[10px] px-1 rounded bg-surface-elevated text-muted">{key}</span>
+                            <span>{STAT_LABELS[key]}</span>
+                          </button>
+                        </th>
+                        <td className="text-center tabular-nums">{sheet.stats[key].base}</td>
+                        <td className="text-center tabular-nums text-muted">{sheet.bonosCaractNivel[key] || '—'}</td>
+                        <td className="text-center tabular-nums text-muted">{sheet.stats[key].mod || '—'}</td>
+                        <td className="text-center font-bold text-base tabular-nums">{st.final}</td>
+                        <td className="text-center font-bold text-sm text-primary tabular-nums">
+                          {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
+                        </td>
+                        <td className="text-right">
+                          <BreakdownTip title={STAT_LABELS[key]} breakdown={st.breakdown} />
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </Card>
+
+          {/* Vitales y Estadísticas Derivadas + Habilidades de Combate */}
+          <div className="space-y-2">
+            <div className="flex items-center justify-between">
+              <h2 className="text-xs font-bold uppercase tracking-wider text-muted">
+                Vitales, Turno y Habilidades de Combate
+              </h2>
+              <Button variant="ghost" size="sm" onClick={() => setVitalsDrawerOpen(true)}>
+                <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
+                Bonos especiales
+              </Button>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <StatCard
+                label="Puntos de Vida"
+                value={computed.char.pv.total}
+                sublabel="Base + CON + Cat."
+                breakdown={computed.char.pv}
+                tone="danger"
+                onClick={() => setVitalsDrawerOpen(true)}
+              />
+              <StatCard
+                label="Regeneración"
+                value={computed.char.regeneracion.total}
+                sublabel={computed.char.regeneracionTexto}
+                breakdown={computed.char.regeneracion}
+                onClick={() => setVitalsDrawerOpen(true)}
+              />
+              <StatCard
+                label="Cansancio"
+                value={computed.char.cansancio.total}
+                sublabel={`Mov. ${computed.char.tipoMovimiento.total} (${computed.char.movimientoTexto})`}
+                breakdown={computed.char.cansancio}
+                onClick={() => setVitalsDrawerOpen(true)}
+              />
+              <StatCard
+                label="Turno Natural"
+                value={computed.char.turnoNatural.total}
+                sublabel={`Tam. ${computed.char.tamano.total} · ${computed.char.numAcciones} acc.`}
+                breakdown={computed.char.turnoNatural}
+                tone="primary"
+                onClick={() => setVitalsDrawerOpen(true)}
+              />
+            </div>
+
+            <Card>
+              <CardContent className="p-3.5 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center tabular-nums">
+                <div>
+                  <div className="text-[10px] uppercase font-semibold text-muted">HA</div>
+                  <div className="text-lg font-bold text-primary">{computed.dev.primarias.HA?.total ?? 0}</div>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => setEditingStat(key)}
-                  aria-label={`Editar ${STAT_LABELS[key]} (${key})`}
-                  className="w-full cursor-pointer text-center rounded-lg py-0.5 focus-visible:outline-2 focus-visible:outline-primary"
-                >
-                  <div className="text-3xl font-bold tabular-nums text-foreground leading-none group-hover:text-primary transition-colors">
-                    {st.final}
-                  </div>
-                  <div className="text-xs font-semibold tabular-nums text-primary mt-1.5">
-                    {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
-                  </div>
-                </button>
-              </div>
-            );
-          })}
-        </div>
-      </div>
+                <div>
+                  <div className="text-[10px] uppercase font-semibold text-muted">HP (Parada)</div>
+                  <div className="text-lg font-bold">{computed.dev.primarias.HP?.total ?? 0}</div>
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase font-semibold text-muted">HE (Esquiva)</div>
+                  <div className="text-lg font-bold">{computed.dev.primarias.HE?.total ?? 0}</div>
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase font-semibold text-muted">Ll. Armadura</div>
+                  <div className="text-lg font-bold">{computed.dev.primarias.LlevarArmadura?.total ?? 0}</div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
 
-      {/* Vitales y Derivadas */}
-      <div className="space-y-2.5">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">
-            Vitales y Estadísticas Derivadas
-          </h2>
-          <Button variant="ghost" size="sm" onClick={() => setVitalsDrawerOpen(true)}>
-            <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-            Bonos especiales
-          </Button>
+          {/* Tabla de Resistencias fiel a `05_Principal.png` (Res. | Total | Pres. base | Det.) */}
+          <Card className="overflow-hidden">
+            <div className="flex items-center justify-between px-4 py-2.5 border-b border-border bg-surface-elevated/50">
+              <span className="text-xs font-bold uppercase tracking-wider text-muted">
+                Resistencias · Presencia base {computed.char.presencia.total}
+              </span>
+              <Button variant="ghost" size="sm" onClick={() => setResDrawerOpen(true)}>
+                <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
+                Ajustar
+              </Button>
+            </div>
+            <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla de resistencias">
+              <table className="anima-table text-xs">
+                <thead>
+                  <tr>
+                    <th>Resistencia</th>
+                    <th className="text-center">Esp.</th>
+                    <th className="text-center">Total</th>
+                    <th className="w-16 text-right">Det.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {(['RF', 'RE', 'RV', 'RM', 'RP'] as ResistanceKey[]).map((rk) => (
+                    <tr key={rk}>
+                      <th scope="row">
+                        <button
+                          type="button"
+                          onClick={() => setResDrawerOpen(true)}
+                          className="font-semibold text-foreground hover:text-primary cursor-pointer"
+                        >
+                          {rk} — <span className="font-normal text-muted">{RES_LABELS[rk]}</span>
+                        </button>
+                      </th>
+                      <td className="text-center tabular-nums text-muted">
+                        {sheet.bonoEspecialResistencias[rk] || '—'}
+                      </td>
+                      <td className="text-center font-bold text-base tabular-nums text-primary">
+                        {computed.char.resistencias[rk].total}
+                      </td>
+                      <td className="text-right">
+                        <BreakdownTip title={RES_LABELS[rk]} breakdown={computed.char.resistencias[rk]} />
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Card>
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-          <StatCard
-            label="Puntos de Vida"
-            value={computed.char.pv.total}
-            sublabel="Base + CON + Cat."
-            breakdown={computed.char.pv}
-            tone="danger"
-            onClick={() => setVitalsDrawerOpen(true)}
-          />
-          <StatCard
-            label="Regeneración"
-            value={computed.char.regeneracion.total}
-            sublabel={computed.char.regeneracionTexto}
-            breakdown={computed.char.regeneracion}
-            onClick={() => setVitalsDrawerOpen(true)}
-          />
-          <StatCard
-            label="Cansancio"
-            value={computed.char.cansancio.total}
-            sublabel={`Movimiento: ${computed.char.tipoMovimiento.total} (${computed.char.movimientoTexto})`}
-            breakdown={computed.char.cansancio}
-            onClick={() => setVitalsDrawerOpen(true)}
-          />
-          <StatCard
-            label="Turno Natural"
-            value={computed.char.turnoNatural.total}
-            sublabel={`Tam. ${computed.char.tamano.total} (${computed.char.tamanoCategoria}) · ${computed.char.numAcciones} acc.`}
-            breakdown={computed.char.turnoNatural}
-            tone="primary"
-            onClick={() => setVitalsDrawerOpen(true)}
-          />
-        </div>
-      </div>
 
-      {/* Resistencias */}
-      <div className="space-y-2.5">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">Resistencias</h2>
-          <Button variant="ghost" size="sm" onClick={() => setResDrawerOpen(true)}>
-            <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-            Ajustar especiales
-          </Button>
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-          {(['RF', 'RE', 'RV', 'RM', 'RP'] as ResistanceKey[]).map((rk) => (
-            <StatCard
-              key={rk}
-              label={rk}
-              value={computed.char.resistencias[rk].total}
-              sublabel={RES_LABELS[rk]}
-              breakdown={computed.char.resistencias[rk]}
-              onClick={() => setResDrawerOpen(true)}
-            />
-          ))}
-        </div>
+        {/* Columna derecha fiel a `05_Principal.png`: Resumen agrupado de Habilidades Secundarias (Habilidad | Pen. Nat. | Total) */}
+        <Card className="xl:col-span-5 overflow-hidden">
+          <div className="flex items-center justify-between px-4 py-2.5 border-b border-border bg-surface-elevated/50">
+            <span className="text-xs font-bold uppercase tracking-wider text-muted">
+              Habilidades Secundarias (Resumen)
+            </span>
+            <span className="text-[10.5px] text-muted">Edición de PDs en hoja PDs</span>
+          </div>
+          <div className="max-h-[820px] overflow-y-auto table-wrapper" role="region" tabIndex={0} aria-label="Resumen de habilidades secundarias">
+            <table className="anima-table text-xs">
+              <thead>
+                <tr>
+                  <th>Habilidad</th>
+                  <th className="text-center">Pen.</th>
+                  <th className="text-right">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                {computed.secondary.skills
+                  .filter((sk) => sk.oficial)
+                  .map((sk) => (
+                    <tr key={sk.orden}>
+                      <th scope="row" className="py-1 font-normal">
+                        <span className="text-foreground font-medium">{sk.nombre}</span>{' '}
+                        <span className="text-[10px] font-mono text-muted">({sk.caracteristica})</span>
+                      </th>
+                      <td className="py-1 text-center tabular-nums text-warning text-[11px]">
+                        {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
+                      </td>
+                      <td className={`py-1 text-right font-bold tabular-nums ${sk.total > 0 ? 'text-primary' : 'text-muted'}`}>
+                        {sk.total}
+                      </td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+        </Card>
       </div>
 
       {/* Ventajas, Desventajas y Legados de Sangre */}

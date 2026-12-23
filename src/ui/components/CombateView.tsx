@@ -51,6 +51,8 @@ export function CombateView({
   const [amWpnPickerOpen, setAmWpnPickerOpen] = React.useState(false);
   const [editingWeaponId, setEditingWeaponId] = React.useState<string | null>(null);
   const [customWeaponDrawer, setCustomWeaponDrawer] = React.useState(false);
+  const [calcDmg, setCalcDmg] = React.useState<number>(60);
+  const [calcPct, setCalcPct] = React.useState<number>(50);
 
   const [newTablaArma, setNewTablaArma] = React.useState(CORE_TABLES.tablasArmas[0]?.nombre ?? '');
   const [newTablaOpcion, setNewTablaOpcion] = React.useState('');
@@ -223,10 +225,10 @@ export function CombateView({
         </CardContent>
       </Card>
 
-      {/* Armas y Escudos Equipados */}
+      {/* Armas y Escudos Equipados — Cuadrícula 2 columnas de tarjetas fiel a `07_Combate.png` */}
       <CollapsibleSection
         title="Armas y Escudos Equipados"
-        subtitle="Pulsa un arma para editar manos, calidad, tamaño o mano torpe"
+        subtitle="Cuadrícula de tarjetas fiel a la hoja Combate — pulsa el lápiz para manos, calidad, tamaño o mano torpe"
         badge={<Badge variant="primary">{sheet.combate.armas.length}</Badge>}
         rightSlot={
           <Button size="sm" onClick={() => setWeaponPickerOpen(true)}>
@@ -240,114 +242,111 @@ export function CombateView({
             Sin armas equipadas. Pulsa «Equipar» para abrir el catálogo de 173 armas y escudos.
           </div>
         ) : (
-          <div className="table-wrapper" role="region" tabIndex={0} aria-label="Armas equipadas">
-            <table className="anima-table">
-              <thead>
-                <tr>
-                  <th>Arma</th>
-                  <th className="text-right">Turno</th>
-                  <th className="text-right">HA</th>
-                  <th className="text-right">HD</th>
-                  <th className="text-right">Daño</th>
-                  <th>Crítico</th>
-                  <th className="w-20 text-right">Acción</th>
-                </tr>
-              </thead>
-              <tbody>
-                {sheet.combate.armas.map((eq, idx) => {
-                  const comp = combat.armas[idx];
-                  if (!comp) return null;
-                  return (
-                    <tr key={eq.id}>
-                      <th scope="row">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="font-semibold text-foreground">{comp.nombre}</span>
-                          {eq.calidad > 0 && <Badge variant="neutral">+{eq.calidad}</Badge>}
-                          <Badge
-                            variant={
-                              comp.conocida === 'Conocida'
-                                ? 'success'
-                                : comp.conocida === 'Distinta'
-                                  ? 'danger'
-                                  : 'warning'
-                            }
-                          >
-                            {comp.conocida}
-                          </Badge>
-                          {comp.penFUE < 0 && <Badge variant="danger">FUE {comp.penFUE}</Badge>}
-                        </div>
-                        <div className="text-[11px] text-muted mt-0.5">
-                          {eq.manos} · {eq.tamano} · Ent {comp.entereza} / Rot {comp.rotura}
-                          {eq.calidad > 0 ? ` · TA def.: -${eq.calidad / 5}` : ''}
-                        </div>
-                      </th>
-                      <td className="text-right font-bold tabular-nums">
-                        <span className="inline-flex items-center gap-1">
-                          {comp.turnoFinal}
-                          <BreakdownTip title={`Turno ${comp.nombre}`} breakdown={comp.breakdown.turno} />
-                        </span>
-                      </td>
-                      <td className="text-right font-bold text-primary tabular-nums">
-                        <span className="inline-flex items-center gap-1">
-                          {comp.haFinal}
-                          <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} />
-                        </span>
-                      </td>
-                      <td className="text-right font-bold tabular-nums">
-                        <span className="inline-flex items-center gap-1">
-                          {comp.hdFinal}
-                          <span className="text-[10px] font-normal text-muted">({comp.defensaTipo})</span>
-                          <BreakdownTip title={`HD ${comp.nombre}`} breakdown={comp.breakdown.hd} />
-                        </span>
-                      </td>
-                      <td className="text-right font-bold text-danger tabular-nums">
-                        <span className="inline-flex items-center gap-1">
-                          {comp.danoFinal}
-                          <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} />
-                        </span>
-                      </td>
-                      <td className="text-xs text-muted">
-                        {comp.critico1}
-                        {comp.critico2 !== '-' ? ` / ${comp.critico2}` : ''}
-                      </td>
-                      <td className="text-right">
-                        <div className="inline-flex items-center gap-0.5">
-                          <Button
-                            size="icon"
-                            variant="ghost"
-                            aria-label={`Editar ${comp.nombre}`}
-                            onClick={() => setEditingWeaponId(eq.id)}
-                          >
-                            <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
-                          </Button>
-                          <Button
-                            size="icon"
-                            variant="ghost"
-                            aria-label={`Quitar arma ${comp.nombre}`}
-                            onClick={() =>
-                              updateActive((s) => ({
-                                ...s,
-                                combate: { ...s.combate, armas: s.combate.armas.filter((w) => w.id !== eq.id) },
-                              }))
-                            }
-                          >
-                            <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                          </Button>
-                        </div>
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+          <div className="p-4 grid grid-cols-1 lg:grid-cols-2 gap-3.5">
+            {sheet.combate.armas.map((eq, idx) => {
+              const comp = combat.armas[idx];
+              if (!comp) return null;
+              return (
+                <div
+                  key={eq.id}
+                  className="rounded-xl border border-border bg-surface-elevated/30 p-3.5 space-y-2.5 flex flex-col justify-between"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <strong className="text-sm text-foreground">{comp.nombre}</strong>
+                        {eq.calidad > 0 && <Badge variant="neutral">+{eq.calidad}</Badge>}
+                        <Badge
+                          variant={
+                            comp.conocida === 'Conocida'
+                              ? 'success'
+                              : comp.conocida === 'Distinta'
+                                ? 'danger'
+                                : 'warning'
+                          }
+                          className="text-[10px]"
+                        >
+                          {comp.conocida}
+                        </Badge>
+                        {comp.penFUE < 0 && <Badge variant="danger" className="text-[10px]">FUE {comp.penFUE}</Badge>}
+                      </div>
+                      <div className="text-[11px] text-muted mt-0.5">
+                        {eq.manos} · Tam. {eq.tamano} · Crít.: {comp.critico1}
+                        {comp.critico2 !== '-' ? `/${comp.critico2}` : ''}
+                      </div>
+                    </div>
+                    <div className="inline-flex items-center gap-0.5 shrink-0">
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        aria-label={`Editar ${comp.nombre}`}
+                        onClick={() => setEditingWeaponId(eq.id)}
+                      >
+                        <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                      </Button>
+                      <Button
+                        size="icon"
+                        variant="ghost"
+                        aria-label={`Quitar arma ${comp.nombre}`}
+                        onClick={() =>
+                          updateActive((s) => ({
+                            ...s,
+                            combate: { ...s.combate, armas: s.combate.armas.filter((w) => w.id !== eq.id) },
+                          }))
+                        }
+                      >
+                        <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                      </Button>
+                    </div>
+                  </div>
+
+                  {/* Fila de stats principales grande: Turno | At. | Defensa | Daño */}
+                  <div className="grid grid-cols-4 gap-1.5 text-center rounded-lg border border-border bg-surface py-2 px-1 tabular-nums">
+                    <div>
+                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
+                        Turno <BreakdownTip title={`Turno ${comp.nombre}`} breakdown={comp.breakdown.turno} />
+                      </div>
+                      <div className="text-lg font-bold">{comp.turnoFinal}</div>
+                    </div>
+                    <div>
+                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
+                        At. <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} />
+                      </div>
+                      <div className="text-lg font-bold text-primary">{comp.haFinal}</div>
+                    </div>
+                    <div>
+                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
+                        {comp.defensaTipo} <BreakdownTip title={`HD ${comp.nombre}`} breakdown={comp.breakdown.hd} />
+                      </div>
+                      <div className="text-lg font-bold">{comp.hdFinal}</div>
+                    </div>
+                    <div>
+                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
+                        Daño <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} />
+                      </div>
+                      <div className="text-lg font-bold text-danger">{comp.danoFinal}</div>
+                    </div>
+                  </div>
+
+                  {/* Fila inferior fiel al Excel: Ent | Rot | Pres | FUE min | TA def. */}
+                  <div className="grid grid-cols-5 gap-1 text-center text-[10px] text-muted tabular-nums">
+                    <div><span className="block text-[9px] uppercase">Ent</span><strong className="text-foreground">{comp.entereza}</strong></div>
+                    <div><span className="block text-[9px] uppercase">Rot</span><strong className="text-foreground">{comp.rotura}</strong></div>
+                    <div><span className="block text-[9px] uppercase">Pres</span><strong className="text-foreground">{comp.presencia}</strong></div>
+                    <div><span className="block text-[9px] uppercase">FUE min</span><strong className="text-foreground">{comp.fueRequerida}</strong></div>
+                    <div><span className="block text-[9px] uppercase">TA def</span><strong className="text-foreground">{eq.calidad > 0 ? `-${eq.calidad / 5}` : '0'}</strong></div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         )}
       </CollapsibleSection>
 
-      {/* Armaduras, Yelmo y TA por zonas y tipos de daño */}
+      {/* Armaduras, TA por zona/capa + Calculadora de Daño lado a lado (`07_Combate.png`) */}
       <CollapsibleSection
         title="Armaduras, Yelmo y Tipos de Armadura (TA)"
-        subtitle="Regla oficial: máx. 1 Dura + 2 mejores Blandas/Naturales en Cuerpo; Yelmo + Naturales en Cabeza"
+        subtitle="Matriz combinada de 7 tipos de daño + Calculadora de daño porcentual (hoja Combate)"
         badge={hardArmorCount > 1 ? <Badge variant="danger">{hardArmorCount} Duras (máx. 1)</Badge> : undefined}
         className={hardArmorCount > 1 ? 'border-danger/60' : undefined}
         rightSlot={
@@ -358,34 +357,82 @@ export function CombateView({
         }
       >
         <div className="p-5 space-y-5">
-          <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla TA combinada">
-            <table className="anima-table">
-              <thead>
-                <tr>
-                  <th>Zona</th>
-                  {DAMAGE_TYPE_KEYS.map((dt) => (
-                    <th key={dt} className="text-center">{dt}</th>
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+            <div className="xl:col-span-9 table-wrapper border border-border rounded-lg overflow-hidden" role="region" tabIndex={0} aria-label="Tabla TA combinada">
+              <table className="anima-table text-xs">
+                <thead>
+                  <tr>
+                    <th>Zona / Capa</th>
+                    {DAMAGE_TYPE_KEYS.map((dt) => (
+                      <th key={dt} className="text-center">{dt}</th>
+                    ))}
+                    <th className="text-right">Req. / Per.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {combat.armaduras.map((arm) => (
+                    <tr key={arm.id} className="text-muted">
+                      <th scope="row" className="font-normal">
+                        <span className="text-foreground font-medium">{arm.nombre}</span>{' '}
+                        <span className="text-[10px]">({arm.clase}{arm.calidad > 0 ? ` +${arm.calidad}` : ''})</span>
+                      </th>
+                      {DAMAGE_TYPE_KEYS.map((dt) => (
+                        <td key={dt} className="text-center tabular-nums">{arm.ta[dt]}</td>
+                      ))}
+                      <td className="text-right tabular-nums">{arm.requerimiento}</td>
+                    </tr>
                   ))}
-                  <th className="text-right">Req. / Per.</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Cuerpo (combinada)</th>
-                  {DAMAGE_TYPE_KEYS.map((dt) => (
-                    <td key={dt} className="text-center text-base font-bold tabular-nums">{combat.taCuerpo[dt]}</td>
-                  ))}
-                  <td className="text-right text-xs tabular-nums text-muted">Req. {combat.armaduraReqTotal}</td>
-                </tr>
-                <tr>
-                  <th scope="row">Cabeza (yelmo + natural)</th>
-                  {DAMAGE_TYPE_KEYS.map((dt) => (
-                    <td key={dt} className="text-center text-base font-bold tabular-nums">{combat.taCabeza[dt]}</td>
-                  ))}
-                  <td className="text-right text-xs tabular-nums text-muted">Per. {combat.penPercepcionYelmo}</td>
-                </tr>
-              </tbody>
-            </table>
+                  <tr className="bg-surface-elevated/60 font-semibold">
+                    <th scope="row">Cabeza (yelmo + natural)</th>
+                    {DAMAGE_TYPE_KEYS.map((dt) => (
+                      <td key={dt} className="text-center text-sm font-bold tabular-nums">{combat.taCabeza[dt]}</td>
+                    ))}
+                    <td className="text-right text-xs tabular-nums text-muted">Per. {combat.penPercepcionYelmo}</td>
+                  </tr>
+                  <tr className="bg-primary-soft/60 font-bold">
+                    <th scope="row" className="text-primary">TOTAL Cuerpo</th>
+                    {DAMAGE_TYPE_KEYS.map((dt) => (
+                      <td key={dt} className="text-center text-base font-bold text-primary tabular-nums">{combat.taCuerpo[dt]}</td>
+                    ))}
+                    <td className="text-right text-xs tabular-nums text-foreground">Req. {combat.armaduraReqTotal}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            {/* Calculadora de daño (`Combate!AY:BE` en `07_Combate.png`) */}
+            <div className="xl:col-span-3 rounded-xl border border-border bg-surface-elevated/40 p-3.5 space-y-2.5">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-muted">
+                Calculadora de daño
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                <Field label="Daño base">
+                  <Input
+                    type="number"
+                    min={0}
+                    className="h-8 text-xs tabular-nums"
+                    value={calcDmg}
+                    onChange={(e) => setCalcDmg(Math.max(0, Number(e.target.value) || 0))}
+                  />
+                </Field>
+                <Field label="% Daño">
+                  <Input
+                    type="number"
+                    min={0}
+                    step={10}
+                    className="h-8 text-xs tabular-nums"
+                    value={calcPct}
+                    onChange={(e) => setCalcPct(Math.max(0, Number(e.target.value) || 0))}
+                  />
+                </Field>
+              </div>
+              <div className="rounded-lg bg-surface border border-border px-3 py-2 flex items-center justify-between">
+                <span className="text-xs text-muted">Final</span>
+                <span className="text-xl font-bold text-danger tabular-nums">
+                  {Math.floor((calcDmg * calcPct) / 100)}
+                </span>
+              </div>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-border">

@@ -1,0 +1,354 @@
+import * as React from 'react';
+import { Check, Lock, Search } from 'lucide-react';
+import {
+  METAMAGIC_BY_ID,
+  METAMAGIC_GRAPH,
+  checkMetamagicNodeEligibility,
+  getActiveMetamagicNodeIds,
+  type CharacterSheet,
+  type ComputedCharacter,
+  type MetamagicNodeEntry,
+} from '@/engine';
+import { InteractiveTreeCanvas, type InteractiveTreeCanvasHandle } from '@/ui/primitives/InteractiveTreeCanvas';
+import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
+import { Badge, Button, Input, ToggleSwitch } from '@/ui/primitives/ui';
+
+// Rejilla exacta de la hoja `Metamagia!C10:AG60` (11 columnas: col 3,6,9,...,33; filas 10..60)
+const NODE_W = 136;
+const NODE_H = 46;
+const COL_STEP = 156;
+const ROW_STEP = 13.5;
+const PAD_X = 18;
+const PAD_Y = 18;
+const MIN_COL = 3;
+const MIN_ROW = 10;
+
+function nodePos(n: Pick<MetamagicNodeEntry, 'fila' | 'col'>) {
+  const cIdx = (n.col - MIN_COL) / 3;
+  const x = PAD_X + cIdx * COL_STEP;
+  const y = PAD_Y + (n.fila - MIN_ROW) * ROW_STEP;
+  return { x, y, cx: x + NODE_W / 2, cy: y + NODE_H / 2 };
+}
+
+const CANVAS_W = PAD_X * 2 + 10 * COL_STEP + NODE_W; // 1894
+const CANVAS_H = PAD_Y * 2 + (60 - MIN_ROW) * ROW_STEP + NODE_H; // 845
+
+// Precomputar aristas únicas no dirigidas
+const UNIQUE_EDGES: Array<{ key: string; a: MetamagicNodeEntry; b: MetamagicNodeEntry }> = [];
+{
+  const seen = new Set<string>();
+  for (const node of METAMAGIC_GRAPH) {
+    for (const nbId of node.neighbors) {
+      const k = node.nodeId < nbId ? `${node.nodeId}|${nbId}` : `${nbId}|${node.nodeId}`;
+      if (seen.has(k)) continue;
+      const nb = METAMAGIC_BY_ID.get(nbId);
+      if (!nb) continue;
+      seen.add(k);
+      UNIQUE_EDGES.push({ key: k, a: node, b: nb });
+    }
+  }
+}
+
+// Rectángulo central exacto para "Nivel de Magia [Máx|Usado|Meta]" (col 15..21, fila 32..38 en Excel)
+const CENTER_BOX = {
+  x: PAD_X + ((15 - MIN_COL) / 3) * COL_STEP + 20,
+  y: PAD_Y + (32.5 - MIN_ROW) * ROW_STEP,
+  w: 2 * COL_STEP + NODE_W - 40,
+  h: 72,
+};
+
+/**
+ * Árbol SVG completo de Metamagia (Arcana Shephirah) — 68 esferas en las 11 columnas
+ * y coordenadas exactas de `Metamagia!C10:AG60` de Ficha Anima v8.7.0.xlsm.
+ */
+export function MetamagiaTreeSvg({
+  sheet,
+  computed,
+  onToggle,
+}: {
+  sheet: CharacterSheet;
+  computed: ComputedCharacter;
+  onToggle: (nodeId: string) => void;
+}) {
+  const { magic } = computed;
+  const canvasRef = React.useRef<InteractiveTreeCanvasHandle>(null);
+  const [query, setQuery] = React.useState('');
+  const [hideLowerLvl, setHideLowerLvl] = React.useState(true); // Metamagia!R6
+  const [onlyAvail, setOnlyAvail] = React.useState(false);
+  const [selectedId, setSelectedId] = React.useState<string>('10_9');
+
+  const activeIds = React.useMemo(
+    () => getActiveMetamagicNodeIds(sheet.misticos.metamagiaActiva),
+    [sheet.misticos.metamagiaActiva],
+  );
+
+  const eligMap = React.useMemo(() => {
+    const m = new Map<string, ReturnType<typeof checkMetamagicNodeEligibility>>();
+    for (const node of METAMAGIC_GRAPH) {
+      m.set(node.nodeId, checkMetamagicNodeEligibility(node.nodeId, sheet, computed));
+    }
+    return m;
+  }, [sheet, computed]);
+
+  const selectedNode = METAMAGIC_BY_ID.get(selectedId) ?? METAMAGIC_GRAPH[0];
+  const selectedElig = selectedNode ? eligMap.get(selectedNode.nodeId) : undefined;
+  const selectedActive = selectedNode ? activeIds.has(selectedNode.nodeId) : false;
+
+  const q = query.trim().toLowerCase();
+  const focusSearchHit = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key !== 'Enter' || !q) return;
+    const hit = METAMAGIC_GRAPH.find((n) => n.nombre.toLowerCase().includes(q));
+    if (hit) {
+      setSelectedId(hit.nodeId);
+      const p = nodePos(hit);
+      canvasRef.current?.focusPoint(p.cx, p.cy, 0.95);
+    }
+  };
+
+  return (
+    <div className="space-y-3">
+      {/* Barra superior: búsqueda, toggles y leyenda */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="relative w-52 sm:w-64">
+            <Search className="h-3.5 w-3.5 text-muted absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" />
+            <Input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={focusSearchEnter(focusSearchHit)}
+              placeholder="Buscar esfera (Enter centra)..."
+              className="h-8 pl-8 text-xs"
+            />
+          </div>
+          <ToggleSwitch label="Ocultar Nv Inferiores" checked={hideLowerLvl} onChange={setHideLowerLvl} />
+          <ToggleSwitch label="Solo alcanzables" checked={onlyAvail} onChange={setOnlyAvail} />
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2.5 text-[11px] text-muted">
+          <span className="inline-flex items-center gap-1">
+            <span className="h-2.5 w-2.5 rounded-sm bg-magic" /> Comprada ({activeIds.size})
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <span className="h-2.5 w-2.5 rounded-sm border border-success bg-success-soft" /> Alcanzable
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <span className="h-2.5 w-2.5 rounded-sm border border-border bg-surface-elevated" /> Bloqueada
+          </span>
+        </div>
+      </div>
+
+      {/* Lienzo + Inspector lateral */}
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+        <div className="xl:col-span-9 min-w-0">
+          <InteractiveTreeCanvas
+            ref={canvasRef}
+            width={CANVAS_W}
+            height={CANVAS_H}
+            ariaLabel="Árbol de Metamagia Arcana Shephirah (68 esferas)"
+            className="h-[320px] sm:h-[560px]"
+            toolbarLeft={
+              <span className="text-xs font-semibold text-foreground">
+                Arcana Shephirah — 68 esferas (geometría exacta Excel 11 columnas)
+              </span>
+            }
+          >
+            {/* Conectores SVG ortogonales/limpios */}
+            <svg width={CANVAS_W} height={CANVAS_H} className="absolute inset-0 pointer-events-none" aria-hidden="true">
+              {UNIQUE_EDGES.map(({ key, a, b }) => {
+                const pa = nodePos(a);
+                const pb = nodePos(b);
+                const aOn = activeIds.has(a.nodeId);
+                const bOn = activeIds.has(b.nodeId);
+                const reach = aOn || bOn;
+                const stroke = aOn && bOn ? 'var(--magic-col)' : reach ? 'var(--success)' : 'var(--border-strong-col)';
+                const strokeOpacity = aOn && bOn ? 0.95 : reach ? 0.72 : 0.45;
+                // Enrutamiento ortogonal cuando no comparten fila ni columna, o recto cuando están alineados
+                const d =
+                  Math.abs(pa.cx - pb.cx) < 2 || Math.abs(pa.cy - pb.cy) < 2
+                    ? `M ${pa.cx} ${pa.cy} L ${pb.cx} ${pb.cy}`
+                    : `M ${pa.cx} ${pa.cy} L ${(pa.cx + pb.cx) / 2} ${pa.cy} L ${(pa.cx + pb.cx) / 2} ${pb.cy} L ${pb.cx} ${pb.cy}`;
+                return (
+                  <path
+                    key={key}
+                    d={d}
+                    fill="none"
+                    stroke={stroke}
+                    strokeOpacity={strokeOpacity}
+                    strokeWidth={aOn && bOn ? 3 : reach ? 2 : 1.4}
+                    strokeLinejoin="round"
+                  />
+                );
+              })}
+            </svg>
+
+            {/* Bloque central flotante: Nivel de Magia (Metamagia!P35:U37) */}
+            <div
+              style={{ left: CENTER_BOX.x, top: CENTER_BOX.y, width: CENTER_BOX.w, height: CENTER_BOX.h }}
+              className="absolute rounded-xl border-2 border-magic/40 bg-surface/95 backdrop-blur px-3 py-2 flex flex-col justify-center items-center shadow-sm"
+            >
+              <div className="text-[10px] font-bold uppercase tracking-wider text-magic mb-1">
+                Nivel de Magia
+              </div>
+              <div className="grid grid-cols-3 gap-2 w-full text-center text-xs tabular-nums">
+                <div>
+                  <div className="text-[9px] text-muted uppercase">Máximo</div>
+                  <div className="font-bold text-foreground">{magic.nivelMagiaMax}</div>
+                </div>
+                <div>
+                  <div className="text-[9px] text-muted uppercase">Usado</div>
+                  <div className={`font-bold ${magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : 'text-foreground'}`}>
+                    {magic.nivelMagiaUsado}
+                  </div>
+                </div>
+                <div>
+                  <div className="text-[9px] text-muted uppercase">Metamagia</div>
+                  <div className="font-bold text-magic">{magic.nivelMagiaMetamagia}</div>
+                </div>
+              </div>
+            </div>
+
+            {/* 68 Nodos exactos con `data-meta-id` conservado para E2E */}
+            {METAMAGIC_GRAPH.map((node) => {
+              const { x, y } = nodePos(node);
+              const isActive = activeIds.has(node.nodeId);
+              const elig = eligMap.get(node.nodeId);
+              const isAvail = Boolean(elig?.available);
+              const isSelected = selectedNode?.nodeId === node.nodeId;
+              const matchSearch = !q || node.nombre.toLowerCase().includes(q);
+              const dimForAvail = onlyAvail && !isActive && !isAvail;
+              const showLvlBadge =
+                node.nivelArquetipo !== null &&
+                !(hideLowerLvl && computed.dev.nivelTotal >= node.nivelArquetipo);
+
+              const borderCol = isActive
+                ? 'var(--magic-col)'
+                : isSelected
+                  ? 'var(--primary)'
+                  : isAvail
+                    ? 'var(--success)'
+                    : 'var(--border-col)';
+
+              return (
+                <button
+                  key={node.nodeId}
+                  type="button"
+                  data-meta-id={node.nodeId}
+                  disabled={!isActive && !isAvail && !sheet.permitirOmitirRequisitos}
+                  onClick={() => {
+                    setSelectedId(node.nodeId);
+                    onToggle(node.nodeId);
+                  }}
+                  onMouseEnter={() => setSelectedId(node.nodeId)}
+                  onFocus={() => setSelectedId(node.nodeId)}
+                  style={{
+                    left: x,
+                    top: y,
+                    width: NODE_W,
+                    height: NODE_H,
+                    borderColor: borderCol,
+                  }}
+                  className={`absolute rounded-lg border px-2 py-1 text-left flex flex-col justify-between transition-shadow ${
+                    isActive
+                      ? 'bg-magic/12 text-foreground shadow-sm'
+                      : isAvail
+                        ? 'bg-surface hover:bg-success-soft/60 text-foreground cursor-pointer'
+                        : 'bg-surface-elevated/90 text-muted cursor-not-allowed'
+                  } ${isSelected ? 'ring-2 ring-primary/50 z-10' : ''} ${
+                    !matchSearch || dimForAvail ? 'opacity-20' : ''
+                  }`}
+                  title={`${node.nombre} · ${node.costeNivel} NM${node.nivelArquetipo ? ` · Nv ${node.nivelArquetipo}` : ' · Inicio'}`}
+                >
+                  <div className="flex items-start justify-between gap-1">
+                    <span className="text-[10.5px] font-semibold leading-tight line-clamp-2 min-w-0">
+                      {node.nombre}
+                    </span>
+                    <span className="shrink-0 font-mono text-[9.5px] font-bold px-1 rounded border border-border bg-surface/90 text-magic tabular-nums">
+                      {node.costeNivel}
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between text-[9px]">
+                    <span className="inline-flex items-center gap-0.5 text-muted">
+                      {isActive ? (
+                        <span className="text-magic font-semibold inline-flex items-center gap-0.5">
+                          <Check className="h-2.5 w-2.5" aria-hidden="true" /> Activa
+                        </span>
+                      ) : !isAvail ? (
+                        <span className="inline-flex items-center gap-0.5">
+                          <Lock className="h-2.5 w-2.5" aria-hidden="true" /> Bloq.
+                        </span>
+                      ) : (
+                        <span className="text-success font-medium">
+                          {node.isEntry ? 'Entrada' : 'Disponible'}
+                        </span>
+                      )}
+                    </span>
+                    {showLvlBadge && (
+                      <span className="px-1 rounded bg-foreground text-background font-semibold tabular-nums">
+                        Nv {node.nivelArquetipo}
+                      </span>
+                    )}
+                  </div>
+                </button>
+              );
+            })}
+          </InteractiveTreeCanvas>
+        </div>
+
+        {/* Inspector lateral */}
+        <div className="xl:col-span-3 rounded-xl border border-border bg-surface p-4 space-y-3">
+          {selectedNode ? (
+            <>
+              <div className="space-y-1">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="text-sm font-bold text-foreground leading-snug">{selectedNode.nombre}</h3>
+                  <Badge variant="magic" className="font-mono shrink-0">
+                    {selectedNode.costeNivel} NM
+                  </Badge>
+                </div>
+                <div className="text-[11px] text-muted">
+                  {selectedNode.isEntry ? 'Esfera de entrada' : `Nivel mínimo: ${selectedNode.nivelArquetipo}`} · Nodo{' '}
+                  <code>{selectedNode.nodeId}</code>
+                </div>
+              </div>
+
+              {selectedElig && selectedElig.checks.length > 0 && (
+                <div className="space-y-1.5 pt-2 border-t border-border">
+                  <div className="text-[10px] font-semibold uppercase tracking-wide text-muted">
+                    Requisitos
+                  </div>
+                  <RequirementBadges checks={selectedElig.checks} />
+                </div>
+              )}
+
+              <div className="pt-2 border-t border-border text-[11px] text-muted">
+                <strong className="text-foreground">Conectada con ({selectedNode.neighbors.length}):</strong>{' '}
+                {selectedNode.neighbors
+                  .map((id) => METAMAGIC_BY_ID.get(id)?.nombre ?? id)
+                  .join(', ')}
+              </div>
+
+              <div className="pt-2 border-t border-border">
+                <Button
+                  size="sm"
+                  className="w-full"
+                  variant={selectedActive ? 'secondary' : 'default'}
+                  disabled={!selectedActive && !selectedElig?.available && !sheet.permitirOmitirRequisitos}
+                  onClick={() => onToggle(selectedNode.nodeId)}
+                >
+                  {selectedActive ? 'Desactivar esfera' : `Activar esfera (${selectedNode.costeNivel} NM)`}
+                </Button>
+              </div>
+            </>
+          ) : (
+            <p className="text-xs text-muted">Pasa el cursor o pulsa una esfera para inspeccionarla.</p>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function focusSearchEnter(fn: (e: React.KeyboardEvent<HTMLInputElement>) => void) {
+  return fn;
+}

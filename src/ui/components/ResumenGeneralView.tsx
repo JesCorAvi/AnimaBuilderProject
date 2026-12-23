@@ -102,20 +102,81 @@ export function ResumenGeneralView({
             );
           })()}
 
-          <Card>
-            <CardContent className="p-5 grid grid-cols-4 sm:grid-cols-8 gap-3 text-center">
-              {STAT_KEYS.map((key) => {
-                const st = computed.char.stats[key];
-                return (
-                  <div key={key}>
-                    <div className="text-[11px] font-semibold text-muted">{key}</div>
-                    <div className="text-xl font-bold tabular-nums">{st.final}</div>
-                    <div className="text-xs font-semibold text-primary tabular-nums">
-                      {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
+          {/* Vista ejecutiva fiel a `02_Resumen_p1.png`: Identidad/Stats/Resistencias + Combate/TA + Ki/Magia/Psíquica + Secundarias compactas */}
+          <Card className="overflow-hidden">
+            <CardContent className="p-4 space-y-4">
+              <div className="grid grid-cols-4 sm:grid-cols-8 gap-2 text-center border-b border-border pb-3">
+                {STAT_KEYS.map((key) => {
+                  const st = computed.char.stats[key];
+                  return (
+                    <div key={key} className="rounded-lg bg-surface-elevated/50 py-1.5">
+                      <div className="text-[10px] font-bold text-muted">{key}</div>
+                      <div className="text-lg font-bold tabular-nums leading-tight">{st.final}</div>
+                      <div className="text-[11px] font-semibold text-primary tabular-nums">
+                        {st.bonus >= 0 ? `+${st.bonus}` : st.bonus}
+                      </div>
                     </div>
+                  );
+                })}
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center text-xs tabular-nums">
+                {(['RF', 'RE', 'RV', 'RM', 'RP'] as const).map((rk) => (
+                  <div key={rk} className="rounded-lg border border-border py-1.5">
+                    <span className="font-bold text-muted mr-1">{rk}</span>
+                    <span className="font-bold text-foreground">{computed.char.resistencias[rk].total}</span>
                   </div>
-                );
-              })}
+                ))}
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+                <div className="rounded-lg border border-border p-3 space-y-1.5">
+                  <div className="font-bold uppercase tracking-wide text-muted text-[10px]">Combate y Armadura</div>
+                  {computed.combat.armas.slice(0, 4).map((w) => (
+                    <div key={w.id} className="flex justify-between gap-2 border-b border-border/50 pb-0.5 tabular-nums">
+                      <span className="font-medium truncate">{w.nombre}</span>
+                      <span className="text-muted shrink-0">
+                        T:{w.turnoFinal} · HA:{w.haFinal} · HD:{w.hdFinal} · D:{w.danoFinal}
+                      </span>
+                    </div>
+                  ))}
+                  {computed.combat.armas.length === 0 && <div className="text-muted">Sin armas equipadas.</div>}
+                  <div className="pt-1 text-[11px] tabular-nums">
+                    <strong>TA Cuerpo:</strong>{' '}
+                    {(['FIL', 'CON', 'PEN', 'CAL', 'ELE', 'FRI', 'ENE'] as const)
+                      .map((d) => `${d} ${computed.combat.taCuerpo[d]}`)
+                      .join(' · ')}
+                  </div>
+                </div>
+
+                <div className="rounded-lg border border-border p-3 space-y-1.5">
+                  <div className="font-bold uppercase tracking-wide text-muted text-[10px]">
+                    Ramas sobrenaturales y rasgos
+                  </div>
+                  {sheet.preferencias.mostrarKi && (
+                    <div><strong>Ki:</strong> {computed.ki.kiTotal} (Acum {computed.ki.acumTotal} · CM {computed.ki.cmUsado}/{computed.ki.cmTotal})</div>
+                  )}
+                  {sheet.preferencias.mostrarMagia && (
+                    <div><strong>Magia:</strong> Zeón {computed.magic.zeonMax} · ACT {computed.magic.actFinal} · NvMag {computed.magic.nivelMagiaUsado}/{computed.magic.nivelMagiaMax}</div>
+                  )}
+                  {sheet.preferencias.mostrarPsiquica && (
+                    <div><strong>Psíquica:</strong> CV {computed.psychic.cvGastados}/{computed.psychic.cvFinal} · Pot. {computed.psychic.potencialPsi}</div>
+                  )}
+                  {sheet.preferencias.mostrarPoderes && (
+                    <div className="text-muted truncate">
+                      <strong className="text-foreground">Ventajas:</strong> {sheet.ventajas.join(', ') || '—'}
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              <div className="text-[11px] leading-relaxed border-t border-border pt-2.5 text-muted">
+                <strong className="text-foreground uppercase text-[10px] mr-1.5">Secundarias destacadas:</strong>
+                {computed.secondary.skills
+                  .filter((sk) => sk.oficial && sk.total !== 0)
+                  .map((sk) => `${sk.nombre} ${sk.total}`)
+                  .join(' · ') || 'Sin bonos aún.'}
+              </div>
             </CardContent>
           </Card>
 

@@ -10,7 +10,7 @@ import {
   type ComputedCharacter,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
-import { SlideOverDrawer, StatCard, SubTabs } from '@/ui/primitives/Layout';
+import { SlideOverDrawer, SubTabs } from '@/ui/primitives/Layout';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import {
   Badge,
@@ -25,6 +25,26 @@ import {
   SectionTitle,
   Select,
 } from '@/ui/primitives/ui';
+
+const PSI_DIF_REF = [
+  { val: '20', label: 'Rutina' },
+  { val: '40', label: 'Fácil' },
+  { val: '80', label: 'Media' },
+  { val: '120', label: 'Difícil' },
+  { val: '140', label: 'Muy Difícil' },
+  { val: '180', label: 'Absurda' },
+  { val: '240', label: 'Casi Imp.' },
+  { val: '280', label: 'Imposible' },
+  { val: '320', label: 'Inhumana' },
+  { val: '440', label: 'Zen' },
+];
+
+const CONCENTRACION_REF = [
+  { cond: 'Sin molestias', mod: '+10' },
+  { cond: 'Distracción leve', mod: '0' },
+  { cond: 'En combate / Daño', mod: '-20' },
+  { cond: 'Mantenido pasivo', mod: '-10 c/u' },
+];
 
 export function PsiquicosView({
   sheet,
@@ -97,12 +117,18 @@ export function PsiquicosView({
     }));
   };
 
+  const sortedAcquiredPowers = React.useMemo(
+    () =>
+      [...psychic.poderes].sort((a, b) => a.nivel - b.nivel || a.disciplina.localeCompare(b.disciplina) || a.nombre.localeCompare(b.nombre)),
+    [psychic.poderes],
+  );
+
   return (
     <div className="space-y-5">
       <SectionTitle
         icon={<Brain className="h-5 w-5 text-psychic" aria-hidden="true" />}
         title="Psíquicos"
-        subtitle="Disciplinas, patrones mentales y grimorio completo de 125 poderes psíquicos"
+        subtitle="Hoja Psíquicos (doble página) — tabla general de CVs, potencial, proyección, disciplinas, patrones y 125 poderes"
         actions={
           <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
             <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
@@ -116,7 +142,7 @@ export function PsiquicosView({
         active={subTab}
         onChange={setSubTab}
         items={[
-          { id: 'disciplinas', label: 'Disciplinas y Patrones', count: sheet.psiquicos.disciplinas.length },
+          { id: 'disciplinas', label: 'Disciplinas y Poderes', count: sheet.psiquicos.disciplinas.length },
           { id: 'grimorio', label: 'Grimorio Psíquico', count: PSYCHIC_DATA.poderes.length },
         ]}
       />
@@ -130,269 +156,453 @@ export function PsiquicosView({
         </div>
       )}
 
-      {/* KPIs siempre compactos arriba */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div className="rounded-xl border border-border bg-surface p-4 card-shadow space-y-2">
-          <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-            CV Gastados / Disponibles
-          </div>
-          <div className={`text-2xl font-bold tabular-nums ${psychic.cvLibres < 0 ? 'text-danger' : 'text-psychic'}`}>
-            {psychic.cvGastados} / {psychic.cvFinal}
-          </div>
-          <ProgressBar
-            value={psychic.cvGastados}
-            max={psychic.cvFinal}
-            tone={psychic.cvLibres < 0 ? 'danger' : 'psychic'}
-          />
-        </div>
-        <StatCard
-          label="Potencial Psíquico"
-          value={psychic.potencialPsi}
-          sublabel={`CV Potencial: ${sheet.psiquicos.cvPotencial} · CV Innatos: ${sheet.psiquicos.cvInnatos}`}
-          breakdown={psychic.breakdown.potencialPsi}
-          tone="psychic"
-          onClick={() => setSettingsOpen(true)}
-        />
-        <StatCard
-          label="Proyección Psíquica"
-          value={`${psychic.proyPsiOfensiva} / ${psychic.proyPsiDefensiva}`}
-          sublabel="Ofensiva / Defensiva"
-        />
-      </div>
-
       {subTab === 'disciplinas' ? (
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-          <Card>
-            <CardHeader>
-              <CardTitle>
-                Disciplinas ({sheet.psiquicos.disciplinas.length} / {PSYCHIC_DATA.disciplinas.length})
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="flex flex-wrap gap-2">
-              {PSYCHIC_DATA.disciplinas.map((d) => {
-                const active = sheet.psiquicos.disciplinas.includes(d.nombre);
-                const elig = checkPsychicDisciplineEligibility(d.nombre, sheet, computed);
-                const canClick = active || elig.available || sheet.permitirOmitirRequisitos;
-                return (
-                  <button
-                    key={d.nombre}
-                    type="button"
-                    disabled={!canClick}
-                    title={elig.reasons.join(' | ') || d.nombre}
-                    onClick={() => toggleDisc(d.nombre)}
-                    className={`px-3.5 py-2 rounded-lg border text-sm transition-colors inline-flex items-center gap-1.5 ${
-                      active
-                        ? 'border-psychic bg-success-soft text-psychic font-semibold cursor-pointer'
-                        : !canClick
-                          ? 'border-border bg-surface-elevated/60 text-muted opacity-65 disabled:cursor-not-allowed'
-                          : 'border-border bg-surface text-foreground hover:border-border-strong cursor-pointer'
-                    }`}
-                  >
-                    {!active && !elig.available && <Lock className="h-3 w-3 text-danger shrink-0" aria-hidden="true" />}
-                    {d.nombre}
-                  </button>
-                );
-              })}
-            </CardContent>
-          </Card>
+        /* Spread 2 páginas fiel a `13_Psíquicos.png` */
+        <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+          {/* Página izquierda: Tabla general de CVs + Potencial + Proyección + Disciplinas + Patrones + Referencias */}
+          <div className="xl:col-span-6 space-y-4">
+            {/* Bloque superior: Tabla general CVs + Potencial/Proyección */}
+            <div className="grid grid-cols-1 sm:grid-cols-12 gap-3.5">
+              <Card className="sm:col-span-7 overflow-hidden">
+                <CardHeader className="py-2.5 px-3.5">
+                  <CardTitle className="text-xs uppercase tracking-wider text-psychic">Tabla general de CVs</CardTitle>
+                  <Badge variant={psychic.cvLibres < 0 ? 'danger' : 'psychic'} className="font-mono">
+                    Libres: {psychic.cvLibres}
+                  </Badge>
+                </CardHeader>
+                <table className="anima-table text-xs">
+                  <tbody>
+                    <tr><th scope="row">CVs Totales</th><td className="text-right font-bold tabular-nums">{psychic.cvFinal}</td></tr>
+                    <tr><th scope="row">Disciplinas</th><td className="text-right tabular-nums">{psychic.cvEnDisciplinas}</td></tr>
+                    <tr><th scope="row">Poderes</th><td className="text-right tabular-nums">{psychic.cvEnPoderes}</td></tr>
+                    <tr><th scope="row">Mejora Poderes</th><td className="text-right tabular-nums">{psychic.cvEnMejorasPoderes}</td></tr>
+                    <tr><th scope="row">Potencial / Innatos</th><td className="text-right tabular-nums">{psychic.cvEnPotencial} / {psychic.cvEnInnatos}</td></tr>
+                  </tbody>
+                </table>
+                <div className="px-3.5 py-2 border-t border-border">
+                  <ProgressBar
+                    value={psychic.cvGastados}
+                    max={psychic.cvFinal}
+                    tone={psychic.cvLibres < 0 ? 'danger' : 'psychic'}
+                  />
+                </div>
+              </Card>
 
-          <Card>
-            <CardHeader>
-              <CardTitle>Patrones Mentales ({sheet.psiquicos.patronesMentales.length})</CardTitle>
-            </CardHeader>
-            <CardContent className="p-0 max-h-96 overflow-y-auto divide-y divide-border">
-              {PSYCHIC_DATA.patronesMentales.map((pm) => {
-                const active = sheet.psiquicos.patronesMentales.includes(pm.nombre);
-                const elig = checkMentalPatternEligibility(pm.nombre, sheet);
-                const canClick = active || elig.available || sheet.permitirOmitirRequisitos;
-                return (
-                  <button
-                    key={pm.nombre}
-                    type="button"
-                    disabled={!canClick}
-                    onClick={() => togglePattern(pm.nombre)}
-                    className={`w-full text-left px-5 py-3 transition-colors ${
-                      active
-                        ? 'bg-success-soft cursor-pointer'
-                        : !canClick
-                          ? 'opacity-65 bg-surface-elevated/40 disabled:cursor-not-allowed'
-                          : 'hover:bg-surface-elevated cursor-pointer'
-                    }`}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <strong className="text-sm text-foreground flex items-center gap-1.5">
-                        {!active && !elig.available && <Lock className="h-3 w-3 text-danger shrink-0" aria-hidden="true" />}
-                        {pm.nombre}
-                      </strong>
-                      <Badge variant={active ? 'psychic' : !elig.available ? 'danger' : 'neutral'}>{pm.coste} CV</Badge>
+              <div className="sm:col-span-5 space-y-3">
+                <Card>
+                  <CardContent className="p-3.5 text-center space-y-0.5">
+                    <div className="text-[10px] font-bold uppercase text-psychic">Potencial Psíquico</div>
+                    <div className="text-3xl font-bold text-psychic tabular-nums">{psychic.potencialPsi}</div>
+                    <div className="text-[10px] text-muted">CV Pot: {sheet.psiquicos.cvPotencial} · Fatiga +{psychic.fatigaExtraPotencial}</div>
+                  </CardContent>
+                </Card>
+                <Card>
+                  <CardContent className="p-3.5 space-y-1.5">
+                    <div className="text-[10px] font-bold uppercase text-psychic text-center">Proyección Psíquica</div>
+                    <div className="grid grid-cols-3 gap-1 text-center tabular-nums">
+                      <div><div className="text-[9px] text-muted">Turno</div><div className="font-bold text-sm">{computed.char.turnoNatural.total}</div></div>
+                      <div><div className="text-[9px] text-muted">At.</div><div className="font-bold text-sm">{psychic.proyPsiOfensiva}</div></div>
+                      <div><div className="text-[9px] text-muted">Def.</div><div className="font-bold text-sm">{psychic.proyPsiDefensiva}</div></div>
                     </div>
-                    {!active && !elig.available && (
-                      <p className="text-[11px] text-danger mt-0.5">{elig.reasons[0]}</p>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+
+            {/* Disciplinas afines */}
+            <Card>
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">
+                  Disciplinas Psíquicas ({sheet.psiquicos.disciplinas.length} / {PSYCHIC_DATA.disciplinas.length})
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-4 flex flex-wrap gap-2">
+                {PSYCHIC_DATA.disciplinas.map((d) => {
+                  const active = sheet.psiquicos.disciplinas.includes(d.nombre);
+                  const elig = checkPsychicDisciplineEligibility(d.nombre, sheet, computed);
+                  const canClick = active || elig.available || sheet.permitirOmitirRequisitos;
+                  return (
+                    <button
+                      key={d.nombre}
+                      type="button"
+                      disabled={!canClick}
+                      title={elig.reasons.join(' | ') || d.nombre}
+                      onClick={() => toggleDisc(d.nombre)}
+                      className={`px-3 py-1.5 rounded-lg border text-xs transition-colors inline-flex items-center gap-1.5 ${
+                        active
+                          ? 'border-psychic bg-success-soft text-psychic font-semibold cursor-pointer'
+                          : !canClick
+                            ? 'border-border bg-surface-elevated/60 text-muted opacity-65 disabled:cursor-not-allowed'
+                            : 'border-border bg-surface text-foreground hover:border-border-strong cursor-pointer'
+                      }`}
+                    >
+                      {!active && !elig.available && <Lock className="h-3 w-3 text-danger shrink-0" aria-hidden="true" />}
+                      {d.nombre}
+                    </button>
+                  );
+                })}
+              </CardContent>
+            </Card>
+
+            {/* Patrones Mentales */}
+            <Card>
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">Patrones Mentales ({sheet.psiquicos.patronesMentales.length})</CardTitle>
+              </CardHeader>
+              <CardContent className="p-0 max-h-72 overflow-y-auto divide-y divide-border">
+                {PSYCHIC_DATA.patronesMentales.map((pm) => {
+                  const active = sheet.psiquicos.patronesMentales.includes(pm.nombre);
+                  const elig = checkMentalPatternEligibility(pm.nombre, sheet);
+                  const canClick = active || elig.available || sheet.permitirOmitirRequisitos;
+                  return (
+                    <button
+                      key={pm.nombre}
+                      type="button"
+                      disabled={!canClick}
+                      onClick={() => togglePattern(pm.nombre)}
+                      className={`w-full text-left px-4 py-2.5 transition-colors ${
+                        active
+                          ? 'bg-success-soft cursor-pointer'
+                          : !canClick
+                            ? 'opacity-65 bg-surface-elevated/40 disabled:cursor-not-allowed'
+                            : 'hover:bg-surface-elevated cursor-pointer'
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <strong className="text-xs text-foreground flex items-center gap-1.5">
+                          {!active && !elig.available && <Lock className="h-3 w-3 text-danger shrink-0" aria-hidden="true" />}
+                          {pm.nombre}
+                        </strong>
+                        <Badge variant={active ? 'psychic' : !elig.available ? 'danger' : 'neutral'}>{pm.coste} CV</Badge>
+                      </div>
+                      {!active && !elig.available && (
+                        <p className="text-[10.5px] text-danger mt-0.5">{elig.reasons[0]}</p>
+                      )}
+                      <p className="text-[11px] text-muted mt-0.5">{pm.descripcion}</p>
+                    </button>
+                  );
+                })}
+              </CardContent>
+            </Card>
+
+            {/* Referencias rápidas Concentración & Dificultades */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <Card className="overflow-hidden">
+                <CardHeader className="py-2 px-3.5"><CardTitle className="text-xs">Concentración</CardTitle></CardHeader>
+                <table className="anima-table text-[11px]">
+                  <tbody>
+                    {CONCENTRACION_REF.map((r) => (
+                      <tr key={r.cond}><th scope="row">{r.cond}</th><td className="text-right font-mono">{r.mod}</td></tr>
+                    ))}
+                  </tbody>
+                </table>
+              </Card>
+              <Card className="overflow-hidden">
+                <CardHeader className="py-2 px-3.5"><CardTitle className="text-xs">Umbrales Dificultad</CardTitle></CardHeader>
+                <div className="p-2.5 grid grid-cols-2 gap-x-3 gap-y-1 text-[10.5px] tabular-nums">
+                  {PSI_DIF_REF.map((r) => (
+                    <div key={r.val} className="flex justify-between border-b border-border/50 pb-0.5">
+                      <span className="text-muted">{r.label}</span>
+                      <span className="font-mono font-semibold">{r.val}</span>
+                    </div>
+                  ))}
+                </div>
+              </Card>
+            </div>
+          </div>
+
+          {/* Página derecha: Poderes adquiridos + Innatos activos */}
+          <div className="xl:col-span-6 space-y-4">
+            <Card className="overflow-hidden">
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">Poderes Psíquicos Adquiridos ({sortedAcquiredPowers.length})</CardTitle>
+                <Button size="sm" variant="outline" onClick={() => setSubTab('grimorio')}>
+                  Añadir desde Grimorio
+                </Button>
+              </CardHeader>
+              <div className="table-wrapper" role="region" tabIndex={0} aria-label="Poderes psíquicos adquiridos">
+                <table className="anima-table text-xs">
+                  <thead>
+                    <tr>
+                      <th>Nombre</th>
+                      <th className="text-center">Nv</th>
+                      <th className="text-center">CV Extra</th>
+                      <th className="text-center">Bono</th>
+                      <th className="text-center">Innato</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {sortedAcquiredPowers.length === 0 ? (
+                      <tr>
+                        <td colSpan={5} className="text-center text-muted py-8">
+                          Sin poderes adquiridos aún. Abre el «Grimorio Psíquico» para añadir poderes.
+                        </td>
+                      </tr>
+                    ) : (
+                      sortedAcquiredPowers.map((p) => {
+                        const isInnate = sheet.psiquicos.innatosActivos.includes(p.nombre);
+                        return (
+                          <tr key={p.nombre}>
+                            <th scope="row">
+                              <div className="font-semibold">{p.nombre}</div>
+                              <div className="text-[10px] text-muted">{p.disciplina}</div>
+                            </th>
+                            <td className="text-center tabular-nums">{p.nivel}</td>
+                            <td className="text-center">
+                              <input
+                                type="number"
+                                min={0}
+                                max={5}
+                                aria-label={`CV extra para ${p.nombre}`}
+                                className="inline-num-input w-12 text-xs"
+                                value={p.cvBonus}
+                                onChange={(e) => {
+                                  const val = Math.max(0, Number(e.target.value) || 0);
+                                  updateActive((s) => ({
+                                    ...s,
+                                    psiquicos: {
+                                      ...s.psiquicos,
+                                      poderes: s.psiquicos.poderes.map((x) =>
+                                        x.nombre === p.nombre ? { ...x, cvBonus: val } : x,
+                                      ),
+                                    },
+                                  }));
+                                }}
+                              />
+                            </td>
+                            <td className="text-center font-bold tabular-nums text-psychic">+{p.bonusFinal}</td>
+                            <td className="text-center">
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  updateActive((s) => ({
+                                    ...s,
+                                    psiquicos: {
+                                      ...s.psiquicos,
+                                      innatosActivos: isInnate
+                                        ? s.psiquicos.innatosActivos.filter((n) => n !== p.nombre)
+                                        : [...s.psiquicos.innatosActivos, p.nombre],
+                                    },
+                                  }))
+                                }
+                                className={`px-2 py-0.5 rounded-full text-[10px] font-semibold cursor-pointer ${
+                                  isInnate ? 'bg-accent text-accent-foreground' : 'bg-surface-elevated text-muted hover:text-foreground'
+                                }`}
+                              >
+                                {isInnate ? 'Sí' : 'No'}
+                              </button>
+                            </td>
+                          </tr>
+                        );
+                      })
                     )}
-                    <p className="text-xs text-muted mt-0.5">{pm.descripcion}</p>
-                  </button>
-                );
-              })}
-            </CardContent>
-          </Card>
+                  </tbody>
+                </table>
+              </div>
+            </Card>
+
+            <Card>
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">Innatos activos ({sheet.psiquicos.innatosActivos.length})</CardTitle>
+                <Badge variant="neutral" className="font-mono">CV Innatos: {sheet.psiquicos.cvInnatos}</Badge>
+              </CardHeader>
+              <CardContent className="p-4">
+                {sheet.psiquicos.innatosActivos.length === 0 ? (
+                  <p className="text-xs text-muted">Ningún poder marcado como innato activo.</p>
+                ) : (
+                  <div className="flex flex-wrap gap-1.5">
+                    {sheet.psiquicos.innatosActivos.map((name) => (
+                      <Badge key={name} variant="psychic" className="gap-1">
+                        {name}
+                        <button
+                          type="button"
+                          className="cursor-pointer hover:text-danger"
+                          onClick={() =>
+                            updateActive((s) => ({
+                              ...s,
+                              psiquicos: {
+                                ...s.psiquicos,
+                                innatosActivos: s.psiquicos.innatosActivos.filter((n) => n !== name),
+                              },
+                            }))
+                          }
+                        >
+                          ×
+                        </button>
+                      </Badge>
+                    ))}
+                  </div>
+                )}
+              </CardContent>
+            </Card>
+          </div>
         </div>
       ) : (
-        <Card className="overflow-hidden">
-          <div className="flex flex-wrap items-center gap-3 px-5 py-3.5 border-b border-border bg-surface-elevated/40">
-            <div className="relative flex-1 min-w-52 max-w-md">
-              <Search
-                className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
-                aria-hidden="true"
-              />
-              <Input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="Buscar entre los 125 poderes psíquicos..."
-                className="pl-9 h-8 text-xs bg-surface"
-              />
-            </div>
-            <Select className="w-48 h-8 text-xs bg-surface" value={discFilter} onChange={(e) => setDiscFilter(e.target.value)}>
-              <option value="Todas">Todas las disciplinas</option>
-              {PSYCHIC_DATA.disciplinas.map((d) => (
-                <option key={d.nombre} value={d.nombre}>{d.nombre}</option>
-              ))}
-            </Select>
-            <button
-              type="button"
-              onClick={() => setOnlyAvailable((v) => !v)}
-              aria-pressed={onlyAvailable}
-              className={`h-8 px-3 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
-                onlyAvailable
-                  ? 'border-success bg-success-soft text-success'
-                  : 'border-border bg-surface text-muted hover:text-foreground'
-              }`}
-            >
-              Solo disponibles
-            </button>
+        <div className="space-y-3">
+          {/* Tira de umbrales 20..440 fiel a `23_Grimorio_Psíquica.png` */}
+          <div className="rounded-xl border border-border bg-surface px-4 py-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] tabular-nums">
+            <span className="font-bold uppercase text-psychic mr-1">Umbrales:</span>
+            {PSI_DIF_REF.map((r) => (
+              <span key={r.val} className="text-muted">
+                <strong className="font-mono text-foreground">{r.val}</strong> {r.label}
+              </span>
+            ))}
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-12 min-h-[28rem] max-h-[68vh]">
-            <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
-              {filteredPowers.map((pow) => {
-                const key = `${pow.fila}-${pow.nombre}`;
-                const isSelected = selectedPower && `${selectedPower.fila}-${selectedPower.nombre}` === key;
-                const known = sheet.psiquicos.poderes.some((p) => p.nombre === pow.nombre);
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    onClick={() => setSelectedPowerKey(key)}
-                    className={`w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-colors ${
-                      isSelected ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
-                    }`}
-                  >
-                    <div className="min-w-0">
-                      <div className={`text-sm font-medium truncate ${isSelected ? 'text-primary' : 'text-foreground'}`}>
-                        {pow.nombre}
-                      </div>
-                      <div className="text-xs text-muted truncate">
-                        {pow.disciplina} · Nv {pow.nivel}
-                      </div>
-                    </div>
-                    {known && <Badge variant="psychic">Adquirido</Badge>}
-                  </button>
-                );
-              })}
+          <Card className="overflow-hidden">
+            <div className="flex flex-wrap items-center gap-3 px-5 py-3.5 border-b border-border bg-surface-elevated/40">
+              <div className="relative flex-1 min-w-52 max-w-md">
+                <Search className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" />
+                <Input
+                  type="search"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Buscar entre los 125 poderes psíquicos..."
+                  className="pl-9 h-8 text-xs bg-surface"
+                />
+              </div>
+              <Select className="w-48 h-8 text-xs bg-surface" value={discFilter} onChange={(e) => setDiscFilter(e.target.value)}>
+                <option value="Todas">Todas las disciplinas</option>
+                {PSYCHIC_DATA.disciplinas.map((d) => (
+                  <option key={d.nombre} value={d.nombre}>{d.nombre}</option>
+                ))}
+              </Select>
+              <button
+                type="button"
+                onClick={() => setOnlyAvailable((v) => !v)}
+                aria-pressed={onlyAvailable}
+                className={`h-8 px-3 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+                  onlyAvailable
+                    ? 'border-success bg-success-soft text-success'
+                    : 'border-border bg-surface text-muted hover:text-foreground'
+                }`}
+              >
+                Solo disponibles
+              </button>
             </div>
 
-            <div className="md:col-span-7 overflow-y-auto p-5 space-y-4">
-              {selectedPower ? (
-                (() => {
-                  const powEntry = sheet.psiquicos.poderes.find((p) => p.nombre === selectedPower.nombre);
-                  const isKnown = Boolean(powEntry);
-                  const isInnate = sheet.psiquicos.innatosActivos.includes(selectedPower.nombre);
-                  const elig = checkPsychicPowerEligibility(selectedPower.nombre, sheet, computed);
-                  const canToggle = isKnown || elig.available || sheet.permitirOmitirRequisitos;
+            <div className="grid grid-cols-1 md:grid-cols-12 min-h-[28rem] max-h-[68vh]">
+              <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
+                {filteredPowers.map((pow) => {
+                  const key = `${pow.fila}-${pow.nombre}`;
+                  const isSelected = selectedPower && `${selectedPower.fila}-${selectedPower.nombre}` === key;
+                  const known = sheet.psiquicos.poderes.some((p) => p.nombre === pow.nombre);
                   return (
-                    <>
-                      <div className="flex flex-wrap items-start justify-between gap-3">
-                        <div>
-                          <h3 className="text-lg font-bold text-foreground">{selectedPower.nombre}</h3>
-                          <p className="text-xs text-muted">
-                            {selectedPower.disciplina} · Nivel {selectedPower.nivel} · Acción: {selectedPower.accion} · Mantenido: {selectedPower.mantenido}
-                          </p>
+                    <button
+                      key={key}
+                      type="button"
+                      onClick={() => setSelectedPowerKey(key)}
+                      className={`w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-colors ${
+                        isSelected ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <div className={`text-sm font-medium truncate ${isSelected ? 'text-primary' : 'text-foreground'}`}>
+                          {pow.nombre}
                         </div>
-                        <div className="flex items-center gap-2">
-                          {isKnown && (
+                        <div className="text-xs text-muted truncate">
+                          {pow.disciplina} · Nv {pow.nivel}
+                        </div>
+                      </div>
+                      {known && <Badge variant="psychic">Adquirido</Badge>}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="md:col-span-7 overflow-y-auto p-5 space-y-4">
+                {selectedPower ? (
+                  (() => {
+                    const powEntry = sheet.psiquicos.poderes.find((p) => p.nombre === selectedPower.nombre);
+                    const isKnown = Boolean(powEntry);
+                    const isInnate = sheet.psiquicos.innatosActivos.includes(selectedPower.nombre);
+                    const elig = checkPsychicPowerEligibility(selectedPower.nombre, sheet, computed);
+                    const canToggle = isKnown || elig.available || sheet.permitirOmitirRequisitos;
+                    return (
+                      <div className="rounded-xl border border-psychic/30 bg-surface-elevated/30 p-4 space-y-3">
+                        <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3">
+                          <div>
+                            <h3 className="text-lg font-bold text-foreground font-display">{selectedPower.nombre}</h3>
+                            <p className="text-xs text-muted mt-0.5">
+                              {selectedPower.disciplina} · Nivel {selectedPower.nivel} · Acción: {selectedPower.accion} · Mantenido: {selectedPower.mantenido}
+                            </p>
+                          </div>
+                          <div className="flex items-center gap-2">
+                            {isKnown && (
+                              <Button
+                                size="sm"
+                                variant={isInnate ? 'accent' : 'outline'}
+                                onClick={() =>
+                                  updateActive((s) => ({
+                                    ...s,
+                                    psiquicos: {
+                                      ...s.psiquicos,
+                                      innatosActivos: isInnate
+                                        ? s.psiquicos.innatosActivos.filter((n) => n !== selectedPower.nombre)
+                                        : [...s.psiquicos.innatosActivos, selectedPower.nombre],
+                                    },
+                                  }))
+                                }
+                              >
+                                {isInnate ? 'Quitar innato' : 'Marcar innato'}
+                              </Button>
+                            )}
                             <Button
                               size="sm"
-                              variant={isInnate ? 'accent' : 'outline'}
-                              onClick={() =>
+                              disabled={!canToggle}
+                              variant={isKnown ? 'secondary' : 'default'}
+                              onClick={() => togglePower(selectedPower.nombre)}
+                            >
+                              {isKnown ? 'Quitar poder' : '+ Añadir (1 CV)'}
+                            </Button>
+                          </div>
+                        </div>
+                        <RequirementBadges checks={elig.checks} compact />
+                        {powEntry && (
+                          <div className="flex flex-wrap items-center gap-2 text-xs bg-surface rounded-lg border border-border px-3 py-2">
+                            <span>CV extra en potencial (máx. 5, Psíquicos!AI17):</span>
+                            <Input
+                              type="number"
+                              min={0}
+                              max={5}
+                              className="w-16 h-7 text-xs text-center"
+                              value={powEntry.cvBonus}
+                              onChange={(e) => {
+                                const val = Math.max(0, Number(e.target.value) || 0);
                                 updateActive((s) => ({
                                   ...s,
                                   psiquicos: {
                                     ...s.psiquicos,
-                                    innatosActivos: isInnate
-                                      ? s.psiquicos.innatosActivos.filter((n) => n !== selectedPower.nombre)
-                                      : [...s.psiquicos.innatosActivos, selectedPower.nombre],
+                                    poderes: s.psiquicos.poderes.map((p) =>
+                                      p.nombre === selectedPower.nombre ? { ...p, cvBonus: val } : p,
+                                    ),
                                   },
-                                }))
-                              }
-                            >
-                              {isInnate ? 'Quitar innato' : 'Marcar innato'}
-                            </Button>
-                          )}
-                          <Button
-                            size="sm"
-                            disabled={!canToggle}
-                            variant={isKnown ? 'secondary' : 'default'}
-                            onClick={() => togglePower(selectedPower.nombre)}
-                          >
-                            {isKnown ? 'Quitar poder' : '+ Añadir (1 CV)'}
-                          </Button>
-                        </div>
-                      </div>
-                      <RequirementBadges checks={elig.checks} compact />
-                      {powEntry && (
-                        <div className="flex flex-wrap items-center gap-2 text-xs bg-surface-elevated rounded-lg px-3 py-2">
-                          <span>CV extra en potencial (máx. 5, Psíquicos!AI17):</span>
-                          <Input
-                            type="number"
-                            min={0}
-                            max={5}
-                            className="w-16 h-7 text-xs text-center"
-                            value={powEntry.cvBonus}
-                            onChange={(e) => {
-                              const val = Math.max(0, Number(e.target.value) || 0);
-                              updateActive((s) => ({
-                                ...s,
-                                psiquicos: {
-                                  ...s.psiquicos,
-                                  poderes: s.psiquicos.poderes.map((p) =>
-                                    p.nombre === selectedPower.nombre ? { ...p, cvBonus: val } : p,
-                                  ),
-                                },
-                              }));
-                            }}
-                          />
-                        </div>
-                      )}
-                      <p className="text-sm text-foreground/90 leading-relaxed">
-                        {selectedPower.descripcionPdf || 'Sin descripción ampliada.'}
-                      </p>
-                      <div className="divide-y divide-border border-t border-border text-xs">
-                        {Object.entries(selectedPower.efectos).map(([k, v]) => (
-                          <div key={k} className="py-1.5 flex items-start justify-between gap-4">
-                            <strong className="text-muted shrink-0">{k}</strong>
-                            <span className="text-right text-foreground">{String(v)}</span>
+                                }));
+                              }}
+                            />
                           </div>
-                        ))}
+                        )}
+                        <p className="text-xs text-foreground/90 leading-relaxed">
+                          {selectedPower.descripcionPdf || 'Sin descripción ampliada.'}
+                        </p>
+                        <div className="divide-y divide-border border-t border-border text-xs">
+                          {Object.entries(selectedPower.efectos).map(([k, v]) => (
+                            <div key={k} className="py-1.5 flex items-start justify-between gap-4">
+                              <strong className="text-muted shrink-0 font-mono">{k}</strong>
+                              <span className="text-right text-foreground">{String(v)}</span>
+                            </div>
+                          ))}
+                        </div>
                       </div>
-                    </>
-                  );
-                })()
-              ) : (
-                <div className="text-sm text-muted">Selecciona un poder para consultar sus umbrales.</div>
-              )}
+                    );
+                  })()
+                ) : (
+                  <div className="text-sm text-muted">Selecciona un poder para consultar sus umbrales.</div>
+                )}
+              </div>
             </div>
-          </div>
-        </Card>
+          </Card>
+        </div>
       )}
 
       <SlideOverDrawer

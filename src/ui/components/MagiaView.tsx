@@ -2,22 +2,19 @@ import * as React from 'react';
 import { BookOpen, Lock, Plus, Search, SlidersHorizontal, Trash2, Wand2 } from 'lucide-react';
 import { MAGIC_DATA, PREREQUISITES_RULES, SHEELE_DATA } from '@/data';
 import {
-  METAMAGIC_GRAPH,
   checkMagicPathEligibility,
-  checkMetamagicNodeEligibility,
   checkSpellEligibility,
-  getActiveMetamagicNodeIds,
   hasDon,
   normText,
   type CharacterSheet,
   type ComputedCharacter,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { MetamagiaTreeSvg } from '@/ui/components/trees/MetamagiaTreeSvg';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import {
   CatalogPickerModal,
   SlideOverDrawer,
-  StatCard,
   SubTabs,
   type CatalogItem,
 } from '@/ui/primitives/Layout';
@@ -36,6 +33,17 @@ import {
   ToggleSwitch,
 } from '@/ui/primitives/ui';
 
+const PROY_DIF_REF = [
+  { dif: '40', label: 'Rutina' },
+  { dif: '80', label: 'Fácil' },
+  { dif: '120', label: 'Media' },
+  { dif: '140', label: 'Difícil' },
+  { dif: '180', label: 'Muy Difícil' },
+  { dif: '240', label: 'Absurda' },
+  { dif: '280', label: 'Casi Imp.' },
+  { dif: '320', label: 'Imposible' },
+];
+
 export function MagiaView({
   sheet,
   computed,
@@ -51,8 +59,6 @@ export function MagiaView({
   const [spellQuery, setSpellQuery] = React.useState('');
   const [spellVia, setSpellVia] = React.useState('Todas');
   const [onlyAvailSpells, setOnlyAvailSpells] = React.useState(false);
-  const [onlyAvailMeta, setOnlyAvailMeta] = React.useState(false);
-  const [hideLowerLvlMeta, setHideLowerLvlMeta] = React.useState(true); // Metamagia!R6
   const [selectedSpellId, setSelectedSpellId] = React.useState<string | null>(null);
   const [newInvocacion, setNewInvocacion] = React.useState(MAGIC_DATA.invocaciones[0]?.nombre ?? '');
 
@@ -80,10 +86,6 @@ export function MagiaView({
   const selectedSpell =
     filteredSpells.find((s) => s.id === selectedSpellId) ?? filteredSpells[0] ?? null;
 
-  const activeMetaIds = React.useMemo(
-    () => getActiveMetamagicNodeIds(sheet.misticos.metamagiaActiva),
-    [sheet.misticos.metamagiaActiva],
-  );
   const donActive = hasDon(sheet);
   const subviaNames = React.useMemo(
     () => Object.keys(PREREQUISITES_RULES.subviaForbiddenParents),
@@ -106,12 +108,21 @@ export function MagiaView({
     [sheet],
   );
 
+  const toggleMetamagicNode = (nodeId: string) => {
+    updateActive((s) => {
+      const prev = s.misticos.metamagiaActiva;
+      const exists = prev.includes(nodeId);
+      const next = exists ? prev.filter((tok) => tok !== nodeId) : [...prev, nodeId];
+      return { ...s, misticos: { ...s.misticos, metamagiaActiva: next } };
+    });
+  };
+
   return (
     <div className="space-y-5">
       <SectionTitle
         icon={<Wand2 className="h-5 w-5 text-magic" aria-hidden="true" />}
         title="Místicos"
-        subtitle="Esfera mística, convocación, metamagia, Sheele y grimorio de 640 conjuros"
+        subtitle="Hojas Místicos, Metamagia (Arcana Shephirah), Sheele y Grimorio de 640 conjuros"
         actions={
           <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
             <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
@@ -142,369 +153,401 @@ export function MagiaView({
               </span>
             </div>
           )}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <StatCard
-              label="Zeón Máximo"
-              value={magic.zeonMax}
-              sublabel={`ACT: ${magic.actFinal} · Innata: ${magic.magiaInnata}`}
-              breakdown={magic.breakdown.zeonMax}
-              tone="magic"
-            />
-            <StatCard
-              label="Regeneración Zeón"
-              value={magic.regZeonFinal}
-              sublabel={`Mant. activos: ${sheet.misticos.mantenimientosActivos}`}
-              breakdown={magic.breakdown.regZeon}
-            />
-            <div className="rounded-xl border border-border bg-surface p-4 card-shadow space-y-2">
-              <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                Nivel de Magia
-              </div>
-              <div
-                className={`text-2xl font-bold tabular-nums ${
-                  magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : 'text-foreground'
-                }`}
-              >
-                {magic.nivelMagiaUsado} / {magic.nivelMagiaMax}
-              </div>
-              <ProgressBar
-                value={magic.nivelMagiaUsado}
-                max={magic.nivelMagiaMax}
-                tone={magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'danger' : 'magic'}
-              />
-            </div>
-            <StatCard
-              label="Proyección Mágica"
-              value={`${magic.proyMagOfensiva} / ${magic.proyMagDefensiva}`}
-              sublabel={`Ofensiva / Defensiva · Deseq. ${sheet.misticos.desequilibrioOfensivo}`}
-            />
+
+          {/* Fila superior fiel a `10_Místicos.png`: 3 bloques KPI + Zeón */}
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
+            <Card>
+              <CardContent className="p-3.5 space-y-1.5">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Nivel de Magia</div>
+                <div className="grid grid-cols-3 gap-1.5 text-center tabular-nums">
+                  <div>
+                    <div className="text-[10px] text-muted">Máx.</div>
+                    <div className="text-lg font-bold">{magic.nivelMagiaMax}</div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] text-muted">Usado</div>
+                    <div className={`text-lg font-bold ${magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : ''}`}>
+                      {magic.nivelMagiaUsado}
+                    </div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] text-muted">Metam.</div>
+                    <div className="text-lg font-bold text-magic">{magic.nivelMagiaMetamagia}</div>
+                  </div>
+                </div>
+                <ProgressBar
+                  value={magic.nivelMagiaUsado}
+                  max={magic.nivelMagiaMax}
+                  tone={magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'danger' : 'magic'}
+                />
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardContent className="p-3.5 space-y-1">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Acumulación</div>
+                <div className="grid grid-cols-3 gap-1.5 text-center tabular-nums">
+                  <div>
+                    <div className="text-[10px] text-muted">Reg.</div>
+                    <div className="text-lg font-bold">{magic.regZeonFinal}</div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] text-muted">ACT</div>
+                    <div className="text-lg font-bold">{magic.actFinal}</div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] text-muted">Innato</div>
+                    <div className="text-lg font-bold text-magic">{magic.magiaInnata}</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardContent className="p-3.5 space-y-1">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Proyección Mágica</div>
+                <div className="grid grid-cols-4 gap-1 text-center tabular-nums">
+                  <div>
+                    <div className="text-[9px] text-muted">Turno</div>
+                    <div className="text-base font-bold">{computed.char.turnoNatural.total}</div>
+                  </div>
+                  <div>
+                    <div className="text-[9px] text-muted">At.</div>
+                    <div className="text-base font-bold">{magic.proyMagOfensiva}</div>
+                  </div>
+                  <div>
+                    <div className="text-[9px] text-muted">Def.</div>
+                    <div className="text-base font-bold">{magic.proyMagDefensiva}</div>
+                  </div>
+                  <div>
+                    <div className="text-[9px] text-muted">Deseq.</div>
+                    <div className="text-base font-bold text-muted">{sheet.misticos.desequilibrioOfensivo}</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardContent className="p-3.5 space-y-1">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Zeón y Mant.</div>
+                <div className="grid grid-cols-3 gap-1.5 text-center tabular-nums">
+                  <div className="col-span-2">
+                    <div className="text-[10px] text-muted">Zeón Máximo</div>
+                    <div className="text-xl font-bold text-magic">{magic.zeonMax}</div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] text-muted">Mant.</div>
+                    <div className="text-lg font-bold">{sheet.misticos.mantenimientosActivos}</div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
           </div>
 
-          {/* Convocación */}
-          <Card>
-            <CardContent className="p-5 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-              <div>
-                <div className="text-[11px] font-semibold uppercase text-muted">Convocar</div>
-                <div className="text-2xl font-bold tabular-nums mt-0.5">{magic.convocar}</div>
+          {/* Vías de Magia + Convocatoria lado a lado */}
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+            <Card className="xl:col-span-8 overflow-hidden">
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">
+                  Vías de Magia · Teorema: {sheet.misticos.teorema} · LA: {magic.conjurosLAUsados}/{magic.cupoConjurosLA}
+                </CardTitle>
+                <Button size="sm" onClick={() => setViaPickerOpen(true)}>
+                  <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                  Añadir vía
+                </Button>
+              </CardHeader>
+              <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla de Vías de Magia">
+                <table className="anima-table text-xs">
+                  <thead>
+                    <tr>
+                      <th>Vía</th>
+                      <th>Sub-Vía</th>
+                      <th className="text-center">Usado</th>
+                      <th className="text-center">Nivel</th>
+                      <th className="text-center">LA</th>
+                      <th>Opuestas / Tipo</th>
+                      <th className="w-8" />
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {sheet.misticos.vias.length === 0 ? (
+                      <tr>
+                        <td colSpan={7} className="text-center text-muted py-6">
+                          No hay vías de magia seleccionadas.
+                        </td>
+                      </tr>
+                    ) : (
+                      sheet.misticos.vias.map((entry, idx) => {
+                        const comp = magic.vias[idx];
+                        const viaDef = MAGIC_DATA.vias.find((v) => v.nombre === entry.via);
+                        return (
+                          <tr key={entry.via}>
+                            <th scope="row" className="font-semibold">{entry.via}</th>
+                            <td>
+                              <Select
+                                className="h-7 text-xs w-36"
+                                aria-label={`Subvía de ${entry.via}`}
+                                value={entry.subvia}
+                                onChange={(e) => {
+                                  const sv = e.target.value;
+                                  if (sv) {
+                                    const check = checkMagicPathEligibility(entry.via, sv, sheet);
+                                    if (!check.available && !sheet.permitirOmitirRequisitos) return;
+                                  }
+                                  updateActive((s) => {
+                                    const next = [...s.misticos.vias];
+                                    next[idx] = { ...next[idx], subvia: sv };
+                                    return { ...s, misticos: { ...s.misticos, vias: next } };
+                                  });
+                                }}
+                              >
+                                <option value="">Sin subvía</option>
+                                {subviaNames.map((sv) => {
+                                  const forbidden = (PREREQUISITES_RULES.subviaForbiddenParents[sv] ?? []).some(
+                                    (f) => normText(f) === normText(entry.via),
+                                  );
+                                  return (
+                                    <option key={sv} value={sv} disabled={forbidden && !sheet.permitirOmitirRequisitos}>
+                                      {sv}{forbidden ? ' (prohibida)' : ''}
+                                    </option>
+                                  );
+                                })}
+                              </Select>
+                            </td>
+                            <td className="text-center">
+                              <input
+                                type="number"
+                                min={0}
+                                max={100}
+                                aria-label={`Niveles invertidos en ${entry.via}`}
+                                className="inline-num-input w-14 text-xs"
+                                value={entry.zeonInvertido}
+                                onChange={(e) =>
+                                  updateActive((s) => {
+                                    const next = [...s.misticos.vias];
+                                    next[idx] = { ...next[idx], zeonInvertido: Math.max(0, Number(e.target.value) || 0) };
+                                    return { ...s, misticos: { ...s.misticos, vias: next } };
+                                  })
+                                }
+                              />
+                            </td>
+                            <td className="text-center font-bold tabular-nums text-magic">{comp?.nivelVia ?? 0}</td>
+                            <td className="text-center tabular-nums">{comp?.conjurosLibreAcceso ?? 0}</td>
+                            <td className="text-[11px] text-muted">
+                              <Badge variant="magic" className="mr-1 text-[10px]">{comp?.tipo ?? 'Mayor'}</Badge>
+                              {viaDef?.opuestas.length ? viaDef.opuestas.join(', ') : '—'}
+                            </td>
+                            <td>
+                              <Button
+                                size="icon"
+                                variant="ghost"
+                                aria-label={`Quitar vía ${entry.via}`}
+                                onClick={() =>
+                                  updateActive((s) => ({
+                                    ...s,
+                                    misticos: { ...s.misticos, vias: s.misticos.vias.filter((_, i) => i !== idx) },
+                                  }))
+                                }
+                              >
+                                <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                              </Button>
+                            </td>
+                          </tr>
+                        );
+                      })
+                    )}
+                  </tbody>
+                </table>
               </div>
-              <div>
-                <div className="text-[11px] font-semibold uppercase text-muted">Controlar</div>
-                <div className="text-2xl font-bold tabular-nums mt-0.5">{magic.controlar}</div>
-              </div>
-              <div>
-                <div className="text-[11px] font-semibold uppercase text-muted">Atar</div>
-                <div className="text-2xl font-bold tabular-nums mt-0.5">{magic.atar}</div>
-              </div>
-              <div>
-                <div className="text-[11px] font-semibold uppercase text-muted">Desconvocar</div>
-                <div className="text-2xl font-bold tabular-nums mt-0.5">{magic.desconvocar}</div>
-              </div>
-            </CardContent>
-          </Card>
+            </Card>
 
-          {/* Vías de Magia */}
-          <Card>
-            <CardHeader>
-              <CardTitle>
-                Vías de Magia · Teorema: {sheet.misticos.teorema} · Cupo LA: {magic.conjurosLAUsados}/{magic.cupoConjurosLA}
-              </CardTitle>
-              <Button size="sm" onClick={() => setViaPickerOpen(true)}>
-                <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                Añadir vía
-              </Button>
-            </CardHeader>
-            <CardContent className="p-0">
-              {sheet.misticos.vias.length === 0 ? (
-                <p className="p-5 text-sm text-muted">No hay vías de magia seleccionadas.</p>
-              ) : (
-                <ul className="divide-y divide-border">
-                  {sheet.misticos.vias.map((entry, idx) => {
-                    const comp = magic.vias[idx];
-                    return (
-                      <li key={entry.via} className="px-5 py-3 flex flex-wrap items-center justify-between gap-3">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <strong className="text-sm text-foreground">{entry.via}</strong>
-                          <Badge variant="magic">{comp?.tipo ?? 'Mayor'}</Badge>
-                          <Select
-                            className="h-7 text-xs w-36"
-                            aria-label={`Subvía de ${entry.via}`}
-                            value={entry.subvia}
-                            onChange={(e) => {
-                              const sv = e.target.value;
-                              if (sv) {
-                                const check = checkMagicPathEligibility(entry.via, sv, sheet);
-                                if (!check.available && !sheet.permitirOmitirRequisitos) return;
-                              }
-                              updateActive((s) => {
-                                const next = [...s.misticos.vias];
-                                next[idx] = { ...next[idx], subvia: sv };
-                                return { ...s, misticos: { ...s.misticos, vias: next } };
-                              });
-                            }}
-                          >
-                            <option value="">Sin subvía</option>
-                            {subviaNames.map((sv) => {
-                              const forbidden = (PREREQUISITES_RULES.subviaForbiddenParents[sv] ?? []).some(
-                                (f) => normText(f) === normText(entry.via),
-                              );
-                              return (
-                                <option
-                                  key={sv}
-                                  value={sv}
-                                  disabled={forbidden && !sheet.permitirOmitirRequisitos}
-                                >
-                                  {sv}{forbidden ? ' (prohibida)' : ''}
-                                </option>
-                              );
-                            })}
-                          </Select>
-                          <span className="text-xs text-muted">
-                            Nv vía: <strong>{comp?.nivelVia ?? 0}</strong> · LA: <strong>{comp?.conjurosLibreAcceso ?? 0}</strong>
-                          </span>
-                        </div>
-                        <div className="flex items-center gap-2">
-                          <span className="text-xs text-muted">Nv invertidos</span>
-                          <input
-                            type="number"
-                            min={0}
-                            max={100}
-                            className="inline-num-input w-16 text-sm"
-                            value={entry.zeonInvertido}
-                            onChange={(e) =>
-                              updateActive((s) => {
-                                const next = [...s.misticos.vias];
-                                next[idx] = { ...next[idx], zeonInvertido: Math.max(0, Number(e.target.value) || 0) };
-                                return { ...s, misticos: { ...s.misticos, vias: next } };
-                              })
-                            }
-                          />
-                          <Button
-                            size="icon"
-                            variant="ghost"
-                            aria-label={`Quitar vía ${entry.via}`}
+            <Card className="xl:col-span-4">
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">Convocatoria</CardTitle>
+                {sheet.misticos.especialidadConjurador && (
+                  <Badge variant="neutral">{sheet.misticos.especialidadConjurador}</Badge>
+                )}
+              </CardHeader>
+              <CardContent className="p-4 space-y-3">
+                <div className="grid grid-cols-2 gap-2.5 text-center tabular-nums">
+                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                    <div className="text-[10px] uppercase font-semibold text-muted">Convocar</div>
+                    <div className="text-xl font-bold">{magic.convocar}</div>
+                  </div>
+                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                    <div className="text-[10px] uppercase font-semibold text-muted">Dominación</div>
+                    <div className="text-xl font-bold">{magic.controlar}</div>
+                  </div>
+                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                    <div className="text-[10px] uppercase font-semibold text-muted">Atadura</div>
+                    <div className="text-xl font-bold">{magic.atar}</div>
+                  </div>
+                  <div className="rounded-lg border border-border bg-surface-elevated/40 p-2">
+                    <div className="text-[10px] uppercase font-semibold text-muted">Desconvocar</div>
+                    <div className="text-xl font-bold">{magic.desconvocar}</div>
+                  </div>
+                </div>
+                {sheet.misticos.especialidadConjurador === 'Invocador' && (
+                  <div className="rounded-lg bg-danger-soft px-3 py-2 text-[11px] text-danger">
+                    Invocador: No puede convocar criaturas (Místicos!N27).
+                  </div>
+                )}
+                {sheet.misticos.especialidadConjurador === 'Elementalismo' && (
+                  <div className="rounded-lg bg-surface-elevated px-3 py-2 text-[11px] text-muted">
+                    Elementalismo: +30 afines, -30 resto, -60 opuestos (Místicos!N27).
+                  </div>
+                )}
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Invocaciones + Referencia rápida de Dificultades / Conjuros Seleccionados */}
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+            <div className="xl:col-span-8 space-y-4">
+              <Card>
+                <CardHeader className="py-3">
+                  <CardTitle className="text-sm">Invocaciones y Encarnaciones ({sheet.misticos.invocaciones.length})</CardTitle>
+                  <div className="flex items-center gap-2">
+                    <Select className="h-8 text-xs w-44" value={newInvocacion} onChange={(e) => setNewInvocacion(e.target.value)}>
+                      {MAGIC_DATA.invocaciones.map((inv) => (
+                        <option key={inv.nombre} value={inv.nombre}>{inv.nombre}</option>
+                      ))}
+                    </Select>
+                    <Button
+                      size="sm"
+                      variant="secondary"
+                      disabled={
+                        (!donActive || sheet.misticos.especialidadConjurador === 'Invocador') &&
+                        !sheet.permitirOmitirRequisitos
+                      }
+                      onClick={() => {
+                        if (!newInvocacion || sheet.misticos.invocaciones.includes(newInvocacion)) return;
+                        updateActive((s) => ({
+                          ...s,
+                          misticos: { ...s.misticos, invocaciones: [...s.misticos.invocaciones, newInvocacion] },
+                        }));
+                      }}
+                    >
+                      + Añadir
+                    </Button>
+                  </div>
+                </CardHeader>
+                <CardContent className="p-4">
+                  {sheet.misticos.invocaciones.length === 0 ? (
+                    <p className="text-xs text-muted">Sin invocaciones registradas.</p>
+                  ) : (
+                    <div className="flex flex-wrap gap-1.5">
+                      {sheet.misticos.invocaciones.map((inv) => (
+                        <Badge key={inv} variant="magic" className="gap-1">
+                          {inv}
+                          <button
+                            type="button"
+                            className="cursor-pointer hover:text-danger"
                             onClick={() =>
                               updateActive((s) => ({
                                 ...s,
-                                misticos: { ...s.misticos, vias: s.misticos.vias.filter((_, i) => i !== idx) },
+                                misticos: { ...s.misticos, invocaciones: s.misticos.invocaciones.filter((n) => n !== inv) },
                               }))
                             }
                           >
-                            <Trash2 className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
-                          </Button>
-                        </div>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </CardContent>
-          </Card>
+                            ×
+                          </button>
+                        </Badge>
+                      ))}
+                    </div>
+                  )}
+                </CardContent>
+              </Card>
 
-          {/* Invocaciones */}
-          <Card>
-            <CardHeader>
-              <CardTitle>Invocaciones ({sheet.misticos.invocaciones.length})</CardTitle>
-              <div className="flex items-center gap-2">
-                <Select className="h-8 text-xs w-44" value={newInvocacion} onChange={(e) => setNewInvocacion(e.target.value)}>
-                  {MAGIC_DATA.invocaciones.map((inv) => (
-                    <option key={inv.nombre} value={inv.nombre}>{inv.nombre}</option>
-                  ))}
-                </Select>
-                <Button
-                  size="sm"
-                  variant="secondary"
-                  disabled={
-                    (!donActive || sheet.misticos.especialidadConjurador === 'Invocador') &&
-                    !sheet.permitirOmitirRequisitos
-                  }
-                  onClick={() => {
-                    if (!newInvocacion || sheet.misticos.invocaciones.includes(newInvocacion)) return;
-                    updateActive((s) => ({
-                      ...s,
-                      misticos: { ...s.misticos, invocaciones: [...s.misticos.invocaciones, newInvocacion] },
-                    }));
-                  }}
-                >
-                  + Añadir
-                </Button>
-              </div>
-            </CardHeader>
-            {sheet.misticos.especialidadConjurador === 'Invocador' && (
-              <div className="px-5 py-2 border-b border-border bg-danger-soft text-[11px] text-danger">
-                Invocador: No puede convocar criaturas (Místicos!N27).
-              </div>
-            )}
-            {sheet.misticos.especialidadConjurador === 'Elementalismo' && (
-              <div className="px-5 py-2 border-b border-border bg-surface-elevated text-[11px] text-muted">
-                Elementalismo: +30 sobre seres afines, -30 sobre el resto, -60 sobre opuestos (Místicos!N27).
-              </div>
-            )}
-            {sheet.misticos.invocaciones.length > 0 && (
-              <CardContent className="flex flex-wrap gap-1.5">
-                {sheet.misticos.invocaciones.map((inv) => (
-                  <Badge key={inv} variant="magic" className="gap-1">
-                    {inv}
-                    <button
-                      type="button"
-                      className="cursor-pointer hover:text-danger"
-                      onClick={() =>
-                        updateActive((s) => ({
-                          ...s,
-                          misticos: { ...s.misticos, invocaciones: s.misticos.invocaciones.filter((n) => n !== inv) },
-                        }))
-                      }
-                    >
-                      ×
-                    </button>
-                  </Badge>
-                ))}
-              </CardContent>
-            )}
-          </Card>
+              <Card>
+                <CardHeader className="py-3">
+                  <CardTitle className="text-sm">Conjuros Seleccionados ({sheet.misticos.conjurosVia.length})</CardTitle>
+                  <Button size="sm" variant="outline" onClick={() => setSubTab('grimorio')}>
+                    Abrir Grimorio
+                  </Button>
+                </CardHeader>
+                <CardContent className="p-4">
+                  {sheet.misticos.conjurosVia.length === 0 ? (
+                    <p className="text-xs text-muted">Sin conjuros añadidos desde el Grimorio.</p>
+                  ) : (
+                    <div className="flex flex-wrap gap-1.5">
+                      {sheet.misticos.conjurosVia.map((sp) => (
+                        <Badge key={sp} variant="magic" className="gap-1">
+                          {sp}
+                          <button
+                            type="button"
+                            className="cursor-pointer hover:text-danger"
+                            onClick={() =>
+                              updateActive((s) => ({
+                                ...s,
+                                misticos: { ...s.misticos, conjurosVia: s.misticos.conjurosVia.filter((n) => n !== sp) },
+                              }))
+                            }
+                          >
+                            ×
+                          </button>
+                        </Badge>
+                      ))}
+                    </div>
+                  )}
+                </CardContent>
+              </Card>
+            </div>
 
-          {/* Conjuros aprendidos */}
-          {sheet.misticos.conjurosVia.length > 0 && (
-            <Card>
-              <CardHeader>
-                <CardTitle>Conjuros en el grimorio del personaje ({sheet.misticos.conjurosVia.length})</CardTitle>
+            {/* Tabla rápida de Dificultades / Proyección Mágica (Místicos!p1) */}
+            <Card className="xl:col-span-4 overflow-hidden">
+              <CardHeader className="py-3">
+                <CardTitle className="text-sm">Referencia · Dificultades</CardTitle>
               </CardHeader>
-              <CardContent className="flex flex-wrap gap-1.5">
-                {sheet.misticos.conjurosVia.map((sp) => (
-                  <Badge key={sp} variant="magic" className="gap-1">
-                    {sp}
-                    <button
-                      type="button"
-                      className="cursor-pointer hover:text-danger"
-                      onClick={() =>
-                        updateActive((s) => ({
-                          ...s,
-                          misticos: { ...s.misticos, conjurosVia: s.misticos.conjurosVia.filter((n) => n !== sp) },
-                        }))
-                      }
-                    >
-                      ×
-                    </button>
-                  </Badge>
-                ))}
-              </CardContent>
+              <table className="anima-table text-xs">
+                <thead>
+                  <tr>
+                    <th>Dificultad</th>
+                    <th className="text-right">Resultado</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {PROY_DIF_REF.map((r) => (
+                    <tr key={r.dif}>
+                      <th scope="row">{r.label}</th>
+                      <td className="text-right font-mono font-semibold tabular-nums">{r.dif}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </Card>
-          )}
+          </div>
         </div>
       )}
 
       {subTab === 'metamagia' && (
-        <Card>
-          <CardHeader>
-            <div className="space-y-0.5">
-              <CardTitle>
-                Árbol de Metamagia — Arcana Shephirah ({magic.nivelMagiaMetamagia} / {magic.nivelMagiaMax} Nv Magia)
-              </CardTitle>
-              <p className="text-xs text-muted">
-                Empieza en un nodo exterior sin requisito de nivel y avanza únicamente a esferas adyacentes (Arcana Exxet pág. 22).
-              </p>
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-surface px-4 py-2.5">
+            <div className="text-xs text-muted">
+              <strong className="text-foreground">Árbol de Metamagia (Arcana Shephirah)</strong> — inicia en una esfera sin nivel y avanza solo a nodos conectados (Arcana Exxet pág. 22).
             </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <ToggleSwitch
-                label="Ocultar Nv Inferiores (Metamagia!R6)"
-                checked={hideLowerLvlMeta}
-                onChange={setHideLowerLvlMeta}
-              />
-              <ToggleSwitch
-                label="Solo disponibles"
-                checked={onlyAvailMeta}
-                onChange={setOnlyAvailMeta}
-              />
-              <ToggleSwitch
-                label="Metamagia activa"
-                checked={sheet.misticos.usarMetamagia}
-                onChange={(v) => updateActive((s) => ({ ...s, misticos: { ...s.misticos, usarMetamagia: v } }))}
-              />
-            </div>
-          </CardHeader>
-          <CardContent className="space-y-4">
-            <div className="flex flex-wrap gap-2 text-[11px]">
-              <Badge variant="success">Inicio libre (Nv —)</Badge>
-              <Badge variant="magic">Adquirida ({activeMetaIds.size})</Badge>
-              <Badge variant="neutral">Bloqueada si falta conexión/nivel/Don</Badge>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
-              {METAMAGIC_GRAPH.filter((node) => {
-                const isAct = activeMetaIds.has(node.nodeId);
-                if (isAct) return true;
-                if (onlyAvailMeta && !checkMetamagicNodeEligibility(node.nodeId, sheet, computed).available) {
-                  return false;
-                }
-                return true;
-              }).map((node) => {
-                const isAct = activeMetaIds.has(node.nodeId);
-                const elig = checkMetamagicNodeEligibility(node.nodeId, sheet, computed);
-                const locked = !isAct && !elig.available;
-                const canClick = isAct || elig.available || sheet.permitirOmitirRequisitos;
-                const showLvlReq =
-                  node.nivelArquetipo !== null &&
-                  (!hideLowerLvlMeta || computed.dev.nivelTotal < node.nivelArquetipo);
-                return (
-                  <button
-                    key={node.nodeId}
-                    type="button"
-                    disabled={!canClick}
-                    data-meta-id={node.nodeId}
-                    title={elig.reasons.join(' | ') || node.nombre}
-                    onClick={() =>
-                      updateActive((s) => {
-                        const prev = s.misticos.metamagiaActiva;
-                        const next = isAct
-                          ? prev.filter((tok) => tok !== node.nodeId && normText(tok) !== normText(node.nombre))
-                          : [...prev, node.nodeId];
-                        return { ...s, misticos: { ...s.misticos, metamagiaActiva: next } };
-                      })
-                    }
-                    className={`text-left px-3 py-2 rounded-lg border text-xs transition-colors ${
-                      isAct
-                        ? 'border-magic bg-primary-soft text-magic font-semibold cursor-pointer'
-                        : locked
-                          ? 'border-border bg-surface-elevated/60 text-muted opacity-65 disabled:cursor-not-allowed'
-                          : 'border-success/50 bg-surface text-foreground hover:border-magic cursor-pointer'
-                    }`}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="truncate flex items-center gap-1">
-                        {locked && <Lock className="h-3 w-3 text-danger shrink-0" aria-hidden="true" />}
-                        <span className="truncate">{node.nombre}</span>
-                      </span>
-                      <span className="font-mono shrink-0">{node.costeNivel} NM</span>
-                    </div>
-                    <div className="text-[10px] text-muted mt-0.5 flex items-center justify-between gap-2">
-                      <span>{showLvlReq ? `Req. Nv ${node.nivelArquetipo}` : node.isEntry ? 'Nodo inicial' : `Nv ${node.nivelArquetipo} ok`}</span>
-                      <span className="font-mono opacity-75">{node.nodeId}</span>
-                    </div>
-                    {locked && elig.reasons[0] && (
-                      <div className="text-[10px] text-danger truncate mt-0.5">{elig.reasons[0]}</div>
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-          </CardContent>
-        </Card>
+            <ToggleSwitch
+              label="Metamagia activa"
+              checked={sheet.misticos.usarMetamagia}
+              onChange={(v) => updateActive((s) => ({ ...s, misticos: { ...s.misticos, usarMetamagia: v } }))}
+            />
+          </div>
+          <MetamagiaTreeSvg sheet={sheet} computed={computed} onToggle={toggleMetamagicNode} />
+        </div>
       )}
 
       {subTab === 'sheele' && (
-        <Card>
-          <CardHeader>
-            <CardTitle>Sheele (Arcana Exxet)</CardTitle>
-            {sheet.sheele.vinculada !== 'No' && sheele.puntosMejoraLibres < 0 && (
-              <Badge variant="danger">Exceso mejoras ({sheele.puntosMejoraLibres})</Badge>
-            )}
-          </CardHeader>
-          <CardContent className="space-y-5">
-            {!donActive && (
-              <div className="rounded-lg border border-warning/40 bg-warning-soft px-3.5 py-2 text-xs text-warning">
-                Aviso: vincular una Sheele normalmente requiere poseer «Don» (Sheele!H22).
-              </div>
-            )}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <Field label="Vinculación">
+        <div className="space-y-4">
+          {!donActive && (
+            <div className="rounded-lg border border-warning/40 bg-warning-soft px-3.5 py-2 text-xs text-warning">
+              Aviso: vincular una Sheele normalmente requiere poseer «Don» (Sheele!H22).
+            </div>
+          )}
+
+          {/* Cabecera fiel a `12_Sheele.png` */}
+          <Card>
+            <CardContent className="p-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <Field label="Vinculada">
                 <Select
                   value={sheet.sheele.vinculada}
                   onChange={(e) =>
@@ -519,7 +562,7 @@ export function MagiaView({
                   <option value="Sí (Familiar)">Sí (Familiar)</option>
                 </Select>
               </Field>
-              <Field label="Tipo elemental">
+              <Field label="Tipo de Sheele">
                 <Select
                   value={sheet.sheele.tipo}
                   onChange={(e) => updateActive((s) => ({ ...s, sheele: { ...s.sheele, tipo: e.target.value } }))}
@@ -535,31 +578,103 @@ export function MagiaView({
                   onChange={(e) => updateActive((s) => ({ ...s, sheele: { ...s.sheele, nombre: e.target.value } }))}
                 />
               </Field>
-            </div>
+            </CardContent>
+          </Card>
 
-            {sheet.sheele.vinculada !== 'No' && (
-              <>
-                <dl className="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-border text-center">
-                  <div>
-                    <dt className="text-[11px] text-muted uppercase font-semibold">Zeón Máx.</dt>
-                    <dd className="text-2xl font-bold text-magic tabular-nums mt-0.5">{sheele.zeonMax}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-[11px] text-muted uppercase font-semibold">PV</dt>
-                    <dd className="text-2xl font-bold tabular-nums mt-0.5">{sheele.pv}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-[11px] text-muted uppercase font-semibold">Regeneración</dt>
-                    <dd className="text-2xl font-bold tabular-nums mt-0.5">{sheele.regeneracion}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-[11px] text-muted uppercase font-semibold">Mejoras libres</dt>
-                    <dd className="text-2xl font-bold tabular-nums mt-0.5">{sheele.puntosMejoraLibres}</dd>
-                  </div>
-                </dl>
+          {sheet.sheele.vinculada !== 'No' && (
+            /* 3 columnas fieles a `12_Sheele.png` */
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+              {/* Col 1: Características */}
+              <Card className="lg:col-span-4 overflow-hidden">
+                <CardHeader className="py-3">
+                  <CardTitle className="text-sm">Características</CardTitle>
+                  <Badge variant={sheele.puntosMejoraLibres < 0 ? 'danger' : 'magic'}>
+                    Mejoras libres: {sheele.puntosMejoraLibres}
+                  </Badge>
+                </CardHeader>
+                <table className="anima-table text-xs">
+                  <thead>
+                    <tr>
+                      <th>Car.</th>
+                      <th className="text-center">Total</th>
+                      <th className="text-center">Esp.</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {Object.entries(sheele.stats).map(([k, v]) => (
+                      <tr key={k}>
+                        <th scope="row" className="font-semibold">{k}</th>
+                        <td className="text-center font-bold tabular-nums">{v}</td>
+                        <td className="text-center">
+                          <input
+                            type="number"
+                            aria-label={`Bono Sheele ${k}`}
+                            className="inline-num-input w-12 text-xs"
+                            value={sheet.sheele.bonoEspStats[k] ?? 0}
+                            onChange={(e) =>
+                              updateActive((s) => ({
+                                ...s,
+                                sheele: {
+                                  ...s.sheele,
+                                  bonoEspStats: { ...s.sheele.bonoEspStats, [k]: Number(e.target.value) || 0 },
+                                },
+                              }))
+                            }
+                          />
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </Card>
 
-                <div className="space-y-2">
-                  <div className="text-xs font-semibold uppercase tracking-wide text-muted">Mejoras de Sheele</div>
+              {/* Col 2: PV, Regen, Movimiento, Presencia, Zeón */}
+              <Card className="lg:col-span-4">
+                <CardHeader className="py-3">
+                  <CardTitle className="text-sm">Vitales, Movimiento y Potenciación</CardTitle>
+                </CardHeader>
+                <CardContent className="p-4 space-y-3">
+                  <div className="grid grid-cols-2 gap-2.5 text-center tabular-nums">
+                    <div className="rounded-lg border border-border p-2.5">
+                      <div className="text-[10px] uppercase font-semibold text-muted">PV</div>
+                      <div className="text-2xl font-bold text-danger">{sheele.pv}</div>
+                    </div>
+                    <div className="rounded-lg border border-border p-2.5">
+                      <div className="text-[10px] uppercase font-semibold text-muted">Zeón Máx.</div>
+                      <div className="text-2xl font-bold text-magic">{sheele.zeonMax}</div>
+                    </div>
+                    <div className="rounded-lg border border-border p-2.5">
+                      <div className="text-[10px] uppercase font-semibold text-muted">Regen.</div>
+                      <div className="text-xl font-bold">{sheele.regeneracion}</div>
+                    </div>
+                    <div className="rounded-lg border border-border p-2.5">
+                      <div className="text-[10px] uppercase font-semibold text-muted">Presencia</div>
+                      <div className="text-xl font-bold">{sheele.presencia}</div>
+                    </div>
+                  </div>
+                  <div className="divide-y divide-border border-t border-border text-xs">
+                    <div className="py-2 flex justify-between">
+                      <span className="text-muted">Movimiento normal</span>
+                      <span className="font-semibold tabular-nums">{sheele.movimiento} ({sheele.movimientoTexto})</span>
+                    </div>
+                    <div className="py-2 flex justify-between">
+                      <span className="text-muted">Vuelo</span>
+                      <span className="font-semibold tabular-nums">{sheele.vuelo} ({sheele.vueloTexto})</span>
+                    </div>
+                    <div className="py-2 flex justify-between">
+                      <span className="text-muted">Penalizador POD al amo</span>
+                      <span className="font-semibold tabular-nums text-danger">{sheele.podPenalizadorAmo}</span>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              {/* Col 3: Mejoras activas y Poderes base */}
+              <Card className="lg:col-span-4">
+                <CardHeader className="py-3">
+                  <CardTitle className="text-sm">Mejoras de Sheele</CardTitle>
+                </CardHeader>
+                <CardContent className="p-4 space-y-3">
                   <div className="flex flex-wrap gap-1.5">
                     {SHEELE_DATA.mejoras.map((m) => {
                       const active = sheet.sheele.mejorasActivas.includes(m.nombre);
@@ -578,7 +693,7 @@ export function MagiaView({
                               },
                             }))
                           }
-                          className={`px-2.5 py-1 rounded-full border text-xs cursor-pointer ${
+                          className={`px-2 py-1 rounded-full border text-[11px] cursor-pointer ${
                             active
                               ? 'border-magic bg-primary-soft text-magic font-semibold'
                               : 'border-border bg-surface text-muted hover:text-foreground'
@@ -589,11 +704,34 @@ export function MagiaView({
                       );
                     })}
                   </div>
-                </div>
-              </>
-            )}
-          </CardContent>
-        </Card>
+                  <div className="pt-2 border-t border-border space-y-1.5">
+                    <div className="text-[10px] font-bold uppercase tracking-wide text-muted">
+                      Poderes Base ({sheet.sheele.tipo})
+                    </div>
+                    <ul className="space-y-1.5 text-[11px] max-h-48 overflow-y-auto">
+                      {(() => {
+                        const base = SHEELE_DATA.poderesBase.find(
+                          (b) => normText(b.tipo) === normText(sheet.sheele.tipo),
+                        );
+                        if (!base) return <li className="text-muted">Sin poderes base listados.</li>;
+                        return base.poderes.map((powName) => (
+                          <li key={powName} className="rounded border border-border/70 bg-surface-elevated/40 px-2 py-1">
+                            <div className="font-semibold text-foreground">{powName}</div>
+                            {base.descripciones[powName] && (
+                              <div className="text-muted text-[10px] leading-snug mt-0.5">
+                                {base.descripciones[powName]}
+                              </div>
+                            )}
+                          </li>
+                        ));
+                      })()}
+                    </ul>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          )}
+        </div>
       )}
 
       {subTab === 'grimorio' && (
@@ -601,10 +739,7 @@ export function MagiaView({
           <div className="flex flex-wrap items-center gap-3 px-5 py-3.5 border-b border-border bg-surface-elevated/40">
             <BookOpen className="h-4 w-4 text-magic shrink-0" aria-hidden="true" />
             <div className="relative flex-1 min-w-52 max-w-md">
-              <Search
-                className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
-                aria-hidden="true"
-              />
+              <Search className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true" />
               <Input
                 type="search"
                 value={spellQuery}
@@ -633,7 +768,6 @@ export function MagiaView({
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 min-h-[28rem] max-h-[68vh]">
-            {/* Lista maestra */}
             <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
               {filteredSpells.map((sp) => {
                 const isSelected = selectedSpell?.id === sp.id;
@@ -661,7 +795,7 @@ export function MagiaView({
               })}
             </div>
 
-            {/* Panel detalle */}
+            {/* Carta fiel a `21_Grimorio_Magia.png` / `22_Grimorio_de_Vía_p1.png` */}
             <div className="md:col-span-7 overflow-y-auto p-5 space-y-4">
               {selectedSpell ? (
                 (() => {
@@ -669,13 +803,16 @@ export function MagiaView({
                   const spElig = checkSpellEligibility(selectedSpell.nombre, sheet, computed);
                   const canLearn = spKnown || spElig.available || sheet.permitirOmitirRequisitos;
                   return (
-                    <>
-                      <div className="flex flex-wrap items-start justify-between gap-3">
+                    <div className="rounded-xl border border-magic/30 bg-surface-elevated/30 p-4 space-y-3">
+                      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-border pb-3">
                         <div>
-                          <h3 className="text-lg font-bold text-foreground">{selectedSpell.nombre}</h3>
-                          <p className="text-xs text-muted">
-                            {selectedSpell.via} · Nivel {selectedSpell.nivel} · {selectedSpell.tipo} · Acción: {selectedSpell.accion || 'Activa'}
-                          </p>
+                          <h3 className="text-lg font-bold text-foreground font-display">{selectedSpell.nombre}</h3>
+                          <div className="flex flex-wrap gap-1.5 mt-1 text-[11px]">
+                            <Badge variant="magic">{selectedSpell.via}</Badge>
+                            <Badge variant="neutral">Nivel {selectedSpell.nivel}</Badge>
+                            <Badge variant="neutral">{selectedSpell.tipo}</Badge>
+                            <Badge variant="neutral">Acción: {selectedSpell.accion || 'Activa'}</Badge>
+                          </div>
                         </div>
                         <Button
                           size="sm"
@@ -697,16 +834,48 @@ export function MagiaView({
                         </Button>
                       </div>
                       <RequirementBadges checks={spElig.checks} compact />
-                      <p className="text-sm text-foreground/90 leading-relaxed">
+                      <p className="text-xs text-foreground/90 leading-relaxed">
                         {selectedSpell.descripcionPdf || selectedSpell.efecto || 'Sin descripción ampliada.'}
                       </p>
-                      <div className="divide-y divide-border border-t border-border text-xs">
-                        <div className="py-2"><strong>Base</strong> (INT {selectedSpell.intReq.base}, Zeón {selectedSpell.zeon.base}): {selectedSpell.grados.base || '—'}</div>
-                        <div className="py-2"><strong>Intermedio</strong> (INT {selectedSpell.intReq.intermedio}, Zeón {selectedSpell.zeon.intermedio}): {selectedSpell.grados.intermedio || '—'}</div>
-                        <div className="py-2"><strong>Avanzado</strong> (INT {selectedSpell.intReq.avanzado}, Zeón {selectedSpell.zeon.avanzado}): {selectedSpell.grados.avanzado || '—'}</div>
-                        <div className="py-2"><strong>Arcano</strong> (INT {selectedSpell.intReq.arcano}, Zeón {selectedSpell.zeon.arcano}): {selectedSpell.grados.arcano || '—'}</div>
+                      <div className="table-wrapper border border-border rounded-lg overflow-hidden bg-surface">
+                        <table className="anima-table text-xs">
+                          <thead>
+                            <tr>
+                              <th>Grado</th>
+                              <th className="text-center">Int. R.</th>
+                              <th className="text-center">Zeón</th>
+                              <th>Efecto</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <th scope="row">Base</th>
+                              <td className="text-center tabular-nums">{selectedSpell.intReq.base}</td>
+                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.base}</td>
+                              <td className="text-muted">{selectedSpell.grados.base || '—'}</td>
+                            </tr>
+                            <tr>
+                              <th scope="row">Intermedio</th>
+                              <td className="text-center tabular-nums">{selectedSpell.intReq.intermedio}</td>
+                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.intermedio}</td>
+                              <td className="text-muted">{selectedSpell.grados.intermedio || '—'}</td>
+                            </tr>
+                            <tr>
+                              <th scope="row">Avanzado</th>
+                              <td className="text-center tabular-nums">{selectedSpell.intReq.avanzado}</td>
+                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.avanzado}</td>
+                              <td className="text-muted">{selectedSpell.grados.avanzado || '—'}</td>
+                            </tr>
+                            <tr>
+                              <th scope="row">Arcano</th>
+                              <td className="text-center tabular-nums">{selectedSpell.intReq.arcano}</td>
+                              <td className="text-center tabular-nums font-semibold text-magic">{selectedSpell.zeon.arcano}</td>
+                              <td className="text-muted">{selectedSpell.grados.arcano || '—'}</td>
+                            </tr>
+                          </tbody>
+                        </table>
                       </div>
-                    </>
+                    </div>
                   );
                 })()
               ) : (

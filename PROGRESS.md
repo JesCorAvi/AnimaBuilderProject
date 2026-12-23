@@ -1,7 +1,7 @@
 # PROGRESS.md — Estado de Ejecución Autónoma
 
-- **Fase actual:** COMPLETADO (Fases 0–6 + Rediseño UI/UX + Fases A–F + Auditoría Exhaustiva de Prerrequisitos y Funciones en 3 Pasadas)
-- **Último hito completado:** 3 pasadas completas sobre XML OOXML bruto de `Ficha Anima v8.7.0.xlsm` y los 10 PDFs oficiales (`GAP-001`–`GAP-036` + `GAP2-001`–`GAP2-012`, **0 pendientes**), corrección de 23 nodos de `metamagic.json` + grafo conexo exacto de 68 esferas (*Arcana Shephirah*), motor puro `src/engine/rules/` (15 evaluadores + 11 reglas de Creación de Técnicas `AM33:AM43` + `ValidationPanel` global + override de DJ explícito off por defecto), tests adversariales negativos (`19/19`), E2E Playwright (`prerequisites_audit.spec.ts` + `full_audit.spec.ts` + `app.spec.ts`), e informe ejecutivo [PREREQUISITES_AND_GAPS_AUDIT.md](docs/PREREQUISITES_AND_GAPS_AUDIT.md).
+- **Fase actual:** COMPLETADO (Fases 0–6 + Rediseño UI/UX + Fases A–F + Auditoría de Prerrequisitos en 3 Pasadas + Emulación Visual y Estructural completa de las 17 hojas Excel)
+- **Último hito completado:** Inspección visual de las 17 hojas de `Ficha Anima v8.7.0.xlsm` (`EXCEL_VISUAL_BLUEPRINT.md`), reconstrucción visual de todos los apartados (`Principal`, `PDs`, `Combate`, `Ki`/`Creación de Técnicas`, `Místicos`, `Metamagia` 68 esferas SVG, `Sheele` 3 columnas, `Grimorio`, `Psíquicos`, `Elan`, `Resumen`), lienzo reutilizable `InteractiveTreeCanvas` (`KiTreeSvg`, `MetamagiaTreeSvg`), auditoría visual iterativa Playwright en escritorio (claro/oscuro) y móvil `390×844`, E2E ampliado (`visual_trees.spec.ts` — 4/4 verdes), `51/51` Vitest, `157/157` paridad, SHA-256 intacto e informe [VISUAL_PARITY_REPORT.md](docs/VISUAL_PARITY_REPORT.md).
 - **Siguiente paso exacto:** Ejecutar `npm run dev` para usar la aplicación.
 
 ## Checklist de Fases
@@ -18,3 +18,4 @@
 - [x] Pasada 1: Auditoría OOXML bruta (`analysis/deep_audit/*`, `docs/GAPS_PASS1.md`) + `src/engine/rules/` + integración completa en UI (`ValidationPanel`, `RequirementBadges`, grafo Metamagia 68 nodos, 11 reglas Técnicas Ki, controles `Personalización`/`Resumen`)
 - [x] Pasada 2: Auditoría cruzada independiente de las 23 hojas (`docs/GAPS_PASS2.md`, 12 brechas adicionales cerradas)
 - [x] Pasada 3: Suite adversarial negativa (`tests/prerequisites_and_rules.test.ts`), E2E (`tests/e2e/prerequisites_audit.spec.ts`), `157/157` paridad, SHA-256 intacto y `docs/PREREQUISITES_AND_GAPS_AUDIT.md`
+- [x] Emulación visual y estructural completa de las 17 hojas (`docs/EXCEL_VISUAL_BLUEPRINT.md`, árboles SVG `Ki`/`Némesis`/`Metamagia`, auditoría visual iterativa Playwright, `tests/e2e/visual_trees.spec.ts` y `docs/VISUAL_PARITY_REPORT.md`)
