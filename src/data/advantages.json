@@ -1798,7 +1798,10 @@
       "seccion": "[AE] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Versatilidad Metamágica: El personaje tiene una gran facilidad para desarrollar ventajas metamágicas muy diferentes. Efectos: El personaje puede elegir dos puntos de inicio diferentes en el Arcana Shepirah. Requisito: Requiere el Don. Coste: 1 PC.",
+      "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
+      "paginaPdf": 11
     },
     {
       "fila": 448,

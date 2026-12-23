@@ -822,6 +822,18 @@ dialog::backdrop {
   outline: none;
 }
 
+/* Ocultar flechitas nativas (▲▼) en inputs numéricos compactos */
+.no-spin {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.no-spin::-webkit-inner-spin-button,
+.no-spin::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }

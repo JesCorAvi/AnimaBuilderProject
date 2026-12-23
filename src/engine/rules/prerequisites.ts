@@ -20,12 +20,13 @@ import {
   PSYCHIC_DATA,
   type PrereqRuleEntry,
 } from '@/data';
-import { excelTrunc, hasAdv, lookupApprox, normText } from '../helpers';
+import { countAdv, excelTrunc, hasAdv, lookupApprox, normText } from '../helpers';
 import type { ComputedCharacter } from '../computeCharacter';
 import type { CharacterSheet, KiTechnique, StatKey } from '../types';
 import {
   METAMAGIC_BY_ID,
   getActiveMetamagicNodeIds,
+  getConnectedMetamagicComponents,
   getDisconnectedMetamagicNodes,
 } from './metamagicGraph';
 
@@ -68,6 +69,7 @@ export interface CharacterValidationReport {
   warnings: RuleAlert[];
   infos: RuleAlert[];
   all: RuleAlert[];
+  hidden: RuleAlert[];
   overrideActive: boolean;
 }
 
@@ -935,6 +937,12 @@ export function checkMetamagicNodeEligibility(
   }
 
   if (!isActive) {
+    // Versatilidad metamágica (Arcana Exxet pág. 11): permite un punto de inicio adicional en Arcana Shephirah
+    const maxMetaRoots = 1 + countAdv(sheet.ventajas, 'Versatilidad metamágica');
+    const rootedCount = getConnectedMetamagicComponents(activeIds).filter((comp) =>
+      comp.some((id) => METAMAGIC_BY_ID.get(id)?.isEntry),
+    ).length;
+
     if (activeIds.size === 0) {
       checks.push({
         label: 'Nodo inicial sin req. de nivel',
@@ -943,11 +951,23 @@ export function checkMetamagicNodeEligibility(
       });
     } else {
       const connected = node.neighbors.some((nb) => activeIds.has(nb));
-      checks.push({
-        label: 'Conectado a una esfera activa',
-        met: connected,
-        detail: connected ? undefined : 'Debe estar unido por una línea a un nodo que ya domines.',
-      });
+      if (!connected && node.isEntry && rootedCount < maxMetaRoots) {
+        checks.push({
+          label: 'Punto de inicio adicional (Versatilidad metamágica)',
+          met: true,
+          detail: `${rootedCount + 1}/${maxMetaRoots}`,
+        });
+      } else {
+        checks.push({
+          label: 'Conectado a una esfera activa',
+          met: connected,
+          detail: connected
+            ? undefined
+            : node.isEntry && maxMetaRoots === 1
+              ? 'Debe estar unido por una línea a un nodo que ya domines (o poseer «Versatilidad metamágica»).'
+              : 'Debe estar unido por una línea a un nodo que ya domines.',
+        });
+      }
     }
 
     const freeMagicLvl = computed.magic.nivelMagiaMax - computed.magic.nivelMagiaUsado;
@@ -1174,17 +1194,6 @@ export function validateCharacterRules(
       targetTab: 'principal',
       source: 'Principal!J34',
       message: `Exceso de PC: gastados ${computed.pcResumen.gastados} / disponibles ${computed.pcResumen.base + computed.pcResumen.desventajas}.`,
-    });
-  }
-  if (computed.char.statPointsUsed > 60) {
-    push({
-      id: 'stat-points-high',
-      gapRef: 'GAP-003',
-      severity: 'warning',
-      module: 'Principal',
-      targetTab: 'principal',
-      source: 'Principal!D10',
-      message: `Puntos de características por encima del método estándar (60): ${computed.char.statPointsUsed} pts.`,
     });
   }
   for (const st of ['AGI', 'CON', 'DES', 'FUE', 'INT', 'PER', 'POD', 'VOL'] as StatKey[]) {
@@ -1595,7 +1604,7 @@ export function validateCharacterRules(
         message: `Bono natural en «${sk.nombre}» (${w}) supera el máximo por nivel (${maxNatPerSkill}).`,
       });
     }
-    if (x * 5 > maxHabNatTotal) {
+    if (x > maxNatPerSkill) {
       push({
         id: `sec-x-limit-${sk.nombre}`,
         gapRef: 'GAP-011',
@@ -1603,11 +1612,11 @@ export function validateCharacterRules(
         module: 'PDs',
         targetTab: 'pds',
         source: `PDs!X${sk.orden + 128}`,
-        message: `Hab. naturales en «${sk.nombre}» (${x * 5} PD) supera el límite (${maxHabNatTotal}).`,
+        message: `Habilidades Naturales en «${sk.nombre}» (${x}) supera el máximo por nivel (${maxNatPerSkill}; solo 1 vez por habilidad y nivel).`,
       });
     }
   }
-  if (totalHabNatUsed * 5 > maxHabNatTotal) {
+  if (totalHabNatUsed > maxHabNatTotal) {
     push({
       id: 'sec-habnat-total',
       gapRef: 'GAP-011',
@@ -1615,7 +1624,7 @@ export function validateCharacterRules(
       module: 'PDs',
       targetTab: 'pds',
       source: 'PDs!AA186',
-      message: `Total de Habilidades Naturales excedido: ${totalHabNatUsed * 5} / ${maxHabNatTotal} PD equivalentes (${totalHabNatUsed}/${excelTrunc(maxHabNatTotal / 5)} asignaciones).`,
+      message: `Total de Habilidades Naturales excedido: ${totalHabNatUsed} / ${maxHabNatTotal} asignaciones (5 por nivel).`,
     });
   }
   const novelLevel = sheet.categorias
@@ -1831,22 +1840,6 @@ export function validateCharacterRules(
       message: `Exceso de CM: usado ${computed.ki.cmUsado} / disponible ${computed.ki.cmTotal} CM.`,
     });
   }
-  if (
-    superCfg?.accesoCM !== null &&
-    superCfg?.accesoCM !== undefined &&
-    computed.ki.cmTotal > 0 &&
-    computed.ki.cmUsado > computed.ki.cmTotal * superCfg.accesoCM
-  ) {
-    push({
-      id: 'ki-cm-supernatural-cap',
-      gapRef: 'GAP2-009',
-      severity: 'error',
-      module: 'Ki',
-      targetTab: 'ki',
-      source: 'Ki!C31',
-      message: `Exceso de CM inicial (Nivel Sobrenatural «${sheet.nivelSobrenatural}»): ${computed.ki.cmUsado} / ${excelTrunc(computed.ki.cmTotal * superCfg.accesoCM)} CM.`,
-    });
-  }
   for (const kh of sheet.ki.habilidadesActivas) {
     const res = checkKiAbilityEligibility(kh, sheet, computed);
     for (const c of res.checks) {
@@ -1957,17 +1950,6 @@ export function validateCharacterRules(
         });
       }
     }
-    if (superCfg?.maxNivelVia !== null && superCfg?.maxNivelVia !== undefined && v.zeonInvertido > superCfg.maxNivelVia) {
-      push({
-        id: `supernatural-via-cap-${v.via}`,
-        gapRef: 'GAP-031',
-        severity: 'error',
-        module: 'Místicos',
-        targetTab: 'misticos',
-        source: 'Tablas!S9:X12',
-        message: `Nivel Sobrenatural «${sheet.nivelSobrenatural}»: ${v.via} (${v.zeonInvertido}) excede el máximo inicial (${superCfg.maxNivelVia}).`,
-      });
-    }
   }
   if (computed.magic.nivelMagiaUsado > computed.magic.nivelMagiaMax) {
     push({
@@ -2009,10 +1991,11 @@ export function validateCharacterRules(
       });
     }
   }
-  // Metamagia grafo conexo
+  // Metamagia grafo conexo (con soporte de Versatilidad metamágica — Arcana Exxet pág. 11)
   if (sheet.misticos.metamagiaActiva.length > 0 && sheet.misticos.usarMetamagia) {
+    const maxMetaRoots = 1 + countAdv(sheet.ventajas, 'Versatilidad metamágica');
     const activeIds = getActiveMetamagicNodeIds(sheet.misticos.metamagiaActiva);
-    const disconnected = getDisconnectedMetamagicNodes(activeIds);
+    const disconnected = getDisconnectedMetamagicNodes(activeIds, maxMetaRoots);
     for (const dn of disconnected) {
       push({
         id: `meta-disconnected-${dn.nodeId}`,
@@ -2038,22 +2021,6 @@ export function validateCharacterRules(
         });
       }
     }
-  }
-  if (
-    superCfg?.pctNivelMagia !== null &&
-    superCfg?.pctNivelMagia !== undefined &&
-    computed.magic.nivelMagiaMax > 0 &&
-    computed.magic.nivelMagiaUsado > computed.magic.nivelMagiaMax * superCfg.pctNivelMagia
-  ) {
-    push({
-      id: 'magic-nmag-initial-cap',
-      gapRef: 'GAP2-008',
-      severity: 'error',
-      module: 'Místicos',
-      targetTab: 'misticos',
-      source: 'Místicos!C29',
-      message: `Exceso de Nivel de Magia inicial (Nivel Sobrenatural «${sheet.nivelSobrenatural}»): usado ${computed.magic.nivelMagiaUsado} / ${excelTrunc(computed.magic.nivelMagiaMax * superCfg.pctNivelMagia)}.`,
-    });
   }
   if (sheet.misticos.especialidadConjurador === 'Invocador' && sheet.misticos.invocaciones.length > 0) {
     push({
@@ -2282,15 +2249,19 @@ export function validateCharacterRules(
     });
   }
 
-  const errors = alerts.filter((a) => a.severity === 'error');
-  const warnings = alerts.filter((a) => a.severity === 'warning');
-  const infos = alerts.filter((a) => a.severity === 'info');
+  const hiddenSet = new Set(sheet.avisosOcultos ?? []);
+  const visible = alerts.filter((a) => !hiddenSet.has(a.id));
+  const hidden = alerts.filter((a) => hiddenSet.has(a.id));
+  const errors = visible.filter((a) => a.severity === 'error');
+  const warnings = visible.filter((a) => a.severity === 'warning');
+  const infos = visible.filter((a) => a.severity === 'info');
 
   return {
     errors,
     warnings,
     infos,
-    all: alerts,
+    all: visible,
+    hidden,
     overrideActive: sheet.permitirOmitirRequisitos,
   };
 }

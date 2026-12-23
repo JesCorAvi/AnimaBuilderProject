@@ -700,6 +700,17 @@ export function PDsUnifiedView({
                 <option key={g} value={g}>{g}</option>
               ))}
             </Select>
+            <div className="flex flex-wrap items-center gap-2 text-[11px] tabular-nums">
+              <span className="px-2 py-0.5 rounded-[2px] border border-border bg-surface" title="Bono natural por nivel (PDs!W): multiplica el bono de característica">
+                Nat. (W): <strong className="font-mono text-primary">{totalBonosNat}</strong>
+              </span>
+              <span className="px-2 py-0.5 rounded-[2px] border border-border bg-surface" title="Habilidades Naturales (PDs!X): +10 cada una (máx. 5 por nivel, PDs!AA186)">
+                Hab. (X): <strong className={`font-mono ${totalHabNat > Math.max(5, dev.nivelTotal * 5) ? 'text-danger' : 'text-primary'}`}>{totalHabNat} / {Math.max(5, dev.nivelTotal * 5)}</strong>
+              </span>
+              <span className="px-2 py-0.5 rounded-[2px] border border-border bg-surface" title="Bonos de Novel (PDs!Y): +10 cada uno">
+                Nov. (Y): <strong className="font-mono text-primary">{totalBonosNovel}</strong>
+              </span>
+            </div>
             <span className="text-xs text-muted ml-auto tabular-nums">
               {filteredSec.length} / {secondary.skills.length}
             </span>
@@ -710,15 +721,21 @@ export function PDsUnifiedView({
               <thead>
                 <tr>
                   <th>Habilidad</th>
-                  <th>Tipo</th>
+                  <th className="hidden md:table-cell">Tipo</th>
                   {cats.map((c, idx) => (
                     <th key={idx} className="text-center">
                       PD {c.nombre}
                     </th>
                   ))}
-                  <th className="text-center hidden xl:table-cell">Nat.</th>
-                  <th className="text-center hidden xl:table-cell">Hab.</th>
-                  <th className="text-center hidden xl:table-cell">Nov.</th>
+                  <th className="text-center w-14 !px-1" title="Bono natural por nivel (PDs!W): multiplica el bono de característica">
+                    B.Nat.
+                  </th>
+                  <th className="text-center w-14 !px-1" title="Habilidades Naturales (PDs!X): +10 cada una">
+                    H.Nat.
+                  </th>
+                  <th className="text-center w-14 !px-1" title="Bonos de Novel (PDs!Y): +10 cada uno">
+                    Nov.
+                  </th>
                   <th className="text-right">Pen. Eq.</th>
                   <th className="text-right">Total</th>
                   <th className="w-8 text-right"><span className="sr-only">Editar</span></th>
@@ -756,9 +773,22 @@ export function PDsUnifiedView({
                         const customIdx = sk.orden - 52;
                         const realKey =
                           Object.keys(sheet.pdSecundarias).find((k) => k === sk.nombre) ?? sk.nombre;
+                        const natVal = sheet.bonoNatSecundarias[sk.nombre] ?? 0;
+                        const habVal = sheet.habNatSecundarias[sk.nombre] ?? 0;
+                        const novVal = sheet.bonoNovelSecundarias[sk.nombre] ?? 0;
+                        const adjustField = (
+                          field: 'bonoNatSecundarias' | 'habNatSecundarias' | 'bonoNovelSecundarias',
+                          next: number,
+                        ) => {
+                          const clamped = Math.max(0, Math.min(20, Math.round(next) || 0));
+                          updateActive((s) => ({
+                            ...s,
+                            [field]: { ...s[field], [sk.nombre]: clamped },
+                          }));
+                        };
                         return (
                           <tr key={`${sk.orden}-${sk.nombre}`}>
-                            <th scope="row" className="min-w-44">
+                            <th scope="row" className="min-w-40">
                               <div className="flex items-center gap-2">
                                 <span className="font-medium text-foreground">
                                   {sk.oficial ? sk.nombre : sheet.nombresSecundariasExtra[customIdx] || sk.nombre}
@@ -769,7 +799,7 @@ export function PDsUnifiedView({
                                 <div className="text-[11px] text-muted">{sk.especialidad}</div>
                               )}
                             </th>
-                            <td className="text-xs text-muted whitespace-nowrap">{normalizeSecondaryGroup(sk.grupo)}</td>
+                            <td className="text-xs text-muted whitespace-nowrap hidden md:table-cell">{normalizeSecondaryGroup(sk.grupo)}</td>
                             {cats.map((_, idx) => (
                               <td key={idx} className="text-center">
                                 <div className="inline-flex items-center justify-center gap-0.5">
@@ -786,14 +816,104 @@ export function PDsUnifiedView({
                                 </div>
                               </td>
                             ))}
-                            <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
-                              {sheet.bonoNatSecundarias[sk.nombre] || '—'}
+                            {/* Inline compacto: Bono natural por nivel (W) */}
+                            <td className="text-center whitespace-nowrap !px-1 !py-0.5 w-14">
+                              <div className="inline-flex items-center rounded-[2px] border border-border/60 bg-surface/60 overflow-hidden h-5">
+                                <button
+                                  type="button"
+                                  aria-label={`Quitar bono natural de ${sk.nombre}`}
+                                  onClick={() => adjustField('bonoNatSecundarias', natVal - 1)}
+                                  disabled={natVal <= 0}
+                                  className="w-3.5 h-5 text-[10px] leading-none text-muted hover:bg-surface-elevated hover:text-foreground disabled:opacity-25 cursor-pointer"
+                                >
+                                  −
+                                </button>
+                                <input
+                                  type="text"
+                                  inputMode="numeric"
+                                  pattern="[0-9]*"
+                                  aria-label={`Bono natural de ${sk.nombre}`}
+                                  value={natVal}
+                                  onChange={(e) => adjustField('bonoNatSecundarias', Number(e.target.value.replace(/\D/g, '')))}
+                                  className={`no-spin w-5 h-5 text-center text-[11px] font-mono tabular-nums bg-transparent focus:outline-none focus:bg-surface ${
+                                    natVal > 0 ? 'font-bold text-primary' : 'text-muted/70'
+                                  }`}
+                                />
+                                <button
+                                  type="button"
+                                  aria-label={`Sumar bono natural de ${sk.nombre}`}
+                                  onClick={() => adjustField('bonoNatSecundarias', natVal + 1)}
+                                  className="w-3.5 h-5 text-[10px] leading-none text-muted hover:bg-surface-elevated hover:text-foreground cursor-pointer"
+                                >
+                                  +
+                                </button>
+                              </div>
                             </td>
-                            <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
-                              {sheet.habNatSecundarias[sk.nombre] || '—'}
+                            {/* Inline compacto: Habilidades Naturales (X, +10 c/u) */}
+                            <td className="text-center whitespace-nowrap !px-1 !py-0.5 w-14">
+                              <div className="inline-flex items-center rounded-[2px] border border-border/60 bg-surface/60 overflow-hidden h-5">
+                                <button
+                                  type="button"
+                                  aria-label={`Quitar habilidad natural de ${sk.nombre}`}
+                                  onClick={() => adjustField('habNatSecundarias', habVal - 1)}
+                                  disabled={habVal <= 0}
+                                  className="w-3.5 h-5 text-[10px] leading-none text-muted hover:bg-surface-elevated hover:text-foreground disabled:opacity-25 cursor-pointer"
+                                >
+                                  −
+                                </button>
+                                <input
+                                  type="text"
+                                  inputMode="numeric"
+                                  pattern="[0-9]*"
+                                  aria-label={`Habilidad natural de ${sk.nombre}`}
+                                  value={habVal}
+                                  onChange={(e) => adjustField('habNatSecundarias', Number(e.target.value.replace(/\D/g, '')))}
+                                  className={`no-spin w-5 h-5 text-center text-[11px] font-mono tabular-nums bg-transparent focus:outline-none focus:bg-surface ${
+                                    habVal > 0 ? 'font-bold text-primary' : 'text-muted/70'
+                                  }`}
+                                />
+                                <button
+                                  type="button"
+                                  aria-label={`Sumar habilidad natural de ${sk.nombre}`}
+                                  onClick={() => adjustField('habNatSecundarias', habVal + 1)}
+                                  className="w-3.5 h-5 text-[10px] leading-none text-muted hover:bg-surface-elevated hover:text-foreground cursor-pointer"
+                                >
+                                  +
+                                </button>
+                              </div>
                             </td>
-                            <td className="text-center text-xs tabular-nums text-muted hidden xl:table-cell">
-                              {sheet.bonoNovelSecundarias[sk.nombre] || '—'}
+                            {/* Inline compacto: Bonos de Novel (Y, +10 c/u) */}
+                            <td className="text-center whitespace-nowrap !px-1 !py-0.5 w-14">
+                              <div className="inline-flex items-center rounded-[2px] border border-border/60 bg-surface/60 overflow-hidden h-5">
+                                <button
+                                  type="button"
+                                  aria-label={`Quitar bono de Novel de ${sk.nombre}`}
+                                  onClick={() => adjustField('bonoNovelSecundarias', novVal - 1)}
+                                  disabled={novVal <= 0}
+                                  className="w-3.5 h-5 text-[10px] leading-none text-muted hover:bg-surface-elevated hover:text-foreground disabled:opacity-25 cursor-pointer"
+                                >
+                                  −
+                                </button>
+                                <input
+                                  type="text"
+                                  inputMode="numeric"
+                                  pattern="[0-9]*"
+                                  aria-label={`Bono de Novel de ${sk.nombre}`}
+                                  value={novVal}
+                                  onChange={(e) => adjustField('bonoNovelSecundarias', Number(e.target.value.replace(/\D/g, '')))}
+                                  className={`no-spin w-5 h-5 text-center text-[11px] font-mono tabular-nums bg-transparent focus:outline-none focus:bg-surface ${
+                                    novVal > 0 ? 'font-bold text-primary' : 'text-muted/70'
+                                  }`}
+                                />
+                                <button
+                                  type="button"
+                                  aria-label={`Sumar bono de Novel de ${sk.nombre}`}
+                                  onClick={() => adjustField('bonoNovelSecundarias', novVal + 1)}
+                                  className="w-3.5 h-5 text-[10px] leading-none text-muted hover:bg-surface-elevated hover:text-foreground cursor-pointer"
+                                >
+                                  +
+                                </button>
+                              </div>
                             </td>
                             <td className="text-right text-xs tabular-nums text-warning">
                               {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
@@ -807,6 +927,7 @@ export function PDsUnifiedView({
                               <button
                                 type="button"
                                 aria-label={`Editar opciones de ${sk.nombre}`}
+                                title="Especialidad y bono especial (PDs!Z)"
                                 onClick={() => setEditingSecName(sk.nombre)}
                                 className="inline-flex h-6 w-6 items-center justify-center rounded-[2px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
                               >
@@ -989,7 +1110,7 @@ export function PDsUnifiedView({
                 }
               />
             </Field>
-            <Field label="Habilidades Naturales (+10 cada una, PDs!X)" hint={`Tope global: ${Math.max(5, dev.nivelTotal * 5)} PD`}>
+            <Field label="Habilidades Naturales (+10 cada una, PDs!X)" hint={`Máx. ${Math.max(1, dev.nivelTotal)} por habilidad · tope global: ${Math.max(5, dev.nivelTotal * 5)} asignaciones (5/nv)`}>
               <Input
                 type="number"
                 min={0}

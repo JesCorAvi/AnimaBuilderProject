@@ -398,6 +398,7 @@ export const CharacterSheetSchema = z.object({
   ajusteArtefactos: z.boolean().default(false),
   // Reglas opcionales de campaña / Personalización / Resumen
   permitirOmitirRequisitos: z.boolean().default(false),
+  avisosOcultos: z.array(z.string()).default([]),
   nivelSobrenatural: z.enum(['No aplicar', 'Bajo', 'Medio', 'Alto']).default('No aplicar'),
   criaturaConPCs: z.boolean().default(false),
   ventajasHabilidades: z.record(z.string(), z.array(z.string())).default({}),

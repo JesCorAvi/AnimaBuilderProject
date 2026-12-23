@@ -1162,9 +1162,10 @@ export function KiView({
                         </thead>
                         <tbody>
                           {draftEffects.map((e) => {
-                            const def = KI_TECHNIQUES_DATA.efectosOpciones.find(
-                              (o) => o.efecto === e.efecto && o.opcion === e.opcion,
+                            const optsForRow = KI_TECHNIQUES_DATA.efectosOpciones.filter(
+                              (o) => o.efecto === e.efecto,
                             );
+                            const def = optsForRow.find((o) => o.opcion === e.opcion);
                             return (
                               <tr key={e.id}>
                                 <td>
@@ -1182,8 +1183,55 @@ export function KiView({
                                     {e.esPrimario ? 'Primario' : 'Secundario'}
                                   </button>
                                 </td>
-                                <td className="font-medium">{e.efecto}</td>
-                                <td className="text-muted">{e.opcion}</td>
+                                <td className="min-w-40">
+                                  <Select
+                                    className="h-7 text-xs w-full"
+                                    aria-label={`Cambiar efecto de ${e.efecto}`}
+                                    value={e.efecto}
+                                    onChange={(ev) => {
+                                      const nextEf = ev.target.value;
+                                      const firstOpt = KI_TECHNIQUES_DATA.efectosOpciones.find(
+                                        (o) => o.efecto === nextEf,
+                                      );
+                                      setDraftEffects((prev) =>
+                                        prev.map((x) =>
+                                          x.id === e.id
+                                            ? { ...x, efecto: nextEf, opcion: firstOpt?.opcion ?? '' }
+                                            : x,
+                                        ),
+                                      );
+                                    }}
+                                  >
+                                    {effectGroups.map((g) => (
+                                      <optgroup key={g.categoria} label={g.categoria}>
+                                        {g.efectos.map((efName) => (
+                                          <option key={efName} value={efName}>{efName}</option>
+                                        ))}
+                                      </optgroup>
+                                    ))}
+                                  </Select>
+                                </td>
+                                <td className="min-w-36">
+                                  <Select
+                                    className="h-7 text-xs w-full"
+                                    aria-label={`Cambiar opción de ${e.efecto}`}
+                                    value={e.opcion}
+                                    onChange={(ev) => {
+                                      const nextOpt = ev.target.value;
+                                      setDraftEffects((prev) =>
+                                        prev.map((x) =>
+                                          x.id === e.id ? { ...x, opcion: nextOpt } : x,
+                                        ),
+                                      );
+                                    }}
+                                  >
+                                    {optsForRow.map((o) => (
+                                      <option key={`${o.fila}-${o.opcion}`} value={o.opcion}>
+                                        {o.opcion} ({o.cm} CM)
+                                      </option>
+                                    ))}
+                                  </Select>
+                                </td>
                                 <td className="text-center tabular-nums font-semibold">{def?.cm ?? 0}</td>
                                 <td className="text-center tabular-nums text-ki font-semibold">
                                   {e.esPrimario ? (def?.costeKi1 ?? 0) : (def?.costeKi2 ?? 0)}
@@ -1253,20 +1301,90 @@ export function KiView({
                       + Desventaja
                     </Button>
                   </div>
-                  <div className="flex flex-wrap gap-1.5">
-                    {draftDisadvs.map((d) => (
-                      <Badge key={d.id} variant="warning" className="gap-1">
-                        {d.desventaja} ({d.opcion})
-                        <button
-                          type="button"
-                          className="cursor-pointer hover:text-danger"
-                          onClick={() => setDraftDisadvs((prev) => prev.filter((x) => x.id !== d.id))}
-                        >
-                          ×
-                        </button>
-                      </Badge>
-                    ))}
-                  </div>
+                  {draftDisadvs.length > 0 && (
+                    <div className="table-wrapper border border-border rounded-[3px] overflow-hidden">
+                      <table className="anima-table text-xs">
+                        <thead>
+                          <tr>
+                            <th>Desventaja</th>
+                            <th>Opción</th>
+                            <th className="text-center w-14">CM</th>
+                            <th className="w-8" />
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {draftDisadvs.map((d) => {
+                            const optsForDv = KI_TECHNIQUES_DATA.desventajasOpciones.filter(
+                              (o) => o.desventaja === d.desventaja,
+                            );
+                            const defDv = optsForDv.find((o) => o.opcion === d.opcion);
+                            return (
+                              <tr key={d.id}>
+                                <td className="min-w-36">
+                                  <Select
+                                    className="h-7 text-xs w-full"
+                                    aria-label={`Cambiar desventaja ${d.desventaja}`}
+                                    value={d.desventaja}
+                                    onChange={(ev) => {
+                                      const nextDv = ev.target.value;
+                                      const firstOpt = KI_TECHNIQUES_DATA.desventajasOpciones.find(
+                                        (o) => o.desventaja === nextDv,
+                                      );
+                                      setDraftDisadvs((prev) =>
+                                        prev.map((x) =>
+                                          x.id === d.id
+                                            ? { ...x, desventaja: nextDv, opcion: firstOpt?.opcion ?? '' }
+                                            : x,
+                                        ),
+                                      );
+                                    }}
+                                  >
+                                    {uniqueDisadvs.map((dvName) => (
+                                      <option key={dvName} value={dvName}>{dvName}</option>
+                                    ))}
+                                  </Select>
+                                </td>
+                                <td className="min-w-36">
+                                  <Select
+                                    className="h-7 text-xs w-full"
+                                    aria-label={`Cambiar opción de ${d.desventaja}`}
+                                    value={d.opcion}
+                                    onChange={(ev) => {
+                                      const nextOpt = ev.target.value;
+                                      setDraftDisadvs((prev) =>
+                                        prev.map((x) =>
+                                          x.id === d.id ? { ...x, opcion: nextOpt } : x,
+                                        ),
+                                      );
+                                    }}
+                                  >
+                                    {optsForDv.map((o) => (
+                                      <option key={`${o.fila}-${o.opcion}`} value={o.opcion}>
+                                        {o.opcion} ({o.cm} CM)
+                                      </option>
+                                    ))}
+                                  </Select>
+                                </td>
+                                <td className="text-center tabular-nums font-semibold text-warning">
+                                  {defDv?.cm ?? 0}
+                                </td>
+                                <td>
+                                  <button
+                                    type="button"
+                                    aria-label={`Quitar ${d.desventaja}`}
+                                    className="text-muted hover:text-danger cursor-pointer"
+                                    onClick={() => setDraftDisadvs((prev) => prev.filter((x) => x.id !== d.id))}
+                                  >
+                                    ×
+                                  </button>
+                                </td>
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                 </div>
 
                 <Field label="Descripción de la técnica">

@@ -27,6 +27,8 @@ const RAW_UNDIRECTED_EDGES: Array<[string, string]> = [
   ['10_9', '11_6'],
   ['10_9', '11_12'],
   ['10_9', '15_9'],
+  ['11_6', '15_9'],
+  ['11_12', '15_9'],
   ['11_6', '20_6'],
   ['11_12', '20_12'],
   ['15_9', '20_6'],
@@ -213,52 +215,65 @@ export function getActiveMetamagicNodeIds(tokens: string[]): Set<string> {
 }
 
 /**
- * Comprueba si el conjunto de nodos activos forma un subgrafo conexo que contiene
- * al menos una esfera de inicio (sin requerimiento de nivel).
+ * Agrupa los nodos activos en componentes conexas dentro del grafo Arcana Shephirah.
  */
-export function isMetamagicSubgraphConnected(activeIds: Set<string>): boolean {
-  if (activeIds.size === 0) return true;
-  const starts = Array.from(activeIds).filter((id) => METAMAGIC_BY_ID.get(id)?.isEntry);
-  if (starts.length === 0) return false;
-  const visited = new Set<string>([starts[0]]);
-  const queue: string[] = [starts[0]];
-  while (queue.length > 0) {
-    const cur = queue.shift()!;
-    const node = METAMAGIC_BY_ID.get(cur);
-    if (!node) continue;
-    for (const nb of node.neighbors) {
-      if (activeIds.has(nb) && !visited.has(nb)) {
-        visited.add(nb);
-        queue.push(nb);
+export function getConnectedMetamagicComponents(activeIds: Set<string>): string[][] {
+  const visited = new Set<string>();
+  const components: string[][] = [];
+  for (const id of activeIds) {
+    if (visited.has(id)) continue;
+    const comp: string[] = [];
+    const queue: string[] = [id];
+    visited.add(id);
+    while (queue.length > 0) {
+      const cur = queue.shift()!;
+      comp.push(cur);
+      const node = METAMAGIC_BY_ID.get(cur);
+      if (!node) continue;
+      for (const nb of node.neighbors) {
+        if (activeIds.has(nb) && !visited.has(nb)) {
+          visited.add(nb);
+          queue.push(nb);
+        }
       }
     }
+    components.push(comp);
   }
-  return visited.size === activeIds.size;
+  return components;
 }
 
-export function getDisconnectedMetamagicNodes(activeIds: Set<string>): MetamagicNodeEntry[] {
+/**
+ * Comprueba si los nodos activos forman como máximo `maxEntryRoots` componentes
+ * conexas, cada una iniciada en una esfera sin requerimiento de nivel.
+ * (`maxEntryRoots = 1` estándar; `+1` por cada «Versatilidad metamágica», Arcana Exxet pág. 11).
+ */
+export function isMetamagicSubgraphConnected(
+  activeIds: Set<string>,
+  maxEntryRoots = 1,
+): boolean {
+  return getDisconnectedMetamagicNodes(activeIds, maxEntryRoots).length === 0;
+}
+
+export function getDisconnectedMetamagicNodes(
+  activeIds: Set<string>,
+  maxEntryRoots = 1,
+): MetamagicNodeEntry[] {
   if (activeIds.size === 0) return [];
-  const starts = Array.from(activeIds).filter((id) => METAMAGIC_BY_ID.get(id)?.isEntry);
-  if (starts.length === 0) {
-    return Array.from(activeIds)
-      .map((id) => METAMAGIC_BY_ID.get(id))
-      .filter((x): x is MetamagicNodeEntry => Boolean(x));
-  }
-  const visited = new Set<string>([starts[0]]);
-  const queue: string[] = [starts[0]];
-  while (queue.length > 0) {
-    const cur = queue.shift()!;
-    const node = METAMAGIC_BY_ID.get(cur);
-    if (!node) continue;
-    for (const nb of node.neighbors) {
-      if (activeIds.has(nb) && !visited.has(nb)) {
-        visited.add(nb);
-        queue.push(nb);
-      }
-    }
+  const components = getConnectedMetamagicComponents(activeIds);
+  const rooted = components
+    .filter((comp) => comp.some((id) => METAMAGIC_BY_ID.get(id)?.isEntry))
+    .sort((a, b) => b.length - a.length);
+  const unrooted = components.filter(
+    (comp) => !comp.some((id) => METAMAGIC_BY_ID.get(id)?.isEntry),
+  );
+  const allowedCount = Math.max(1, maxEntryRoots);
+  const extraRooted = rooted.slice(allowedCount);
+  const badIds = new Set<string>();
+  for (const comp of [...unrooted, ...extraRooted]) {
+    for (const id of comp) badIds.add(id);
   }
   return Array.from(activeIds)
-    .filter((id) => !visited.has(id))
+    .filter((id) => badIds.has(id))
     .map((id) => METAMAGIC_BY_ID.get(id))
     .filter((x): x is MetamagicNodeEntry => Boolean(x));
 }

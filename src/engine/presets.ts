@@ -74,6 +74,7 @@ export function createBlankCharacter(overrides: Partial<CharacterSheet> = {}): C
     sinAjustePDs: false,
     ajusteArtefactos: false,
     permitirOmitirRequisitos: false,
+    avisosOcultos: [],
     nivelSobrenatural: 'No aplicar',
     criaturaConPCs: false,
     ventajasHabilidades: {},

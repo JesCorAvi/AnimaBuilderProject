@@ -4,6 +4,7 @@ import {
   METAMAGIC_BY_ID,
   METAMAGIC_GRAPH,
   checkMetamagicNodeEligibility,
+  countAdv,
   getActiveMetamagicNodeIds,
   type CharacterSheet,
   type ComputedCharacter,
@@ -82,6 +83,8 @@ export function MetamagiaTreeSvg({
     () => getActiveMetamagicNodeIds(sheet.misticos.metamagiaActiva),
     [sheet.misticos.metamagiaActiva],
   );
+  const versatilityCount = countAdv(sheet.ventajas, 'Versatilidad metamágica');
+  const maxEntryRoots = 1 + versatilityCount;
 
   const eligMap = React.useMemo(() => {
     const m = new Map<string, ReturnType<typeof checkMetamagicNodeEligibility>>();
@@ -126,6 +129,11 @@ export function MetamagiaTreeSvg({
           </div>
           <ToggleSwitch label="Ocultar Nv Inferiores" checked={hideLowerLvl} onChange={setHideLowerLvl} />
           <ToggleSwitch label="Solo alcanzables" checked={onlyAvail} onChange={setOnlyAvail} />
+          {versatilityCount > 0 && (
+            <span className="text-[11px] font-medium px-2 py-0.5 rounded-[2px] border border-primary/35 bg-primary-soft text-primary">
+              Versatilidad metamágica: {maxEntryRoots} puntos de inicio
+            </span>
+          )}
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 text-[11px] text-muted">

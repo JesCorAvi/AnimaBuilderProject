@@ -145,15 +145,23 @@ describe('Prerrequisitos — PDs, Límites y Bonos Naturales', () => {
   });
 
   it('detecta exceso en Proyección Mágica / Psíquica y bonos naturales W/X/Y', () => {
-    const s = makeBase(); // Nv 3 Guerrero
+    const s = makeBase(); // Nv 3 Guerrero (máx. 3 por habilidad y 15 asignaciones totales de Hab. Naturales)
+    // Caso legal: 15 asignaciones repartidas en 5 habilidades × 3 a Nv 3 -> NO debe dar error sec-habnat-total ni sec-x-limit
+    s.habNatSecundarias = { Atletismo: 3, Acrobacias: 3, Montar: 3, Nadar: 3, Trepar: 3 };
+    const repOk = validateCharacterRules(s, computeCharacter(s));
+    expect(repOk.errors.some((e) => e.id === 'sec-habnat-total')).toBe(false);
+    expect(repOk.errors.some((e) => e.id.startsWith('sec-x-limit-'))).toBe(false);
+
+    // Caso inválido: > 3 en una habilidad y 16 > 15 en total
     s.pdPrimarias = { ProyMag: [300], ProyPsi: [300] };
     s.bonoNatSecundarias = { Atletismo: 10 }; // max 3
-    s.habNatSecundarias = { Atletismo: 10 }; // 50 > 15
+    s.habNatSecundarias = { Atletismo: 4, Acrobacias: 3, Montar: 3, Nadar: 3, Trepar: 3 }; // 16 > 15
     s.bonoNovelSecundarias = { Atletismo: 2 }; // novel = 0
     const rep = validateCharacterRules(s, computeCharacter(s));
     expect(rep.errors.some((e) => e.id === 'pd-proymag-half')).toBe(true);
     expect(rep.errors.some((e) => e.id === 'pd-proypsi-half')).toBe(true);
     expect(rep.errors.some((e) => e.id === 'sec-w-limit-Atletismo')).toBe(true);
+    expect(rep.errors.some((e) => e.id === 'sec-x-limit-Atletismo')).toBe(true);
     expect(rep.errors.some((e) => e.id === 'sec-habnat-total')).toBe(true);
     expect(rep.warnings.some((e) => e.id === 'sec-novel-total')).toBe(true);
   });
@@ -297,7 +305,7 @@ describe('Prerrequisitos — Magia, Subvías, Grimorio, Metamagia, Sheele, Psíq
     expect(validateCharacterRules(s, computeCharacter(s)).errors.some((e) => e.id === 'invocador-no-summon')).toBe(true);
   });
 
-  it('impone grafo conexo en Metamagia y nivel sobrenatural Bajo', () => {
+  it('impone grafo conexo en Metamagia, soporta Versatilidad metamágica y omite avisos iniciales molestos', () => {
     const s = createBlankCharacter({
       categorias: [{ nombre: 'Hechicero', nivel: 10 }],
       ventajas: ['Don'],
@@ -310,7 +318,7 @@ describe('Prerrequisitos — Magia, Subvías, Grimorio, Metamagia, Sheele, Psíq
     expect(checkMetamagicNodeEligibility('10_9', s, c).available).toBe(true);
     s.misticos.metamagiaActiva = ['10_9'];
     const c2 = computeCharacter(s);
-    // Vecino directo 11_6 sí; nodo lejano 59_6 no
+    // Vecino directo 11_6 sí; nodo lejano 59_6 no (sin Versatilidad metamágica)
     expect(checkMetamagicNodeEligibility('11_6', s, c2).available).toBe(true);
     expect(checkMetamagicNodeEligibility('59_6', s, c2).available).toBe(false);
 
@@ -318,12 +326,48 @@ describe('Prerrequisitos — Magia, Subvías, Grimorio, Metamagia, Sheele, Psíq
     s.misticos.metamagiaActiva = ['10_9', '59_6'];
     expect(validateCharacterRules(s, computeCharacter(s)).errors.some((e) => e.id === 'meta-disconnected-59_6')).toBe(true);
 
-    // Nivel Sobrenatural Bajo
-    s.nivelSobrenatural = 'Bajo';
-    s.misticos.vias = [{ via: 'Fuego', subvia: '', zeonInvertido: 5 }];
+    // Con Versatilidad metamágica (Arcana Exxet pág. 11): se permiten 2 puntos de inicio independientes (p. ej. 10_9 + 59_6)
+    s.ventajas = ['Don', 'Versatilidad metamágica'];
+    s.misticos.metamagiaActiva = ['10_9', '59_6'];
+    expect(validateCharacterRules(s, computeCharacter(s)).errors.some((e) => e.id.startsWith('meta-disconnected-'))).toBe(false);
+    // 3er punto de inicio lejano (60_27) no está permitido con una sola Versatilidad metamágica
+    expect(checkMetamagicNodeEligibility('60_27', s, computeCharacter(s)).available).toBe(false);
+    // También dos nodos de inicio adyacentes/separados como 10_9 y 15_9 (Erudición defensiva) son válidos
+    s.misticos.metamagiaActiva = ['10_9', '15_9'];
+    expect(validateCharacterRules(s, computeCharacter(s)).errors.some((e) => e.id.startsWith('meta-disconnected-'))).toBe(false);
+    // Caso real Corvis: {11_6 Escudos potenciados, 15_9 Erudición defensiva} + {11_24 Conj. esp. Nv 30} = 2 componentes
+    // (11_6 y 15_9 están unidas en Arcana Exxet pág. 21). Con Versatilidad metamágica → 0 errores de desconexión.
+    s.misticos.metamagiaActiva = ['11_6', '15_9', '11_24'];
+    expect(validateCharacterRules(s, computeCharacter(s)).errors.some((e) => e.id.startsWith('meta-disconnected-'))).toBe(false);
+
+    // 3 componentes independientes siguen dando desconectado con 1 sola Versatilidad metamágica
+    s.misticos.metamagiaActiva = ['10_9', '59_6', '60_27'];
+    expect(validateCharacterRules(s, computeCharacter(s)).errors.some((e) => e.id.startsWith('meta-disconnected-'))).toBe(true);
+
+    // Los 4 avisos eliminados por petición ya no deben aparecer
+    s.stats.AGI.base = 10;
+    s.stats.CON.base = 10;
+    s.stats.DES.base = 10;
+    s.stats.FUE.base = 10;
+    s.stats.INT.base = 10;
+    s.stats.PER.base = 10;
+    s.stats.POD.base = 10;
+    s.stats.VOL.base = 10;
+    s.nivelSobrenatural = 'Alto';
+    s.misticos.vias = [{ via: 'Tierra', subvia: '', zeonInvertido: 26 }];
     const rep = validateCharacterRules(s, computeCharacter(s));
-    expect(rep.errors.some((e) => e.id === 'supernatural-via-cap-Fuego')).toBe(true);
-    expect(rep.errors.some((e) => e.id === 'magic-nmag-initial-cap')).toBe(true);
+    expect(rep.all.some((e) => e.id === 'stat-points-high')).toBe(false);
+    expect(rep.all.some((e) => e.id === 'ki-cm-supernatural-cap')).toBe(false);
+    expect(rep.all.some((e) => e.id === 'supernatural-via-cap-Tierra')).toBe(false);
+    expect(rep.all.some((e) => e.id === 'magic-nmag-initial-cap')).toBe(false);
+
+    // avisosOcultos oculta un aviso por personaje y lo conserva en hidden
+    const target = rep.errors[0];
+    expect(target).toBeDefined();
+    s.avisosOcultos = [target.id];
+    const repHidden = validateCharacterRules(s, computeCharacter(s));
+    expect(repHidden.all.some((e) => e.id === target.id)).toBe(false);
+    expect(repHidden.hidden.some((e) => e.id === target.id)).toBe(true);
   });
 
   it('valida Psíquicos: acceso, disciplina, cvBonus > 5, innatos y Patrones Opuestos + Cancelación', () => {
