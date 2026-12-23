@@ -312,11 +312,11 @@ export function KiView({
     }));
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<Flame className="h-5 w-5 text-ki" aria-hidden="true" />}
+        icon={<Flame className="h-4 w-4 text-ki" aria-hidden="true" />}
         title="Ki"
-        subtitle="Hoja Ki y Creación de Técnicas — matriz de acumulaciones, árboles conectados SVG, sellos y técnicas"
+        meta={`Ki ${ki.kiTotal} · Acum ${ki.acumTotal} · CM ${ki.cmUsado}/${ki.cmTotal}`}
         actions={
           <div className="flex flex-wrap items-center gap-2">
             <ToggleSwitch
@@ -348,8 +348,8 @@ export function KiView({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
             {/* Matriz Puntos de Ki y Acumulaciones (Acu. | ½ | Ki | Actual) */}
             <Card className="lg:col-span-7 overflow-hidden">
-              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 border-b border-border bg-surface-elevated/60">
-                <span className="text-xs font-bold uppercase tracking-wider text-ki">Puntos de Ki y Acumulaciones</span>
+              <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2 border-b border-border bg-surface-elevated/60">
+                <span className="text-xs font-semibold text-ki">Puntos de Ki y Acumulaciones</span>
                 <span className="text-[11px] font-mono tabular-nums text-foreground">
                   KI Total: <strong className="text-ki">{ki.kiTotal}</strong> · Acum: <strong>{ki.acumTotal}</strong>
                 </span>
@@ -394,7 +394,7 @@ export function KiView({
               <Card>
                 <CardContent className="p-4 space-y-2">
                   <div className="flex items-center justify-between text-xs">
-                    <span className="font-bold uppercase tracking-wider text-muted">Puntos de CM</span>
+                    <span className="font-semibold text-foreground">Puntos de CM</span>
                     <span className={`font-mono font-bold tabular-nums ${ki.excesoCM ? 'text-danger' : 'text-foreground'}`}>
                       Usado {ki.cmUsado} / Total {ki.cmTotal}
                     </span>
@@ -444,8 +444,8 @@ export function KiView({
                   type="button"
                   onClick={() => setTreeTab('ki')}
                   aria-pressed={treeTab === 'ki'}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors ${
-                    treeTab === 'ki' ? 'bg-warning-soft text-ki' : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+                  className={`px-2.5 py-1 rounded-[2px] text-xs font-medium cursor-pointer transition-colors ${
+                    treeTab === 'ki' ? 'bg-warning-soft text-ki border border-ki/30' : 'text-muted hover:text-foreground hover:bg-surface-elevated border border-transparent'
                   }`}
                 >
                   Uso del Ki (40 CM) · {sheet.ki.habilidadesActivas.length}/{KI_TECHNIQUES_DATA.habilidadesKi.length}
@@ -454,8 +454,8 @@ export function KiView({
                   type="button"
                   onClick={() => setTreeTab('nemesis')}
                   aria-pressed={treeTab === 'nemesis'}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors ${
-                    treeTab === 'nemesis' ? 'bg-danger-soft text-danger' : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+                  className={`px-2.5 py-1 rounded-[2px] text-xs font-medium cursor-pointer transition-colors ${
+                    treeTab === 'nemesis' ? 'bg-danger-soft text-danger border border-danger/30' : 'text-muted hover:text-foreground hover:bg-surface-elevated border border-transparent'
                   }`}
                 >
                   Uso del Némesis (70 CM) · {sheet.ki.nemesisActivas.length}/{KI_TECHNIQUES_DATA.habilidadesNemesis.length}
@@ -562,7 +562,7 @@ export function KiView({
                 ) : (
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     {ki.tecnicas.map((t, idx) => (
-                      <div key={t.id} className="rounded-lg border border-border bg-surface-elevated/40 p-3 space-y-1.5">
+                      <div key={t.id} className="rounded-[3px] border border-border bg-surface-elevated/40 p-3 space-y-1.5">
                         <div className="flex items-start justify-between gap-2">
                           <div className="min-w-0">
                             <strong className="text-xs text-foreground block truncate">{t.nombre}</strong>
@@ -754,7 +754,7 @@ export function KiView({
                     </Button>
                   </div>
                   {selectedEffectDef && (
-                    <div className="text-[11px] text-muted bg-surface-elevated/50 rounded-md px-2.5 py-1.5 flex flex-wrap gap-x-3 gap-y-0.5">
+                    <div className="text-[11px] text-muted bg-surface-elevated/50 rounded-[2px] px-2.5 py-1.5 flex flex-wrap gap-x-3 gap-y-0.5">
                       <span><strong>{selectedEffectDef.categoria}</strong></span>
                       <span>Tipo: {selectedEffectDef.tipo}</span>
                       <span>Clase: {selectedEffectDef.clase}</span>
@@ -766,7 +766,7 @@ export function KiView({
                   )}
 
                   {draftEffects.length > 0 && (
-                    <div className="table-wrapper border border-border rounded-lg overflow-hidden">
+                    <div className="table-wrapper border border-border rounded-[3px] overflow-hidden">
                       <table className="anima-table text-xs">
                         <thead>
                           <tr>
@@ -897,7 +897,7 @@ export function KiView({
             <div className="xl:col-span-4 space-y-4">
               <Card>
                 <CardHeader className="py-3">
-                  <CardTitle className="text-xs uppercase tracking-wider text-muted">
+                  <CardTitle className="text-xs uppercase tracking-[0.02em] text-muted">
                     Distribución de Ki y Reducciones
                   </CardTitle>
                 </CardHeader>
@@ -918,7 +918,7 @@ export function KiView({
                       </Select>
                     </Field>
                   </div>
-                  <div className="table-wrapper border border-border rounded-lg overflow-hidden">
+                  <div className="table-wrapper border border-border rounded-[3px] overflow-hidden">
                     <table className="anima-table text-xs">
                       <thead>
                         <tr>
@@ -983,7 +983,7 @@ export function KiView({
 
               <Card>
                 <CardHeader className="py-3">
-                  <CardTitle className="text-xs uppercase tracking-wider text-muted">
+                  <CardTitle className="text-xs uppercase tracking-[0.02em] text-muted">
                     Validaciones AM33:AM43
                   </CardTitle>
                   <Badge variant={draftRules.valid ? 'success' : 'danger'}>
@@ -1034,7 +1034,7 @@ export function KiView({
               ) : (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {ki.tecnicas.map((t, idx) => (
-                    <div key={t.id} className="rounded-lg bg-surface-elevated/50 p-4 flex flex-col gap-2">
+                    <div key={t.id} className="rounded-[3px] bg-surface-elevated/50 p-4 flex flex-col gap-2">
                       <div className="flex items-start justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <strong className="text-sm">{t.nombre}</strong>

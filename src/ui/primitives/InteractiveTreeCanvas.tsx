@@ -7,10 +7,6 @@ export interface InteractiveTreeCanvasHandle {
   focusPoint: (x: number, y: number, targetScale?: number) => void;
 }
 
-/**
- * Lienzo interactivo reutilizable con zoom (botones + rueda con Ctrl/Meta o pellizco),
- * arrastre suave (pointer events), ajuste automático a pantalla y centrado por coordenadas.
- */
 export const InteractiveTreeCanvas = React.forwardRef<
   InteractiveTreeCanvasHandle,
   {
@@ -110,7 +106,6 @@ export const InteractiveTreeCanvas = React.forwardRef<
       zoomBy(factor);
       return;
     }
-    // In vertical 'width' trees (Ki / Némesis), plain mouse wheel pans vertically through the tree
     if (fitMode === 'width') {
       e.preventDefault();
       const vp = viewportRef.current;
@@ -122,7 +117,6 @@ export const InteractiveTreeCanvas = React.forwardRef<
 
   const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     if (e.button !== 0) return;
-    // Allow clicks on interactive buttons inside the canvas without stealing focus.
     const target = e.target as HTMLElement;
     if (target.closest('button, input, select, a, [role="button"]')) return;
     e.currentTarget.setPointerCapture(e.pointerId);
@@ -151,23 +145,22 @@ export const InteractiveTreeCanvas = React.forwardRef<
   };
 
   return (
-    <div className={cn('rounded-xl border border-border bg-surface overflow-hidden flex flex-col', className)}>
-      {/* Barra de controles */}
-      <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 border-b border-border bg-surface-elevated/60">
+    <div className={cn('rounded-[3px] border border-border bg-background overflow-hidden flex flex-col', className)}>
+      <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 border-b border-border bg-surface-elevated/70">
         <div className="flex flex-wrap items-center gap-2 min-w-0">{toolbarLeft}</div>
         <div className="flex items-center gap-1 shrink-0">
           {toolbarRight}
-          <div className="flex items-center rounded-lg border border-border bg-surface p-0.5 gap-0.5">
+          <div className="flex items-center rounded-[2px] border border-border bg-surface">
             <button
               type="button"
               onClick={() => zoomBy(0.84)}
               aria-label="Alejar árbol"
               title="Alejar"
-              className="h-7 w-7 inline-flex items-center justify-center rounded text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
+              className="h-6 w-6 inline-flex items-center justify-center text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
             >
-              <Minus className="h-3.5 w-3.5" aria-hidden="true" />
+              <Minus className="h-3 w-3" aria-hidden="true" />
             </button>
-            <span className="px-1.5 text-[11px] font-mono tabular-nums text-muted min-w-[44px] text-center">
+            <span className="px-1.5 text-[11px] font-mono tabular-nums text-muted min-w-[42px] text-center border-x border-border">
               {Math.round(scale * 100)}%
             </span>
             <button
@@ -175,9 +168,9 @@ export const InteractiveTreeCanvas = React.forwardRef<
               onClick={() => zoomBy(1.18)}
               aria-label="Acercar árbol"
               title="Acercar"
-              className="h-7 w-7 inline-flex items-center justify-center rounded text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
+              className="h-6 w-6 inline-flex items-center justify-center text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
             >
-              <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+              <Plus className="h-3 w-3" aria-hidden="true" />
             </button>
           </div>
           <button
@@ -185,9 +178,9 @@ export const InteractiveTreeCanvas = React.forwardRef<
             onClick={fit}
             aria-label="Ajustar a pantalla"
             title="Ajustar a pantalla"
-            className="h-8 px-2.5 inline-flex items-center gap-1 rounded-lg border border-border bg-surface text-xs font-medium text-foreground hover:bg-surface-elevated cursor-pointer"
+            className="h-6 px-2 inline-flex items-center gap-1 rounded-[2px] border border-border bg-surface text-[11px] font-medium text-foreground hover:bg-surface-elevated cursor-pointer"
           >
-            <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
+            <Maximize2 className="h-3 w-3" aria-hidden="true" />
             <span className="hidden sm:inline">Ajustar</span>
           </button>
           <button
@@ -199,14 +192,14 @@ export const InteractiveTreeCanvas = React.forwardRef<
             }}
             aria-label="Restablecer vista 100%"
             title="100 %"
-            className="h-8 w-8 inline-flex items-center justify-center rounded-lg border border-border bg-surface text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
+            className="h-6 w-6 inline-flex items-center justify-center rounded-[2px] border border-border bg-surface text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
           >
-            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+            <RotateCcw className="h-3 w-3" aria-hidden="true" />
           </button>
         </div>
       </div>
 
-      {/* Viewport interactivo */}
+      {/* Lámina de grabado: papel cálido o grafito con puntos de registro sutiles */}
       <div
         ref={viewportRef}
         role="region"
@@ -217,7 +210,7 @@ export const InteractiveTreeCanvas = React.forwardRef<
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
         className={cn(
-          'relative flex-1 min-h-[240px] sm:min-h-[420px] overflow-hidden select-none touch-none bg-[radial-gradient(var(--border-col)_0.75px,transparent_0.75px)] [background-size:18px_18px]',
+          'relative flex-1 min-h-[240px] sm:min-h-[420px] overflow-hidden select-none touch-none bg-[radial-gradient(var(--border-col)_0.7px,transparent_0.7px)] [background-size:20px_20px]',
           dragging ? 'cursor-grabbing' : 'cursor-grab',
         )}
       >

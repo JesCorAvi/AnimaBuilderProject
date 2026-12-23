@@ -6,9 +6,6 @@ import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import { Badge, Button, Input } from '@/ui/primitives/ui';
 
-/**
- * Helper hook for native <dialog> light-dismiss & ESC handling.
- */
 function useNativeDialog(open: boolean, onClose: () => void) {
   const ref = React.useRef<HTMLDialogElement>(null);
 
@@ -54,10 +51,6 @@ function useNativeDialog(open: boolean, onClose: () => void) {
   return ref;
 }
 
-/**
- * Slide-over Drawer lateral derecho para editar bonos especiales, modificadores y ajustes avanzados
- * sin saturar la vista principal de lectura limpia.
- */
 export function SlideOverDrawer({
   open,
   onClose,
@@ -82,9 +75,9 @@ export function SlideOverDrawer({
       className="slide-drawer"
     >
       <div className="flex flex-col h-full">
-        <div className="flex items-start justify-between gap-3 px-6 py-4 border-b border-border bg-surface">
+        <div className="flex items-start justify-between gap-3 px-5 py-3.5 border-b border-border bg-surface">
           <div className="min-w-0">
-            <h2 id={titleId} className="text-base font-semibold text-foreground truncate">
+            <h2 id={titleId} className="font-display text-lg font-medium text-foreground truncate">
               {title}
             </h2>
             {subtitle && <p className="text-xs text-muted mt-0.5">{subtitle}</p>}
@@ -93,13 +86,13 @@ export function SlideOverDrawer({
             type="button"
             onClick={() => ref.current?.close()}
             aria-label="Cerrar panel"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer shrink-0"
+            className="inline-flex h-7 w-7 items-center justify-center rounded-[3px] text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer shrink-0"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
-        <div className="flex-1 overflow-y-auto px-6 py-5 space-y-5">{children}</div>
-        <div className="px-6 py-3.5 border-t border-border bg-surface flex justify-end">
+        <div className="flex-1 overflow-y-auto px-5 py-4 space-y-4">{children}</div>
+        <div className="px-5 py-3 border-t border-border bg-surface flex justify-end">
           <Button variant="secondary" size="sm" onClick={() => ref.current?.close()}>
             Listo
           </Button>
@@ -110,7 +103,8 @@ export function SlideOverDrawer({
 }
 
 /**
- * Tarjeta limpia de estadística (lectura primero, edición opcional al pulsar).
+ * Celda editorial de estadística (sin iconos `(i)` ni sombras flotantes).
+ * El propio valor numérico dispara `BreakdownTip` cuando hay desglose.
  */
 export function StatCard({
   label,
@@ -142,42 +136,56 @@ export function StatCard({
   return (
     <div
       className={cn(
-        'rounded-xl border border-border bg-surface p-4 card-shadow transition-[border-color,background-color] duration-150 flex flex-col justify-between gap-1',
-        onClick && 'hover:border-border-strong',
+        'rounded-[3px] border border-border bg-surface px-3 py-2.5 flex flex-col justify-between gap-0.5',
         className,
       )}
     >
-      <div className="flex items-center justify-between gap-2">
-        <span className="text-[11px] font-semibold uppercase tracking-wide text-muted truncate">
-          {label}
-        </span>
-        {breakdown && <BreakdownTip title={label} breakdown={breakdown} />}
+      <span className="text-[11px] font-medium text-muted truncate">{label}</span>
+      <div className="flex items-baseline justify-between gap-2">
+        {breakdown ? (
+          <BreakdownTip
+            title={label}
+            breakdown={breakdown}
+            buttonClassName={cn('text-xl font-semibold tabular-nums leading-tight', valueTone[tone])}
+          >
+            {value}
+          </BreakdownTip>
+        ) : onClick ? (
+          <button
+            type="button"
+            onClick={onClick}
+            className={cn(
+              'text-xl font-semibold tabular-nums leading-tight cursor-pointer hover:text-primary',
+              valueTone[tone],
+            )}
+          >
+            {value}
+          </button>
+        ) : (
+          <div className={cn('text-xl font-semibold tabular-nums leading-tight', valueTone[tone])}>
+            {value}
+          </div>
+        )}
       </div>
-      {onClick ? (
-        <button
-          type="button"
-          onClick={onClick}
-          className="text-left w-full cursor-pointer rounded active:scale-[0.99] transition-transform duration-120 ease-[var(--ease-out)] focus-visible:outline-2 focus-visible:outline-primary"
-        >
-          <div className={cn('text-2xl font-bold tabular-nums leading-tight', valueTone[tone])}>
-            {value}
-          </div>
-          {sublabel && <div className="text-xs text-muted truncate mt-0.5">{sublabel}</div>}
-        </button>
-      ) : (
-        <>
-          <div className={cn('text-2xl font-bold tabular-nums leading-tight', valueTone[tone])}>
-            {value}
-          </div>
-          {sublabel && <div className="text-xs text-muted truncate">{sublabel}</div>}
-        </>
+      {sublabel && (
+        onClick ? (
+          <button
+            type="button"
+            onClick={onClick}
+            className="text-[11px] text-muted hover:text-foreground truncate text-left cursor-pointer"
+          >
+            {sublabel}
+          </button>
+        ) : (
+          <div className="text-[11px] text-muted truncate">{sublabel}</div>
+        )
       )}
     </div>
   );
 }
 
 /**
- * Sección plegable respirable con divisor fino y sin cajas anidadas pesadas.
+ * Sección plegable seca con filetes de 1px y densidad editorial.
  */
 export function CollapsibleSection({
   id,
@@ -203,42 +211,39 @@ export function CollapsibleSection({
   return (
     <section
       id={id}
-      className={cn('rounded-xl border border-border bg-surface card-shadow scroll-anchor', className)}
+      className={cn('rounded-[3px] border border-border bg-surface scroll-anchor', className)}
     >
-      <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-4">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5">
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
-          className="flex items-center gap-2.5 text-left min-w-44 flex-1 cursor-pointer group"
+          className="flex items-center gap-2 text-left min-w-44 flex-1 cursor-pointer group"
         >
           <ChevronDown
             className={cn(
-              'h-4 w-4 text-muted transition-transform duration-150 shrink-0',
+              'h-3.5 w-3.5 text-muted transition-transform duration-140 shrink-0',
               !open && '-rotate-90',
             )}
             aria-hidden="true"
           />
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
-              <h2 className="text-base font-semibold tracking-tight text-foreground group-hover:text-primary transition-colors">
+              <h2 className="text-[13px] font-semibold text-foreground group-hover:text-primary transition-colors">
                 {title}
               </h2>
               {badge}
             </div>
-            {subtitle && <p className="text-xs text-muted mt-0.5">{subtitle}</p>}
+            {subtitle && <p className="text-[11px] text-muted mt-0.5 truncate">{subtitle}</p>}
           </div>
         </button>
-        {rightSlot && <div className="flex flex-wrap items-center gap-2 shrink-0">{rightSlot}</div>}
+        {rightSlot && <div className="flex flex-wrap items-center gap-1.5 shrink-0">{rightSlot}</div>}
       </div>
       {open && <div className="border-t border-border">{children}</div>}
     </section>
   );
 }
 
-/**
- * Barra limpia de sub-pestañas con indicador inferior geométrico.
- */
 export function SubTabs<T extends string>({
   items,
   active,
@@ -265,11 +270,11 @@ export function SubTabs<T extends string>({
             role="tab"
             aria-selected={selected}
             onClick={() => onChange(item.id)}
-            className="sub-tab px-3.5 py-2.5 text-sm font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 transition-colors"
+            className="sub-tab px-3 py-2 text-xs font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-1.5 transition-colors"
           >
             <span>{item.label}</span>
             {item.count !== undefined && (
-              <span className={cn('text-[11px] tabular-nums', selected ? 'text-primary' : 'text-muted/80')}>
+              <span className={cn('text-[11px] tabular-nums', selected ? 'text-primary' : 'text-muted/75')}>
                 ({item.count})
               </span>
             )}
@@ -294,10 +299,6 @@ export interface CatalogItem {
   eligibility?: EligibilityResult;
 }
 
-/**
- * Selector maestro-detalle estilo Pathbuilder en modal nativo <dialog>:
- * buscador arriba, filtro opcional, lista limpia a la izquierda y ficha descriptiva a la derecha.
- */
 export function CatalogPickerModal({
   open,
   onClose,
@@ -359,26 +360,24 @@ export function CatalogPickerModal({
       className="modal-dialog"
     >
       <div className="flex flex-col h-[min(86dvh,42rem)]">
-        {/* Cabecera */}
-        <div className="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-border bg-surface">
-          <h1 id={titleId} className="text-base font-semibold text-foreground">
+        <div className="flex items-center justify-between gap-3 px-4 py-3 border-b border-border bg-surface">
+          <h1 id={titleId} className="font-display text-lg font-medium text-foreground">
             {title}
           </h1>
           <button
             type="button"
             onClick={() => ref.current?.close()}
             aria-label="Cerrar selector"
-            className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
+            className="inline-flex h-7 w-7 items-center justify-center rounded-[3px] text-muted hover:text-foreground hover:bg-surface-elevated cursor-pointer"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
 
-        {/* Barra de búsqueda y filtro */}
-        <div className="flex flex-wrap items-center gap-2.5 px-5 py-3 border-b border-border bg-surface-elevated/50">
+        <div className="flex flex-wrap items-center gap-2 px-4 py-2.5 border-b border-border bg-surface-elevated/55">
           <div className="relative flex-1 min-w-52">
             <Search
-              className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+              className="h-3.5 w-3.5 text-muted absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none"
               aria-hidden="true"
             />
             <Input
@@ -386,7 +385,7 @@ export function CatalogPickerModal({
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={searchPlaceholder}
-              className="pl-9"
+              className="pl-8"
               autoFocus
             />
           </div>
@@ -395,7 +394,7 @@ export function CatalogPickerModal({
               value={group}
               onChange={(e) => setGroup(e.target.value)}
               aria-label="Filtrar categoría"
-              className="h-9 rounded-lg border border-border bg-surface px-3 text-sm text-foreground focus-visible:outline-2 focus-visible:outline-primary"
+              className="h-8 rounded-[3px] border border-border bg-surface px-2.5 text-xs text-foreground focus-visible:outline-2 focus-visible:outline-primary"
             >
               <option value="Todos">Todos ({items.length})</option>
               {groups.map((g) => (
@@ -409,7 +408,7 @@ export function CatalogPickerModal({
               onClick={() => setOnlyAvailable((v) => !v)}
               aria-pressed={onlyAvailable}
               className={cn(
-                'h-9 px-3 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap',
+                'h-8 px-2.5 rounded-[3px] border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap',
                 onlyAvailable
                   ? 'border-success bg-success-soft text-success'
                   : 'border-border bg-surface text-muted hover:text-foreground',
@@ -420,9 +419,7 @@ export function CatalogPickerModal({
           )}
         </div>
 
-        {/* Panel maestro-detalle */}
         <div className="flex-1 min-h-0 grid grid-cols-1 md:grid-cols-12">
-          {/* Lista izquierda */}
           <div className="md:col-span-5 overflow-y-auto border-b md:border-b-0 md:border-r border-border divide-y divide-border/70">
             {filtered.length === 0 ? (
               <div className="p-6 text-center text-sm text-muted">Sin resultados para «{query}».</div>
@@ -436,18 +433,18 @@ export function CatalogPickerModal({
                     type="button"
                     onClick={() => setSelectedId(item.id)}
                     className={cn(
-                      'content-auto w-full text-left px-4 py-3 flex items-center justify-between gap-2 cursor-pointer transition-[background-color,color] duration-120',
+                      'content-auto w-full text-left px-3.5 py-2.5 flex items-center justify-between gap-2 cursor-pointer transition-[background-color,color] duration-120',
                       isActive ? 'bg-primary-soft' : 'hover:bg-surface-elevated',
                       locked && 'opacity-70',
                     )}
                   >
                     <div className="min-w-0">
-                      <div className={cn('text-sm font-medium truncate flex items-center gap-1.5', isActive ? 'text-primary' : 'text-foreground')}>
+                      <div className={cn('text-[13px] font-medium truncate flex items-center gap-1.5', isActive ? 'text-primary' : 'text-foreground')}>
                         {locked && <Lock className="h-3 w-3 text-danger shrink-0" aria-label="Requisitos pendientes" />}
                         <span className="truncate">{item.title}</span>
                       </div>
                       {item.subtitle && (
-                        <div className="text-xs text-muted truncate">{item.subtitle}</div>
+                        <div className="text-[11px] text-muted truncate">{item.subtitle}</div>
                       )}
                       {locked && item.eligibility && item.eligibility.reasons[0] && (
                         <div className="text-[11px] text-danger truncate mt-0.5">
@@ -456,7 +453,7 @@ export function CatalogPickerModal({
                       )}
                     </div>
                     {item.metaBadge && (
-                      <Badge variant={item.isAdded ? 'success' : item.metaVariant ?? 'neutral'} className="shrink-0">
+                      <Badge variant={item.isAdded ? 'success' : item.metaVariant ?? 'neutral'} className="shrink-0 tabular-nums">
                         {item.metaBadge}
                       </Badge>
                     )}
@@ -466,26 +463,25 @@ export function CatalogPickerModal({
             )}
           </div>
 
-          {/* Detalle derecha */}
-          <div className="md:col-span-7 overflow-y-auto p-5 flex flex-col justify-between gap-5">
+          <div className="md:col-span-7 overflow-y-auto p-5 flex flex-col justify-between gap-4">
             {selected ? (
               <>
-                <div className="space-y-4">
-                  <div className="space-y-1">
+                <div className="space-y-3">
+                  <div className="space-y-0.5">
                     <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="text-lg font-bold text-foreground">{selected.title}</h2>
+                      <h2 className="font-display text-xl font-medium text-foreground">{selected.title}</h2>
                       {selected.metaBadge && (
-                        <Badge variant={selected.metaVariant ?? 'primary'}>{selected.metaBadge}</Badge>
+                        <Badge variant={selected.metaVariant ?? 'primary'} className="tabular-nums">{selected.metaBadge}</Badge>
                       )}
                     </div>
                     {selected.subtitle && <p className="text-xs text-muted">{selected.subtitle}</p>}
                   </div>
 
                   {selected.details && selected.details.length > 0 && (
-                    <dl className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2.5 py-3 border-y border-border text-xs">
+                    <dl className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2 py-2.5 border-y border-border text-xs">
                       {selected.details.map((d) => (
                         <div key={d.label}>
-                          <dt className="text-muted">{d.label}</dt>
+                          <dt className="text-muted text-[11px]">{d.label}</dt>
                           <dd className="font-semibold text-foreground tabular-nums mt-0.5">{d.value}</dd>
                         </div>
                       ))}
@@ -493,15 +489,13 @@ export function CatalogPickerModal({
                   )}
 
                   {selected.eligibility && selected.eligibility.checks.length > 0 && (
-                    <div className="space-y-1.5">
-                      <div className="text-[11px] font-semibold uppercase tracking-wide text-muted">
-                        Prerrequisitos
-                      </div>
+                    <div className="space-y-1">
+                      <div className="text-[11px] font-medium text-muted">Prerrequisitos</div>
                       <RequirementBadges checks={selected.eligibility.checks} />
                     </div>
                   )}
 
-                  <div className="text-sm leading-relaxed text-foreground/90 whitespace-pre-wrap">
+                  <div className="text-sm leading-relaxed text-foreground/90 whitespace-pre-wrap max-w-[68ch]">
                     {selected.description || 'Sin descripción adicional disponible en los manuales.'}
                   </div>
                 </div>

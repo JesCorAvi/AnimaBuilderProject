@@ -125,11 +125,11 @@ export function PsiquicosView({
   );
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<Brain className="h-5 w-5 text-psychic" aria-hidden="true" />}
+        icon={<Brain className="h-4 w-4 text-psychic" aria-hidden="true" />}
         title="Psíquicos"
-        subtitle="Hoja Psíquicos (doble página) — tabla general de CVs, potencial, proyección, disciplinas, patrones y 125 poderes"
+        meta={`CV ${psychic.cvGastados}/${psychic.cvFinal} · Potencial ${psychic.potencialPsi}`}
         actions={
           <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
             <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
@@ -149,7 +149,7 @@ export function PsiquicosView({
       />
 
       {!psiAccess && (
-        <div className="rounded-xl border border-danger/40 bg-danger-soft px-4 py-3 text-xs text-danger flex items-center gap-2">
+        <div className="rounded-[3px] border border-danger/40 bg-danger-soft px-4 py-3 text-xs text-danger flex items-center gap-2">
           <Lock className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>
             <strong>Sin Acceso psíquico:</strong> necesitas «Acceso libre a dis. psiquicas» / «Acceso a 1 disciplina psiquica» en Principal o categoría Mentalista para adquirir disciplinas y poderes (Psíquicos!C22).
@@ -166,7 +166,7 @@ export function PsiquicosView({
             <div className="grid grid-cols-1 sm:grid-cols-12 gap-3.5">
               <Card className="sm:col-span-7 overflow-hidden">
                 <CardHeader className="py-2.5 px-3.5">
-                  <CardTitle className="text-xs uppercase tracking-wider text-psychic">Tabla general de CVs</CardTitle>
+                  <CardTitle className="text-xs uppercase tracking-[0.02em] text-psychic">Tabla general de CVs</CardTitle>
                   <Badge variant={psychic.cvLibres < 0 ? 'danger' : 'psychic'} className="font-mono">
                     Libres: {psychic.cvLibres}
                   </Badge>
@@ -229,7 +229,7 @@ export function PsiquicosView({
                       disabled={!canClick}
                       title={elig.reasons.join(' | ') || d.nombre}
                       onClick={() => toggleDisc(d.nombre)}
-                      className={`px-3 py-1.5 rounded-lg border text-xs transition-colors inline-flex items-center gap-1.5 ${
+                      className={`px-3 py-1.5 rounded-[3px] border text-xs transition-colors inline-flex items-center gap-1.5 ${
                         active
                           ? 'border-psychic bg-success-soft text-psychic font-semibold cursor-pointer'
                           : !canClick
@@ -386,7 +386,7 @@ export function PsiquicosView({
                                     },
                                   }))
                                 }
-                                className={`px-2 py-0.5 rounded-full text-[10px] font-semibold cursor-pointer ${
+                                className={`px-2 py-0.5 rounded-[2px] text-[10px] font-semibold cursor-pointer ${
                                   isInnate ? 'bg-accent text-accent-foreground' : 'bg-surface-elevated text-muted hover:text-foreground'
                                 }`}
                               >
@@ -441,7 +441,7 @@ export function PsiquicosView({
       ) : (
         <div className="space-y-3">
           {/* Tira de umbrales 20..440 fiel a `23_Grimorio_Psíquica.png` */}
-          <div className="rounded-xl border border-border bg-surface px-4 py-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] tabular-nums">
+          <div className="rounded-[3px] border border-border bg-surface px-4 py-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] tabular-nums">
             <span className="font-bold uppercase text-psychic mr-1">Umbrales:</span>
             {PSI_DIF_REF.map((r) => (
               <span key={r.val} className="text-muted">
@@ -472,7 +472,7 @@ export function PsiquicosView({
                 type="button"
                 onClick={() => setOnlyAvailable((v) => !v)}
                 aria-pressed={onlyAvailable}
-                className={`h-8 px-3 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+                className={`h-8 px-3 rounded-[3px] border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
                   onlyAvailable
                     ? 'border-success bg-success-soft text-success'
                     : 'border-border bg-surface text-muted hover:text-foreground'
@@ -560,7 +560,7 @@ export function PsiquicosView({
                         </div>
                         <RequirementBadges checks={elig.checks} compact />
                         {powEntry && (
-                          <div className="flex flex-wrap items-center gap-2 text-xs bg-surface rounded-lg border border-border px-3 py-2">
+                          <div className="flex flex-wrap items-center gap-2 text-xs bg-surface rounded-[3px] border border-border px-3 py-2">
                             <span>CV extra en potencial (máx. 5, Psíquicos!AI17):</span>
                             <Input
                               type="number"

@@ -46,11 +46,11 @@ export function ResumenGeneralView({
   };
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<ScrollText className="h-5 w-5 text-primary" aria-hidden="true" />}
+        icon={<ScrollText className="h-4 w-4 text-primary" aria-hidden="true" />}
         title="Resumen"
-        subtitle="Hojas Resumen y General — vista ejecutiva, visibilidad de bloques, equipo, monedas, idiomas y notas"
+        meta="Vista ejecutiva, equipo, monedas, idiomas y notas"
         actions={
           <>
             <Button variant="outline" size="sm" onClick={handleExport}>
@@ -111,7 +111,7 @@ export function ResumenGeneralView({
                 {STAT_KEYS.map((key) => {
                   const st = computed.char.stats[key];
                   return (
-                    <div key={key} className="rounded-lg bg-surface-elevated/50 py-1.5">
+                    <div key={key} className="rounded-[3px] bg-surface-elevated/50 py-1.5">
                       <div className="text-[10px] font-bold text-muted">{key}</div>
                       <div className="text-lg font-bold tabular-nums leading-tight">{st.final}</div>
                       <div className="text-[11px] font-semibold text-primary tabular-nums">
@@ -124,7 +124,7 @@ export function ResumenGeneralView({
 
               <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center text-xs tabular-nums">
                 {(['RF', 'RE', 'RV', 'RM', 'RP'] as const).map((rk) => (
-                  <div key={rk} className="rounded-lg border border-border py-1.5">
+                  <div key={rk} className="rounded-[3px] border border-border py-1.5">
                     <span className="font-bold text-muted mr-1">{rk}</span>
                     <span className="font-bold text-foreground">{computed.char.resistencias[rk].total}</span>
                   </div>
@@ -132,7 +132,7 @@ export function ResumenGeneralView({
               </div>
 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
-                <div className="rounded-lg border border-border p-3 space-y-1.5">
+                <div className="rounded-[3px] border border-border p-3 space-y-1.5">
                   <div className="font-bold uppercase tracking-wide text-muted text-[10px]">Combate y Armadura</div>
                   {computed.combat.armas.slice(0, 4).map((w) => (
                     <div key={w.id} className="flex justify-between gap-2 border-b border-border/50 pb-0.5 tabular-nums">
@@ -151,7 +151,7 @@ export function ResumenGeneralView({
                   </div>
                 </div>
 
-                <div className="rounded-lg border border-border p-3 space-y-1.5">
+                <div className="rounded-[3px] border border-border p-3 space-y-1.5">
                   <div className="font-bold uppercase tracking-wide text-muted text-[10px]">
                     Ramas sobrenaturales y rasgos
                   </div>

@@ -115,10 +115,14 @@
 
 ## 5. Directrices de diseño UI/UX y fidelidad visual
 
-- **Estética:** limpia y respirable — modo claro estilo *Nivel20* (`#F6F5F0`, tarjetas blancas, borde `#E4E0D5`, acento borgoña `#8B2635`), modo oscuro estilo *Pathbuilder* (`#0F141A`, tarjetas `#161D26`, acento oro `#D4A359`). Números siempre en `tabular-nums`, máximo 1 nivel de sombra/tarjeta, edición avanzada en Slide-Over Drawer, catálogos grandes en `CatalogPickerModal` maestro-detalle.
+- **Estética editorial de hoja de rol (`DESIGN.md`):** cero aspecto SaaS azul-pizarra ni cajas `rounded-xl` flotantes.
+  - **Modo claro (protagonista, papel cálido):** lienzo `#F3EFE6`, superficie `#FBF9F4`, secundaria `#EAE4D7`, filetes `#D8D0C0`, tinta `#1A1816`, secundaria `#5E584F`, acento carmesí `#8A2432`.
+  - **Modo oscuro (grafito/tinta cálida, cero tinte azul):** lienzo `#121110`, superficie `#1A1816`, elevación `#22201D`, bordes `#2E2B27`/`#423E38`, texto marfil `#ECE7DF`, secundario `#9A9287`, acento carmesí `#C95A52`/`#A83F38` (texto AA `#DE7B72`) y bronce `#C8A060` solo para detalles puntuales.
+  - **Tipografía autoalojada (`public/fonts/*.woff2`, offline):** `Newsreader` (serif editorial en encabezados y nombres de personaje), `IBM Plex Sans` (cuerpo y tablas con `tabular-nums`) y `JetBrains Mono` (abreviaturas de característica, referencias Excel y dados).
+  - **Geometría y densidad:** radios arquitectónicos `2px–4px` (`rounded-[2px]`/`rounded-[3px]`), filetes `1px`, contenedor `max-w-[1440px] px-4 lg:px-6`, cabecera fija `48px`, sidebar `204px`, `BreakdownTip` disparado directamente por el propio valor numérico (subrayado punteado sutil, sin columna de iconos `(i)`).
 - **Navegación lateral fiel al Excel:** `Principal`, `PDs`, `Combate`, `Ki`, `Místicos` (incl. `Metamagia`, `Sheele`, `Grimorio`), `Psíquicos`, `Elan`, `Resumen` (incl. Equipo y Notas), más `Modo Partida` y `PDF / Impresión`.
 - **Estructura vigente de cada hoja clave:**
-  - **`Principal`:** spread 7/5 con tabla de características, vitales, `HA/HP/HE/Ll. Arm.`, resistencias y `Habilidades Secundarias (Resumen)` agrupadas a la derecha (`max-h-[820px]`), más `Ventajas/Desventajas/Legados`, `Personalización` (drawer) y criaturas.
+  - **`Principal`:** banda superior unificada (nombre serif, metadatos separados por `·`, `Gnosis/Presencia/PC libres`, `Editar datos`, `Subir +1 nivel` — sin cabecera redundante ni banner ámbar duplicado), spread 7/5 sin scroll en `1440×900`/`1920×1080` (`Características` compactas `py-1.5` sin mini-cajas en `AGI..VOL`, banda unificada `Vitales + HA/HP/HE/Ll. Arm.` y matriz `Resistencias` en 5 columnas junto a `Habilidades Secundarias` alineadas al ras), más `Ventajas/Desventajas/Legados`, `Personalización` (drawer) y criaturas.
   - **`PDs` (orden exacto del Excel tras `bd4df24`):**
     1. `Categorías y Cambio de categoría` (`PDs!O4:AA21`).
     2. **`1. Habilidades Primarias`** (todas abiertas por defecto): `Habilidades de Combate` (`Base`, `Puntos de KI`, `Acumulación de KI`, `CM`, resumen `Tablas de Armas`/`Estilos`/`Artes Marciales`/`Ars Magnus`, pie límite) → `Místicas` (`Base` incl. `Múltiplo de regeneración`, `Conv.`, `Tablas Sobrenatural 1/2`, pie límite) → `Psíquicas` (`Base`, `Tabla Psíquica`, resumen `Patrones Mentales`, pie límite).

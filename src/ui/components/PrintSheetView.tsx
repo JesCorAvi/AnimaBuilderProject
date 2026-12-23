@@ -19,11 +19,11 @@ export function PrintSheetView({
 
   return (
     <div className="space-y-4">
-      <div className="no-print space-y-4">
+      <div className="no-print space-y-3">
         <SectionTitle
-          icon={<Printer className="h-5 w-5 text-primary" aria-hidden="true" />}
+          icon={<Printer className="h-4 w-4 text-primary" aria-hidden="true" />}
           title="Vista de Impresión / Exportación PDF"
-          subtitle="Paridad con las macros ExportPDF.bas y ExportPDFGrimorio.bas de Ficha Anima v8.7.0.xlsm"
+          meta="Paridad con ExportPDF.bas y ExportPDFGrimorio.bas"
           actions={
             <>
               <Button
@@ -81,7 +81,7 @@ export function PrintSheetView({
 
       {/* Documento imprimible */}
       <article
-        className={`print-page mx-auto max-w-4xl rounded-xl border border-border bg-white text-black p-6 space-y-4 shadow-sm ${
+        className={`print-page mx-auto max-w-4xl rounded-[3px] border border-border bg-white text-black p-6 space-y-4  ${
           prefs.pdfAhorrarTinta ? 'print-ink-saver' : ''
         }`}
       >

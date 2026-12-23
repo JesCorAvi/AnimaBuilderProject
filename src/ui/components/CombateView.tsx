@@ -23,8 +23,6 @@ import {
 import {
   Badge,
   Button,
-  Card,
-  CardContent,
   Field,
   Input,
   SectionTitle,
@@ -176,59 +174,61 @@ export function CombateView({
   const editingWeaponComp = editingWeaponIdx >= 0 ? combat.armas[editingWeaponIdx] : null;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<Swords className="h-5 w-5 text-primary" aria-hidden="true" />}
+        icon={<Swords className="h-4 w-4 text-primary" aria-hidden="true" />}
         title="Combate"
-        subtitle="Armas, armaduras por zona y tipo de daño, escudos, artes marciales y tablas de combate"
+        meta={`Arma desarrollada: ${sheet.armaDesarrollada || 'Ninguna'}`}
         actions={
           <>
             <Button variant="outline" size="sm" onClick={() => setCustomWeaponDrawer(true)}>
               + Arma personalizada
             </Button>
             <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
-              <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-              Ajustes y modificadores
+              <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
+              Ajustes
             </Button>
           </>
         }
       />
 
-      {/* Resumen limpio de estado de combate */}
-      <Card>
-        <CardContent className="p-5 flex flex-wrap items-center justify-between gap-4">
-          <div className="space-y-1">
-            <div className="text-xs font-semibold uppercase tracking-wide text-muted">
-              Arma desarrollada
-            </div>
-            <div className="text-base font-bold text-foreground">
-              {sheet.armaDesarrollada || 'Ninguna'}
-            </div>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <Badge variant={combat.penArmaduraFisico < 0 ? 'danger' : 'success'}>
-              Pen. Físico: {combat.penArmaduraFisico}
+      {/* Resumen tipográfico compacto de penalizadores y estado */}
+      <div className="rounded-[3px] border border-border bg-surface px-4 py-2.5 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-xs tabular-nums">
+        <span>
+          <span className="text-muted">Pen. Físico </span>
+          <strong className={combat.penArmaduraFisico < 0 ? 'text-danger' : 'text-success'}>
+            {combat.penArmaduraFisico}
+          </strong>
+        </span>
+        <span className="h-3 w-px bg-border hidden sm:inline" aria-hidden="true" />
+        <span>
+          <span className="text-muted">Pen. Natural </span>
+          <strong className={combat.penNaturalTotal < 0 ? 'text-warning' : 'text-success'}>
+            {combat.penNaturalTotal}
+          </strong>
+        </span>
+        <span className="h-3 w-px bg-border hidden sm:inline" aria-hidden="true" />
+        <span>
+          <span className="text-muted">Rest. Mov. </span>
+          <strong className="text-foreground">-{combat.restMovimientoFinal}</strong>
+        </span>
+        {(sheet.combate.modATA !== 0 || sheet.combate.modFisico !== 0) && (
+          <>
+            <span className="h-3 w-px bg-border hidden sm:inline" aria-hidden="true" />
+            <Badge variant="warning">
+              Mod ATA {sheet.combate.modATA} · Fís {sheet.combate.modFisico}
             </Badge>
-            <Badge variant={combat.penNaturalTotal < 0 ? 'warning' : 'success'}>
-              Pen. Natural: {combat.penNaturalTotal}
-            </Badge>
-            <Badge variant="neutral">Rest. Mov.: -{combat.restMovimientoFinal}</Badge>
-            {(sheet.combate.modATA !== 0 || sheet.combate.modFisico !== 0) && (
-              <Badge variant="warning">
-                Mod ATA {sheet.combate.modATA} · Fís {sheet.combate.modFisico}
-              </Badge>
-            )}
-            <Badge variant="primary">
-              Tablas/Artes: {combat.pdTablasYArtes} PD · {combat.cmArtesYArs} CM
-            </Badge>
-          </div>
-        </CardContent>
-      </Card>
+          </>
+        )}
+        <span className="ml-auto text-muted">
+          Tablas y Artes <strong className="text-primary">{combat.pdTablasYArtes} PD</strong> ·{' '}
+          <strong className="text-foreground">{combat.cmArtesYArs} CM</strong>
+        </span>
+      </div>
 
       {/* Armas y Escudos Equipados — Cuadrícula 2 columnas de tarjetas fiel a `07_Combate.png` */}
       <CollapsibleSection
         title="Armas y Escudos Equipados"
-        subtitle="Cuadrícula de tarjetas fiel a la hoja Combate — pulsa el lápiz para manos, calidad, tamaño o mano torpe"
         badge={<Badge variant="primary">{sheet.combate.armas.length}</Badge>}
         rightSlot={
           <Button size="sm" onClick={() => setWeaponPickerOpen(true)}>
@@ -249,13 +249,13 @@ export function CombateView({
               return (
                 <div
                   key={eq.id}
-                  className="rounded-xl border border-border bg-surface-elevated/30 p-3.5 space-y-2.5 flex flex-col justify-between"
+                  className="rounded-[3px] border border-border bg-surface-elevated/35 p-3 space-y-2 flex flex-col justify-between"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-1.5">
-                        <strong className="text-sm text-foreground">{comp.nombre}</strong>
-                        {eq.calidad > 0 && <Badge variant="neutral">+{eq.calidad}</Badge>}
+                        <strong className="font-display text-[15px] font-medium text-foreground">{comp.nombre}</strong>
+                        {eq.calidad > 0 && <span className="font-mono text-xs text-primary">+{eq.calidad}</span>}
                         <Badge
                           variant={
                             comp.conocida === 'Conocida'
@@ -300,31 +300,31 @@ export function CombateView({
                     </div>
                   </div>
 
-                  {/* Fila de stats principales grande: Turno | At. | Defensa | Daño */}
-                  <div className="grid grid-cols-4 gap-1.5 text-center rounded-lg border border-border bg-surface py-2 px-1 tabular-nums">
+                  {/* Fila de stats principales — el número dispara BreakdownTip */}
+                  <div className="grid grid-cols-4 divide-x divide-border text-center rounded-[2px] border border-border bg-surface py-1.5 tabular-nums">
                     <div>
-                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
-                        Turno <BreakdownTip title={`Turno ${comp.nombre}`} breakdown={comp.breakdown.turno} />
-                      </div>
-                      <div className="text-lg font-bold">{comp.turnoFinal}</div>
+                      <div className="text-[10px] text-muted">Turno</div>
+                      <BreakdownTip title={`Turno ${comp.nombre}`} breakdown={comp.breakdown.turno} buttonClassName="text-lg font-semibold leading-tight">
+                        {comp.turnoFinal}
+                      </BreakdownTip>
                     </div>
                     <div>
-                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
-                        At. <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} />
-                      </div>
-                      <div className="text-lg font-bold text-primary">{comp.haFinal}</div>
+                      <div className="text-[10px] text-muted">Ataque</div>
+                      <BreakdownTip title={`HA ${comp.nombre}`} breakdown={comp.breakdown.ha} buttonClassName="text-lg font-semibold text-primary leading-tight">
+                        {comp.haFinal}
+                      </BreakdownTip>
                     </div>
                     <div>
-                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
-                        {comp.defensaTipo} <BreakdownTip title={`HD ${comp.nombre}`} breakdown={comp.breakdown.hd} />
-                      </div>
-                      <div className="text-lg font-bold">{comp.hdFinal}</div>
+                      <div className="text-[10px] text-muted">{comp.defensaTipo}</div>
+                      <BreakdownTip title={`HD ${comp.nombre}`} breakdown={comp.breakdown.hd} buttonClassName="text-lg font-semibold leading-tight">
+                        {comp.hdFinal}
+                      </BreakdownTip>
                     </div>
                     <div>
-                      <div className="text-[9.5px] uppercase font-semibold text-muted flex items-center justify-center gap-0.5">
-                        Daño <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} />
-                      </div>
-                      <div className="text-lg font-bold text-danger">{comp.danoFinal}</div>
+                      <div className="text-[10px] text-muted">Daño</div>
+                      <BreakdownTip title={`Daño ${comp.nombre}`} breakdown={comp.breakdown.dano} buttonClassName="text-lg font-semibold text-danger leading-tight">
+                        {comp.danoFinal}
+                      </BreakdownTip>
                     </div>
                   </div>
 
@@ -346,7 +346,6 @@ export function CombateView({
       {/* Armaduras, TA por zona/capa + Calculadora de Daño lado a lado (`07_Combate.png`) */}
       <CollapsibleSection
         title="Armaduras, Yelmo y Tipos de Armadura (TA)"
-        subtitle="Matriz combinada de 7 tipos de daño + Calculadora de daño porcentual (hoja Combate)"
         badge={hardArmorCount > 1 ? <Badge variant="danger">{hardArmorCount} Duras (máx. 1)</Badge> : undefined}
         className={hardArmorCount > 1 ? 'border-danger/60' : undefined}
         rightSlot={
@@ -401,8 +400,8 @@ export function CombateView({
             </div>
 
             {/* Calculadora de daño (`Combate!AY:BE` en `07_Combate.png`) */}
-            <div className="xl:col-span-3 rounded-lg bg-surface-elevated/55 p-3.5 space-y-2.5">
-              <div className="text-[11px] font-bold uppercase tracking-wider text-muted">
+            <div className="xl:col-span-3 rounded-[3px] border border-border bg-surface-elevated/45 p-3 space-y-2.5">
+              <div className="text-xs font-semibold text-foreground">
                 Calculadora de daño
               </div>
               <div className="grid grid-cols-2 gap-2">
@@ -426,9 +425,9 @@ export function CombateView({
                   />
                 </Field>
               </div>
-              <div className="rounded-lg bg-surface border border-border px-3 py-2 flex items-center justify-between">
+              <div className="rounded-[2px] bg-surface border border-border px-3 py-1.5 flex items-center justify-between">
                 <span className="text-xs text-muted">Final</span>
-                <span className="text-xl font-bold text-danger tabular-nums">
+                <span className="text-lg font-semibold text-danger tabular-nums">
                   {Math.floor((calcDmg * calcPct) / 100)}
                 </span>
               </div>

@@ -1,21 +1,25 @@
 import * as React from 'react';
-import { Info } from 'lucide-react';
 import type { StatBreakdown } from '@/engine';
 import { cn } from '@/lib/utils';
 
 /**
  * Toggletip transparente de desglose de cálculo (`breakdown`).
- * Usa la API nativa de Popover (`popover="auto"`) para cierre con Esc / clic exterior,
- * accesible por clic, toque y teclado.
+ * Envuelve directamente el valor numérico (sin iconos `(i)` repetidos por fila),
+ * mostrando un subrayado punteado discreto al pasar el cursor y abriendo el
+ * popover nativo por clic, toque o teclado.
  */
 export function BreakdownTip({
   title,
   breakdown,
+  children,
   className,
+  buttonClassName,
 }: {
   title: string;
   breakdown: StatBreakdown;
+  children?: React.ReactNode;
   className?: string;
+  buttonClassName?: string;
 }) {
   const popId = React.useId();
 
@@ -26,10 +30,13 @@ export function BreakdownTip({
         popoverTarget={popId}
         popoverTargetAction="toggle"
         aria-label={`Ver desglose de ${title}`}
-        title={`Ver desglose de ${title}`}
-        className="inline-flex h-5 w-5 items-center justify-center rounded-full text-muted hover:text-primary hover:bg-surface-muted transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-primary"
+        title={`Desglose de ${title}`}
+        className={cn(
+          'breakdown-num-trigger inline-flex items-center justify-center font-inherit tabular-nums focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary',
+          buttonClassName,
+        )}
       >
-        <Info className="h-3.5 w-3.5" aria-hidden="true" />
+        {children ?? breakdown.total}
       </button>
       <div
         id={popId}
@@ -39,15 +46,15 @@ export function BreakdownTip({
         className="breakdown-popover text-xs"
       >
         <div className="flex items-center justify-between gap-3 border-b border-border pb-1.5 mb-1.5">
-          <strong className="font-semibold text-foreground">{title}</strong>
-          <span className="font-mono font-bold text-primary tabular-nums">{breakdown.total}</span>
+          <strong className="font-display text-sm font-medium text-foreground">{title}</strong>
+          <span className="font-mono font-semibold text-primary tabular-nums">{breakdown.total}</span>
         </div>
         <ul className="space-y-1">
           {breakdown.items.map((item, i) => (
             <li key={`${item.label}-${i}`} className="flex items-start justify-between gap-3">
               <div className="min-w-0">
                 <div className="text-foreground">{item.label}</div>
-                {item.source && <div className="text-[10px] font-mono text-muted/80">{item.source}</div>}
+                {item.source && <div className="text-[10px] font-mono text-muted">{item.source}</div>}
               </div>
               <span
                 className={cn(

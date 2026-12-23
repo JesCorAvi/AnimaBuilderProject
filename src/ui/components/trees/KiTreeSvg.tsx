@@ -210,29 +210,29 @@ export function KiTreeSvg({
               className="h-8 pl-8 text-xs"
             />
           </div>
-          <div className="inline-flex rounded-lg border border-border bg-surface p-0.5">
+          <div className="inline-flex rounded-[2px] border border-border bg-surface p-0.5">
             <button
               type="button"
               onClick={() => setViewMode('tree')}
               aria-pressed={viewMode === 'tree'}
-              className={`h-7 px-2 rounded text-xs inline-flex items-center gap-1 cursor-pointer ${
+              className={`h-6 px-2 rounded-[2px] text-[11px] inline-flex items-center gap-1 cursor-pointer ${
                 viewMode === 'tree' ? 'bg-primary-soft text-primary font-medium' : 'text-muted hover:text-foreground'
               }`}
               title="Vista Árbol SVG"
             >
-              <Network className="h-3.5 w-3.5" aria-hidden="true" />
+              <Network className="h-3 w-3" aria-hidden="true" />
               <span className="hidden sm:inline">Árbol</span>
             </button>
             <button
               type="button"
               onClick={() => setViewMode('list')}
               aria-pressed={viewMode === 'list'}
-              className={`h-7 px-2 rounded text-xs inline-flex items-center gap-1 cursor-pointer ${
+              className={`h-6 px-2 rounded-[2px] text-[11px] inline-flex items-center gap-1 cursor-pointer ${
                 viewMode === 'list' ? 'bg-primary-soft text-primary font-medium' : 'text-muted hover:text-foreground'
               }`}
               title="Vista Lista"
             >
-              <List className="h-3.5 w-3.5" aria-hidden="true" />
+              <List className="h-3 w-3" aria-hidden="true" />
               <span className="hidden sm:inline">Lista</span>
             </button>
           </div>
@@ -240,7 +240,7 @@ export function KiTreeSvg({
       </div>
 
       {/* Cuerpo maestro-detalle: Árbol/Lista + Inspector */}
-      <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-3.5 items-start">
         <div className="xl:col-span-8 min-w-0">
           {viewMode === 'tree' ? (
             <InteractiveTreeCanvas
@@ -251,12 +251,12 @@ export function KiTreeSvg({
               ariaLabel={variant === 'ki' ? 'Árbol interactivo de Habilidades del Ki' : 'Árbol interactivo de Némesis'}
               className={variant === 'ki' ? 'h-[480px] sm:h-[600px]' : 'h-[440px] sm:h-[520px]'}
               toolbarLeft={
-                <span className="text-xs font-semibold text-foreground">
+                <span className="font-display text-[13px] font-medium text-foreground">
                   {variant === 'ki' ? 'Uso del Ki (40 CM) — Jerarquía Excel' : 'Uso del Némesis (70 CM) — Jerarquía Excel'}
                 </span>
               }
             >
-              {/* Líneas ortogonales en SVG (tronco vertical en X del padre + brazo horizontal al hijo) */}
+              {/* Líneas ortogonales en SVG (grabado en tinta/bronce) */}
               <svg
                 width={tree.width}
                 height={tree.height}
@@ -274,7 +274,7 @@ export function KiTreeSvg({
                     fromActive && toActive
                       ? accentVar
                       : fromActive
-                        ? 'var(--success)'
+                        ? 'var(--brass)'
                         : 'var(--border-strong-col)';
                   return (
                     <path
@@ -282,7 +282,7 @@ export function KiTreeSvg({
                       d={`M ${x1} ${y1} L ${x1} ${y2} L ${x2} ${y2}`}
                       fill="none"
                       stroke={stroke}
-                      strokeWidth={fromActive && toActive ? 2.5 : fromActive ? 2 : 1.5}
+                      strokeWidth={fromActive && toActive ? 2.2 : fromActive ? 1.8 : 1.25}
                       strokeDasharray={to.isSpecialState ? '4 3' : undefined}
                       strokeLinejoin="round"
                     />
@@ -290,7 +290,7 @@ export function KiTreeSvg({
                 })}
               </svg>
 
-              {/* Nodos clicables HTML dentro del plano transformado */}
+              {/* Nodos clicables — placas secas tipo grabado */}
               {tree.nodes.map((node) => {
                 const isActive = activeSet.has(node.nombre);
                 const elig = eligMap.get(node.nombre);
@@ -316,7 +316,7 @@ export function KiTreeSvg({
                       borderColor: isActive
                         ? accentVar
                         : isSelected
-                          ? 'var(--primary)'
+                          ? 'var(--brass)'
                           : isAvail
                             ? 'var(--success)'
                             : 'var(--border-col)',
@@ -326,8 +326,8 @@ export function KiTreeSvg({
                           ? 'var(--surface)'
                           : 'var(--surface-elevated)',
                     }}
-                    className={`absolute rounded-md border px-2 flex items-center justify-between gap-1.5 text-left text-[11px] cursor-pointer transition-shadow ${
-                      isSelected ? 'ring-2 ring-primary/40 shadow-sm z-10' : 'hover:shadow-sm'
+                    className={`absolute rounded-[2px] border px-2 flex items-center justify-between gap-1.5 text-left text-[11px] cursor-pointer transition-[border-color,background-color] duration-120 ${
+                      isSelected ? 'ring-1 ring-brass z-10' : ''
                     } ${dimmed ? 'opacity-25' : ''} ${node.isSpecialState ? 'border-dashed' : ''}`}
                     title={`${node.nombre} (${node.costeCM} CM)`}
                   >
@@ -339,14 +339,14 @@ export function KiTreeSvg({
                       ) : null}
                       <span
                         className={`truncate ${
-                          isActive ? 'font-bold text-foreground' : isAvail ? 'font-medium text-foreground' : 'text-foreground/70'
+                          isActive ? 'font-semibold text-foreground' : isAvail ? 'font-medium text-foreground' : 'text-foreground/75'
                         }`}
                       >
                         {node.nombre}
                       </span>
                     </span>
                     <span
-                      className="shrink-0 font-mono text-[10px] font-semibold px-1 py-0.5 rounded bg-surface/90 border border-border/70 tabular-nums"
+                      className="shrink-0 font-mono text-[10px] font-semibold px-1 rounded-[1px] bg-background/80 border border-border/70 tabular-nums"
                       style={isActive ? { color: accentVar } : undefined}
                     >
                       {node.costeCM}
@@ -356,7 +356,7 @@ export function KiTreeSvg({
               })}
             </InteractiveTreeCanvas>
           ) : (
-            <div className="rounded-xl border border-border bg-surface divide-y divide-border max-h-[540px] overflow-y-auto">
+            <div className="rounded-[3px] border border-border bg-surface divide-y divide-border max-h-[540px] overflow-y-auto">
               {tree.nodes
                 .filter((n) => matches(n.nombre))
                 .map((node) => {
@@ -369,7 +369,7 @@ export function KiTreeSvg({
                       type="button"
                       onClick={() => setSelectedName(node.nombre)}
                       style={{ paddingLeft: `${12 + node.depth * 18}px` }}
-                      className={`content-auto w-full pr-3 py-2 flex items-center justify-between gap-2 text-left text-xs cursor-pointer transition-[background-color,color] duration-120 ${
+                      className={`content-auto w-full pr-3 py-1.5 flex items-center justify-between gap-2 text-left text-xs cursor-pointer transition-[background-color,color] duration-120 ${
                         selectedNode?.nombre === node.nombre ? 'bg-primary-soft' : 'hover:bg-surface-elevated'
                       }`}
                     >
@@ -379,7 +379,7 @@ export function KiTreeSvg({
                         ) : !isAvail ? (
                           <Lock className="h-3 w-3 shrink-0 text-muted" />
                         ) : (
-                          <span className="h-2 w-2 rounded-full bg-success shrink-0" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-success shrink-0" />
                         )}
                         <span className={`truncate ${isActive ? 'font-semibold text-foreground' : 'text-foreground/90'}`}>
                           {node.nombre}
@@ -396,12 +396,12 @@ export function KiTreeSvg({
         </div>
 
         {/* Inspector lateral */}
-        <div className="xl:col-span-4 rounded-xl border border-border bg-surface p-4 space-y-3">
+        <div className="xl:col-span-4 rounded-[3px] border border-border bg-surface p-4 space-y-3">
           {selectedNode ? (
             <>
               <div className="space-y-1">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h3 className="text-sm font-bold text-foreground">{selectedNode.nombre}</h3>
+                  <h3 className="font-display text-base font-medium text-foreground">{selectedNode.nombre}</h3>
                   <Badge variant={variant === 'ki' ? 'ki' : 'danger'} className="font-mono">
                     {selectedNode.costeCM} CM
                   </Badge>

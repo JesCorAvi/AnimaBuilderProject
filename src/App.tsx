@@ -27,7 +27,7 @@ import {
   useCharacterStore,
   type ActiveTab,
 } from '@/store/useCharacterStore';
-import { Badge, Button } from '@/ui/primitives/ui';
+import { Button } from '@/ui/primitives/ui';
 import { ValidationPanel } from '@/ui/components/ValidationPanel';
 import { DashboardView } from '@/ui/components/DashboardView';
 import { PrincipalView } from '@/ui/components/PrincipalView';
@@ -68,11 +68,10 @@ const DisclaimerDialog = React.lazy(() =>
 
 function ViewSkeleton() {
   return (
-    <div className="space-y-4" aria-busy="true" aria-label="Cargando sección">
-      <div className="h-7 w-44 rounded-lg bg-surface-elevated" />
-      <div className="h-4 w-72 rounded bg-surface-elevated" />
-      <div className="h-48 rounded-xl border border-border bg-surface" />
-      <div className="h-64 rounded-xl border border-border bg-surface" />
+    <div className="space-y-3" aria-busy="true" aria-label="Cargando sección">
+      <div className="h-6 w-36 rounded-[2px] bg-surface-elevated" />
+      <div className="h-44 rounded-[3px] border border-border bg-surface" />
+      <div className="h-56 rounded-[3px] border border-border bg-surface" />
     </div>
   );
 }
@@ -131,7 +130,7 @@ export function App() {
   if (!initialized) {
     return (
       <div className="min-h-dvh flex items-center justify-center bg-background text-muted text-sm">
-        Cargando ficha de Anima: Beyond Fantasy v8.7.0...
+        Cargando ficha de Anima: Beyond Fantasy v8.7.0…
       </div>
     );
   }
@@ -154,7 +153,6 @@ export function App() {
   );
   const hasElanActive = Boolean(activeSheet && activeSheet.elan.entradas.length > 0);
 
-  // Orden fiel a las hojas visibles de Ficha Anima v8.7.0.xlsm
   const sheetNavItems: SidebarItem[] = [
     { id: 'principal', label: 'Principal', icon: UserCheck },
     { id: 'pds', label: 'PDs', icon: BarChart3 },
@@ -162,7 +160,7 @@ export function App() {
     { id: 'ki', label: 'Ki', icon: Flame, activeDot: hasKiActive, dotColor: 'bg-ki' },
     { id: 'misticos', label: 'Místicos', icon: Wand2, activeDot: hasMagicActive, dotColor: 'bg-magic' },
     { id: 'psiquicos', label: 'Psíquicos', icon: Brain, activeDot: hasPsiActive, dotColor: 'bg-psychic' },
-    { id: 'elan', label: 'Elan', icon: Star, activeDot: hasElanActive, dotColor: 'bg-primary' },
+    { id: 'elan', label: 'Elan', icon: Star, activeDot: hasElanActive, dotColor: 'bg-brass' },
     { id: 'resumen', label: 'Resumen', icon: ScrollText },
   ];
 
@@ -172,10 +170,10 @@ export function App() {
   };
 
   const renderSidebarLinks = (isDesktop = false) => (
-    <nav aria-label={isDesktop ? 'Navegación de hojas' : 'Navegación móvil'} className="flex flex-col h-full py-4 px-3 gap-6">
-      <div className="space-y-1">
-        <div className="px-3 mb-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
-          Hojas de la ficha
+    <nav aria-label={isDesktop ? 'Navegación de hojas' : 'Navegación móvil'} className="flex flex-col h-full py-3 px-2.5 gap-4">
+      <div className="space-y-0.5">
+        <div className="px-2.5 pb-1 text-[11px] font-medium text-muted border-b border-border/70 mb-1">
+          Hojas
         </div>
         {sheetNavItems.map(({ id, label, icon: Icon, activeDot, dotColor }) => {
           const selected = activeTab === id;
@@ -185,19 +183,19 @@ export function App() {
               type="button"
               onClick={() => selectNav(id)}
               aria-current={selected ? 'page' : undefined}
-              className={`w-full flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-sm font-medium cursor-pointer transition-colors ${
+              className={`w-full flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-[2px] text-[13px] cursor-pointer transition-[background-color,color] duration-120 ${
                 selected
-                  ? 'bg-primary-soft text-primary'
-                  : 'text-muted hover:text-foreground hover:bg-surface-elevated'
+                  ? 'bg-primary-soft text-primary font-semibold'
+                  : 'text-muted hover:text-foreground hover:bg-surface-elevated font-medium'
               }`}
             >
-              <span className="flex items-center gap-2.5 min-w-0">
-                <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span className="flex items-center gap-2 min-w-0">
+                <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 <span className="truncate">{label}</span>
               </span>
               {activeDot && (
                 <span
-                  className={`h-2 w-2 rounded-full shrink-0 ${dotColor ?? 'bg-primary'}`}
+                  className={`h-1.5 w-1.5 rounded-full shrink-0 ${dotColor ?? 'bg-primary'}`}
                   title="Rama activa"
                   aria-label="Rama activa"
                 />
@@ -207,42 +205,42 @@ export function App() {
         })}
       </div>
 
-      <div className="border-t border-border pt-4 space-y-1">
-        <div className="px-3 mb-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
+      <div className="space-y-0.5 pt-2 border-t border-border">
+        <div className="px-2.5 pb-1 text-[11px] font-medium text-muted mb-0.5">
           Mesa y salida
         </div>
         <button
           type="button"
           onClick={() => selectNav('partida')}
           aria-current={activeTab === 'partida' ? 'page' : undefined}
-          className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium cursor-pointer transition-colors ${
+          className={`w-full flex items-center gap-2 px-2.5 py-1.5 rounded-[2px] text-[13px] font-medium cursor-pointer transition-[background-color,color] duration-120 ${
             activeTab === 'partida'
-              ? 'bg-success-soft text-success'
+              ? 'bg-success-soft text-success font-semibold'
               : 'text-foreground hover:bg-surface-elevated'
           }`}
         >
-          <Play className="h-4 w-4 shrink-0 text-success" aria-hidden="true" />
+          <Play className="h-3.5 w-3.5 shrink-0 text-success" aria-hidden="true" />
           <span>Modo Partida</span>
         </button>
         <button
           type="button"
           onClick={() => selectNav('impresion')}
           aria-current={activeTab === 'impresion' ? 'page' : undefined}
-          className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium cursor-pointer transition-colors ${
+          className={`w-full flex items-center gap-2 px-2.5 py-1.5 rounded-[2px] text-[13px] font-medium cursor-pointer transition-[background-color,color] duration-120 ${
             activeTab === 'impresion'
-              ? 'bg-primary-soft text-primary'
+              ? 'bg-primary-soft text-primary font-semibold'
               : 'text-muted hover:text-foreground hover:bg-surface-elevated'
           }`}
         >
-          <Printer className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <Printer className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span>PDF / Impresión</span>
         </button>
       </div>
 
-      <div className="mt-auto pt-4 border-t border-border px-3 text-[11px] text-muted space-y-1">
+      <div className="mt-auto pt-3 border-t border-border px-2.5 text-[11px] text-muted space-y-1">
         <div className="flex items-center gap-1.5">
-          <Check className="h-3 w-3 text-success" aria-hidden="true" />
-          <span>{saveStatus === 'saving' ? 'Guardando...' : saveStatus === 'error' ? 'Error al guardar' : 'Autoguardado local'}</span>
+          <Check className="h-3 w-3 text-success shrink-0" aria-hidden="true" />
+          <span>{saveStatus === 'saving' ? 'Guardando…' : saveStatus === 'error' ? 'Error al guardar' : 'Guardado local'}</span>
         </div>
         <button
           type="button"
@@ -261,11 +259,11 @@ export function App() {
 
   return (
     <div className="min-h-dvh flex flex-col bg-background text-foreground">
-      {/* Cabecera superior compacta (~56px, sticky) */}
-      <header className="no-print sticky top-0 z-30 h-14 border-b border-border bg-surface">
+      {/* Cabecera compacta editorial (48px, sin blur ni pill-spam) */}
+      <header className="no-print sticky top-0 z-30 h-12 border-b border-border bg-surface">
         <div className="h-full px-3 sm:px-5 flex items-center justify-between gap-3">
-          {/* Izquierda: Volver / Marca / Identidad */}
-          <div className="flex items-center gap-2.5 min-w-0">
+          {/* Izquierda: Volver / Marca serif / Nombre */}
+          <div className="flex items-center gap-2 min-w-0">
             {inSheet && (
               <>
                 <Button
@@ -284,50 +282,58 @@ export function App() {
                   onClick={() => setActiveTab('dashboard')}
                   title="Volver a Mis Personajes"
                 >
-                  <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                  <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
                   <span className="hidden sm:inline">Mis Personajes</span>
                 </Button>
               </>
             )}
             {!inSheet && (
-              <div className="flex items-center gap-2">
-                <span className="h-7 w-7 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-display font-bold text-sm">
+              <div className="flex items-center gap-2.5">
+                <span className="h-6 w-6 rounded-[2px] border border-brass/70 bg-primary-soft text-primary flex items-center justify-center font-display font-semibold text-sm leading-none">
                   A
                 </span>
-                <span className="font-display font-bold tracking-wide text-sm text-foreground">
-                  ANIMA
+                <span className="font-display font-semibold tracking-[0.04em] text-base text-foreground leading-none">
+                  Anima
+                </span>
+                <span className="text-[11px] text-muted hidden sm:inline border-l border-border pl-2.5">
+                  Beyond Fantasy · Ficha v8.7.0
                 </span>
               </div>
             )}
 
             {inSheet && activeSheet && computed && (
-              <div className="hidden sm:flex items-center gap-2 pl-2.5 border-l border-border min-w-0">
-                <span className="font-semibold text-sm text-foreground truncate max-w-44">
+              <div className="hidden sm:flex items-baseline gap-2 pl-2.5 border-l border-border min-w-0">
+                <span className="font-display font-medium text-[15px] text-foreground truncate max-w-44">
                   {computed.resumen.nombre}
                 </span>
-                <span className="text-xs text-muted truncate hidden xl:inline">
+                <span className="text-[11px] text-muted truncate hidden xl:inline">
                   {activeSheet.general.raza} · {computed.resumen.categoriasTexto} · Nv {computed.resumen.nivelTexto}
                 </span>
               </div>
             )}
           </div>
 
-          {/* Centro: Píldoras de estado siempre visibles en ficha */}
+          {/* Centro: Ledger tipográfico limpio (sin cápsulas de colores) */}
           {inSheet && activeSheet && computed && (
-            <div className="hidden md:flex items-center gap-2 shrink-0">
-              <Badge variant={computed.dev.pdLibres < 0 ? 'danger' : 'neutral'} className="tabular-nums">
-                PDs: {computed.dev.pdGastadosTotal}/{computed.dev.pdTotales}
-              </Badge>
-              <Badge variant="danger" className="tabular-nums">
-                PV: {computed.char.pv.total}
-              </Badge>
-              <Badge variant="primary" className="tabular-nums">
-                Turno: {computed.char.turnoNatural.total}
-              </Badge>
+            <div className="hidden md:flex items-center gap-3 text-xs tabular-nums shrink-0 text-muted">
+              <span>
+                PDs{' '}
+                <strong className={computed.dev.pdLibres < 0 ? 'text-danger font-semibold' : 'text-foreground font-semibold'}>
+                  {computed.dev.pdGastadosTotal}/{computed.dev.pdTotales}
+                </strong>
+              </span>
+              <span className="h-3 w-px bg-border" aria-hidden="true" />
+              <span>
+                PV <strong className="text-danger font-semibold">{computed.char.pv.total}</strong>
+              </span>
+              <span className="h-3 w-px bg-border" aria-hidden="true" />
+              <span>
+                Turno <strong className="text-foreground font-semibold">{computed.char.turnoNatural.total}</strong>
+              </span>
             </div>
           )}
 
-          {/* Derecha: alternar Ficha / Modo Partida + utilidades */}
+          {/* Derecha: Validación + Modo Partida + utilidades */}
           <div className="flex items-center gap-1 shrink-0">
             {inSheet && activeSheet && validationReport && (
               <ValidationPanel sheet={activeSheet} report={validationReport} />
@@ -336,10 +342,10 @@ export function App() {
               <>
                 <Button
                   size="sm"
-                  variant={activeTab === 'partida' ? 'default' : 'secondary'}
+                  variant={activeTab === 'partida' ? 'default' : 'outline'}
                   onClick={() => setActiveTab(activeTab === 'partida' ? 'principal' : 'partida')}
                 >
-                  <Play className="h-3.5 w-3.5" aria-hidden="true" />
+                  <Play className="h-3 w-3" aria-hidden="true" />
                   <span className="hidden sm:inline">
                     {activeTab === 'partida' ? 'Ver Ficha' : 'Modo Partida'}
                   </span>
@@ -352,7 +358,7 @@ export function App() {
                   aria-label="Exportar PDF o imprimir"
                   title="PDF / Imprimir"
                 >
-                  <Printer className="h-4 w-4" aria-hidden="true" />
+                  <Printer className="h-3.5 w-3.5" aria-hidden="true" />
                 </Button>
                 <Button
                   size="icon"
@@ -362,7 +368,7 @@ export function App() {
                   aria-label="Exportar JSON"
                   title="Exportar JSON"
                 >
-                  <Download className="h-4 w-4" aria-hidden="true" />
+                  <Download className="h-3.5 w-3.5" aria-hidden="true" />
                 </Button>
               </>
             )}
@@ -371,32 +377,32 @@ export function App() {
               variant="ghost"
               onClick={cycleTheme}
               aria-label={`Cambiar tema (actual: ${themePref})`}
-              title={`Tema: ${themePref === 'light' ? 'Claro (Nivel20)' : themePref === 'dark' ? 'Oscuro (Pathbuilder)' : 'Sistema'}`}
+              title={`Tema: ${themePref === 'light' ? 'Claro (Papel editorial)' : themePref === 'dark' ? 'Oscuro (Grafito cálido)' : 'Sistema'}`}
             >
               {themePref === 'light' ? (
-                <Sun className="h-4 w-4" aria-hidden="true" />
+                <Sun className="h-3.5 w-3.5" aria-hidden="true" />
               ) : themePref === 'dark' ? (
-                <Moon className="h-4 w-4" aria-hidden="true" />
+                <Moon className="h-3.5 w-3.5" aria-hidden="true" />
               ) : (
-                <Monitor className="h-4 w-4" aria-hidden="true" />
+                <Monitor className="h-3.5 w-3.5" aria-hidden="true" />
               )}
             </Button>
           </div>
         </div>
       </header>
 
-      {/* Layout principal con sidebar izquierdo de ~220px en escritorio */}
+      {/* Shell principal: sidebar 204px + área de hoja hasta 1440px */}
       <div className="flex-1 flex min-w-0">
         {inSheet && (
           <aside
-            className="no-print hidden lg:block w-[220px] shrink-0 border-r border-border bg-surface sticky top-14 h-[calc(100dvh-3.5rem)] overflow-y-auto"
+            className="no-print hidden lg:block w-[204px] shrink-0 border-r border-border bg-surface sticky top-12 h-[calc(100dvh-3rem)] overflow-y-auto"
           >
             {renderSidebarLinks(true)}
           </aside>
         )}
 
-        <main className="flex-1 min-w-0 px-4 sm:px-6 lg:px-8 py-6">
-          <div className={inSheet ? 'max-w-7xl mx-auto' : ''}>
+        <main className="flex-1 min-w-0 px-3.5 sm:px-5 lg:px-6 py-4">
+          <div className={inSheet ? 'max-w-[1440px] mx-auto' : 'max-w-[1440px] mx-auto'}>
             {!inSheet || !activeSheet || !computed ? (
               <DashboardView />
             ) : activeTab === 'principal' ? (
@@ -428,7 +434,7 @@ export function App() {
         </main>
       </div>
 
-      {/* Drawer lateral móvil de navegación */}
+      {/* Drawer móvil */}
       <dialog
         ref={mobileDrawerRef}
         aria-label="Menú de hojas"
@@ -438,13 +444,13 @@ export function App() {
           if (e.target === mobileDrawerRef.current) mobileDrawerRef.current.close();
         }}
       >
-        <div className="flex items-center justify-between px-4 py-3 border-b border-border">
-          <span className="font-display font-bold text-sm">ANIMA v8.7.0</span>
+        <div className="flex items-center justify-between px-4 py-2.5 border-b border-border">
+          <span className="font-display font-medium text-base">Anima v8.7.0</span>
           <button
             type="button"
             onClick={() => mobileDrawerRef.current?.close()}
             aria-label="Cerrar menú"
-            className="h-8 w-8 inline-flex items-center justify-center rounded-lg text-muted hover:text-foreground cursor-pointer"
+            className="h-7 w-7 inline-flex items-center justify-center rounded-[3px] text-muted hover:text-foreground cursor-pointer"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>

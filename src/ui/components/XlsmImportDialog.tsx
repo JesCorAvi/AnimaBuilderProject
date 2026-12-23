@@ -25,9 +25,9 @@ export function XlsmImportDialog({
       className="max-w-xl"
     >
       <div className="space-y-4 text-sm">
-        <div className="rounded-xl bg-surface-elevated p-4 flex items-start justify-between gap-3">
+        <div className="rounded-[3px] bg-surface-elevated p-4 flex items-start justify-between gap-3">
           <div className="flex items-start gap-3 min-w-0">
-            <div className="h-10 w-10 rounded-lg bg-primary-soft text-primary flex items-center justify-center shrink-0">
+            <div className="h-10 w-10 rounded-[3px] bg-primary-soft text-primary flex items-center justify-center shrink-0">
               <FileSpreadsheet className="h-5 w-5" aria-hidden="true" />
             </div>
             <div className="min-w-0">
@@ -70,7 +70,7 @@ export function XlsmImportDialog({
         </dl>
 
         {result.warnings.length > 0 && (
-          <div className="rounded-xl border border-warning/35 bg-warning-soft p-3 text-xs space-y-1">
+          <div className="rounded-[3px] border border-warning/35 bg-warning-soft p-3 text-xs space-y-1">
             <div className="font-semibold text-warning flex items-center gap-1.5">
               <AlertTriangle className="h-4 w-4 shrink-0" aria-hidden="true" />
               Advertencias detectadas ({result.warnings.length})
@@ -84,7 +84,7 @@ export function XlsmImportDialog({
         )}
 
         {mismatches.length > 0 && (
-          <div className="rounded-xl border border-danger/35 bg-danger-soft p-3 text-xs space-y-1">
+          <div className="rounded-[3px] border border-danger/35 bg-danger-soft p-3 text-xs space-y-1">
             <div className="font-semibold text-danger">
               Diferencias respecto al caché del Excel ({mismatches.length})
             </div>

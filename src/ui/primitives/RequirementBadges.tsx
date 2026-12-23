@@ -2,9 +2,6 @@ import { Check, X } from 'lucide-react';
 import type { PrerequisiteCheck } from '@/engine';
 import { cn } from '@/lib/utils';
 
-/**
- * Muestra de forma compacta y transparente qué requisitos se cumplen (✓) y cuáles faltan (✗).
- */
 export function RequirementBadges({
   checks,
   compact = false,
@@ -21,9 +18,11 @@ export function RequirementBadges({
         <li
           key={`${c.label}-${idx}`}
           className={cn(
-            'flex items-start gap-1.5 rounded-md px-2 py-1',
+            'flex items-start gap-1.5 rounded-[2px] border px-2 py-1',
             compact ? 'text-[11px]' : 'text-xs',
-            c.met ? 'bg-success-soft text-success' : 'bg-danger-soft text-danger',
+            c.met
+              ? 'bg-success-soft text-success border-success/25'
+              : 'bg-danger-soft text-danger border-danger/25',
           )}
         >
           {c.met ? (

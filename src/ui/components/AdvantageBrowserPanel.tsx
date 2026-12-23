@@ -210,16 +210,16 @@ export function AdvantageBrowserPanel({
     <div className="space-y-4">
       {/* Sub-pestañas prominentes Ventajas / Desventajas */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-3">
-        <div role="tablist" aria-label="Tipo de rasgo" className="inline-flex rounded-xl bg-surface-elevated p-1 gap-1">
+        <div role="tablist" aria-label="Tipo de rasgo" className="inline-flex rounded-[3px] bg-surface-elevated p-1 gap-1">
           <button
             type="button"
             role="tab"
             aria-selected={mode === 'ventajas'}
             onClick={() => setMode('ventajas')}
             className={cn(
-              'px-4 py-1.5 rounded-lg text-sm font-semibold cursor-pointer transition-colors flex items-center gap-2',
+              'px-4 py-1.5 rounded-[3px] text-sm font-semibold cursor-pointer transition-colors flex items-center gap-2',
               mode === 'ventajas'
-                ? 'bg-surface text-primary shadow-sm'
+                ? 'bg-surface text-primary '
                 : 'text-muted hover:text-foreground',
             )}
           >
@@ -232,9 +232,9 @@ export function AdvantageBrowserPanel({
             aria-selected={mode === 'desventajas'}
             onClick={() => setMode('desventajas')}
             className={cn(
-              'px-4 py-1.5 rounded-lg text-sm font-semibold cursor-pointer transition-colors flex items-center gap-2',
+              'px-4 py-1.5 rounded-[3px] text-sm font-semibold cursor-pointer transition-colors flex items-center gap-2',
               mode === 'desventajas'
-                ? 'bg-surface text-warning shadow-sm'
+                ? 'bg-surface text-warning '
                 : 'text-muted hover:text-foreground',
             )}
           >
@@ -275,14 +275,14 @@ export function AdvantageBrowserPanel({
               className="pl-9"
             />
           </div>
-          <div className="flex items-center gap-1 rounded-lg border border-border bg-surface p-0.5 text-xs">
+          <div className="flex items-center gap-1 rounded-[3px] border border-border bg-surface p-0.5 text-xs">
             {(['all', '1', '2', '3+'] as const).map((cf) => (
               <button
                 key={cf}
                 type="button"
                 onClick={() => setCostFilter(cf)}
                 className={cn(
-                  'px-2.5 py-1 rounded-md cursor-pointer transition-colors font-medium',
+                  'px-2.5 py-1 rounded-[2px] cursor-pointer transition-colors font-medium',
                   costFilter === cf ? 'bg-primary-soft text-primary' : 'text-muted hover:text-foreground',
                 )}
               >
@@ -295,7 +295,7 @@ export function AdvantageBrowserPanel({
               type="button"
               onClick={() => setOnlyAffordable((v) => !v)}
               className={cn(
-                'px-3 py-1.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors',
+                'px-3 py-1.5 rounded-[3px] border text-xs font-medium cursor-pointer transition-colors',
                 onlyAffordable
                   ? 'border-success bg-success-soft text-success'
                   : 'border-border bg-surface text-muted hover:text-foreground',
@@ -310,7 +310,7 @@ export function AdvantageBrowserPanel({
               onClick={() => setOnlyAvailable((v) => !v)}
               aria-pressed={onlyAvailable}
               className={cn(
-                'px-3 py-1.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors',
+                'px-3 py-1.5 rounded-[3px] border text-xs font-medium cursor-pointer transition-colors',
                 onlyAvailable
                   ? 'border-primary bg-primary-soft text-primary'
                   : 'border-border bg-surface text-muted hover:text-foreground',
@@ -329,7 +329,7 @@ export function AdvantageBrowserPanel({
               type="button"
               onClick={() => setCategory(cat)}
               className={cn(
-                'px-3 py-1 rounded-full text-xs font-medium border cursor-pointer transition-colors',
+                'px-2.5 py-1 rounded-[2px] text-xs font-medium border cursor-pointer transition-colors',
                 category === cat
                   ? 'border-primary bg-primary-soft text-primary'
                   : 'border-border bg-surface text-muted hover:text-foreground',
@@ -345,7 +345,7 @@ export function AdvantageBrowserPanel({
       </div>
 
       {/* Layout maestro-detalle en una sola superficie (sin cajas anidadas) */}
-      <div className={cn('grid grid-cols-1 lg:grid-cols-12 rounded-xl border border-border bg-surface overflow-hidden', compact ? 'min-h-[22rem]' : 'min-h-[26rem]')}>
+      <div className={cn('grid grid-cols-1 lg:grid-cols-12 rounded-[3px] border border-border bg-surface overflow-hidden', compact ? 'min-h-[22rem]' : 'min-h-[26rem]')}>
         {/* Panel izquierdo: Catálogo limpio */}
         <div className="lg:col-span-7 overflow-y-auto max-h-[26rem] border-b lg:border-b-0 lg:border-r border-border divide-y divide-border/70">
           {filtered.length === 0 ? (
@@ -467,7 +467,7 @@ export function AdvantageBrowserPanel({
             </div>
 
             {desventajas.length > 3 && (
-              <div className="flex items-center gap-1.5 text-[11px] text-danger bg-danger-soft rounded-lg px-2.5 py-1.5">
+              <div className="flex items-center gap-1.5 text-[11px] text-danger bg-danger-soft rounded-[3px] px-2.5 py-1.5">
                 <AlertTriangle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 <span>Límite oficial recomendado: máximo 3 desventajas.</span>
               </div>
@@ -548,7 +548,7 @@ export function AdvantageBrowserPanel({
                               type="button"
                               onClick={() => setSelectedVariantName(v.nombre)}
                               className={cn(
-                                'px-2.5 py-1 rounded-lg border text-xs cursor-pointer transition-[background-color,border-color,color] duration-120',
+                                'px-2.5 py-1 rounded-[3px] border text-xs cursor-pointer transition-[background-color,border-color,color] duration-120',
                                 chosen
                                   ? 'border-primary bg-primary-soft text-primary font-semibold'
                                   : 'border-border bg-surface-elevated text-foreground hover:border-border-strong',

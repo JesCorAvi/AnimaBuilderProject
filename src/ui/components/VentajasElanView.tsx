@@ -52,11 +52,11 @@ export function VentajasElanView({
   });
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<Star className="h-5 w-5 text-primary" aria-hidden="true" />}
+        icon={<Star className="h-4 w-4 text-brass" aria-hidden="true" />}
         title="Elan"
-        subtitle="Hoja Elan — paneles duales con modificadores (<50 / >50 / Penalizadores) y tabla de poderes adquiridos"
+        meta={`${sheet.elan.entradas.length} afinidad${sheet.elan.entradas.length === 1 ? '' : 'es'} · ${acquiredGifts.length} dones`}
         actions={
           <Button size="sm" onClick={() => setDeityPickerOpen(true)}>
             <Plus className="h-3.5 w-3.5" aria-hidden="true" />
@@ -152,7 +152,7 @@ export function VentajasElanView({
                     {/* Modificadores Elan: <50 | >50 | Penalizadores (`14_Elan.png`) */}
                     {(m50.length > 0 || p50.length > 0 || pen.length > 0) && (
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[11px]">
-                        <div className="rounded-lg border border-border p-2 space-y-1">
+                        <div className="rounded-[3px] border border-border p-2 space-y-1">
                           <div className="font-bold uppercase tracking-wide text-success text-[10px]">Elan &lt; 50</div>
                           {m50.map((it, i) => (
                             <div key={i} className="flex justify-between gap-1.5 border-b border-border/50 pb-0.5 last:border-b-0">
@@ -161,7 +161,7 @@ export function VentajasElanView({
                             </div>
                           ))}
                         </div>
-                        <div className="rounded-lg border border-border p-2 space-y-1">
+                        <div className="rounded-[3px] border border-border p-2 space-y-1">
                           <div className="font-bold uppercase tracking-wide text-primary text-[10px]">Elan &gt; 50</div>
                           {p50.map((it, i) => (
                             <div key={i} className="flex justify-between gap-1.5 border-b border-border/50 pb-0.5 last:border-b-0">
@@ -170,7 +170,7 @@ export function VentajasElanView({
                             </div>
                           ))}
                         </div>
-                        <div className="rounded-lg border border-border p-2 space-y-1">
+                        <div className="rounded-[3px] border border-border p-2 space-y-1">
                           <div className="font-bold uppercase tracking-wide text-danger text-[10px]">Penalizadores</div>
                           {pen.map((it, i) => (
                             <div key={i} className="flex justify-between gap-1.5 border-b border-border/50 pb-0.5 last:border-b-0">

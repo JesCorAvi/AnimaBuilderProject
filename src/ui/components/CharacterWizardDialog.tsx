@@ -89,7 +89,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
               key={label}
               type="button"
               onClick={() => setStep(i)}
-              className={`px-2.5 py-1 rounded-full text-xs font-medium cursor-pointer transition-colors ${
+              className={`px-2.5 py-1 rounded-[2px] text-xs font-medium cursor-pointer transition-colors ${
                 i === step
                   ? 'bg-primary text-primary-foreground'
                   : i < step
@@ -175,7 +175,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
 
         {step === 1 && (
           <div className="space-y-4">
-            <div className="flex items-center justify-between rounded-lg border border-border bg-surface-elevated px-3.5 py-2 text-xs">
+            <div className="flex items-center justify-between rounded-[3px] border border-border bg-surface-elevated px-3.5 py-2 text-xs">
               <span>Puntos invertidos (valor 10 cuesta +1 extra según <code>Principal!D10</code>)</span>
               <Badge variant={preview.char.statPointsUsed > 60 ? 'warning' : 'primary'}>
                 {preview.char.statPointsUsed} pts
@@ -185,7 +185,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
               {STAT_KEYS.map((key) => {
                 const st = preview.char.stats[key];
                 return (
-                  <div key={key} className="rounded-lg border border-border bg-surface-elevated p-3 space-y-1.5">
+                  <div key={key} className="rounded-[3px] border border-border bg-surface-elevated p-3 space-y-1.5">
                     <div className="flex items-center justify-between">
                       <span className="font-semibold text-xs text-foreground">{key}</span>
                       <Badge variant="neutral">Final {st.final}</Badge>
@@ -234,7 +234,7 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
 
         {step === 3 && (
           <div className="space-y-3 text-sm">
-            <div className="rounded-xl border border-border bg-surface-elevated p-4 space-y-2">
+            <div className="rounded-[3px] border border-border bg-surface-elevated p-4 space-y-2">
               <div className="flex items-center justify-between gap-2">
                 <h3 className="text-base font-semibold">{preview.resumen.nombre}</h3>
                 <Badge variant="primary">Nv {preview.resumen.nivelTexto}</Badge>
@@ -244,19 +244,19 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
                 {nephilim ? ` · ${nephilim}` : ''} — {preview.resumen.categoriasTexto}
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2 text-center">
-                <div className="rounded-lg bg-surface p-2 border border-border">
+                <div className="rounded-[3px] bg-surface p-2 border border-border">
                   <div className="text-[10px] text-muted uppercase">PD Totales</div>
                   <div className="font-semibold tabular-nums">{preview.dev.pdTotales}</div>
                 </div>
-                <div className="rounded-lg bg-surface p-2.5">
+                <div className="rounded-[3px] bg-surface p-2.5">
                   <div className="text-[10px] text-muted uppercase">PV</div>
                   <div className="font-semibold tabular-nums">{preview.char.pv.total}</div>
                 </div>
-                <div className="rounded-lg bg-surface p-2.5">
+                <div className="rounded-[3px] bg-surface p-2.5">
                   <div className="text-[10px] text-muted uppercase">Turno Nat.</div>
                   <div className="font-semibold tabular-nums">{preview.char.turnoNatural.total}</div>
                 </div>
-                <div className="rounded-lg bg-surface p-2.5">
+                <div className="rounded-[3px] bg-surface p-2.5">
                   <div className="text-[10px] text-muted uppercase">PC Libres</div>
                   <div className="font-semibold tabular-nums">{preview.pcResumen.libres}</div>
                 </div>

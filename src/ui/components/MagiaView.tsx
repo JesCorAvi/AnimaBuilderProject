@@ -146,11 +146,11 @@ export function MagiaView({
   };
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<Wand2 className="h-5 w-5 text-magic" aria-hidden="true" />}
+        icon={<Wand2 className="h-4 w-4 text-magic" aria-hidden="true" />}
         title="Místicos"
-        subtitle="Hojas Místicos, Metamagia (Arcana Shephirah), Sheele y Grimorio de 640 conjuros"
+        meta={`Zeón ${magic.zeonMax} · ACT ${magic.actFinal} · NvMag ${magic.nivelMagiaUsado}/${magic.nivelMagiaMax}`}
         actions={
           <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
             <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
@@ -174,7 +174,7 @@ export function MagiaView({
       {subTab === 'esfera' && (
         <div className="space-y-5">
           {!donActive && (
-            <div className="rounded-xl border border-danger/40 bg-danger-soft px-4 py-3 text-xs text-danger flex items-center gap-2">
+            <div className="rounded-[3px] border border-danger/40 bg-danger-soft px-4 py-3 text-xs text-danger flex items-center gap-2">
               <Lock className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>
                 <strong>Sin Don:</strong> necesitas la ventaja «Don» en la hoja Principal para acceder a vías mágicas, conjuros o metamagia (Místicos!C29).
@@ -186,7 +186,7 @@ export function MagiaView({
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
             <Card>
               <CardContent className="p-3.5 space-y-1.5">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Nivel de Magia</div>
+                <div className="text-[10px] font-bold uppercase tracking-[0.02em] text-magic">Nivel de Magia</div>
                 <div className="grid grid-cols-3 gap-1.5 text-center tabular-nums">
                   <div>
                     <div className="text-[10px] text-muted">Máx.</div>
@@ -213,7 +213,7 @@ export function MagiaView({
 
             <Card>
               <CardContent className="p-3.5 space-y-1">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Acumulación</div>
+                <div className="text-[10px] font-bold uppercase tracking-[0.02em] text-magic">Acumulación</div>
                 <div className="grid grid-cols-3 gap-1.5 text-center tabular-nums">
                   <div>
                     <div className="text-[10px] text-muted">Reg.</div>
@@ -233,7 +233,7 @@ export function MagiaView({
 
             <Card>
               <CardContent className="p-3.5 space-y-1">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Proyección Mágica</div>
+                <div className="text-[10px] font-bold uppercase tracking-[0.02em] text-magic">Proyección Mágica</div>
                 <div className="grid grid-cols-4 gap-1 text-center tabular-nums">
                   <div>
                     <div className="text-[9px] text-muted">Turno</div>
@@ -257,7 +257,7 @@ export function MagiaView({
 
             <Card>
               <CardContent className="p-3.5 space-y-1">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-magic">Zeón y Mant.</div>
+                <div className="text-[10px] font-bold uppercase tracking-[0.02em] text-magic">Zeón y Mant.</div>
                 <div className="grid grid-cols-3 gap-1.5 text-center tabular-nums">
                   <div className="col-span-2">
                     <div className="text-[10px] text-muted">Zeón Máximo</div>
@@ -398,30 +398,30 @@ export function MagiaView({
               </CardHeader>
               <CardContent className="p-4 space-y-3">
                 <div className="grid grid-cols-2 gap-2.5 text-center tabular-nums">
-                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
+                  <div className="rounded-[3px] bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Convocar</div>
                     <div className="text-xl font-bold mt-0.5">{magic.convocar}</div>
                   </div>
-                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
+                  <div className="rounded-[3px] bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Dominación</div>
                     <div className="text-xl font-bold mt-0.5">{magic.controlar}</div>
                   </div>
-                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
+                  <div className="rounded-[3px] bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Atadura</div>
                     <div className="text-xl font-bold mt-0.5">{magic.atar}</div>
                   </div>
-                  <div className="rounded-lg bg-surface-elevated/60 p-2.5">
+                  <div className="rounded-[3px] bg-surface-elevated/60 p-2.5">
                     <div className="text-[10px] uppercase font-semibold text-muted">Desconvocar</div>
                     <div className="text-xl font-bold mt-0.5">{magic.desconvocar}</div>
                   </div>
                 </div>
                 {sheet.misticos.especialidadConjurador === 'Invocador' && (
-                  <div className="rounded-lg bg-danger-soft px-3 py-2 text-[11px] text-danger">
+                  <div className="rounded-[3px] bg-danger-soft px-3 py-2 text-[11px] text-danger">
                     Invocador: No puede convocar criaturas (Místicos!N27).
                   </div>
                 )}
                 {sheet.misticos.especialidadConjurador === 'Elementalismo' && (
-                  <div className="rounded-lg bg-surface-elevated px-3 py-2 text-[11px] text-muted">
+                  <div className="rounded-[3px] bg-surface-elevated px-3 py-2 text-[11px] text-muted">
                     Elementalismo: +30 afines, -30 resto, -60 opuestos (Místicos!N27).
                   </div>
                 )}
@@ -550,9 +550,9 @@ export function MagiaView({
 
       {subTab === 'metamagia' && (
         <div className="space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-surface px-4 py-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-[3px] border border-border bg-surface px-4 py-2">
             <div className="text-xs text-muted">
-              <strong className="text-foreground">Árbol de Metamagia (Arcana Shephirah)</strong> — inicia en una esfera sin nivel y avanza solo a nodos conectados (Arcana Exxet pág. 22).
+              <strong className="font-display text-sm font-medium text-foreground">Arcana Shephirah</strong> — inicia en una esfera sin nivel y avanza solo a nodos conectados.
             </div>
             <ToggleSwitch
               label="Metamagia activa"
@@ -567,7 +567,7 @@ export function MagiaView({
       {subTab === 'sheele' && (
         <div className="space-y-4">
           {!donActive && (
-            <div className="rounded-lg border border-warning/40 bg-warning-soft px-3.5 py-2 text-xs text-warning">
+            <div className="rounded-[3px] border border-warning/40 bg-warning-soft px-3.5 py-2 text-xs text-warning">
               Aviso: vincular una Sheele normalmente requiere poseer «Don» (Sheele!H22).
             </div>
           )}
@@ -663,19 +663,19 @@ export function MagiaView({
                 </CardHeader>
                 <CardContent className="p-4 space-y-3">
                   <div className="grid grid-cols-2 gap-2.5 text-center tabular-nums">
-                    <div className="rounded-lg border border-border p-2.5">
+                    <div className="rounded-[3px] border border-border p-2.5">
                       <div className="text-[10px] uppercase font-semibold text-muted">PV</div>
                       <div className="text-2xl font-bold text-danger">{sheele.pv}</div>
                     </div>
-                    <div className="rounded-lg border border-border p-2.5">
+                    <div className="rounded-[3px] border border-border p-2.5">
                       <div className="text-[10px] uppercase font-semibold text-muted">Zeón Máx.</div>
                       <div className="text-2xl font-bold text-magic">{sheele.zeonMax}</div>
                     </div>
-                    <div className="rounded-lg border border-border p-2.5">
+                    <div className="rounded-[3px] border border-border p-2.5">
                       <div className="text-[10px] uppercase font-semibold text-muted">Regen.</div>
                       <div className="text-xl font-bold">{sheele.regeneracion}</div>
                     </div>
-                    <div className="rounded-lg border border-border p-2.5">
+                    <div className="rounded-[3px] border border-border p-2.5">
                       <div className="text-[10px] uppercase font-semibold text-muted">Presencia</div>
                       <div className="text-xl font-bold">{sheele.presencia}</div>
                     </div>
@@ -721,7 +721,7 @@ export function MagiaView({
                               },
                             }))
                           }
-                          className={`px-2 py-1 rounded-full border text-[11px] cursor-pointer ${
+                          className={`px-2 py-0.5 rounded-[2px] border text-[11px] cursor-pointer ${
                             active
                               ? 'border-magic bg-primary-soft text-magic font-semibold'
                               : 'border-border bg-surface text-muted hover:text-foreground'
@@ -798,7 +798,7 @@ export function MagiaView({
               type="button"
               onClick={() => setOnlyMyVias((v) => !v)}
               aria-pressed={onlyMyVias}
-              className={`h-8 px-2.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+              className={`h-8 px-2.5 rounded-[3px] border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
                 onlyMyVias
                   ? 'border-magic bg-primary-soft text-magic'
                   : 'border-border bg-surface text-muted hover:text-foreground'
@@ -810,7 +810,7 @@ export function MagiaView({
               type="button"
               onClick={() => setOnlyAvailSpells((v) => !v)}
               aria-pressed={onlyAvailSpells}
-              className={`h-8 px-2.5 rounded-lg border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
+              className={`h-8 px-2.5 rounded-[3px] border text-xs font-medium cursor-pointer transition-colors whitespace-nowrap ${
                 onlyAvailSpells
                   ? 'border-success bg-success-soft text-success'
                   : 'border-border bg-surface text-muted hover:text-foreground'
@@ -917,7 +917,7 @@ export function MagiaView({
                       <p className="text-sm text-foreground/95 leading-relaxed">
                         {selectedSpell.efecto || 'Sin descripción disponible.'}
                       </p>
-                      <div className="table-wrapper border border-border rounded-lg overflow-hidden bg-surface">
+                      <div className="table-wrapper border border-border rounded-[3px] overflow-hidden bg-surface">
                         <table className="anima-table text-xs">
                           <thead>
                             <tr>

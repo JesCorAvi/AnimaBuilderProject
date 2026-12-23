@@ -204,9 +204,9 @@ export function PDsUnifiedView({
             ))}
             <th className="text-right hidden sm:table-cell w-16">Base</th>
             <th className="text-right hidden md:table-cell w-16">Car.</th>
-            <th className="text-right hidden md:table-cell w-16">Cat.</th>
+            <th className="text-right hidden md:table-cell w-14">Cat.</th>
             <th className="text-right w-16">Total</th>
-            <th className="w-16 text-right">Det.</th>
+            <th className="w-8 text-right"><span className="sr-only">Editar</span></th>
           </tr>
         </thead>
         <tbody>
@@ -216,7 +216,7 @@ export function PDsUnifiedView({
                 <th
                   colSpan={cats.length + 7}
                   scope="colgroup"
-                  className="py-1.5 px-3 text-[10.5px] font-bold uppercase tracking-wider text-primary border-y border-border"
+                  className="py-1 px-3 text-[11px] font-semibold text-primary border-y border-border"
                 >
                   {subTitle}
                 </th>
@@ -260,19 +260,20 @@ export function PDsUnifiedView({
                     <td className="text-right text-xs text-muted tabular-nums hidden md:table-cell">
                       {p.bonoCat >= 0 ? `+${p.bonoCat}` : p.bonoCat}
                     </td>
-                    <td className="text-right font-bold text-sm text-primary tabular-nums">{p.total}</td>
+                    <td className="text-right font-semibold text-sm text-primary tabular-nums">
+                      <BreakdownTip title={label} breakdown={p.breakdown}>
+                        {p.total}
+                      </BreakdownTip>
+                    </td>
                     <td className="text-right">
-                      <div className="inline-flex items-center gap-0.5">
-                        <BreakdownTip title={label} breakdown={p.breakdown} />
-                        <button
-                          type="button"
-                          aria-label={`Editar especial de ${label}`}
-                          onClick={() => setEditingPrimary({ key, label })}
-                          className="inline-flex h-6 w-6 items-center justify-center rounded-md text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
-                        >
-                          <Pencil className="h-3 w-3" aria-hidden="true" />
-                        </button>
-                      </div>
+                      <button
+                        type="button"
+                        aria-label={`Editar especial de ${label}`}
+                        onClick={() => setEditingPrimary({ key, label })}
+                        className="inline-flex h-6 w-6 items-center justify-center rounded-[2px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
+                      >
+                        <Pencil className="h-3 w-3" aria-hidden="true" />
+                      </button>
                     </td>
                   </tr>
                 );
@@ -301,20 +302,20 @@ export function PDsUnifiedView({
   const totalBonosNovel = Object.values(sheet.bonoNovelSecundarias).reduce((a, b) => a + b, 0);
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <SectionTitle
         title="PDs"
-        subtitle="Orden exacto de la hoja PDs de Ficha Anima v8.7.0.xlsm — Habilidades Primarias (Combate/Ki, Místicas, Psíquicas) y, al final, Habilidades Secundarias con Múltiplos de Vida"
+        meta={`${dev.pdGastadosTotal} / ${dev.pdTotales} PD usados · Nivel ${dev.nivelTotal}`}
       />
 
       {/* Barra fija de anclas rápidas + límites visuales */}
-      <div className="sticky top-14 z-20 -mx-1 px-1 py-2.5 bg-background border-b border-border space-y-2.5">
-        <nav aria-label="Anclas de PDs" className="flex items-center gap-1.5 overflow-x-auto">
+      <div className="sticky top-12 z-20 -mx-1 px-1 py-2 bg-background border-b border-border space-y-2">
+        <nav aria-label="Anclas de PDs" className="flex items-center gap-1 overflow-x-auto">
           {ANCHORS.map((a) => (
             <a
               key={a.id}
               href={`#${a.id}`}
-              className="px-3 py-1 rounded-full bg-surface border border-border text-xs font-medium text-muted hover:text-primary hover:border-primary/40 whitespace-nowrap shrink-0 transition-colors"
+              className="px-2.5 py-1 rounded-[2px] bg-surface border border-border text-[11px] font-medium text-muted hover:text-primary hover:border-primary/40 whitespace-nowrap shrink-0 transition-colors"
             >
               {a.label}
             </a>
@@ -384,10 +385,10 @@ export function PDsUnifiedView({
           </Button>
         }
       >
-        <div className="p-5 space-y-4">
+        <div className="p-3.5 flex flex-col gap-3">
           <div className="divide-y divide-border">
             {sheet.categorias.map((cat, idx) => (
-              <div key={idx} className="py-2.5 flex flex-wrap items-center gap-3 first:pt-0 last:pb-0">
+              <div key={idx} className="py-2 flex flex-wrap items-center gap-2.5 first:pt-0 last:pb-0">
                 <Badge variant={idx === 0 ? 'primary' : 'neutral'}>Cat. {idx + 1}</Badge>
                 <Select
                   value={cat.nombre}
@@ -442,9 +443,11 @@ export function PDsUnifiedView({
             ))}
           </div>
 
-          <div className="pt-3 border-t border-border flex flex-wrap items-end justify-between gap-4">
-            <Field label="Límite Habilidades Primarias" className="w-full sm:w-64">
+          <div className="pt-2.5 border-t border-border flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2">
+              <span className="text-xs text-muted whitespace-nowrap">Límite primarias:</span>
               <Select
+                className="w-44 h-7 text-xs"
                 value={sheet.reglaLimitePrimarias}
                 onChange={(e) =>
                   updateActive((s) => ({
@@ -458,8 +461,8 @@ export function PDsUnifiedView({
                 <option value="MasConveniente">Más conveniente</option>
                 <option value="Individual">Individual</option>
               </Select>
-            </Field>
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-muted pb-1.5 tabular-nums">
+            </div>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted tabular-nums">
               <span>Nivel total: <strong className="text-foreground">{dev.nivelTotal}</strong></span>
               <span>Cambio de cat.: <strong className="text-foreground">{dev.pdMulticlase} PD</strong></span>
               <span>PDs base: <strong className="text-foreground">{dev.pdTotales}</strong></span>
@@ -471,19 +474,17 @@ export function PDsUnifiedView({
       {/* ================================================================= */}
       {/* APARTADO 1: HABILIDADES PRIMARIAS (Combate, Místicas, Psíquicas)  */}
       {/* ================================================================= */}
-      <div className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-primary/30 pb-1.5">
-          <div>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-primary">
-              1. Habilidades Primarias (Combate / Ki, Místicas y Psíquicas)
-            </h2>
-            <p className="text-[11px] text-muted">
-              Mismo orden que la hoja <code>PDs</code> de Ficha Anima v8.7.0.xlsm (filas 24–120)
-            </p>
-          </div>
-          <Badge variant="neutral" className="font-mono">
+      <div className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border-strong pb-1.5">
+          <h2 className="font-display text-base font-medium text-foreground">
+            1. Habilidades Primarias
+            <span className="font-sans text-[11px] font-normal text-muted ml-2">
+              Combate / Ki, Místicas y Psíquicas
+            </span>
+          </h2>
+          <span className="text-xs font-mono tabular-nums text-muted">
             {combatTotal + dev.pdPrimariasMagia + dev.pdPrimariasPsi} PD
-          </Badge>
+          </span>
         </div>
 
         {/* 1.1 Habilidades de Combate (incluye Base, Puntos de KI, Acumulación de KI, CM, Tablas, Artes Marciales y Ars Magnus) */}
@@ -509,7 +510,7 @@ export function PDsUnifiedView({
           {/* Subbloques Excel R43–R85: Tablas de Armas, Tablas de Estilos, Artes Marciales, Ars Magnus */}
           <div className="px-4 py-3 border-t border-border bg-surface-elevated/35 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
             <div className="space-y-1">
-              <div className="font-bold uppercase text-[10px] tracking-wider text-muted">
+              <div className="font-bold uppercase text-[10px] tracking-[0.02em] text-muted">
                 Tablas de Armas ({sheet.combate.tablasArmas.length})
               </div>
               <div className="text-foreground/85 truncate">
@@ -517,7 +518,7 @@ export function PDsUnifiedView({
               </div>
             </div>
             <div className="space-y-1">
-              <div className="font-bold uppercase text-[10px] tracking-wider text-muted">
+              <div className="font-bold uppercase text-[10px] tracking-[0.02em] text-muted">
                 Tablas de Estilos ({sheet.combate.tablasEstilo.length})
               </div>
               <div className="text-foreground/85 truncate">
@@ -525,7 +526,7 @@ export function PDsUnifiedView({
               </div>
             </div>
             <div className="space-y-1">
-              <div className="font-bold uppercase text-[10px] tracking-wider text-muted">
+              <div className="font-bold uppercase text-[10px] tracking-[0.02em] text-muted">
                 Artes Marciales ({sheet.combate.artesMarciales.length})
               </div>
               <div className="text-foreground/85 truncate">
@@ -534,7 +535,7 @@ export function PDsUnifiedView({
             </div>
             <div className="space-y-1 flex items-center justify-between gap-2">
               <div className="min-w-0">
-                <div className="font-bold uppercase text-[10px] tracking-wider text-muted">
+                <div className="font-bold uppercase text-[10px] tracking-[0.02em] text-muted">
                   Ars Magnus ({sheet.combate.arsMagnus.length})
                 </div>
                 <div className="text-foreground/85 truncate">
@@ -635,7 +636,7 @@ export function PDsUnifiedView({
             </Field>
             <div className="flex items-center justify-between gap-2 text-xs">
               <div className="min-w-0">
-                <div className="font-bold uppercase text-[10px] tracking-wider text-muted">
+                <div className="font-bold uppercase text-[10px] tracking-[0.02em] text-muted">
                   Patrones Mentales ({sheet.psiquicos.patronesMentales.length})
                 </div>
                 <div className="text-foreground/85 truncate">
@@ -660,19 +661,14 @@ export function PDsUnifiedView({
       {/* ================================================================= */}
       {/* APARTADO 2: HABILIDADES SECUNDARIAS (AL FINAL, filas 128–194)     */}
       {/* ================================================================= */}
-      <div className="space-y-4 pt-2">
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-primary/30 pb-1.5">
-          <div>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-primary">
-              2. Habilidades Secundarias y Múltiplos de Vida
-            </h2>
-            <p className="text-[11px] text-muted">
-              Al final de la hoja <code>PDs</code>, tal como en Ficha Anima v8.7.0.xlsm (filas 128–190)
-            </p>
-          </div>
-          <Badge variant="primary" className="font-mono">
+      <div className="space-y-3 pt-2">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border-strong pb-1.5">
+          <h2 className="font-display text-base font-medium text-foreground">
+            2. Habilidades Secundarias y Múltiplos de Vida
+          </h2>
+          <span className="text-xs font-mono tabular-nums text-primary font-semibold">
             {secondary.pdGastadosTotal + dev.pdMultiplosVida} PD
-          </Badge>
+          </span>
         </div>
 
         <CollapsibleSection
@@ -725,7 +721,7 @@ export function PDsUnifiedView({
                   <th className="text-center hidden xl:table-cell">Nov.</th>
                   <th className="text-right">Pen. Eq.</th>
                   <th className="text-right">Total</th>
-                  <th className="w-16 text-right">Det.</th>
+                  <th className="w-8 text-right"><span className="sr-only">Editar</span></th>
                 </tr>
               </thead>
               <tbody>
@@ -751,9 +747,9 @@ export function PDsUnifiedView({
                         <th
                           colSpan={cats.length + 8}
                           scope="colgroup"
-                          className="py-2 px-4 text-[11px] font-bold uppercase tracking-wider text-primary border-y border-border"
+                          className="!py-1 !px-3 text-[11px] font-semibold text-primary border-y border-border"
                         >
-                          {group} <span className="font-normal text-muted ml-1.5">({items.length})</span>
+                          {group} <span className="font-normal text-muted ml-1 tabular-nums">({items.length})</span>
                         </th>
                       </tr>
                       {items.map((sk) => {
@@ -802,21 +798,20 @@ export function PDsUnifiedView({
                             <td className="text-right text-xs tabular-nums text-warning">
                               {sk.penalizadorEquipo !== 0 ? sk.penalizadorEquipo : '—'}
                             </td>
-                            <td className="text-right font-bold text-sm text-primary tabular-nums">
-                              {sk.total}
+                            <td className="text-right font-semibold text-sm text-primary tabular-nums">
+                              <BreakdownTip title={sk.nombre} breakdown={sk.breakdown}>
+                                {sk.total}
+                              </BreakdownTip>
                             </td>
                             <td className="text-right">
-                              <div className="inline-flex items-center gap-0.5">
-                                <BreakdownTip title={sk.nombre} breakdown={sk.breakdown} />
-                                <button
-                                  type="button"
-                                  aria-label={`Editar opciones de ${sk.nombre}`}
-                                  onClick={() => setEditingSecName(sk.nombre)}
-                                  className="inline-flex h-6 w-6 items-center justify-center rounded-md text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
-                                >
-                                  <Pencil className="h-3 w-3" aria-hidden="true" />
-                                </button>
-                              </div>
+                              <button
+                                type="button"
+                                aria-label={`Editar opciones de ${sk.nombre}`}
+                                onClick={() => setEditingSecName(sk.nombre)}
+                                className="inline-flex h-6 w-6 items-center justify-center rounded-[2px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
+                              >
+                                <Pencil className="h-3 w-3" aria-hidden="true" />
+                              </button>
                             </td>
                           </tr>
                         );
@@ -831,22 +826,22 @@ export function PDsUnifiedView({
           {/* Pie exacto Excel R185–R194: Mejora Natural + Múltiplos de Vida + Totales */}
           <div id="pds-multiplos-vida" className="border-t border-border bg-surface-elevated/45 p-4 space-y-3 scroll-anchor">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
-              <div className="rounded-lg border border-border bg-surface px-3 py-2 flex items-center justify-between">
+              <div className="rounded-[3px] border border-border bg-surface px-3 py-2 flex items-center justify-between">
                 <span className="text-muted">Nº Bonos Naturales asignados</span>
                 <strong className="font-mono tabular-nums">{totalBonosNat}</strong>
               </div>
-              <div className="rounded-lg border border-border bg-surface px-3 py-2 flex items-center justify-between">
+              <div className="rounded-[3px] border border-border bg-surface px-3 py-2 flex items-center justify-between">
                 <span className="text-muted">Nº Habilidades Naturales asignadas</span>
                 <strong className="font-mono tabular-nums">{totalHabNat}</strong>
               </div>
-              <div className="rounded-lg border border-border bg-surface px-3 py-2 flex items-center justify-between">
+              <div className="rounded-[3px] border border-border bg-surface px-3 py-2 flex items-center justify-between">
                 <span className="text-muted">Bonos de Novel asignados</span>
                 <strong className="font-mono tabular-nums">{totalBonosNovel}</strong>
               </div>
             </div>
 
             {/* PDs!R188: PVs — Múltiplos de Vida por categoría */}
-            <div className="rounded-lg border border-border bg-surface p-3 flex flex-wrap items-center justify-between gap-3">
+            <div className="rounded-[3px] border border-border bg-surface p-3 flex flex-wrap items-center justify-between gap-3">
               <div className="text-xs">
                 <strong className="text-foreground">PVs · Múltiplos de Vida</strong>
                 <span className="text-muted ml-2">Coste total: {dev.pdMultiplosVida} PD</span>

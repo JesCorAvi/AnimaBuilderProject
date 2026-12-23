@@ -21,7 +21,7 @@ export function DisclaimerDialog({ open, onClose }: { open: boolean; onClose: ()
           los manuales oficiales de referencia exclusivamente con fines informativos para facilitar la consulta durante
           la partida.
         </p>
-        <div className="rounded-lg border border-border bg-surface-elevated p-3 text-xs space-y-1">
+        <div className="rounded-[3px] border border-border bg-surface-elevated p-3 text-xs space-y-1">
           <div className="font-semibold text-foreground">Privacidad y almacenamiento</div>
           <p className="text-muted">
             Tus personajes se guardan únicamente en la base de datos local del navegador (<code>IndexedDB</code>). No se

@@ -49,10 +49,10 @@ export function ModoPartidaView({
   const firstWeapon = computed.combat.armas[0];
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <SectionTitle
         title="Modo Partida"
-        subtitle="Controles rápidos en mesa sincronizados con fatiga real y tirador d100 abierto de Anima"
+        meta="Controles en mesa y d100 abierto"
         actions={
           <Button
             variant="outline"
@@ -162,57 +162,58 @@ export function ModoPartidaView({
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Dices className="h-4 w-4 text-primary" aria-hidden="true" />
-                Ataques, Defensas y Proyecciones (clic para tirar d100 abierto)
+                Ataques, Defensas y Proyecciones
               </CardTitle>
+              <span className="text-[11px] text-muted">d100 abierto</span>
             </CardHeader>
-            <CardContent className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <CardContent className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
               <button
                 type="button"
                 onClick={() => rollAnimaDice('Iniciativa', firstWeapon ? firstWeapon.turnoFinal : computed.combat.sinArmas.turno)}
-                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                className="rounded-[2px] border border-border p-2.5 text-left hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                <div className="text-[11px] font-semibold uppercase text-muted">Turno</div>
-                <div className="text-2xl font-bold tabular-nums">{firstWeapon ? firstWeapon.turnoFinal : computed.combat.sinArmas.turno}</div>
+                <div className="text-[11px] text-muted">Turno</div>
+                <div className="text-xl font-semibold tabular-nums">{firstWeapon ? firstWeapon.turnoFinal : computed.combat.sinArmas.turno}</div>
               </button>
               <button
                 type="button"
                 onClick={() => rollAnimaDice('Ataque', firstWeapon ? firstWeapon.haFinal : computed.combat.sinArmas.ha)}
-                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                className="rounded-[2px] border border-border p-2.5 text-left hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                <div className="text-[11px] font-semibold uppercase text-muted">Ataque</div>
-                <div className="text-2xl font-bold text-primary tabular-nums">{firstWeapon ? firstWeapon.haFinal : computed.combat.sinArmas.ha}</div>
+                <div className="text-[11px] text-muted">Ataque</div>
+                <div className="text-xl font-semibold text-primary tabular-nums">{firstWeapon ? firstWeapon.haFinal : computed.combat.sinArmas.ha}</div>
               </button>
               <button
                 type="button"
                 onClick={() => rollAnimaDice('Defensa', firstWeapon ? firstWeapon.hdFinal : computed.combat.sinArmas.hd)}
-                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                className="rounded-[2px] border border-border p-2.5 text-left hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                <div className="text-[11px] font-semibold uppercase text-muted">Defensa</div>
-                <div className="text-2xl font-bold tabular-nums">{firstWeapon ? firstWeapon.hdFinal : computed.combat.sinArmas.hd}</div>
+                <div className="text-[11px] text-muted">Defensa</div>
+                <div className="text-xl font-semibold tabular-nums">{firstWeapon ? firstWeapon.hdFinal : computed.combat.sinArmas.hd}</div>
               </button>
               <button
                 type="button"
                 onClick={() => rollAnimaDice('Proy. Mágica', computed.magic.proyMagOfensiva)}
-                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                className="rounded-[2px] border border-border p-2.5 text-left hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                <div className="text-[11px] font-semibold uppercase text-magic">Proy. Mágica</div>
-                <div className="text-2xl font-bold text-magic tabular-nums">{computed.magic.proyMagOfensiva}</div>
+                <div className="text-[11px] text-magic">Proy. Mágica</div>
+                <div className="text-xl font-semibold text-magic tabular-nums">{computed.magic.proyMagOfensiva}</div>
               </button>
               <button
                 type="button"
                 onClick={() => rollAnimaDice('Proy. Psíquica', computed.psychic.proyPsiOfensiva)}
-                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                className="rounded-[2px] border border-border p-2.5 text-left hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                <div className="text-[11px] font-semibold uppercase text-psychic">Proy. Psíquica</div>
-                <div className="text-2xl font-bold text-psychic tabular-nums">{computed.psychic.proyPsiOfensiva}</div>
+                <div className="text-[11px] text-psychic">Proy. Psíquica</div>
+                <div className="text-xl font-semibold text-psychic tabular-nums">{computed.psychic.proyPsiOfensiva}</div>
               </button>
               <button
                 type="button"
                 onClick={() => rollAnimaDice('d100 puro', 0)}
-                className="rounded-lg border border-border p-3 text-left hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                className="rounded-[2px] border border-border p-2.5 text-left hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
               >
-                <div className="text-[11px] font-semibold uppercase text-muted">Dado libre</div>
-                <div className="text-2xl font-bold tabular-nums">d100</div>
+                <div className="text-[11px] text-muted">Dado libre</div>
+                <div className="text-xl font-semibold tabular-nums">d100</div>
               </button>
             </CardContent>
           </Card>
@@ -221,7 +222,7 @@ export function ModoPartidaView({
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Shield className="h-4 w-4 text-primary" aria-hidden="true" />
-                Resistencias rápidas (clic para tirar)
+                Resistencias rápidas
               </CardTitle>
             </CardHeader>
             <CardContent className="grid grid-cols-5 gap-2">
@@ -230,10 +231,10 @@ export function ModoPartidaView({
                   key={rk}
                   type="button"
                   onClick={() => rollAnimaDice(rk, computed.char.resistencias[rk].total)}
-                  className="rounded-lg border border-border p-2.5 text-center hover:border-primary/60 hover:bg-surface-elevated cursor-pointer transition-colors"
+                  className="rounded-[2px] border border-border p-2 text-center hover:border-primary hover:bg-surface-elevated cursor-pointer transition-colors"
                 >
-                  <div className="text-[11px] font-semibold text-muted">{rk}</div>
-                  <div className="text-lg font-bold tabular-nums">{computed.char.resistencias[rk].total}</div>
+                  <div className="text-[11px] font-mono text-muted">{rk}</div>
+                  <div className="text-lg font-semibold tabular-nums">{computed.char.resistencias[rk].total}</div>
                 </button>
               ))}
             </CardContent>

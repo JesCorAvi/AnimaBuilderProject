@@ -33,11 +33,11 @@ export function InventarioView({
   const overloaded = totalWeight > computed.char.pesoNatural;
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <SectionTitle
-        icon={<Backpack className="h-5 w-5 text-primary" aria-hidden="true" />}
+        icon={<Backpack className="h-4 w-4 text-primary" aria-hidden="true" />}
         title="Equipo e Inventario"
-        subtitle="Hoja General — control de monedas, carga transportada y capacidad máxima por Fuerza"
+        meta={`${totalWeight.toFixed(1)} / ${computed.char.pesoNatural} kg`}
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

@@ -150,12 +150,12 @@ export function MetamagiaTreeSvg({
             ariaLabel="Árbol de Metamagia Arcana Shephirah (68 esferas)"
             className="h-[320px] sm:h-[560px]"
             toolbarLeft={
-              <span className="text-xs font-semibold text-foreground">
+              <span className="font-display text-[13px] font-medium text-foreground">
                 Arcana Shephirah — 68 esferas (geometría exacta Excel 11 columnas)
               </span>
             }
           >
-            {/* Conectores SVG ortogonales/limpios */}
+            {/* Conectores SVG tipo grabado de grimorio (tinta / bronce / rama) */}
             <svg width={CANVAS_W} height={CANVAS_H} className="absolute inset-0 pointer-events-none" aria-hidden="true">
               {UNIQUE_EDGES.map(({ key, a, b }) => {
                 const pa = nodePos(a);
@@ -163,9 +163,8 @@ export function MetamagiaTreeSvg({
                 const aOn = activeIds.has(a.nodeId);
                 const bOn = activeIds.has(b.nodeId);
                 const reach = aOn || bOn;
-                const stroke = aOn && bOn ? 'var(--magic-col)' : reach ? 'var(--success)' : 'var(--border-strong-col)';
-                const strokeOpacity = aOn && bOn ? 0.95 : reach ? 0.72 : 0.45;
-                // Enrutamiento ortogonal cuando no comparten fila ni columna, o recto cuando están alineados
+                const stroke = aOn && bOn ? 'var(--primary)' : reach ? 'var(--brass)' : 'var(--border-strong-col)';
+                const strokeOpacity = aOn && bOn ? 0.95 : reach ? 0.8 : 0.55;
                 const d =
                   Math.abs(pa.cx - pb.cx) < 2 || Math.abs(pa.cy - pb.cy) < 2
                     ? `M ${pa.cx} ${pa.cy} L ${pb.cx} ${pb.cy}`
@@ -177,40 +176,40 @@ export function MetamagiaTreeSvg({
                     fill="none"
                     stroke={stroke}
                     strokeOpacity={strokeOpacity}
-                    strokeWidth={aOn && bOn ? 3 : reach ? 2 : 1.4}
+                    strokeWidth={aOn && bOn ? 2.8 : reach ? 1.9 : 1.25}
                     strokeLinejoin="round"
                   />
                 );
               })}
             </svg>
 
-            {/* Bloque central flotante: Nivel de Magia (Metamagia!P35:U37) */}
+            {/* Bloque central de Nivel de Magia — cartucho de grimorio */}
             <div
               style={{ left: CENTER_BOX.x, top: CENTER_BOX.y, width: CENTER_BOX.w, height: CENTER_BOX.h }}
-              className="absolute rounded-xl border border-magic/50 bg-surface px-3 py-2 flex flex-col justify-center items-center card-shadow"
+              className="absolute rounded-[3px] border border-brass/70 bg-surface px-3 py-2 flex flex-col justify-center items-center"
             >
-              <div className="text-[10px] font-bold uppercase tracking-wider text-magic mb-1">
+              <div className="font-display text-xs font-medium text-brass mb-1">
                 Nivel de Magia
               </div>
               <div className="grid grid-cols-3 gap-2 w-full text-center text-xs tabular-nums">
                 <div>
-                  <div className="text-[9px] text-muted uppercase">Máximo</div>
-                  <div className="font-bold text-foreground">{magic.nivelMagiaMax}</div>
+                  <div className="text-[10px] text-muted">Máximo</div>
+                  <div className="font-semibold text-foreground">{magic.nivelMagiaMax}</div>
                 </div>
                 <div>
-                  <div className="text-[9px] text-muted uppercase">Usado</div>
-                  <div className={`font-bold ${magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : 'text-foreground'}`}>
+                  <div className="text-[10px] text-muted">Usado</div>
+                  <div className={`font-semibold ${magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'text-danger' : 'text-foreground'}`}>
                     {magic.nivelMagiaUsado}
                   </div>
                 </div>
                 <div>
-                  <div className="text-[9px] text-muted uppercase">Metamagia</div>
-                  <div className="font-bold text-magic">{magic.nivelMagiaMetamagia}</div>
+                  <div className="text-[10px] text-muted">Metamagia</div>
+                  <div className="font-semibold text-magic">{magic.nivelMagiaMetamagia}</div>
                 </div>
               </div>
             </div>
 
-            {/* 68 Nodos exactos con `data-meta-id` conservado para E2E */}
+            {/* 68 esferas con `data-meta-id` conservado */}
             {METAMAGIC_GRAPH.map((node) => {
               const { x, y } = nodePos(node);
               const isActive = activeIds.has(node.nodeId);
@@ -224,9 +223,9 @@ export function MetamagiaTreeSvg({
                 !(hideLowerLvl && computed.dev.nivelTotal >= node.nivelArquetipo);
 
               const borderCol = isActive
-                ? 'var(--magic-col)'
+                ? 'var(--primary)'
                 : isSelected
-                  ? 'var(--primary)'
+                  ? 'var(--brass)'
                   : isAvail
                     ? 'var(--success)'
                     : 'var(--border-col)';
@@ -250,29 +249,29 @@ export function MetamagiaTreeSvg({
                     height: NODE_H,
                     borderColor: borderCol,
                   }}
-                  className={`absolute rounded-lg border px-2 py-1 text-left flex flex-col justify-between transition-shadow ${
+                  className={`absolute rounded-[2px] border px-2 py-1 text-left flex flex-col justify-between transition-[border-color,background-color] duration-120 ${
                     isActive
-                      ? 'bg-magic/12 text-foreground shadow-sm'
+                      ? 'bg-primary-soft text-foreground'
                       : isAvail
                         ? 'bg-surface hover:bg-success-soft/60 text-foreground cursor-pointer'
-                        : 'bg-surface-elevated/90 text-muted cursor-not-allowed'
-                  } ${isSelected ? 'ring-2 ring-primary/50 z-10' : ''} ${
+                        : 'bg-surface-elevated text-muted cursor-not-allowed'
+                  } ${isSelected ? 'ring-1 ring-brass z-10' : ''} ${
                     !matchSearch || dimForAvail ? 'opacity-20' : ''
                   }`}
                   title={`${node.nombre} · ${node.costeNivel} NM${node.nivelArquetipo ? ` · Nv ${node.nivelArquetipo}` : ' · Inicio'}`}
                 >
                   <div className="flex items-start justify-between gap-1">
-                    <span className="text-[10.5px] font-semibold leading-tight line-clamp-2 min-w-0">
+                    <span className="text-[10.5px] font-medium leading-tight line-clamp-2 min-w-0">
                       {node.nombre}
                     </span>
-                    <span className="shrink-0 font-mono text-[9.5px] font-bold px-1 rounded border border-border bg-surface/90 text-magic tabular-nums">
+                    <span className="shrink-0 font-mono text-[9.5px] font-semibold px-1 rounded-[1px] border border-border bg-background/85 text-magic tabular-nums">
                       {node.costeNivel}
                     </span>
                   </div>
                   <div className="flex items-center justify-between text-[9px]">
                     <span className="inline-flex items-center gap-0.5 text-muted">
                       {isActive ? (
-                        <span className="text-magic font-semibold inline-flex items-center gap-0.5">
+                        <span className="text-primary font-semibold inline-flex items-center gap-0.5">
                           <Check className="h-2.5 w-2.5" aria-hidden="true" /> Activa
                         </span>
                       ) : !isAvail ? (
@@ -286,7 +285,7 @@ export function MetamagiaTreeSvg({
                       )}
                     </span>
                     {showLvlBadge && (
-                      <span className="px-1 rounded bg-foreground text-background font-semibold tabular-nums">
+                      <span className="px-1 rounded-[1px] bg-foreground text-background font-semibold tabular-nums">
                         Nv {node.nivelArquetipo}
                       </span>
                     )}
@@ -298,12 +297,12 @@ export function MetamagiaTreeSvg({
         </div>
 
         {/* Inspector lateral */}
-        <div className="xl:col-span-3 rounded-xl border border-border bg-surface p-4 space-y-3">
+        <div className="xl:col-span-3 rounded-[3px] border border-border bg-surface p-4 space-y-3">
           {selectedNode ? (
             <>
               <div className="space-y-1">
                 <div className="flex items-start justify-between gap-2">
-                  <h3 className="text-sm font-bold text-foreground leading-snug">{selectedNode.nombre}</h3>
+                  <h3 className="font-display text-base font-medium text-foreground leading-snug">{selectedNode.nombre}</h3>
                   <Badge variant="magic" className="font-mono shrink-0">
                     {selectedNode.costeNivel} NM
                   </Badge>
@@ -343,7 +342,7 @@ export function MetamagiaTreeSvg({
               </div>
             </>
           ) : (
-            <p className="text-xs text-muted">Pasa el cursor o pulsa una esfera para inspeccionarla.</p>
+            <p className="text-xs text-muted">Selecciona una esfera para inspeccionarla.</p>
           )}
         </div>
       </div>

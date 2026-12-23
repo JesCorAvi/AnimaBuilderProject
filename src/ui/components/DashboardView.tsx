@@ -17,7 +17,7 @@ import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
 import { pluralEs } from '@/ui/lib/formatSource';
 import { XlsmImportDialog } from '@/ui/components/XlsmImportDialog';
-import { Badge, Button, Card, CardContent, Input } from '@/ui/primitives/ui';
+import { Button, Card, CardContent, Input } from '@/ui/primitives/ui';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 
 function triggerDownload(filename: string, content: string) {
@@ -155,31 +155,30 @@ export function DashboardView() {
       {isDragging && (
         <div
           aria-live="polite"
-          className="pointer-events-none fixed inset-4 z-50 rounded-2xl border-2 border-dashed border-primary bg-surface/95 flex flex-col items-center justify-center gap-2 text-center shadow-md"
+          className="pointer-events-none fixed inset-4 z-50 rounded-[4px] border-2 border-dashed border-primary bg-surface/95 flex flex-col items-center justify-center gap-2 text-center"
         >
-          <FileSpreadsheet className="h-10 w-10 text-primary" aria-hidden="true" />
-          <p className="text-lg font-bold text-foreground">
+          <FileSpreadsheet className="h-9 w-9 text-primary" aria-hidden="true" />
+          <p className="font-display text-xl font-medium text-foreground">
             Suelta aquí tu ficha de Anima
           </p>
-          <p className="text-sm text-muted">
+          <p className="text-xs text-muted">
             Compatible con Excel (<code>.xlsm</code> / <code>.xlsx</code>) y copias <code>.json</code>
           </p>
         </div>
       )}
 
-      {/* Cabecera estilo Nivel20 */}
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+      {/* Cabecera editorial compacta */}
+      <div className="flex flex-wrap items-end justify-between gap-3 pb-3 border-b border-border">
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <h1 className="font-display text-[1.85rem] font-medium tracking-[-0.02em] text-foreground leading-none">
             Mis Personajes
           </h1>
-          <p className="text-sm text-muted mt-1">
+          <span className="text-xs text-muted">
             {pluralEs(characters.length, 'ficha guardada', 'fichas guardadas')} · Arrastra{' '}
-            <span className="font-mono text-xs">.xlsm</span> o <span className="font-mono text-xs">.json</span>{' '}
-            · Paridad <span className="font-mono text-xs">v8.7.0</span>
-          </p>
+            <span className="font-mono">.xlsm</span> o <span className="font-mono">.json</span>
+          </span>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-1.5">
           <input
             ref={xlsmRef}
             type="file"
@@ -198,27 +197,27 @@ export function DashboardView() {
           />
           <Button
             variant="outline"
-            size="md"
+            size="sm"
             disabled={xlsmLoading}
             onClick={() => xlsmRef.current?.click()}
           >
-            <FileSpreadsheet className="h-4 w-4" aria-hidden="true" />
+            <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
             {xlsmLoading ? 'Leyendo Excel…' : 'Importar Excel (.xlsm)'}
           </Button>
-          <Button variant="outline" size="md" onClick={() => fileRef.current?.click()}>
-            <Upload className="h-4 w-4" aria-hidden="true" />
+          <Button variant="outline" size="sm" onClick={() => fileRef.current?.click()}>
+            <Upload className="h-3.5 w-3.5" aria-hidden="true" />
             Importar JSON
           </Button>
           <Button
             variant="secondary"
-            size="md"
+            size="sm"
             onClick={() => void createCharacter(createBlankCharacter(), 'principal')}
           >
-            <Plus className="h-4 w-4" aria-hidden="true" />
+            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
             Ficha en blanco
           </Button>
-          <Button size="md" onClick={() => setWizardOpen(true)}>
-            <Wand2 className="h-4 w-4" aria-hidden="true" />
+          <Button size="sm" onClick={() => setWizardOpen(true)}>
+            <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
             Nuevo personaje
           </Button>
         </div>
@@ -227,124 +226,124 @@ export function DashboardView() {
       {importError && (
         <div
           role="alert"
-          className="rounded-xl border border-danger/30 bg-danger-soft px-4 py-3 text-sm text-danger"
+          className="rounded-[3px] border border-danger/35 bg-danger-soft px-3.5 py-2.5 text-xs text-danger"
         >
           No se pudo importar la ficha: {importError}
         </div>
       )}
 
-      {/* Buscador + Presets discretos */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      {/* Buscador + ejemplos rápidos */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
         <div className="relative flex-1 min-w-60 max-w-md">
           <Search
-            className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+            className="h-3.5 w-3.5 text-muted absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none"
             aria-hidden="true"
           />
           <Input
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Buscar por nombre, raza, categoría o campaña..."
-            className="pl-9 bg-surface"
+            placeholder="Buscar por nombre, raza, categoría o campaña…"
+            className="pl-8 bg-surface"
             aria-label="Buscar personajes"
           />
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-xs text-muted hidden sm:inline">Ejemplos rápidos:</span>
+        <div className="flex items-center gap-1.5">
+          <span className="text-[11px] text-muted hidden sm:inline mr-1">Ejemplos:</span>
           <Button
-            variant="ghost"
+            variant="outline"
             size="sm"
             onClick={() => {
               const presets = createStarterPresets();
               void createCharacter(presets[0], 'principal');
             }}
           >
-            <Swords className="h-3.5 w-3.5" aria-hidden="true" />
+            <Swords className="h-3 w-3" aria-hidden="true" />
             Guerrero
           </Button>
           <Button
-            variant="ghost"
+            variant="outline"
             size="sm"
             onClick={() => {
               const presets = createStarterPresets();
               void createCharacter(presets[1], 'principal');
             }}
           >
-            <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+            <Sparkles className="h-3 w-3" aria-hidden="true" />
             Hechicera
           </Button>
         </div>
       </div>
 
-      {/* Cuadrícula respirable de tarjetas */}
+      {/* Cuadrícula editorial densa */}
       {filtered.length === 0 ? (
         <Card>
-          <CardContent className="py-16 text-center space-y-4">
+          <CardContent className="py-12 text-center space-y-3">
             <p className="text-sm text-muted">No se encontraron personajes con ese criterio.</p>
             <Button onClick={() => setWizardOpen(true)}>
-              <Wand2 className="h-4 w-4" aria-hidden="true" />
+              <Wand2 className="h-3.5 w-3.5" aria-hidden="true" />
               Crear personaje guiado
             </Button>
           </CardContent>
         </Card>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
           {filtered.map((pj) => {
             const c = computeCached(pj);
             const isSelected = pj.id === activeId;
             return (
               <Card
                 key={pj.id}
-                className="group flex flex-col justify-between transition-[border-color,background-color] duration-150 hover:border-border-strong"
+                className="group flex flex-col transition-[border-color] duration-140 hover:border-border-strong"
               >
-                <CardContent className="p-5 space-y-4">
-                  {/* Avatar + título */}
-                  <div className="flex items-start gap-4">
+                <CardContent className="p-4 flex flex-col flex-1 gap-3">
+                  {/* Avatar + título tipográfico limpio */}
+                  <div className="flex items-start gap-3">
                     {pj.general.retratoDataUrl ? (
                       <img
                         src={pj.general.retratoDataUrl}
                         alt={`Retrato de ${pj.general.nombre}`}
-                        className="h-14 w-14 rounded-xl object-cover shrink-0 bg-surface-elevated"
+                        className="h-12 w-12 rounded-[2px] border border-border object-cover shrink-0 bg-surface-elevated"
                       />
                     ) : (
-                      <div className="h-14 w-14 rounded-xl bg-primary-soft text-primary flex items-center justify-center font-display text-xl font-bold shrink-0">
+                      <div className="h-12 w-12 rounded-[2px] border border-brass/50 bg-primary-soft text-primary flex items-center justify-center font-display text-xl font-medium shrink-0">
                         {(pj.general.nombre || '?').slice(0, 1).toUpperCase()}
                       </div>
                     )}
                     <div className="min-w-0 flex-1">
-                      <h2 className="text-base font-bold text-foreground truncate">
+                      <h2 className="font-display text-[1.12rem] font-medium text-foreground truncate leading-snug">
                         {c.resumen.nombre}
                       </h2>
-                      <p className="text-xs text-muted truncate mt-0.5">
+                      <p className="text-[11px] text-muted truncate">
                         {pj.general.raza}
-                        {pj.general.nephilim ? ` · ${pj.general.nephilim}` : ''}
+                        {pj.general.nephilim ? ` · ${pj.general.nephilim}` : ''} · {c.resumen.categoriasTexto} Nv {c.resumen.nivelTexto}
                       </p>
-                      <div className="flex flex-wrap items-center gap-1.5 mt-2">
-                        <Badge variant="primary">Nv {c.resumen.nivelTexto}</Badge>
-                        <span className="text-xs text-muted truncate">{c.resumen.categoriasTexto}</span>
-                        {isSelected && <Badge variant="neutral">Reciente</Badge>}
-                      </div>
+                      {isSelected && (
+                        <div className="text-[10.5px] text-primary font-medium mt-0.5">
+                          Abierta recientemente
+                        </div>
+                      )}
                     </div>
                   </div>
 
-                  {/* Línea limpia de estadísticas (sin sub-cajas con bordes) */}
-                  <dl className="grid grid-cols-4 gap-2 py-3 border-y border-border text-center">
+                  {/* Línea de estadísticas separadas por filete */}
+                  <dl className="grid grid-cols-4 gap-1 py-2 border-y border-border text-center tabular-nums">
                     <div>
-                      <dt className="text-[10px] font-semibold uppercase tracking-wide text-muted">PV</dt>
-                      <dd className="text-base font-bold tabular-nums text-danger mt-0.5">{c.char.pv.total}</dd>
+                      <dt className="text-[10px] text-muted">PV</dt>
+                      <dd className="text-sm font-semibold text-danger mt-0.5">{c.char.pv.total}</dd>
                     </div>
                     <div>
-                      <dt className="text-[10px] font-semibold uppercase tracking-wide text-muted">Turno</dt>
-                      <dd className="text-base font-bold tabular-nums text-foreground mt-0.5">{c.char.turnoNatural.total}</dd>
+                      <dt className="text-[10px] text-muted">Turno</dt>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">{c.char.turnoNatural.total}</dd>
                     </div>
                     <div>
-                      <dt className="text-[10px] font-semibold uppercase tracking-wide text-muted">HA</dt>
-                      <dd className="text-base font-bold tabular-nums text-foreground mt-0.5">{c.dev.primarias.HA.total}</dd>
+                      <dt className="text-[10px] text-muted">HA</dt>
+                      <dd className="text-sm font-semibold text-foreground mt-0.5">{c.dev.primarias.HA.total}</dd>
                     </div>
                     <div>
-                      <dt className="text-[10px] font-semibold uppercase tracking-wide text-muted">PDs</dt>
+                      <dt className="text-[10px] text-muted">PDs</dt>
                       <dd
-                        className={`text-base font-bold tabular-nums mt-0.5 ${
+                        className={`text-sm font-semibold mt-0.5 ${
                           c.dev.pdLibres < 0 ? 'text-danger' : 'text-success'
                         }`}
                       >
@@ -354,14 +353,14 @@ export function DashboardView() {
                   </dl>
 
                   {c.warnings.length > 0 && (
-                    <div className="text-xs text-warning font-medium">
-                      {pluralEs(c.warnings.length, 'aviso de reglas pendiente', 'avisos de reglas pendientes')}
+                    <div className="text-[11px] text-warning">
+                      {pluralEs(c.warnings.length, 'aviso de reglas', 'avisos de reglas')}
                     </div>
                   )}
 
                   {/* Acciones */}
-                  <div className="flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
+                  <div className="mt-auto flex items-center justify-between gap-2 pt-0.5">
+                    <div className="flex items-center gap-1.5">
                       <Button size="sm" onClick={() => selectCharacter(pj.id, 'principal')}>
                         Abrir
                       </Button>
@@ -370,7 +369,7 @@ export function DashboardView() {
                         variant="secondary"
                         onClick={() => selectCharacter(pj.id, 'partida')}
                       >
-                        <Play className="h-3.5 w-3.5" aria-hidden="true" />
+                        <Play className="h-3 w-3" aria-hidden="true" />
                         Partida
                       </Button>
                     </div>
