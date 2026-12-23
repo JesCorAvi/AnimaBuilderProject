@@ -65,9 +65,17 @@ function computeAdvantagePCs(sheet: CharacterSheet): {
     }
   }
   let legadosPC = 0;
+  const customLegacies = sheet.personalizacion?.legadosPers ?? [];
+  // Tablas!O236:O266: si Principal!Y24="No" (ajusteLegadosComoNivel=false), +1 PC por legado salvo Armas Naturales (2)
+  const noLevelAdj = sheet.ajusteLegadosComoNivel === false;
   for (const name of sheet.legados) {
     const def = ADVANTAGES_DATA.legadosDeSangre.find((l) => normText(l.nombre) === normText(name));
-    if (def) legadosPC += def.coste;
+    if (def) {
+      legadosPC += def.coste + (noLevelAdj && !def.sinRecargoPC ? 1 : 0);
+    } else {
+      const custom = customLegacies.find((c) => normText(c.nombre) === normText(name));
+      if (custom) legadosPC += custom.coste + (noLevelAdj ? 1 : 0);
+    }
   }
   let desventajasPC = 0;
   for (const name of sheet.desventajas) {

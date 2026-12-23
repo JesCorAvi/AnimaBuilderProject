@@ -18,7 +18,11 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
-import { AdvantageBrowserPanel } from '@/ui/components/AdvantageBrowserPanel';
+import {
+  AdvantageBrowserPanel,
+  type AdvantageBrowserTab,
+  type AdvantageSubSection,
+} from '@/ui/components/AdvantageBrowserPanel';
 import { AnimaDiamondRule, AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { ModalDialog } from '@/ui/primitives/Dialog';
@@ -71,26 +75,36 @@ export function PrincipalView({
   const [vitalsDrawerOpen, setVitalsDrawerOpen] = React.useState(false);
   const [resDrawerOpen, setResDrawerOpen] = React.useState(false);
   const [advPickerOpen, setAdvPickerOpen] = React.useState(false);
-  const [legacyPickerOpen, setLegacyPickerOpen] = React.useState(false);
+  const [advInitialTab, setAdvInitialTab] = React.useState<AdvantageBrowserTab>('ventajas');
+  const [advInitialSection, setAdvInitialSection] = React.useState<AdvantageSubSection>('Comunes');
   const [creaturePickerMode, setCreaturePickerMode] = React.useState<'esencial' | 'poder' | null>(null);
   const imgRef = React.useRef<HTMLInputElement>(null);
 
+  const openAdvantagesAt = (tab: AdvantageBrowserTab, section: AdvantageSubSection = 'Comunes') => {
+    setAdvInitialTab(tab);
+    setAdvInitialSection(section);
+    setAdvPickerOpen(true);
+  };
+
+  // Agrupación exacta fiel a `Principal!C35:J53` (Comunes, Don/Psíquicas, Trasfondo, Legados, Desventajas)
+  const categorizedVentajas = React.useMemo(() => {
+    const comunes: Array<{ name: string; idx: number }> = [];
+    const donPsi: Array<{ name: string; idx: number; tipo: string }> = [];
+    const trasfondo: Array<{ name: string; idx: number }> = [];
+    sheet.ventajas.forEach((name, idx) => {
+      const def = ADVANTAGES_DATA.ventajasYDesventajas.find(
+        (v) => !v.esDesventaja && v.nombre.trim().toLowerCase() === name.trim().toLowerCase(),
+      );
+      const tipo = def?.tipo ?? 'Comunes';
+      if (tipo === 'Don' || tipo === 'Psiquicos') donPsi.push({ name, idx, tipo });
+      else if (tipo === 'Trasfondo') trasfondo.push({ name, idx });
+      else comunes.push({ name, idx });
+    });
+    return { comunes, donPsi, trasfondo };
+  }, [sheet.ventajas]);
+
   const baseRaces = React.useMemo(() => RACES.filter((r) => !r.esNephilim), []);
   const nephilimRaces = React.useMemo(() => RACES.filter((r) => r.esNephilim), []);
-
-  const legacyItems = React.useMemo<CatalogItem[]>(
-    () =>
-      ADVANTAGES_DATA.legadosDeSangre.map((l) => ({
-        id: `${l.fila}-${l.nombre}`,
-        title: l.nombre,
-        group: 'Legados de Sangre',
-        metaBadge: `-${l.coste} PC`,
-        metaVariant: 'danger',
-        description: l.descripcion || 'Legado de sangre oficial.',
-        isAdded: sheet.legados.includes(l.nombre),
-      })),
-    [sheet.legados],
-  );
 
   const creatureItems = React.useMemo<CatalogItem[]>(() => {
     if (creaturePickerMode === 'esencial') {
@@ -492,7 +506,7 @@ export function PrincipalView({
             </div>
           </AnimaPlate>
 
-          {/* Puntos de Creación (cabecera con aire entre PC libres, + Legado y + Añadir) */}
+          {/* Puntos de Creación — calco exacto de `Principal!C34:J53` */}
           <AnimaPlate
             title="Puntos de Creación"
             right={
@@ -508,16 +522,9 @@ export function PrincipalView({
                 </span>
                 <button
                   type="button"
-                  onClick={() => setLegacyPickerOpen(true)}
-                  className="text-[11px] px-2 py-0.5 rounded-[2px] opacity-95 hover:opacity-100 cursor-pointer underline underline-offset-2"
-                >
-                  + Legado
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setAdvPickerOpen(true)}
+                  onClick={() => openAdvantagesAt('ventajas', 'Comunes')}
                   aria-label="Añadir ventaja / desv."
-                  title="Añadir ventaja o desventaja"
+                  title="Elegir ventajas, desventajas y legados de sangre"
                   className="text-[11px] font-semibold bg-surface text-foreground px-2.5 py-0.5 rounded-[2px] border border-brass cursor-pointer hover:opacity-90"
                 >
                   + Añadir
@@ -526,25 +533,32 @@ export function PrincipalView({
             }
           >
             <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border">
-              {/* Ventajas + Legados */}
-              <div className="p-2.5 space-y-2">
-                <div>
-                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5 mb-1">
-                    <span>Ventajas ({sheet.ventajas.length})</span>
-                    <span className="tabular-nums font-normal">Base {computed.pcResumen.base} PC</span>
+              {/* COLUMNA IZQUIERDA: Comunes (C35:F42) -> Don/Psíquicas (C43:F49) -> Desventajas (C50:F53) */}
+              <div className="flex flex-col divide-y divide-border">
+                {/* 1. Ventajas Comunes */}
+                <div className="p-2.5 space-y-1 flex-1">
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5">
+                    <span>Ventajas Comunes ({categorizedVentajas.comunes.length})</span>
+                    <button
+                      type="button"
+                      onClick={() => openAdvantagesAt('ventajas', 'Comunes')}
+                      className="text-[10.5px] font-medium text-primary hover:underline cursor-pointer"
+                    >
+                      + Comunes
+                    </button>
                   </div>
-                  {sheet.ventajas.length === 0 ? (
-                    <p className="text-xs text-muted py-1">Ninguna ventaja seleccionada.</p>
+                  {categorizedVentajas.comunes.length === 0 ? (
+                    <p className="text-[11px] text-muted/80 py-0.5 italic">Ninguna ventaja común.</p>
                   ) : (
-                    <ul className="divide-y divide-border/50">
-                      {sheet.ventajas.map((v, i) => (
-                        <li key={`${v}-${i}`} className="py-1 flex items-center justify-between gap-2 text-xs">
-                          <span className="truncate font-medium text-foreground">{v}</span>
+                    <ul className="divide-y divide-border/45">
+                      {categorizedVentajas.comunes.map(({ name, idx }) => (
+                        <li key={`vc-${name}-${idx}`} className="py-0.5 flex items-center justify-between gap-2 text-xs">
+                          <span className="truncate font-medium text-foreground">{name}</span>
                           <button
                             type="button"
-                            aria-label={`Quitar ventaja ${v}`}
+                            aria-label={`Quitar ventaja ${name}`}
                             onClick={() =>
-                              updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, idx) => idx !== i) }))
+                              updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, i) => i !== idx) }))
                             }
                             className="text-muted hover:text-danger cursor-pointer shrink-0"
                           >
@@ -556,24 +570,47 @@ export function PrincipalView({
                   )}
                 </div>
 
-                <div>
-                  <div className="text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5 mb-1">
-                    Legados de Sangre ({sheet.legados.length})
+                {/* 2. Ventajas de Don / Psíquicas */}
+                <div className="p-2.5 space-y-1 flex-1 bg-surface-elevated/25">
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5">
+                    <span>Ventajas: Don / Psíquicas ({categorizedVentajas.donPsi.length})</span>
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => openAdvantagesAt('ventajas', 'Don')}
+                        className="text-[10.5px] font-medium text-primary hover:underline cursor-pointer"
+                      >
+                        + Don
+                      </button>
+                      <span className="text-border-strong">·</span>
+                      <button
+                        type="button"
+                        onClick={() => openAdvantagesAt('ventajas', 'Psiquicos')}
+                        className="text-[10.5px] font-medium text-primary hover:underline cursor-pointer"
+                      >
+                        + Psi
+                      </button>
+                    </div>
                   </div>
-                  {sheet.legados.length === 0 ? (
-                    <p className="text-xs text-muted py-0.5">Sin legados.</p>
+                  {categorizedVentajas.donPsi.length === 0 ? (
+                    <p className="text-[11px] text-muted/80 py-0.5 italic">
+                      Sin ventajas sobrenaturales.
+                    </p>
                   ) : (
-                    <ul className="divide-y divide-border/50">
-                      {sheet.legados.map((l) => (
-                        <li key={l} className="py-1 flex items-center justify-between gap-2 text-xs italic text-foreground/90">
-                          <span className="truncate">{l}</span>
+                    <ul className="divide-y divide-border/45">
+                      {categorizedVentajas.donPsi.map(({ name, idx, tipo }) => (
+                        <li key={`vd-${name}-${idx}`} className="py-0.5 flex items-center justify-between gap-2 text-xs">
+                          <span className="truncate font-medium text-foreground">
+                            {name}{' '}
+                            <span className="text-[10px] font-normal text-muted">({tipo === 'Don' ? 'Don' : 'Psi'})</span>
+                          </span>
                           <button
                             type="button"
-                            aria-label={`Quitar legado ${l}`}
+                            aria-label={`Quitar ventaja ${name}`}
                             onClick={() =>
-                              updateActive((s) => ({ ...s, legados: s.legados.filter((x) => x !== l) }))
+                              updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, i) => i !== idx) }))
                             }
-                            className="text-muted hover:text-danger cursor-pointer shrink-0 not-italic"
+                            className="text-muted hover:text-danger cursor-pointer shrink-0"
                           >
                             <Trash2 className="h-3 w-3" aria-hidden="true" />
                           </button>
@@ -582,32 +619,76 @@ export function PrincipalView({
                     </ul>
                   )}
                 </div>
-              </div>
 
-              {/* Desventajas + Bonos a Características por nivel */}
-              <div className="p-2.5 flex flex-col justify-between gap-2">
+                {/* 3. Desventajas (C50:F53 — cabecera oscura como el Excel) */}
                 <div>
-                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5 mb-1">
-                    <span>Desventajas</span>
-                    <span className={`tabular-nums ${sheet.desventajas.length > 3 ? 'text-danger' : 'font-normal'}`}>
+                  <div className="flex items-center justify-between px-2.5 py-1 bg-surface-elevated border-b border-border/80 text-[11px] font-semibold">
+                    <button
+                      type="button"
+                      onClick={() => openAdvantagesAt('desventajas')}
+                      className="text-foreground hover:text-primary cursor-pointer"
+                    >
+                      Desventajas
+                    </button>
+                    <span className={`tabular-nums ${sheet.desventajas.length > 3 ? 'text-danger' : 'text-muted'}`}>
                       {sheet.desventajas.length}/3 (+{computed.pcResumen.desventajas} PC)
                     </span>
                   </div>
-                  {sheet.desventajas.length === 0 ? (
-                    <p className="text-xs text-muted py-1">Ninguna desventaja.</p>
+                  <div className="p-2.5">
+                    {sheet.desventajas.length === 0 ? (
+                      <p className="text-[11px] text-muted/80 italic">Ninguna desventaja.</p>
+                    ) : (
+                      <ul className="divide-y divide-border/45">
+                        {sheet.desventajas.map((v, i) => (
+                          <li key={`${v}-${i}`} className="py-0.5 flex items-center justify-between gap-2 text-xs">
+                            <span className="truncate text-foreground">{v}</span>
+                            <button
+                              type="button"
+                              aria-label={`Quitar desventaja ${v}`}
+                              onClick={() =>
+                                updateActive((s) => ({
+                                  ...s,
+                                  desventajas: s.desventajas.filter((_, idx) => idx !== i),
+                                }))
+                              }
+                              className="text-muted hover:text-danger cursor-pointer shrink-0"
+                            >
+                              <Trash2 className="h-3 w-3" aria-hidden="true" />
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </div>
+              </div>
+
+              {/* COLUMNA DERECHA: Trasfondo (G35:J40) -> Legados de Sangre (G41:J47) -> Bonos / PCs lib. / AGI..VOL (G48:J53) */}
+              <div className="flex flex-col divide-y divide-border">
+                {/* 1. Ventajas de Trasfondo */}
+                <div className="p-2.5 space-y-1 flex-1">
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5">
+                    <span>Ventajas de Trasfondo ({categorizedVentajas.trasfondo.length})</span>
+                    <button
+                      type="button"
+                      onClick={() => openAdvantagesAt('ventajas', 'Trasfondo')}
+                      className="text-[10.5px] font-medium text-primary hover:underline cursor-pointer"
+                    >
+                      + Trasfondo
+                    </button>
+                  </div>
+                  {categorizedVentajas.trasfondo.length === 0 ? (
+                    <p className="text-[11px] text-muted/80 py-0.5 italic">Sin ventajas de trasfondo.</p>
                   ) : (
-                    <ul className="divide-y divide-border/50">
-                      {sheet.desventajas.map((v, i) => (
-                        <li key={`${v}-${i}`} className="py-1 flex items-center justify-between gap-2 text-xs">
-                          <span className="truncate text-foreground">{v}</span>
+                    <ul className="divide-y divide-border/45">
+                      {categorizedVentajas.trasfondo.map(({ name, idx }) => (
+                        <li key={`vt-${name}-${idx}`} className="py-0.5 flex items-center justify-between gap-2 text-xs">
+                          <span className="truncate font-medium text-foreground">{name}</span>
                           <button
                             type="button"
-                            aria-label={`Quitar desventaja ${v}`}
+                            aria-label={`Quitar ventaja ${name}`}
                             onClick={() =>
-                              updateActive((s) => ({
-                                ...s,
-                                desventajas: s.desventajas.filter((_, idx) => idx !== i),
-                              }))
+                              updateActive((s) => ({ ...s, ventajas: s.ventajas.filter((_, i) => i !== idx) }))
                             }
                             className="text-muted hover:text-danger cursor-pointer shrink-0"
                           >
@@ -619,15 +700,92 @@ export function PrincipalView({
                   )}
                 </div>
 
-                <div className="pt-2 border-t border-border">
-                  <div className="flex items-center justify-between text-[10.5px] font-semibold text-muted mb-1">
-                    <span>Bonos a Características (+1/nv)</span>
-                    <span className="font-mono tabular-nums text-foreground">{bonoCaractTotal}</span>
+                {/* 2. Legados de Sangre (dentro del bloque de Puntos de Creación) */}
+                <div className="p-2.5 space-y-1 flex-1 bg-surface-elevated/25">
+                  <div className="flex items-center justify-between text-[11px] font-semibold text-muted border-b border-border/70 pb-0.5">
+                    <span className="inline-flex items-center gap-1.5">
+                      <span>Legados de Sangre ({sheet.legados.length})</span>
+                      {sheet.legados.length > 0 && !sheet.sinAjusteLegados && (
+                        <span className="tabular-nums font-medium text-danger text-[10.5px]">
+                          {sheet.ajusteLegadosComoNivel ? '+1 Nv' : '+1 PC c/u'}
+                        </span>
+                      )}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => openAdvantagesAt('ventajas', 'Legados')}
+                      className="text-[10.5px] font-medium text-danger hover:underline cursor-pointer"
+                    >
+                      + Legado
+                    </button>
                   </div>
-                    <div className="grid grid-cols-4 gap-x-2 gap-y-0.5 text-[11px] font-mono tabular-nums">
-                    {STAT_KEYS.map((k) => (
-                      <div key={k} className="flex justify-between border-b border-border/40">
-                        <span className="text-muted">{k}</span>
+                  {sheet.legados.length === 0 ? (
+                    <p className="text-[11px] text-muted/80 py-0.5 italic">Sin legados.</p>
+                  ) : (
+                    <ul className="divide-y divide-border/45">
+                      {sheet.legados.map((l) => {
+                        const def = ADVANTAGES_DATA.legadosDeSangre.find((x) => x.nombre === l);
+                        return (
+                          <li key={l} className="py-1 flex items-start justify-between gap-2 text-xs">
+                            <div className="min-w-0">
+                              <div className="italic font-medium text-foreground/95 truncate">{l}</div>
+                              {(def?.resumenEfectos || def?.descripcion) && (
+                                <div className="text-[10.5px] text-muted leading-snug line-clamp-2">
+                                  {def.resumenEfectos || def.descripcion}
+                                </div>
+                              )}
+                            </div>
+                            <button
+                              type="button"
+                              aria-label={`Quitar legado ${l}`}
+                              onClick={() =>
+                                updateActive((s) => ({ ...s, legados: s.legados.filter((x) => x !== l) }))
+                              }
+                              className="text-muted hover:text-danger cursor-pointer shrink-0 mt-0.5"
+                            >
+                              <Trash2 className="h-3 w-3" aria-hidden="true" />
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  )}
+                  {computed.char.recordatorioAfinidadElemental && (
+                    <div className="mt-1 text-[10.5px] italic text-danger border-t border-border/50 pt-1">
+                      {computed.char.recordatorioAfinidadElemental}
+                    </div>
+                  )}
+                </div>
+
+                {/* 3. Bonos a Características (J48), PCs liberalizados (J49) y AGI..VOL (G50:J53) */}
+                <div>
+                  <div className="flex items-center justify-between px-2.5 py-1 bg-surface-elevated border-b border-border/70 text-[11px] font-semibold">
+                    <span>Bonos a Características</span>
+                    <span
+                      className={`font-mono tabular-nums ${computed.char.bonosCaractDisponibles < 0 ? 'text-danger' : 'text-foreground'}`}
+                      title={`Asignados: ${bonoCaractTotal} · Disponibles (Principal!J48): ${computed.char.bonosCaractDisponibles}`}
+                    >
+                      {computed.char.bonosCaractDisponibles}
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between px-2.5 py-1 bg-surface-elevated/60 border-b border-border/70 text-[11px] font-semibold">
+                    <label htmlFor="pcs-liberalizados-input" className="cursor-pointer">
+                      PCs liberalizados
+                    </label>
+                    <input
+                      id="pcs-liberalizados-input"
+                      type="number"
+                      className="w-14 h-5 px-1 text-right font-mono text-[11px] tabular-nums bg-surface border border-border rounded-[2px] text-foreground"
+                      value={sheet.pcExtraManual}
+                      onChange={(e) =>
+                        updateActive((s) => ({ ...s, pcExtraManual: Number(e.target.value) || 0 }))
+                      }
+                    />
+                  </div>
+                  <div className="px-2.5 py-1.5 grid grid-cols-2 gap-x-4 gap-y-0.5 text-[11px] font-mono tabular-nums">
+                    {(['AGI', 'INT', 'CON', 'PER', 'DES', 'POD', 'FUE', 'VOL'] as StatKey[]).map((k) => (
+                      <div key={k} className="flex items-center justify-between border-b border-border/40">
+                        <span className="font-semibold text-foreground">{k}</span>
                         <span className={sheet.bonosCaractNivel[k] ? 'font-bold text-foreground' : 'text-muted/60'}>
                           {sheet.bonosCaractNivel[k] || '—'}
                         </span>
@@ -1024,9 +1182,14 @@ export function PrincipalView({
               onChange={(v) => updateActive((s) => ({ ...s, sinAjusteRaza: v }))}
             />
             <ToggleSwitch
-              label="Sin ajuste de legados"
+              label="Sin ajuste de legados (Personalización!L7)"
               checked={sheet.sinAjusteLegados}
               onChange={(v) => updateActive((s) => ({ ...s, sinAjusteLegados: v }))}
+            />
+            <ToggleSwitch
+              label="Legados: +1 Ajuste Nivel (No = +1 PC c/u, Y24)"
+              checked={sheet.ajusteLegadosComoNivel}
+              onChange={(v) => updateActive((s) => ({ ...s, ajusteLegadosComoNivel: v }))}
             />
             <ToggleSwitch
               label="Sin ajuste por Artefactos (Personalización!O6)"
@@ -1288,16 +1451,23 @@ export function PrincipalView({
         </div>
       </SlideOverDrawer>
 
-      {/* MODAL NIVEL20 / PATHBUILDER: Ventajas y Desventajas */}
+      {/* MODAL UNIFICADO: Ventajas (Comunes, Con Don, Psíquicas, Trasfondo, Legados) y Desventajas */}
       <ModalDialog
         open={advPickerOpen}
         onClose={() => setAdvPickerOpen(false)}
-        title="Ventajas y Desventajas (292)"
+        title="Ventajas y Desventajas"
         className="modal-dialog-wide"
       >
         <AdvantageBrowserPanel
           ventajas={sheet.ventajas}
           desventajas={sheet.desventajas}
+          legados={sheet.legados}
+          initialTab={advInitialTab}
+          initialSection={advInitialSection}
+          ajusteLegadosComoNivel={sheet.ajusteLegadosComoNivel}
+          onChangeAjusteLegadosComoNivel={(val) =>
+            updateActive((s) => ({ ...s, ajusteLegadosComoNivel: val }))
+          }
           sheet={sheet}
           computed={computed}
           pcBase={computed.pcResumen.base}
@@ -1317,24 +1487,16 @@ export function PrincipalView({
           onRemoveDesventaja={(idx) =>
             updateActive((s) => ({ ...s, desventajas: s.desventajas.filter((_, i) => i !== idx) }))
           }
+          onToggleLegado={(nombre) =>
+            updateActive((s) => ({
+              ...s,
+              legados: s.legados.includes(nombre)
+                ? s.legados.filter((x) => x !== nombre)
+                : [...s.legados, nombre],
+            }))
+          }
         />
       </ModalDialog>
-
-      {/* MODAL PATHBUILDER: Legados */}
-      <CatalogPickerModal
-        open={legacyPickerOpen}
-        onClose={() => setLegacyPickerOpen(false)}
-        title="Legados de Sangre (22)"
-        items={legacyItems}
-        onPick={(item) => {
-          updateActive((s) => ({
-            ...s,
-            legados: s.legados.includes(item.title)
-              ? s.legados.filter((x) => x !== item.title)
-              : [...s.legados, item.title],
-          }));
-        }}
-      />
 
       {/* MODAL PATHBUILDER: Criaturas */}
       <CatalogPickerModal

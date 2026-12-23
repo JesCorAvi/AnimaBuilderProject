@@ -392,6 +392,7 @@ export const CharacterSheetSchema = z.object({
   desplazamientoEspecial: z.string().default('Suelo'),
   sinAjusteRaza: z.boolean().default(false),
   sinAjusteLegados: z.boolean().default(false),
+  ajusteLegadosComoNivel: z.boolean().default(true), // Principal!Y24 ("Sí"=+1 Nivel, "No"=+1 PC por legado salvo Armas Naturales 2)
   sinAjusteArtefactos: z.boolean().default(false),
   sinAjustePDs: z.boolean().default(false),
   ajusteArtefactos: z.boolean().default(false),

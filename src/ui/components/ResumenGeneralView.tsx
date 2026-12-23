@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { BookOpen, Download, Printer, ScrollText } from 'lucide-react';
-import { CORE_TABLES } from '@/data';
+import { ADVANTAGES_DATA, CORE_TABLES } from '@/data';
 import { STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { InventarioView } from '@/ui/components/InventarioView';
@@ -165,9 +165,30 @@ export function ResumenGeneralView({
                     <div><strong>Psíquica:</strong> CV {computed.psychic.cvGastados}/{computed.psychic.cvFinal} · Pot. {computed.psychic.potencialPsi}</div>
                   )}
                   {sheet.preferencias.mostrarPoderes && (
-                    <div className="text-muted truncate">
-                      <strong className="text-foreground">Ventajas:</strong> {sheet.ventajas.join(', ') || '—'}
-                    </div>
+                    <>
+                      <div className="text-muted truncate">
+                        <strong className="text-foreground">Ventajas:</strong> {sheet.ventajas.join(', ') || '—'}
+                      </div>
+                      {sheet.legados.length > 0 && (
+                        <div className="space-y-0.5">
+                          <div className="text-foreground font-semibold">
+                            Legados de Sangre ({sheet.legados.length})
+                            {!sheet.sinAjusteLegados && sheet.ajusteLegadosComoNivel && (
+                              <span className="ml-1.5 font-normal text-danger">(+1 Ajuste Nv)</span>
+                            )}
+                          </div>
+                          {sheet.legados.map((l) => {
+                            const def = ADVANTAGES_DATA.legadosDeSangre.find((x) => x.nombre === l);
+                            return (
+                              <div key={l} className="text-[11px] text-muted leading-snug">
+                                <span className="italic text-foreground/90">{l}:</span>{' '}
+                                {def?.resumenEfectos || def?.descripcion || 'Legado personalizado.'}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </>
                   )}
                 </div>
               </div>

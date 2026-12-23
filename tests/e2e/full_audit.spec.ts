@@ -83,11 +83,13 @@ test.describe('Fase E — Auditoría Integral UI + Importador .xlsm + Ventajas/D
     await expect(page.getByRole('tab', { name: /Desventajas/ })).toBeVisible();
     await expect(page.getByText('3 PC libres')).toBeVisible();
 
-    // Filtrar por categoría oficial, volver a Todas y añadir Don (en Excel es tipo Comunes)
-    await page.getByRole('button', { name: 'Místicas / Con Don', exact: true }).click();
+    // Filtrar por apartado oficial (Con Don / Psíquicas / Trasfondo / Legados de Sangre), volver a Comunes y añadir Don
+    await page.getByRole('button', { name: 'Con Don', exact: true }).click();
     await expect(page.getByText('36 rasgos')).toBeVisible();
-    await page.getByRole('button', { name: 'Todas', exact: true }).click();
-    await page.getByPlaceholder(/Buscar ventaja/).fill('Don');
+    await page.getByRole('button', { name: /Legados de Sangre/ }).click();
+    await expect(page.getByText('27 legados')).toBeVisible();
+    await page.getByRole('button', { name: 'Comunes', exact: true }).click();
+    await page.getByPlaceholder(/Buscar ventaja común/).fill('Don');
     await page.getByRole('button', { name: 'Añadir Don', exact: true }).first().click();
     await expect(page.getByText('1 PC libres')).toBeVisible();
 

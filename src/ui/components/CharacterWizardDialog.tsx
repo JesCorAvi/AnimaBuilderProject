@@ -23,6 +23,8 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
   });
   const [ventajas, setVentajas] = React.useState<string[]>([]);
   const [desventajas, setDesventajas] = React.useState<string[]>([]);
+  const [legados, setLegados] = React.useState<string[]>([]);
+  const [ajusteLegadosComoNivel, setAjusteLegadosComoNivel] = React.useState(true);
 
   React.useEffect(() => {
     if (open) {
@@ -30,6 +32,8 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
       setNombre('');
       setVentajas([]);
       setDesventajas([]);
+      setLegados([]);
+      setAjusteLegadosComoNivel(true);
     }
   }, [open]);
 
@@ -60,8 +64,10 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
       },
       ventajas,
       desventajas,
+      legados,
+      ajusteLegadosComoNivel,
     };
-  }, [nombre, jugador, raza, nephilim, sexo, region, claseSocial, categoria, nivel, stats, ventajas, desventajas]);
+  }, [nombre, jugador, raza, nephilim, sexo, region, claseSocial, categoria, nivel, stats, ventajas, desventajas, legados, ajusteLegadosComoNivel]);
 
   const preview = React.useMemo(() => computeCharacter(draft), [draft]);
 
@@ -217,6 +223,9 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
           <AdvantageBrowserPanel
             ventajas={ventajas}
             desventajas={desventajas}
+            legados={legados}
+            ajusteLegadosComoNivel={ajusteLegadosComoNivel}
+            onChangeAjusteLegadosComoNivel={setAjusteLegadosComoNivel}
             sheet={draft}
             computed={preview}
             pcBase={preview.pcResumen.base}
@@ -229,6 +238,9 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
             onRemoveVentaja={(idx) => setVentajas((prev) => prev.filter((_, i) => i !== idx))}
             onAddDesventaja={(name) => setDesventajas((prev) => [...prev, name])}
             onRemoveDesventaja={(idx) => setDesventajas((prev) => prev.filter((_, i) => i !== idx))}
+            onToggleLegado={(name) =>
+              setLegados((prev) => (prev.includes(name) ? prev.filter((x) => x !== name) : [...prev, name]))
+            }
           />
         )}
 
@@ -261,13 +273,16 @@ export function CharacterWizardDialog({ open, onClose }: { open: boolean; onClos
                   <div className="font-semibold tabular-nums">{preview.pcResumen.libres}</div>
                 </div>
               </div>
-              {(ventajas.length > 0 || desventajas.length > 0) && (
+              {(ventajas.length > 0 || desventajas.length > 0 || legados.length > 0) && (
                 <div className="pt-2 border-t border-border/70 flex flex-wrap gap-1.5">
                   {ventajas.map((v, i) => (
                     <Badge key={`cv-${v}-${i}`} variant="primary">{v}</Badge>
                   ))}
                   {desventajas.map((d, i) => (
                     <Badge key={`cd-${d}-${i}`} variant="warning">{d}</Badge>
+                  ))}
+                  {legados.map((l) => (
+                    <Badge key={`cl-${l}`} variant="danger" className="italic">{l}</Badge>
                   ))}
                 </div>
               )}

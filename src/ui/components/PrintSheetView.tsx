@@ -1,5 +1,5 @@
 import { Printer } from 'lucide-react';
-import { MAGIC_DATA, PSYCHIC_DATA } from '@/data';
+import { ADVANTAGES_DATA, MAGIC_DATA, PSYCHIC_DATA } from '@/data';
 import { DAMAGE_TYPE_KEYS, STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
@@ -200,11 +200,34 @@ export function PrintSheetView({
               </section>
             )}
 
-            {prefs.mostrarPoderes && (sheet.ventajas.length > 0 || sheet.desventajas.length > 0) && (
+            {prefs.mostrarPoderes && (sheet.ventajas.length > 0 || sheet.desventajas.length > 0 || sheet.legados.length > 0) && (
               <section className="text-xs space-y-1 print-avoid-break">
-                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Ventajas y Desventajas</h2>
+                <h2 className="font-bold border-b border-neutral-400 pb-0.5 uppercase text-[11px]">Ventajas, Desventajas y Legados de Sangre</h2>
                 {sheet.ventajas.length > 0 && <p><strong>Ventajas:</strong> {sheet.ventajas.join(', ')}</p>}
                 {sheet.desventajas.length > 0 && <p><strong>Desventajas:</strong> {sheet.desventajas.join(', ')}</p>}
+                {sheet.legados.length > 0 && (
+                  <div className="space-y-0.5 pt-0.5">
+                    <p>
+                      <strong>Legados de Sangre:</strong>{' '}
+                      {!sheet.sinAjusteLegados && sheet.ajusteLegadosComoNivel && '(+1 Mod. de Nivel) '}
+                      {sheet.legados.join(', ')}
+                    </p>
+                    <ul className="list-disc pl-5 text-[10.5px] text-neutral-700">
+                      {sheet.legados.map((l) => {
+                        const def = ADVANTAGES_DATA.legadosDeSangre.find((x) => x.nombre === l);
+                        return (
+                          <li key={l}>
+                            <strong className="text-neutral-900">{l}:</strong>{' '}
+                            {def?.resumenEfectos || def?.descripcion || 'Legado personalizado.'}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                    {computed.char.recordatorioAfinidadElemental && (
+                      <p className="text-[10.5px] italic text-neutral-700">{computed.char.recordatorioAfinidadElemental}</p>
+                    )}
+                  </div>
+                )}
               </section>
             )}
 

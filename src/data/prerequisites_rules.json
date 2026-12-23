@@ -2036,7 +2036,7 @@
       "requiresAnyAdvancedMA": false,
       "requiresKnownHeavyWeapon": false,
       "requiresMedicineSpecAnatomiaAlt": null,
-      "requiresOtherFlag": "Sangre de los Caídos / Haima",
+      "requiresOtherFlag": "Legado: Sangre Eterna",
       "rawFormula": "=IF(OR(MAX(HD_final,HD_SinArmas)<200,$P$252=0,VOL<10),\"NO\",\"-\")"
     },
     "Magnum: Liberación de Poder": {
@@ -2271,7 +2271,7 @@
       "requiresAnyAdvancedMA": false,
       "requiresKnownHeavyWeapon": false,
       "requiresMedicineSpecAnatomiaAlt": null,
-      "requiresOtherFlag": "Transformación / Eliodón (Sangre o Poder)",
+      "requiresOtherFlag": "Legado: Sangre de Grandes Bestias (1/2/3)",
       "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<150,MAX(HD_final,HD_SinArmas)<150,Tablas!$P$248+Tablas!$P$249+Tablas!$P$250=0),\"NO\",\"-\")"
     },
     "Transformación: Ruptura del Destino": {
@@ -2307,7 +2307,7 @@
       "requiresAnyAdvancedMA": false,
       "requiresKnownHeavyWeapon": false,
       "requiresMedicineSpecAnatomiaAlt": null,
-      "requiresOtherFlag": "Sello del Dragón (mín. 1 sello)",
+      "requiresOtherFlag": "Legado: Sangre de El Dragón",
       "rawFormula": "=IF(OR(MAX(HA_final,HA_SinArmas)<160,MAX(HD_final,HD_SinArmas)<160,Tablas!$P$261=0),\"NO\",\"-\")"
     },
     "Umbra: Ataque de Sombras": {

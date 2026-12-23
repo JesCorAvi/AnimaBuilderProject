@@ -2,7 +2,7 @@
  * Motor de Características y Estadísticas Derivadas.
  * Referencias exactas: hoja `Principal` y `Combate!AY6` de Ficha Anima v8.7.0.xlsm.
  */
-import { CORE_TABLES, RACES } from '@/data';
+import { ADVANTAGES_DATA, CORE_TABLES, RACES } from '@/data';
 import {
   getCategoryNum,
   getStatBonus,
@@ -66,6 +66,8 @@ export interface CharacteristicsResult {
   umbralCordura: string;
   famaReconocimiento: string;
   umbralFama: string;
+  recordatorioAfinidadElemental: string;
+  bonosCaractDisponibles: number;
   raceObj: (typeof RACES)[number] | undefined;
   nephilimObj: (typeof RACES)[number] | undefined;
 }
@@ -120,6 +122,7 @@ export function computeCharacteristics(
 
   const hasAdvantage = (...names: string[]) => hasAdv(ventajas, ...names);
   const hasDisadv = (...names: string[]) => hasAdv(desventajas, ...names);
+  const hasLegacy = (...names: string[]) => hasAdv(legados, ...names);
   const kiHas = (name: string) =>
     opts.kiHabilidadesActivas?.some((k) => normText(k) === normText(name)) ?? false;
   const nemHas = (name: string) =>
@@ -270,7 +273,9 @@ export function computeCharacteristics(
     (hasAdvantage('Regeneración (1) básica') ? 2 : 0) +
     (hasAdvantage('Regeneración (2) avanzada') ? 4 : 0) +
     (hasAdvantage('Regeneración (3) mayor') ? 6 : 0);
-  const regenSum = regenBase + regenRace + regenAdv;
+  // Principal!AQ19: +Tablas!P241 (Sangre de Aeon: Toa = +1 nivel de regeneración)
+  const regenLegado = hasLegacy('Sangre de Aeon: Toa') ? 1 : 0;
+  const regenSum = regenBase + regenRace + regenAdv + regenLegado;
   const regenPsi = opts.psiRegenBonus ?? 0;
   const regenPreCap = regenSum + regenPsi > 18 ? Math.max(18, regenSum) : regenSum + regenPsi;
   const regenFinal = Math.min(
@@ -356,7 +361,8 @@ export function computeCharacteristics(
       adv1: 'Res. física excepcional (1)',
       adv2: 'Res. física excepcional (2)',
       halfDisadv: 'Vulnerable al veneno',
-      extra: nemHas('Cuerpo de vacío') ? 20 : 0,
+      // Principal!J60: +20*Tablas!$P$255 (Esencia Venenosa)
+      extra: (nemHas('Cuerpo de vacío') ? 20 : 0) + (hasLegacy('Esencia Venenosa') ? 20 : 0),
     },
     {
       key: 'RM',
@@ -395,7 +401,7 @@ export function computeCharacteristics(
     ];
     if (raceR !== 0) items.push({ label: 'Raza / Nephilim', value: raceR, source: 'Tabla_Razas' });
     if (advR !== 0) items.push({ label: 'Ventaja Res. excepcional', value: advR, source: 'Principal!J58:J62' });
-    if (cfg.extra !== 0) items.push({ label: 'Ki / Némesis / Psíquica', value: cfg.extra, source: 'Principal!J58:J62' });
+    if (cfg.extra !== 0) items.push({ label: 'Ki / Némesis / Psíquica / Legado', value: cfg.extra, source: 'Principal!J58:J62' });
     if (espR !== 0) items.push({ label: 'Especial', value: espR, source: 'Principal!I58:I62' });
     resistencias[cfg.key] = {
       total,
@@ -456,9 +462,27 @@ export function computeCharacteristics(
 
   // 10. Ajuste de Nivel (Principal!AA22:AA27)
   const adjRaza = sheet.sinAjusteRaza ? 0 : (raceObj?.ajusteNivel ?? 0);
-  const adjLegados = sheet.sinAjusteLegados ? 0 : legados.length > 0 ? 1 : 0;
+  const adjLegados =
+    sheet.sinAjusteLegados || sheet.ajusteLegadosComoNivel === false
+      ? 0
+      : legados.length > 0
+        ? 1
+        : 0;
   const adjArtefactos = sheet.sinAjusteArtefactos ? 0 : sheet.ajusteArtefactos ? 1 : 0;
   const adjTotal = adjRaza + adjLegados + adjArtefactos;
+
+  // Principal!AT34: recordatorio "+20 Resistencias afines: Legado" si algún legado otorga Afinidad Elemental
+  const hasAfinidadElemental = legados.some((name) => {
+    const def = ADVANTAGES_DATA.legadosDeSangre.find((l) => normText(l.nombre) === normText(name));
+    return Boolean(
+      def &&
+        (def.poderes?.some((p) => p.includes('Afinidad Elemental')) ||
+          def.descripcion.includes('Afinidad Elemental')),
+    );
+  });
+  const recordatorioAfinidadElemental = hasAfinidadElemental
+    ? '+20 Resistencias afines: Legado'
+    : '';
 
   // 11. Puntos de Creación (Principal!J34 / J49)
   const gnosisPC =
@@ -467,6 +491,15 @@ export function computeCharacteristics(
       : lookupApprox(CORE_TABLES.gnosis, (r) => r.gnosis, general.gnosis, CORE_TABLES.gnosis[0]).pcs;
   const pcBaseTotal = (isCreature ? 0 : 3) + gnosisPC + sheet.pcExtraManual;
   const pcGastados = 0; // populated accurately by computeCharacter from advantages/disadvantages/legacies
+
+  // Principal!J48: Bonos a Características disponibles por nivel
+  const bonosCaractTotalNivel =
+    Math.trunc(nivelTotal / 2) +
+    (nivelTotal >= 16
+      ? (Math.trunc((nivelTotal - 14) / 2) ** 2 + Math.trunc((nivelTotal - 14) / 2)) / 2
+      : 0);
+  const bonosCaractAsignados = STAT_KEYS.reduce((s, k) => s + (sheet.bonosCaractNivel?.[k] ?? 0), 0);
+  const bonosCaractDisponibles = bonosCaractTotalNivel - bonosCaractAsignados - sheet.pcExtraManual;
 
   // 12. Otros datos derivados (Idiomas, Carga, Cordura, Fama)
   const idiomasMax =
@@ -495,6 +528,7 @@ export function computeCharacteristics(
         { label: 'Base CON', value: regenBase, source: 'Tabla_Regen' },
         ...(regenRace !== 0 ? [{ label: 'Raza / Nephilim', value: regenRace, source: 'Tabla_Razas' }] : []),
         ...(regenAdv !== 0 ? [{ label: 'Ventajas Regeneración', value: regenAdv, source: 'Principal!AQ19' }] : []),
+        ...(regenLegado !== 0 ? [{ label: 'Legado (Toa)', value: regenLegado, source: 'Principal!AQ19 / Tablas!P241' }] : []),
         ...(regenPsi !== 0 ? [{ label: 'Psíquica', value: regenPsi, source: 'Principal!AR19' }] : []),
         ...(sheet.bonoEspecialRegen !== 0
           ? [{ label: 'Especial', value: sheet.bonoEspecialRegen, source: 'Principal!L13' }]
@@ -582,6 +616,8 @@ export function computeCharacteristics(
     umbralCordura: corduraRow.umbral,
     famaReconocimiento: famaRow.reconocimiento,
     umbralFama: famaRow.umbral,
+    recordatorioAfinidadElemental,
+    bonosCaractDisponibles,
     raceObj,
     nephilimObj,
   };

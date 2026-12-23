@@ -298,6 +298,66 @@ export function checkAdvantageEligibility(
   return makeEligibility(checks);
 }
 
+/**
+ * Elegibilidad de un Legado de Sangre (Tablas!N236:R266, Principal!Y24/AN32:AO39, Dominus Exxet págs. 074-081).
+ */
+export function checkBloodLegacyEligibility(
+  nombre: string,
+  sheet: CharacterSheet,
+  computed: ComputedCharacter,
+): EligibilityResult {
+  const def = ADVANTAGES_DATA.legadosDeSangre.find((l) => normText(l.nombre) === normText(nombre));
+  const custom = (sheet.personalizacion?.legadosPers ?? []).find((c) => normText(c.nombre) === normText(nombre));
+  const checks: PrerequisiteCheck[] = [];
+  const isSelected = sheet.legados.some((x) => normText(x) === normText(nombre));
+
+  if (isCreatureBlockedFromPCs(sheet) && !isSelected) {
+    checks.push({
+      label: 'Disponible para Criatura',
+      met: false,
+      detail: 'Criaturas con Gnosis < 30 requieren activar «Criatura con PCs» (Personalización!F9).',
+    });
+  }
+
+  // Armas Naturales (2) presupone Armas Naturales (1)
+  if (normText(nombre) === 'armas naturales (2)' && !isSelected) {
+    const hasFirst = sheet.legados.some((l) => normText(l) === 'armas naturales (1)');
+    checks.push({
+      label: 'Requiere Armas Naturales (1)',
+      met: hasFirst,
+      detail: hasFirst ? undefined : 'Adquiere primero «Armas Naturales (1)» (Tablas!N256:N257).',
+    });
+  }
+
+  // Rangos excluyentes de Sangre de Grandes Bestias (1)/(2)/(3)
+  if (normText(nombre).startsWith('sangre de grandes bestias') && !isSelected) {
+    const other = sheet.legados.find(
+      (l) => normText(l).startsWith('sangre de grandes bestias') && normText(l) !== normText(nombre),
+    );
+    if (other) {
+      checks.push({
+        label: 'Sin rango duplicado',
+        met: false,
+        detail: `Ya elegiste otro rango: «${other}».`,
+      });
+    }
+  }
+
+  // Coste PC (reflejando Principal!Y24: +1 PC sin ajuste de nivel, salvo Armas Naturales 2)
+  const baseCost = def?.coste ?? custom?.coste ?? 0;
+  const noLevelAdj = sheet.ajusteLegadosComoNivel === false;
+  const totalCost = baseCost + (noLevelAdj && !def?.sinRecargoPC ? 1 : 0);
+  if (!isSelected && totalCost > computed.pcResumen.libres) {
+    checks.push({
+      label: `PC suficientes (${totalCost} PC)`,
+      met: false,
+      detail: `Tienes ${computed.pcResumen.libres} PC libres.`,
+    });
+  }
+
+  return makeEligibility(checks);
+}
+
 // ---------------------------------------------------------------------------
 // 2. Helper común para Artes Marciales (88) y Ars Magnus (42) (GAP-016, GAP-017)
 // ---------------------------------------------------------------------------
@@ -440,10 +500,20 @@ function evaluateCombatArtRule(
 
   if (rule.requiresOtherFlag) {
     let ok = false;
-    if (rule.requiresOtherFlag.includes('Sello')) {
+    const flagNorm = normText(rule.requiresOtherFlag);
+    if (flagNorm.includes('sangre eterna')) {
+      // Tablas!$P$252=0 -> Haima: Sombra de Sangre (Dominus Exxet pág. 086)
+      ok = sheet.legados.some((l) => normText(l) === 'sangre eterna');
+    } else if (flagNorm.includes('grandes bestias')) {
+      // Tablas!$P$248+$P$249+$P$250=0 -> Transformación: Eliodón (Dominus Exxet pág. 092)
+      ok = sheet.legados.some((l) => normText(l).startsWith('sangre de grandes bestias'));
+    } else if (flagNorm.includes('el drag')) {
+      // Tablas!$P$261=0 -> Transformación: Los Sellos del Dragón (Dominus Exxet pág. 093)
+      ok = sheet.legados.some((l) => normText(l) === 'sangre de el dragón');
+    } else if (rule.requiresOtherFlag.includes('Sello')) {
       ok = sheet.ki.sellosDragon.length > 0;
     } else if (rule.requiresOtherFlag.includes('Haima') || rule.requiresOtherFlag.includes('Caídos')) {
-      ok = sheet.legados.some((l) => normText(l).includes('haima') || normText(l).includes('caido'));
+      ok = sheet.legados.some((l) => normText(l) === 'sangre eterna');
     } else {
       ok =
         sheet.poderesCriatura.length > 0 ||
@@ -1183,6 +1253,57 @@ export function validateCharacterRules(
         });
       }
     }
+  }
+  // Recordatorio Principal!AT34 (+20 Resistencias afines por Afinidad Elemental)
+  if (computed.char.recordatorioAfinidadElemental) {
+    push({
+      id: 'legado-afinidad-elemental-info',
+      severity: 'info',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Principal!AT34',
+      message: `${computed.char.recordatorioAfinidadElemental} — mitad de daño elemental y +10 al Daño Base de ataques afines.`,
+    });
+  }
+  // Comprobación de rangos / prerrequisitos de Legados elegidos
+  const hasArmasNat1 = sheet.legados.some((l) => normText(l) === 'armas naturales (1)');
+  if (sheet.legados.some((l) => normText(l) === 'armas naturales (2)') && !hasArmasNat1) {
+    push({
+      id: 'leg-armas-nat-2-missing-1',
+      severity: 'warning',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Tablas!N256:N257',
+      message: 'Legado «Armas Naturales (2)»: requiere adquirir primero «Armas Naturales (1)».',
+    });
+  }
+  const bestiasSeleccionadas = sheet.legados.filter((l) =>
+    normText(l).startsWith('sangre de grandes bestias'),
+  );
+  if (bestiasSeleccionadas.length > 1) {
+    push({
+      id: 'leg-grandes-bestias-duplicado',
+      severity: 'warning',
+      module: 'Principal',
+      targetTab: 'principal',
+      source: 'Tablas!N248:N250',
+      message: `Rangos duplicados de Sangre de Grandes Bestias: ${bestiasSeleccionadas.join(', ')}. Elige solo un rango (1, 2 o 3).`,
+    });
+  }
+  // Técnicas de la escuela Legado de Sólomon requieren ventaja «Sangre Antigua» (Dominus Exxet págs. 128-129)
+  const solomonTechs = sheet.ki.tecnicas.filter((t) => {
+    const esc = normText(t.escuela ?? '');
+    return esc === 'legado de sólomon' || esc === 'legado de solomon';
+  });
+  if (solomonTechs.length > 0 && !hasAdv(sheet.ventajas, 'Sangre Antigua')) {
+    push({
+      id: 'solomon-requires-sangre-antigua',
+      severity: 'warning',
+      module: 'Ki',
+      targetTab: 'ki',
+      source: 'Dominus Exxet págs. 128-129',
+      message: `Tienes ${solomonTechs.length} técnica(s) de «Legado de Sólomon», que requieren la ventaja de Trasfondo «Sangre Antigua» (2 PC).`,
+    });
   }
   // Notas automáticas de tipo de criatura y Desequilibrio elemental (Principal!AD24, AT32:AT33)
   const tc = sheet.general.tipoCriatura;

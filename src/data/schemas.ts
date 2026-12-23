@@ -211,11 +211,22 @@ export const AdvantageItemSchema = PdfMetaSchema.extend({
   implementada: z.string(),
 });
 
-export const BloodLegacySchema = z.object({
+export const BloodLegacyTableSchema = z.object({
+  titulo: z.string(),
+  columnas: z.tuple([z.string(), z.string()]),
+  filas: z.array(z.tuple([z.string(), z.string()])),
+});
+
+export const BloodLegacySchema = PdfMetaSchema.extend({
   fila: z.number().int(),
   nombre: z.string(),
   coste: z.number(),
   descripcion: z.string(),
+  poderes: z.array(z.string()).optional(),
+  resumenEfectos: z.string().optional(),
+  notaCoste: z.string().optional(),
+  sinRecargoPC: z.boolean().optional(),
+  tablaOpciones: z.array(BloodLegacyTableSchema).optional(),
 });
 
 export const AdvantagesSchema = z.object({

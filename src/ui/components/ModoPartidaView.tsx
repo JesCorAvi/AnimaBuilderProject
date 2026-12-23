@@ -16,6 +16,7 @@ import {
   Zap,
 } from 'lucide-react';
 import {
+  ADVANTAGES_DATA,
   ELAN_DATA,
   KI_TECHNIQUES_DATA,
   MAGIC_DATA,
@@ -1121,9 +1122,22 @@ export function ModoPartidaView({
                 <span className="text-muted">{sheet.desventajas.join(', ') || '—'}</span>
               </div>
               {sheet.legados.length > 0 && (
-                <div>
-                  <strong className="text-foreground">Legados:</strong>{' '}
-                  <span className="text-muted italic">{sheet.legados.join(', ')}</span>
+                <div className="space-y-0.5 pt-0.5">
+                  <strong className="text-foreground">Legados de Sangre:</strong>
+                  <ul className="space-y-0.5 pl-2 border-l border-brass/50">
+                    {sheet.legados.map((l) => {
+                      const def = ADVANTAGES_DATA.legadosDeSangre.find((x) => x.nombre === l);
+                      return (
+                        <li key={l} className="text-[11px] leading-snug">
+                          <span className="italic text-foreground/90 font-medium">{l}:</span>{' '}
+                          <span className="text-muted">{def?.resumenEfectos || def?.descripcion || 'Legado personalizado.'}</span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  {computed.char.recordatorioAfinidadElemental && (
+                    <div className="text-[10.5px] italic text-danger">{computed.char.recordatorioAfinidadElemental}</div>
+                  )}
                 </div>
               )}
               <div className="pt-1 border-t border-border/60 flex items-center justify-between text-[11px] text-muted">

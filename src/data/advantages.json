@@ -2311,7 +2311,10 @@
       "seccion": "VENTAJAS TRASFONDO",
       "tipo": "Trasfondo",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
+      "paginaPdf": 284,
+      "descripcionPdf": "Ventaja Especial — Sangre Antigua (2 PC, Gaia Vol. I pág. 284): Aunque puede que lo ignore, el personaje desciende de los doscientos ochenta y cuatro senadores del Imperio de Sólomon y porta en su sangre una afinidad natural con la tecnología de las Logias Perdidas (posiblemente debida a diminutas nanomáquinas sobrenaturales).\n\n• Efecto base: Principalmente interpretativo; las máquinas de Sólomon lo reconocen como señor y sabe instintivamente cómo manejar Logias Perdidas (no controla derivados modernos como los de Wissenschaft, aunque mantiene talento innato para usarlos).\n• Referencias oficiales adicionales:\n  — Dominus Exxet págs. 128–129: Es requisito (Desventaja «Requerimiento: Sangre Antigua») para aprender y emplear las 9 Técnicas de Ki de la escuela «Legado de Sólomon».\n  — Los que Caminaron con Nosotros págs. 64–65, 80 y 172: Permite disparar Cañones Legate, activa la respuesta protectora de los Emeth, puede controlar modelos Hecatondies Sigma (con clave personal) y sincronizar con Seres Construidos de Sólomon."
     },
     {
       "fila": 499,
@@ -3030,163 +3033,545 @@
       "fila": 236,
       "nombre": "Sangre de Aeon: Kagutsuchi",
       "coste": 1,
-      "descripcion": ", Afinidad Elemental (Fuego), Empatía Elemental (Fuego)"
+      "descripcion": "Afinidad Elemental (Fuego), Empatía hacia un Elemento (Fuego)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 75,
+      "poderes": [
+        "Afinidad Elemental (Fuego)",
+        "Empatía hacia un Elemento (Fuego)"
+      ],
+      "resumenEfectos": "Fuego: mitad de daño, +20 Resistencias, +10 Daño Base elemental; −5 CM por efecto de Fuego en Técnicas de Ki.",
+      "descripcionPdf": "Descendiente de Kagutsuchi, La Gran Bestia de las Llamas (entidad ancestral vinculada a los Kami de Varja). Al acumular Ki, los ojos de muchos de sus Legados brillan como brasas encendidas y a menudo son albinos.\n\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Fuego, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Fuego.\n• Empatía hacia un Elemento: Reduce en 5 puntos el coste de CM de cualquier efecto afín a Fuego que incluya una Técnica de Ki aprendida o desarrollada por el personaje. Los efectos cuyo coste ya sea de 5 CM no se ven afectados.\n\nCoste: 1 PC (+1 Modificador de Nivel por poseer Legados, o +1 PC si se usa la regla opcional de Dominus Exxet pág. 074 / Principal!Y24)."
     },
     {
       "fila": 237,
       "nombre": "Sangre de Aeon: Boreas",
       "coste": 1,
-      "descripcion": ", Afinidad Elemental (Aire), Empatía Elemental (Aire)"
+      "descripcion": "Afinidad Elemental (Aire), Empatía hacia un Elemento (Aire)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 75,
+      "poderes": [
+        "Afinidad Elemental (Aire)",
+        "Empatía hacia un Elemento (Aire)"
+      ],
+      "resumenEfectos": "Aire: mitad de daño, +20 Resistencias, +10 Daño Base elemental; −5 CM por efecto de Aire en Técnicas de Ki.",
+      "descripcionPdf": "Descendiente de Boreas, Señor de los Cuatro Vientos o el Ave Eterna (asociado al Beryl Uriel y a la cultura Sylvain). Al acumular Ki, se arremolinan pequeñas corrientes de aire y diminutos tornados alrededor de su cuerpo.\n\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Aire, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Aire.\n• Empatía hacia un Elemento: Reduce en 5 puntos el coste de CM de cualquier efecto afín a Aire que incluya una Técnica de Ki aprendida o desarrollada por el personaje. Los efectos cuyo coste ya sea de 5 CM no se ven afectados.\n\nCoste: 1 PC (+1 Modificador de Nivel por poseer Legados, o +1 PC sin ajuste de nivel)."
     },
     {
       "fila": 238,
       "nombre": "Sangre de Aeon: Niflheim",
       "coste": 1,
-      "descripcion": ", Control del Frío, Sentir alteraciones ambientales, Afinidad Elemental (Frío)"
+      "descripcion": "Control del Frío, Sentir alteraciones ambientales, Afinidad Elemental (Frío)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 76,
+      "poderes": [
+        "Control del Frío",
+        "Sentir alteraciones ambientales",
+        "Afinidad Elemental (Frío)"
+      ],
+      "resumenEfectos": "Frío: mitad de daño, +20 Resistencias, +10 Daño Base elemental; baja 5–10 °C en 20 m; percibe calor/frío en 50 m (RF 100). Sin Empatía.",
+      "descripcionPdf": "Descendiente de Niflheim, Espíritu de los Hielos Eternos. Suelen presentar piel pálida, ojos claros y cabello blanquecino o azulado.\n\n• Control del Frío: A voluntad puede hacer descender entre 5 y 10 grados todo lo que haya en un radio de 20 metros.\n• Sentir alteraciones ambientales: Tras concentrarse entre 3 y 4 asaltos percibe cualquier fuente de calor o frío en 50 metros (un ser vivo puede evitar ser localizado superando RF contra 100).\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Frío, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Frío.\n\nNota: Este Legado NO incluye Empatía hacia un Elemento."
     },
     {
       "fila": 239,
       "nombre": "Sangre de Aeon: Rudraksha",
       "coste": 1,
-      "descripcion": ", Lazo con las Tormentas, Afinidad Elemental (Electricidad)"
+      "descripcion": "Lazo con las Tormentas, Afinidad Elemental (Electricidad)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 76,
+      "poderes": [
+        "Lazo con las Tormentas",
+        "Afinidad Elemental (Electricidad)"
+      ],
+      "resumenEfectos": "Electricidad: mitad de daño, +20 Resistencias, +10 Daño Base elemental; presiente tormentas (12 h) y gana +1 DES/AGI/FUE/POD en tormenta. Sin Empatía.",
+      "descripcionPdf": "Descendiente de Rudraksha, Señor de las Tormentas. Su aura de combate siempre adopta la forma de continuas descargas eléctricas.\n\n• Lazo con las Tormentas: Presiente cualquier tormenta con unas 12 horas de antelación y distingue si es natural o mística. Mientras se encuentre bajo una tormenta obtiene +1 a una de las siguientes características: DES, AGI, FUE o POD.\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Electricidad, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Electricidad.\n\nNota: Este Legado NO incluye Empatía hacia un Elemento."
     },
     {
       "fila": 240,
       "nombre": "Sangre de Aeon: Ran",
       "coste": 1,
-      "descripcion": ", Movimiento acuático, Empatía Elemental (Agua)"
+      "descripcion": "Movimiento acuático, Empatía hacia un Elemento (Agua)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 76,
+      "poderes": [
+        "Movimiento acuático",
+        "Empatía hacia un Elemento (Agua)"
+      ],
+      "resumenEfectos": "Mitad de penalizadores al desplazarse en agua; −5 CM por efecto de Agua en Técnicas de Ki. Sin Afinidad Elemental.",
+      "descripcionPdf": "Descendiente de Ran, el Aeon de las aguas y los océanos. Suelen tener ojos azules o verdes, cabello de crecimiento muy rápido y aura azulada con sonido de olas.\n\n• Movimiento acuático: Reduce a la mitad cualquier penalizador a la acción por desplazarse en el interior del agua o líquidos similares.\n• Empatía hacia un Elemento: Reduce en 5 puntos el coste de CM de cualquier efecto afín a Agua que incluya una Técnica de Ki aprendida o desarrollada por el personaje. Los efectos cuyo coste ya sea de 5 CM no se ven afectados.\n\nNota: Este Legado NO incluye Afinidad Elemental (por eso no activa el recordatorio +20 Resistencias en Principal!AT34)."
     },
     {
       "fila": 241,
       "nombre": "Sangre de Aeon: Toa",
       "coste": 1,
-      "descripcion": ", Regeneración, Aguante frente Críticos, Afinidad Elemental (Tierra)"
+      "descripcion": "Regeneración, Aguante frente Críticos, Afinidad Elemental (Tierra)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 76,
+      "poderes": [
+        "Regeneración (+1)",
+        "Aguante frente a Críticos (+10 RF)",
+        "Afinidad Elemental (Tierra)"
+      ],
+      "resumenEfectos": "+1 Nivel de Regeneración (automático en ficha, Principal!AQ19); +10 RF frente a Críticos; Tierra: mitad de daño, +20 Resistencias, +10 Daño Base. Sin Empatía.",
+      "descripcionPdf": "Descendiente de Toa, el Dragón de la Tierra. Suelen poseer un físico excepcional y un aguante casi inhumano al daño.\n\n• Regeneración: Incrementa su Nivel de Regeneración en +1 (aplicado automáticamente en el cálculo por Tablas!P241 en Principal!AQ19).\n• Aguante frente a Críticos: Obtiene +10 a su Resistencia Física para contrarrestar los efectos de cualquier Crítico que sufra.\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Tierra, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Tierra.\n\nNota: Este Legado NO incluye Empatía hacia un Elemento."
     },
     {
       "fila": 242,
       "nombre": "Sangre de Aeon: Phandemonium",
       "coste": 1,
-      "descripcion": ", Afinidad Elemental (Oscuridad), Empatía Elemental (Oscuridad)"
+      "descripcion": "Afinidad Elemental (Oscuridad), Empatía hacia un Elemento (Oscuridad)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 76,
+      "poderes": [
+        "Afinidad Elemental (Oscuridad)",
+        "Empatía hacia un Elemento (Oscuridad)"
+      ],
+      "resumenEfectos": "Oscuridad: mitad de daño, +20 Resistencias, +10 Daño Base elemental; −5 CM por efecto de Oscuridad en Técnicas de Ki.",
+      "descripcionPdf": "Descendiente de Phandemonium, La Noche Eterna (Herederos de la Sombra). Al acumular suficiente Ki, su aura adopta la forma de dos alas negras en su espalda.\n\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Oscuridad, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Oscuridad.\n• Empatía hacia un Elemento: Reduce en 5 puntos el coste de CM de cualquier efecto afín a Oscuridad que incluya una Técnica de Ki aprendida o desarrollada por el personaje. Los efectos cuyo coste ya sea de 5 CM no se ven afectados.\n\nCoste: 1 PC (+1 Modificador de Nivel por poseer Legados, o +1 PC sin ajuste de nivel)."
     },
     {
       "fila": 243,
       "nombre": "Sangre de Aeon: Shephirah",
       "coste": 1,
-      "descripcion": ", Afinidad Elemental (Luz), Empatía Elemental (Luz)"
+      "descripcion": "Afinidad Elemental (Luz), Empatía hacia un Elemento (Luz)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 76,
+      "poderes": [
+        "Afinidad Elemental (Luz)",
+        "Empatía hacia un Elemento (Luz)"
+      ],
+      "resumenEfectos": "Luz: mitad de daño, +20 Resistencias, +10 Daño Base elemental; −5 CM por efecto de Luz en Técnicas de Ki.",
+      "descripcionPdf": "Descendiente de Shephirah, la Luz de los Cielos o La de las Mil Alas (vinculada a la cultura Sylvain). Al acumular grandes cantidades de Ki, su aura forma dos enormes alas luminosas en su espalda.\n\n• Afinidad Elemental: Reduce a la mitad cualquier daño basado en Luz, aplica un bono de +20 a todos los Controles de Resistencia relacionados con él (recordatorio en Principal!AT34; no funciona contra entidades con Gnosis muy superior) e incrementa en +10 el Daño Base de cualquier ataque de Ki, Magia o Poderes Psíquicos fundamentado en Luz.\n• Empatía hacia un Elemento: Reduce en 5 puntos el coste de CM de cualquier efecto afín a Luz que incluya una Técnica de Ki aprendida o desarrollada por el personaje. Los efectos cuyo coste ya sea de 5 CM no se ven afectados.\n\nCoste: 1 PC (+1 Modificador de Nivel por poseer Legados, o +1 PC sin ajuste de nivel)."
     },
     {
       "fila": 244,
       "nombre": "Los Ojos de la Muerte",
       "coste": 2,
-      "descripcion": ", Ojos del Fin de Toda Existencia"
+      "descripcion": "Ojos del Fin de Toda Existencia",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 77,
+      "poderes": [
+        "Ojos del Fin de Toda Existencia"
+      ],
+      "resumenEfectos": "Ignora Barrera de Daño de objetos (+5 Rotura); Crítico automático (opción −10 hab. / +40 Crítico); ignora protecciones/inmunidades (salvo Gnosis); ve invisibles reales.",
+      "descripcionPdf": "También llamado Ayin Apholion. Permite percibir los hilos y líneas existenciales de todas las cosas y seres vivos (requiere poder ver; si queda ciego pierde estos poderes).\n\n• Objetos: Ignora la Barrera de Daño de cualquier objeto sin importar tamaño, dureza o densidad e incrementa en +5 la Rotura de sus impactos.\n• Combate: Todos sus ataques provocan Crítico automático aunque apenas causen daño. Puede apuntar a las líneas existenciales aplicando −10 a su habilidad a cambio de +40 al nivel de Crítico. Las criaturas con Acumulación de daño no sufren Crítico automático, pero todo su cuerpo es punto vulnerable.\n• Inmunidades: Daña a cualquier adversario ignorando toda protección o inmunidad, salvo seres cuyo Gnosis sea tan elevado que no muestre líneas.\n• Percepción: Ve las líneas de seres invisibles o espirituales reales (sufre solo ceguera parcial en lugar de completa). Sí le afectan conjuros ilusorios o engaños perceptivos."
     },
     {
       "fila": 245,
       "nombre": "Ojos del Alma",
       "coste": 1,
-      "descripcion": ", Ojos del Alma"
+      "descripcion": "Ojos del Alma",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 77,
+      "poderes": [
+        "Ojos del Alma"
+      ],
+      "resumenEfectos": "Usa Detección del Ki en lugar de Advertir/Buscar visual; ve seres invisibles/espirituales reales; inmune a deslumbramiento y oscuridad natural. Requiere Erudición.",
+      "descripcionPdf": "Legado originado en Varja que altera la vista para percibir el mundo como energía existencial y Ki tangibles, conservando la forma de los objetos físicos aunque no desprendan energía.\n\n• Puede usar Detección del Ki en lugar de Advertir y Buscar para cualquier control perceptivo principalmente visual.\n• Ve cuerpos invisibles o entes espirituales siempre que sean reales y desprendan energía espiritual.\n• No puede ser deslumbrado e ignora penalizadores por oscuridad no sobrenatural.\n• Requisito de dominio: Para hacer un uso pleno de sus poderes debe desarrollar la Habilidad del Ki Erudición."
     },
     {
       "fila": 246,
       "nombre": "Legado de la Luna (Tsukiyomi)",
       "coste": 1,
-      "descripcion": ", Lazo de la Luna"
+      "descripcion": "Lazo de la Luna",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 77,
+      "poderes": [
+        "Lazo de la Luna"
+      ],
+      "resumenEfectos": "Bonos nocturnos según fase lunar: +5 Llena, +10 Menguante, +15 Creciente, +20 Nueva (Inhumana, +2 Reg.), +30 Eclipse (día incl., Zen, +8 Reg.).",
+      "descripcionPdf": "Descendientes de las doce altas sacerdotisas de Varja que pactaron con Tsukiyomi, Diosa de la Luna Negra. Ninguna ventaja se aplica durante el día, salvo durante un Eclipse.",
+      "tablaOpciones": [
+        {
+          "titulo": "Fases de Lazo de la Luna",
+          "columnas": [
+            "Fase lunar",
+            "Beneficio"
+          ],
+          "filas": [
+            [
+              "Luna Llena",
+              "+5 a toda acción (solo noche)."
+            ],
+            [
+              "Cuarto Menguante",
+              "+10 a toda acción (solo noche)."
+            ],
+            [
+              "Cuarto Creciente",
+              "+15 a toda acción (solo noche)."
+            ],
+            [
+              "Luna Nueva (Luna Negra)",
+              "+20 a toda acción, dificultad Inhumana y +2 a Regeneración (solo noche)."
+            ],
+            [
+              "Eclipse perfecto",
+              "+30 a toda acción, dificultad Zen y +8 a Regeneración (incluso de día)."
+            ]
+          ]
+        }
+      ]
     },
     {
       "fila": 247,
       "nombre": "La Sangre de Uroboros",
       "coste": 1,
-      "descripcion": ", La Sangre de Uroboros"
+      "descripcion": "La Sangre de Uroboros",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 77,
+      "poderes": [
+        "La Sangre de Uroboros"
+      ],
+      "resumenEfectos": "Sorpresa superando al rival por +100 (en vez de +150); sin penalizador de Flanco al retirarse de un combate.",
+      "descripcionPdf": "Acompañado de una marca de nacimiento en forma de serpiente circular que crece con su poder. Otorga un limitado control sobre el espacio y el tiempo.\n\n• Sorpresa: Obtiene Sorpresa contra cualquier adversario superándolo únicamente por 100 puntos en lugar de 150.\n• Retirada: Al declarar que se retira de un combate, no aplica el penalizador de Flanco a su habilidad de defensa."
     },
     {
       "fila": 248,
       "nombre": "Sangre de Grandes Bestias (1)",
       "coste": 1,
-      "descripcion": ", Poderes Inhumanos (40 PDs)"
+      "descripcion": "Poderes Inhumanos (40 PDs)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 78,
+      "poderes": [
+        "Poderes Inhumanos (40 PDs)"
+      ],
+      "resumenEfectos": "+40 PD solo para Poderes de Criatura (equiv. Gnosis 5, sin Habilidades Esenciales, no sube nivel). Req. de Eliodón.",
+      "descripcionPdf": "Por sus venas corre sangre de una de las Grandes Bestias u otra entidad ancestral similar (ángeles o demonios).\n\n• Obtiene 40 Puntos de Desarrollo exclusivos para elegir Poderes de Criatura (Capítulo 26 del Libro Básico) como si tuviera Gnosis 5.\n• No permite adquirir Habilidades Esenciales, solo Poderes. Estos PD no aumentan el nivel del personaje.\n• Cualquier capacidad física puede alterar ligeramente el aspecto del personaje (p. ej. alas si vuela).\n• Requisito: Sirve como Legado requerido para el Ars Magnus «Transformación: Eliodón» (Dominus Exxet pág. 092)."
     },
     {
       "fila": 249,
       "nombre": "Sangre de Grandes Bestias (2)",
       "coste": 2,
-      "descripcion": ", Poderes Inhumanos (80 PDs)"
+      "descripcion": "Poderes Inhumanos (80 PDs)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 78,
+      "poderes": [
+        "Poderes Inhumanos (80 PDs)"
+      ],
+      "resumenEfectos": "+80 PD solo para Poderes de Criatura (equiv. Gnosis 5, sin Habilidades Esenciales, no sube nivel). Req. de Eliodón.",
+      "descripcionPdf": "Versión intensificada de Sangre de las Grandes Bestias (2 PC).\n\n• Obtiene 80 Puntos de Desarrollo exclusivos para Poderes de Criatura (Capítulo 26 del Libro Básico) como si tuviera Gnosis 5.\n• No permite adquirir Habilidades Esenciales y estos PD no aumentan el nivel del personaje.\n• Requisito: Sirve como Legado requerido para el Ars Magnus «Transformación: Eliodón» (Dominus Exxet pág. 092)."
     },
     {
       "fila": 250,
       "nombre": "Sangre de Grandes Bestias (3)",
       "coste": 3,
-      "descripcion": ", Poderes Inhumanos (120 PDs)"
+      "descripcion": "Poderes Inhumanos (120 PDs)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 78,
+      "poderes": [
+        "Poderes Inhumanos (120 PDs)"
+      ],
+      "resumenEfectos": "+120 PD solo para Poderes de Criatura (equiv. Gnosis 5, sin Habilidades Esenciales, no sube nivel). Req. de Eliodón.",
+      "descripcionPdf": "Versión máxima de Sangre de las Grandes Bestias (3 PC).\n\n• Obtiene 120 Puntos de Desarrollo exclusivos para Poderes de Criatura (Capítulo 26 del Libro Básico) como si tuviera Gnosis 5.\n• No permite adquirir Habilidades Esenciales y estos PD no aumentan el nivel del personaje.\n• Requisito: Sirve como Legado requerido para el Ars Magnus «Transformación: Eliodón» (Dominus Exxet pág. 092)."
     },
     {
       "fila": 251,
       "nombre": "Ojos del Destino",
       "coste": 2,
-      "descripcion": ", Ojos del Destino"
+      "descripcion": "Ojos del Destino",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 78,
+      "poderes": [
+        "Ojos del Destino"
+      ],
+      "resumenEfectos": "1 Ki/asalto: bono progresivo de ataque/defensa frente a un mismo rival (+10 a +40, Tabla 20). Con Imitación de Técnicas reduce CM en −15/−25/−40.",
+      "descripcionPdf": "Permite prever los movimientos de un adversario concreto tras combatir contra él y adaptarse a su estilo. Los bonos son individuales por rival y persisten en futuros encuentros, pero se pierden si el enemigo sube de nivel y aumenta su ataque/defensa o si deja de contenerse y muestra todo su estilo.\n\n• Activación: Cuesta 1 punto de Ki por asalto. No funciona contra ataques o defensas mágicos o psíquicos salvo que posea «Ver lo Sobrenatural».\n• Imitación de Técnicas: Si posee esa Habilidad del Ki, las Técnicas imitadas cuestan −15 CM (Nv 1), −25 CM (Nv 2) y −40 CM (Nv 3) en lugar de −10, −20 y −30.",
+      "tablaOpciones": [
+        {
+          "titulo": "Tabla 20: Ojos del Destino",
+          "columnas": [
+            "Tiempo combatiendo",
+            "Bono At./Def."
+          ],
+          "filas": [
+            [
+              "5 asaltos",
+              "+10"
+            ],
+            [
+              "10 asaltos",
+              "+15"
+            ],
+            [
+              "15 asaltos",
+              "+20"
+            ],
+            [
+              "1 minuto (20 asaltos)",
+              "+25"
+            ],
+            [
+              "3 minutos (60 asaltos)",
+              "+30"
+            ],
+            [
+              "5 minutos (100 asaltos)",
+              "+35"
+            ],
+            [
+              "+10 minutos (200+ asaltos)",
+              "+40"
+            ]
+          ]
+        }
+      ]
     },
     {
       "fila": 252,
       "nombre": "Sangre Eterna",
       "coste": 1,
-      "descripcion": ", Invulnerabilidad, Aguante a la muerte"
+      "descripcion": "Invulnerabilidad, Aguante a la muerte",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 79,
+      "poderes": [
+        "Invulnerabilidad",
+        "Aguante a la muerte"
+      ],
+      "resumenEfectos": "Sin puntos vulnerables (inmune a Críticos mortales); consciente hasta −20×CON PV (o +80 RF); +40 Resistencias vs muerte automática. Req. de Haima.",
+      "descripcionPdf": "Inhumana resistencia a la muerte derivada de un lazo con entidades ajenas a Gaïa.\n\n• Invulnerabilidad: Carece de puntos vulnerables, siendo completamente inmune a la muerte automática por Críticos mortales. Se mantiene consciente hasta −20×CON PV sufriendo un penalizador a toda acción igual a los PV negativos (con las reglas opcionales de entre la vida y la muerte de la Pantalla del Director, aplica +80 a RF para sobrevivir).\n• Aguante a la muerte: +40 a cualquier control de Resistencia contra efectos naturales o sobrenaturales de muerte automática.\n• Requisito: Sirve como Legado requerido para el Ars Magnus «Haima: Sombra de Sangre» (Dominus Exxet pág. 086 / Tablas!$P$252)."
     },
     {
       "fila": 253,
       "nombre": "La Sangre de Orochi",
       "coste": 1,
-      "descripcion": ", Sangre de la Violencia, Ira desencadenada"
+      "descripcion": "Sangre de la Violencia, Ira desencadenada",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 79,
+      "poderes": [
+        "Sangre de la Violencia",
+        "Ira desencadenada"
+      ],
+      "resumenEfectos": "2 PV/asalto (Sacrificio): +20 hab. combate/Turno, +1 Acum. Ki, +20 ACT. Ira desencadenada (VOL −3): 5 PV/asalto, +30 hab./ACT, +2 Acum. Ki + Ira.",
+      "descripcionPdf": "Descendiente de las siete princesas ligadas a Orochi, el Aeon oscuro de Varja.\n\n• Sangre de la Violencia: Acción pasiva que tarda un Turno entero en activarse. Otorga +20 a habilidades de combate y Turno, +1 a todas las Acumulaciones de Ki y +20 ACT (si tiene el Don). Cuesta 2 PV por asalto (considerados Sacrificio al curarse).\n• Ira desencadenada: Ante un suceso terrible, al recibir un Crítico o al estar cerca de otro Legado de Orochi, debe superar control de VOL (con −3 si tiene la sangre activa). Si falla, pierde el control: +30 a habilidad de combate y ACT, +2 Acumulaciones de Ki y estado de Ira, pero pierde 5 PV por asalto (Sacrificio). Solo puede intentar salir (VOL −3) si va a dañar a alguien muy querido. Al llegar a 0 PV realiza control de VOL por asalto hasta fallar o quedar sin objetivos, cayendo inconsciente entre la vida y la muerte."
     },
     {
       "fila": 254,
       "nombre": "Devorador de Existencia",
       "coste": 2,
-      "descripcion": ", Devorador de Existencia"
+      "descripcion": "Devorador de Existencia",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 79,
+      "poderes": [
+        "Devorador de Existencia"
+      ],
+      "resumenEfectos": "Drena Presencia/Ki al tocar objetos (5 Pres → 1 Ki) o seres vivos (RF vs 2×Presencia, tope diario = Presencia base); +40 dif. a Técnicas de drenaje Ki/PV.",
+      "descripcionPdf": "Permite absorber la esencia y el Ki de objetos y seres mediante contacto físico (o mediante Extensión del Aura al Arma).\n\n• Objetos inanimados (Presencia ≤ la propia): Sin resistencia; absorbe 5 de Presencia por asalto convirtiéndolos en 1 Ki hasta deshacerlos en cenizas.\n• Seres vivos: El blanco supera RF contra 2×Presencia del atacante o pierde PV igual a la mitad del nivel de fracaso y 1 Ki por cada 5 PV consumidos (absorbido por el Legado). Puede activarse incluso al ser golpeado.\n• Límite diario: El máximo de Ki recuperado al día no puede superar la Presencia base del personaje.\n• Técnicas de drenaje: Suma automáticamente +40 a la dificultad del control de Resistencia de cualquier Técnica de Ki que drene Ki o PV."
     },
     {
       "fila": 255,
       "nombre": "Esencia Venenosa",
       "coste": 1,
-      "descripcion": ", Esencia Venenosa"
+      "descripcion": "Esencia Venenosa",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 80,
+      "poderes": [
+        "Esencia Venenosa"
+      ],
+      "resumenEfectos": "+20 RV automático en ficha (Principal!J60) y vs sustancias nocivas. Envenena por piel (Pres+30), sangre/saliva (Pres+60), íntimo (Pres+90) o aura al arma (Pres+20).",
+      "descripcionPdf": "Los Hijos del Basilisco albergan un veneno sobrenatural en todo su cuerpo y en su aura.\n\n• Inmunidad parcial: +20 a los controles de Resistencia contra venenos y sustancias nocivas (aplicado automáticamente en RV por Principal!J60 / Tablas!P255).\n• Efecto del veneno: Quien falle el control de RV sufre Dolor Extremo tantas horas como su nivel de fracaso; si fracasa por más de 40 puntos, muerte instantánea.",
+      "tablaOpciones": [
+        {
+          "titulo": "Dificultad de RV según contacto",
+          "columnas": [
+            "Vía de inoculación",
+            "Dificultad RV"
+          ],
+          "filas": [
+            [
+              "Extensión del aura al arma (con daño)",
+              "Presencia + 20"
+            ],
+            [
+              "Contacto directo piel con piel",
+              "Presencia + 30"
+            ],
+            [
+              "Sangre o saliva",
+              "Presencia + 60"
+            ],
+            [
+              "Contacto íntimo",
+              "Presencia + 90"
+            ]
+          ]
+        }
+      ]
     },
     {
       "fila": 256,
       "nombre": "Armas Naturales (1)",
       "coste": 1,
-      "descripcion": ", Armas Naturales"
+      "descripcion": "Armas Naturales",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 80,
+      "poderes": [
+        "Armas Naturales"
+      ],
+      "resumenEfectos": "5 Ki manifestar (sin mant.); conocida gratis; Daño 40 + bono FUE, Turno +20, Crítico FIL/PEN/CON + 2 ventajas especiales.",
+      "descripcionPdf": "Permite manifestar armas físicas sobrenaturales a voluntad (garras, cabellos, huesos, alas, sangre...). Manifestarlas cuesta 5 puntos de Ki sin mantenimiento posterior.\n\n• Perfil base: Conocimiento innato gratuito (sin gastar PD). Daño Base 40 + bono de FUE, Turno +20 (como desarmado), Crítico primario a elegir (FIL, PEN o CON).\n• Incluye 2 ventajas especiales a elegir de la lista siguiente (configurables también en Personalización!V85:V88).",
+      "tablaOpciones": [
+        {
+          "titulo": "Ventajas especiales de Armas Naturales (elige 2)",
+          "columnas": [
+            "Ventaja especial",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Daño incrementado",
+              "+25 al Daño Base (2.ª vez: +50)."
+            ],
+            [
+              "Velocidad incrementada",
+              "+20 a la Velocidad base (2.ª vez: +40)."
+            ],
+            [
+              "Precisa",
+              "Obtiene la regla Precisa."
+            ],
+            [
+              "Presa incrementada",
+              "Permite Presa con +2 al atributo enfrentado."
+            ],
+            [
+              "Escudo contra proyectiles",
+              "Detiene proyectiles como un escudo."
+            ],
+            [
+              "Reducción de Armadura",
+              "Reduce 3 grados de TA (2.ª vez: 6)."
+            ],
+            [
+              "Crítico incrementado",
+              "+30 al nivel de Crítico."
+            ],
+            [
+              "Área excepcional",
+              "Ataque en área alcanza hasta 5 adversarios."
+            ],
+            [
+              "Dual",
+              "Permite un segundo ataque como arma de mano adicional."
+            ]
+          ]
+        }
+      ]
     },
     {
       "fila": 257,
       "nombre": "Armas Naturales (2)",
       "coste": 1,
-      "descripcion": ""
+      "descripcion": "Segunda entrada de Armas Naturales (coste fijo 1 PC sin recargo, Excel Tablas!N257:O257)",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 80,
+      "poderes": [
+        "Ventajas / arma natural adicional (Excel v8.7.0)"
+      ],
+      "resumenEfectos": "Entrada extra de Ficha Anima v8.7.0 (coste fijo 1 PC sin recargo de Y24; celda Tablas!R257 vacía). En Dominus Exxet solo existe una entrada.",
+      "descripcionPdf": "Nota de paridad con el manual y el Excel: Dominus Exxet (pág. 080) recoge una única entrada llamada «Armas Naturales» (1 PC). En la hoja oficial Ficha Anima v8.7.0.xlsm (Tablas!N257:O257) se añadió esta segunda fila con coste fijo = 1 PC (sin el recargo +1 PC de Principal!Y24=\"No\") y descripción vacía (R257), junto con 4 ranuras de opciones en Personalización!V85:V88, para representar la compra de ventajas especiales adicionales o una segunda arma natural acordada con el Director de Juego.",
+      "notaCoste": "Coste fijo: 1 PC (en Tablas!O257 = 1, no suma +1 PC cuando Principal!Y24 = «No»).",
+      "sinRecargoPC": true
     },
     {
       "fila": 258,
       "nombre": "Sangre de los Muertos",
       "coste": 1,
-      "descripcion": ", Sacrificio de Sangre, Marionetas de Sangre, Técnicas a través de Marionetas"
+      "descripcion": "Sacrificio de Sangre, Marionetas de Sangre, Técnicas a través de Marionetas",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 80,
+      "poderes": [
+        "Sacrificio de Sangre",
+        "Marionetas de Sangre",
+        "Técnicas a través de Marionetas"
+      ],
+      "resumenEfectos": "Vierte PV + PV/5 Ki sobre un cadáver (no esqueletos/cenizas) para alzar una Marioneta (4×PV máx. PV originales, −5 PV/hora, Tabla 21). Puede usar tus Técnicas.",
+      "descripcionPdf": "Estirpe infectada por El Libro de los Muertos. Al derramar sangre sobre un cadáver físicamente móvil (no cenizas ni esqueletos), lo alza en menos de un minuto como una marioneta semi-viva.\n\n• Sacrificio de Sangre: Sacrifica tantos PV como desee (recuperación tipo Sacrificio) y Ki equivalente a PV/5 (si no hay Ki suficiente no actúa).\n• Marionetas de Sangre: El cadáver obtiene 4×PV sacrificados (máx. los PV que tuvo en vida), usa la habilidad de combate de su señor y conserva sus propias Características, sin puntos vulnerables ni penalizadores por dolor. Pierde 5 PV por hora; al llegar a 0 PV no puede volver a levantarse.\n• Técnicas a través de Marionetas: Pueden ejecutar cualquier Técnica de Ki de su creador usando como reserva únicamente el Ki invertido al alzarlas.",
+      "tablaOpciones": [
+        {
+          "titulo": "Tabla 21: Marionetas de Sangre",
+          "columnas": [
+            "Vida sacrificada",
+            "Negativo a toda acción"
+          ],
+          "filas": [
+            [
+              "20 o menos",
+              "−100"
+            ],
+            [
+              "21 a 50",
+              "−80"
+            ],
+            [
+              "51 a 100",
+              "−60"
+            ],
+            [
+              "101 a 150",
+              "−40"
+            ],
+            [
+              "150 o más",
+              "−20"
+            ]
+          ]
+        }
+      ]
     },
     {
       "fila": 259,
       "nombre": "Sangre de Kami: Genus Loci",
       "coste": 1,
-      "descripcion": ", Sangre divina, Genus Loci"
+      "descripcion": "Sangre divina, Genus Loci",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 81,
+      "poderes": [
+        "Sangre divina",
+        "Genus Loci"
+      ],
+      "resumenEfectos": "Dificultad Inhumana. En paraje natural afín: +1 atributos físicos, +1 Acum. Ki y +15 ACT (+2 / +30 en el dominio original en Varja).",
+      "descripcionPdf": "Descendiente de un Kami de Varja ligado a un paraje natural concreto (bosque, río, montaña, lago...).\n\n• Sangre divina: Permite realizar acciones de dificultad Inhumana (común a todos los Legados de Kami).\n• Genus Loci: Estando en un paraje afín a su naturaleza eleva +1 todos sus atributos físicos y Acumulaciones de Ki, y +15 su ACT (si tiene el Don). En el dominio original del Kami en Varja estos bonos se duplican (+2 atributos físicos/Acum. Ki y +30 ACT)."
     },
     {
       "fila": 260,
       "nombre": "Sangre Kami: Sr. de la Guerra",
       "coste": 1,
-      "descripcion": ", Sangre divina, Señor de la Guerra"
+      "descripcion": "Sangre divina, Señor de la Guerra",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 81,
+      "poderes": [
+        "Sangre divina",
+        "Señor de la Guerra"
+      ],
+      "resumenEfectos": "Dificultad Inhumana. Con su arma elegida (1 Ki/asalto): +5 calidad (máx. +25), daña energía (Extrusión) y +1 a una Acumulación de Ki.",
+      "descripcionPdf": "Descendiente de un Kami guerrero asociado a un tipo de arma concreto (katana, nodachi, arco...; configurable en Personalización!Z84).\n\n• Sangre divina: Permite realizar acciones de dificultad Inhumana.\n• Señor de la Guerra: Al empuñar su tipo de arma elegida y gastar 1 punto de Ki por asalto, incrementa automáticamente la calidad del arma en +5 (hasta un máximo de +25), permite dañar energía (como Extrusión del Aura al Arma) y otorga +1 a una Acumulación de Ki determinada."
     },
     {
       "fila": 261,
       "nombre": "Sangre de El Dragón",
       "coste": 1,
-      "descripcion": ", Sangre de El Dragón"
+      "descripcion": "Sangre de El Dragón",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 81,
+      "poderes": [
+        "Sangre de El Dragón"
+      ],
+      "resumenEfectos": "Interpretativo; requisito oficial del Ars Magnus «Transformación: Los Sellos del Dragón» (Dominus Exxet pág. 093 / Tablas!$P$261).",
+      "descripcionPdf": "Descendiente o portador de una parte de la esencia de El Dragón, el primero y más grande de los Aeones.\n\n• Efectos: Sus beneficios son puramente interpretativos, pero sirve como requisito obligatorio para acceder a determinados Ars Magnus como «Transformación: Los Sellos del Dragón» (Dominus Exxet pág. 093; comprobado por Tablas!$P$261)."
     },
     {
       "fila": 262,
       "nombre": "Sangre Latente",
       "coste": 1,
-      "descripcion": ", Sangre Latente"
+      "descripcion": "Sangre Latente",
+      "fuentePdf": "Anima Beyond Fantasy - Dominus Exxet - Los dominios del ki.pdf",
+      "paginaPdf": 81,
+      "poderes": [
+        "Sangre Latente"
+      ],
+      "resumenEfectos": "Permite gastar los bonos de característica (+1) de niveles pares como PC para despertar nuevos Legados de Sangre tras la creación.",
+      "descripcionPdf": "No es un Legado de efectos inmediatos, sino la capacidad de despertar nuevos Legados ocultos en la sangre del personaje a medida que sube de nivel.\n\n• Regla: Permite gastar los bonos de +1 a Características obtenidos en cada nivel par como si fueran Puntos de Creación para escoger libremente Legados de Sangre (de forma análoga a la regla opcional Liberalización de PC). Por ejemplo, a nivel 2 puede renunciar al +1 de característica para despertar Sangre Eterna, y a nivel 4 despertar Ojos del Alma."
     }
   ]
 }

@@ -69,6 +69,7 @@ export function createBlankCharacter(overrides: Partial<CharacterSheet> = {}): C
     desplazamientoEspecial: 'Suelo',
     sinAjusteRaza: false,
     sinAjusteLegados: false,
+    ajusteLegadosComoNivel: true,
     sinAjusteArtefactos: false,
     sinAjustePDs: false,
     ajusteArtefactos: false,

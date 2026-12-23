@@ -216,9 +216,14 @@ export function PersonalizacionView({
                     onChange={(v) => updateActive((s) => ({ ...s, sinAjusteRaza: v }))}
                   />
                   <ToggleSwitch
-                    label="Sin ajuste de legados"
+                    label="Sin ajuste de legados (L7)"
                     checked={sheet.sinAjusteLegados}
                     onChange={(v) => updateActive((s) => ({ ...s, sinAjusteLegados: v }))}
+                  />
+                  <ToggleSwitch
+                    label="Legados: +1 Nivel (No = +1 PC c/u, Y24)"
+                    checked={sheet.ajusteLegadosComoNivel}
+                    onChange={(v) => updateActive((s) => ({ ...s, ajusteLegadosComoNivel: v }))}
                   />
                   <ToggleSwitch
                     label="Sin ajuste por Artefactos (O6)"

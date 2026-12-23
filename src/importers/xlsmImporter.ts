@@ -888,6 +888,8 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   const nivelSobrenatural: CharacterSheet['nivelSobrenatural'] =
     nsRaw === 'Bajo' || nsRaw === 'Medio' || nsRaw === 'Alto' ? nsRaw : 'No aplicar';
   const criaturaConPCs = getStr(wsPers, 'F9').toLowerCase().startsWith('s');
+  const sinAjusteLegados = getStr(wsPers, 'L7').toLowerCase().includes('sin ajuste');
+  const ajusteLegadosComoNivel = getStr(wsP, 'Y24').trim().toLowerCase() !== 'no';
   const sinAjusteArtefactos = getStr(wsPers, 'O6').toLowerCase().startsWith('s') || getBool(wsPers, 'O6');
   const sinAjustePDs = getStr(wsPers, 'O7').toLowerCase().startsWith('s') || getBool(wsPers, 'O7');
 
@@ -1491,6 +1493,8 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     },
     stats,
     bonosCaractNivel,
+    sinAjusteLegados,
+    ajusteLegadosComoNivel,
     sinAjusteArtefactos,
     sinAjustePDs,
     nivelSobrenatural,
