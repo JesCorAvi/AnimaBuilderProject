@@ -92,7 +92,6 @@ test('auditoría E2E de prerrequisitos, bloqueo/desbloqueo dinámico y panel de 
   // Dar Nivel de Magia suficiente en PDs para desbloquear un nodo inicial de Metamagia
   await navClick(page, 'PDs');
   await assertCleanPage(page);
-  await page.getByRole('button', { name: /Sobrenatural \/ Magia/i }).first().click().catch(() => {});
   await page.getByLabel(/Nivel de Magia PD categoría 1/i).fill('50');
 
   await navClick(page, 'Místicos');
