@@ -223,6 +223,35 @@ export function computeCombat(
     const def = COMBAT_ARTS_DATA.tablasEstilo.find((x) => normText(x.nombre) === normText(t.nombre));
     if (def) pdTablasYArtes += excelTrunc(def.coste * (isWeaponMaster ? 0.5 : 1)) * Math.max(1, t.cantidad);
   }
+  // Exact Excel formulas from Tablas!E851:F939 (ArtesM_Daño = MAX(Tablas!$X$850:$X$939))
+  let amMaxBasePlusStat = 0;
+  let amHasExplicitDamage = false;
+  let amUsesExelion = false;
+
+  const getMartialArtDamageFormula = (
+    name: string,
+    danoBase: number,
+  ): { val: number; explicit: boolean; exelion: boolean; extraBonoDano: number } => {
+    const k = normText(name);
+    if (k.startsWith('boxeo (')) return { val: danoBase + 2 * char.stats.FUE.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    if (k === 'moai thai (base)') return { val: danoBase + 2 * char.stats.FUE.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    if (k === 'moai thai (avanzado)') return { val: danoBase + 3 * char.stats.FUE.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    if (k === 'moai thai (supremo)') return { val: danoBase + 4 * char.stats.FUE.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    if (k === 'tai chi (base)') return { val: danoBase + char.stats.POD.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    if (k === 'tai chi (avanzado)') return { val: danoBase + 2 * char.stats.POD.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    if (k === 'tai chi (supremo)') return { val: danoBase + 2 * char.stats.POD.bonus, explicit: true, exelion: false, extraBonoDano: char.stats.POD.bonus };
+    if (k === 'exelion (base)' || k === 'exelion (arcano)') {
+      return { val: 2 * char.presencia.total + char.stats.POD.bonus, explicit: true, exelion: true, extraBonoDano: 0 };
+    }
+    if (k === 'suyanta (arcano)') {
+      return { val: 0, explicit: false, exelion: false, extraBonoDano: char.stats.POD.bonus };
+    }
+    if (danoBase > 0) {
+      return { val: danoBase + char.stats.FUE.bonus, explicit: true, exelion: false, extraBonoDano: 0 };
+    }
+    return { val: 0, explicit: false, exelion: false, extraBonoDano: 0 };
+  };
+
   for (const amName of combate.artesMarciales) {
     const am = COMBAT_ARTS_DATA.artesMarciales.find((x) => normText(x.nombre) === normText(amName));
     if (am) {
@@ -231,7 +260,15 @@ export function computeCombat(
       amHP += am.hp + am.bonoParada;
       amHE += am.he + am.bonoEsquiva;
       amDanoBase = Math.max(amDanoBase, am.danoBase);
-      amBonoDano += am.bonoDano;
+      const dm = getMartialArtDamageFormula(am.nombre, am.danoBase);
+      if (dm.explicit) {
+        amHasExplicitDamage = true;
+        if (dm.val >= amMaxBasePlusStat) {
+          amMaxBasePlusStat = dm.val;
+          amUsesExelion = dm.exelion;
+        }
+      }
+      amBonoDano += am.bonoDano + dm.extraBonoDano;
       amBonoTurno += am.bonoTurno;
       amBonoEnt += am.bonoEntereza;
       amBonoRot += am.bonoRotura;
@@ -390,21 +427,35 @@ export function computeCombat(
   const unarmedFam = hasAM ? 'Conocida' : determineWeaponFamiliarity('Desarmado', 'Natural', '-', armasConocidas, tipologiasConocidas);
   const unarmedPen = unarmedFam === 'Conocida' ? 0 : 60;
 
-  const sinArmasHA = opts.haBase + modATA + modFisico - unarmedPen + Math.min(opts.bonoCatHA + amHA, 50) - opts.bonoCatHA + bonoMaestroHA;
-  const sinArmasHP = opts.hpBase + modATA + modFisico - unarmedPen + Math.min(opts.bonoCatHP + amHP, 50) - opts.bonoCatHP + bonoMaestroHD;
-  const sinArmasHE = opts.heBase + modATA + modFisico + Math.min(opts.bonoCatHE + amHE, 50) - opts.bonoCatHE + bonoMaestroHD;
+  const sinArmasTurnoPers = sheet.personalizacion?.modSinArmas.turno ?? 0;
+  const sinArmasHAPers = sheet.personalizacion?.modSinArmas.ha ?? 0;
+  const sinArmasHDPers = sheet.personalizacion?.modSinArmas.hd ?? 0;
+  const sinArmasHA = opts.haBase + modATA + modFisico - unarmedPen + Math.min(opts.bonoCatHA + amHA, 50) - opts.bonoCatHA + bonoMaestroHA + sinArmasHAPers;
+  const sinArmasHP = opts.hpBase + modATA + modFisico - unarmedPen + Math.min(opts.bonoCatHP + amHP, 50) - opts.bonoCatHP + bonoMaestroHD + sinArmasHDPers;
+  const sinArmasHE = opts.heBase + modATA + modFisico + Math.min(opts.bonoCatHE + amHE, 50) - opts.bonoCatHE + bonoMaestroHD + sinArmasHDPers;
   const sinArmasTipoDef: 'Par' | 'Esq' = sinArmasHP >= sinArmasHE ? 'Par' : 'Esq';
   const sinArmasHD = Math.max(sinArmasHP, sinArmasHE);
   const sinArmasTurno =
-    char.turnoNatural.total + amBonoTurno + eqAM.penTurno + Math.min(0, combate.calidadEquipoAM);
+    char.turnoNatural.total + amBonoTurno + eqAM.penTurno + Math.min(0, combate.calidadEquipoAM) + sinArmasTurnoPers;
   const sizeRow = lookupApprox(CORE_TABLES.creacionSeres, (r) => r.fuePlusCon, char.tamano.total, CORE_TABLES.creacionSeres[0]);
+  // Combate!L21: =MAX(0,IF(C20="Desarmado",VLOOKUP(Tamaño,Tabla_CreaciónSeres,7,TRUE)+Bono_Fue,ArtesM_Daño)+L24+Personalización!Y10)
+  // Columna 7 de Tabla_CreaciónSeres es `atFisico` (10 para Medio), NO `armaNatural` (40).
+  // Si solo tiene Artes Marciales avanzadas con E=0 (Emp, Godhand, Mushin...), cae al daño desarmado base para no dar 0.
+  const persSinArmasDano = sheet.personalizacion?.modSinArmas.dano ?? 0;
+  const combL24 =
+    (opts.kiExtAuraArma ? 10 : 0) +
+    (opts.kiDanoInc ? 10 : 0) +
+    (hasAM ? amBonoDano : 0) +
+    eqAM.bonoDano +
+    combate.calidadEquipoAM * 2;
+  const baseDesarmadoDano = sizeRow.atFisico + char.stats.FUE.bonus;
   const sinArmasDano = Math.max(
     0,
-    (hasAM ? amDanoBase + amBonoDano : sizeRow.armaNatural + char.stats.FUE.bonus) +
-      (opts.kiExtAuraArma ? 10 : 0) +
-      (opts.kiDanoInc ? 10 : 0) +
-      eqAM.bonoDano +
-      combate.calidadEquipoAM * 2,
+    amHasExplicitDamage
+      ? amUsesExelion
+        ? amMaxBasePlusStat + persSinArmasDano
+        : amMaxBasePlusStat + combL24 + persSinArmasDano
+      : baseDesarmadoDano + combL24 + persSinArmasDano,
   );
   const sinArmasEnt = Math.max(
     0,

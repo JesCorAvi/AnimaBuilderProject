@@ -17,6 +17,65 @@ export interface MagicPathComputed {
   conjurosLibreAcceso: number;
 }
 
+export interface MetamagicEffectsSummary {
+  regZeonSpheres: number;
+  regZeonBonus: number;
+  proyDeterminadaSpheres: number;
+  proyDeterminadaUnlocked: Array<{ dif: number; label: string; zeon: number }>;
+  conjuroEspLimits: number[];
+  activeCounts: Record<string, number>;
+}
+
+const PROY_DET_TIERS: Array<{ dif: number; label: string; zeon: number }> = [
+  { dif: 120, label: 'Difícil', zeon: 10 },
+  { dif: 140, label: 'Muy Difícil', zeon: 20 },
+  { dif: 180, label: 'Absurdo', zeon: 40 },
+  { dif: 240, label: 'Casi Imposible', zeon: 60 },
+  { dif: 280, label: 'Imposible', zeon: 80 },
+  { dif: 320, label: 'Inhumano', zeon: 100 },
+  { dif: 440, label: 'Zen', zeon: 200 },
+];
+
+/**
+ * Resuelve los efectos numéricos y de desbloqueo de las esferas de Metamagia activas.
+ * Referencias exactas del Excel:
+ * - `PDs!W95`: `+$AA$94 + 10*(Metamagia!$R$59 + Metamagia!$X$63 + Metamagia!$X$48)` (Reg. zeónica avanzada)
+ * - `Místicos!M67:M73`: `Proyección mágica determinada` (7 esferas)
+ * - `Personalización!AE55:AE61`: `Conjuro especializado Nv 30/30/50/60/60/70/80` (7 esferas)
+ */
+export function getMetamagicEffects(sheet: CharacterSheet): MetamagicEffectsSummary {
+  const activeCounts: Record<string, number> = {};
+  const conjuroEspLimits: number[] = [];
+
+  if (sheet.misticos.usarMetamagia) {
+    for (const token of sheet.misticos.metamagiaActiva) {
+      const node = METAMAGIC_NODES.find(
+        (n) => `${n.fila}_${n.col}` === token || normText(n.nombre) === normText(token),
+      );
+      if (!node) continue;
+      const key = normText(node.nombre);
+      activeCounts[key] = (activeCounts[key] ?? 0) + 1;
+      const mEsp = /conjuro especializado nv\s*(\d+)/i.exec(node.nombre);
+      if (mEsp) {
+        conjuroEspLimits.push(Number(mEsp[1]));
+      }
+    }
+  }
+
+  conjuroEspLimits.sort((a, b) => a - b);
+  const regZeonSpheres = Math.min(3, activeCounts[normText('Regeneración zeónica avanzada')] ?? 0);
+  const proyDeterminadaSpheres = Math.min(7, activeCounts[normText('Proyección mágica determinada')] ?? 0);
+
+  return {
+    regZeonSpheres,
+    regZeonBonus: regZeonSpheres * 10,
+    proyDeterminadaSpheres,
+    proyDeterminadaUnlocked: PROY_DET_TIERS.slice(0, proyDeterminadaSpheres),
+    conjuroEspLimits,
+    activeCounts,
+  };
+}
+
 export interface MagicResult {
   nivelMagiaMax: number;
   nivelMagiaMetamagia: number;
@@ -37,6 +96,7 @@ export interface MagicResult {
   vias: MagicPathComputed[];
   cupoConjurosLA: number;
   conjurosLAUsados: number;
+  metamagicEffects: MetamagicEffectsSummary;
   breakdown: {
     zeonMax: StatBreakdown;
     regZeon: StatBreakdown;
@@ -50,6 +110,7 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
   const warnings: ValidationWarning[] = [];
 
   // 1. Metamagia (Metamagia!T37) — soporta tanto nodeId `"fila_col"` como nombre legado
+  const metamagicEffects = getMetamagicEffects(sheet);
   let nivelMagiaMetamagia = 0;
   if (misticos.usarMetamagia) {
     for (const token of misticos.metamagiaActiva) {
@@ -198,6 +259,7 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
     vias,
     cupoConjurosLA,
     conjurosLAUsados,
+    metamagicEffects,
     breakdown: {
       zeonMax: {
         total: zeonMax,

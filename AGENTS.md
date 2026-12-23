@@ -39,7 +39,7 @@
 | `src/App.tsx`, `src/index.css` | Shell con cabecera sticky (56px), sidebar fiel al Excel (220px en escritorio, drawer móvil), tokens CSS modo claro/oscuro (`light-dark()`), estilos `@media print`. |
 | `scripts/` | `verify_phase3.ts` (Zod + conteos), `verify_parity_complete.py` (157/157 ítems), `update_parity_matrix.py`, `reverse_engineer/` (auditoría inicial + `generate_golden_masters.py`), `extract_data/` (`extract_all_tables.py`, `enrich_from_pdfs.py`, `extract_preset_ki_techniques.py`), `audit_pdfs/`, `deep_audit/` (auditoría OOXML en 2 pasadas + `fix_metamagic_json.py`), `visual_audit/` (`render_all_excel_sheets.py`, `capture_web_renders.mjs`). |
 | `analysis/` | Volcados forenses del `.xlsm`: `01_sheets_inventory.json`, `02_vba_macros/`, `03*`, `04*`, `05*`, `specs/` (13 hojas `.md`), `deep_audit/` (formato condicional, validaciones, controles, comentarios, prerrequisitos), `visual_audit/sheets_layout_geometry.json`, auditorías PDF. |
-| `tests/` | Vitest: `engine/golden_masters.test.ts` (11), `engine/subsystems.test.ts` (6), `engine/mechanics.test.ts` (5), `prerequisites_and_rules.test.ts` (19 negativos), `xlsm_roundtrip.test.ts` (3 reales), `stress_and_edge_cases.test.ts` (7 fuzzing) = **51 tests**. `golden/` (11 JSON Excel COM). E2E Playwright (`e2e/`): `app.spec.ts`, `full_audit.spec.ts`, `prerequisites_audit.spec.ts`, `visual_trees.spec.ts` = **4 specs**. |
+| `tests/` | Vitest: `engine/golden_masters.test.ts` (11), `engine/subsystems.test.ts` (6), `engine/mechanics.test.ts` (7), `prerequisites_and_rules.test.ts` (19 negativos), `xlsm_roundtrip.test.ts` (3 reales), `stress_and_edge_cases.test.ts` (7 fuzzing) = **53 tests**. `golden/` (11 JSON Excel COM). E2E Playwright (`e2e/`): `app.spec.ts`, `full_audit.spec.ts`, `prerequisites_audit.spec.ts`, `visual_trees.spec.ts` = **4 specs**. |
 | `docs/` | Ver índice de lectura bajo demanda en sección 9. |
 
 ---
@@ -110,6 +110,7 @@
 | `DEC-015` | Corrección de 23 nodos de `metamagic.json` desde `Metamagia!T37` + aristas de *Arcana Exxet* pág. 21. |
 | `DEC-016` | Motor `src/engine/rules/` desacoplado de `computeCharacter()` + override de DJ off por defecto. |
 | `DEC-017` | Nombres oficiales exactos de `advantages.json` en incompatibilidades y acceso psíquico (`Acceso libre a dis. psiquicas`, `Salud enfermiza`, etc.). |
+| `DEC-018` | Daño desarmado `atFisico` (`Combate!L21` col. 7) + fórmulas reales de Artes Marciales (`Tablas!E851:F939`, fallback `E=0`) + efectos de Metamagia (`PDs!W95`, `Místicos!M67:M73`, `Personalización!AE55:AE61`, 41 descripciones *Arcana Exxet*). |
 
 ---
 

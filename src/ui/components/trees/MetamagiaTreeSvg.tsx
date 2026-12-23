@@ -9,6 +9,7 @@ import {
   type ComputedCharacter,
   type MetamagicNodeEntry,
 } from '@/engine';
+import { METAMAGIC_INFO } from '@/ui/lib/metamagicDescriptions';
 import { InteractiveTreeCanvas, type InteractiveTreeCanvasHandle } from '@/ui/primitives/InteractiveTreeCanvas';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import { Button, Input, ToggleSwitch } from '@/ui/primitives/ui';
@@ -324,6 +325,23 @@ export function MetamagiaTreeSvg({
                   <RequirementBadges checks={selectedElig.checks} />
                 </div>
               )}
+
+              {(() => {
+                const info = METAMAGIC_INFO[selectedNode.nombre];
+                if (!info) return null;
+                const count = magic.metamagicEffects.activeCounts[selectedNode.nombre.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '')] ?? 0;
+                return (
+                  <div className="pt-2 border-t border-border space-y-1">
+                    <div className="flex items-center justify-between text-[10.5px]">
+                      <span className="font-semibold text-magic">{info.rama} Archanum</span>
+                      {count > 0 && <span className="font-mono text-success font-semibold">×{count} activa{count > 1 ? 's' : ''}</span>}
+                    </div>
+                    <p className="font-display text-[12.5px] leading-snug text-foreground">
+                      {info.resumen}
+                    </p>
+                  </div>
+                );
+              })()}
 
               <div className="pt-2 border-t border-border text-[11px] text-muted">
                 <strong className="text-foreground">Conectada con ({selectedNode.neighbors.length}):</strong>{' '}

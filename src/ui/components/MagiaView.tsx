@@ -522,27 +522,60 @@ export function MagiaView({
               </Card>
             </div>
 
-            {/* Tabla rápida de Dificultades / Proyección Mágica (Místicos!p1) */}
+            {/* Tabla rápida de Dificultades / Proyección Mágica (Místicos!p1 + Místicos!M67:M73) */}
             <Card className="xl:col-span-4 overflow-hidden">
               <CardHeader className="py-3">
                 <CardTitle className="text-sm">Referencia · Dificultades</CardTitle>
+                {magic.metamagicEffects.proyDeterminadaSpheres > 0 && (
+                  <Badge variant="magic" className="text-[10px]">
+                    Det. {magic.metamagicEffects.proyDeterminadaSpheres}/7
+                  </Badge>
+                )}
               </CardHeader>
               <table className="anima-table text-xs">
                 <thead>
                   <tr>
                     <th>Dificultad</th>
                     <th className="text-right">Resultado</th>
+                    {magic.metamagicEffects.proyDeterminadaSpheres > 0 && (
+                      <th className="text-right">Det. (Zeón)</th>
+                    )}
                   </tr>
                 </thead>
                 <tbody>
-                  {PROY_DIF_REF.map((r) => (
-                    <tr key={r.dif}>
-                      <th scope="row">{r.label}</th>
-                      <td className="text-right font-mono font-semibold tabular-nums">{r.dif}</td>
-                    </tr>
-                  ))}
+                  {PROY_DIF_REF.map((r) => {
+                    const det = magic.metamagicEffects.proyDeterminadaUnlocked.find(
+                      (u) => String(u.dif) === r.dif,
+                    );
+                    return (
+                      <tr key={r.dif}>
+                        <th scope="row">{r.label}</th>
+                        <td className="text-right font-mono font-semibold tabular-nums">{r.dif}</td>
+                        {magic.metamagicEffects.proyDeterminadaSpheres > 0 && (
+                          <td className="text-right font-mono text-magic tabular-nums">
+                            {det ? `${det.zeon} Z` : '—'}
+                          </td>
+                        )}
+                      </tr>
+                    );
+                  })}
+                  {magic.metamagicEffects.proyDeterminadaUnlocked
+                    .filter((u) => u.dif > 320)
+                    .map((u) => (
+                      <tr key={u.dif}>
+                        <th scope="row">{u.label}</th>
+                        <td className="text-right font-mono font-semibold tabular-nums">{u.dif}</td>
+                        <td className="text-right font-mono text-magic tabular-nums">{u.zeon} Z</td>
+                      </tr>
+                    ))}
                 </tbody>
               </table>
+              {magic.metamagicEffects.regZeonBonus > 0 && (
+                <div className="px-3 py-2 border-t border-border bg-primary-soft/50 text-[11px] text-foreground">
+                  <strong>Metamagia activa:</strong> Reg. zeónica avanzada{' '}
+                  <strong className="text-magic">+{magic.metamagicEffects.regZeonBonus}</strong> base (PDs!W95).
+                </div>
+              )}
             </Card>
           </div>
         </div>

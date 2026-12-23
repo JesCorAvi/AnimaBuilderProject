@@ -2,7 +2,7 @@
  * Motor de Desarrollo, Multiclase y Compra de PDs en Primarias.
  * Referencias exactas: hoja `PDs` (filas 7-17, 25-42, 93-112, 188-194) de Ficha Anima v8.7.0.xlsm.
  */
-import { CORE_TABLES } from '@/data';
+import { CORE_TABLES, METAMAGIC_NODES } from '@/data';
 import {
   excelTrunc,
   getCategoryNum,
@@ -331,8 +331,20 @@ export function computeDevelopment(
         break;
       }
       case 'MultReg': {
-        // PDs!W95 = $AA$94 (ACT_final) + metamagia bonuses
-        bonoCarac = primarias.ACT?.total ?? actBaseTotal;
+        // PDs!W95 = $AA$94 (ACT_final) + 10*(Metamagia!$R$59 + $X$63 + $X$48)
+        let metaRegBonus = 0;
+        if (sheet.misticos.usarMetamagia) {
+          for (const token of sheet.misticos.metamagiaActiva) {
+            const node = METAMAGIC_NODES.find(
+              (n) => `${n.fila}_${n.col}` === token || normText(n.nombre) === normText(token),
+            );
+            if (node && normText(node.nombre) === normText('Regeneración zeónica avanzada')) {
+              metaRegBonus += 10;
+            }
+          }
+          metaRegBonus = Math.min(30, metaRegBonus);
+        }
+        bonoCarac = (primarias.ACT?.total ?? actBaseTotal) + metaRegBonus;
         break;
       }
       case 'NivelMagia':

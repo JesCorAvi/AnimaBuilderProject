@@ -1693,6 +1693,12 @@ export function PersonalizacionView({
                       + Fila
                     </Button>
                   </div>
+                  {computed.magic.metamagicEffects.conjuroEspLimits.length > 0 && (
+                    <div className="text-[10.5px] text-magic bg-surface-elevated/60 border border-border rounded-[2px] px-2 py-1 tabular-nums">
+                      <strong>Desbloqueados por Metamagia (AE55:AE61):</strong>{' '}
+                      {computed.magic.metamagicEffects.conjuroEspLimits.map((l) => `Nv ${l}`).join(' · ')}
+                    </div>
+                  )}
                   {p.conjurosEspecializados.map((ce, i) => (
                     <div key={i} className="grid grid-cols-[48px_minmax(0,1fr)_48px_18px] gap-1 items-center">
                       <Input
