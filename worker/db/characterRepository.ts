@@ -86,6 +86,95 @@ export async function listCharactersByUser(
   return (results ?? []).map(toSummary);
 }
 
+interface JoinedCharacterSubsystemRow extends CharacterDbRow {
+  sub_character_id: string | null;
+  identity_json: string | null;
+  stats_json: string | null;
+  development_json: string | null;
+  combat_json: string | null;
+  ki_json: string | null;
+  magic_json: string | null;
+  psychic_json: string | null;
+  elan_json: string | null;
+  customization_json: string | null;
+  notes_json: string | null;
+  sub_updated_at: string | null;
+}
+
+/**
+ * Lista los personajes del usuario junto con las fichas hidratadas (hasta `maxHydrated`
+ * más recientes) en una sola consulta SQLite, sin requerir migración de esquema.
+ */
+export async function listCharactersByUserHydrated(
+  db: D1Database,
+  userId: string,
+  maxHydrated = 30,
+): Promise<{ metas: CharacterSummaryRow[]; sheets: CharacterSheet[] }> {
+  const { results } = await db
+    .prepare(
+      `SELECT c.id, c.user_id, c.name, c.race, c.category, c.level, c.gnosis, c.portrait_url,
+              c.current_hp, c.current_fatigue, c.current_ki, c.current_zeon, c.current_cv,
+              c.is_public, c.share_id, c.schema_version, c.created_at, c.updated_at,
+              s.character_id AS sub_character_id,
+              s.identity_json, s.stats_json, s.development_json, s.combat_json,
+              s.ki_json, s.magic_json, s.psychic_json, s.elan_json,
+              s.customization_json, s.notes_json, s.updated_at AS sub_updated_at
+       FROM characters c
+       LEFT JOIN character_subsystems s ON s.character_id = c.id
+       WHERE c.user_id = ?
+       ORDER BY c.updated_at DESC`,
+    )
+    .bind(userId)
+    .all<JoinedCharacterSubsystemRow>();
+
+  const rows = results ?? [];
+  const metas: CharacterSummaryRow[] = [];
+  const sheets: CharacterSheet[] = [];
+
+  for (let i = 0; i < rows.length; i++) {
+    const r = rows[i];
+    metas.push(toSummary(r));
+    if (
+      i < maxHydrated &&
+      r.sub_character_id &&
+      r.identity_json &&
+      r.stats_json &&
+      r.development_json &&
+      r.combat_json &&
+      r.ki_json &&
+      r.magic_json &&
+      r.psychic_json &&
+      r.elan_json &&
+      r.customization_json &&
+      r.notes_json &&
+      r.sub_updated_at
+    ) {
+      try {
+        sheets.push(
+          relationalRowsToSheet(r, {
+            character_id: r.sub_character_id,
+            identity_json: r.identity_json,
+            stats_json: r.stats_json,
+            development_json: r.development_json,
+            combat_json: r.combat_json,
+            ki_json: r.ki_json,
+            magic_json: r.magic_json,
+            psychic_json: r.psychic_json,
+            elan_json: r.elan_json,
+            customization_json: r.customization_json,
+            notes_json: r.notes_json,
+            updated_at: r.sub_updated_at,
+          }),
+        );
+      } catch {
+        // Si una fila antigua falla el parseo, se mantiene su tarjeta resumen y no rompe la lista
+      }
+    }
+  }
+
+  return { metas, sheets };
+}
+
 export interface HydratedCharacterRecord {
   sheet: CharacterSheet;
   meta: CharacterSummaryRow;

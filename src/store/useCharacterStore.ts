@@ -279,20 +279,21 @@ function removeShareParamFromUrl(): void {
 async function hydrateCloudLibrary(
   set: (partial: Partial<CharacterStoreState>) => void,
 ): Promise<void> {
-  const [summaries, localChars] = await Promise.all([
-    listCloudCharacters(),
+  const [{ characters: summaries, sheets }, localChars] = await Promise.all([
+    listCloudCharacters({ hydrate: true }),
     listCharacters().catch(() => [] as CharacterSheet[]),
   ]);
   const metaById: Record<string, CloudCharacterMeta> = {};
   for (const s of summaries) metaById[s.id] = s;
   const localPendingIds = localChars.filter((c) => !metaById[c.id]).map((c) => c.id);
+  const hydratedSheets = (sheets ?? []).map((s) => sanitizeCharacterPortraits(s).sheet);
 
   set({
     initialized: true,
     cloudSummaries: summaries,
     cloudMetaById: metaById,
     localPendingIds,
-    characters: [],
+    characters: hydratedSheets,
     activeId: null,
     activeLoading: false,
     saveStatus: 'saved',

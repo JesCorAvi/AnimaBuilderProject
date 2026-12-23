@@ -330,7 +330,13 @@ async function main() {
     const ownerCtx = await browser.newContext();
     const ownerPage = await ownerCtx.newPage();
     const ownerErrors = [];
-    ownerPage.on('pageerror', (e) => ownerErrors.push(e.message));
+    ownerPage.on('pageerror', (e) => {
+      ownerErrors.push(e.message);
+      console.error('      [owner pageerror]', e.message);
+    });
+    ownerPage.on('console', (m) => {
+      if (m.type() === 'error') console.error('      [owner console.error]', m.text());
+    });
     await ownerPage.goto(BASE_URL, { waitUntil: 'networkidle' });
     await ownerPage.evaluate(async () => {
       await fetch('/auth/dev-login', {
@@ -339,9 +345,40 @@ async function main() {
         body: JSON.stringify({ email: 'e2e-cloud@anima.local', displayName: 'Cronista E2E' }),
       });
     });
+    const hydrateCheck = await ownerPage.evaluate(async () => {
+      const r = await fetch('/api/characters?hydrate=1');
+      return { status: r.status, text: (await r.text()).slice(0, 300) };
+    });
+    console.log('      [/api/characters?hydrate=1]', hydrateCheck.status, hydrateCheck.text.slice(0, 180));
     await ownerPage.reload({ waitUntil: 'networkidle' });
     await ownerPage.getByText('Sincronizado en la nube').waitFor({ timeout: 10000 });
     await ownerPage.getByText(realSheets[0].sheet.general.nombre).first().waitFor({ timeout: 10000 });
+
+    // Comprobar que la tarjeta en la nube muestra datos reales calculados (PV, Turno, HA, HD, PDs) y no "—"
+    const firstCard = ownerPage.locator('.anima-plate').filter({ hasText: realSheets[0].sheet.general.nombre }).first();
+    const cardText = await firstCard.innerText();
+    assert.ok(/\bPV\b/i.test(cardText) && /\bTURNO\b/i.test(cardText) && /\bHA\b/i.test(cardText) && /\b(HP|HE)\b/i.test(cardText), `Faltan stats en tarjeta nube: ${cardText}`);
+    assert.ok(!cardText.includes('Abre la ficha para calcular'), 'La tarjeta nube no se hidrató con ?hydrate=1');
+
+    // Comprobar que el botón Eliminar está 100 % dentro del borde derecho de la tarjeta (sin recorte)
+    const deleteBtn = firstCard.getByRole('button', { name: `Eliminar ${realSheets[0].sheet.general.nombre}` });
+    const cardBox = await firstCard.boundingBox();
+    const delBox = await deleteBtn.boundingBox();
+    assert.ok(cardBox && delBox, 'No se pudo medir tarjeta o botón Eliminar');
+    assert.ok(delBox.x + delBox.width <= cardBox.x + cardBox.width + 1, `Botón Eliminar recortado: del=${delBox.x + delBox.width}, card=${cardBox.x + cardBox.width}`);
+
+    // Captura visual de las tarjetas en la nube (dentro de TMP_DIR para autolimpieza)
+    const shotPath = path.join(TMP_DIR, 'dashboard_cloud_check.png');
+    await ownerPage.screenshot({ path: shotPath, fullPage: true });
+
+    // Verificar duplicar + eliminar desde la tarjeta en la nube
+    const beforeCount = await ownerPage.getByRole('button', { name: /^Eliminar / }).count();
+    await firstCard.getByRole('button', { name: `Duplicar ${realSheets[0].sheet.general.nombre}` }).click();
+    await ownerPage.waitForFunction((n) => document.querySelectorAll('button[aria-label^="Eliminar "]').length === n + 1, beforeCount, { timeout: 10000 });
+    const copyName = `${realSheets[0].sheet.general.nombre} (Copia)`;
+    await ownerPage.getByRole('button', { name: `Eliminar ${copyName}` }).first().click();
+    await ownerPage.getByRole('button', { name: 'Eliminar ficha' }).click();
+    await ownerPage.waitForFunction((n) => document.querySelectorAll('button[aria-label^="Eliminar "]').length === n, beforeCount, { timeout: 10000 });
 
     // Abrir diálogo Compartir desde la ficha y comprobar enlace visible
     await ownerPage.getByRole('button', { name: `Compartir ${realSheets[0].sheet.general.nombre}` }).click();

@@ -12,6 +12,7 @@ import {
   getCharacterById,
   getPublicCharacterByShareId,
   listCharactersByUser,
+  listCharactersByUserHydrated,
   OwnershipError,
   patchCharacterVitals,
   setCharacterSharing,
@@ -66,8 +67,13 @@ export async function handleApiRoutes(request: Request, env: Env, pathname: stri
   }
 
   try {
-    // GET /api/characters
+    // GET /api/characters (?hydrate=1 incluye fichas completas en 1 sola consulta)
     if (pathname === '/api/characters' && method === 'GET') {
+      const reqUrl = new URL(request.url);
+      if (reqUrl.searchParams.get('hydrate') === '1') {
+        const { metas, sheets } = await listCharactersByUserHydrated(env.DB, session.user.id);
+        return jsonResponse({ characters: metas, sheets });
+      }
       const items = await listCharactersByUser(env.DB, session.user.id);
       return jsonResponse({ characters: items });
     }

@@ -88,17 +88,27 @@ export async function logoutCloud(): Promise<void> {
   });
 }
 
-export async function listCloudCharacters(): Promise<CloudCharacterMeta[]> {
-  const res = await fetch('/api/characters', {
+export async function listCloudCharacters(options?: {
+  hydrate?: boolean;
+}): Promise<{ characters: CloudCharacterMeta[]; sheets?: CharacterSheet[] }> {
+  const qs = options?.hydrate ? '?hydrate=1' : '';
+  const res = await fetch(`/api/characters${qs}`, {
     method: 'GET',
     credentials: 'same-origin',
     headers: { Accept: 'application/json' },
   });
-  const data = await readJsonIfPresent<{ characters?: CloudCharacterMeta[]; error?: string }>(res);
+  const data = await readJsonIfPresent<{
+    characters?: CloudCharacterMeta[];
+    sheets?: CharacterSheet[];
+    error?: string;
+  }>(res);
   if (!res.ok || !data) {
     throw new Error(data?.error ?? 'No se pudo cargar tu biblioteca en la nube.');
   }
-  return data.characters ?? [];
+  return {
+    characters: data.characters ?? [],
+    ...(Array.isArray(data.sheets) ? { sheets: data.sheets } : {}),
+  };
 }
 
 export async function getCloudCharacter(
