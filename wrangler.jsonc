@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "anima-beyond-fantasy-web",
+  "name": "animabuilder",
   "main": "worker/index.ts",
   "compatibility_date": "2026-04-01",
   "compatibility_flags": [],
@@ -13,10 +13,10 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "anima-web-db",
+      "database_name": "animabuilder",
       // Sustituye por el database_id real devuelto por:
       // npx wrangler d1 create anima-web-db
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "9f957f68-ae1b-4d94-b193-d9792f50ec5e",
       "migrations_dir": "migrations"
     }
   ]
