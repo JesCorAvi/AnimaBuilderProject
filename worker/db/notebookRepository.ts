@@ -739,7 +739,8 @@ export async function saveCampaignNotebookPage(
   const current = await db
     .prepare(
       `SELECT id, notebook_id, title, content_json, sort_order, version,
-              last_edited_by_user_id, last_edited_by_name, updated_at
+              last_edited_by_user_id, last_edited_by_name,
+              editing_user_id, editing_user_name, editing_expires_at, updated_at
        FROM campaign_notebook_pages
        WHERE id = ? AND notebook_id = ?`,
     )
@@ -753,20 +754,25 @@ export async function saveCampaignNotebookPage(
       version: number;
       last_edited_by_user_id: string | null;
       last_edited_by_name: string | null;
+      editing_user_id: string | null;
+      editing_user_name: string | null;
+      editing_expires_at: string | null;
       updated_at: string;
     }>();
   if (!current) throw new NotebookError(404, 'Página no encontrada.', 'NOT_FOUND');
 
-  const currentVersion = Number(current.version) || 1;
-  if (!input.forceOverwrite && input.expectedVersion !== undefined && input.expectedVersion !== currentVersion) {
+  // Bloqueo exclusivo de escritura: si otra persona está escribiendo activamente, rechazar con 423 Locked
+  const lockedBy = activeEditingPresence(current, userId);
+  if (lockedBy) {
     throw new NotebookError(
-      409,
-      `Conflicto de edición: ${current.last_edited_by_name ?? 'otro usuario'} guardó una versión más reciente.`,
-      'VERSION_CONFLICT',
-      { latestPage: mapCampaignPage(current) },
+      423,
+      `${lockedBy.name} está escribiendo en esta página. Espera a que termine para editar.`,
+      'PAGE_LOCKED',
+      { editingBy: lockedBy },
     );
   }
 
+  const currentVersion = Number(current.version) || 1;
   const nextTitle = input.title !== undefined ? input.title.trim().slice(0, 120) || 'Sin título' : current.title;
   const nextContent =
     input.contentJson !== undefined ? assertValidContent(input.contentJson) : current.content_json;
@@ -810,9 +816,34 @@ export async function updateCampaignNotebookPagePresence(
   userId: string,
   userDisplayName: string,
   active: boolean,
-): Promise<{ ok: true }> {
+): Promise<{ ok: true; locked: boolean }> {
   await requireNotebookAccess(db, campaignId, notebookId, userId);
+
   if (active) {
+    const current = await db
+      .prepare(
+        `SELECT editing_user_id, editing_user_name, editing_expires_at
+         FROM campaign_notebook_pages
+         WHERE id = ? AND notebook_id = ?`,
+      )
+      .bind(pageId, notebookId)
+      .first<{
+        editing_user_id: string | null;
+        editing_user_name: string | null;
+        editing_expires_at: string | null;
+      }>();
+    if (!current) throw new NotebookError(404, 'Página no encontrada.', 'NOT_FOUND');
+
+    const lockedBy = activeEditingPresence(current, userId);
+    if (lockedBy) {
+      throw new NotebookError(
+        423,
+        `${lockedBy.name} está escribiendo en esta página.`,
+        'PAGE_LOCKED',
+        { editingBy: lockedBy },
+      );
+    }
+
     const expiresAt = new Date(Date.now() + PRESENCE_TTL_MS).toISOString();
     await db
       .prepare(
@@ -822,17 +853,18 @@ export async function updateCampaignNotebookPagePresence(
       )
       .bind(userId, userDisplayName, expiresAt, pageId, notebookId)
       .run();
-  } else {
-    await db
-      .prepare(
-        `UPDATE campaign_notebook_pages
-         SET editing_user_id = NULL, editing_user_name = NULL, editing_expires_at = NULL
-         WHERE id = ? AND notebook_id = ? AND editing_user_id = ?`,
-      )
-      .bind(pageId, notebookId, userId)
-      .run();
+    return { ok: true, locked: true };
   }
-  return { ok: true };
+
+  await db
+    .prepare(
+      `UPDATE campaign_notebook_pages
+       SET editing_user_id = NULL, editing_user_name = NULL, editing_expires_at = NULL
+       WHERE id = ? AND notebook_id = ? AND editing_user_id = ?`,
+    )
+    .bind(pageId, notebookId, userId)
+    .run();
+  return { ok: true, locked: false };
 }
 
 export async function deleteCampaignNotebookPage(

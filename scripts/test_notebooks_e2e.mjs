@@ -211,7 +211,7 @@ async function main() {
     assert.equal(masterReadCharNb.pages.length, 1);
     assert.ok(masterReadCharNb.pages[0].contentJson.includes(SECRET));
 
-    console.log('[5/6] Probando cuaderno compartido (Jugador A ↔ Máster, 403 Jugador B, polling y conflicto 409)...');
+    console.log('[5/6] Probando cuaderno compartido (Jugador A ↔ Máster, 403 Jugador B, polling y bloqueo exclusivo 423)...');
     const createdNb = await (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks`, {
       method: 'POST',
       headers: { Cookie: cookiePlayerA, 'Content-Type': 'application/json' },
@@ -263,7 +263,7 @@ async function main() {
     ).json();
     assert.equal(pollSame.changed, false);
 
-    // Presencia suave de escritura
+    // Presencia / bloqueo exclusivo: Máster empieza a escribir -> Jugador A recibe 423 Locked en presence y PUT
     assert.equal(
       (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}/presence`, {
         method: 'POST',
@@ -272,32 +272,47 @@ async function main() {
       })).status,
       200,
     );
-    const pollWithPresence = await (
+    const pollWithLock = await (
       await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}?sinceVersion=2`, {
         headers: { Cookie: cookiePlayerA },
       })
     ).json();
-    assert.equal(pollWithPresence.editingBy?.name, 'Máster NB');
+    assert.equal(pollWithLock.editingBy?.name, 'Máster NB');
 
-    // Conflicto 409 con expectedVersion obsoleta
-    const conflictRes = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}`, {
+    // Jugador A intenta adquirir lock mientras Máster escribe -> 423 Locked
+    const lockAttempt = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}/presence`, {
+      method: 'POST',
+      headers: { Cookie: cookiePlayerA, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ active: true }),
+    });
+    assert.equal(lockAttempt.status, 423);
+    assert.equal((await lockAttempt.json()).code, 'PAGE_LOCKED');
+
+    // Jugador A intenta PUT mientras Máster escribe -> 423 Locked
+    const putLocked = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}`, {
       method: 'PUT',
       headers: { Cookie: cookiePlayerA, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ contentJson: makeRichDoc('Choque'), expectedVersion: 1 }),
+      body: JSON.stringify({ contentJson: makeRichDoc('Intento bloqueado') }),
     });
-    assert.equal(conflictRes.status, 409);
-    const conflictBody = await conflictRes.json();
-    assert.equal(conflictBody.code, 'VERSION_CONFLICT');
-    assert.equal(conflictBody.latestPage.version, 2);
+    assert.equal(putLocked.status, 423);
 
-    // Sobrescritura forzada -> v3
-    const forceRes = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}`, {
+    // Máster termina y guarda (libera el bloqueo automáticamente) -> v3
+    const masterSaveRes = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}`, {
+      method: 'PUT',
+      headers: { Cookie: cookieMaster, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ contentJson: makeRichDoc('Texto final del Máster') }),
+    });
+    assert.equal(masterSaveRes.status, 200);
+    assert.equal((await masterSaveRes.json()).page.version, 3);
+
+    // Ahora Jugador A ya puede escribir de nuevo -> v4
+    const playerAfterUnlock = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}/pages/${pgId}`, {
       method: 'PUT',
       headers: { Cookie: cookiePlayerA, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ contentJson: makeRichDoc('Resuelto'), expectedVersion: 2, forceOverwrite: true }),
+      body: JSON.stringify({ contentJson: makeRichDoc('Respuesta de Alaric') }),
     });
-    assert.equal(forceRes.status, 200);
-    assert.equal((await forceRes.json()).page.version, 3);
+    assert.equal(playerAfterUnlock.status, 200);
+    assert.equal((await playerAfterUnlock.json()).page.version, 4);
 
     console.log('[6/6] Probando editor Tiptap en Playwright (invitado local sin /api/* y campaña)...');
     browser = await chromium.launch({ headless: true });

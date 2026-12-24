@@ -42,12 +42,12 @@ export interface EditingPresence {
   name: string;
 }
 
-export class VersionConflictError extends Error {
-  readonly latestPage: CampaignNotebookPage;
-  constructor(message: string, latestPage: CampaignNotebookPage) {
+export class PageLockedError extends Error {
+  readonly editingBy: EditingPresence;
+  constructor(message: string, editingBy: EditingPresence) {
     super(message);
-    this.name = 'VersionConflictError';
-    this.latestPage = latestPage;
+    this.name = 'PageLockedError';
+    this.editingBy = editingBy;
   }
 }
 
@@ -64,10 +64,10 @@ async function nbRequest<T>(url: string, init: RequestInit = {}): Promise<T> {
   });
   const ct = res.headers.get('content-type') ?? '';
   const data = ct.includes('application/json') ? ((await res.json()) as Record<string, unknown>) : null;
-  if (res.status === 409 && data?.code === 'VERSION_CONFLICT' && data.latestPage) {
-    throw new VersionConflictError(
-      typeof data.error === 'string' ? data.error : 'Conflicto de versión.',
-      data.latestPage as CampaignNotebookPage,
+  if (res.status === 423 && data?.code === 'PAGE_LOCKED' && data.editingBy) {
+    throw new PageLockedError(
+      typeof data.error === 'string' ? data.error : 'Esta página está bloqueada por otro usuario.',
+      data.editingBy as EditingPresence,
     );
   }
   if (!res.ok) {
@@ -231,8 +231,8 @@ export async function sendNotebookPresenceApi(
   notebookId: string,
   pageId: string,
   active: boolean,
-): Promise<void> {
-  await nbRequest(
+): Promise<{ ok: true; locked: boolean }> {
+  return nbRequest(
     `/api/campaigns/${encodeURIComponent(campaignId)}/notebooks/${encodeURIComponent(notebookId)}/pages/${encodeURIComponent(pageId)}/presence`,
     { method: 'POST', body: JSON.stringify({ active }) },
   );

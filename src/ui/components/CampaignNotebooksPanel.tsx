@@ -1,17 +1,17 @@
 import * as React from 'react';
 import {
-  AlertTriangle,
   ArrowDown,
   ArrowLeft,
   ArrowUp,
   BookOpen,
   Check,
+  Lock,
   Pencil,
   Plus,
   Trash2,
 } from 'lucide-react';
 import {
-  VersionConflictError,
+  PageLockedError,
   createCampaignNotebookApi,
   createCampaignNotebookPageApi,
   deleteCampaignNotebookApi,
@@ -35,8 +35,8 @@ import { Badge, Button, Field, Input } from '@/ui/primitives/ui';
 
 /**
  * Panel de Cuadernos Compartidos de Campaña (Jugador dueño ↔ Máster) sobre Cloudflare D1.
- * Incluye autoguardado (~1.5 s), polling ligero (3.5 s cuando la pestaña está visible),
- * indicador de presencia ("está escribiendo...") y resolución de conflictos 409.
+ * Usa bloqueo exclusivo de escritura: mientras una persona está escribiendo, la otra ve
+ * la página en solo lectura hasta que pare (y recibe sus cambios automáticamente).
  */
 export function CampaignNotebooksPanel({
   campaignId,
@@ -54,8 +54,7 @@ export function CampaignNotebooksPanel({
 
   const [saveState, setSaveState] = React.useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
   const [syncNotice, setSyncNotice] = React.useState<string | null>(null);
-  const [editingBy, setEditingBy] = React.useState<EditingPresence | null>(null);
-  const [conflictPage, setConflictPage] = React.useState<CampaignNotebookPage | null>(null);
+  const [lockedBy, setLockedBy] = React.useState<EditingPresence | null>(null);
   const [error, setError] = React.useState<string | null>(null);
 
   // Modales
@@ -65,12 +64,11 @@ export function CampaignNotebooksPanel({
   const [renamePageDraft, setRenamePageDraft] = React.useState('');
   const [confirmDeletePage, setConfirmDeletePage] = React.useState<CampaignNotebookPage | null>(null);
 
-  // Refs para debounce, polling y detección de cambios locales sin guardar
   const saveTimerRef = React.useRef<ReturnType<typeof setTimeout> | null>(null);
   const dirtyRef = React.useRef(false);
   const localContentRef = React.useRef<string>(EMPTY_TIPTAP_JSON);
   const localVersionRef = React.useRef<number>(1);
-  const lastPresenceSentRef = React.useRef<number>(0);
+  const lastLockHeartbeatRef = React.useRef<number>(0);
 
   const refreshList = React.useCallback(async () => {
     setLoadingList(true);
@@ -94,14 +92,12 @@ export function CampaignNotebooksPanel({
 
   const activePage = pages.find((p) => p.id === activePageId) ?? null;
 
-  // Mantener refs sincronizadas al cambiar de página
   React.useEffect(() => {
     if (!activePage) return;
     dirtyRef.current = false;
     localContentRef.current = activePage.contentJson;
     localVersionRef.current = activePage.version;
-    setConflictPage(null);
-    setEditingBy(null);
+    setLockedBy(null);
     setSyncNotice(null);
     setSaveState('idle');
   }, [activePageId]);
@@ -121,7 +117,7 @@ export function CampaignNotebooksPanel({
     }
   };
 
-  // Polling automático cada 3.5 s mientras la pestaña esté visible y haya una página abierta
+  // Polling ligero cada 2.5 s mientras la pestaña esté visible
   React.useEffect(() => {
     if (!activeNb || !activePageId) return;
     const nbId = activeNb.id;
@@ -136,69 +132,66 @@ export function CampaignNotebooksPanel({
           pgId,
           localVersionRef.current,
         );
-        setEditingBy(res.editingBy);
-        if (res.changed) {
-          if (!dirtyRef.current && !conflictPage) {
-            localVersionRef.current = res.page.version;
-            localContentRef.current = res.page.contentJson;
-            setPages((prev) => prev.map((p) => (p.id === res.page.id ? res.page : p)));
-            if (res.page.lastEditedByName) {
-              setSyncNotice(`Actualizado por ${res.page.lastEditedByName}`);
-            }
-          } else if (!conflictPage) {
-            setConflictPage(res.page);
+        setLockedBy(res.editingBy);
+        if (res.changed && !dirtyRef.current) {
+          localVersionRef.current = res.page.version;
+          localContentRef.current = res.page.contentJson;
+          setPages((prev) => prev.map((p) => (p.id === res.page.id ? res.page : p)));
+          if (res.page.lastEditedByName) {
+            setSyncNotice(`Actualizado por ${res.page.lastEditedByName}`);
           }
         }
       } catch {
-        // Fallo silencioso de polling transitorio
+        // Ignorar fallo transitorio de polling
       }
     };
 
     const intervalId = setInterval(() => {
       void tick();
-    }, 3500);
+    }, 2500);
 
     return () => {
       clearInterval(intervalId);
       if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
       void sendNotebookPresenceApi(campaignId, nbId, pgId, false).catch(() => undefined);
     };
-  }, [campaignId, activeNb?.id, activePageId, conflictPage]);
+  }, [campaignId, activeNb?.id, activePageId]);
 
-  const sendTypingPresence = () => {
+  const acquireOrRenewLock = () => {
     if (!activeNb || !activePageId) return;
     const now = Date.now();
-    if (now - lastPresenceSentRef.current < 6000) return;
-    lastPresenceSentRef.current = now;
-    void sendNotebookPresenceApi(campaignId, activeNb.id, activePageId, true).catch(() => undefined);
+    if (now - lastLockHeartbeatRef.current < 4000) return;
+    lastLockHeartbeatRef.current = now;
+    void sendNotebookPresenceApi(campaignId, activeNb.id, activePageId, true).catch((err: unknown) => {
+      if (err instanceof PageLockedError) {
+        if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
+        dirtyRef.current = false;
+        setLockedBy(err.editingBy);
+      }
+    });
   };
 
-  const persistPage = async (
-    nbId: string,
-    pgId: string,
-    contentJson: string,
-    expectedVersion: number,
-    forceOverwrite = false,
-  ) => {
+  const persistPage = async (nbId: string, pgId: string, contentJson: string) => {
     setSaveState('saving');
     try {
       const saved = await saveCampaignNotebookPageApi(campaignId, nbId, pgId, {
         contentJson,
-        expectedVersion,
-        forceOverwrite,
       });
+      // Guardar libera automáticamente el bloqueo exclusivo en el servidor
+      lastLockHeartbeatRef.current = 0;
       dirtyRef.current = false;
       localVersionRef.current = saved.version;
       localContentRef.current = saved.contentJson;
-      setConflictPage(null);
       setSyncNotice(null);
+      setLockedBy(null);
       setPages((prev) => prev.map((p) => (p.id === saved.id ? saved : p)));
       setSaveState('saved');
       setError(null);
     } catch (err: unknown) {
-      if (err instanceof VersionConflictError) {
-        setConflictPage(err.latestPage);
-        setSaveState('error');
+      if (err instanceof PageLockedError) {
+        dirtyRef.current = false;
+        setLockedBy(err.editingBy);
+        setSaveState('idle');
         return;
       }
       setSaveState('error');
@@ -207,7 +200,8 @@ export function CampaignNotebooksPanel({
   };
 
   const handleEditorChange = (nextJson: string) => {
-    if (!activeNb || !activePageId) return;
+    if (!activeNb || !activePageId || lockedBy) return;
+    acquireOrRenewLock();
     dirtyRef.current = true;
     localContentRef.current = nextJson;
     setPages((prev) =>
@@ -217,27 +211,10 @@ export function CampaignNotebooksPanel({
     if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
     const nbId = activeNb.id;
     const pgId = activePageId;
+    // Al parar de escribir (~1.5 s), guarda y libera el bloqueo para la otra persona
     saveTimerRef.current = setTimeout(() => {
-      if (conflictPage) return;
-      void persistPage(nbId, pgId, localContentRef.current, localVersionRef.current);
+      void persistPage(nbId, pgId, localContentRef.current);
     }, 1500);
-  };
-
-  const handleLoadLatestConflict = () => {
-    if (!conflictPage) return;
-    if (saveTimerRef.current) clearTimeout(saveTimerRef.current);
-    dirtyRef.current = false;
-    localVersionRef.current = conflictPage.version;
-    localContentRef.current = conflictPage.contentJson;
-    setPages((prev) => prev.map((p) => (p.id === conflictPage.id ? conflictPage : p)));
-    setSyncNotice(`Cargada la versión de ${conflictPage.lastEditedByName ?? 'otro usuario'}`);
-    setConflictPage(null);
-    setSaveState('saved');
-  };
-
-  const handleForceOverwriteConflict = async () => {
-    if (!activeNb || !activePageId || !conflictPage) return;
-    await persistPage(activeNb.id, activePageId, localContentRef.current, conflictPage.version, true);
   };
 
   const handleSaveNbModal = async () => {
@@ -306,8 +283,6 @@ export function CampaignNotebooksPanel({
     try {
       const saved = await saveCampaignNotebookPageApi(campaignId, activeNb.id, target.id, {
         title: nextTitle,
-        expectedVersion: target.version,
-        forceOverwrite: true,
       });
       setPages((prev) => prev.map((p) => (p.id === saved.id ? saved : p)));
       if (target.id === activePageId) localVersionRef.current = saved.version;
@@ -455,16 +430,20 @@ export function CampaignNotebooksPanel({
           <p className="text-sm text-muted text-center py-6">Abriendo cuaderno…</p>
         ) : (
           <div className="space-y-3">
-            {/* Barra superior de estado/sincronización/presencia */}
+            {/* Barra superior de estado / bloqueo exclusivo */}
             <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] rounded-[2px] border border-border bg-surface-elevated/60 px-3 py-1.5">
               <div className="flex flex-wrap items-center gap-2 min-w-0">
                 <strong className="font-display text-sm text-foreground">{activeNb.title}</strong>
-                {editingBy && (
-                  <span className="inline-flex items-center gap-1 rounded-[2px] bg-primary-soft text-primary px-2 py-0.5 font-medium">
-                    {editingBy.name} está escribiendo…
+                {lockedBy && (
+                  <span
+                    role="status"
+                    className="inline-flex items-center gap-1 rounded-[2px] bg-warning-soft text-warning border border-warning/40 px-2 py-0.5 font-medium"
+                  >
+                    <Lock className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    {lockedBy.name} está escribiendo… Edición bloqueada hasta que pare.
                   </span>
                 )}
-                {syncNotice && (
+                {!lockedBy && syncNotice && (
                   <span className="inline-flex items-center gap-1 text-success font-medium">
                     {syncNotice}
                   </span>
@@ -473,10 +452,12 @@ export function CampaignNotebooksPanel({
               <div className="flex items-center gap-1.5 text-muted tabular-nums">
                 {activePage && <span>v{activePage.version}</span>}
                 <span>·</span>
-                {saveState === 'saving' ? (
+                {lockedBy ? (
+                  <span>Solo lectura</span>
+                ) : saveState === 'saving' ? (
                   <span>Guardando…</span>
                 ) : saveState === 'error' ? (
-                  <span className="text-danger">Conflicto / Error</span>
+                  <span className="text-danger">Error</span>
                 ) : (
                   <span className="inline-flex items-center gap-1 text-success">
                     <Check className="h-3 w-3" aria-hidden="true" />
@@ -485,31 +466,6 @@ export function CampaignNotebooksPanel({
                 )}
               </div>
             </div>
-
-            {/* Banner de conflicto de versión (409) */}
-            {conflictPage && (
-              <div
-                role="alert"
-                className="rounded-[2px] border border-warning/50 bg-warning-soft p-3 flex flex-wrap items-center justify-between gap-2 text-xs"
-              >
-                <div className="flex items-start gap-2 min-w-0">
-                  <AlertTriangle className="h-4 w-4 text-warning shrink-0 mt-0.5" aria-hidden="true" />
-                  <span>
-                    <strong>Conflicto de edición:</strong>{' '}
-                    {conflictPage.lastEditedByName ?? 'Otro usuario'} guardó la versión{' '}
-                    <strong>v{conflictPage.version}</strong> mientras editabas.
-                  </span>
-                </div>
-                <div className="flex flex-wrap gap-1.5">
-                  <Button size="sm" variant="secondary" onClick={handleLoadLatestConflict}>
-                    Cargar versión más reciente
-                  </Button>
-                  <Button size="sm" variant="danger" onClick={() => void handleForceOverwriteConflict()}>
-                    Sobrescribir con mis cambios
-                  </Button>
-                </div>
-              </div>
-            )}
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 items-start">
               {/* Lista de páginas */}
@@ -560,7 +516,7 @@ export function CampaignNotebooksPanel({
                           {p.title}
                         </button>
                       )}
-                      {renamingPageId !== p.id && (
+                      {renamingPageId !== p.id && !lockedBy && (
                         <div className="flex items-center shrink-0">
                           <button
                             type="button"
@@ -606,14 +562,14 @@ export function CampaignNotebooksPanel({
                 })}
               </div>
 
-              {/* Editor sincronizado */}
+              {/* Editor bloqueado automáticamente si la otra persona está escribiendo */}
               <div className="lg:col-span-9 min-w-0">
                 {activePage ? (
                   <RichTextEditor
                     key={activePage.id}
                     value={activePage.contentJson}
+                    editable={!lockedBy}
                     onChange={handleEditorChange}
-                    onActivity={sendTypingPresence}
                     placeholder="Escribe notas compartidas con el Máster o el jugador…"
                     minHeightClass="min-h-[20rem]"
                   />
