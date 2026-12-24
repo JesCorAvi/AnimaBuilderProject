@@ -20,6 +20,7 @@ export default {
       if (
         /^\/api\/characters\/[^/]+\/notebook(\/|$)/.test(pathname) ||
         /^\/api\/campaigns\/[^/]+\/characters\/[^/]+\/notebook$/.test(pathname) ||
+        /^\/api\/campaigns\/[^/]+\/notebook-share-candidates$/.test(pathname) ||
         /^\/api\/campaigns\/[^/]+\/notebooks(\/|$)/.test(pathname)
       ) {
         return await handleNotebookRoutes(request, env, pathname);

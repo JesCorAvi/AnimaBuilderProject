@@ -16,6 +16,7 @@ import {
   listCampaignNotebooks,
   listCharacterNotebookPages,
   listCharacterNotebookPagesForMaster,
+  listNotebookShareCandidates,
   pollCampaignNotebookPage,
   reorderCampaignNotebookPages,
   reorderCharacterNotebookPages,
@@ -45,10 +46,14 @@ const ReorderSchema = z.object({
 const CreateNotebookSchema = z.object({
   title: z.string().trim().min(1).max(120),
   characterId: z.string().trim().min(1).max(120).nullable().optional(),
+  visibility: z.enum(['private', 'selected', 'public']).optional(),
+  sharedUserIds: z.array(z.string().min(1).max(120)).max(50).optional(),
 });
 
 const UpdateNotebookSchema = z.object({
-  title: z.string().trim().min(1).max(120),
+  title: z.string().trim().min(1).max(120).optional(),
+  visibility: z.enum(['private', 'selected', 'public']).optional(),
+  sharedUserIds: z.array(z.string().min(1).max(120)).max(50).optional(),
 });
 
 const SaveCampaignPageSchema = z.object({
@@ -153,7 +158,18 @@ export async function handleNotebookRoutes(
       return errorResponse(405, 'Método no permitido.');
     }
 
-    // === C. Cuadernos compartidos de campaña (dueño ↔ Máster) ===
+    // === C. Candidatos para compartir cuadernos en la campaña ===
+    const shareCandMatch = pathname.match(/^\/api\/campaigns\/([^/]+)\/notebook-share-candidates$/);
+    if (shareCandMatch && method === 'GET') {
+      const candidates = await listNotebookShareCandidates(
+        env.DB,
+        decodeURIComponent(shareCandMatch[1]),
+        session.user.id,
+      );
+      return jsonResponse({ candidates });
+    }
+
+    // === D. Cuadernos compartidos de campaña (dueño + Máster + elegidos / grupo) ===
     const campNbListMatch = pathname.match(/^\/api\/campaigns\/([^/]+)\/notebooks$/);
     if (campNbListMatch) {
       const campaignId = decodeURIComponent(campNbListMatch[1]);
@@ -280,13 +296,13 @@ export async function handleNotebookRoutes(
       if (method === 'PATCH') {
         const json = await request.json().catch(() => null);
         const parsed = UpdateNotebookSchema.safeParse(json);
-        if (!parsed.success) return errorResponse(400, 'Título de cuaderno inválido.');
+        if (!parsed.success) return errorResponse(400, 'Datos de cuaderno inválidos.');
         const notebook = await updateCampaignNotebook(
           env.DB,
           campaignId,
           notebookId,
           session.user.id,
-          parsed.data.title,
+          parsed.data,
         );
         return jsonResponse({ notebook });
       }

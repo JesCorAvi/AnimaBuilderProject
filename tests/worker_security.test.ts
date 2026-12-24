@@ -199,6 +199,7 @@ describe('D1 zero-trust session lock and ALLOWED_EMAILS whitelist', () => {
       { method: 'DELETE', path: '/api/characters/pj_1/notebook/pages/pg_1' },
       { method: 'POST', path: '/api/characters/pj_1/notebook/reorder', body: '{"pageIds":[]}' },
       { method: 'GET', path: '/api/campaigns/cmp_1/characters/pj_1/notebook' },
+      { method: 'GET', path: '/api/campaigns/cmp_1/notebook-share-candidates' },
       { method: 'GET', path: '/api/campaigns/cmp_1/notebooks' },
       { method: 'POST', path: '/api/campaigns/cmp_1/notebooks', body: '{"title":"NB"}' },
       { method: 'GET', path: '/api/campaigns/cmp_1/notebooks/nb_1' },

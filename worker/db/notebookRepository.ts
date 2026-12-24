@@ -28,6 +28,15 @@ export interface CharacterNotebookPageDto {
   updatedAt: string;
 }
 
+export type NotebookVisibility = 'private' | 'selected' | 'public';
+
+export interface NotebookShareCandidateDto {
+  userId: string;
+  label: string;
+  characterName: string | null;
+  isRevealed: boolean;
+}
+
 export interface CampaignNotebookSummaryDto {
   id: string;
   campaignId: string;
@@ -36,6 +45,9 @@ export interface CampaignNotebookSummaryDto {
   characterId: string | null;
   characterName: string | null;
   title: string;
+  visibility: NotebookVisibility;
+  sharedUserIds: string[];
+  canManage: boolean;
   pageCount: number;
   createdAt: string;
   updatedAt: string;
@@ -330,6 +342,109 @@ async function getCampaignRole(
   return { isMaster: false, isMember: Boolean(member) };
 }
 
+function normalizeVisibility(raw: string | undefined | null): NotebookVisibility {
+  if (raw === 'public' || raw === 'selected') return raw;
+  return 'private';
+}
+
+async function getSharedUserIdsMap(
+  db: D1Database,
+  notebookIds: string[],
+): Promise<Map<string, string[]>> {
+  const map = new Map<string, string[]>();
+  if (notebookIds.length === 0) return map;
+  // Respeta el límite de 100 parámetros de D1
+  for (let i = 0; i < notebookIds.length; i += 80) {
+    const chunk = notebookIds.slice(i, i + 80);
+    const placeholders = chunk.map(() => '?').join(', ');
+    const { results } = await db
+      .prepare(`SELECT notebook_id, user_id FROM campaign_notebook_shares WHERE notebook_id IN (${placeholders})`)
+      .bind(...chunk)
+      .all<{ notebook_id: string; user_id: string }>();
+    for (const r of results ?? []) {
+      const list = map.get(r.notebook_id) ?? [];
+      list.push(r.user_id);
+      map.set(r.notebook_id, list);
+    }
+  }
+  return map;
+}
+
+async function filterValidCampaignMemberUserIds(
+  db: D1Database,
+  campaignId: string,
+  candidateUserIds: string[] | undefined,
+  excludeUserId: string,
+): Promise<string[]> {
+  if (!candidateUserIds || candidateUserIds.length === 0) return [];
+  const unique = Array.from(new Set(candidateUserIds.filter((id) => id && id !== excludeUserId)));
+  if (unique.length === 0) return [];
+
+  const camp = await db
+    .prepare(`SELECT master_user_id FROM campaigns WHERE id = ?`)
+    .bind(campaignId)
+    .first<{ master_user_id: string }>();
+  const masterId = camp?.master_user_id ?? '';
+
+  const { results } = await db
+    .prepare(`SELECT DISTINCT user_id FROM campaign_members WHERE campaign_id = ?`)
+    .bind(campaignId)
+    .all<{ user_id: string }>();
+  const validSet = new Set((results ?? []).map((r) => r.user_id));
+
+  return unique.filter((id) => id !== masterId && validSet.has(id));
+}
+
+export async function listNotebookShareCandidates(
+  db: D1Database,
+  campaignId: string,
+  userId: string,
+): Promise<NotebookShareCandidateDto[]> {
+  const { isMaster, isMember } = await getCampaignRole(db, campaignId, userId);
+  if (!isMaster && !isMember) {
+    throw new NotebookError(403, 'No eres miembro de esta campaña.', 'FORBIDDEN');
+  }
+
+  const camp = await db
+    .prepare(`SELECT master_user_id FROM campaigns WHERE id = ?`)
+    .bind(campaignId)
+    .first<{ master_user_id: string }>();
+  const masterId = camp?.master_user_id ?? '';
+
+  const { results } = await db
+    .prepare(
+      `SELECT cm.user_id, cm.is_revealed, u.display_name, ch.name AS character_name
+       FROM campaign_members cm
+       JOIN users u ON u.id = cm.user_id
+       JOIN characters ch ON ch.id = cm.character_id
+       WHERE cm.campaign_id = ?
+       ORDER BY cm.joined_at ASC`,
+    )
+    .bind(campaignId)
+    .all<{
+      user_id: string;
+      is_revealed: number;
+      display_name: string;
+      character_name: string;
+    }>();
+
+  const seen = new Set<string>();
+  const out: NotebookShareCandidateDto[] = [];
+  for (const r of results ?? []) {
+    if (r.user_id === userId || r.user_id === masterId || seen.has(r.user_id)) continue;
+    // Privacidad estricta: un jugador NO ve personajes ocultos de otros jugadores
+    if (!isMaster && r.is_revealed !== 1) continue;
+    seen.add(r.user_id);
+    out.push({
+      userId: r.user_id,
+      label: isMaster ? `${r.display_name} (${r.character_name})` : r.character_name,
+      characterName: r.character_name,
+      isRevealed: r.is_revealed === 1,
+    });
+  }
+  return out;
+}
+
 async function requireNotebookAccess(
   db: D1Database,
   campaignId: string,
@@ -342,10 +457,12 @@ async function requireNotebookAccess(
     owner_user_id: string;
     character_id: string | null;
     title: string;
+    visibility: string;
     created_at: string;
     updated_at: string;
   };
   isMaster: boolean;
+  isOwner: boolean;
 }> {
   const camp = await db
     .prepare(`SELECT master_user_id FROM campaigns WHERE id = ?`)
@@ -355,7 +472,7 @@ async function requireNotebookAccess(
 
   const notebook = await db
     .prepare(
-      `SELECT id, campaign_id, owner_user_id, character_id, title, created_at, updated_at
+      `SELECT id, campaign_id, owner_user_id, character_id, title, visibility, created_at, updated_at
        FROM campaign_notebooks
        WHERE id = ? AND campaign_id = ?`,
     )
@@ -366,6 +483,7 @@ async function requireNotebookAccess(
       owner_user_id: string;
       character_id: string | null;
       title: string;
+      visibility: string;
       created_at: string;
       updated_at: string;
     }>();
@@ -373,14 +491,52 @@ async function requireNotebookAccess(
 
   const isMaster = camp.master_user_id === userId;
   const isOwner = notebook.owner_user_id === userId;
-  if (!isMaster && !isOwner) {
+  if (isMaster || isOwner) {
+    return { notebook, isMaster, isOwner };
+  }
+
+  const vis = normalizeVisibility(notebook.visibility);
+  if (vis === 'public') {
+    const member = await db
+      .prepare(`SELECT 1 AS hit FROM campaign_members WHERE campaign_id = ? AND user_id = ?`)
+      .bind(campaignId, userId)
+      .first<{ hit: number }>();
+    if (member) return { notebook, isMaster: false, isOwner: false };
+  } else if (vis === 'selected') {
+    const shared = await db
+      .prepare(
+        `SELECT 1 AS hit
+         FROM campaign_notebook_shares s
+         JOIN campaign_members cm ON cm.campaign_id = ? AND cm.user_id = s.user_id
+         WHERE s.notebook_id = ? AND s.user_id = ?`,
+      )
+      .bind(campaignId, notebookId, userId)
+      .first<{ hit: number }>();
+    if (shared) return { notebook, isMaster: false, isOwner: false };
+  }
+
+  throw new NotebookError(
+    403,
+    'No tienes permiso para ver ni editar este cuaderno.',
+    'FORBIDDEN',
+  );
+}
+
+async function requireNotebookManager(
+  db: D1Database,
+  campaignId: string,
+  notebookId: string,
+  userId: string,
+) {
+  const ctx = await requireNotebookAccess(db, campaignId, notebookId, userId);
+  if (!ctx.isMaster && !ctx.isOwner) {
     throw new NotebookError(
       403,
-      'Solo el propietario de este cuaderno y el Máster de la campaña pueden acceder a él.',
+      'Solo quien creó el cuaderno o el Máster puede cambiar sus permisos, renombrarlo o eliminarlo.',
       'FORBIDDEN',
     );
   }
-  return { notebook, isMaster };
+  return ctx;
 }
 
 export async function listCampaignNotebooks(
@@ -394,7 +550,8 @@ export async function listCampaignNotebooks(
   }
 
   const sql = isMaster
-    ? `SELECT nb.id, nb.campaign_id, nb.owner_user_id, nb.character_id, nb.title, nb.created_at, nb.updated_at,
+    ? `SELECT nb.id, nb.campaign_id, nb.owner_user_id, nb.character_id, nb.title, nb.visibility,
+              nb.created_at, nb.updated_at,
               u.display_name AS owner_name,
               ch.name AS character_name,
               (SELECT COUNT(*) FROM campaign_notebook_pages p WHERE p.notebook_id = nb.id) AS page_count
@@ -403,19 +560,31 @@ export async function listCampaignNotebooks(
        LEFT JOIN characters ch ON ch.id = nb.character_id
        WHERE nb.campaign_id = ?
        ORDER BY nb.updated_at DESC`
-    : `SELECT nb.id, nb.campaign_id, nb.owner_user_id, nb.character_id, nb.title, nb.created_at, nb.updated_at,
+    : `SELECT nb.id, nb.campaign_id, nb.owner_user_id, nb.character_id, nb.title, nb.visibility,
+              nb.created_at, nb.updated_at,
               u.display_name AS owner_name,
               ch.name AS character_name,
               (SELECT COUNT(*) FROM campaign_notebook_pages p WHERE p.notebook_id = nb.id) AS page_count
        FROM campaign_notebooks nb
        JOIN users u ON u.id = nb.owner_user_id
        LEFT JOIN characters ch ON ch.id = nb.character_id
-       WHERE nb.campaign_id = ? AND nb.owner_user_id = ?
+       WHERE nb.campaign_id = ?
+         AND (
+           nb.owner_user_id = ?
+           OR nb.visibility = 'public'
+           OR (
+             nb.visibility = 'selected'
+             AND EXISTS (
+               SELECT 1 FROM campaign_notebook_shares s
+               WHERE s.notebook_id = nb.id AND s.user_id = ?
+             )
+           )
+         )
        ORDER BY nb.updated_at DESC`;
 
   const stmt = isMaster
     ? db.prepare(sql).bind(campaignId)
-    : db.prepare(sql).bind(campaignId, userId);
+    : db.prepare(sql).bind(campaignId, userId, userId);
 
   const { results } = await stmt.all<{
     id: string;
@@ -423,6 +592,7 @@ export async function listCampaignNotebooks(
     owner_user_id: string;
     character_id: string | null;
     title: string;
+    visibility: string;
     created_at: string;
     updated_at: string;
     owner_name: string;
@@ -430,7 +600,10 @@ export async function listCampaignNotebooks(
     page_count: number;
   }>();
 
-  return (results ?? []).map((r) => ({
+  const rows = results ?? [];
+  const sharesMap = await getSharedUserIdsMap(db, rows.map((r) => r.id));
+
+  return rows.map((r) => ({
     id: r.id,
     campaignId: r.campaign_id,
     ownerUserId: r.owner_user_id,
@@ -438,6 +611,9 @@ export async function listCampaignNotebooks(
     characterId: r.character_id,
     characterName: r.character_name,
     title: r.title,
+    visibility: normalizeVisibility(r.visibility),
+    sharedUserIds: isMaster || r.owner_user_id === userId ? (sharesMap.get(r.id) ?? []) : [],
+    canManage: isMaster || r.owner_user_id === userId,
     pageCount: Number(r.page_count) || 0,
     createdAt: r.created_at,
     updatedAt: r.updated_at,
@@ -449,7 +625,12 @@ export async function createCampaignNotebook(
   campaignId: string,
   userId: string,
   userDisplayName: string,
-  input: { title: string; characterId?: string | null },
+  input: {
+    title: string;
+    characterId?: string | null;
+    visibility?: NotebookVisibility;
+    sharedUserIds?: string[];
+  },
 ): Promise<{ notebook: CampaignNotebookSummaryDto; pages: CampaignNotebookPageDto[] }> {
   const { isMaster, isMember } = await getCampaignRole(db, campaignId, userId);
   if (!isMaster && !isMember) {
@@ -484,18 +665,24 @@ export async function createCampaignNotebook(
     }
   }
 
+  const visibility = normalizeVisibility(input.visibility);
+  const validSharedIds =
+    visibility === 'selected'
+      ? await filterValidCampaignMemberUserIds(db, campaignId, input.sharedUserIds, userId)
+      : [];
+
   const notebookId = `cnb_${generateUuid()}`;
   const pageId = `nbp_${generateUuid()}`;
   const nowIso = new Date().toISOString();
   const title = input.title.trim().slice(0, 120) || 'Cuaderno compartido';
 
-  await db.batch([
+  const stmts: D1PreparedStatement[] = [
     db
       .prepare(
-        `INSERT INTO campaign_notebooks (id, campaign_id, owner_user_id, character_id, title, created_at, updated_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO campaign_notebooks (id, campaign_id, owner_user_id, character_id, title, visibility, created_at, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
       )
-      .bind(notebookId, campaignId, userId, characterId, title, nowIso, nowIso),
+      .bind(notebookId, campaignId, userId, characterId, title, visibility, nowIso, nowIso),
     db
       .prepare(
         `INSERT INTO campaign_notebook_pages (
@@ -504,7 +691,14 @@ export async function createCampaignNotebook(
          ) VALUES (?, ?, ?, ?, 0, 1, ?, ?, ?)`,
       )
       .bind(pageId, notebookId, 'Página 1', EMPTY_TIPTAP_JSON, userId, userDisplayName, nowIso),
-  ]);
+    ...validSharedIds.map((uid) =>
+      db
+        .prepare(`INSERT INTO campaign_notebook_shares (notebook_id, user_id, created_at) VALUES (?, ?, ?)`)
+        .bind(notebookId, uid, nowIso),
+    ),
+  ];
+
+  await db.batch(stmts);
 
   return {
     notebook: {
@@ -515,6 +709,9 @@ export async function createCampaignNotebook(
       characterId,
       characterName,
       title,
+      visibility,
+      sharedUserIds: validSharedIds,
+      canManage: true,
       pageCount: 1,
       createdAt: nowIso,
       updatedAt: nowIso,
@@ -541,7 +738,7 @@ export async function getCampaignNotebookDetail(
   notebookId: string,
   userId: string,
 ): Promise<{ notebook: CampaignNotebookSummaryDto; pages: CampaignNotebookPageDto[] }> {
-  const { notebook } = await requireNotebookAccess(db, campaignId, notebookId, userId);
+  const { notebook, isMaster, isOwner } = await requireNotebookAccess(db, campaignId, notebookId, userId);
   const ownerRow = await db
     .prepare(`SELECT display_name FROM users WHERE id = ?`)
     .bind(notebook.owner_user_id)
@@ -552,6 +749,8 @@ export async function getCampaignNotebookDetail(
         .bind(notebook.character_id)
         .first<{ name: string }>()
     : null;
+  const sharesMap =
+    isMaster || isOwner ? await getSharedUserIdsMap(db, [notebookId]) : new Map<string, string[]>();
 
   const { results } = await db
     .prepare(
@@ -584,6 +783,9 @@ export async function getCampaignNotebookDetail(
       characterId: notebook.character_id,
       characterName: charRow?.name ?? null,
       title: notebook.title,
+      visibility: normalizeVisibility(notebook.visibility),
+      sharedUserIds: sharesMap.get(notebook.id) ?? [],
+      canManage: isMaster || isOwner,
       pageCount: pages.length,
       createdAt: notebook.created_at,
       updatedAt: notebook.updated_at,
@@ -597,16 +799,65 @@ export async function updateCampaignNotebook(
   campaignId: string,
   notebookId: string,
   userId: string,
-  title: string,
-): Promise<{ id: string; title: string; updatedAt: string }> {
-  await requireNotebookAccess(db, campaignId, notebookId, userId);
-  const nextTitle = title.trim().slice(0, 120) || 'Cuaderno compartido';
+  patch: { title?: string; visibility?: NotebookVisibility; sharedUserIds?: string[] },
+): Promise<{
+  id: string;
+  title: string;
+  visibility: NotebookVisibility;
+  sharedUserIds: string[];
+  updatedAt: string;
+}> {
+  const { notebook } = await requireNotebookManager(db, campaignId, notebookId, userId);
+  const nextTitle =
+    patch.title !== undefined ? patch.title.trim().slice(0, 120) || 'Cuaderno compartido' : notebook.title;
+  const nextVisibility =
+    patch.visibility !== undefined
+      ? normalizeVisibility(patch.visibility)
+      : normalizeVisibility(notebook.visibility);
   const updatedAt = new Date().toISOString();
-  await db
-    .prepare(`UPDATE campaign_notebooks SET title = ?, updated_at = ? WHERE id = ? AND campaign_id = ?`)
-    .bind(nextTitle, updatedAt, notebookId, campaignId)
-    .run();
-  return { id: notebookId, title: nextTitle, updatedAt };
+
+  const stmts: D1PreparedStatement[] = [
+    db
+      .prepare(
+        `UPDATE campaign_notebooks
+         SET title = ?, visibility = ?, updated_at = ?
+         WHERE id = ? AND campaign_id = ?`,
+      )
+      .bind(nextTitle, nextVisibility, updatedAt, notebookId, campaignId),
+  ];
+
+  let nextSharedIds: string[];
+  if (nextVisibility !== 'selected') {
+    nextSharedIds = [];
+    stmts.push(db.prepare(`DELETE FROM campaign_notebook_shares WHERE notebook_id = ?`).bind(notebookId));
+  } else if (patch.sharedUserIds !== undefined) {
+    nextSharedIds = await filterValidCampaignMemberUserIds(
+      db,
+      campaignId,
+      patch.sharedUserIds,
+      notebook.owner_user_id,
+    );
+    stmts.push(db.prepare(`DELETE FROM campaign_notebook_shares WHERE notebook_id = ?`).bind(notebookId));
+    for (const uid of nextSharedIds) {
+      stmts.push(
+        db
+          .prepare(`INSERT INTO campaign_notebook_shares (notebook_id, user_id, created_at) VALUES (?, ?, ?)`)
+          .bind(notebookId, uid, updatedAt),
+      );
+    }
+  } else {
+    const sharesMap = await getSharedUserIdsMap(db, [notebookId]);
+    nextSharedIds = sharesMap.get(notebookId) ?? [];
+  }
+
+  await db.batch(stmts);
+  return {
+    id: notebookId,
+    title: nextTitle,
+    visibility: nextVisibility,
+    sharedUserIds: nextSharedIds,
+    updatedAt,
+  };
 }
 
 export async function deleteCampaignNotebook(
@@ -615,7 +866,7 @@ export async function deleteCampaignNotebook(
   notebookId: string,
   userId: string,
 ): Promise<void> {
-  await requireNotebookAccess(db, campaignId, notebookId, userId);
+  await requireNotebookManager(db, campaignId, notebookId, userId);
   await db
     .prepare(`DELETE FROM campaign_notebooks WHERE id = ? AND campaign_id = ?`)
     .bind(notebookId, campaignId)

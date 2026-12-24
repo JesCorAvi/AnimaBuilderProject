@@ -314,6 +314,61 @@ async function main() {
     assert.equal(playerAfterUnlock.status, 200);
     assert.equal((await playerAfterUnlock.json()).page.version, 4);
 
+    // Jugador A cambia visibilidad a 'selected' compartiendo con Jugador B (no con otros)
+    const meB = await (await fetch(`${BASE_URL}/auth/me`, { headers: { Cookie: cookiePlayerB } })).json();
+    const patchSelected = await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}`, {
+      method: 'PATCH',
+      headers: { Cookie: cookiePlayerA, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ visibility: 'selected', sharedUserIds: [meB.user.id] }),
+    });
+    assert.equal(patchSelected.status, 200);
+    // Ahora Jugador B sí puede verlo y listarlo, pero NO borrarlo ni cambiar permisos (403)
+    const listBSelected = await (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks`, { headers: { Cookie: cookiePlayerB } })).json();
+    assert.equal(listBSelected.notebooks.length, 1);
+    assert.equal(listBSelected.notebooks[0].canManage, false);
+    assert.equal(
+      (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}`, { headers: { Cookie: cookiePlayerB } })).status,
+      200,
+    );
+    assert.equal(
+      (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}`, {
+        method: 'PATCH',
+        headers: { Cookie: cookiePlayerB, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ visibility: 'public' }),
+      })).status,
+      403,
+    );
+    assert.equal(
+      (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}`, {
+        method: 'DELETE',
+        headers: { Cookie: cookiePlayerB },
+      })).status,
+      403,
+    );
+
+    // Máster crea un cuaderno 'public' -> Jugador B y Jugador A lo ven inmediatamente
+    const masterPubNb = await (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks`, {
+      method: 'POST',
+      headers: { Cookie: cookieMaster, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: 'Diario del Grupo', visibility: 'public' }),
+    })).json();
+    const listBPub = await (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks`, { headers: { Cookie: cookiePlayerB } })).json();
+    assert.ok(listBPub.notebooks.some((n) => n.id === masterPubNb.notebook.id && n.visibility === 'public'));
+
+    // Jugador A vuelve su cuaderno a 'private' -> Jugador B vuelve a recibir 403
+    assert.equal(
+      (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}`, {
+        method: 'PATCH',
+        headers: { Cookie: cookiePlayerA, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ visibility: 'private' }),
+      })).status,
+      200,
+    );
+    assert.equal(
+      (await fetch(`${BASE_URL}/api/campaigns/${camp.id}/notebooks/${nbId}`, { headers: { Cookie: cookiePlayerB } })).status,
+      403,
+    );
+
     console.log('[6/6] Probando editor Tiptap en Playwright (invitado local sin /api/* y campaña)...');
     browser = await chromium.launch({ headless: true });
     const guestCtx = await browser.newContext();

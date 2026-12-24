@@ -12,6 +12,15 @@ export interface CharacterNotebookPage {
   updatedAt: string;
 }
 
+export type NotebookVisibility = 'private' | 'selected' | 'public';
+
+export interface NotebookShareCandidate {
+  userId: string;
+  label: string;
+  characterName: string | null;
+  isRevealed: boolean;
+}
+
 export interface CampaignNotebookSummary {
   id: string;
   campaignId: string;
@@ -20,6 +29,9 @@ export interface CampaignNotebookSummary {
   characterId: string | null;
   characterName: string | null;
   title: string;
+  visibility: NotebookVisibility;
+  sharedUserIds: string[];
+  canManage: boolean;
   pageCount: number;
   createdAt: string;
   updatedAt: string;
@@ -149,9 +161,23 @@ export async function listCampaignNotebooksApi(campaignId: string): Promise<Camp
   return res.notebooks;
 }
 
+export async function listNotebookShareCandidatesApi(
+  campaignId: string,
+): Promise<NotebookShareCandidate[]> {
+  const res = await nbRequest<{ candidates: NotebookShareCandidate[] }>(
+    `/api/campaigns/${encodeURIComponent(campaignId)}/notebook-share-candidates`,
+  );
+  return res.candidates;
+}
+
 export async function createCampaignNotebookApi(
   campaignId: string,
-  input: { title: string; characterId?: string | null },
+  input: {
+    title: string;
+    characterId?: string | null;
+    visibility?: NotebookVisibility;
+    sharedUserIds?: string[];
+  },
 ): Promise<{ notebook: CampaignNotebookSummary; pages: CampaignNotebookPage[] }> {
   return nbRequest(`/api/campaigns/${encodeURIComponent(campaignId)}/notebooks`, {
     method: 'POST',
@@ -168,14 +194,32 @@ export async function getCampaignNotebookDetailApi(
   );
 }
 
-export async function renameCampaignNotebookApi(
+export async function updateCampaignNotebookApi(
   campaignId: string,
   notebookId: string,
-  title: string,
-): Promise<{ id: string; title: string; updatedAt: string }> {
-  const res = await nbRequest<{ notebook: { id: string; title: string; updatedAt: string } }>(
+  patch: {
+    title?: string;
+    visibility?: NotebookVisibility;
+    sharedUserIds?: string[];
+  },
+): Promise<{
+  id: string;
+  title: string;
+  visibility: NotebookVisibility;
+  sharedUserIds: string[];
+  updatedAt: string;
+}> {
+  const res = await nbRequest<{
+    notebook: {
+      id: string;
+      title: string;
+      visibility: NotebookVisibility;
+      sharedUserIds: string[];
+      updatedAt: string;
+    };
+  }>(
     `/api/campaigns/${encodeURIComponent(campaignId)}/notebooks/${encodeURIComponent(notebookId)}`,
-    { method: 'PATCH', body: JSON.stringify({ title }) },
+    { method: 'PATCH', body: JSON.stringify(patch) },
   );
   return res.notebook;
 }

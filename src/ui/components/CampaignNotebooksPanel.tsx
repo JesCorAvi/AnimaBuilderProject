@@ -5,10 +5,12 @@ import {
   ArrowUp,
   BookOpen,
   Check,
+  Globe,
   Lock,
   Pencil,
   Plus,
   Trash2,
+  Users,
 } from 'lucide-react';
 import {
   PageLockedError,
@@ -18,14 +20,17 @@ import {
   deleteCampaignNotebookPageApi,
   getCampaignNotebookDetailApi,
   listCampaignNotebooksApi,
+  listNotebookShareCandidatesApi,
   pollCampaignNotebookPageApi,
-  renameCampaignNotebookApi,
   reorderCampaignNotebookPagesApi,
   saveCampaignNotebookPageApi,
   sendNotebookPresenceApi,
+  updateCampaignNotebookApi,
   type CampaignNotebookPage,
   type CampaignNotebookSummary,
   type EditingPresence,
+  type NotebookShareCandidate,
+  type NotebookVisibility,
 } from '@/services/notebooksApi';
 import { RichTextEditor } from '@/ui/components/RichTextEditor';
 import { EMPTY_TIPTAP_JSON } from '@/ui/lib/richText';
@@ -58,7 +63,15 @@ export function CampaignNotebooksPanel({
   const [error, setError] = React.useState<string | null>(null);
 
   // Modales
-  const [nbModal, setNbModal] = React.useState<{ mode: 'create' | 'rename'; title: string; id?: string } | null>(null);
+  const [nbModal, setNbModal] = React.useState<{
+    mode: 'create' | 'edit';
+    title: string;
+    id?: string;
+    visibility: NotebookVisibility;
+    sharedUserIds: string[];
+  } | null>(null);
+  const [candidates, setCandidates] = React.useState<NotebookShareCandidate[]>([]);
+  const [loadingCandidates, setLoadingCandidates] = React.useState(false);
   const [confirmDeleteNb, setConfirmDeleteNb] = React.useState<CampaignNotebookSummary | null>(null);
   const [renamingPageId, setRenamingPageId] = React.useState<string | null>(null);
   const [renamePageDraft, setRenamePageDraft] = React.useState('');
@@ -217,28 +230,87 @@ export function CampaignNotebooksPanel({
     }, 1500);
   };
 
+  const openNbModal = async (
+    initial: {
+      mode: 'create' | 'edit';
+      title: string;
+      id?: string;
+      visibility: NotebookVisibility;
+      sharedUserIds: string[];
+    },
+  ) => {
+    setNbModal(initial);
+    setLoadingCandidates(true);
+    try {
+      const list = await listNotebookShareCandidatesApi(campaignId);
+      setCandidates(list);
+    } catch {
+      setCandidates([]);
+    } finally {
+      setLoadingCandidates(false);
+    }
+  };
+
   const handleSaveNbModal = async () => {
     if (!nbModal || !nbModal.title.trim()) return;
     setError(null);
     try {
       if (nbModal.mode === 'create') {
-        const res = await createCampaignNotebookApi(campaignId, { title: nbModal.title.trim() });
+        const res = await createCampaignNotebookApi(campaignId, {
+          title: nbModal.title.trim(),
+          visibility: nbModal.visibility,
+          sharedUserIds: nbModal.visibility === 'selected' ? nbModal.sharedUserIds : [],
+        });
         setNbModal(null);
         await refreshList();
         setActiveNb(res.notebook);
         setPages(res.pages);
         setActivePageId(res.pages[0]?.id ?? null);
       } else if (nbModal.id) {
-        const updated = await renameCampaignNotebookApi(campaignId, nbModal.id, nbModal.title.trim());
+        const updated = await updateCampaignNotebookApi(campaignId, nbModal.id, {
+          title: nbModal.title.trim(),
+          visibility: nbModal.visibility,
+          sharedUserIds: nbModal.visibility === 'selected' ? nbModal.sharedUserIds : [],
+        });
         setNbModal(null);
         if (activeNb?.id === updated.id) {
-          setActiveNb({ ...activeNb, title: updated.title });
+          setActiveNb({
+            ...activeNb,
+            title: updated.title,
+            visibility: updated.visibility,
+            sharedUserIds: updated.sharedUserIds,
+          });
         }
         await refreshList();
       }
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : 'No se pudo guardar el cuaderno.');
     }
+  };
+
+  const renderVisibilityBadge = (nb: CampaignNotebookSummary) => {
+    if (nb.visibility === 'public') {
+      return (
+        <Badge variant="success" className="gap-1">
+          <Globe className="h-2.5 w-2.5" aria-hidden="true" />
+          Público
+        </Badge>
+      );
+    }
+    if (nb.visibility === 'selected') {
+      return (
+        <Badge variant="primary" className="gap-1">
+          <Users className="h-2.5 w-2.5" aria-hidden="true" />
+          Compartido ({nb.sharedUserIds.length > 0 ? nb.sharedUserIds.length : 'grupo'})
+        </Badge>
+      );
+    }
+    return (
+      <Badge variant="neutral" className="gap-1">
+        <Lock className="h-2.5 w-2.5" aria-hidden="true" />
+        Solo + Máster
+      </Badge>
+    );
   };
 
   const handleDeleteNb = async () => {
@@ -329,10 +401,20 @@ export function CampaignNotebooksPanel({
 
   return (
     <AnimaPlate
-      title={isMaster ? 'Cuadernos Compartidos (Jugador ↔ Máster)' : 'Mis Cuadernos Compartidos con el Máster'}
+      title={isMaster ? 'Cuadernos de Campaña' : 'Cuadernos de Campaña'}
       right={
         !activeNb ? (
-          <Button size="sm" onClick={() => setNbModal({ mode: 'create', title: '' })}>
+          <Button
+            size="sm"
+            onClick={() =>
+              void openNbModal({
+                mode: 'create',
+                title: '',
+                visibility: 'private',
+                sharedUserIds: [],
+              })
+            }
+          >
             <Plus className="h-3.5 w-3.5" aria-hidden="true" />
             Nuevo cuaderno
           </Button>
@@ -368,10 +450,20 @@ export function CampaignNotebooksPanel({
               <BookOpen className="h-7 w-7 text-muted mx-auto" aria-hidden="true" />
               <p className="text-sm text-muted">
                 {isMaster
-                  ? 'Aún no hay cuadernos compartidos. Cuando un jugador (o tú) cree uno, podrás leerlo y escribir juntos aquí.'
-                  : 'Crea un cuaderno privado compartido exclusivamente entre tú y el Máster de esta campaña.'}
+                  ? 'Crea un cuaderno público, privado o compártelo solo con los jugadores que elijas.'
+                  : 'Crea un cuaderno y elige si es solo para ti y el Máster, para participantes concretos o para todo el grupo.'}
               </p>
-              <Button size="sm" onClick={() => setNbModal({ mode: 'create', title: '' })}>
+              <Button
+                size="sm"
+                onClick={() =>
+                  void openNbModal({
+                    mode: 'create',
+                    title: '',
+                    visibility: 'private',
+                    sharedUserIds: [],
+                  })
+                }
+              >
                 <Plus className="h-3.5 w-3.5" aria-hidden="true" />
                 Crear cuaderno
               </Button>
@@ -389,38 +481,50 @@ export function CampaignNotebooksPanel({
                         {nb.title}
                       </h3>
                       <p className="text-[11px] text-muted truncate">
-                        {isMaster ? `De: ${nb.ownerName}` : 'Compartido con el Máster'}
+                        De: {nb.ownerName}
                         {nb.characterName ? ` · ${nb.characterName}` : ''}
                       </p>
                     </div>
                     <Badge variant="neutral">{nb.pageCount} pág.</Badge>
                   </div>
 
+                  <div>{renderVisibilityBadge(nb)}</div>
+
                   <div className="mt-auto pt-2 border-t border-border/60 flex items-center justify-between gap-1">
                     <Button size="sm" onClick={() => void openNotebook(nb.id)}>
                       Abrir cuaderno
                     </Button>
-                    <div className="flex items-center gap-0.5">
-                      <Button
-                        size="icon"
-                        variant="ghost"
-                        title="Renombrar cuaderno"
-                        aria-label={`Renombrar cuaderno ${nb.title}`}
-                        onClick={() => setNbModal({ mode: 'rename', id: nb.id, title: nb.title })}
-                      >
-                        <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Button>
-                      <Button
-                        size="icon"
-                        variant="ghost"
-                        className="text-danger hover:bg-danger-soft"
-                        title="Eliminar cuaderno"
-                        aria-label={`Eliminar cuaderno ${nb.title}`}
-                        onClick={() => setConfirmDeleteNb(nb)}
-                      >
-                        <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Button>
-                    </div>
+                    {nb.canManage && (
+                      <div className="flex items-center gap-0.5">
+                        <Button
+                          size="icon"
+                          variant="ghost"
+                          title="Editar nombre y visibilidad"
+                          aria-label={`Editar cuaderno ${nb.title}`}
+                          onClick={() =>
+                            void openNbModal({
+                              mode: 'edit',
+                              id: nb.id,
+                              title: nb.title,
+                              visibility: nb.visibility,
+                              sharedUserIds: nb.sharedUserIds,
+                            })
+                          }
+                        >
+                          <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                        </Button>
+                        <Button
+                          size="icon"
+                          variant="ghost"
+                          className="text-danger hover:bg-danger-soft"
+                          title="Eliminar cuaderno"
+                          aria-label={`Eliminar cuaderno ${nb.title}`}
+                          onClick={() => setConfirmDeleteNb(nb)}
+                        >
+                          <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                        </Button>
+                      </div>
+                    )}
                   </div>
                 </div>
               ))}
@@ -434,6 +538,24 @@ export function CampaignNotebooksPanel({
             <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] rounded-[2px] border border-border bg-surface-elevated/60 px-3 py-1.5">
               <div className="flex flex-wrap items-center gap-2 min-w-0">
                 <strong className="font-display text-sm text-foreground">{activeNb.title}</strong>
+                {renderVisibilityBadge(activeNb)}
+                {activeNb.canManage && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      void openNbModal({
+                        mode: 'edit',
+                        id: activeNb.id,
+                        title: activeNb.title,
+                        visibility: activeNb.visibility,
+                        sharedUserIds: activeNb.sharedUserIds,
+                      })
+                    }
+                    className="text-[10.5px] text-primary underline cursor-pointer"
+                  >
+                    Compartir / Permisos
+                  </button>
+                )}
                 {lockedBy && (
                   <span
                     role="status"
@@ -584,15 +706,15 @@ export function CampaignNotebooksPanel({
         )}
       </div>
 
-      {/* Modales */}
+      {/* Modal crear / editar visibilidad del cuaderno */}
       <ModalDialog
         open={Boolean(nbModal)}
         onClose={() => setNbModal(null)}
-        title={nbModal?.mode === 'create' ? 'Nuevo cuaderno compartido' : 'Renombrar cuaderno'}
-        className="modal-dialog-sm"
+        title={nbModal?.mode === 'create' ? 'Nuevo cuaderno de campaña' : 'Configurar cuaderno y visibilidad'}
+        className="max-w-md"
       >
         {nbModal && (
-          <div className="space-y-3.5">
+          <div className="space-y-4">
             <Field label="Título del cuaderno">
               <Input
                 value={nbModal.title}
@@ -601,6 +723,78 @@ export function CampaignNotebooksPanel({
                 autoFocus
               />
             </Field>
+
+            <div className="space-y-2">
+              <span className="text-[11px] font-medium text-muted block">
+                ¿Quién puede ver y editar este cuaderno? (El Máster siempre tiene acceso)
+              </span>
+              <div className="space-y-1.5 text-xs">
+                {(
+                  [
+                    { id: 'private', label: 'Privado (solo tú y el Máster)', icon: Lock },
+                    { id: 'selected', label: 'Participantes concretos', icon: Users },
+                    { id: 'public', label: 'Público (toda la campaña)', icon: Globe },
+                  ] as const
+                ).map(({ id, label, icon: Icon }) => (
+                  <label
+                    key={id}
+                    className={`flex items-center gap-2 rounded-[2px] border px-3 py-2 cursor-pointer transition-colors ${
+                      nbModal.visibility === id
+                        ? 'border-primary bg-primary-soft/50 text-foreground font-medium'
+                        : 'border-border bg-surface hover:bg-surface-elevated text-foreground/85'
+                    }`}
+                  >
+                    <input
+                      type="radio"
+                      name="nb-visibility"
+                      checked={nbModal.visibility === id}
+                      onChange={() => setNbModal({ ...nbModal, visibility: id })}
+                      className="accent-primary"
+                    />
+                    <Icon className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
+                    <span>{label}</span>
+                  </label>
+                ))}
+              </div>
+            </div>
+
+            {nbModal.visibility === 'selected' && (
+              <div className="rounded-[2px] border border-border bg-surface-elevated/50 p-3 space-y-2">
+                <span className="text-[11px] font-semibold text-foreground block">
+                  Elige los participantes autorizados
+                </span>
+                {loadingCandidates ? (
+                  <p className="text-xs text-muted">Cargando participantes…</p>
+                ) : candidates.length === 0 ? (
+                  <p className="text-xs text-muted">
+                    No hay otros participantes visibles disponibles en esta campaña.
+                  </p>
+                ) : (
+                  <div className="space-y-1.5 max-h-40 overflow-y-auto">
+                    {candidates.map((cand) => {
+                      const checked = nbModal.sharedUserIds.includes(cand.userId);
+                      return (
+                        <label key={cand.userId} className="flex items-center gap-2 text-xs cursor-pointer">
+                          <input
+                            type="checkbox"
+                            checked={checked}
+                            onChange={() => {
+                              const next = checked
+                                ? nbModal.sharedUserIds.filter((x) => x !== cand.userId)
+                                : [...nbModal.sharedUserIds, cand.userId];
+                              setNbModal({ ...nbModal, sharedUserIds: next });
+                            }}
+                            className="accent-primary"
+                          />
+                          <span>{cand.label}</span>
+                        </label>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            )}
+
             <div className="flex justify-end gap-2 pt-2 border-t border-border">
               <Button variant="secondary" size="sm" onClick={() => setNbModal(null)}>
                 Cancelar
