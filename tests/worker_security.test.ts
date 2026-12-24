@@ -9,7 +9,15 @@ import {
 import type { Env } from '../worker/env.ts';
 import { handleApiRoutes } from '../worker/routes/characters.ts';
 import { handleCampaignRoutes } from '../worker/routes/campaigns.ts';
+import { handleNotebookRoutes } from '../worker/routes/notebooks.ts';
 import { CampaignError, validateHandoutExternalUrl } from '../worker/db/campaignRepository.ts';
+import {
+  MAX_NOTEBOOK_PAGE_BYTES,
+  extractPlainTextPreview,
+  parseTiptapContent,
+  plainTextToTiptapDoc,
+  validateTiptapJsonString,
+} from '../src/ui/lib/richText.ts';
 
 function createPoisonEnv(overrides: Partial<Env> = {}): { env: Env; getDbCalls: () => number } {
   let calls = 0;
@@ -180,5 +188,70 @@ describe('D1 zero-trust session lock and ALLOWED_EMAILS whitelist', () => {
     expect(() => validateHandoutExternalUrl('blob:https://example.com/123')).toThrow(CampaignError);
     expect(() => validateHandoutExternalUrl('http://example.com/file.pdf')).toThrow(CampaignError);
     expect(() => validateHandoutExternalUrl('javascript:alert(1)')).toThrow(CampaignError);
+  });
+
+  it('returns 401 on EVERY notebook endpoint with 0 D1 queries without valid session', async () => {
+    const { env, getDbCalls } = createPoisonEnv();
+    const endpoints: Array<{ method: string; path: string; body?: string }> = [
+      { method: 'GET', path: '/api/characters/pj_1/notebook' },
+      { method: 'POST', path: '/api/characters/pj_1/notebook/pages', body: '{"title":"P1"}' },
+      { method: 'PATCH', path: '/api/characters/pj_1/notebook/pages/pg_1', body: '{"title":"P1"}' },
+      { method: 'DELETE', path: '/api/characters/pj_1/notebook/pages/pg_1' },
+      { method: 'POST', path: '/api/characters/pj_1/notebook/reorder', body: '{"pageIds":[]}' },
+      { method: 'GET', path: '/api/campaigns/cmp_1/characters/pj_1/notebook' },
+      { method: 'GET', path: '/api/campaigns/cmp_1/notebooks' },
+      { method: 'POST', path: '/api/campaigns/cmp_1/notebooks', body: '{"title":"NB"}' },
+      { method: 'GET', path: '/api/campaigns/cmp_1/notebooks/nb_1' },
+      { method: 'PATCH', path: '/api/campaigns/cmp_1/notebooks/nb_1', body: '{"title":"NB2"}' },
+      { method: 'DELETE', path: '/api/campaigns/cmp_1/notebooks/nb_1' },
+      { method: 'POST', path: '/api/campaigns/cmp_1/notebooks/nb_1/pages', body: '{"title":"P1"}' },
+      { method: 'GET', path: '/api/campaigns/cmp_1/notebooks/nb_1/pages/pg_1?sinceVersion=1' },
+      { method: 'PUT', path: '/api/campaigns/cmp_1/notebooks/nb_1/pages/pg_1', body: '{"expectedVersion":1}' },
+      { method: 'DELETE', path: '/api/campaigns/cmp_1/notebooks/nb_1/pages/pg_1' },
+      { method: 'POST', path: '/api/campaigns/cmp_1/notebooks/nb_1/pages/pg_1/presence', body: '{"active":true}' },
+      { method: 'POST', path: '/api/campaigns/cmp_1/notebooks/nb_1/reorder', body: '{"pageIds":[]}' },
+    ];
+
+    for (const ep of endpoints) {
+      for (const cookieHeader of ['', 'anima_session=bad-token']) {
+        const url = `https://anima.test${ep.path}`;
+        const req = new Request(url, {
+          method: ep.method,
+          headers: {
+            ...(cookieHeader ? { Cookie: cookieHeader } : {}),
+            ...(ep.body ? { 'Content-Type': 'application/json' } : {}),
+          },
+          body: ep.body,
+        });
+        const res = await handleNotebookRoutes(req, env, new URL(url).pathname);
+        expect(res.status, `${ep.method} ${ep.path}`).toBe(401);
+      }
+    }
+
+    expect(getDbCalls()).toBe(0);
+  });
+
+  it('validates Tiptap JSON strictly (size cap, no data:image/blob/javascript) and supports legacy plain text', () => {
+    const doc = plainTextToTiptapDoc('Primera línea\nSegunda línea');
+    expect(doc.type).toBe('doc');
+    expect(doc.content).toHaveLength(2);
+    expect(validateTiptapJsonString(JSON.stringify(doc)).valid).toBe(true);
+    expect(extractPlainTextPreview(JSON.stringify(doc))).toContain('Primera línea');
+    expect(parseTiptapContent('Nota antigua plana').content[0].content?.[0].text).toBe('Nota antigua plana');
+
+    expect(validateTiptapJsonString('{"type":"paragraph"}').valid).toBe(false);
+    expect(validateTiptapJsonString('no json').valid).toBe(false);
+    expect(
+      validateTiptapJsonString(JSON.stringify({ type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'data:image/png;base64,AAA' }] }] })).valid,
+    ).toBe(false);
+    expect(
+      validateTiptapJsonString(JSON.stringify({ type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'blob:https://evil/123' }] }] })).valid,
+    ).toBe(false);
+
+    const huge = JSON.stringify({
+      type: 'doc',
+      content: [{ type: 'paragraph', content: [{ type: 'text', text: 'a'.repeat(MAX_NOTEBOOK_PAGE_BYTES + 100) }] }],
+    });
+    expect(validateTiptapJsonString(huge).valid).toBe(false);
   });
 });

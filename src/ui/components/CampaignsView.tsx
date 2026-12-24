@@ -36,6 +36,8 @@ import {
   type CampaignSummary,
   type HandoutType,
 } from '@/services/campaignsApi';
+import { CampaignNotebooksPanel } from '@/ui/components/CampaignNotebooksPanel';
+import { RichTextEditor } from '@/ui/components/RichTextEditor';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { pluralEs } from '@/ui/lib/formatSource';
 import { AnimaPlate } from '@/ui/primitives/AnimaOrnament';
@@ -656,9 +658,11 @@ export function CampaignsView() {
                           )}
 
                           {h.content && (
-                            <p className="text-xs text-foreground/90 leading-relaxed whitespace-pre-line">
-                              {h.content}
-                            </p>
+                            <RichTextEditor
+                              value={h.content}
+                              editable={false}
+                              minHeightClass="min-h-0"
+                            />
                           )}
 
                           {h.type === 'file' && h.url && (
@@ -732,6 +736,11 @@ export function CampaignsView() {
                 )}
               </div>
             </AnimaPlate>
+            {/* SECCIÓN CUADERNOS COMPARTIDOS (JUGADOR ↔ MÁSTER) */}
+            <CampaignNotebooksPanel
+              campaignId={detail.campaign.id}
+              isMaster={detail.role === 'master'}
+            />
           </>
         )}
 
@@ -835,11 +844,12 @@ export function CampaignsView() {
                 )}
 
               <Field label={handoutModal.type === 'note' ? 'Contenido de la nota' : 'Descripción / notas (opcional)'}>
-                <Textarea
-                  rows={4}
+                <RichTextEditor
+                  key={`${handoutModal.mode}-${handoutModal.id ?? 'new'}`}
                   value={handoutModal.content}
-                  onChange={(e) => setHandoutModal({ ...handoutModal, content: e.target.value })}
+                  onChange={(nextJson) => setHandoutModal({ ...handoutModal, content: nextJson })}
                   placeholder="Escribe aquí pistas, cartas, contexto o detalles para tus jugadores…"
+                  minHeightClass="min-h-[10rem]"
                 />
               </Field>
 

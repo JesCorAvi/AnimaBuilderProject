@@ -3,6 +3,7 @@ import { BookOpen, Download, FileSpreadsheet, Printer, ScrollText } from 'lucide
 import { ADVANTAGES_DATA, CORE_TABLES } from '@/data';
 import { STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { CharacterNotebookPanel } from '@/ui/components/CharacterNotebookPanel';
 import { InventarioView } from '@/ui/components/InventarioView';
 import {
   runXlsmExport,
@@ -37,7 +38,7 @@ export function ResumenGeneralView({
   const updateActive = useCharacterStore((s) => s.updateActive);
   const setActiveTab = useCharacterStore((s) => s.setActiveTab);
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
-  const [subTab, setSubTab] = React.useState<'resumen' | 'equipo' | 'notas'>('resumen');
+  const [subTab, setSubTab] = React.useState<'resumen' | 'equipo' | 'cuaderno' | 'notas'>('resumen');
   const [newLang, setNewLang] = React.useState('');
   const [xlsmModal, setXlsmModal] = React.useState<{
     mode: 'missing-template' | 'done';
@@ -108,6 +109,7 @@ export function ResumenGeneralView({
         items={[
           { id: 'resumen', label: 'Ficha Resumen' },
           { id: 'equipo', label: 'Equipo y Monedas', count: sheet.inventario.length },
+          { id: 'cuaderno', label: 'Cuaderno' },
           { id: 'notas', label: 'Idiomas y Notas', count: sheet.general.idiomas.length },
         ]}
       />
@@ -291,6 +293,8 @@ export function ResumenGeneralView({
       )}
 
       {subTab === 'equipo' && <InventarioView sheet={sheet} computed={computed} />}
+
+      {subTab === 'cuaderno' && <CharacterNotebookPanel characterId={sheet.id} />}
 
       {subTab === 'notas' && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">

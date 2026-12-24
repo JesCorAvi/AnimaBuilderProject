@@ -14,8 +14,10 @@ import {
   type CharacterSubsystemsDbRow,
 } from './characterMapper.ts';
 
+import { isForbiddenRichTextPayload, MAX_NOTEBOOK_PAGE_BYTES } from '../../src/ui/lib/richText.ts';
+
 export const MAX_HANDOUT_URL_LENGTH = 1000;
-export const MAX_HANDOUT_CONTENT_LENGTH = 15000;
+export const MAX_HANDOUT_CONTENT_LENGTH = MAX_NOTEBOOK_PAGE_BYTES;
 
 export class CampaignError extends Error {
   readonly status: number;
@@ -760,6 +762,9 @@ export async function createHandout(
   const id = `hnd_${generateUuid()}`;
   const nowIso = new Date().toISOString();
   const content = (input.content ?? '').slice(0, MAX_HANDOUT_CONTENT_LENGTH);
+  if (isForbiddenRichTextPayload(content)) {
+    throw new CampaignError(400, 'No se permiten imágenes incrustadas (data:image/, blob:) ni javascript:.', 'FORBIDDEN_CONTENT');
+  }
   const isRevealed = input.isRevealed === true ? 1 : 0;
 
   await db
@@ -823,6 +828,9 @@ export async function updateHandout(
     patch.content !== undefined
       ? patch.content.slice(0, MAX_HANDOUT_CONTENT_LENGTH)
       : existing.content;
+  if (isForbiddenRichTextPayload(nextContent)) {
+    throw new CampaignError(400, 'No se permiten imágenes incrustadas (data:image/, blob:) ni javascript:.', 'FORBIDDEN_CONTENT');
+  }
   const nextUrl =
     nextType === 'note'
       ? null

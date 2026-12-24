@@ -176,6 +176,16 @@ export function XlsmExportDialog({
             </div>
           )}
 
+          <div className="rounded-[3px] border border-border bg-surface-elevated/60 p-3 text-xs space-y-1">
+            <div className="font-semibold text-foreground/90">
+              Nota sobre el cuaderno personal
+            </div>
+            <p className="text-muted">
+              Las páginas del cuaderno enriquecido son exclusivas de la aplicación web y no se
+              incluyen al exportar la ficha a Excel (.xlsm), JSON ni PDF.
+            </p>
+          </div>
+
           <div className="flex justify-end pt-2 border-t border-border">
             <Button onClick={onClose}>Cerrar</Button>
           </div>

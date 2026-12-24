@@ -6,6 +6,7 @@ import type { Env } from './env.ts';
 import { errorResponse } from './http.ts';
 import { handleApiRoutes } from './routes/characters.ts';
 import { handleCampaignRoutes } from './routes/campaigns.ts';
+import { handleNotebookRoutes } from './routes/notebooks.ts';
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -15,6 +16,13 @@ export default {
     try {
       if (pathname.startsWith('/auth/')) {
         return await handleAuthRoutes(request, env, pathname);
+      }
+      if (
+        /^\/api\/characters\/[^/]+\/notebook(\/|$)/.test(pathname) ||
+        /^\/api\/campaigns\/[^/]+\/characters\/[^/]+\/notebook$/.test(pathname) ||
+        /^\/api\/campaigns\/[^/]+\/notebooks(\/|$)/.test(pathname)
+      ) {
+        return await handleNotebookRoutes(request, env, pathname);
       }
       if (pathname.startsWith('/api/campaigns')) {
         return await handleCampaignRoutes(request, env, pathname);
