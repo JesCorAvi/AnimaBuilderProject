@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  CharacterSheetSchema,
   computeCharacter,
   computeCreatures,
   computeElan,
@@ -161,5 +162,29 @@ describe('Subsistemas avanzados del Motor (Sheele, Elan, Metamagia, Criaturas, C
     expect(res.combat.armas).toHaveLength(1);
     expect(res.combat.armas[0].conocida).toBe('Conocida');
     expect(res.combat.taCuerpo.FIL).toBeGreaterThan(res.combat.taCabeza.FIL);
+  });
+
+  it('permite CV en Potencial Psíquico hasta el máximo oficial de 55 CV (Tabla_PotPsitporCV)', () => {
+    const base = createBlankCharacter({
+      stats: {
+        ...createBlankCharacter().stats,
+        VOL: { base: 10, mod: 0 },
+      },
+      psiquicos: {
+        ...createBlankCharacter().psiquicos,
+        cvPotencial: 15,
+      },
+    });
+    expect(CharacterSheetSchema.safeParse(base).success).toBe(true);
+    // VOL 10 (+60) + 15 CV (+50) = 110
+    expect(computeCharacter(base).psychic.potencialPsi).toBe(110);
+
+    const atMax = { ...base, psiquicos: { ...base.psiquicos, cvPotencial: 55 } };
+    expect(CharacterSheetSchema.safeParse(atMax).success).toBe(true);
+    // VOL 10 (+60) + 55 CV (+100) = 160
+    expect(computeCharacter(atMax).psychic.potencialPsi).toBe(160);
+
+    const overMax = { ...base, psiquicos: { ...base.psiquicos, cvPotencial: 56 } };
+    expect(CharacterSheetSchema.safeParse(overMax).success).toBe(false);
   });
 });

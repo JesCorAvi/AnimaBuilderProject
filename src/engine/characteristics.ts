@@ -344,7 +344,7 @@ export function computeCharacteristics(
       stat: 'CON',
       adv1: 'Res. física excepcional (1)',
       adv2: 'Res. física excepcional (2)',
-      halfDisadv: 'Vulnerable al veneno', // checked against Excel rows
+      halfDisadv: 'Debilidad física', // Principal!J58: Tablas!$G$514
       extra: (kiHas('Dominio físico') ? 10 : 0) + (nemHas('Cuerpo de vacío') ? 20 : 0) + (opts.psiRFBonus ?? 0),
     },
     {
@@ -352,7 +352,7 @@ export function computeCharacteristics(
       stat: 'CON',
       adv1: 'Res. física excepcional (1)',
       adv2: 'Res. física excepcional (2)',
-      halfDisadv: 'Vulnerable a las enfermedades',
+      halfDisadv: 'Salud enfermiza', // Principal!J59: Tablas!$G$508
       extra: nemHas('Cuerpo de vacío') ? 20 : 0,
     },
     {
@@ -360,7 +360,7 @@ export function computeCharacteristics(
       stat: 'CON',
       adv1: 'Res. física excepcional (1)',
       adv2: 'Res. física excepcional (2)',
-      halfDisadv: 'Vulnerable al veneno',
+      halfDisadv: 'Vulnerable a los venenos', // Principal!J60: Tablas!$G$509
       // Principal!J60: +20*Tablas!$P$255 (Esencia Venenosa)
       extra: (nemHas('Cuerpo de vacío') ? 20 : 0) + (hasLegacy('Esencia Venenosa') ? 20 : 0),
     },
@@ -369,7 +369,7 @@ export function computeCharacteristics(
       stat: 'POD',
       adv1: 'Res. mística excepcional (1)',
       adv2: 'Res. mística excepcional (2)',
-      halfDisadv: 'Susceptibilidad mágica',
+      halfDisadv: 'Vulnerable a la magia', // Principal!J61: Tablas!$G$511
       extra:
         (nemHas('Cuerpo de vacío') ? 20 : 0) +
         (hasAdvantage('Don') ? 10 : 0), // Principal!J61: Tablas!$G$281*10 (Don)
@@ -393,8 +393,9 @@ export function computeCharacteristics(
     const advR = (hasAdvantage(cfg.adv1) ? 25 : 0) + (hasAdvantage(cfg.adv2) ? 50 : 0);
     const espR = sheet.bonoEspecialResistencias[cfg.key];
     const sum = presenciaBase + stBonus + raceR + espR + advR + cfg.extra;
-    // Apply half penalty only if matching Excel disadvantage is active (none in default tests unless selected)
-    const total = Math.trunc(sum);
+    // Principal!J58:J61: TRUNC(sum * IF(desventaja > 0, 0.5, 1), 0)
+    const hasHalf = Boolean(cfg.halfDisadv && hasDisadv(cfg.halfDisadv));
+    const total = Math.trunc(hasHalf ? sum * 0.5 : sum);
     const items: BreakdownItem[] = [
       { label: 'Presencia Base', value: presenciaBase, source: 'Principal!F57' },
       { label: `Bono ${cfg.stat}`, value: stBonus, source: `Principal!H` },
@@ -403,6 +404,7 @@ export function computeCharacteristics(
     if (advR !== 0) items.push({ label: 'Ventaja Res. excepcional', value: advR, source: 'Principal!J58:J62' });
     if (cfg.extra !== 0) items.push({ label: 'Ki / Némesis / Psíquica / Legado', value: cfg.extra, source: 'Principal!J58:J62' });
     if (espR !== 0) items.push({ label: 'Especial', value: espR, source: 'Principal!I58:I62' });
+    if (hasHalf) items.push({ label: `${cfg.halfDisadv} (×0,5)`, value: total - Math.trunc(sum), source: 'Principal!J58:J61' });
     resistencias[cfg.key] = {
       total,
       items,

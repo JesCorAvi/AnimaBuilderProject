@@ -91,6 +91,8 @@ export const CustomWeaponSchema = z.object({
   bonusParada: z.number().default(0),
   bonusEsquiva: z.number().default(0),
   especial: z.string().default(''),
+  conocida: z.boolean().optional(),
+  atributo: z.string().optional(),
 });
 
 export const CustomArmorSchema = z.object({
@@ -515,7 +517,8 @@ export const CharacterSheetSchema = z.object({
   // Psíquicos
   psiquicos: z.object({
     disciplinas: z.array(z.string()).default([]),
-    cvPotencial: z.number().int().min(0).max(10).default(0),
+    // Tablas!$L$1104:$L$1113 (Tabla_PotPsitporCV): 10 escalones de 1 (+10) hasta 55 (+100) CV.
+    cvPotencial: z.number().int().min(0).max(55).default(0),
     cvInnatos: z.number().int().min(0).default(0),
     poderes: z.array(z.object({ nombre: z.string(), cvBonus: z.number().min(0).default(0) })).default([]),
     innatosActivos: z.array(z.string()).default([]),

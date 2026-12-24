@@ -165,8 +165,14 @@ export function computeSecondarySkills(
       bonoCarac + bonoNaturalNivel + (hasConTodasMaterias ? 10 : 0) + bonoHabNatural,
     );
 
-    // Bono Raíz Cultural
-    const bonoRaizCultural = rcObj?.bonos[def.nombre] ?? 0;
+    // Bono Raíz Cultural (PDs!AF129:AF184)
+    const specText = (sheet.especialidadesSecundarias[def.nombre] ?? '').trim();
+    const rcSpec = rcObj?.bonosEspecializados?.[def.nombre];
+    const bonoRaizCultural = rcSpec
+      ? specText && normText(rcSpec.texto).includes(normText(specText))
+        ? rcSpec.valor
+        : 0
+      : (rcObj?.bonos[def.nombre] ?? 0);
     const rcAppliedAsSpecial =
       sheet.general.aplicarRaicesCulturales === 'Como bono Especial' ? bonoRaizCultural : 0;
     const rcAppliedAsBase =
@@ -192,7 +198,6 @@ export function computeSecondarySkills(
     const baseConRC = base + rcAppliedAsBase;
     // PDs!AA129: IF(AND(T<5, Tablas!G$310=0), -30, 0) + ... + IF(I="", 0, 40)
     const unskilledPen = baseConRC < 5 && !hasConTodasMaterias ? -30 : 0;
-    const specText = (sheet.especialidadesSecundarias[def.nombre] ?? '').trim();
     const specBonus = specText ? 40 : 0;
     const skillModFisico = modFisicoSkills.has(def.nombre) ? modFisico : 0;
 

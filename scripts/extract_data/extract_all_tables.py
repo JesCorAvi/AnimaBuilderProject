@@ -557,20 +557,31 @@ def extract_cultural_roots(gt: dict[tuple[int, int], Any]) -> tuple[dict[str, An
         if key is None:
             continue
         bonos: dict[str, int] = {}
+        bonos_esp: dict[str, dict[str, Any]] = {}
         for r in skill_rows:
             val = cell(gt, r, c)
-            if val is not None and to_num(val) != 0:
-                bonos[to_str(cell(gt, r, "G"))] = int(to_num(val))
+            if val is None:
+                continue
+            skill_name = to_str(cell(gt, r, "G"))
+            if isinstance(val, (int, float)) and val != 0:
+                bonos[skill_name] = int(val)
+            elif isinstance(val, str):
+                m = re.match(r"^\s*(\d+)\s+.*\(.*\)", val)
+                if m:
+                    bonos_esp[skill_name] = {"valor": int(m.group(1)), "texto": val.strip()}
         # Derive region name by stripping clase suffix if possible
         key_s = str(key)
         clase_s = to_str(clase)
         region_s = key_s[:-len(clase_s)] if clase_s and key_s.endswith(clase_s) else key_s
-        roots.append({
+        entry: dict[str, Any] = {
             "clave": key_s,
             "region": region_s,
             "claseSocial": clase_s,
             "bonos": bonos,
-        })
+        }
+        if bonos_esp:
+            entry["bonosEspecializados"] = bonos_esp
+        roots.append(entry)
     return {"habilidades": skills, "raices": roots}, {"Tabla_RaicesCulturales": len(skill_rows) + 1}
 
 

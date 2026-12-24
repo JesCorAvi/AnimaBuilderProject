@@ -197,6 +197,9 @@ export const CulturalRootsSchema = z.object({
       region: z.string(),
       claseSocial: z.string(),
       bonos: z.record(z.string(), z.number()),
+      bonosEspecializados: z
+        .record(z.string(), z.object({ valor: z.number(), texto: z.string() }))
+        .optional(),
     }),
   ),
 });

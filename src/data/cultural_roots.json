@@ -64,6 +64,12 @@
         "Persuasión": 20,
         "Advertir": 30,
         "T. Manos": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -77,6 +83,12 @@
         "Persuasión": 30,
         "Tasación": 30,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -89,6 +101,12 @@
         "Liderazgo": 40,
         "Persuasión": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -173,6 +191,12 @@
         "Frialdad": 20,
         "P. Fuerza": 20,
         "Forja": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -186,6 +210,12 @@
         "Liderazgo": 40,
         "Advertir": 20,
         "Frialdad": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -214,6 +244,12 @@
         "Persuasión": 20,
         "Advertir": 20,
         "Música": 30
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -241,6 +277,12 @@
         "Persuasión": 40,
         "Navegación": 30,
         "Tasación": 40
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -254,6 +296,12 @@
         "Persuasión": 40,
         "Navegación": 10,
         "Tasación": 40
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -281,6 +329,12 @@
         "Persuasión": 20,
         "Advertir": 20,
         "Navegación": 40
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -295,6 +349,12 @@
         "Advertir": 20,
         "Frialdad": 20,
         "T. Manos": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -308,6 +368,12 @@
         "Tasación": 40,
         "Frialdad": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -322,6 +388,12 @@
         "Persuasión": 20,
         "Frialdad": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -351,6 +423,12 @@
         "Advertir": 20,
         "Tasación": 20,
         "Frialdad": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -364,6 +442,16 @@
         "Advertir": 20,
         "Frialdad": 20,
         "P. Fuerza": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -376,6 +464,16 @@
         "Liderazgo": 40,
         "Advertir": 10,
         "Frialdad": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -462,6 +560,12 @@
         "Advertir": 20,
         "Frialdad": 20,
         "Res. Dolor": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -475,6 +579,12 @@
         "Rastrear": 20,
         "Animales": 30,
         "Herbolaria": 30
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -489,6 +599,12 @@
         "Rastrear": 20,
         "Animales": 20,
         "P. Fuerza": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -518,6 +634,12 @@
         "Persuasión": 20,
         "Advertir": 20,
         "Tasación": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -531,6 +653,12 @@
         "Rastrear": 20,
         "Herbolaria": 30,
         "Frialdad": 20
+      },
+      "bonosEspecializados": {
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Mitos Locales)"
+        }
       }
     },
     {
@@ -545,6 +673,12 @@
         "Animales": 10,
         "Herbolaria": 10,
         "Tasación": 20
+      },
+      "bonosEspecializados": {
+        "Ocultismo": {
+          "valor": 40,
+          "texto": "40 Ocultismo (Mitos Locales)"
+        }
       }
     },
     {
@@ -558,6 +692,12 @@
         "Advertir": 20,
         "Herbolaria": 20,
         "Frialdad": 20
+      },
+      "bonosEspecializados": {
+        "Ocultismo": {
+          "valor": 30,
+          "texto": "30 Ocultismo (Mitos Locales)"
+        }
       }
     },
     {
@@ -601,6 +741,12 @@
         "Persuasión": 20,
         "Advertir": 20,
         "P. Fuerza": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -641,6 +787,12 @@
         "Advertir": 20,
         "Navegación": 20,
         "P. Fuerza": 10
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -654,6 +806,12 @@
         "Persuasión": 30,
         "Tasación": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -664,6 +822,16 @@
         "Nadar": 20,
         "Persuasión": 20,
         "Advertir": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 50,
+          "texto": "50 Historia (Cristiana)"
+        },
+        "Ocultismo": {
+          "valor": 50,
+          "texto": "50 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -673,6 +841,16 @@
       "bonos": {
         "Liderazgo": 20,
         "Persuasión": 40
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 40,
+          "texto": "40 Historia (Cristiana)"
+        },
+        "Ocultismo": {
+          "valor": 60,
+          "texto": "60 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -686,6 +864,16 @@
         "Advertir": 20,
         "Rastrear": 10,
         "Res. Dolor": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 30,
+          "texto": "30 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -698,6 +886,16 @@
         "Liderazgo": 40,
         "Advertir": 20,
         "Frialdad": 10
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 30,
+          "texto": "30 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -712,6 +910,12 @@
         "Rastrear": 30,
         "Animales": 20,
         "Sigilo": 20
+      },
+      "bonosEspecializados": {
+        "Ocultismo": {
+          "valor": 10,
+          "texto": "10 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -724,6 +928,16 @@
         "Liderazgo": 20,
         "Persuasión": 30,
         "Tasación": 30
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -737,6 +951,16 @@
         "Tasación": 10,
         "Arte": 10,
         "Forja": 30
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -750,6 +974,16 @@
         "Liderazgo": 20,
         "Advertir": 10,
         "Arte": 10
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 30,
+          "texto": "30 Historia (Local)"
+        },
+        "Ocultismo": {
+          "valor": 30,
+          "texto": "30 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -883,6 +1117,12 @@
         "Animales": 10,
         "Herbolaria": 20,
         "P. Fuerza": 20
+      },
+      "bonosEspecializados": {
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (Religión)"
+        }
       }
     },
     {
@@ -896,6 +1136,12 @@
         "Persuasión": 20,
         "Arte": 20,
         "Música": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -910,6 +1156,12 @@
         "Intimidar": 20,
         "Advertir": 20,
         "Frialdad": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -952,6 +1204,12 @@
         "Persuasión": 20,
         "Animales": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -980,6 +1238,12 @@
         "Persuasión": 30,
         "Tasación": 30,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -992,6 +1256,12 @@
         "Liderazgo": 30,
         "Persuasión": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 30,
+          "texto": "30 Historia (Local)"
+        }
       }
     },
     {
@@ -1049,6 +1319,12 @@
         "Persuasión": 20,
         "Navegación": 30,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1062,6 +1338,12 @@
         "Navegación": 30,
         "Tasación": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1076,6 +1358,12 @@
         "Persuasión": 10,
         "Navegación": 30,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1147,6 +1435,12 @@
         "Liderazgo": 30,
         "Persuasión": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1160,6 +1454,12 @@
         "Frialdad": 30,
         "Sigilo": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1172,6 +1472,12 @@
         "Ocultismo": 20,
         "Frialdad": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1186,6 +1492,12 @@
         "Tasación": 20,
         "Frialdad": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1199,6 +1511,12 @@
         "Ocultismo": 20,
         "Frialdad": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1212,6 +1530,12 @@
         "Animales": 20,
         "Herbolaria": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 30,
+          "texto": "30 Historia (Local)"
+        }
       }
     },
     {
@@ -1225,6 +1549,12 @@
         "Persuasión": 30,
         "Tasación": 20,
         "Baile": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 30,
+          "texto": "30 Historia (Local)"
+        }
       }
     },
     {
@@ -1269,6 +1599,12 @@
         "Baile": 20,
         "Música": 20,
         "T. Manos": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1282,6 +1618,12 @@
         "Tasación": 30,
         "Baile": 20,
         "Música": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1295,6 +1637,12 @@
         "Persuasión": 20,
         "Baile": 20,
         "Música": 20
+      },
+      "bonosEspecializados": {
+        "Historia": {
+          "valor": 20,
+          "texto": "20 Historia (Local)"
+        }
       }
     },
     {
@@ -1383,6 +1731,12 @@
         "Frialdad": 20,
         "Ocultarse": 20,
         "Sigilo": 20
+      },
+      "bonosEspecializados": {
+        "Ocultismo": {
+          "valor": 20,
+          "texto": "20 Ocultismo (La Máquina)"
+        }
       }
     },
     {

@@ -1009,6 +1009,40 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     });
   }
 
+  // Armas Personalizadas (Personalización!X18:AJ29 → Tablas!D640:V642, 3 ranuras cada 4 filas)
+  const armasPersonalizadas: CharacterSheet['combate']['armasPersonalizadas'] = [];
+  for (let i = 0; i < 3; i++) {
+    const r = 18 + i * 4;
+    const wn = getStr(wsPers, `X${r}`);
+    if (!wn) continue;
+    const conocidaRaw = getStr(wsPers, `X${r + 1}`).toLowerCase();
+    const atributoRaw = getStr(wsPers, `Z${r + 3}`);
+    const crit1 = getStr(wsPers, `AA${r + 3}`) || '-';
+    const crit2 = getStr(wsPers, `AB${r + 3}`) || '-';
+    const tip1 = getStr(wsPers, `W${r + 2}`) || '-';
+    const tip2 = getStr(wsPers, `W${r + 3}`) || '-';
+    armasPersonalizadas.push({
+      id: `imp_pers_wep_${i + 1}`,
+      nombre: wn,
+      dano: getNum(wsPers, `Z${r + 2}`),
+      turno: getNum(wsPers, `Z${r + 1}`),
+      fueReq: getNum(wsPers, `AC${r + 1}`),
+      fueReq2M: getNum(wsPers, `AE${r + 1}`),
+      critico1: crit1,
+      critico2: crit2,
+      tipologia1: tip1,
+      tipologia2: tip2,
+      entereza: getNum(wsPers, `AC${r + 3}`),
+      rotura: getNum(wsPers, `AD${r + 3}`),
+      presencia: getNum(wsPers, `AE${r + 3}`),
+      bonusParada: getNum(wsPers, `AJ${r + 1}`),
+      bonusEsquiva: getNum(wsPers, `AJ${r + 2}`),
+      especial: getStr(wsPers, `AC${r}`),
+      ...(conocidaRaw ? { conocida: conocidaRaw.startsWith('s') } : {}),
+      ...(atributoRaw ? { atributo: atributoRaw } : {}),
+    });
+  }
+
   const personalizacion = {
     ...DEFAULT_PERSONALIZACION,
     ventajasPers,
@@ -1540,6 +1574,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     combate: {
       ...base.combate,
       armaduras,
+      armasPersonalizadas,
       armadurasPersonalizadas,
       yelmo,
       yelmoCalidad,

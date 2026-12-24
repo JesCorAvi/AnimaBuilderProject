@@ -15,7 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { DAMAGE_TYPE_KEYS } from '@/engine';
+import { CharacterSheetSchema, DAMAGE_TYPE_KEYS } from '@/engine';
 import { importAnimaXlsm } from '@/importers/xlsmImporter';
 
 const REF_DIR = path.resolve(import.meta.dirname, '../referencia');
@@ -50,6 +50,13 @@ const REAL_SHEETS = [
     allowKiCmDiff: false,
     expectedMinWarnings: 0,
   },
+  {
+    file: 'Ficha Anima v8.7.0 - mentalista.xlsm',
+    expectedName: 'Personaje Importado',
+    expectedPcLibres: 0,
+    allowKiCmDiff: false,
+    expectedMinWarnings: 0,
+  },
 ];
 
 function assertNoBrokenNumbers(obj: unknown, trail = 'root'): void {
@@ -77,6 +84,7 @@ describe('Round-Trip Importador Client-Side .xlsm (4 fichas reales ./referencia/
       const res = importAnimaXlsm(bytes);
 
       expect(res.sheet.general.nombre.trim()).toBe(entry.expectedName);
+      expect(CharacterSheetSchema.safeParse(res.sheet).success, `${entry.file} schema válido`).toBe(true);
       expect(res.totalChecks).toBeGreaterThanOrEqual(24);
       expect(res.warnings.length).toBeGreaterThanOrEqual(entry.expectedMinWarnings);
 
@@ -282,6 +290,39 @@ describe('Round-Trip Importador Client-Side .xlsm (4 fichas reales ./referencia/
         expect(res.sheet.personalizacion?.ventajasPers).toEqual([{ nombre: 'Sangre Corrupta', coste: 1 }]);
         expect(res.sheet.notas.capacidadesCombate).toContain('tecnica caracteristica');
         expect(res.computed.ki.cmUsado).toBe(30);
+      }
+
+      if (entry.file.includes('mentalista')) {
+        expect(res.sheet.psiquicos.cvPotencial).toBe(15);
+        expect(res.computed.psychic.cvFinal).toBe(39);
+        expect(res.computed.psychic.cvGastados).toBe(32);
+        expect(res.computed.psychic.cvLibres).toBe(7);
+        expect(res.computed.psychic.potencialPsi).toBe(140);
+        expect(res.computed.psychic.proyPsiOfensiva).toBe(180);
+        expect(res.computed.psychic.proyPsiDefensiva).toBe(180);
+        // Vulnerable a los venenos reduce RV a la mitad (Principal!J60: Tablas!$G$509)
+        expect(res.computed.char.resistencias.RV.total).toBe(30);
+        // Raíces culturales con especialización (El Dominio + Nobleza / Clero)
+        expect(res.computed.secondary.skills.find((s) => s.nombre === 'Historia')?.totalSinEquipo).toBe(95);
+        expect(res.computed.secondary.skills.find((s) => s.nombre === 'Ocultismo')?.totalSinEquipo).toBe(140);
+        // Armas personalizadas (Personalización!X18:AJ29 -> Tablas!D640:V642)
+        expect(res.sheet.combate.armasPersonalizadas.map((w) => w.nombre)).toEqual(['daga balistica', 'balas']);
+        expect(res.sheet.combate.armasPersonalizadas[0]).toMatchObject({
+          turno: 20,
+          dano: 30,
+          critico1: 'PEN',
+          tipologia1: 'Espada',
+          conocida: true,
+          atributo: 'VOL',
+        });
+        expect(res.sheet.combate.armasPersonalizadas[1]).toMatchObject({
+          turno: 20,
+          dano: 55,
+          critico1: 'PEN',
+          tipologia1: 'Lanzamiento',
+          conocida: true,
+          atributo: 'VOL',
+        });
       }
     });
   }

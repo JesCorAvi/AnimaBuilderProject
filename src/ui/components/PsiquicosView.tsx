@@ -637,11 +637,11 @@ export function PsiquicosView({
         subtitle="CV invertidos en Potencial Psíquico y Poderes Innatos"
       >
         <div className="space-y-4">
-          <Field label="CV en Potencial Psíquico (máx. 10)">
+          <Field label="CV en Potencial Psíquico (máx. 55)">
             <Input
               type="number"
               min={0}
-              max={10}
+              max={55}
               value={sheet.psiquicos.cvPotencial}
               onChange={(e) =>
                 updateActive((s) => ({

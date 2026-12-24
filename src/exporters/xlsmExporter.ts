@@ -1065,6 +1065,48 @@ function buildAllSheetEdits(
     setCell(wsPers, `${spec.presCol}38`, arm.presencia || null);
   });
 
+  // Armas Personalizadas (Personalización!X18:AJ29 → Tablas!D640:V642, 3 ranuras cada 4 filas)
+  for (let i = 0; i < 3; i++) {
+    const r = 18 + i * 4;
+    setCell(wsPers, `X${r}`, null);
+    setCell(wsPers, `X${r + 1}`, null);
+    setCell(wsPers, `AC${r}`, null);
+    setCell(wsPers, `Z${r + 1}`, null);
+    setCell(wsPers, `AC${r + 1}`, null);
+    setCell(wsPers, `AE${r + 1}`, null);
+    setCell(wsPers, `AJ${r + 1}`, null);
+    setCell(wsPers, `W${r + 2}`, null);
+    setCell(wsPers, `Z${r + 2}`, null);
+    setCell(wsPers, `AJ${r + 2}`, null);
+    setCell(wsPers, `W${r + 3}`, null);
+    setCell(wsPers, `Z${r + 3}`, null);
+    setCell(wsPers, `AA${r + 3}`, null);
+    setCell(wsPers, `AB${r + 3}`, null);
+    setCell(wsPers, `AC${r + 3}`, null);
+    setCell(wsPers, `AD${r + 3}`, null);
+    setCell(wsPers, `AE${r + 3}`, null);
+  }
+  sheet.combate.armasPersonalizadas.slice(0, 3).forEach((w, i) => {
+    const r = 18 + i * 4;
+    setCell(wsPers, `X${r}`, w.nombre);
+    if (w.conocida !== undefined) setCell(wsPers, `X${r + 1}`, w.conocida ? 'Sí' : 'No');
+    if (w.especial) setCell(wsPers, `AC${r}`, w.especial);
+    setCell(wsPers, `Z${r + 1}`, w.turno !== 0 ? w.turno : null);
+    setCell(wsPers, `AC${r + 1}`, w.fueReq !== 0 ? w.fueReq : null);
+    setCell(wsPers, `AE${r + 1}`, w.fueReq2M !== 0 ? w.fueReq2M : null);
+    if (w.bonusParada !== 0) setCell(wsPers, `AJ${r + 1}`, w.bonusParada);
+    if (w.tipologia1 && w.tipologia1 !== '-') setCell(wsPers, `W${r + 2}`, w.tipologia1);
+    setCell(wsPers, `Z${r + 2}`, w.dano !== 0 ? w.dano : null);
+    if (w.bonusEsquiva !== 0) setCell(wsPers, `AJ${r + 2}`, w.bonusEsquiva);
+    if (w.tipologia2 && w.tipologia2 !== '-') setCell(wsPers, `W${r + 3}`, w.tipologia2);
+    if (w.atributo) setCell(wsPers, `Z${r + 3}`, w.atributo);
+    if (w.critico1 && w.critico1 !== '-') setCell(wsPers, `AA${r + 3}`, w.critico1);
+    if (w.critico2 && w.critico2 !== '-') setCell(wsPers, `AB${r + 3}`, w.critico2);
+    setCell(wsPers, `AC${r + 3}`, w.entereza !== 0 ? w.entereza : null);
+    setCell(wsPers, `AD${r + 3}`, w.rotura !== 0 ? w.rotura : null);
+    setCell(wsPers, `AE${r + 3}`, w.presencia !== 0 ? w.presencia : null);
+  });
+
   if (pers) {
     if (pers.armasNaturalesCrit1 && pers.armasNaturalesCrit1 !== '-') {
       setCell(wsPers, 'F36', pers.armasNaturalesCrit1);
