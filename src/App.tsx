@@ -147,6 +147,7 @@ export function App() {
   const pendingInviteCode = useCharacterStore((s) => s.pendingInviteCode);
   const clearPendingInvite = useCharacterStore((s) => s.clearPendingInvite);
   const setActiveCampaignId = useCharacterStore((s) => s.setActiveCampaignId);
+  const goHome = useCharacterStore((s) => s.goHome);
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const activeSheet = useCharacterStore(selectActiveSheet);
   const [xlsmModal, setXlsmModal] = React.useState<{
@@ -296,7 +297,13 @@ export function App() {
                 <span className="hidden sm:inline">Biblioteca</span>
               </Button>
             )}
-            <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => void goHome()}
+              aria-label="Ir al inicio"
+              title="Ir al inicio (Mis Personajes)"
+              className="flex items-center gap-2 shrink-0 cursor-pointer rounded-[2px] hover:opacity-85 transition-opacity focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            >
               <span className="h-6 w-6 rounded-[2px] border border-brass bg-primary-solid text-primary-foreground flex items-center justify-center font-title font-bold text-xs leading-none">
                 A
               </span>
@@ -308,7 +315,7 @@ export function App() {
                   Beyond Fantasy · v8.7.0
                 </span>
               )}
-            </div>
+            </button>
 
             {!isAnyReadOnlyMode && !inSheet && (
               <nav aria-label="Secciones principales" className="flex items-center gap-1 pl-2 border-l border-border">

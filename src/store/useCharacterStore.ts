@@ -113,10 +113,11 @@ interface CharacterStoreState {
   masterReadOnlyView: MasterReadOnlyViewState | null;
 
   init: () => Promise<void>;
+  goHome: () => Promise<void>;
   setActiveTab: (tab: ActiveTab) => void;
   setActiveCampaignId: (id: string | null) => void;
   clearPendingInvite: () => void;
-  openMasterReadOnlySheet: (campaignId: string, characterId: string) => Promise<void>;
+  openMasterReadOnlySheet: (campaignId: string, characterId: string, tab?: ActiveTab) => Promise<void>;
   exitMasterReadOnlySheet: () => void;
   setWizardOpen: (open: boolean) => void;
   setDisclaimerOpen: (open: boolean) => void;
@@ -319,6 +320,83 @@ function removeShareParamFromUrl(): void {
   window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
 }
 
+const VALID_SHEET_TABS = new Set<ActiveTab>([
+  'principal',
+  'pds',
+  'combate',
+  'ki',
+  'misticos',
+  'psiquicos',
+  'elan',
+  'personalizacion',
+  'resumen',
+  'partida',
+  'impresion',
+]);
+
+function parseSheetTab(raw: string | null): ActiveTab | null {
+  if (!raw) return null;
+  return VALID_SHEET_TABS.has(raw as ActiveTab) ? (raw as ActiveTab) : null;
+}
+
+function getRouteParamsFromUrl(): {
+  view: string | null;
+  campaignId: string | null;
+  charId: string | null;
+  masterCharId: string | null;
+  tab: ActiveTab | null;
+} {
+  if (typeof window === 'undefined') {
+    return { view: null, campaignId: null, charId: null, masterCharId: null, tab: null };
+  }
+  const params = new URLSearchParams(window.location.search);
+  return {
+    view: params.get('view'),
+    campaignId: params.get('campaign'),
+    charId: params.get('char'),
+    masterCharId: params.get('masterChar'),
+    tab: parseSheetTab(params.get('tab')),
+  };
+}
+
+function buildUrlFromState(state: CharacterStoreState): string | null {
+  if (typeof window === 'undefined' || !state.initialized) return null;
+  if (state.pendingInviteCode) return null; // Mantener ?invite=... intacto hasta confirmar/cancelar
+
+  const params = new URLSearchParams();
+  if (state.sharedView) {
+    params.set('s', state.sharedView.shareId);
+    if (state.sharedView.status === 'ready' && VALID_SHEET_TABS.has(state.activeTab) && state.activeTab !== 'partida') {
+      params.set('tab', state.activeTab);
+    }
+  } else if (state.masterReadOnlyView) {
+    params.set('view', 'campaigns');
+    params.set('campaign', state.masterReadOnlyView.campaignId);
+    params.set('masterChar', state.masterReadOnlyView.sheet.id);
+    if (VALID_SHEET_TABS.has(state.activeTab) && state.activeTab !== 'partida') {
+      params.set('tab', state.activeTab);
+    }
+  } else if (state.activeTab === 'campaigns') {
+    params.set('view', 'campaigns');
+    if (state.activeCampaignId) params.set('campaign', state.activeCampaignId);
+  } else if (state.activeTab !== 'dashboard' && state.activeId) {
+    params.set('char', state.activeId);
+    params.set('tab', state.activeTab);
+  }
+
+  const qs = params.toString();
+  return `${window.location.pathname}${qs ? `?${qs}` : ''}`;
+}
+
+function syncUrlFromState(state: CharacterStoreState): void {
+  const next = buildUrlFromState(state);
+  if (!next || typeof window === 'undefined') return;
+  const current = `${window.location.pathname}${window.location.search}`;
+  if (next !== current) {
+    window.history.replaceState({}, '', next);
+  }
+}
+
 function removeInviteParamFromUrl(): void {
   if (typeof window === 'undefined') return;
   const url = new URL(window.location.href);
@@ -416,10 +494,11 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
 
     const shareId = getSharedIdFromUrl();
     const inviteCode = getInviteCodeFromUrl() ?? getPendingInviteFromStorage();
+    const route = getRouteParamsFromUrl();
     if (shareId) {
       set({
         sharedView: { shareId, status: 'loading', sheet: null, updatedAt: null, errorMessage: null },
-        activeTab: 'principal',
+        activeTab: route.tab && route.tab !== 'partida' ? route.tab : 'principal',
       });
     }
 
@@ -480,7 +559,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
               updatedAt: res.updatedAt,
               errorMessage: null,
             },
-            activeTab: 'principal',
+            activeTab: route.tab && route.tab !== 'partida' ? route.tab : 'principal',
           });
         }
       } catch (err: unknown) {
@@ -531,6 +610,57 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     } else {
       await hydrateLocalLibrary(set);
     }
+
+    // Restaurar ubicación exacta tras recargar (campaña, ficha o pestaña)
+    if (route.view === 'campaigns') {
+      if (route.campaignId && route.masterCharId && authUser) {
+        set({ activeCampaignId: route.campaignId, activeTab: 'campaigns' });
+        await get().openMasterReadOnlySheet(route.campaignId, route.masterCharId, route.tab ?? 'principal');
+      } else {
+        set({ activeTab: 'campaigns', activeCampaignId: route.campaignId || null });
+      }
+      return;
+    }
+
+    if (route.charId) {
+      const existsLoaded = get().characters.some((c) => c.id === route.charId);
+      if (existsLoaded) {
+        set({ activeId: route.charId, activeTab: route.tab ?? 'principal' });
+        return;
+      }
+      if (authUser) {
+        const fetched = await get().loadFullCharacterById(route.charId);
+        if (fetched) {
+          set({ activeId: fetched.id, activeTab: route.tab ?? 'principal' });
+          return;
+        }
+      }
+      // Si el personaje no existe en esta biblioteca, limpiar URL y volver a inicio
+      set({ activeTab: 'dashboard' });
+      syncUrlFromState(get());
+    }
+  },
+
+  goHome: async () => {
+    const hadShared = Boolean(get().sharedView);
+    setPendingInviteInStorage(null);
+    set({
+      sharedView: null,
+      masterReadOnlyView: null,
+      activeCampaignId: null,
+      pendingInviteCode: null,
+      activeTab: 'dashboard',
+    });
+    if (typeof window !== 'undefined') {
+      window.history.replaceState({}, '', window.location.pathname);
+    }
+    if (hadShared) {
+      if (get().authUser) {
+        await hydrateCloudLibrary(set).catch(() => undefined);
+      } else {
+        await hydrateLocalLibrary(set).catch(() => undefined);
+      }
+    }
   },
 
   setActiveTab: (tab) => set({ activeTab: tab }),
@@ -540,7 +670,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     removeInviteParamFromUrl();
     set({ pendingInviteCode: null });
   },
-  openMasterReadOnlySheet: async (campaignId, characterId) => {
+  openMasterReadOnlySheet: async (campaignId, characterId, tab = 'principal') => {
     if (!get().authUser) {
       set({ authDialogOpen: true });
       return;
@@ -556,7 +686,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
           ownerName: res.ownerName,
           sheet: clean,
         },
-        activeTab: 'principal',
+        activeTab: tab === 'partida' ? 'principal' : tab,
         activeLoading: false,
       });
     } catch (err: unknown) {
@@ -999,3 +1129,18 @@ export function computeCached(sheet: CharacterSheet): ComputedCharacter {
   computedCache.set(sheet, result);
   return result;
 }
+
+// Mantener la URL sincronizada con la vista/ficha/campaña activa para conservar la ubicación al recargar
+useCharacterStore.subscribe((state, prevState) => {
+  if (
+    state.initialized &&
+    (state.activeTab !== prevState.activeTab ||
+      state.activeId !== prevState.activeId ||
+      state.activeCampaignId !== prevState.activeCampaignId ||
+      state.masterReadOnlyView !== prevState.masterReadOnlyView ||
+      state.sharedView !== prevState.sharedView ||
+      state.initialized !== prevState.initialized)
+  ) {
+    syncUrlFromState(state);
+  }
+});

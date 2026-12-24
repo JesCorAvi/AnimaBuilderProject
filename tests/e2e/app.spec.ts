@@ -109,9 +109,15 @@ test.describe('Anima: Beyond Fantasy Web Sheet — Rediseño Nivel20/Pathbuilder
     await page.getByRole('button', { name: 'Grimorio / Técnicas' }).click();
     await expect(page.getByText('Destello E2E')).toBeVisible();
 
-    // 11. Persistencia IndexedDB tras recarga
+    // 11. Persistencia IndexedDB y ubicación exacta tras recarga (se mantiene en PDF / Impresión)
     await page.waitForTimeout(400);
     await page.reload();
+    await expect(page.getByRole('heading', { name: 'Soren Rediseño' })).toBeVisible();
+    await page.getByRole('button', { name: 'Grimorio / Técnicas' }).click();
+    await expect(page.getByText('Destello E2E')).toBeVisible();
+
+    // Pulsar el logo ANIMA arriba a la izquierda lleva siempre al inicio
+    await page.getByRole('button', { name: 'Ir al inicio' }).click();
     await expect(page.getByRole('heading', { name: 'Mis Personajes' })).toBeVisible();
     await expect(page.getByText('Soren Rediseño')).toBeVisible();
 

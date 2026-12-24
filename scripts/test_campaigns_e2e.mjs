@@ -359,10 +359,18 @@ async function main() {
     await pageA.getByRole('button', { name: 'Campañas' }).click();
     await pageA.getByRole('button', { name: 'Abrir panel de Máster' }).click();
     await pageA.getByText('Sir Aldric').waitFor({ timeout: 10000 });
+    // Recargar dentro del detalle de campaña debe mantenerse en esa misma campaña
+    await pageA.reload({ waitUntil: 'networkidle' });
+    await pageA.getByText('Información y Recursos (Handouts)').waitFor({ timeout: 10000 });
+    await pageA.getByText('Sir Aldric').waitFor({ timeout: 10000 });
     await pageA.getByRole('button', { name: 'Ver ficha' }).first().click();
     await pageA.getByTestId('master-readonly-banner').waitFor({ timeout: 10000 });
-    await pageA.getByRole('button', { name: 'Volver a la campaña' }).click();
-    await pageA.getByText('Información y Recursos (Handouts)').waitFor({ timeout: 10000 });
+    // Recargar dentro de Ver ficha de Máster debe mantenerse ahí
+    await pageA.reload({ waitUntil: 'networkidle' });
+    await pageA.getByTestId('master-readonly-banner').waitFor({ timeout: 10000 });
+    // Logo ANIMA lleva siempre al inicio
+    await pageA.getByRole('button', { name: 'Ir al inicio' }).click();
+    await pageA.getByRole('heading', { name: 'Mis Personajes' }).waitFor({ timeout: 10000 });
     await ctxA.close();
 
     console.log('✅ VERIFICACIÓN DE CAMPAÑAS Y HANDOUTS COMPLETADA CON ÉXITO.');

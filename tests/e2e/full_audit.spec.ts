@@ -205,9 +205,14 @@ test.describe('Fase E — Auditoría Integral UI + Importador .xlsm + Ventajas/D
       }
     }
 
-    // === 3. Comprobar persistencia IndexedDB tras recarga ===
+    // === 3. Comprobar persistencia IndexedDB y ubicación tras recarga (se mantiene en la última ficha/pestaña: Ryden / PDs) ===
     await page.waitForTimeout(500);
     await page.reload();
+    await expect(page.getByRole('heading', { level: 1, name: 'PDs' })).toBeVisible();
+    await expect(page.getByText('Ryden').first()).toBeVisible();
+
+    // Logo ANIMA siempre vuelve a Mis Personajes
+    await page.getByRole('button', { name: 'Ir al inicio' }).click();
     await expect(page.getByRole('heading', { name: 'Mis Personajes' })).toBeVisible();
     await expect(page.getByText('Drago Zekros')).toBeVisible();
     await expect(page.getByText('Emma Fiore')).toBeVisible();
