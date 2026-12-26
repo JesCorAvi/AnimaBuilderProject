@@ -341,19 +341,11 @@ export function BestiarioView() {
         title="Bestiario y Arquetipos"
         right={<span className="whitespace-nowrap">{totalCatalogCount} fichas</span>}
       >
-        <div className="px-3 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
-          <p className="max-w-3xl leading-relaxed">
-            Compendio de criaturas, arquetipos genéricos y fauna organizados por tipo.
-            Cada entrada genera una ficha calibrada lista para exportar a{' '}
-            <code>.xlsm</code>, <code>JSON</code> o abrir en el editor.
-          </p>
-        </div>
-
         {/* Pestañas principales: Criaturas / Arquetipos / Animales */}
         <div
           role="tablist"
           aria-label="Categorías del bestiario"
-          className="flex items-end gap-1 overflow-x-auto px-2 pt-1 border-t border-border"
+          className="flex items-end gap-1 overflow-x-auto px-2 pt-1.5"
           style={{ backgroundColor: 'var(--tab-bar)' }}
         >
           {TOP_TABS.map((tab) => {
