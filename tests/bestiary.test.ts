@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import {
   BESTIARY_SECTIONS,
   BestiaryEntrySchema,
+  BestiaryLoreMapSchema,
   buildBestiaryCharacterSheet,
   computeCharacter,
   CREATURE_GROUPS,
@@ -231,6 +232,27 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
       const report = exportAnimaXlsmWithReport(sheet, templateBytes);
       expect(report.bytes.byteLength).toBeGreaterThan(100_000);
       expect(report.writtenCells).toBeGreaterThan(10);
+    }
+  });
+
+  it('valida seres_lore.json (166/166 criaturas con texto limpio y sin referencias a libros)', () => {
+    const loreRaw = JSON.parse(fs.readFileSync(path.join(BESTIARY_DIR, 'seres_lore.json'), 'utf-8'));
+    const loreMap = BestiaryLoreMapSchema.parse(loreRaw);
+    const creatures = [
+      ...bySection.seres_core,
+      ...bySection.seres_lqc,
+      ...bySection.seres_web,
+      ...bySection.seres_extra,
+    ];
+    for (const c of creatures) {
+      const l = loreMap[c.id];
+      expect(l, `Falta lore para ${c.id}`).toBeTruthy();
+      expect(
+        l.descripcion.length > 0 || l.modusOperandi.length > 0 || l.habilidades.length > 0,
+        `Lore vacío para ${c.id}`,
+      ).toBe(true);
+      const blob = `${l.descripcion} ${l.modusOperandi} ${l.habilidades.map((h) => `${h.titulo}: ${h.texto}`).join(' ')}`;
+      expect(blob).not.toMatch(/Core Exxet|Los que Caminaron|Complemento Web|Dominus Exxet|Arcana Exxet|Ga[iï]a Vol|pág\.\s*\d+|Capítulo\s+\d+/i);
     }
   });
 });

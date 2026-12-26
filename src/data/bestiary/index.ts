@@ -1,12 +1,20 @@
 /**
  * Carga diferida por sección de los 8 catálogos JSON del Bestiario oficial
- * para no penalizar el bundle inicial de la aplicación.
+ * y del archivo opcional de lore/descripciones de criaturas (solo lectura en UI).
  */
-import { BestiaryEntrySchema, type BestiaryEntry, type BestiarySectionId } from '@/engine/bestiary';
+import {
+  BestiaryEntrySchema,
+  BestiaryLoreMapSchema,
+  type BestiaryEntry,
+  type BestiaryLoreMap,
+  type BestiarySectionId,
+} from '@/engine/bestiary';
 import { z } from 'zod';
 
 const BestiaryArraySchema = z.array(BestiaryEntrySchema);
 const cache = new Map<BestiarySectionId, BestiaryEntry[]>();
+let loreCache: BestiaryLoreMap | null = null;
+let lorePromise: Promise<BestiaryLoreMap> | null = null;
 
 async function importSectionRaw(section: BestiarySectionId): Promise<unknown> {
   switch (section) {
@@ -36,4 +44,21 @@ export async function loadBestiarySection(section: BestiarySectionId): Promise<B
   const parsed = BestiaryArraySchema.parse(raw);
   cache.set(section, parsed);
   return parsed;
+}
+
+export async function loadBestiaryLore(): Promise<BestiaryLoreMap> {
+  if (loreCache) return loreCache;
+  if (!lorePromise) {
+    lorePromise = import('./seres_lore.json')
+      .then((m) => {
+        const parsed = BestiaryLoreMapSchema.parse(m.default);
+        loreCache = parsed;
+        return parsed;
+      })
+      .catch((err) => {
+        lorePromise = null;
+        throw err;
+      });
+  }
+  return lorePromise;
 }

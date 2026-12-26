@@ -431,6 +431,23 @@ export const BestiaryEntrySchema = z.object({
 
 export type BestiaryEntry = z.infer<typeof BestiaryEntrySchema>;
 
+export const BestiaryLoreAbilitySchema = z.object({
+  titulo: z.string(),
+  texto: z.string(),
+});
+
+export const BestiaryLoreEntrySchema = z.object({
+  descripcion: z.string().default(''),
+  modusOperandi: z.string().default(''),
+  habilidades: z.array(BestiaryLoreAbilitySchema).default([]),
+});
+
+export const BestiaryLoreMapSchema = z.record(z.string(), BestiaryLoreEntrySchema);
+
+export type BestiaryLoreAbility = z.infer<typeof BestiaryLoreAbilitySchema>;
+export type BestiaryLoreEntry = z.infer<typeof BestiaryLoreEntrySchema>;
+export type BestiaryLoreMap = z.infer<typeof BestiaryLoreMapSchema>;
+
 function parsePrimaryDamageAndCrit(danoTexto: string): {
   damage: number;
   crit: string;

@@ -11,7 +11,7 @@ import {
   Swords,
   Zap,
 } from 'lucide-react';
-import { loadBestiarySection } from '@/data/bestiary';
+import { loadBestiaryLore, loadBestiarySection } from '@/data/bestiary';
 import {
   buildBestiaryCharacterSheet,
   CREATURE_GROUPS,
@@ -22,6 +22,8 @@ import {
   getCreatureGroupLabel,
   STAT_KEYS,
   type BestiaryEntry,
+  type BestiaryLoreEntry,
+  type BestiaryLoreMap,
   type BestiarySectionId,
   type BestiaryTopTabId,
   type CreatureGroupId,
@@ -122,6 +124,7 @@ export function BestiarioView() {
   const [topTab, setTopTab] = React.useState<BestiaryTopTabId>('criaturas');
   const [groupFilter, setGroupFilter] = React.useState<string>('todas');
   const [entries, setEntries] = React.useState<BestiaryEntry[]>([]);
+  const [loreMap, setLoreMap] = React.useState<BestiaryLoreMap | null>(null);
   const [loading, setLoading] = React.useState(true);
   const [loadError, setLoadError] = React.useState<string | null>(null);
 
@@ -169,6 +172,21 @@ export function BestiarioView() {
       alive = false;
     };
   }, [topMeta]);
+
+  React.useEffect(() => {
+    if (topTab !== 'criaturas' || loreMap !== null) return;
+    let alive = true;
+    loadBestiaryLore()
+      .then((map) => {
+        if (alive) setLoreMap(map);
+      })
+      .catch(() => {
+        // El lore es complementario: si falla la carga opcional, las estadísticas siguen disponibles.
+      });
+    return () => {
+      alive = false;
+    };
+  }, [topTab, loreMap]);
 
   const activeBookTheme: AnimaBookTheme = React.useMemo(() => {
     if (groupFilter === 'todas') return topMeta.bookTheme;
@@ -569,6 +587,7 @@ export function BestiarioView() {
             {activeEntry ? (
               <BestiaryStatCard
                 entry={activeEntry}
+                lore={loreMap?.[activeEntry.id] ?? null}
                 bookTheme={activeBookTheme}
                 exportBusy={exportBusy}
                 openingSheet={openingSheet}
@@ -605,6 +624,7 @@ export function BestiarioView() {
 
 function BestiaryStatCard({
   entry,
+  lore,
   bookTheme,
   exportBusy,
   openingSheet,
@@ -613,6 +633,7 @@ function BestiaryStatCard({
   onOpenAsSheet,
 }: {
   entry: BestiaryEntry;
+  lore: BestiaryLoreEntry | null;
   bookTheme: AnimaBookTheme;
   exportBusy: boolean;
   openingSheet: boolean;
@@ -865,7 +886,10 @@ function BestiaryStatCard({
         )}
 
         {/* Habilidades esenciales y poderes */}
-        {(entry.habilidadesEsenciales.length > 0 || entry.poderes.length > 0 || entry.especial) && (
+        {(entry.habilidadesEsenciales.length > 0 ||
+          entry.poderes.length > 0 ||
+          entry.especial ||
+          (lore && lore.habilidades.length > 0)) && (
           <div className="space-y-2.5">
             {entry.habilidadesEsenciales.length > 0 && (
               <div>
@@ -901,6 +925,21 @@ function BestiaryStatCard({
               <div>
                 <AnimaRuleHeader title={isCreature ? 'Habilidades naturales y notas' : 'Especial'} italic className="mb-1" />
                 <p className="text-xs text-foreground/90 leading-relaxed">{entry.especial}</p>
+              </div>
+            )}
+            {lore && lore.habilidades.length > 0 && (
+              <div>
+                <AnimaRuleHeader title="Descripción de Habilidades y Poderes" italic className="mb-1.5" />
+                <div className="space-y-2 rounded-[2px] border border-border/70 bg-surface-elevated/30 px-3 py-2.5 text-[12.5px] leading-relaxed text-foreground/95">
+                  {lore.habilidades.map((hab, i) => (
+                    <p key={`${hab.titulo}-${i}`}>
+                      <strong className="font-display font-semibold text-primary">
+                        {hab.titulo}:
+                      </strong>{' '}
+                      {hab.texto}
+                    </p>
+                  ))}
+                </div>
               </div>
             )}
           </div>
@@ -941,6 +980,32 @@ function BestiaryStatCard({
             </div>
           )}
         </div>
+
+        {/* Lore y Modus Operandi (solo si la criatura tiene texto) */}
+        {lore && (lore.descripcion || lore.modusOperandi) && (
+          <div className="space-y-3 pt-1">
+            {lore.descripcion && (
+              <div>
+                <AnimaRuleHeader title="Descripción y Trasfondo" book={bookTheme} className="mb-1.5" />
+                <div className="space-y-2 text-[12.5px] leading-relaxed text-foreground/92">
+                  {lore.descripcion.split(/\n\n+/).map((para, i) => (
+                    <p key={i}>{para}</p>
+                  ))}
+                </div>
+              </div>
+            )}
+            {lore.modusOperandi && (
+              <div>
+                <AnimaRuleHeader title="Modus Operandi" italic book={bookTheme} className="mb-1.5" />
+                <div className="space-y-2 text-[12.5px] leading-relaxed text-foreground/92">
+                  {lore.modusOperandi.split(/\n\n+/).map((para, i) => (
+                    <p key={i}>{para}</p>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Nota de adaptación */}
         {entry.notaMecanica && (

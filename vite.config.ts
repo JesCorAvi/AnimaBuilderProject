@@ -67,6 +67,10 @@ export default defineConfig({
               test: /src[\\/]data[\\/](magic|creatures|metamagic|sheele)\.json$/,
             },
             {
+              name: 'data-bestiary-lore',
+              test: /src[\\/]data[\\/]bestiary[\\/]seres_lore\.json$/,
+            },
+            {
               name: 'data-bestiary',
               test: /src[\\/]data[\\/]bestiary[\\/].+\.json$/,
             },
