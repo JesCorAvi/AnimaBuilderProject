@@ -25,7 +25,6 @@ export interface BestiarySectionMeta {
   label: string;
   shortLabel: string;
   description: string;
-  sourceBook: string;
   bookTheme: 'core' | 'dominus' | 'arcana' | 'psychic' | 'elan';
   expectedCount: number;
 }
@@ -33,55 +32,49 @@ export interface BestiarySectionMeta {
 export const BESTIARY_SECTIONS: BestiarySectionMeta[] = [
   {
     id: 'seres_core',
-    label: 'Seres · Core Exxet',
-    shortLabel: 'Seres Core',
-    description: 'Compendio de Seres del Capítulo 27 (elementales, dragones, zombi, Asagiri, Filisnogos…).',
-    sourceBook: 'Core Exxet',
+    label: 'Criaturas y Elementales',
+    shortLabel: 'Criaturas',
+    description: 'Criaturas sobrenaturales, elementales, constructos, no muertos y dragones.',
     bookTheme: 'core',
     expectedCount: 20,
   },
   {
     id: 'seres_lqc',
-    label: 'Seres · Los que Caminaron',
-    shortLabel: 'Hijos de Gaïa',
-    description: 'Capítulo 1 de Los que Caminaron con Nosotros (incluye todas las variantes y entidades).',
-    sourceBook: 'Los que Caminaron con Nosotros',
+    label: 'Entidades Superiores',
+    shortLabel: 'Entidades',
+    description: 'Entidades mayores, demonios, espíritus, golems y aberraciones.',
     bookTheme: 'arcana',
     expectedCount: 99,
   },
   {
     id: 'seres_web',
-    label: 'Seres · Complemento Web',
-    shortLabel: 'Comp. Web',
-    description: 'Criaturas adicionales oficiales del Complemento Web Vol. 1 (Goul, Karridor, Harekawa, Gandalfhon).',
-    sourceBook: 'Complemento Web Vol. 1',
+    label: 'Seres Raros',
+    shortLabel: 'Seres Raros',
+    description: 'Criaturas adicionales poco frecuentes y espíritus singulares.',
     bookTheme: 'dominus',
     expectedCount: 4,
   },
   {
     id: 'arquetipos_core',
-    label: 'Arquetipos · Core Exxet',
-    shortLabel: 'Arquetipos Core',
-    description: 'Personajes Comunes del Capítulo 25: Comunes, Maleantes, Luchadores y soldados, y Místicos.',
-    sourceBook: 'Core Exxet',
+    label: 'Arquetipos Comunes',
+    shortLabel: 'Comunes',
+    description: 'Arquetipos básicos de plebe, maleantes, soldados, guerreros y místicos.',
     bookTheme: 'core',
     expectedCount: 41,
   },
   {
     id: 'arquetipos_gaia1',
-    label: 'Arquetipos · Gaïa Vol. I',
-    shortLabel: 'Gaïa I',
-    description: 'Arquetipos genéricos por nación y región del Viejo Continente y Varja (incluye samurái, caballeros, cruzados…).',
-    sourceBook: 'Gaïa Vol. I',
+    label: 'Arquetipos del Viejo Continente',
+    shortLabel: 'Viejo Continente',
+    description: 'Arquetipos genéricos regionales del Viejo Continente y Oriente.',
     bookTheme: 'elan',
     expectedCount: 80,
   },
   {
     id: 'arquetipos_gaia2',
-    label: 'Arquetipos · Gaïa Vol. II',
-    shortLabel: 'Gaïa II',
-    description: 'Arquetipos genéricos de Eurakia y los Interregnos (Manterra, Corinia, Elcia, Deloran…).',
-    sourceBook: 'Gaïa Vol. II',
+    label: 'Arquetipos de Tierras Lejanas',
+    shortLabel: 'Tierras Lejanas',
+    description: 'Arquetipos genéricos de regiones lejanas e interregnos.',
     bookTheme: 'psychic',
     expectedCount: 44,
   },
@@ -89,12 +82,27 @@ export const BESTIARY_SECTIONS: BestiarySectionMeta[] = [
     id: 'animales',
     label: 'Animales',
     shortLabel: 'Animales',
-    description: 'Fauna natural y monturas de Core Exxet (pág. 303), Gaïa Vol. I (págs. 298–299) y Gaïa Vol. II.',
-    sourceBook: 'Core · Gaïa I–II',
+    description: 'Fauna natural, monturas, depredadores y bestias prehistóricas.',
     bookTheme: 'elan',
     expectedCount: 33,
   },
 ];
+
+const SUBSECTION_DISPLAY_MAP: Record<string, string> = {
+  'Core Exxet': 'Fauna doméstica y común',
+  'Gaïa Vol. I': 'Fauna salvaje y antigua',
+  'Gaïa Vol. II · Manterra': 'Manterra',
+  'Gaïa Vol. II · Corinia': 'Corinia',
+  'Gaïa Vol. II · Pristina': 'Pristina',
+};
+
+export function formatBestiarySubsection(sub: string): string {
+  return SUBSECTION_DISPLAY_MAP[sub] ?? sub;
+}
+
+export function formatBestiaryNote(note: string): string {
+  return note.replace(/en el libro/gi, 'en el bloque base');
+}
 
 export const BestiarySkillSchema = z.object({
   nombre: z.string(),
@@ -268,8 +276,10 @@ function parseArmorTA(taTexto: string): {
 
 function buildSummaryLines(entry: BestiaryEntry): string {
   const parts: string[] = [];
+  const secLabel = BESTIARY_SECTIONS.find((s) => s.id === entry.seccion)?.label ?? 'Bestiario';
+  const cleanSub = formatBestiarySubsection(entry.subseccion);
   if (entry.subtitulo) parts.push(entry.subtitulo);
-  parts.push(`Fuente: ${entry.fuente}, pág. ${entry.pagina}${entry.subseccion ? ` (${entry.subseccion})` : ''}.`);
+  parts.push(`Categoría de compendio: ${secLabel}${cleanSub ? ` (${cleanSub})` : ''}.`);
   if (entry.claseTexto) parts.push(`Clase: ${entry.claseTexto}.`);
   if (entry.pvTexto) parts.push(`PV oficiales: ${entry.pvTexto}.`);
   if (entry.turnoTexto) parts.push(`Turno oficial: ${entry.turnoTexto}.`);
@@ -322,7 +332,7 @@ function buildSummaryLines(entry: BestiaryEntry): string {
     ].filter(Boolean);
     if (kp.length > 0) parts.push(`Ki: ${kp.join(' · ')}.`);
   }
-  if (entry.notaMecanica) parts.push(`Nota: ${entry.notaMecanica}`);
+  if (entry.notaMecanica) parts.push(`Nota: ${formatBestiaryNote(entry.notaMecanica)}`);
   return parts.join('\n');
 }
 
@@ -347,9 +357,11 @@ export function buildBestiaryCharacterSheet(entry: BestiaryEntry): CharacterShee
   sheet.general.gnosis = entry.gnosis;
   sheet.general.tipoCriatura = isArchetype ? 'Natural' : entry.tipoCriatura || 'Natural';
   sheet.general.idiomas = isArchetype ? ['Latín'] : [];
+  const secLabel = BESTIARY_SECTIONS.find((s) => s.id === entry.seccion)?.label ?? 'Bestiario';
+  const cleanSub = formatBestiarySubsection(entry.subseccion);
   sheet.general.particularidades = buildSummaryLines(entry);
-  sheet.general.historia = `Ficha oficial del Bestiario · ${entry.fuente}, pág. ${entry.pagina}${entry.subseccion ? ` (${entry.subseccion})` : ''}. Creada con ajuste exacto de estadísticas respecto al bloque publicado.`;
-  sheet.general.titulos = entry.subtitulo || (isArchetype ? entry.subseccion : entry.claseTexto);
+  sheet.general.historia = `Ficha del compendio · ${secLabel}${cleanSub ? ` (${cleanSub})` : ''}. Estadísticas calibradas según el bloque de referencia.`;
+  sheet.general.titulos = entry.subtitulo || (isArchetype ? cleanSub : entry.claseTexto);
 
   sheet.categorias = [{ nombre: entry.categoria, nivel: entry.nivel }];
   sheet.usarCosteCaracteristicas = false;

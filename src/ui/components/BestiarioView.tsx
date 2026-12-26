@@ -16,6 +16,8 @@ import {
   BESTIARY_SECTIONS,
   buildBestiaryCharacterSheet,
   exportCharacterJson,
+  formatBestiaryNote,
+  formatBestiarySubsection,
   STAT_KEYS,
   type BestiaryEntry,
   type BestiarySectionId,
@@ -112,7 +114,7 @@ export function BestiarioView() {
   const subsections = React.useMemo(() => {
     const vals = new Set<string>();
     for (const e of entries) {
-      if (e.subseccion) vals.add(e.subseccion);
+      if (e.subseccion) vals.add(formatBestiarySubsection(e.subseccion));
     }
     return Array.from(vals).sort((a, b) => a.localeCompare(b, 'es'));
   }, [entries]);
@@ -128,14 +130,14 @@ export function BestiarioView() {
   const filtered = React.useMemo(() => {
     const q = normalizeSearch(query.trim());
     const list = entries.filter((e) => {
-      if (subFilter !== 'Todas' && e.subseccion !== subFilter) return false;
+      if (subFilter !== 'Todas' && formatBestiarySubsection(e.subseccion) !== subFilter) return false;
       if (catFilter !== 'Todas' && e.categoria !== catFilter) return false;
       if (!q) return true;
       const haystack = normalizeSearch(
         [
           e.nombre,
           e.subtitulo,
-          e.subseccion,
+          formatBestiarySubsection(e.subseccion),
           e.categoria,
           e.tipoCriatura,
           e.armasTexto,
@@ -213,15 +215,13 @@ export function BestiarioView() {
       {/* Cabecera editorial */}
       <AnimaPlate
         headerVariant="rule"
-        title="Bestiario y Arquetipos Oficiales"
-        right={<span className="whitespace-nowrap">{totalCatalogCount} fichas<span className="hidden sm:inline"> · sin ilustraciones</span></span>}
+        title="Bestiario y Arquetipos"
+        right={<span className="whitespace-nowrap">{totalCatalogCount} fichas</span>}
       >
         <div className="px-3 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
           <p className="max-w-3xl leading-relaxed">
-            Bloques estadísticos completos de <strong>Core Exxet</strong>,{' '}
-            <strong>Los que Caminaron con Nosotros</strong>,{' '}
-            <strong>Complemento Web Vol. 1</strong> y <strong>Gaïa Vol. I–II</strong>.
-            Cada entrada genera una ficha calibrada exactamente con el bloque oficial y lista para exportar a{' '}
+            Compendio de criaturas, entidades sobrenaturales, arquetipos genéricos y fauna.
+            Cada entrada genera una ficha calibrada y lista para exportar a{' '}
             <code>.xlsm</code>, <code>JSON</code> o abrir en el editor.
           </p>
         </div>
@@ -383,7 +383,7 @@ export function BestiarioView() {
                               <div className="min-w-0">
                                 <div className="leading-tight truncate">{entry.nombre}</div>
                                 <div className="text-[10.5px] font-normal text-muted truncate">
-                                  {entry.subseccion || entry.subtitulo || entry.categoria}
+                                  {formatBestiarySubsection(entry.subseccion) || entry.subtitulo || entry.categoria}
                                 </div>
                               </div>
                             </div>
@@ -469,7 +469,7 @@ function BestiaryStatCard({
         book={bookTheme}
         right={
           <span className="tabular-nums opacity-95">
-            Nv {entry.nivel} · {entry.fuente} pág. {entry.pagina}
+            Nv {entry.nivel} · {entry.categoria}
           </span>
         }
       />
@@ -483,7 +483,9 @@ function BestiaryStatCard({
           <p className="text-xs text-muted italic">
             {[
               entry.subtitulo,
-              entry.subseccion && entry.subseccion !== entry.subtitulo ? entry.subseccion : '',
+              formatBestiarySubsection(entry.subseccion) && formatBestiarySubsection(entry.subseccion) !== entry.subtitulo
+                ? formatBestiarySubsection(entry.subseccion)
+                : '',
               entry.categoria,
               entry.claseTexto ? `Clase: ${entry.claseTexto}` : '',
             ]
@@ -785,7 +787,7 @@ function BestiaryStatCard({
           <div className="flex items-start gap-2 rounded-[2px] border border-warning/40 bg-surface-elevated/60 px-3 py-2 text-[11.5px] text-foreground/90">
             <AlertTriangle className="h-3.5 w-3.5 text-warning shrink-0 mt-0.5" aria-hidden="true" />
             <span>
-              <strong>Nota de adaptación:</strong> {entry.notaMecanica}
+              <strong>Nota de adaptación:</strong> {formatBestiaryNote(entry.notaMecanica)}
             </span>
           </div>
         )}
