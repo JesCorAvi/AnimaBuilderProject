@@ -1150,8 +1150,26 @@ def main() -> None:
 
     cleaned = {k: v for k, v in sorted(lore.items()) if v["descripcion"] or v["modusOperandi"] or v["habilidades"]}
 
+    # Quitar subtítulo propio o encabezados de variante pegados al inicio de `descripcion` (42 casos)
+    meta_by_id = {e["id"]: e for e in (core + lqc + web + extra)}
+    VARIANT_LEAD_RES = [
+        r"^(?:Guerrero\s+Sacerdote|Sacerdote\s+Guerrero|Guerrera|Obrera)\s+",
+        r"^(?:Hija\s+de\s+Abrael\s+Hija\s+de\s+Lilith|Hija\s+de\s+Abrael|Hija\s+de\s+Lilith)\s+",
+        r"^(?:Shinigami\s+menor\s+Shinigami\s+mayor|Shinigami\s+menor|Shinigami\s+mayor)\s+",
+        r"^(?:Sierpe\s+menor\s+sin\s+alas|Sierpe\s+menor|Sierpe\s+mayor)\s+",
+        r"^(?:Oni\s+Menor|Oni\s+Mayor)\s+",
+    ]
+
     # Pulido final determinista para erratas puntuales de maquetación en los PDFs
     for cid, val in cleaned.items():
+        sub = (meta_by_id.get(cid, {}).get("subtitulo") or "").strip()
+        if sub and len(sub) >= 4 and val["descripcion"]:
+            if val["descripcion"].lower().startswith(sub.lower() + " "):
+                val["descripcion"] = val["descripcion"][len(sub) :].strip()
+        for vre in VARIANT_LEAD_RES:
+            val["descripcion"] = re.sub(vre, "", val["descripcion"], flags=re.I).strip()
+        if cid == "lqc-ser-oni-ashura-oni-menor" and val["descripcion"].startswith("Tamaño Innatural"):
+            val["descripcion"] = ""
         # Limpiar pie de nota residual de Claudia Dalca y separar Notas Curiosas
         if cid == "ext-ser-praefectus-claudia-dalca":
             paras = [

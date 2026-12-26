@@ -43,16 +43,21 @@ test.describe('Bestiario y Arquetipos', () => {
     // Confirmar que no aparecen títulos de libros en la vista
     await expect(page.getByText(/Core Exxet|Los que Caminaron|Complemento Web|Gaïa Vol\./i)).toHaveCount(0);
 
-    // 1. Criaturas -> Dragones y Sierpes: seleccionar Dragón (Antiguo), comprobar lore/habilidades y capturar escritorio
+    // 1. Criaturas -> Dragones y Sierpes: seleccionar Dragón (Antiguo), comprobar lore/habilidades en 2 columnas y capturar escritorio
     await page.getByRole('tab', { name: /^Dragones y Sierpes \(/ }).click();
     await page.getByRole('cell', { name: /Dragón \(Antiguo\)/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Dragón (Antiguo)' })).toBeVisible();
     await expect(page.getByText('7.015').first()).toBeVisible();
-    await expect(page.getByText('Descripción y Trasfondo', { exact: true })).toBeVisible();
     await expect(page.getByText(/Desde que el hombre tiene memoria, los dragones han existido/)).toBeVisible();
-    await expect(page.getByText('Descripción de Habilidades y Poderes', { exact: true })).toBeVisible();
-    await expect(page.getByText('Modus Operandi', { exact: true })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 3, name: 'Modus Operandi' })).toBeVisible();
+    await expect(page.getByText('Mordisco:', { exact: true })).toBeVisible();
     await page.screenshot({ path: `${SHOT_DIR}/bestiario_criaturas_dragones.png`, fullPage: true });
+
+    // 1b. Capturar también Archiquimera (misma criatura que la referencia de diseño del usuario)
+    await page.getByRole('tab', { name: /^Bestias y Plantas \(/ }).click();
+    await page.getByRole('cell', { name: /^Archiquimera/ }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Archiquimera' })).toBeVisible();
+    await page.screenshot({ path: `${SHOT_DIR}/bestiario_archiquimera.png`, fullPage: true });
 
     // 2. Criaturas -> Constructos y Máquinas: Armadura Animada (VOL: '—') y nuevas criaturas
     await page.getByRole('tab', { name: /^Constructos y Máquinas \(/ }).click();
