@@ -11,6 +11,7 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { SlideOverDrawer, SubTabs } from '@/ui/primitives/Layout';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import {
   Badge,
@@ -180,12 +181,19 @@ export function PsiquicosView({
                     <tr><th scope="row">Potencial / Innatos</th><td className="text-right tabular-nums">{psychic.cvEnPotencial} / {psychic.cvEnInnatos}</td></tr>
                   </tbody>
                 </table>
-                <div className="px-3.5 py-2 border-t border-border">
+                <div className="px-3.5 py-2 border-t border-border space-y-1">
                   <ProgressBar
                     value={psychic.cvGastados}
                     max={psychic.cvFinal}
                     tone={psychic.cvLibres < 0 ? 'danger' : 'psychic'}
                   />
+                  {(psychic.cvLibres < 0 || sheet.psiquicos.innatosActivos.length > sheet.psiquicos.cvInnatos) && (
+                    <div className="text-center">
+                      <InlineAlert align="center" source="Psíquicos!C22" testId="inline-alert-psi-cv">
+                        {psychic.cvLibres < 0 ? 'Exceso de CVs' : 'Exceso de innatos activos'}
+                      </InlineAlert>
+                    </div>
+                  )}
                 </div>
               </Card>
 
@@ -353,7 +361,7 @@ export function PsiquicosView({
                               <input
                                 type="number"
                                 min={0}
-                                max={5}
+                                max={10}
                                 aria-label={`CV extra para ${p.nombre}`}
                                 className="inline-num-input w-12 text-xs"
                                 value={p.cvBonus}

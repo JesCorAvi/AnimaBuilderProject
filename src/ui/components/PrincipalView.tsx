@@ -10,6 +10,8 @@ import { ADVANTAGES_DATA, CATEGORIES_DATA, CORE_TABLES, CREATURES_DATA, RACES, S
 import {
   STAT_KEYS,
   getNextLevelExpRequired,
+  hasAdv,
+  normText,
   type CharacterSheet,
   type ComputedCharacter,
   type ResistanceKey,
@@ -25,6 +27,7 @@ import {
 } from '@/ui/components/AdvantageBrowserPanel';
 import { AnimaDiamondRule, AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 import {
   CatalogPickerModal,
@@ -138,6 +141,15 @@ export function PrincipalView({
 
   const bonoCaractTotal = STAT_KEYS.reduce((acc, k) => acc + (sheet.bonosCaractNivel[k] || 0), 0);
   const resPresBase = computed.char.presencia.total;
+  const excessInitialStat = STAT_KEYS.find((k) => sheet.stats[k].base > 10) ?? null;
+  const nextLevelExp = getNextLevelExpRequired(computed);
+  const canLevelUp = nextLevelExp !== null && nextLevelExp > 0 && sheet.general.experienciaActual >= nextLevelExp;
+  const hasCurtido = sheet.ventajas.some((v) => normText(v).startsWith('curtido'));
+  const firstCatName = sheet.categorias[0]?.nombre ?? '';
+  const armaExclusivaInvalid =
+    hasAdv(sheet.desventajas, 'Arma exclusiva') &&
+    ['hechicero', 'conjurador', 'mentalista', 'hechicero mentalista'].includes(normText(firstCatName));
+  const creaturePowersOver = computed.creatures.pdPoderes > computed.dev.pdTotales / 2;
 
   return (
     <div className="space-y-3" data-book="core">
@@ -262,6 +274,13 @@ export function PrincipalView({
                 </tbody>
               </table>
             </div>
+            {excessInitialStat && (
+              <div className="px-2.5 py-1 border-t border-danger/30 bg-danger-soft/60 text-right">
+                <InlineAlert align="right" source="Principal!C19" testId="inline-alert-principal-stat">
+                  Exceso de {excessInitialStat} inicial
+                </InlineAlert>
+              </div>
+            )}
           </AnimaPlate>
 
           {/* Turno (título con filete fino de manual para aliviar fatiga visual) */}
@@ -640,6 +659,20 @@ export function PrincipalView({
                         ))}
                       </ul>
                     )}
+                    {(sheet.desventajas.length > 3 || armaExclusivaInvalid) && (
+                      <div className="mt-1.5 pt-1 border-t border-danger/30 flex flex-col gap-0.5">
+                        {sheet.desventajas.length > 3 && (
+                          <InlineAlert source="Principal!C51:C53" testId="inline-alert-principal-desv">
+                            Máximo 3 desventajas permitidas ({sheet.desventajas.length}/3)
+                          </InlineAlert>
+                        )}
+                        {armaExclusivaInvalid && (
+                          <InlineAlert source="Principal!C51:C53" testId="inline-alert-principal-arma-excl">
+                            Arma exclusiva no permitida para {firstCatName}
+                          </InlineAlert>
+                        )}
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>
@@ -776,13 +809,33 @@ export function PrincipalView({
                 </div>
               </div>
             </div>
+            {computed.pcResumen.libres < 0 && (
+              <div className="px-3 py-1 border-t border-danger/40 bg-danger-soft/60 text-right">
+                <InlineAlert align="right" source="Principal!J34" testId="inline-alert-principal-pc">
+                  Exceso de Puntos de Creación ({computed.pcResumen.gastados} / {computed.pcResumen.base + computed.pcResumen.desventajas} PC)
+                </InlineAlert>
+              </div>
+            )}
           </AnimaPlate>
 
           {/* Notas Principal y Experiencia / Fama */}
           <AnimaPlate
             title="Notas Principal"
             headerVariant="italic"
-            right={<span className="font-mono text-[10.5px] text-muted">PX {sheet.general.experienciaActual}</span>}
+            right={
+              <span className="inline-flex items-center gap-2 font-mono text-[10.5px] text-muted">
+                {canLevelUp ? (
+                  <InlineAlert tone="success" source="General!X14" testId="inline-alert-general-xp">
+                    ¡Subida de Nivel!
+                  </InlineAlert>
+                ) : hasCurtido && sheet.general.experienciaActual === 0 ? (
+                  <InlineAlert tone="danger" source="General!X14" testId="inline-alert-general-xp">
+                    Suma experiencia de Curtido (50 por PC)
+                  </InlineAlert>
+                ) : null}
+                <span>PX {sheet.general.experienciaActual}</span>
+              </span>
+            }
           >
             <div className="p-2.5 flex flex-col gap-2 text-xs">
               <textarea
@@ -947,6 +1000,13 @@ export function PrincipalView({
             )}
           </div>
         </div>
+        {creaturePowersOver && (
+          <div className="px-3.5 py-1.5 border-t border-danger/40 bg-danger-soft/60 text-right">
+            <InlineAlert align="right" source="Principal!V70" testId="inline-alert-principal-powers">
+              Exceso de PDs en Poderes ({computed.creatures.pdPoderes} / {Math.floor(computed.dev.pdTotales / 2)} PD)
+            </InlineAlert>
+          </div>
+        )}
       </CollapsibleSection>
 
       {/* DRAWER: Edición de datos generales + retrato + reglas opcionales */}

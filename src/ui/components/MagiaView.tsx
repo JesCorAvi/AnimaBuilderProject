@@ -12,6 +12,7 @@ import {
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { formatSourceBook } from '@/ui/lib/formatSource';
 import { MetamagiaTreeSvg } from '@/ui/components/trees/MetamagiaTreeSvg';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import {
   CatalogPickerModal,
@@ -208,6 +209,13 @@ export function MagiaView({
                   max={magic.nivelMagiaMax}
                   tone={magic.nivelMagiaUsado > magic.nivelMagiaMax ? 'danger' : 'magic'}
                 />
+                {magic.nivelMagiaUsado > magic.nivelMagiaMax && (
+                  <div className="text-center">
+                    <InlineAlert align="center" source="Místicos!C29" testId="inline-alert-magic-nm">
+                      Exceso de Nivel de Magia
+                    </InlineAlert>
+                  </div>
+                )}
               </CardContent>
             </Card>
 
@@ -276,8 +284,14 @@ export function MagiaView({
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
             <Card className="xl:col-span-8 overflow-hidden">
               <CardHeader className="py-3">
-                <CardTitle className="text-sm">
-                  Vías de Magia · Teorema: {sheet.misticos.teorema} · LA: {magic.conjurosLAUsados}/{magic.cupoConjurosLA}
+                <CardTitle className="text-sm flex flex-wrap items-center gap-2">
+                  <span>Vías de Magia · Teorema: {sheet.misticos.teorema} · LA: {magic.conjurosLAUsados}/{magic.cupoConjurosLA}</span>
+                  {sheet.misticos.teorema === 'Shamanica' &&
+                    sheet.misticos.vias.some((v) => normText(v.via) === 'nigromancia') && (
+                      <InlineAlert source="Místicos!C29" testId="inline-alert-magic-shamanica">
+                        Vía cerrada a Shamanica
+                      </InlineAlert>
+                    )}
                 </CardTitle>
                 <Button size="sm" onClick={() => setViaPickerOpen(true)}>
                   <Plus className="h-3.5 w-3.5" aria-hidden="true" />

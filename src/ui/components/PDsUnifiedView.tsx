@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { Pencil, Plus, Search, Trash2 } from 'lucide-react';
 import { CATEGORIES_DATA } from '@/data';
-import { type CharacterSheet, type ComputedCharacter } from '@/engine';
+import { type CharacterSheet, type ComputedCharacter, validateCharacterRules } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import {
   SECONDARY_GROUP_ORDER,
@@ -9,6 +9,7 @@ import {
   normalizeSecondaryGroup,
 } from '@/ui/lib/secondaryGroups';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { CollapsibleSection, SlideOverDrawer } from '@/ui/primitives/Layout';
 import {
   Badge,
@@ -190,7 +191,11 @@ export function PDsUnifiedView({
     [secondary.skills, sheet.bonoNatSecundarias, sheet.bonoEspSecundarias],
   );
 
-  const renderGroupedPrimaryTable = (groups: PrimaryGroup[], ariaLabel: string) => (
+  const renderGroupedPrimaryTable = (
+    groups: PrimaryGroup[],
+    ariaLabel: string,
+    subTitleFooter?: Record<string, React.ReactNode>,
+  ) => (
     <div className="table-wrapper" role="region" tabIndex={0} aria-label={ariaLabel}>
       <table className="anima-table text-xs">
         <thead>
@@ -242,7 +247,7 @@ export function PDsUnifiedView({
                             type="number"
                             min={0}
                             step={5}
-                            className="inline-num-input w-12 text-right text-xs"
+                            className="inline-num-input no-spin w-14 text-right text-xs"
                             value={p.pdPorCat[idx] ?? 0}
                             aria-label={`${label} PD categoría ${idx + 1}`}
                             onChange={(e) => setPrimaryPD(key, idx, Number(e.target.value) || 0)}
@@ -278,6 +283,7 @@ export function PDsUnifiedView({
                   </tr>
                 );
               })}
+              {subTitleFooter?.[subTitle]}
             </React.Fragment>
           ))}
         </tbody>
@@ -297,9 +303,67 @@ export function PDsUnifiedView({
   const magiaOver = dev.pdPrimariasMagia > dev.limites.magia;
   const psiOver = dev.pdPrimariasPsi > dev.limites.psi;
 
+  // Alertas inline exactas de `Ficha Anima v8.7.0.xlsm` (PDs!Z29/AA29, V86, V104, V120, T194)
+  const rulesReport = React.useMemo(
+    () => validateCharacterRules(sheet, computed),
+    [sheet, computed],
+  );
+  const ruleAlertIds = React.useMemo(
+    () => new Set(rulesReport.all.map((a) => a.id)),
+    [rulesReport],
+  );
+
+  const atkDefOver50 = dev.pdAtaqueDefensa > dev.pdTotales / 2;
+  const hasAtkDefOnlyOver25 = dev.warnings.some((w) => w.id === 'limit-atk-def-25');
+  const atkDefInlineText = atkDefOver50
+    ? `Ataque + Defensa no debe superar: ${Math.floor(dev.pdTotales / 2)}`
+    : hasAtkDefOnlyOver25
+      ? 'Exceso en Ataque o Defensa'
+      : dev.warnings.some((w) => w.id === 'imbalance-ha-hd')
+        ? 'Desequilibrio Ataque/Defensa excesivo'
+        : null;
+
+  const combatAlertText = dev.warnings.some((w) => w.id === 'limit-cm-10')
+    ? 'Exceso de PDs en Conocimiento Marcial'
+    : Array.from(ruleAlertIds).some((id) => id === 'am-too-many')
+      ? 'Número excesivo de Artes Marciales'
+      : Array.from(ruleAlertIds).some((id) => id.startsWith('am-req-') || id.startsWith('am-dup-'))
+        ? 'Faltan requisitos de Artes Marciales'
+        : Array.from(ruleAlertIds).some((id) => id.startsWith('ars-req-'))
+          ? 'Faltan requisitos de Ars Magnus'
+          : combatOver
+            ? 'Exceso de PDs en Habilidades de Combate'
+            : null;
+
+  const magicAlertText = dev.warnings.some((w) => w.id === 'limit-proy-mag-50')
+    ? 'Exceso en Proyección Mágica'
+    : dev.warnings.some((w) => w.id === 'limit-magic-level-10')
+      ? 'Exceso de PDs en Nivel de Magia'
+      : magiaOver
+        ? 'Exceso de PDs en Habilidades Místicas'
+        : null;
+
+  const psiAlertText = dev.warnings.some((w) => w.id === 'limit-proy-psi-50')
+    ? 'Exceso en Proyección Psíquica'
+    : Array.from(ruleAlertIds).some((id) => id.startsWith('psi-pattern-opp-'))
+      ? 'Patrones opuestos seleccionados'
+      : psiOver
+        ? 'Exceso de PDs en Habilidades Psíquicas'
+        : null;
+
+  const anyCatOver = dev.categorias.some((c, idx) => (dev.pdPorCategoria[idx] ?? 0) > c.pdNivel);
+  const totalPdAlertText =
+    dev.pdGastadosTotal > dev.pdTotales
+      ? 'Exceso de PDs gastados'
+      : anyCatOver
+        ? 'Límite por Categoría excedido'
+        : null;
+
   const totalBonosNat = Object.values(sheet.bonoNatSecundarias).reduce((a, b) => a + b, 0);
   const totalHabNat = Object.values(sheet.habNatSecundarias).reduce((a, b) => a + b, 0);
   const totalBonosNovel = Object.values(sheet.bonoNovelSecundarias).reduce((a, b) => a + b, 0);
+  const maxHabNat = Math.max(5, dev.nivelTotal * 5);
+  const habNatOver = totalHabNat > maxHabNat;
 
   return (
     <div className="space-y-3" data-book="core">
@@ -505,7 +569,23 @@ export function PDsUnifiedView({
           }
           className={combatOver || imbalanced ? 'border-danger/60' : undefined}
         >
-          {renderGroupedPrimaryTable(COMBAT_GROUPS, 'Habilidades de Combate, Puntos de KI, Acumulación de KI y CM')}
+          {renderGroupedPrimaryTable(
+            COMBAT_GROUPS,
+            'Habilidades de Combate, Puntos de KI, Acumulación de KI y CM',
+            atkDefInlineText
+              ? {
+                  Base: (
+                    <tr className="bg-danger-soft/55 border-y border-danger/30">
+                      <td colSpan={cats.length + 7} className="!py-1 !px-3 text-right">
+                        <InlineAlert align="right" source="PDs!Z29:AA29" testId="inline-alert-pds-atkdef">
+                          {atkDefInlineText}
+                        </InlineAlert>
+                      </td>
+                    </tr>
+                  ),
+                }
+              : undefined,
+          )}
 
           {/* Subbloques Excel R43–R85: Tablas de Armas, Tablas de Estilos, Artes Marciales, Ars Magnus */}
           <div className="px-4 py-3 border-t border-border bg-surface-elevated/35 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
@@ -549,11 +629,25 @@ export function PDsUnifiedView({
           </div>
 
           {/* Pie de límite Excel R86 */}
-          <div className={`px-4 py-2 border-t border-border flex items-center justify-between text-xs font-semibold ${
-            combatOver ? 'bg-danger-soft text-danger' : 'bg-surface-elevated/60 text-foreground'
+          <div className={`px-4 py-2 border-t border-border flex flex-wrap items-center justify-between gap-2 text-xs font-semibold ${
+            combatOver || combatAlertText ? 'bg-danger-soft text-danger' : 'bg-surface-elevated/60 text-foreground'
           }`}>
-            <span>Límite en Habilidades de Combate</span>
-            <span className="font-mono tabular-nums">{combatTotal} / {dev.limites.combate} PD</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <span>Límite en Habilidades de Combate</span>
+              <span className="font-mono tabular-nums">
+                {dev.limites.combate}{' '}
+                <span className={combatOver ? 'text-danger italic font-bold' : 'text-foreground'}>
+                  {combatTotal}
+                </span>
+              </span>
+            </div>
+            {combatAlertText ? (
+              <InlineAlert align="right" source="PDs!V86" testId="inline-alert-pds-combat">
+                {combatAlertText}
+              </InlineAlert>
+            ) : (
+              <span className="font-mono tabular-nums text-muted font-normal">PD</span>
+            )}
           </div>
         </CollapsibleSection>
 
@@ -598,11 +692,25 @@ export function PDsUnifiedView({
             </Field>
           </div>
 
-          <div className={`px-4 py-2 border-t border-border flex items-center justify-between text-xs font-semibold ${
-            magiaOver ? 'bg-danger-soft text-danger' : 'bg-surface-elevated/60 text-foreground'
+          <div className={`px-4 py-2 border-t border-border flex flex-wrap items-center justify-between gap-2 text-xs font-semibold ${
+            magiaOver || magicAlertText ? 'bg-danger-soft text-danger' : 'bg-surface-elevated/60 text-foreground'
           }`}>
-            <span>Límite en Habilidades Místicas</span>
-            <span className="font-mono tabular-nums">{dev.pdPrimariasMagia} / {dev.limites.magia} PD</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <span>Límite en Habilidades Místicas</span>
+              <span className="font-mono tabular-nums">
+                {dev.limites.magia}{' '}
+                <span className={magiaOver ? 'text-danger italic font-bold' : 'text-foreground'}>
+                  {dev.pdPrimariasMagia}
+                </span>
+              </span>
+            </div>
+            {magicAlertText ? (
+              <InlineAlert align="right" source="PDs!V104" testId="inline-alert-pds-magic">
+                {magicAlertText}
+              </InlineAlert>
+            ) : (
+              <span className="font-mono tabular-nums text-muted font-normal">PD</span>
+            )}
           </div>
         </CollapsibleSection>
 
@@ -655,11 +763,25 @@ export function PDsUnifiedView({
             </div>
           </div>
 
-          <div className={`px-4 py-2 border-t border-border flex items-center justify-between text-xs font-semibold ${
-            psiOver ? 'bg-danger-soft text-danger' : 'bg-surface-elevated/60 text-foreground'
+          <div className={`px-4 py-2 border-t border-border flex flex-wrap items-center justify-between gap-2 text-xs font-semibold ${
+            psiOver || psiAlertText ? 'bg-danger-soft text-danger' : 'bg-surface-elevated/60 text-foreground'
           }`}>
-            <span>Límite en Habilidades Psíquicas</span>
-            <span className="font-mono tabular-nums">{dev.pdPrimariasPsi} / {dev.limites.psi} PD</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <span>Límite en Habilidades Psíquicas</span>
+              <span className="font-mono tabular-nums">
+                {dev.limites.psi}{' '}
+                <span className={psiOver ? 'text-danger italic font-bold' : 'text-foreground'}>
+                  {dev.pdPrimariasPsi}
+                </span>
+              </span>
+            </div>
+            {psiAlertText ? (
+              <InlineAlert align="right" source="PDs!V120" testId="inline-alert-pds-psi">
+                {psiAlertText}
+              </InlineAlert>
+            ) : (
+              <span className="font-mono tabular-nums text-muted font-normal">PD</span>
+            )}
           </div>
         </CollapsibleSection>
       </div>
@@ -813,7 +935,7 @@ export function PDsUnifiedView({
                                     type="number"
                                     min={0}
                                     step={5}
-                                    className="inline-num-input w-12 text-right text-xs"
+                                    className="inline-num-input no-spin w-14 text-right text-xs"
                                     value={sk.pdPorCat[idx] ?? 0}
                                     aria-label={`${sk.nombre} PD categoría ${idx + 1}`}
                                     onChange={(e) => setSkillPD(realKey, idx, Number(e.target.value) || 0)}
@@ -957,9 +1079,16 @@ export function PDsUnifiedView({
                 <span className="text-muted">Nº Bonos Naturales asignados</span>
                 <strong className="font-mono tabular-nums">{totalBonosNat}</strong>
               </div>
-              <div className="rounded-[3px] border border-border bg-surface px-3 py-2 flex items-center justify-between">
+              <div className={`rounded-[3px] border bg-surface px-3 py-2 flex items-center justify-between gap-2 ${habNatOver ? 'border-danger/60' : 'border-border'}`}>
                 <span className="text-muted">Nº Habilidades Naturales asignadas</span>
-                <strong className="font-mono tabular-nums">{totalHabNat}</strong>
+                <div className="flex items-center gap-2">
+                  {habNatOver && (
+                    <InlineAlert source="PDs!AA186">Exceso</InlineAlert>
+                  )}
+                  <strong className={`font-mono tabular-nums ${habNatOver ? 'text-danger italic' : ''}`}>
+                    {totalHabNat} / {maxHabNat}
+                  </strong>
+                </div>
               </div>
               <div className="rounded-[3px] border border-border bg-surface px-3 py-2 flex items-center justify-between">
                 <span className="text-muted">Bonos de Novel asignados</span>
@@ -996,18 +1125,56 @@ export function PDsUnifiedView({
               </div>
             </div>
 
-            {/* PDs!R190 & R194: Totales */}
-            <div className="flex flex-wrap items-center justify-between gap-3 text-xs font-semibold px-1">
-              <span>
-                PDs Habilidades Secundarias:{' '}
+            {/* PDs!R190 & R194: PDs usados por Categoría + alerta inline + TOTAL */}
+            <div className="space-y-1.5">
+              <div className="flex items-center justify-between text-xs px-1">
+                <span className="text-muted">PDs Habilidades Secundarias:</span>
                 <strong className="font-mono tabular-nums text-primary">{secondary.pdGastadosTotal} PD</strong>
-              </span>
-              <span>
-                PDs usados en total (todas las categorías):{' '}
-                <strong className={`font-mono tabular-nums ${dev.pdLibres < 0 ? 'text-danger' : 'text-foreground'}`}>
-                  {dev.pdGastadosTotal} / {dev.pdTotales} PD
-                </strong>
-              </span>
+              </div>
+              <div
+                className={`rounded-[2px] border px-3 py-2 flex flex-wrap items-center justify-between gap-3 text-xs tabular-nums ${
+                  totalPdAlertText
+                    ? 'border-danger/60 bg-danger-soft'
+                    : 'border-border-strong/60 bg-surface'
+                }`}
+              >
+                <div className="flex flex-wrap items-center gap-3">
+                  <strong className="text-foreground">PDs usados por Categoría:</strong>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {cats.map((c, idx) => {
+                      const spent = dev.pdPorCategoria[idx] ?? 0;
+                      const over = spent > c.pdNivel;
+                      return (
+                        <span
+                          key={idx}
+                          className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-[2px] border text-[11px] font-mono ${
+                            over ? 'border-danger/50 bg-surface text-danger font-bold' : 'border-border bg-surface-elevated/60 text-foreground'
+                          }`}
+                          title={`${c.nombre}: ${spent} / ${c.pdNivel} PD`}
+                        >
+                          <span className="font-sans text-[10px] text-muted">{c.nombre}</span>
+                          <span>{c.pdNivel}</span>
+                          <span className={over ? 'text-danger italic' : 'text-foreground font-semibold'}>{spent}</span>
+                        </span>
+                      );
+                    })}
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-3 ml-auto">
+                  {totalPdAlertText && (
+                    <InlineAlert align="right" source="PDs!T194" testId="inline-alert-pds-total">
+                      {totalPdAlertText}
+                    </InlineAlert>
+                  )}
+                  <span className="font-bold italic text-foreground whitespace-nowrap">
+                    TOTAL{' '}
+                    <span className="font-mono not-italic ml-1">{dev.pdTotales}</span>{' '}
+                    <span className={`font-mono ml-1 ${dev.pdLibres < 0 ? 'text-danger italic' : 'text-foreground not-italic'}`}>
+                      {dev.pdGastadosTotal}
+                    </span>
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </CollapsibleSection>

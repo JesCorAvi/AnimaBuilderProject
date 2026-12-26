@@ -15,6 +15,7 @@ import {
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { formatSourceBook } from '@/ui/lib/formatSource';
 import { KiTreeSvg } from '@/ui/components/trees/KiTreeSvg';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import {
   CatalogPickerModal,
   CollapsibleSection,
@@ -572,15 +573,26 @@ export function KiView({
 
             {/* Columna derecha superior: Puntos de CM, Detección/Ocultación, Límite, Sellos Dragón */}
             <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
-              <Card>
+              <Card className={ki.excesoCM ? 'border-danger/60' : undefined}>
                 <CardContent className="p-4 space-y-2">
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-semibold text-foreground">Puntos de CM</span>
-                    <span className={`font-mono font-bold tabular-nums ${ki.excesoCM ? 'text-danger' : 'text-foreground'}`}>
-                      Usado {ki.cmUsado} / Total {ki.cmTotal}
+                    <span className="font-mono font-bold tabular-nums">
+                      <span className="text-foreground">Total {ki.cmTotal}</span>
+                      {' · '}
+                      <span className={ki.excesoCM ? 'text-danger italic' : 'text-foreground'}>
+                        Usado {ki.cmUsado}
+                      </span>
                     </span>
                   </div>
                   <ProgressBar value={ki.cmUsado} max={ki.cmTotal} tone={ki.excesoCM ? 'danger' : 'ki'} />
+                  {ki.excesoCM && (
+                    <div className="text-center pt-0.5">
+                      <InlineAlert align="center" source="Ki!C31" testId="inline-alert-ki-cm">
+                        Exceso de CM
+                      </InlineAlert>
+                    </div>
+                  )}
                   <div className="grid grid-cols-4 gap-2 pt-1 text-[10px] text-center tabular-nums">
                     <div><div className="text-muted">Hab. Ki</div><div className="font-semibold">{ki.cmHabilidadesKi}</div></div>
                     <div><div className="text-muted">Némesis</div><div className="font-semibold">{ki.cmNemesis}</div></div>

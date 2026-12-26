@@ -11,6 +11,7 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { Button, Field, Input, Select, Textarea, ToggleSwitch } from '@/ui/primitives/ui';
 
 const CRIT_NAT_OPTS = ['-', 'FIL', 'CON', 'PEN'];
@@ -290,6 +291,32 @@ export function PersonalizacionView({
                     </tbody>
                   </table>
                 </div>
+                {(() => {
+                  // Personalización!K11:K15 -> I16
+                  let delta = 0;
+                  for (const slot of VENTAJAS_SEC_SLOTS) {
+                    const reqCount = sheet.ventajas.filter(
+                      (v) => v.trim().toLowerCase() === slot.key.trim().toLowerCase(),
+                    ).length;
+                    const assigned = (sheet.ventajasHabilidades[slot.key] ?? []).filter(Boolean).length;
+                    delta += reqCount - assigned;
+                  }
+                  if (delta === 0) return null;
+                  return (
+                    <div className="pt-1 text-right">
+                      <InlineAlert
+                        tone={delta > 0 ? 'warning' : 'danger'}
+                        align="right"
+                        source="Personalización!I16"
+                        testId="inline-alert-pers-sec-adv"
+                      >
+                        {delta > 0
+                          ? 'Selecciona la/s Habilidad/es asociadas a las Ventajas'
+                          : 'Exceso de Habilidad/es seleccionadas'}
+                      </InlineAlert>
+                    </div>
+                  );
+                })()}
               </div>
 
               {/* Raíces culturales (C11:G16) + R. culturales pers. (C18:Q21) */}
@@ -748,6 +775,27 @@ export function PersonalizacionView({
                         </Select>
                       </Field>
                     </div>
+                    {(() => {
+                      // Personalización!I51
+                      const sumTrans = p.tuanDalyr.bonosTransformacion.reduce((acc, s) => {
+                        const m = /^(\d+)/.exec((s ?? '').trim());
+                        return acc + (m ? Number(m[1]) : 0);
+                      }, 0);
+                      const msg =
+                        sumTrans > 3
+                          ? 'Exceso de bonos de transformación'
+                          : p.tuanDalyr.faseLunar === 'Opuesta'
+                            ? 'Sin poderes raciales'
+                            : null;
+                      if (!msg) return null;
+                      return (
+                        <div className="pt-0.5 text-right">
+                          <InlineAlert align="right" source="Personalización!I51" testId="inline-alert-pers-tuan">
+                            {msg}
+                          </InlineAlert>
+                        </div>
+                      );
+                    })()}
                   </div>
                   <div className="space-y-1.5 pt-2 border-t border-border/70">
                     <div className="anima-rule-title">Ebudan: Sue&apos; Aman</div>

@@ -14,6 +14,7 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import {
   CatalogPickerModal,
   CollapsibleSection,
@@ -265,6 +266,11 @@ export function CombateView({
                           FUE {comp.penFUE}
                         </span>
                       )}
+                      {combat.warnings.some((w) => w.id === `weapon-size-${eq.id}`) && (
+                        <span className="text-[10px] px-1.5 py-0.5 rounded-[2px] bg-danger text-primary-foreground italic">
+                          Tam. excesivo
+                        </span>
+                      )}
                     </div>
                     <div className="inline-flex items-center gap-0.5 shrink-0">
                       <button
@@ -417,6 +423,13 @@ export function CombateView({
                   </tr>
                 </tbody>
               </table>
+              {combat.armaduras.filter((a) => normText(a.clase) === 'dura').length > 1 && (
+                <div className="px-3 py-1 border-t border-danger/35 bg-danger-soft/60 text-right">
+                  <InlineAlert align="right" source="Combate!C12:C14" testId="inline-alert-combate-dura">
+                    Más de 1 armadura Dura equipada (solo aplica la mejor)
+                  </InlineAlert>
+                </div>
+              )}
             </div>
 
             {/* Calculadora de daño (`Combate!AY:BE` en `07_Combate.png`) */}

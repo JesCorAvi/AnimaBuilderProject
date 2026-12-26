@@ -93,6 +93,11 @@ export interface DevelopmentResult {
   pdPrimariasMagia: number;
   pdPrimariasPsi: number;
   pdAtaqueDefensa: number;
+  pdCM: number;
+  pdNivelMagia: number;
+  pdProyMag: number;
+  pdProyPsi: number;
+  pdPorCategoria: number[];
   limites: {
     combate: number;
     ataqueDefensa: number;
@@ -621,69 +626,69 @@ export function computeDevelopment(
   }
 
   // PDs!T194: Límite por Categoría excedido (K194>J194 || M194>L194 || ... || S194>R194)
+  const pdPorCategoria: number[] = categorias.map(() => 0);
   if (categorias.length > 0) {
-    const catSpend = categorias.map(() => 0);
     const isWM = categorias.some((c) => normText(c.nombre) === 'maestro en armas');
     const isTaoCat = categorias.some((c) => normText(c.nombre) === 'tao');
     for (const def of PRIMARY_SKILL_DEFS) {
       const pdArr = (sheet.pdPrimarias[def.key] ?? []).slice(0, categorias.length);
       pdArr.forEach((pd, ci) => {
-        catSpend[ci] += pd ?? 0;
+        pdPorCategoria[ci] += pd ?? 0;
       });
     }
     for (const vals of Object.values(sheet.pdSecundarias)) {
       vals.slice(0, categorias.length).forEach((pd, ci) => {
-        catSpend[ci] += pd ?? 0;
+        pdPorCategoria[ci] += pd ?? 0;
       });
     }
     sheet.multiplosVidaComprados.slice(0, categorias.length).forEach((cnt, ci) => {
       const cost = getCategoryNum(categorias[ci].nombre, 'CosteMultiploPV');
-      catSpend[ci] += cnt * cost;
+      pdPorCategoria[ci] += cnt * cost;
     });
     for (const tw of sheet.combate.tablasArmas) {
       if (tw.pdPorCat && tw.pdPorCat.some((v) => v > 0)) {
         tw.pdPorCat.slice(0, categorias.length).forEach((pd, ci) => {
-          catSpend[ci] += pd ?? 0;
+          pdPorCategoria[ci] += pd ?? 0;
         });
       } else {
         const def = CORE_TABLES.tablasArmas.find((x) => normText(x.nombre) === normText(tw.tabla));
         const ci = Math.max(0, Math.min(categorias.length - 1, tw.catIdx));
-        if (def) catSpend[ci] += excelTrunc(def.coste * (isWM ? 0.5 : 1));
+        if (def) pdPorCategoria[ci] += excelTrunc(def.coste * (isWM ? 0.5 : 1));
       }
     }
     for (const te of sheet.combate.tablasEstilo) {
       if (te.pdPorCat && te.pdPorCat.some((v) => v > 0)) {
         te.pdPorCat.slice(0, categorias.length).forEach((pd, ci) => {
-          catSpend[ci] += pd ?? 0;
+          pdPorCategoria[ci] += pd ?? 0;
         });
       } else {
         const def = COMBAT_ARTS_DATA.tablasEstilo.find((x) => normText(x.nombre) === normText(te.nombre));
         const ci = Math.max(0, Math.min(categorias.length - 1, te.catIdx));
-        if (def) catSpend[ci] += excelTrunc(def.coste * (isWM ? 0.5 : 1)) * Math.max(1, te.cantidad);
+        if (def) pdPorCategoria[ci] += excelTrunc(def.coste * (isWM ? 0.5 : 1)) * Math.max(1, te.cantidad);
       }
     }
-    for (const tName of magicTableNames) catSpend[0] += getSobrenatCost(tName);
-    if (sheet.tablaSobrenaturalPsi.trim()) catSpend[0] += getSobrenatCost(sheet.tablaSobrenaturalPsi);
+    for (const tName of magicTableNames) pdPorCategoria[0] += getSobrenatCost(tName);
+    if (sheet.tablaSobrenaturalPsi.trim()) pdPorCategoria[0] += getSobrenatCost(sheet.tablaSobrenaturalPsi);
     for (const pmName of sheet.psiquicos.patronesMentales) {
       const pmDef = PSYCHIC_DATA.patronesMentales.find((pm) => normText(pm.nombre) === normText(pmName));
-      if (pmDef && pmDef.coste > 0) catSpend[0] += pmDef.coste;
+      if (pmDef && pmDef.coste > 0) pdPorCategoria[0] += pmDef.coste;
     }
     for (const arsName of sheet.combate.arsMagnus) {
       const ars = COMBAT_ARTS_DATA.arsMagnus.find((x) => normText(x.nombre) === normText(arsName));
       if (ars && ars.pd > 0) {
         const half = isWM || (isTaoCat && normText(ars.nombre) === 'kiai');
-        catSpend[0] += excelTrunc(ars.pd * (half ? 0.5 : 1));
+        pdPorCategoria[0] += excelTrunc(ars.pd * (half ? 0.5 : 1));
       }
     }
-    catSpend[0] += pdCriatura; // PDs!K194 incluye +W20
+    pdPorCategoria[0] += pdCriatura; // PDs!K194 incluye +W20
     categorias.forEach((cat, ci) => {
-      if (ci > 0) catSpend[ci] += cat.costeCambio;
-      if (catSpend[ci] > cat.pdNivel) {
+      if (ci > 0) pdPorCategoria[ci] += cat.costeCambio;
+      if (pdPorCategoria[ci] > cat.pdNivel) {
         warnings.push({
           id: `limit-cat-budget-${ci}`,
           severity: 'warning',
           module: 'PDs',
-          message: `Límite por Categoría excedido en ${cat.nombre || `Categoría ${ci + 1}`}: ${catSpend[ci]} / ${cat.pdNivel} PD.`,
+          message: `Límite por Categoría excedido en ${cat.nombre || `Categoría ${ci + 1}`}: ${pdPorCategoria[ci]} / ${cat.pdNivel} PD.`,
         });
       }
     });
@@ -698,6 +703,11 @@ export function computeDevelopment(
     pdPrimariasMagia,
     pdPrimariasPsi,
     pdAtaqueDefensa: haPd + hpPd + hePd,
+    pdCM: cmPd,
+    pdNivelMagia: nivelMagiaPd,
+    pdProyMag: proyMagPd,
+    pdProyPsi: proyPsiPd,
+    pdPorCategoria,
     limites,
     pdSecundarias,
     pdTablasYArtes,

@@ -4,6 +4,7 @@ import { ELAN_DATA } from '@/data';
 import { checkElanGiftEligibility, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { CatalogPickerModal, type CatalogItem } from '@/ui/primitives/Layout';
+import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { Badge, Button, Card, CardContent, CardHeader, CardTitle, Field, Input, SectionTitle } from '@/ui/primitives/ui';
 
 function cleanEvents(list: Array<{ evento: string; valor: number }>) {
@@ -138,6 +139,13 @@ export function VentajasElanView({
                   </CardHeader>
 
                   <CardContent className="p-4 space-y-4">
+                    {comp?.exceso && (
+                      <div className="rounded-[2px] border border-danger/40 bg-danger-soft/60 px-3 py-1.5 text-center">
+                        <InlineAlert align="center" source={idx === 0 ? 'Elan!C26' : 'Elan!U26'} testId={`inline-alert-elan-${idx}`}>
+                          Exceso de Elán utilizado ({comp.elanGastado} / {entry.valor})
+                        </InlineAlert>
+                      </div>
+                    )}
                     {entry.deidad === 'Personalizado' && (
                       <Field label="Nombre de la deidad personalizada">
                         <Input
