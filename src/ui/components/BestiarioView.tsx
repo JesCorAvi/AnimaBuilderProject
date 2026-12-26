@@ -932,7 +932,7 @@ function BestiaryStatCard({
                 <AnimaRuleHeader title="Descripción de Habilidades y Poderes" italic className="mb-1.5" />
                 <div className="space-y-2 rounded-[2px] border border-border/70 bg-surface-elevated/30 px-3 py-2.5 text-[12.5px] leading-relaxed text-foreground/95">
                   {lore.habilidades.map((hab, i) => (
-                    <p key={`${hab.titulo}-${i}`}>
+                    <p key={`${hab.titulo}-${i}`} className="whitespace-pre-line">
                       <strong className="font-display font-semibold text-primary">
                         {hab.titulo}:
                       </strong>{' '}

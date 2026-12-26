@@ -252,7 +252,19 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
         `Lore vacío para ${c.id}`,
       ).toBe(true);
       const blob = `${l.descripcion} ${l.modusOperandi} ${l.habilidades.map((h) => `${h.titulo}: ${h.texto}`).join(' ')}`;
-      expect(blob).not.toMatch(/Core Exxet|Los que Caminaron|Complemento Web|Dominus Exxet|Arcana Exxet|Ga[iï]a Vol|pág\.\s*\d+|Capítulo\s+\d+/i);
+      expect(blob).not.toMatch(/Core Exxet|Los que Caminaron|Complemento Web|Dominus Exxet|Arcana Exxet|Ga[iï]a Vol|pág\.\s*\d+|Capítulo\s+(?:[IVX]+|\d+)/i);
+      expect(blob, `Glifos PUA en ${c.id}`).not.toMatch(/[\ue000-\uf8ff]/);
+      expect(blob, `Palabras pegadas en ${c.id}`).not.toMatch(/[a-záéíóúñ]{3,}[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}/);
+      expect(blob, `Letras espaciadas en ${c.id}`).not.toMatch(/\b(?:[A-Za-zÁÉÍÓÚáéíóúñÑ]\s+){3,}[A-Za-zÁÉÍÓÚáéíóúñÑ]\b/);
+      if (l.descripcion) {
+        expect(l.descripcion[0], `Inicio en minúscula en ${c.id}.descripcion`).not.toMatch(/[a-záéíóúñ]/);
+      }
+      if (l.modusOperandi) {
+        expect(l.modusOperandi[0], `Inicio en minúscula en ${c.id}.modusOperandi`).not.toMatch(/[a-záéíóúñ]/);
+      }
+      for (const h of l.habilidades) {
+        expect(h.texto[0], `Inicio en minúscula en ${c.id}.${h.titulo}`).not.toMatch(/[a-záéíóúñ]/);
+      }
     }
   });
 });

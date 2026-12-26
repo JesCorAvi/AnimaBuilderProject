@@ -1,18 +1,25 @@
 """
-Extrae lore descriptivo, Modus Operandi y descripciones de habilidades/poderes
-de las 166 criaturas del Bestiario desde los PDFs oficiales de ./referencia/.
+Extractor v2 forense de lore descriptivo, Modus Operandi y descripciones de habilidades/poderes
+para las 166 criaturas del Bestiario desde ./referencia/.
 
-Genera:
-  src/data/bestiary/seres_lore.json  (mapa Record<entry.id, BestiaryLoreEntry>)
-
-NO modifica los archivos JSON de estadísticas ni ./referencia/.
-NO incluye nombres de libros ni números de página en el texto final.
+Principios de v2:
+- Reconstrucción estricta por columnas NO solapadas (elimina mezcla entre columnas, palabras
+  en orden inverso y cortes a mitad de palabra como "e" + "l agua" o "L" + "as").
+- Uso de metadatos de fuente/negrita (`get_text("dict")`) para distinguir títulos,
+  `Modus Operandi` y encabezados reales de habilidades (`Título:`) frente a texto narrativo
+  o líneas del bloque de estadísticas.
+- Segmentación en flujo continuo por encabezados/bloques de estadísticas reales para Core Exxet,
+  Los que Caminaron con Nosotros, Complemento Web Vol. 1 y La Máquina — Varna (cero fuga
+  de texto de una criatura a la siguiente).
+- Mapa verificado `(página, columnas)` para los spreads apaisados pp. 181–210 y Claudia Dalca pp. 232–233.
+- Limpieza de cabeceras, pies de página, marcas de agua, referencias a libros y páginas.
 """
 from __future__ import annotations
 
 import json
 import re
 import unicodedata
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
@@ -27,6 +34,9 @@ PDF_LQC = ROOT / "referencia" / "Anima Los que Caminaron con Nosotros.pdf"
 PDF_WEB = ROOT / "referencia" / "anima_Complemento_Web_Anima_Vol_1.pdf"
 PDF_BESTIARIO = ROOT / "referencia" / "Anima Beyond Fantasy -  Bestiario.pdf"
 
+LANDSCAPE_BOUNDS: list[tuple[float, float]] = [(0, 262), (262, 482), (482, 706), (706, 965)]
+PORTRAIT_BOUNDS: list[tuple[float, float]] = [(0, 298), (298, 600)]
+
 
 def norm(s: str) -> str:
     s = unicodedata.normalize("NFD", s)
@@ -34,163 +44,355 @@ def norm(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
 
-def fix_text(text: str) -> str:
-    """Limpia saltos de línea, guiones de corte, espacios múltiples y referencias a libros."""
-    if not text:
-        return ""
-    # Normalizar espacios y comillas
-    t = text.replace("\xa0", " ").replace("\t", " ")
-    # Deshacer guiones de corte de palabra al final de línea
-    t = re.sub(r"([a-záéíóúüñA-ZÁÉÍÓÚÜÑ])-\s*\n\s*([a-záéíóúüñ])", r"\1\2", t)
-    # Quitar saltos de línea simples -> espacio
-    t = re.sub(r"\s*\n\s*", " ", t)
-    # Limpiar espacios dentro de palabras rotas de OCR/capitular (ej. "l as", "tod os", "S o m b r a")
+def squash(s: str) -> str:
+    return re.sub(r"\s+", "", norm(s))
+
+
+@dataclass
+class LineItem:
+    page: int
+    col: int
+    y0: float
+    y1: float
+    x0: float
+    text: str
+    max_size: float
+    first_bold: bool
+    bold_prefix: str
+    all_bold: bool
+    is_italic: bool
+    gap_before: float = 0.0
+
+
+def clean_inline(text: str) -> str:
+    t = text.replace("\xa0", " ").replace("\t", " ").replace("\x08", "")
+    # Quitar glifos privados (PUA) incrustados en PDFs (ej. \ue04b, \ue051)
+    t = re.sub(r"[\ue000-\uf8ff]", "", t)
+    # Deshacer cortes de palabra con guión
+    t = re.sub(r"([a-záéíóúüñA-ZÁÉÍÓÚÜÑ])-\s+([a-záéíóúüñ])", r"\1\2", t)
+    # Limpiar espacios dobles
     t = re.sub(r"\s{2,}", " ", t).strip()
-    # Quitar espacios antes de puntuación
+    # Quitar espacios antes de puntuación y dobles puntos/comas accidentales
     t = re.sub(r"\s+([,.;:!?])", r"\1", t)
-    # Quitar referencias a páginas / capítulos / libros
-    t = re.sub(r"\(\s*(?:ver|véase|vease|mirar|consulta[r]?)\s+[^)]*(?:pág|pag|p\.|cap[íi]tulo|libro|exxet|caminaron|ga[iï]a|complemento|bestiario)[^)]*\)", "", t, flags=re.I)
-    t = re.sub(r"\b(?:en|del|de)\s+(?:el|la)?\s*(?:Core\s+Exxet|Dominus\s+Exxet|Arcana\s+Exxet|Prom[eé]theus\s+Exxet|Los\s+que\s+Caminaron(?:\s+con\s+Nosotros)?|Ga[iï]a(?:\s+Vol\.?\s*I+)?|Complemento\s+Web(?:\s+Vol\.?\s*\d+)?)\b", "", t, flags=re.I)
-    t = re.sub(r"\b(?:Core\s+Exxet|Dominus\s+Exxet|Arcana\s+Exxet|Los\s+que\s+Caminaron\s+con\s+Nosotros|Ga[iï]a\s+Vol\.?\s*(?:I|II|1|2))\b", "", t, flags=re.I)
-    t = re.sub(r"\s*(?:ver|véase)\s+p[áa]g\.?\s*\d+(?:[–-]\d+)?", "", t, flags=re.I)
+    t = re.sub(r"\.\.(?!\.)", ".", t)
+    t = re.sub(r",,+", ",", t)
+    # Limpiar comillas/paréntesis sueltos
+    t = re.sub(r"\(\s+", "(", t)
+    t = re.sub(r"\s+\)", ")", t)
+    # Corregir errores conocidos de OCR/maquetación del PDF
+    t = t.replace("Cuerpo Contruido", "Cuerpo Construido")
+    t = t.replace("Visón Mística", "Visión Mística")
+    # Quitar referencias a libros / páginas / capítulos (mantener "Romeo Exxet" que es un personaje y el verbo "caminaron")
+    t = re.sub(
+        r"\(\s*(?:ver|véase|vease|mirar|consulta[r]?)\s+[^)]*(?:pág|pag|p\.|cap[íi]tulo|libro|exxet|caminaron|ga[iï]a|complemento|bestiario)[^)]*\)",
+        "",
+        t,
+        flags=re.I,
+    )
+    t = re.sub(r"\b(?:en|del|de)\s+(?:el|la)?\s*(?:Core\s+Exxet|Dominus\s+Exxet|Arcana\s+Exxet|Prom[eé]theus\s+Exxet|Los\s+que\s+Caminaron(?:\s+con\s+Nosotros)?|Ga[iï]a\s+Vol\.?\s*I+|Complemento\s+Web(?:\s+Vol\.?\s*\d+)?)\b", "", t, flags=re.I)
+    t = re.sub(r"\b(?:Core\s+Exxet|Dominus\s+Exxet|Arcana\s+Exxet|Los\s+que\s+Caminaron\s+con\s+Nosotros|Ga[iï]a\s+Vol\.?\s*(?:I|II|1|2)|Complemento\s+Web(?:\s+Vol\.?\s*\d+)?)\b", "", t, flags=re.I)
+    t = re.sub(r"\s*(?:ver|véase|vease)\s+p[áa]g\.?\s*\d+(?:[–-]\d+)?", "", t, flags=re.I)
     t = re.sub(r"\(\s*p[áa]g\.?\s*\d+(?:[–-]\d+)?\s*\)", "", t, flags=re.I)
     t = re.sub(r"\(\s*\)", "", t)
     t = re.sub(r"\s{2,}", " ", t).strip()
+    t = re.sub(r"\s+([,.;:!?])", r"\1", t)
     return t
 
 
-def is_junk_block(text: str, bbox: tuple[float, float, float, float], page_w: float, page_h: float) -> bool:
+def is_junk_line(text: str, x0: float, y0: float, x1: float, y1: float, pw: float, ph: float) -> bool:
     t = text.strip()
     if not t:
         return True
-    x0, y0, x1, y1 = bbox
-    # Créditos verticales de ilustradores o márgenes
-    if (x1 - x0) < 22 and (y1 - y0) > 60:
+    # Texto vertical en margen (créditos de ilustrador)
+    if (x1 - x0) < 20 and (y1 - y0) > 40:
         return True
-    if re.search(r"Ilustrado por|©|Artista:|All rights reserved|Edge Entertainment|Anima Project", t, re.I):
+    if re.search(r"Ilustrado por|©|All rights reserved|Edge Entertainment|Anima Project|Wen Yu Li|Luis NCT|Alicia Guillen", t, re.I):
         return True
-    # Pie de página / numeración / marcas de agua con IP
-    if y0 > page_h - 42:
-        if re.fullmatch(r"[\d\s]+", t) or re.search(r"\d{1,3}(?:\.\d{1,3}){3}", t):
-            return True
-    if re.fullmatch(r"(\d\s+){1,6}\d?", t):
+    # Marcas de agua IP / pie de página
+    if re.search(r"\b\d{1,3}(?:\.\d{1,3}){3}\b", t):
         return True
-    # Pies de ilustración muy cortos tipo "Zombis y Degolladores" o "Las Garras del Dragón..."
-    if y0 > page_h - 60 and len(t) <= 60 and not t.endswith("."):
+    if y0 > ph - 40 and re.fullmatch(r"[\d\s]+", t):
         return True
-    # Encabezados de capítulo sueltos
-    if re.fullmatch(r"(?:Capítulo\s+\d+[:\s].*|COMPENDIO|Hijos de Ga[iï]a|Compendio de Seres|C\s*O\s*M\s*P\s*E\s*N\s*D\s*I\s*O)", t, re.I):
-        return True
-    if re.search(r"^Cap[íi]tulo\s+\d+\s*:", t, re.I):
+    if re.fullmatch(r"(?:\d\s+){1,6}\d?", t):
         return True
     if re.fullmatch(r"\d{1,3}", t):
+        return True
+    # Pies de ilustración cortos en la parte baja
+    if y0 > ph - 58 and len(t) <= 65 and not t.endswith(".") and not re.search(r"\b(?:de|el|la|en|que|su)\b.*,$", t):
+        # Cuidado en landscape Bestiario donde la última línea de columna llega hasta h-35..h-45
+        if ph > 700 or y0 > ph - 32:
+            return True
+    # Banners espaciados decorativos (cualquier espaciado entre letras)
+    sq_t = squash(t)
+    if sq_t in (
+        "conocimientosdedravenor",
+        "compendio",
+        "compendiodeseres",
+        "hijosdegaia",
+        "mensajeros",
+        "modusoperandi",
+        "armas",
+    ):
+        if sq_t == "modusoperandi":
+            return False  # NO descartar Modus Operandi!
+        return True
+    if re.match(r"^Las\s+habilidades\s+secundarias\s+en\s+cursiva", t, re.I):
         return True
     return False
 
 
-def reconstruct_block_text(page: pymupdf.Page, bbox: tuple[float, float, float, float]) -> str:
-    """Reconstruye el texto de un bloque respetando el orden visual (x, y) por línea.
-    Corrige bloques con palabras en orden inverso como Bestiario p.182."""
-    raw_words = page.get_text("words", clip=pymupdf.Rect(bbox))
-    if not raw_words:
-        return ""
-    # Agrupar en líneas visuales usando y0 con tolerancia de 4pt
-    raw_words.sort(key=lambda w: (w[1], w[0]))
-    lines: list[list[Any]] = []
-    for w in raw_words:
-        yc = (w[1] + w[3]) / 2.0
-        if not lines or abs(yc - ((lines[-1][0][1] + lines[-1][0][3]) / 2.0)) > 4.5:
-            lines.append([w])
-        else:
-            lines[-1].append(w)
-    out_lines: list[str] = []
-    for ln in lines:
-        ln.sort(key=lambda w: w[0])
-        out_lines.append(" ".join(w[4] for w in ln))
-    return "\n".join(out_lines)
+def extract_col_lines(
+    page: pymupdf.Page,
+    page_num: int,
+    col_bounds: list[tuple[float, float]],
+    selected_cols: list[int] | None = None,
+    min_y: float = 0.0,
+    max_y: float | None = None,
+) -> list[LineItem]:
+    """Extrae líneas ordenadas visualmente (y, x) dentro de columnas estrictamente no solapadas,
+    conservando negrita/tamaño desde `get_text("dict")`."""
+    pw, ph = page.rect.width, page.rect.height
+    y_limit = max_y if max_y is not None else (ph - 26.0)
+    want_cols = set(selected_cols) if selected_cols is not None else set(range(len(col_bounds)))
 
-
-def get_column_blocks(page: pymupdf.Page, landscape_4col: bool = False) -> list[str]:
-    """Devuelve la lista de párrafos/bloques en orden de lectura por columnas."""
-    w, h = page.rect.width, page.rect.height
-    raw_blocks = page.get_text("blocks")
-    items: list[tuple[int, float, str]] = []
-
-    for b in raw_blocks:
-        if len(b) < 7 or b[6] != 0:
+    # Recolectar spans individuales (evita palabras pegadas o invertidas entre columnas)
+    # Sin decodificar imágenes embebidas -> ~10x más rápido!
+    raw_words_by_col: dict[int, list[dict[str, Any]]] = {c: [] for c in want_cols}
+    text_flags = pymupdf.TEXT_PRESERVE_LIGATURES | pymupdf.TEXT_PRESERVE_WHITESPACE
+    d = page.get_text("dict", flags=text_flags)
+    for b in d.get("blocks", []):
+        if b.get("type") != 0:
             continue
-        x0, y0, x1, y1, txt = b[0], b[1], b[2], b[3], b[4]
-        bbox = (x0, y0, x1, y1)
-        if is_junk_block(txt, bbox, w, h):
+        bx0, by0, bx1, by1 = b["bbox"]
+        # Ignorar créditos verticales
+        if (bx1 - bx0) < 20 and (by1 - by0) > 40:
             continue
-        # Usar reconstrucción visual solo si detectamos palabras sueltas raras o desorden
-        # (muy barato y seguro para páginas landscape del Bestiario)
-        if landscape_4col:
-            # Detectar bloques que cruzan la mitad de un spread (muy raro salvo pie de página)
-            col_w = w / 4.0
-            cx = x0 + min(40.0, (x1 - x0) * 0.25)
-            col = min(3, max(0, int(cx / col_w)))
-            # En spreads, la columna real es más precisa usando x0:
-            if x0 < 255:
-                col = 0
-            elif x0 < 475:
-                col = 1
-            elif x0 < 700:
-                col = 2
-            else:
-                col = 3
-            text = reconstruct_block_text(page, bbox)
-        else:
-            mid = w / 2.0
-            # Bloque de ancho completo (título o intro superior) -> columna -1 si está arriba
-            if (x1 - x0) > w * 0.62 and y0 < 160:
-                col = -1
-            elif (x0 + min(30.0, (x1 - x0) * 0.2)) < mid:
-                col = 0
-            else:
-                col = 1
-            text = txt
-        if not text.strip():
-            continue
-        items.append((col, y0, text.strip()))
-
-    items.sort(key=lambda it: (it[0], round(it[1], 1)))
-
-    # Unir fragmentos de capitular muy cortos (ej. "M" seguido de "ARIONETAS DE LOS RECUERDOS")
-    merged: list[str] = []
-    i = 0
-    while i < len(items):
-        cur = items[i][2].strip()
-        if len(cur) <= 2 and cur.isalpha() and i + 1 < len(items) and items[i + 1][0] == items[i][0]:
-            nxt = items[i + 1][2].strip()
-            if nxt and nxt[0].isalpha():
-                cur = cur + nxt
-                i += 2
-                merged.append(cur)
+        for ln in b.get("lines", []):
+            lx0, ly0, lx1, ly1 = ln["bbox"]
+            if ly1 < min_y or ly0 > y_limit:
                 continue
-        merged.append(cur)
-        i += 1
-    return merged
+            for sp in ln.get("spans", []):
+                txt = sp.get("text", "")
+                if not txt or not txt.strip():
+                    continue
+                sx0, sy0, sx1, sy1 = sp["bbox"]
+                if sy1 < min_y or sy0 > y_limit:
+                    continue
+                size = float(sp.get("size", 9.0))
+                flags = int(sp.get("flags", 0))
+                font_name = sp.get("font", "").lower()
+                is_bold = bool(flags & 16) or any(k in font_name for k in ("bold", "black", "heavy", "demi", "semibold", "medi"))
+                is_italic = bool(flags & 2) or any(k in font_name for k in ("italic", "oblique"))
+
+                # Dividir el span en sub-tokens con posición X proporcional si un span cruza columnas
+                # (normalmente los spans no cruzan, pero esto blinda por completo).
+                cx = (sx0 + sx1) / 2.0
+                target_col = None
+                for ci, (xa, xb) in enumerate(col_bounds):
+                    if xa <= cx < xb:
+                        target_col = ci
+                        break
+                if target_col is None or target_col not in want_cols:
+                    # Comprobar si hay palabras del span dentro de otra columna deseada
+                    if (sx1 - sx0) > 120:
+                        tokens = re.findall(r"\S+", txt)
+                        nchar = max(1, len(txt))
+                        for m in re.finditer(r"\S+", txt):
+                            wx0 = sx0 + (sx1 - sx0) * (m.start() / nchar)
+                            wx1 = sx0 + (sx1 - sx0) * (m.end() / nchar)
+                            wcx = (wx0 + wx1) / 2.0
+                            for ci, (xa, xb) in enumerate(col_bounds):
+                                if ci in want_cols and xa <= wcx < xb:
+                                    raw_words_by_col[ci].append({
+                                        "x0": wx0, "x1": wx1, "y0": sy0, "y1": sy1,
+                                        "text": m.group(0), "size": size,
+                                        "bold": is_bold, "italic": is_italic,
+                                    })
+                                    break
+                    continue
+
+                # Guardar si el span tenía espacio real antes/después antes de hacer strip()
+                lead_sp = txt[:1].isspace()
+                trail_sp = txt[-1:].isspace()
+                t_stripped = txt.strip()
+                # Separar por palabras manteniendo bbox estimado (permite reordenar palabras invertidas!)
+                if " " in t_stripped and pw > ph:
+                    nchar = max(1, len(txt))
+                    for m in re.finditer(r"\S+", txt):
+                        wx0 = sx0 + (sx1 - sx0) * (m.start() / nchar)
+                        wx1 = sx0 + (sx1 - sx0) * (m.end() / nchar)
+                        raw_words_by_col[target_col].append({
+                            "x0": wx0, "x1": wx1, "y0": sy0, "y1": sy1,
+                            "text": m.group(0), "size": size,
+                            "bold": is_bold, "italic": is_italic,
+                            "lead_sp": m.start() > 0 and txt[m.start() - 1].isspace(),
+                            "trail_sp": m.end() < len(txt) and txt[m.end()].isspace(),
+                        })
+                else:
+                    raw_words_by_col[target_col].append({
+                        "x0": sx0, "x1": sx1, "y0": sy0, "y1": sy1,
+                        "text": t_stripped, "size": size,
+                        "bold": is_bold, "italic": is_italic,
+                        "lead_sp": lead_sp, "trail_sp": trail_sp,
+                    })
+
+    # Reordenar palabras dentro de cada columna usando `get_text("words")` en apaisado para exactitud total de bbox
+    if pw > ph:
+        words_raw = page.get_text("words", flags=text_flags)
+        style_buckets: dict[int, list[dict[str, Any]]] = {}
+        for c_ws in raw_words_by_col.values():
+            for st in c_ws:
+                bk = int(st["y0"] // 6)
+                style_buckets.setdefault(bk, []).append(st)
+
+        def find_style(wx0: float, wy0: float, wtxt: str) -> tuple[bool, float, bool]:
+            bk = int(wy0 // 6)
+            best = None
+            best_d = 9999.0
+            for b in (bk - 1, bk, bk + 1):
+                for st in style_buckets.get(b, ()):
+                    if abs(st["y0"] - wy0) > 6:
+                        continue
+                    if wtxt in st["text"] or st["text"] in wtxt:
+                        dist = abs(st["x0"] - wx0) + abs(st["y0"] - wy0)
+                        if dist < best_d:
+                            best_d = dist
+                            best = (st["bold"], st["size"], st["italic"])
+            return best if best is not None else (False, 9.0, False)
+
+        raw_words_by_col = {c: [] for c in want_cols}
+        for w in words_raw:
+            wx0, wy0, wx1, wy1, wtxt = w[0], w[1], w[2], w[3], w[4]
+            if wy1 < min_y or wy0 > y_limit:
+                continue
+            wcx = (wx0 + wx1) / 2.0
+            for ci, (xa, xb) in enumerate(col_bounds):
+                if ci in want_cols and xa <= wcx < xb:
+                    ib, sz, ii = find_style(wx0, wy0, wtxt)
+                    raw_words_by_col[ci].append({
+                        "x0": wx0, "x1": wx1, "y0": wy0, "y1": wy1,
+                        "text": wtxt, "size": sz, "bold": ib, "italic": ii,
+                        "lead_sp": True, "trail_sp": True,
+                    })
+                    break
+
+    out_lines: list[LineItem] = []
+    for ci in sorted(want_cols):
+        toks = raw_words_by_col[ci]
+        if not toks:
+            continue
+        toks.sort(key=lambda t: ((t["y0"] + t["y1"]) / 2.0, t["x0"]))
+        grouped: list[list[dict[str, Any]]] = []
+        for tk in toks:
+            yc = (tk["y0"] + tk["y1"]) / 2.0
+            # Tolerancia dependiente del tamaño de fuente para unir capitulares con su palabra
+            if not grouped:
+                grouped.append([tk])
+                continue
+            ref_yc = sum((x["y0"] + x["y1"]) / 2.0 for x in grouped[-1]) / len(grouped[-1])
+            ref_h = max(x["y1"] - x["y0"] for x in grouped[-1])
+            tol = max(4.2, min(7.0, ref_h * 0.45))
+            if abs(yc - ref_yc) <= tol:
+                grouped[-1].append(tk)
+            else:
+                grouped.append([tk])
+
+        col_lines: list[LineItem] = []
+        prev_y1: float | None = None
+        for grp in grouped:
+            grp.sort(key=lambda t: t["x0"])
+            # Unir tokens que son fragmentos de la misma palabra (ej. "e" + "l", "h" + "umanos", "M" + "ARIONETAS")
+            parts: list[str] = []
+            prev_x1: float | None = None
+            prev_tok: dict[str, Any] | None = None
+            for tk in grp:
+                tx = tk["text"]
+                if prev_x1 is not None and prev_tok is not None:
+                    gap = tk["x0"] - prev_x1
+                    prev_t = prev_tok["text"]
+                    has_explicit_space = bool(prev_tok.get("trail_sp")) or bool(tk.get("lead_sp"))
+                    # Solo pegar fragmentos sin espacio explícito en el PDF y casi superpuestos (gap <= 0.15)
+                    # o una letra capitular única unida al resto de su palabra
+                    if (not has_explicit_space) and gap <= 0.15 and not tx.startswith(("(", "“", '"')) and not prev_t.endswith((".", ",", ";", ":", ")", "”", '"')):
+                        parts[-1] = parts[-1] + tx
+                    elif (
+                        pw > ph
+                        and gap < 3.5
+                        and len(prev_t) == 1
+                        and prev_t.isupper()
+                        and prev_t not in ("A", "E", "I", "O", "U", "Y")
+                        and tx[0].isalpha()
+                    ):
+                        # Capitular apaisada ("M" + "ARIONETAS", "L" + "as")
+                        parts[-1] = parts[-1] + tx
+                    else:
+                        parts.append(tx)
+                else:
+                    parts.append(tx)
+                prev_x1 = tk["x1"]
+                prev_tok = tk
+
+            line_text = clean_inline(" ".join(parts))
+            # Unir secuencias tipo "S o m b r a" (letras sueltas) si TODA la línea es un título corto
+            if re.fullmatch(r"(?:[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]\s+){3,}[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]", line_text):
+                line_text = line_text.replace(" ", "")
+
+            lx0 = min(t["x0"] for t in grp)
+            lx1 = max(t["x1"] for t in grp)
+            ly0 = min(t["y0"] for t in grp)
+            ly1 = max(t["y1"] for t in grp)
+            if is_junk_line(line_text, lx0, ly0, lx1, ly1, pw, ph):
+                continue
+
+            max_sz = max(t["size"] for t in grp)
+            all_b = all(t["bold"] for t in grp if any(ch.isalpha() for ch in t["text"]))
+            all_i = all(t["italic"] for t in grp if any(ch.isalpha() for ch in t["text"]))
+            first_b = bool(grp[0]["bold"])
+            # Prefijo en negrita antes del primer ":"
+            b_parts: list[str] = []
+            for t in grp:
+                if t["bold"]:
+                    b_parts.append(t["text"])
+                    if ":" in t["text"]:
+                        break
+                else:
+                    break
+            bold_prefix = clean_inline(" ".join(b_parts)).rstrip(":").strip() if b_parts else ""
+            gap_before = (ly0 - prev_y1) if prev_y1 is not None else 0.0
+            prev_y1 = ly1
+            col_lines.append(
+                LineItem(
+                    page=page_num, col=ci, y0=ly0, y1=ly1, x0=lx0,
+                    text=line_text, max_size=max_sz,
+                    first_bold=first_b, bold_prefix=bold_prefix,
+                    all_bold=all_b, is_italic=all_i, gap_before=gap_before,
+                )
+            )
+        out_lines.extend(col_lines)
+    return out_lines
 
 
-# Patrones de líneas que pertenecen al bloque de estadísticas (NO son lore ni habilidades)
-STAT_START_RE = re.compile(
+# ---------------------------------------------------------------------------
+# Detección de líneas del bloque de estadísticas y estructura editorial
+# ---------------------------------------------------------------------------
+
+STAT_KEY_START_RE = re.compile(
     r"^(?:"
-    r"Nivel\s*:|"
-    r"Nivell\s*:|"
-    r"Clase\s*:|"
-    r"Categor[íi]a\s*:|"
-    r"Puntos?\s+de\s+Vida\s*:|"
-    r"Putos\s+de\s+Vida\s*:|"
-    r"Fue\s*:|FUE\s*:|AGI\s*:|DES\s*:|"
-    r"RF\s+\d|RF\s+-|"
+    r"Nivel\s*:|Nivell\s*:|"
+    r"Clase\s*:|Categor[íi]a\s*:|"
+    r"Puntos?\s+de\s+Vida\s*:|Putos\s+de\s+Vida\s*:|"
+    r"Fue\s*:|FUE\s*:|AGI\s*:|DES\s*:|CON\s*:|POD\s*:|INT\s*:|VOL\s*:|PER\s*:|"
+    r"RF\s+(?:\d+|-)|"
     r"Turno\s*:|"
-    r"Hab(?:ilidad)?\.?\s*de\s+Ataque\s*:|"
-    r"Hab(?:ilidad)?\.?\s*de\s+Defensa\s*:|"
-    r"Habilidades?\s+de\s+ataque\s*:|"
+    r"Hab(?:ilidad(?:es)?)?\.?\s*de\s+Ataque\s*:|"
+    r"Hab(?:ilidad(?:es)?)?\.?\s*de\s+Defensa\s*:|"
     r"Da[ñn]o\s*:|"
     r"TA\s*:|"
     r"Habilidades?\s+[Ee]senciales\s*:|"
+    r"Habilidades?\s+naturales\s*:|"
+    r"Habilidades?\s+[Ss]ecundarias\s*:|"
+    r"Habilidades?\s+del?\s+[Kk]i\s*:|"
+    r"Habilidades?\s*:|"
     r"Poderes\s*:|"
     r"Poderes\s+Ps[íi]quicos\s*:|"
     r"Disciplinas\s+Ps[íi]quicas\s*:|"
@@ -198,768 +400,733 @@ STAT_START_RE = re.compile(
     r"Regeneraci[óo]n\s*:|"
     r"Tipo\s+de\s+movimiento\s*:|"
     r"Cansancio\s*:|"
-    r"Habilidades?\s+[Ss]ecundarias\s*:|"
-    r"Habilidades?\s+naturales\s*:|"
-    r"Habilidades?\s+del?\s+[Kk]i\s*:|"
-    r"Zeon\s*:|"
-    r"ACT\s*:|"
+    r"Zeon\s*:|ACT\s*:|"
     r"Proyecci[óo]n\s+[Mm][áa]gica\s*:|"
     r"Proyecci[óo]n\s+[Pp]s[íi]quica\s*:|"
     r"Nivel\s+de\s+(?:V[íi]a|Magia)\s*:|"
-    r"Convocar\s*:|Dominar\s*:|Atar\s*:|Desconvocar\s*:|"
-    r"CVs?\s+[Ll]ibres\s*:|Potencial\s*:|Innatos\s*:|"
+    r"Convocatoria\s*:|Convocar\s*:|Dominar\s*:|Atar\s*:|Desconvocar\s*:|"
+    r"CVs?\s+[Ll]ibres\s*:|Potencial(?:\s+Ps[íi]quico)?\s*:|Innatos\s*:|"
     r"Puntos?\s+de\s+[Kk]i\s*:|Acumulaciones\s*:|"
-    r"T[ée]cnicas\s*:|"
+    r"T[ée]cnicas(?:\s+de\s+Ki)?\s*:|"
+    r"Efectos?\s*:|Desventajas?\s*:|CM\s*:|"
     r"Armas\s+naturales\s*:|"
-    r"Nota\s*:?\s*Las\s+habilidades\s+secundarias\s+en\s+cursiva"
+    r"Mantenimiento\s*:"
     r")",
     re.I,
 )
 
-# Etiquetas de habilidad/poder al principio de un párrafo ("Nombre: Descripción...")
-ABILITY_PREFIX_RE = re.compile(
-    r"^([A-ZÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9'’‘\"().,/\-+\s]{1,56}):\s+(.+)$",
-    re.S,
-)
-
-# Prefijos que NO son habilidades de texto sino claves de tabla/estadística/metadatos
 NON_ABILITY_TITLES = {
-    "nivel", "nivell", "clase", "categoria", "categoría", "puntos de vida", "putos de vida",
+    "nivel", "nivell", "clase", "categoria", "puntos de vida", "putos de vida",
     "fue", "des", "agi", "con", "pod", "int", "vol", "per",
-    "turno", "habilidad de ataque", "hab. de ataque", "habilidad de defensa", "hab. de defensa",
-    "dano", "daño", "ta", "habilidades esenciales", "poderes", "tamano", "tamaño",
-    "regeneracion", "regeneración", "tipo de movimiento", "cansancio", "habilidades secundarias",
-    "habilidades naturales", "zeon", "act", "proyeccion magica", "proyección mágica",
-    "proyeccion psiquica", "proyección psíquica", "nivel de via", "nivel de vía",
-    "nivel de magia", "convocar", "dominar", "atar", "desconvocar",
-    "potencial", "cv libres", "cvs libres", "innatos", "disciplinas psiquicas",
-    "disciplinas psíquicas", "poderes psiquicos", "poderes psíquicos",
+    "turno", "habilidad de ataque", "hab de ataque", "habilidad de defensa", "hab de defensa",
+    "dano", "ta", "habilidades esenciales", "poderes", "tamano",
+    "regeneracion", "tipo de movimiento", "cansancio", "habilidades secundarias",
+    "habilidades naturales", "zeon", "act", "proyeccion magica",
+    "proyeccion psiquica", "nivel de via", "nivel de magia",
+    "convocar", "dominar", "atar", "desconvocar", "convocatoria",
+    "potencial", "potencial psiquico", "cv libres", "cvs libres", "innatos",
+    "disciplinas psiquicas", "poderes psiquicos",
     "puntos de ki", "acumulaciones", "habilidades del ki", "habilidades de ki",
-    "tecnicas", "técnicas", "resistencias", "ejemplo", "ver", "nota",
-    "atributos", "caracteristicas", "características", "cv",
-    "modo de empleo", "armas",
+    "tecnicas", "tecnicas de ki", "resistencias", "ejemplo", "ver", "nota",
+    "atributos", "caracteristicas", "cv", "cm", "efectos", "efecto", "desventajas",
+    "modo de empleo", "medi regeneracion",
+    "brazo derecho espada turno", "brazo izquierdo escudo turno",
+    "pierna derecha e izquierda turno",
 }
 
-MODUS_HEADING_RE = re.compile(r"^(?:Modus\s+[Oo]perandi|MODUS\s+OPERANDI)\b\s*:?\s*(.*)$", re.S)
-KNOWLEDGE_HEADING_RE = re.compile(r"^(Conocimiento\s+(?:Básico|Basico|Intermedio|Avanzado))\b\s*:?\s*(.*)$", re.S)
+MODUS_LINE_RE = re.compile(r"^(?:MODUS\s*[Oo]PERANDI|Modus\s*[Oo]perandi)\s*:?\s*(.*)$", re.I)
+STAT_CONT_RE = re.compile(
+    r"^(?:"
+    r"RF\s|RM\s|RP\s|RV\s|RE\s|"
+    r"Telequinesis\s*:|Telepat[íi]a\s*:|Piroquinesis\s*:|Crioquinesis\s*:|Electroquinesis\s*:|Clarividencia\s*:|Energ[íi]a\s*:|Luz\s*:|Oscuridad\s*:|"
+    r"Incremento\s+F[íi]sico\s*:|Sentidos\s*:|"
+    r"Atletismo\s+\d|Acrobacias\s+\d|Advertir\s+\d|Buscar\s+\d|Rastrear\s+\d|Sigilo\s+\d|Ocultarse\s+\d|Intimidar\s+\d|Historia\s+\d|Ocultismo\s+\d|Saltar\s+\d|Trepar\s+\d|Nadar\s+\d|Proezas?\s+de\s+[Ff]uerza\s+\d|Resistir\s+el\s+[Dd]olor\s+\d|Ciencia\s+\d|T[áa]ctica\s+\d|Memorizar\s+\d|Venenos\s+\d|Persuasi[óo]n\s+\d|Tasaci[óo]n\s+\d|Frialdad\s+\d|Liderazgo\s+\d|Truco\s+de\s+[Mm]anos\s+\d|"
+    r"Aguante\s+\d|Compostura\s+\d|Suerte\s+\d|Cerrajer[íi]a\s+\d|Forja\s+\d|Navegaci[óo]n\s+\d|Animales\s+\d|Valoraci[óo]n\s+m[áa]gica\s+\d|"
+    r"\d+\s+(?:FIL|CON|PEN|CAL|ELE|FRI|ENE)\b|"
+    r"\+\d+\s+CV\b|"
+    r"AGI\s+\d+\s+DES\s+\d+|"
+    r"FUE\s+\d+\s+DES\s+\d+|"
+    r"CON\s+\d+\s+POD\s+\d+|"
+    r"Nivel\s*:\s*\d|"
+    r"CM\s*:\s*\d|"
+    r"Habilidades?\s+Secundarias|"
+    r"Acumulaci[óo]n\s+de\s+Ki|"
+    r"Ki\s*:\s*Fue\b|Fue\s+\d+\s+Des\s+\d+\s+Agi\s+\d+"
+    r")",
+    re.I,
+)
 
 
-def is_stat_block_text(text: str) -> bool:
-    t = text.strip()
-    if STAT_START_RE.match(t):
-        return True
-    # Bloque corto lleno de valores de atributos / resistencias / valores numéricos
-    if re.search(r"\bFue\s*:\s*\d|\bAgi\s*:\s*\d|\bRF\s+(?:\d+|-)\s+RM\s+(?:\d+|-)", t, re.I):
-        return True
-    if re.search(r"\bNivel\s*:\s*\d+\b", t) and re.search(r"Puntos?\s+de\s+Vida\s*:", t, re.I):
-        return True
-    if re.search(r"Tamaño\s*:\s*\d+", t, re.I) and re.search(r"Regeneraci[óo]n\s*:", t, re.I):
-        return True
-    if t.startswith("Las habilidades secundarias en cursiva"):
-        return True
-    if re.search(r"\bMedi(?:o)?\s+Regeneraci[óo]n\b|\bCansancio\s*:\s*Incansable", t, re.I):
-        return True
-    return False
+def parse_lines_to_lore(lines: list[LineItem], creature_name: str = "") -> dict[str, Any]:
+    """Convierte una secuencia limpia de LineItem en {descripcion, modusOperandi, habilidades}."""
+    if not lines:
+        return {"descripcion": "", "modusOperandi": "", "habilidades": []}
 
+    # 1. Filtrar líneas del bloque de estadísticas con una máquina de estados clara
+    kept: list[LineItem] = []
+    in_stat = False
+    in_ki_tech_stat = False
+    saw_sec_in_stat = False
+    saw_body_prose = False
+    nn = norm(creature_name)
+    base_name = norm(re.sub(r"\([^)]*\)", "", creature_name)).split(",")[0] if creature_name else ""
 
-def looks_like_section_heading(text: str) -> bool:
-    t = fix_text(text)
-    if not t or len(t) > 55 or t.endswith(".") or ":" in t:
-        return False
-    words = t.split()
-    if len(words) > 7:
-        return False
-    # Solo títulos capitalizados cortos o mayúsculas
-    if t.isupper() and len(t) >= 4:
-        return True
-    return False
+    for idx, ln in enumerate(lines):
+        t = ln.text.strip()
+        if not t:
+            continue
 
+        # Cortar capítulo II al final de Zopo o inicio de otro capítulo
+        if re.match(r"^Cap[íi]tulo\s+(?:[IVX]+|\d+)\b", t, re.I):
+            break
 
-def parse_creature_blocks(blocks: list[str], creature_name: str = "") -> dict[str, Any]:
-    """Convierte una secuencia ordenada de bloques de texto en {descripcion, modusOperandi, habilidades}."""
+        # Detectar inicio de bloque de estadísticas
+        if re.match(r"^(?:Nivel|Nivell)\s*:\s*\d+", t, re.I) or (
+            re.search(r"Puntos?\s+de\s+Vida\s*:", t, re.I) and re.search(r"\d", t)
+        ) or (
+            re.search(r"\bCategor[íi]a\s*:", t, re.I) and re.search(r"\b(?:Entre\s+Mundos|Natural|[ÁA]nima|Creaci[óo]n)\b", t, re.I)
+        ) or (
+            re.match(r"^5\s+Categor[íi]a\s*:", t, re.I)
+        ):
+            in_stat = True
+            saw_sec_in_stat = False
+            continue
+
+        # Si estamos dentro de una técnica de Ki (stats tipo CM/Nivel/AGI/Efectos/Desventajas)
+        if in_ki_tech_stat:
+            if re.match(r"^(?:CM|Nivel|AGI|DES|FUE|CON|POD|VOL|INT|PER|Efectos?|Desventajas?)\b", t, re.I):
+                continue
+            if re.search(r"\b(?:AGI|DES|FUE|CON|POD)\s+\d", t):
+                continue
+            # Salir cuando aparezca un párrafo normal largo o un nuevo encabezado
+            if len(t) > 55 and not t.startswith("+") and not re.search(r"\bCM\b|\bNivel:\s*\d", t):
+                in_ki_tech_stat = False
+            else:
+                continue
+
+        if in_stat:
+            # Si aparece "Modus Operandi" se sale inmediatamente del bloque de estadísticas
+            if MODUS_LINE_RE.match(t) and len(t) <= 30:
+                in_stat = False
+                kept.append(ln)
+                continue
+            # Detectar línea de Habilidades Secundarias (suele ser la última del stat block)
+            if re.match(r"^Habilidades?\s+[Ss]ecundarias\s*:", t, re.I):
+                saw_sec_in_stat = True
+                continue
+            # Saltar líneas explícitas de estadísticas
+            if STAT_KEY_START_RE.match(t) or STAT_CONT_RE.match(t):
+                continue
+            if re.search(r"\bRF\s+(?:\d+|-)\s+RM\s+(?:\d+|-)|\bFue:\s*\d|\bDes:\s*\d|\bTam[aá]ño:\s*\d|\bRegeneraci[óo]n:\s*\d|\bTipo\s+de\s+movimiento:\s*\d|\bCansancio:\s*Incansable|\bMedi(?:o)?\s+Regeneraci[óo]n", t, re.I):
+                continue
+            if saw_sec_in_stat:
+                # Las continuaciones de Habilidades Secundarias suelen tener números seguidos de comas/puntos
+                if re.search(r"\b\d{2,3}(?:[,.)\s]|$)", t) and ("," in t or re.fullmatch(r"[\w\sáéíóúñÁÉÍÓÚÑ()\d,./+-]+", t)) and len(re.findall(r"\b\d{2,3}\b", t)) >= 1:
+                    if not re.search(r"\b(?:es|son|est[áa]|esta|tienen|puede|pueden|cuando|aunque|entre|como|pero|sin|una|unos|las|los)\b", t, re.I):
+                        continue
+                # También filtrar continuaciones cortas que terminan en número + punto (ej. "Ocultarse 40.")
+                if len(t) <= 55 and re.search(r"\d+\s*(?:\([^)]+\))?\.?$", t) and "," not in t and not re.search(r"\b(?:metros|años|asaltos|niveles|días|turnos)\b", t, re.I):
+                    continue
+                # Si llegamos a prosa real o a un título de habilidad real -> salir del stat block!
+                in_stat = False
+                kept.append(ln)
+                continue
+            else:
+                # Aún no hemos visto Habilidades Secundarias; seguir saltando continuaciones del stat block
+                # (ej. Poderes, Armas, TA, Disciplinas, Habilidades esenciales, etc.)
+                # PERO salir si vemos claramente prosa narrativa (ej. frase larga sin palabras clave de stat block,
+                # o cita empezando por “)
+                if not re.search(r"\b(?:Armas?|Poderes|Esenciales|Disciplinas|Innatos|Secundarias|Natural|FIL|CON|PEN|CAL|ELE|FRI|ENE|RF|RM|RP|RV|RE|ACT|Zeon|TA|CV|Nivel|Clase|Daño|Turno|Habilidad|Inhumanidad|Exenci[óo]n|Barrera\s+de\s+daño|Daña\s+energ[íi]a|Armadura\s+f[íi]sica|Caracter[íi]sticas|Inmunidad|Necesidad\s+extrema|Sin\s+inconsciencia|Ambidiestr|Despedazador|C[úu]pula\s+destr|Presa\s+\d|Cr[íi]tico\s+incrementado|Llamar\s+el\s+rayo|Angurolax|Otra\s+Existencia|Aura\s+de\s+Vac[íi]o|Absorci[óo]n)\b", t, re.I) and (
+                    (t.startswith(("“", '"')) and len(t) > 38)
+                    or (len(t) > 48 and t[0].isupper() and re.search(r"\b(?:son|es|se|que|una|uno|estos|estas|para|como|con|por|sus|fue|era|esta|este|todo|si|no|cuando|aunque|existe)\b", t, re.I))
+                    or (ln.first_bold and ln.bold_prefix and norm(ln.bold_prefix) not in NON_ABILITY_TITLES and ":" in t and len(t) > 55)
+                ):
+                    in_stat = False
+                    kept.append(ln)
+                    continue
+                # También salir en casos de líneas de Ki stats tras "Habilidades de Ki"
+                continue
+
+        # Saltar líneas sueltas de técnicas de Ki (ej. "CM: 30 AGI 5 DES 6 POD 6 Efectos:")
+        if re.match(r"^(?:Nivel:\s*\d+\s+CM:|CM:\s*\d+|Efectos?:|Desventajas?:)", t, re.I) and len(t) < 95:
+            in_ki_tech_stat = True
+            continue
+        if re.match(r"^(?:AGI|DES|FUE|CON|POD)\s+\d+\s+(?:AGI|DES|FUE|CON|POD)\s+\d+", t):
+            continue
+        if re.match(r"^Puntos?\s+de\s+Ki\b|^Fue\s+\d+\s+Des\s+\d+\s+Agi\s+\d+|^Acumulaci[óo]n\s+de\s+Ki|^Habilidades\s*:\s*Uso\s+del\s+Ki|^Habilidades\s*:\s*.*Control\s+del\s+Ki", t, re.I):
+            continue
+        if not saw_body_prose and re.search(r"^(?:Inhumanidad|Zen\.?|Erudici[óo]n|Despedazador|Caracter[íi]sticas\s+F[íi]sicas|Cr[íi]tico\s+incrementado|Presa\s+\d|C[úu]pula\s+destr|Barrera\s+de\s+daño)", t, re.I):
+            continue
+        if re.match(r"^(?:a\s+La\s+M[áa]quina,\s+o\s+bien\s+al\s+poder\s+de\s+Pretoriano|mant[ie]ene?\s+los\s+poderes\s+ps[íi]quicos\s+innatos)", t, re.I):
+            continue
+        if re.match(r"^Las\s+puntuaciones\s+que\s+aparecen\s+entre\s+par[ée]ntesis", t, re.I):
+            continue
+        if re.match(r"^TH\s*E$", t):
+            continue
+        if re.match(r"^Brazo\s+Derecho\b|^Brazo\s+Izquierdo\b|^Pierna\s+Derecha\b|^Cabeza\s+Turno\b", t, re.I):
+            continue
+        # Saltar subtítulos de criatura ANTES del primer párrafo narrativo (solo si NO llevan punto en medio de una frase!)
+        if not saw_body_prose and len(t) <= 68 and "." not in t and not t.endswith(("!", "?", "”", '"', ":")) and not t.startswith(("“", '"')):
+            if (
+                re.search(r"^(?:La\s+M[áa]quina|Varna|Elemental|Alto\s+Elemental|lto\s+Elemental|No\s+[Mm]uerto|G[óo]lem|olem|Marioneta|Noth$|Sierpe|ierpe|Drag[óo]n|Esp[íi]ritu|sp[íi]ritu|Demonio|Araña|raña|Cad[áa]ver|ad[áa]ver|Engendro|Ogro|Quimera|uimera|Calamidad|Aberraci[óo]n|berraci[óo]n|Trampa|Pretoriano|retoriano|Caballero|aballero|Esqueleto|squeleto|Último|l\s+Último|Señor\s+del\s+Infinito|Simiente|Pretor|Fragmento|Hijo\s+Oscuro|Gate\s+of|Puerta\s+del|Sombra\s+de\s+Omega|a\s+Sombra\s+de|Guardi[áa]n\s+Infernal)", t, re.I)
+                or (len(t) <= 38 and t[0].islower() and ln.max_size >= 10.0)
+            ):
+                continue
+        if len(t) >= 55 and re.search(r"\b(?:es|son|se|que|una|uno|los|las|estos|estas|para|como|entre|pero|su|sus)\b", t, re.I):
+            saw_body_prose = True
+        # Saltar subtítulos de criatura / encabezados repetidos (muy cortos sin punto final)
+        if len(t) <= 65 and not t.endswith((".", "!", "?", "”", '"')) and not t.endswith(":"):
+            nt = norm(t)
+            sq = squash(t)
+            if (nn and (nt == nn or sq == squash(nn))) or (base_name and len(base_name) >= 4 and nt == base_name):
+                continue
+            if re.match(r"^(?:La\s+M[áa]quina\s*\(|Elemental\s+(?:Menor|Mayor|Superior)|No\s+[Mm]uerto|G[óo]lem\s+|Marioneta$|Noth$|Sierpe$|Drag[óo]n$|Esp[íi]ritu\s+|Demonio\s+|El\s+Señor\s+del\s+Infinito$|El\s+Último\s+Ser$|La\s+Simiente\s+del\s+Mundo$|Pretor\s+de\s+la\s+No\s+Vida$|Golem\s+Definitivo|Golem\s+Superior|Espiral\s+de\s+Dualidad$|El\s+Fragmento\s+del\s+Mundo$|Hijo\s+Oscuro|Gate\s+of\s+Memories|La\s+Puerta\s+del\s+Infierno|Poderes\s+Especiales$|Habilidades\s+Especiales$|Técnicas\s+de\s+Ki$|Ki$|Araña\s+Ps[íi]quica$|Cad[áa]ver\s+Animado$|Engendro\s+del\s+Dolor$|Ogro\s+de\s+la\s+Desesperaci[óo]n$|Alto\s+Elemental|Quimera\s+No\s+Muerta$|La\s+Calamidad\s+del\s+Desierto$|Sierpes?\s+del\s+Desierto$|Aberraci[óo]n\s+no\s+Muerta|Trampa\s+Voladora$|Golem\s+Animado$|El\s+Hijo\s+Oscuro)", t, re.I):
+                continue
+            if re.match(r"^(?:Menor|Mayor|Antiguo|Obrera|Guerrera|Arcano|Principado|Potestas|Superiores?)$", t, re.I):
+                continue
+            if re.match(r"^[A-ZÁÉÍÓÚÜÑ\s,'-]{5,}$", t) and len(t.split()) <= 6:
+                # Encabezado decorativo en mayúsculas (ej. "MALEKITH, PRINCE OF CROWS", "DRUAGA, EL CAÍDO", "NASCAL")
+                continue
+
+        # Quitar líneas huérfanas de números/daño o firmas residuales de stat block
+        if re.match(r"^año\s+equivalente\s+al\s+nivel\s+de\s+fracaso\)\.?$", t, re.I):
+            continue
+        if re.match(r"^,?\s*Resistencia\s+al\s+Cansancio\.?\s*Poderes\s*:", t, re.I):
+            continue
+        if re.match(r"^Clases\s+de\s+drag[óo]n$", t, re.I):
+            continue
+        if STAT_KEY_START_RE.match(t) and norm(t.split(":", 1)[0]) in NON_ABILITY_TITLES:
+            continue
+
+        kept.append(ln)
+
+    # 2. Agrupar líneas limpias en bloques lógicos: descripcion | modusOperandi | habilidades
     desc_paras: list[str] = []
     modus_paras: list[str] = []
     abilities: list[dict[str, str]] = []
+    mode = "desc"  # "desc" | "modus" | "ability"
 
-    mode = "desc"  # "desc" | "modus" | "abilities"
-    last_ability_title: str | None = None
-    norm_name = norm(creature_name)
-
-    for raw in blocks:
-        raw = raw.strip()
-        if not raw:
-            continue
-        # Ignorar el título exacto repetido o subtítulo de una sola línea junto al stat block
-        cleaned_check = fix_text(raw)
-        if not cleaned_check:
-            continue
-        if len(cleaned_check) <= 3:
-            continue
-        # Separar bloques donde "Modus Operandi" está pegado al inicio con salto de línea
-        lines = [ln.strip() for ln in raw.splitlines() if ln.strip()]
-        if not lines:
-            continue
-
-        # Si el primer renglón es "Modus Operandi", cambiar modo
-        first_ln = lines[0]
-        m_mod = MODUS_HEADING_RE.match(raw)
-        if m_mod and len(first_ln) <= 22:
-            mode = "modus"
-            rest = m_mod.group(1).strip()
-            if rest and not is_stat_block_text(rest):
-                modus_paras.append(fix_text(rest))
-            continue
-
-        # Si es una línea con "Modus Operandi" en medio del texto (raro)
-        if re.match(r"^Modus\s+[Oo]perandi\s*$", first_ln, re.I):
-            mode = "modus"
-            rest = "\n".join(lines[1:]).strip()
-            if rest and not is_stat_block_text(rest):
-                modus_paras.append(fix_text(rest))
-            continue
-
-        # Ignorar bloques que son claramente encabezados del bloque de estadísticas
-        if is_stat_block_text(raw):
-            # Algunas veces un bloque de Habilidades Secundarias tiene pegado un párrafo de lore abajo
-            # Si contiene líneas claras después de un punto final largo, descartar sólo la primera parte si hay >250 chars
-            continue
-
-        # Ignorar el título del ser si aparece solo
-        norm_check = norm(cleaned_check)
-        if norm_name and (norm_check == norm_name or (len(cleaned_check) < 42 and norm_check in norm_name and len(norm_check) >= 5)):
-            continue
-        # Ignorar subtítulos cortos de tipo justo bajo el nombre
-        if len(cleaned_check) <= 45 and re.match(r"^(?:Elemental|Demonio|No\s+Muerto|Esp[íi]ritu|G[óo]lem|Criatura|La\s+M[áa]quina|Varna|Drag[óo]n|Sierpe|Marioneta|Noth|Ser\s+de)\b", cleaned_check, re.I) and not cleaned_check.endswith("."):
-            continue
-        # Ignorar encabezados en mayúsculas tipo "ARMONIAS..." o "MODUS OPERANDI"
-        if re.match(r"^MODUS\s+OPERANDI$", cleaned_check, re.I):
-            mode = "modus"
-            continue
-
-        # Bloques "Conocimiento Básico/Intermedio/Avanzado" (La Máquina - Varna)
-        m_kn = KNOWLEDGE_HEADING_RE.match(cleaned_check)
-        if m_kn:
-            titulo = m_kn.group(1).strip()
-            cuerpo = m_kn.group(2).strip()
-            if cuerpo:
-                abilities.append({"titulo": titulo, "texto": cuerpo})
-                mode = "abilities"
-            continue
-
-        # Solo título de habilidad sin cuerpo (ej. "Flecha Eléctrica:") -> guardar para unir con el siguiente bloque
-        if cleaned_check.endswith(":") and len(cleaned_check) <= 60 and "\n" not in raw:
-            cand = cleaned_check[:-1].strip()
-            if norm(cand) not in NON_ABILITY_TITLES and len(cand) >= 2:
-                last_ability_title = cand
-                continue
-
-        # Si tenemos un título de habilidad pendiente del bloque anterior
-        if last_ability_title is not None:
-            # Quitar el propio título repetido al inicio del texto si viene duplicado (ej. Bestiario p.181)
-            body_clean = re.sub(
-                rf"^{re.escape(last_ability_title)}\s*:\s*",
-                "",
-                cleaned_check,
-                flags=re.I,
-            ).strip()
-            # También quitar variante con tilde/errata parecida (ej. "Cuerpo Contruido:" vs "Cuerpo Construido")
-            if body_clean == cleaned_check and ":" in cleaned_check[: len(last_ability_title) + 12]:
-                head, tail = cleaned_check.split(":", 1)
-                if len(head) <= len(last_ability_title) + 8 and norm(head)[:6] == norm(last_ability_title)[:6]:
-                    body_clean = tail.strip()
-            if body_clean and not is_stat_block_text(body_clean):
-                abilities.append({"titulo": last_ability_title, "texto": body_clean})
-            last_ability_title = None
-            mode = "abilities"
-            continue
-
-        # Ignorar encabezados sueltos tipo "Poderes Especiales"
-        if looks_like_section_heading(cleaned_check):
-            continue
-
-        # Cortar si aparece una referencia/encabezado a otro capítulo (ej. Zopo -> Capítulo 2)
-        cleaned_check = re.split(r"\s+Cap[íi]tulo\s+\d+\b", cleaned_check, maxsplit=1)[0].strip()
-        if not cleaned_check:
-            break
-
-        # Ignorar si empieza con "Capítulo 2" (corte de capítulo al final de Zopo)
-        if re.match(r"^Cap[íi]tulo\s+\d+\b", cleaned_check, re.I):
-            break
-
-        # Detectar "Nombre de habilidad: texto..." (puede tener múltiples en un bloque? normalmente 1)
-        m_ab = ABILITY_PREFIX_RE.match(cleaned_check)
-        if m_ab:
-            title = m_ab.group(1).strip()
-            body = m_ab.group(2).strip()
-            title_norm = norm(title)
-            word_count = len(title.split())
-            # Filtrar falsos positivos (claves de stat, frases largas, citas)
-            is_valid_title = (
-                title_norm not in NON_ABILITY_TITLES
-                and not title_norm.startswith("nivel ")
-                and not title_norm.startswith("hab ")
-                and not title_norm.startswith("habilidad")
-                and not title_norm.startswith("poderes")
-                and not title_norm.startswith("arma ")
-                and not title_norm.startswith("coste ")
-                and not title_norm.startswith("ejemplo")
-                and not title_norm.startswith("dano")
-                and not title_norm.startswith("nota ")
-                and word_count <= 7
-                and len(body) >= 18
-                and not title.startswith("“")
-                and not title.startswith('"')
-                and not re.search(r"\d{3}", title)
-            )
-            # Algunas habilidades como "Habilidades naturales" o "Armas" sí interesan si tienen texto largo en Modus/Abilities
-            if title_norm in ("armas", "habilidades de combate", "poderes naturales") and len(body) >= 40:
-                is_valid_title = True
-            if is_valid_title:
-                # Si el texto es realmente la descripción de una habilidad/poder
-                abilities.append({"titulo": title, "texto": body})
-                mode = "abilities"
-                continue
-
-        # Si el párrafo es muy corto y parece una etiqueta o pie de figura, omitir
-        if len(cleaned_check) < 28:
-            continue
-        # Ignorar líneas de tablas residuales (ej. "0 0 3 0 0 4" o "50 100 150")
-        digit_ratio = sum(ch.isdigit() for ch in cleaned_check) / max(1, len(cleaned_check))
-        if digit_ratio > 0.35:
-            continue
-
-        # Descartar fragmentos de stat blocks que no coincidieron con STAT_START_RE
-        if re.search(r"\b(?:FIL|CON|PEN|CAL|ELE|FRI|ENE)\b.*\bTA\b|\bRF\s+\d+\s+RM\s+\d+", cleaned_check):
-            continue
-
-        # Clasificar párrafo
+    def append_to_current(text_piece: str, is_new_para: bool) -> None:
+        nonlocal mode
+        text_piece = text_piece.strip()
+        if not text_piece:
+            return
         if mode == "modus":
-            # Si después de Modus Operandi hay una continuación corta o párrafo táctico
-            if len(modus_paras) < 4:
-                modus_paras.append(cleaned_check)
+            if modus_paras and not is_new_para:
+                modus_paras[-1] = join_smart(modus_paras[-1], text_piece)
+            elif modus_paras and modus_paras[-1][-1] not in ".!?:;”\"')":
+                modus_paras[-1] = join_smart(modus_paras[-1], text_piece)
             else:
-                desc_paras.append(cleaned_check)
-        elif mode == "abilities" and abilities:
-            # Continuación del texto de la última habilidad (si no empieza como un párrafo narrativo independiente largo tras varias habilidades)
-            abilities[-1]["texto"] = f"{abilities[-1]['texto']} {cleaned_check}".strip()
+                modus_paras.append(text_piece)
+        elif mode == "ability" and abilities:
+            if not is_new_para or abilities[-1]["texto"][-1:] not in ".!?:;”\"')":
+                abilities[-1]["texto"] = join_smart(abilities[-1]["texto"], text_piece)
+            else:
+                # Si es un párrafo nuevo después de una habilidad que ya terminó en punto,
+                # comprobar si es continuación de esa habilidad o si volvemos a desc (ej. cita/nota larga)
+                abilities[-1]["texto"] = f"{abilities[-1]['texto']} {text_piece}".strip()
         else:
-            desc_paras.append(cleaned_check)
+            if desc_paras and not is_new_para:
+                desc_paras[-1] = join_smart(desc_paras[-1], text_piece)
+            elif desc_paras and desc_paras[-1][-1] not in ".!?:;”\"')":
+                desc_paras[-1] = join_smart(desc_paras[-1], text_piece)
+            else:
+                desc_paras.append(text_piece)
 
-    # Deduplicar habilidades exactas (ej. Bestiario p.182 repite "Cuerpo Construido")
-    seen_ab: set[str] = set()
-    dedup_abilities: list[dict[str, str]] = []
-    for ab in abilities:
-        key = norm(ab["titulo"])
-        if key in seen_ab:
+    def join_smart(a: str, b: str) -> str:
+        if not a:
+            return b
+        if a.endswith("-") and len(a) >= 2 and a[-2].isalpha() and b[0].islower():
+            return a[:-1] + b
+        return f"{a} {b}"
+
+    prev_ln: LineItem | None = None
+    col_left_x: dict[tuple[int, int], float] = {}
+    for ln in kept:
+        key = (ln.page, ln.col)
+        col_left_x[key] = min(col_left_x.get(key, 9999.0), ln.x0)
+
+    pending_ability_title: str | None = None
+
+    for ln in kept:
+        t = ln.text.strip()
+        if not t:
             continue
-        seen_ab.add(key)
-        # Limpiar posible basura residual al final si es extremadamente corta
-        if len(ab["texto"]) >= 12:
-            dedup_abilities.append(ab)
 
-    # Quitar encabezado inicial si solo repite el nombre (incl. capitular espaciada "M ARIONETAS", "D r a g ó n") + subtítulo
-    while desc_paras:
-        first_p = desc_paras[0]
-        # Quitar encabezado inicial si solo repite el nombre (incl. capitular espaciada "M ARIONETAS", "D r a g ó n") + subtítulo
-        if len(first_p) <= 75 and not first_p.endswith(".") and not first_p.endswith("”") and not first_p.endswith('"'):
-            nfp = norm(first_p)
-            nfp_sq = re.sub(r"\s+", "", nfp)
-            nn_sq = re.sub(r"\s+", "", norm_name)
-            base_sq = re.sub(r"\s+", "", norm(re.sub(r"\([^)]*\)", "", creature_name)).split(",")[0] if creature_name else "")
-            if (
-                (nn_sq and (nn_sq in nfp_sq or nfp_sq in nn_sq))
-                or (base_sq and len(base_sq) >= 4 and (base_sq in nfp_sq or base_sq[:6] in nfp_sq))
-                or re.match(r"^[A-ZÁÉÍÓÚÜÑ]\s+[A-ZÁÉÍÓÚÜÑ]{3,}", first_p)
-            ):
-                desc_paras.pop(0)
+        # Detectar "Modus Operandi" (incluso en líneas que no se cerraron por un título suelto previo)
+        m_mod = MODUS_LINE_RE.match(t)
+        if m_mod and (len(t) <= 32 or ln.all_bold or ln.first_bold):
+            mode = "modus"
+            pending_ability_title = None
+            rest = m_mod.group(1).strip()
+            if rest:
+                modus_paras.append(rest)
+            prev_ln = ln
+            continue
+        # También detectar si "Modus Operandi" es el último fragmento de una línea en mayúsculas
+        if squash(t) == "modusoperandi":
+            mode = "modus"
+            pending_ability_title = None
+            prev_ln = ln
+            continue
+
+        # Detectar salto de párrafo por gap vertical, cambio de columna o sangría
+        is_new_col = prev_ln is not None and (ln.page != prev_ln.page or ln.col != prev_ln.col)
+        is_indented = (ln.x0 - col_left_x.get((ln.page, ln.col), ln.x0)) >= 8.0
+        line_h = max(8.0, ln.y1 - ln.y0)
+        is_big_gap = prev_ln is not None and not is_new_col and ln.gap_before > line_h * 0.55
+        prev_ended = prev_ln is not None and prev_ln.text.strip()[-1:] in ".!?”\"')"
+        is_new_para = (prev_ln is None) or is_big_gap or (is_indented and prev_ended) or (is_new_col and prev_ended)
+
+        # Descartar si la línea es exactamente "Conocimientos de Dravenor"
+        if squash(t) == "conocimientosdedravenor":
+            prev_ln = ln
+            continue
+
+        # Conocimiento Genérico / Básico / Intermedio / Avanzado (Varna)
+        m_kn = re.match(r"^(Conocimiento\s+(?:Genérico|Generico|Básico|Basico|Intermedio|Avanzado))\b\s*:?\s*(.*)$", t, re.I)
+        if m_kn and (ln.all_bold or ln.first_bold or len(t) <= 40 or ":" in t[:32]):
+            pending_ability_title = m_kn.group(1).strip()
+            body = m_kn.group(2).strip()
+            if body:
+                abilities.append({"titulo": pending_ability_title, "texto": body})
+                pending_ability_title = None
+                mode = "ability"
+            prev_ln = ln
+            continue
+
+        # Título de habilidad solo en una línea ("Explosión:")
+        if t.endswith(":") and len(t) <= 58 and (ln.all_bold or ln.first_bold or len(t.split()) <= 6):
+            cand = t[:-1].lstrip("-• ").strip()
+            if norm(cand) not in NON_ABILITY_TITLES and len(cand) >= 2 and not re.search(r"\b(?:Nivel|CM|AGI|DES)\b", cand):
+                pending_ability_title = cand
+                mode = "ability"
+                prev_ln = ln
                 continue
-        break
 
-    # Limitar posibles duplicados y unir párrafos partidos entre columnas/páginas
-    # (ej. "...pertenecen al mundo" + "real ni al espiritual.")
-    def dedup_paras(ps: list[str]) -> str:
+        if pending_ability_title is not None:
+            # Quitar título repetido al inicio si viene duplicado
+            body_clean = re.sub(rf"^{re.escape(pending_ability_title)}\s*:\s*", "", t, flags=re.I).strip()
+            abilities.append({"titulo": pending_ability_title, "texto": body_clean})
+            pending_ability_title = None
+            mode = "ability"
+            prev_ln = ln
+            continue
+
+        # Habilidad con "Título: texto..." al inicio de línea (requiere negrita O patrón claro de habilidad)
+        m_ab = re.match(r"^[-•]?\s*([A-ZÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9'’‘\"()/\-+\s]{1,50}):\s+(.+)$", t)
+        if m_ab:
+            cand_title = m_ab.group(1).strip()
+            cand_body = m_ab.group(2).strip()
+            tn = norm(cand_title)
+            is_bold_title = ln.first_bold and bool(ln.bold_prefix)
+            # Evitar falsos positivos: títulos de estadísticas, técnicas con Nivel/CM, o frases narrativas con ":"
+            looks_valid = (
+                tn not in NON_ABILITY_TITLES
+                and not tn.startswith(("nivel", "hab ", "habilidad", "poderes", "arma ", "coste ", "dano", "nota ", "ejemplo", "agi ", "des ", "fue ", "con ", "pod ", "brazo ", "pierna "))
+                and not re.search(r"\b(?:Nivel|CM|Efectos?)\b|\d{3}", cand_title)
+                and not re.search(r"[.;!?]", cand_title)
+                and len(cand_title.split()) <= 6
+                and len(cand_body) >= 10
+                and (is_bold_title or is_new_para or mode == "ability")
+            )
+            # Caso especial: "Conocimiento..." ya capturado arriba; aceptar "Armas" solo si es negrita
+            if tn == "armas" and not is_bold_title:
+                looks_valid = False
+            # En descripción inicial, exigir negrita o que la línea anterior ya haya cerrado párrafo y no sea una frase
+            if mode == "desc" and not is_bold_title:
+                if len(cand_title.split()) > 4 or re.search(r"\b(?:que|para|como|pero|donde|cuando|aunque|porque)\b", cand_title, re.I):
+                    looks_valid = False
+            if looks_valid:
+                abilities.append({"titulo": cand_title, "texto": cand_body})
+                mode = "ability"
+                prev_ln = ln
+                continue
+
+        # Si estamos en "desc" pero aparece un subtítulo corto en negrita (ej. "Clases de dragón")
+        if ln.all_bold and len(t) <= 45 and not t.endswith(".") and mode != "ability":
+            if re.match(r"^(?:Poderes|Habilidades|Especial|Nota|Conocimiento)", t, re.I):
+                prev_ln = ln
+                continue
+
+        # Añadir texto al bloque activo
+        append_to_current(t, is_new_para=is_new_para)
+        prev_ln = ln
+
+    # 3. Post-procesado y deduplicación
+    def finalize_paras(ps: list[str]) -> str:
         out: list[str] = []
         seen: set[str] = set()
         for p in ps:
-            p = p.strip()
-            if not p:
+            p = clean_inline(p)
+            p = re.sub(r"^[,;.\s]+", "", p).strip()
+            # Quitar pies de imagen/títulos cortos sueltos al final (ej. "Un Al-Djinn y varios Yinnun", "Dron Menor")
+            if len(p) <= 42 and not p.endswith((".", "!", "?", "”", '"')):
+                continue
+            if len(p) < 20:
+                continue
+            # Quitar encabezados de criatura repetidos sin punto al final
+            if re.match(r"^(?:Dron\s+Menor|Kappel,\s+el\s+Hijo\s+Oscuro|Un\s+Al-Djinn\s+y\s+varios\s+Yinnun)", p, re.I) and not p.endswith("."):
                 continue
             k = norm(p)[:80]
             if not k or k in seen:
                 continue
             seen.add(k)
-            if (
-                out
-                and out[-1]
-                and out[-1][-1] not in ".!?:;”\"')"
-                and p[0].islower()
-            ):
-                out[-1] = f"{out[-1]} {p}"
+            # Si el párrafo anterior no terminó en puntuación y este empieza en minúscula, unirlos
+            if out and out[-1][-1] not in ".!?:;”\"')" and p[0].islower():
+                out[-1] = clean_inline(f"{out[-1]} {p}")
             else:
                 out.append(p)
         return "\n\n".join(out)
 
-    # También limpiar cualquier prefijo duplicado dentro de las habilidades
-    for ab in dedup_abilities:
-        ab["texto"] = re.sub(
-            rf"^{re.escape(ab['titulo'])}\s*:\s*",
-            "",
-            ab["texto"],
-            flags=re.I,
-        ).strip()
-        # Quitar "Puntos de Vida: ..." residual si se coló al final de una habilidad
-        ab["texto"] = re.split(r"\s+(?:Nivel:\s*\d+|Puntos?\s+de\s+Vida:\s*\d)", ab["texto"], maxsplit=1)[0].strip()
+    dedup_habs: list[dict[str, str]] = []
+    seen_h: set[str] = set()
+    for h in abilities:
+        ti = clean_inline(h["titulo"]).lstrip("-• ").strip()
+        tx = clean_inline(h["texto"])
+        # Quitar prefijo repetido
+        tx = re.sub(rf"^{re.escape(ti)}\s*:\s*", "", tx, flags=re.I).strip()
+        # Quitar cola de otro stat block o banner de Dravenor / título siguiente si se hubiera colado
+        tx = re.split(r"\s+(?:Nivel:\s*\d+|Puntos?\s+de\s+Vida:\s*\d|Habilidades?\s+Secundarias:|Conocimientos\s+de\s+Dravenor)", tx, maxsplit=1)[0].strip()
+        tx = re.sub(r"\s+Co\s*n\s*o\s*c\s*i\s*m\s*i\s*e\s*n\s*t\s*o\s*s\s+d\s*e\s+D\s*r\s*a\s*v\s*e\s*n\s*o\s*r\s*$", "", tx, flags=re.I).strip()
+        tx = re.sub(r"\s+(?:Elhaym|Hecatondies\s+Hecatondies|Marioneta\s+de\s+Ghestal|Dron\s+Menor|Elhaym\s+Los\s+Cuatro\s+Principios|Elementales\s+Los\s+Cuatro\s+Principios)\s*$", "", tx).strip()
+        tk = norm(ti)
+        if not tk or tk in seen_h or tk in NON_ABILITY_TITLES or len(tx) < 15:
+            continue
+        seen_h.add(tk)
+        dedup_habs.append({"titulo": ti, "texto": tx})
 
     return {
-        "descripcion": dedup_paras(desc_paras),
-        "modusOperandi": dedup_paras(modus_paras),
-        "habilidades": dedup_abilities,
+        "descripcion": finalize_paras(desc_paras),
+        "modusOperandi": finalize_paras(modus_paras),
+        "habilidades": dedup_habs,
     }
 
 
-def extract_blocks_from_pages(doc: pymupdf.Document, p_start_1: int, p_end_1: int, landscape_4col: bool = False) -> list[str]:
-    all_blocks: list[str] = []
-    for p in range(p_start_1 - 1, p_end_1):
-        if 0 <= p < len(doc):
-            all_blocks.extend(get_column_blocks(doc[p], landscape_4col=landscape_4col))
-    return all_blocks
+# ---------------------------------------------------------------------------
+# Extractores específicos por fuente
+# ---------------------------------------------------------------------------
 
-
-def split_blocks_by_markers(blocks: list[str], markers: list[tuple[str, str]]) -> dict[str, list[str]]:
-    """Divide una lista de bloques por subsecciones según el orden de aparición de marcadores (key, regex_pattern)."""
-    result: dict[str, list[str]] = {k: [] for k, _ in markers}
-    current_key: str | None = None
-    m_idx = 0
-
-    for blk in blocks:
-        flat = fix_text(blk)
-        nflat = norm(flat)
-        # Comprobar si este bloque inicia el siguiente marcador (ventana de 2 hacia adelante para no atascarse)
-        matched = False
-        for look in range(m_idx, min(len(markers), m_idx + 3)):
-            key, pat = markers[look]
-            if len(flat) <= 95 and re.search(pat, nflat):
-                current_key = key
-                m_idx = look + 1
-                matched = True
+def split_stream_by_markers(lines: list[LineItem], markers: list[tuple[str, Any]]) -> dict[str, list[LineItem]]:
+    """Divide una secuencia continua de LineItem usando predicados ordenados `(key, fn(line, next_lines))`."""
+    positions: list[tuple[int, str]] = []
+    cursor = 0
+    for key, pred in markers:
+        found = -1
+        for i in range(cursor, len(lines)):
+            if pred(lines[i], lines[i + 1 : i + 6]):
+                found = i
                 break
-        if matched:
-            continue
-        if current_key is not None:
-            result[current_key].append(blk)
-    return result
+        if found >= 0:
+            positions.append((found, key))
+            cursor = found + 1
+    out: dict[str, list[LineItem]] = {k: [] for k, _ in markers}
+    for idx, (start, key) in enumerate(positions):
+        end = positions[idx + 1][0] if idx + 1 < len(positions) else len(lines)
+        out[key] = lines[start:end]
+    return out
 
 
-def match_entry_to_toc_section(entry_name: str, toc_items: list[tuple[str, int, int]]) -> tuple[int, int] | None:
-    """Empareja una entrada del JSON con su sección [start_page, end_page] del TOC."""
-    n = norm(entry_name)
-    base = norm(re.sub(r"\([^)]*\)", "", entry_name))
-    base_comma = norm(entry_name.split(",")[0])
-
-    # 1. Exact match
-    for title, s, e in toc_items:
-        nt = norm(title)
-        if nt == n:
-            return (s, e)
-    # 2. Match sin paréntesis o antes de coma
-    for title, s, e in toc_items:
-        nt = norm(title)
-        if nt and (nt == base or nt == base_comma):
-            return (s, e)
-    # 3. Substring robusto
-    for title, s, e in toc_items:
-        nt = norm(title)
-        if len(nt) >= 4 and (nt in n or base in nt):
-            return (s, e)
-    return None
+def is_short_header(ln: LineItem, target: str) -> bool:
+    t = ln.text.strip()
+    if len(t) > 65 or t.endswith("."):
+        return False
+    nt = norm(t)
+    sq = squash(t)
+    tg = norm(target)
+    tsq = squash(target)
+    return nt == tg or sq == tsq or (len(t) <= len(target) + 22 and (nt.startswith(tg + " ") or sq.startswith(tsq)))
 
 
 def build_core_lore(entries: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     doc = pymupdf.open(PDF_CORE)
-    toc = [(title, pg) for lvl, title, pg in doc.get_toc() if lvl == 3 and 320 <= pg <= 334]
-    # Rango de páginas de cada sección del TOC
-    sections: list[tuple[str, int, int]] = []
-    for i, (title, pg) in enumerate(toc):
-        end_pg = toc[i + 1][1] if i + 1 < len(toc) else 334
-        # Si la siguiente sección empieza en una página distinta y no comparte bloque, incluir hasta end_pg - 1
-        # salvo si comparten página (en Core p.320, p.331, p.333 sí comparten!)
-        if end_pg > pg:
-            sections.append((title, pg, end_pg))
-        else:
-            sections.append((title, pg, pg))
-
-    # Agrupar bloques compartidos por página cuando dos criaturas comparten página
-    out: dict[str, dict[str, Any]] = {}
-
-    # Definir rangos exactos de lectura por familia en Core Exxet (pp.320..334)
-    core_pages: dict[str, tuple[int, int, str]] = {
-        "luminaria": (320, 320, "top"),
-        "lagor": (320, 321, "after:lagor"),
-        "nezuacuatil": (321, 322, "after:nezuacuatil"),
-        "sombra": (322, 323, "after:sombra"),
-        "doncella de la luz": (323, 323, "all"),
-        "elementales": (324, 325, "all"),
-        "hecatondies": (326, 326, "all"),
-        "grendel": (327, 327, "all"),
-        "dragon": (328, 329, "all"),
-        "zombi": (329, 330, "after:zombi"),
-        "degollador": (330, 330, "all"),
-        "asagiri": (331, 331, "before:filisnogos"),
-        "filisnogos": (331, 332, "after:filisnogos"),
-        "aberracion": (333, 333, "before:senor de las tinieblas"),
-        "senor de las tinieblas": (333, 334, "after:senor de las tinieblas"),
-    }
-
-    # Extraer bloques de todas las páginas 320..334 con etiqueta de página
-    page_blocks: dict[int, list[str]] = {}
+    stream: list[LineItem] = []
     for p in range(320, 335):
-        page_blocks[p] = get_column_blocks(doc[p - 1], landscape_4col=False)
+        stream.extend(extract_col_lines(doc[p - 1], p, PORTRAIT_BOUNDS))
+    doc.close()
 
-    def find_split(blks: list[str], keyword: str) -> int:
-        nk = norm(keyword)
-        ksquashed = re.sub(r"\s+", "", nk)
-        for idx, b in enumerate(blks):
-            fb = fix_text(b)
-            # Evitar pies de ilustración de una sola palabra como "Sombras"
-            if len(fb) > 85:
-                continue
-            nb = norm(fb)
-            nsquashed = re.sub(r"\s+", "", nb)
-            if nb == nk or nsquashed == ksquashed:
-                return idx
-            # Encabezado con subtítulo: ej. "S o m b r a Elemental Menor de Oscuridad"
-            if (nsquashed.startswith(ksquashed) or nb.startswith(nk)) and len(fb.split()) >= 2:
-                # Comprobar que no es una frase que termina en punto
-                if not fb.endswith("."):
-                    return idx
-        return -1
+    def stat_near(nxt: list[LineItem], pat: str = r"Nivel\s*:\s*\d") -> bool:
+        return any(re.search(pat, x.text, re.I) for x in nxt[:4])
 
-    def find_stat_split(blks: list[str], level_re: str) -> int:
-        for idx, b in enumerate(blks):
-            if re.search(level_re, b, re.I) and re.search(r"Puntos?\s+de\s+Vida\s*:", b, re.I):
-                return idx
-        return -1
+    # Nota: en Core pp. 324-326 los 4 Elementales tienen primero sus 4 stat blocks (p.324)
+    # y DESPUÉS sus 4 descripciones/modus/habilidades individuales (pp.325-326)!
+    markers: list[tuple[str, Any]] = [
+        ("luminaria", lambda ln, nxt: is_short_header(ln, "Luminaria") and ln.page == 320),
+        ("lagor", lambda ln, nxt: is_short_header(ln, "Lagor") and ln.page == 320),
+        ("nezuacuatil", lambda ln, nxt: is_short_header(ln, "Nezuacuatil") and ln.page == 321),
+        ("sombra", lambda ln, nxt: is_short_header(ln, "Sombra") and ln.page == 322 and stat_near(nxt)),
+        ("doncella de la luz", lambda ln, nxt: is_short_header(ln, "Doncella de la Luz") and ln.page == 323),
+        ("elementales_stats", lambda ln, nxt: ln.page == 324 and "Silfo" in ln.text),
+        ("silfo", lambda ln, nxt: ln.page == 325 and is_short_header(ln, "Silfo")),
+        ("efreet", lambda ln, nxt: ln.page == 325 and is_short_header(ln, "Efreet")),
+        ("titan", lambda ln, nxt: ln.page == 325 and is_short_header(ln, "Titán")),
+        ("ondina", lambda ln, nxt: ln.page == 326 and is_short_header(ln, "Ondina")),
+        ("hecatondies", lambda ln, nxt: ln.page == 326 and re.search(r"Nivel\s*:\s*9\b", ln.text) and "25" in ln.text),
+        ("grendel", lambda ln, nxt: ln.page == 327 and is_short_header(ln, "Grendel")),
+        ("dragon", lambda ln, nxt: ln.page == 328 and is_short_header(ln, "Dragón")),
+        ("zombi", lambda ln, nxt: ln.page == 329 and is_short_header(ln, "Zombi")),
+        ("degollador", lambda ln, nxt: ln.page == 330 and is_short_header(ln, "Degollador")),
+        ("asagiri", lambda ln, nxt: ln.page == 331 and is_short_header(ln, "Asagiri")),
+        ("filisnogos", lambda ln, nxt: ln.page == 331 and is_short_header(ln, "Filisnogos")),
+        ("aberracion", lambda ln, nxt: ln.page == 333 and is_short_header(ln, "Aberración") and ln.col == 0),
+        ("senor de las tinieblas", lambda ln, nxt: ln.page == 333 and is_short_header(ln, "Señor de las Tinieblas")),
+    ]
+    split = split_stream_by_markers(stream, markers)
+    parsed = {k: parse_lines_to_lore(v, k) for k, v in split.items() if k != "elementales_stats"}
 
-    # Segmentar las 15 familias limpiamente usando los encabezados o stat blocks reales
-    fam_blocks: dict[str, list[str]] = {}
-    i_lag = find_split(page_blocks[320], "lagor")
-    fam_blocks["luminaria"] = page_blocks[320][:i_lag] if i_lag > 0 else page_blocks[320]
-    i_nez = find_split(page_blocks[321], "nezuacuatil")
-    fam_blocks["lagor"] = (page_blocks[320][i_lag:] if i_lag > 0 else []) + (page_blocks[321][:i_nez] if i_nez > 0 else [])
-    i_som = find_split(page_blocks[322], "sombra")
-    fam_blocks["nezuacuatil"] = (page_blocks[321][i_nez:] if i_nez > 0 else []) + (page_blocks[322][:i_som] if i_som > 0 else [])
-    fam_blocks["sombra"] = page_blocks[322][i_som:] if i_som > 0 else []
-    fam_blocks["doncella de la luz"] = page_blocks[323]
-    fam_blocks["elementales"] = page_blocks[324] + page_blocks[325]
-    fam_blocks["hecatondies"] = page_blocks[326]
-    fam_blocks["grendel"] = page_blocks[327]
-    # p.329: Zombi empieza en su stat block (Nivel: 1, PV: 65 / No muerto)
-    i_zom = find_split(page_blocks[329], "zombi")
-    if i_zom <= 0:
-        i_zom = find_stat_split(page_blocks[329], r"Nivel\s*:\s*1\b")
-    i_deg = find_split(page_blocks[330], "degollador")
-    fam_blocks["dragon"] = page_blocks[328] + (page_blocks[329][:i_zom] if i_zom > 0 else page_blocks[329])
-    fam_blocks["zombi"] = (page_blocks[329][i_zom:] if i_zom > 0 else []) + (page_blocks[330][:i_deg] if i_deg > 0 else [])
-    fam_blocks["degollador"] = page_blocks[330][i_deg:] if i_deg > 0 else page_blocks[330]
-    i_fil = find_split(page_blocks[331], "filisnogos")
-    fam_blocks["asagiri"] = page_blocks[331][:i_fil] if i_fil > 0 else page_blocks[331]
-    fam_blocks["filisnogos"] = (page_blocks[331][i_fil:] if i_fil > 0 else []) + page_blocks[332]
-    i_sen = find_split(page_blocks[333], "senor de las tinieblas")
-    fam_blocks["aberracion"] = page_blocks[333][:i_sen] if i_sen > 0 else page_blocks[333]
-    fam_blocks["senor de las tinieblas"] = (page_blocks[333][i_sen:] if i_sen > 0 else []) + page_blocks[334]
-
-    fam_parsed = {k: parse_creature_blocks(v, k) for k, v in fam_blocks.items()}
-
-    # Para los 4 elementales y los 3 dragones, asignar la familia correspondiente
+    # Comprobar mapeo exacto de cada una de las 20 criaturas de Core Exxet
+    out: dict[str, dict[str, Any]] = {}
     for e in entries:
         ne = norm(e["nombre"])
-        fkey = None
-        if "elemental de" in ne:
-            fkey = "elementales"
+        if ne.startswith("silfo"):
+            key = "silfo"
+        elif ne.startswith("efreet"):
+            key = "efreet"
+        elif ne.startswith("titan"):
+            key = "titan"
+        elif ne.startswith("ondina"):
+            key = "ondina"
         elif ne.startswith("dragon "):
-            fkey = "dragon"
+            key = "dragon"
         else:
-            for k in fam_parsed:
-                if k == ne or k in ne or ne in k:
-                    fkey = k
-                    break
-        if fkey and fkey in fam_parsed:
-            out[e["id"]] = fam_parsed[fkey]
-    doc.close()
+            key = ne
+        if key in parsed:
+            out[e["id"]] = parsed[key]
     return out
 
 
 def build_lqc_lore(entries: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     doc = pymupdf.open(PDF_LQC)
-    # Usar entradas L2 y L3 del capítulo 1 (páginas 8..167)
     raw_toc = [(lvl, title, pg) for lvl, title, pg in doc.get_toc() if 8 <= pg <= 167]
-    # Filtrar contenedores como "Altos Señores Elementales" que solo agrupan sub-entradas L3 en la misma página
+    # Filtrar contenedores
     toc: list[tuple[str, int]] = []
-    for i, (lvl, title, pg) in enumerate(raw_toc):
-        nt = norm(title)
-        if nt in ("altos senores elementales", "termino de juego", "terminos de juego"):
+    for _lvl, title, pg in raw_toc:
+        if norm(title) in ("altos senores elementales", "termino de juego", "terminos de juego"):
             continue
         toc.append((title, pg))
 
-    # Calcular bloques de cada página 8..168 una sola vez
-    page_blocks: dict[int, list[str]] = {}
-    for p in range(8, 169):
-        page_blocks[p] = get_column_blocks(doc[p - 1], landscape_4col=False)
-
-    # Extraer por entrada TOC
-    toc_sections: list[tuple[str, int, int]] = []
-    for i, (title, pg) in enumerate(toc):
-        end_pg = toc[i + 1][1] if i + 1 < len(toc) else 168
-        # Si la siguiente criatura empieza en una página posterior, no incluir la siguiente entera
-        # salvo si queremos recortar por encabezado
-        toc_sections.append((title, pg, end_pg))
-
-    # Construir un diccionario de bloques por título TOC, recortando en páginas compartidas
-    def find_title_idx(blks: list[str], title: str) -> int:
-        nt = norm(title)
-        nsq = re.sub(r"\s+", "", nt)
-        base = norm(re.sub(r"\([^)]*\)", "", title))
-        for idx, b in enumerate(blks):
-            fb = fix_text(b)
-            nb = norm(fb)
-            if len(fb) > 85:
-                continue
-            if nb == nt or (len(base) >= 4 and (nb == base or re.sub(r"\s+", "", nb) == nsq)):
-                return idx
-        # Segundo paso más laxo
-        for idx, b in enumerate(blks):
-            fb = fix_text(b)
-            if len(fb) <= 65 and norm(base) and len(base) >= 5 and norm(fb).startswith(base):
-                return idx
-        return -1
-
-    parsed_by_toc: dict[str, dict[str, Any]] = {}
-    for i, (title, sp, ep) in enumerate(toc_sections):
-        next_title = toc_sections[i + 1][0] if i + 1 < len(toc_sections) else None
-        blks: list[str] = []
-        if sp == ep:
-            # Comparten misma página con la siguiente
-            pb = page_blocks[sp]
-            si = find_title_idx(pb, title)
-            ei = find_title_idx(pb[si + 1:], next_title) if (next_title and si >= 0) else -1
-            if si >= 0 and ei >= 0:
-                blks = pb[si:si + 1 + ei]
-            elif si >= 0:
-                blks = pb[si:]
-            else:
-                blks = pb
-        else:
-            for p in range(sp, ep + 1):
-                pb = page_blocks.get(p, [])
-                if p == sp:
-                    si = find_title_idx(pb, title)
-                    if si >= 0:
-                        # Para la primera criatura de la página, conservar también intro justo antes si es la primera de una página limpia
-                        prev_ep = toc_sections[i - 1][2] if i > 0 else -1
-                        if prev_ep == sp:
-                            blks.extend(pb[si:])
-                        else:
-                            blks.extend(pb)
-                    else:
-                        blks.extend(pb)
-                elif p == ep and next_title:
-                    ei = find_title_idx(pb, next_title)
-                    if ei > 0:
-                        blks.extend(pb[:ei])
-                    # si ei == 0, la siguiente criatura empieza justo arriba de esta página
-                else:
-                    blks.extend(pb)
-        parsed_by_toc[title] = parse_creature_blocks(blks, title)
-
-    toc_lookup = [(t, s, e) for t, s, e in toc_sections]
-    out: dict[str, dict[str, Any]] = {}
-    for e in entries:
-        # Casos especiales por nombre
-        ne = norm(e["nombre"])
-        matched_title: str | None = None
-        # Exacto por nombre
-        for t, _, _ in toc_lookup:
-            if norm(t) == ne:
-                matched_title = t
-                break
-        if matched_title is None:
-            # Sin paréntesis (ej. "Fantasma (Mayor)" -> "Fantasma", "Balzak (Guerrero)" -> "Balzak")
-            base = norm(re.sub(r"\([^)]*\)", "", e["nombre"]))
-            for t, _, _ in toc_lookup:
-                nt = norm(t)
-                if nt == base or nt == norm(e["nombre"].split(",")[0]):
-                    matched_title = t
-                    break
-        if matched_title is None:
-            # Fallback por página más cercana
-            candidates = [(abs(s - e["pagina"]), t) for t, s, _ in toc_lookup if s <= e["pagina"] <= s + 3]
-            if candidates:
-                candidates.sort()
-                # Preferir coincidencia parcial de texto
-                for _, t in candidates:
-                    nt = norm(t)
-                    if nt[:4] in ne or ne[:4] in nt:
-                        matched_title = t
-                        break
-                if matched_title is None:
-                    matched_title = candidates[0][1]
-        if matched_title and matched_title in parsed_by_toc:
-            out[e["id"]] = parsed_by_toc[matched_title]
-
+    stream: list[LineItem] = []
+    for p in range(8, 168):
+        stream.extend(extract_col_lines(doc[p - 1], p, PORTRAIT_BOUNDS))
     doc.close()
+
+    # Crear marcadores precisos usando el TOC + posición real del título/stat-block en la página `pg`
+    def make_toc_pred(title: str, pg: int):
+        nt = norm(title)
+        base = norm(re.sub(r"\([^)]*\)", "", title)).split(",")[0]
+        sq = squash(title)
+        bsq = squash(base)
+
+        def pred(ln: LineItem, nxt: list[LineItem]) -> bool:
+            if abs(ln.page - pg) > 1:
+                return False
+            t = ln.text.strip()
+            if len(t) > 75 or t.endswith("."):
+                return False
+            lnt = norm(t)
+            lsq = squash(t)
+            title_hit = (
+                lnt == nt
+                or lsq == sq
+                or (len(base) >= 4 and (lnt == base or lsq == bsq or lnt.startswith(base + " ")))
+            )
+            if not title_hit:
+                return False
+            # Confirmar que es un encabezado real (fuente grande, negrita o bloque Nivel: en las siguientes 5 líneas)
+            has_stat = any(re.search(r"Nivel\s*:\s*\d+|Puntos?\s+de\s+Vida\s*:", x.text, re.I) for x in nxt[:5])
+            return has_stat or ln.max_size >= 11.5 or ln.all_bold
+        return pred
+
+    markers: list[tuple[str, Any]] = [(title, make_toc_pred(title, pg)) for title, pg in toc]
+    # Reemplazar Omega para obtener las 3 variantes (La Sombra de Omega, Lucifer, Omega)
+    omega_idx = next((i for i, (t, _) in enumerate(markers) if norm(t) == "omega"), None)
+    if omega_idx is not None:
+        markers[omega_idx : omega_idx + 1] = [
+            ("Omega_lore_split", lambda ln, nxt: ln.page == 120 and "El Señor del Infinito" in ln.text),
+        ]
+
+    # Segmentar en orden
+    positions: list[tuple[int, str]] = []
+    cursor = 0
+    for i, (key, pred) in enumerate(markers):
+        found = -1
+        target_pg = toc[i][1] if i < len(toc) else 120
+        for idx in range(cursor, len(stream)):
+            if stream[idx].page > target_pg + 2:
+                break
+            if pred(stream[idx], stream[idx + 1 : idx + 6]):
+                found = idx
+                break
+        if found < 0:
+            # Respaldo: buscar solo el primer Nivel: en la página exacta `target_pg`
+            for idx in range(cursor, len(stream)):
+                if stream[idx].page == target_pg and re.search(r"Nivel\s*:\s*\d+", stream[idx].text, re.I):
+                    # Retroceder hasta 2 líneas si hay título
+                    found = max(cursor, idx - 2)
+                    break
+        if found >= 0:
+            positions.append((found, key))
+            cursor = found + 1
+
+    split: dict[str, list[LineItem]] = {}
+    for i, (st, key) in enumerate(positions):
+        en = positions[i + 1][0] if i + 1 < len(positions) else len(stream)
+        split[key] = stream[st:en]
+
+    # Cortar estrictamente las técnicas/bloques de Omega antes de p.130 si existieran
+    parsed_by_title: dict[str, dict[str, Any]] = {}
+    for key, lns in split.items():
+        if key == "Omega_lore_split":
+            parsed_by_title["Omega"] = parse_lines_to_lore(lns, "Omega")
+        else:
+            parsed_by_title[key] = parse_lines_to_lore(lns, key)
+
+    out: dict[str, dict[str, Any]] = {}
+    toc_names = list(parsed_by_title.keys())
+    for e in entries:
+        ne = norm(e["nombre"])
+        matched: str | None = None
+        if "omega" in ne or ne == "lucifer":
+            matched = "Omega"
+        elif ne.startswith("portador "):
+            matched = "Portador"
+        elif "raziel archetypum" in ne:
+            matched = next((t for t in toc_names if "raziel" in norm(t) and "100" in t), None)
+        else:
+            for t in toc_names:
+                if squash(t) == squash(e["nombre"]):
+                    matched = t
+                    break
+            if matched is None:
+                base = squash(re.sub(r"\([^)]*\)", "", e["nombre"]).split(",")[0])
+                for t in toc_names:
+                    nt = squash(t)
+                    if nt == base:
+                        matched = t
+                        break
+            if matched is None:
+                for t in toc_names:
+                    nt = norm(t)
+                    if len(nt) >= 4 and (nt in ne or ne in nt):
+                        matched = t
+                        break
+        if matched and matched in parsed_by_title:
+            out[e["id"]] = parsed_by_title[matched]
     return out
 
 
 def build_web_lore(entries: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     doc = pymupdf.open(PDF_WEB)
-    all_blks: list[str] = []
+    stream: list[LineItem] = []
     for p in range(7, 13):
         if p - 1 < len(doc):
-            all_blks.extend(get_column_blocks(doc[p - 1], landscape_4col=False))
+            stream.extend(extract_col_lines(doc[p - 1], p, PORTRAIT_BOUNDS))
+    doc.close()
 
-    # Los títulos gráficos de Goul y Karridor no tienen texto; segmentamos por sus bloques de Nivel/PV reales
-    def find_idx(pred) -> int:
-        for i, b in enumerate(all_blks):
-            if pred(b):
-                return i
-        return -1
-
-    i_goul = find_idx(lambda b: re.search(r"Nivel\s*:\s*2\b", b) and re.search(r"no\s+muerto\s+10", b, re.I))
-    i_kar = find_idx(lambda b: re.search(r"Nivel\s*:\s*8\b", b) and re.search(r"no\s+muerto\s+25", b, re.I))
-    i_har = find_idx(lambda b: re.search(r"Nivel\s*:\s*11\b", b) and re.search(r"Puntos?\s+de\s+Vida", b, re.I))
-    if i_har < 0:
-        i_har = find_idx(lambda b: re.search(r"Harekawa", b, re.I) and len(b) < 40)
-    i_gan = find_idx(lambda b: re.search(r"Nivel\s*:\s*10\b", b) and re.search(r"Puntos?\s+de\s+Vida", b, re.I))
-    if i_gan < 0:
-        i_gan = find_idx(lambda b: re.search(r"Gandalfhon", b, re.I) and len(b) < 40)
-
-    bounds = {
-        "goul": (i_goul, i_kar),
-        "karridor": (i_kar, i_har),
-        "harekawa": (i_har, i_gan),
-        "gandalfhon": (i_gan, len(all_blks)),
-    }
+    markers: list[tuple[str, Any]] = [
+        ("goul", lambda ln, nxt: re.search(r"Nivel\s*:\s*2\b", ln.text) and "no muerto 10" in ln.text.lower()),
+        ("karridor", lambda ln, nxt: re.search(r"Nivel\s*:\s*8\b", ln.text) and "no muerto 25" in ln.text.lower()),
+        ("harekawa", lambda ln, nxt: ln.page == 10 and is_short_header(ln, "Harekawa") or (ln.page == 10 and re.search(r"Nivel\s*:\s*11\b", ln.text))),
+        ("gandalfhon", lambda ln, nxt: ln.page == 11 and (is_short_header(ln, "Gandalfhon") or re.search(r"Nivel\s*:\s*10\b", ln.text))),
+    ]
+    split = split_stream_by_markers(stream, markers)
     out: dict[str, dict[str, Any]] = {}
     for e in entries:
         ne = norm(e["nombre"])
-        for k, (s, en) in bounds.items():
-            if k in ne and s >= 0:
-                slice_blks = all_blks[s : en if en > s else len(all_blks)]
-                out[e["id"]] = parse_creature_blocks(slice_blks, e["nombre"])
+        for k, _ in markers:
+            if k in ne:
+                out[e["id"]] = parse_lines_to_lore(split[k], e["nombre"])
                 break
-    doc.close()
     return out
 
 
 def build_extra_lore(entries: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     doc = pymupdf.open(PDF_BESTIARIO)
     out: dict[str, dict[str, Any]] = {}
+    by_id = {e["id"]: e for e in entries}
 
-    # Agrupar por página para manejar páginas compartidas (ej. p.187, p.190, p.193, p.196, p.199, p.200)
-    by_page: dict[int, list[dict[str, Any]]] = {}
-    for e in entries:
-        by_page.setdefault(e["pagina"], []).append(e)
+    page_cache: dict[tuple[int, tuple[int, ...] | None, float, float | None], list[LineItem]] = {}
 
-    # Páginas contiguas de lore extra pertenecientes al ser anterior/actual en el Bestiario
-    extra_lore_pages: dict[int, tuple[list[int], bool]] = {
-        # (páginas_adicionales, usar_despues)
-        184: ([185], True),   # Sello Defensor / lore previo a Ophanim
-        202: ([203], True),   # Malekith
-        215: ([216], True),   # Cangrejo
-        217: ([218], True),   # Colosal
-        220: ([221], True),   # Cascarón
-        227: ([228], True),   # Portador Abisal
-        232: ([233], True),   # Praefectus Claudia Dalca (continuación de historia y habilidades)
+    def collect(slices: list[tuple[int, list[int] | None, float, float | None]]) -> list[LineItem]:
+        lns: list[LineItem] = []
+        for pg, cols, min_y, max_y in slices:
+            ck = (pg, tuple(cols) if cols is not None else None, min_y, max_y)
+            if ck not in page_cache:
+                page = doc[pg - 1]
+                bounds = LANDSCAPE_BOUNDS if page.rect.width > page.rect.height else PORTRAIT_BOUNDS
+                page_cache[ck] = extract_col_lines(page, pg, bounds, selected_cols=cols, min_y=min_y, max_y=max_y)
+            lns.extend(page_cache[ck])
+        return lns
+
+    # Mapa exacto y verificado (página, columnas, min_y, max_y) para pp. 181–210 y Claudia Dalca
+    EXACT_SLICES: dict[str, list[tuple[int, list[int] | None, float, float | None]]] = {
+        "ext-ser-marioneta-de-los-recuerdos": [(181, [0, 2, 3], 0, None)],
+        "ext-ser-marioneta-de-fuego": [(182, [0, 3], 0, None)],
+        "ext-ser-guardian-de-los-recuerdos": [(183, [0, 1], 0, None)],
+        "ext-ser-sello-defensor": [(184, [0, 2], 0, None)],
+        "ext-ser-ophanim": [(184, [3], 0, None), (185, [0, 1, 2, 3], 0, None), (186, [0, 1], 0, None)],
+        "ext-ser-noth-principado": [(184, [3], 0, None), (185, [0, 1, 2, 3], 0, None), (187, [0, 2], 0, None)],
+        "ext-ser-noth-potestas": [(184, [3], 0, None), (185, [0, 1, 2, 3], 0, None), (187, [3], 0, None), (188, [0], 0, None)],
+        "ext-ser-guardian-del-nexo": [(189, [0, 1, 3], 0, None)],
+        "ext-ser-hidra-reina": [(190, [0, 1, 2], 0, None)],
+        "ext-ser-caballero-dorado": [(190, [3], 0, None), (191, [0, 1], 0, None)],
+        "ext-ser-stribog-elemental-de-hielo": [(192, [0, 2, 3], 0, None)],
+        "ext-ser-elemental-basico": [(193, [0, 2], 0, None)],
+        "ext-ser-pesadilla-viviente": [(193, [3], 0, None), (194, [0], 0, None)],
+        "ext-ser-lugubres": [(194, [3], 0, None), (195, [0], 0, None)],
+        "ext-ser-marioneta-de-nascal": [(195, [2], 0, None), (196, [0], 0, None)],
+        "ext-ser-marioneta-de-ghestal": [(195, [2], 0, None), (196, [1], 0, None), (196, [3], 0, 218)],
+        "ext-ser-prototipo-de-nascal": [(197, [0], 0, None)],
+        "ext-ser-totem-guardian": [(198, [0, 2], 0, None)],
+        "ext-ser-dron-menor": [(199, [0, 1, 2], 0, None)],
+        "ext-ser-dron-mayor": [(199, [0, 1, 2], 0, None)],
+        "ext-ser-procasian-menor": [(200, [0, 2, 3], 0, None)],
+        "ext-ser-procasian-mayor-alfa": [(200, [0, 2, 3], 0, None)],
+        "ext-ser-dama-roja": [(201, [0], 0, None)],
+        "ext-ser-malekith-senor-de-las-pesadillas": [(202, [0, 1, 2], 0, None), (203, [0], 0, None)],
+        "ext-ser-druaga-el-caido": [(203, [2], 0, None), (204, [0, 1], 0, None)],
+        "ext-ser-kappel": [(204, [2], 0, None), (205, [0, 1], 0, None)],
+        "ext-ser-nascal-maestro-marionetista": [(205, [2], 0, None), (206, [0, 1], 0, None)],
+        "ext-ser-el-sin-nombre": [(206, [2], 0, None), (207, [0, 1], 0, None)],
+        "ext-ser-avatar-de-baal": [(207, [2, 3], 0, None), (208, [0, 2, 3], 0, None)],
+        "ext-ser-ergo-mundus-el-monstruo-definitivo": [(209, [0, 3], 0, None), (210, [0], 0, None)],
+        "ext-ser-praefectus-claudia-dalca": [(232, [1], 0, None), (233, [0, 1], 0, None)],
     }
 
-    for pg, grp in sorted(by_page.items()):
-        page = doc[pg - 1]
-        is_landscape = page.rect.width > page.rect.height
-        blks = get_column_blocks(page, landscape_4col=is_landscape)
+    for cid, slices in EXACT_SLICES.items():
+        if cid in by_id:
+            out[cid] = parse_lines_to_lore(collect(slices), by_id[cid]["nombre"])
 
-        # En p.232 Praefectus Claudia Dalca ocupa la mitad derecha (x >= 298) y continúa en p.233
-        if pg == 232 and len(grp) == 1:
-            e = grp[0]
-            right_blks = []
-            for b in page.get_text("blocks"):
-                if len(b) >= 7 and b[6] == 0 and b[0] >= 295 and not is_junk_block(b[4], b[:4], page.rect.width, page.rect.height):
-                    right_blks.append((b[1], b[4].strip()))
-            right_blks.sort(key=lambda x: x[0])
-            epg = doc[232]  # p.233 (1-indexed)
-            cont_blks = get_column_blocks(epg, landscape_4col=False)
-            blks = [x[1] for x in right_blks] + cont_blks
-            out[e["id"]] = parse_creature_blocks(blks, e["nombre"])
-            continue
+    # La Máquina — Varna (pp. 212–228): flujo continuo dividido estrictamente en cada cabecera de criatura
+    varna_stream: list[LineItem] = []
+    for p in range(212, 229):
+        varna_stream.extend(extract_col_lines(doc[p - 1], p, PORTRAIT_BOUNDS))
 
-        # Incluir páginas de continuación si existen y no contienen stat blocks de otro ser
-        if pg in extra_lore_pages:
-            for ep, _after in [(x, True) for x in extra_lore_pages[pg][0]]:
-                epg = doc[ep - 1]
-                ep_blks = get_column_blocks(epg, landscape_4col=epg.rect.width > epg.rect.height)
-                # Evitar añadir si tiene un bloque de estadísticas de otro ser
-                if not any(re.search(r"Puntos?\s+de\s+Vida\s*:", b, re.I) for b in ep_blks):
-                    blks.extend(ep_blks)
+    def varna_pred(name: str):
+        def pred(ln: LineItem, nxt: list[LineItem]) -> bool:
+            if not is_short_header(ln, name):
+                return False
+            return any("Varna" in x.text or re.search(r"Nivel\s*:\s*\d", x.text, re.I) for x in nxt[:4])
+        return pred
 
-        if len(grp) == 1:
-            e = grp[0]
-            # En p.232 Praefectus Claudia Dalca ocupa la mitad derecha (x >= 298)
-            if pg == 232:
-                raw_blocks = page.get_text("blocks")
-                right_blks = []
-                for b in raw_blocks:
-                    if len(b) >= 7 and b[6] == 0 and b[0] >= 295 and not is_junk_block(b[4], b[:4], page.rect.width, page.rect.height):
-                        right_blks.append((b[1], b[4].strip()))
-                right_blks.sort(key=lambda x: x[0])
-                blks = [x[1] for x in right_blks]
-            parsed = parse_creature_blocks(blks, e["nombre"])
-            out[e["id"]] = parsed
-        else:
-            # Varios seres comparten el mismo spread (ej. Noth Principado + Noth Potestas en p.187)
-            # Para variantes de la misma familia (Noth, Dron, Procasian), compartir el lore completo del spread
-            names_norm = [norm(x["nombre"]) for x in grp]
-            shared_family = (
-                all("noth" in n for n in names_norm)
-                or all("dron" in n for n in names_norm)
-                or all("procasian" in n for n in names_norm)
-            )
-            if shared_family:
-                parsed = parse_creature_blocks(blks, grp[0]["nombre"])
-                for e in grp:
-                    out[e["id"]] = parsed
-            else:
-                # Dividir el spread por mitad izquierda (x < 480) vs derecha (x >= 480)
-                left_blks: list[tuple[int, float, str]] = []
-                right_blks: list[tuple[int, float, str]] = []
-                for b in page.get_text("blocks"):
-                    if len(b) < 7 or b[6] != 0:
-                        continue
-                    if is_junk_block(b[4], b[:4], page.rect.width, page.rect.height):
-                        continue
-                    txt = reconstruct_block_text(page, b[:4]) if is_landscape else b[4].strip()
-                    col_w = page.rect.width / 4.0 if is_landscape else page.rect.width / 2.0
-                    if b[0] < page.rect.width / 2.0:
-                        left_blks.append((0 if b[0] < col_w else 1, b[1], txt))
-                    else:
-                        right_blks.append((0 if b[0] < page.rect.width * 0.75 else 1, b[1], txt))
-                left_blks.sort()
-                right_blks.sort()
-                lp = parse_creature_blocks([x[2] for x in left_blks], "")
-                rp = parse_creature_blocks([x[2] for x in right_blks], "")
-
-                # Asignar mitad según en qué lado aparece el nombre de cada criatura
-                left_blob = norm(" ".join(x[2] for x in left_blks))
-                right_blob = norm(" ".join(x[2] for x in right_blks))
-                for e in grp:
-                    key_word = norm(re.sub(r"\([^)]*\)", "", e["nombre"])).split()[0]
-                    in_l = key_word in left_blob
-                    in_r = key_word in right_blob
-                    if in_l and not in_r:
-                        out[e["id"]] = lp
-                    elif in_r and not in_l:
-                        out[e["id"]] = rp
-                    else:
-                        # Ordenar por nombre -> primera en izquierda, segunda en derecha
-                        out[e["id"]] = lp if e == grp[0] else rp
+    varna_markers: list[tuple[str, Any]] = [
+        ("ext-ser-arana-de-tierra", varna_pred("Araña de Tierra")),
+        ("ext-ser-sabueso", varna_pred("Sabueso")),
+        ("ext-ser-sabueso-alfa", varna_pred("Sabueso Alfa")),
+        ("ext-ser-cangrejo", varna_pred("Cangrejo")),
+        ("ext-ser-colosal", varna_pred("Colosal")),
+        ("ext-ser-fundidor", varna_pred("Fundidor")),
+        ("ext-ser-cascaron", varna_pred("Cascarón")),
+        ("ext-ser-camaleon", varna_pred("Camaleón")),
+        ("ext-ser-leviatan", varna_pred("Leviatán")),
+        ("ext-ser-orbe", varna_pred("Orbe")),
+        ("ext-ser-portador-leviatan", varna_pred("Portador Leviatán")),
+        ("ext-ser-portador-abisal", varna_pred("Portador Abisal")),
+    ]
+    varna_split = split_stream_by_markers(varna_stream, varna_markers)
+    for cid, lns in varna_split.items():
+        if cid in by_id:
+            out[cid] = parse_lines_to_lore(lns, by_id[cid]["nombre"])
 
     doc.close()
     return out
@@ -972,31 +1139,81 @@ def main() -> None:
     extra = json.loads((BESTIARY_DIR / "seres_extra.json").read_text(encoding="utf-8"))
 
     lore: dict[str, dict[str, Any]] = {}
+    print("Extrayendo Core Exxet...", flush=True)
     lore.update(build_core_lore(core))
+    print("Extrayendo LQC...", flush=True)
     lore.update(build_lqc_lore(lqc))
+    print("Extrayendo Web Vol. 1...", flush=True)
     lore.update(build_web_lore(web))
+    print("Extrayendo Bestiario extra...", flush=True)
     lore.update(build_extra_lore(extra))
 
-    # Filtrar entradas vacías (sin descripción, ni modus, ni habilidades)
-    cleaned: dict[str, dict[str, Any]] = {}
-    for cid, val in sorted(lore.items()):
-        if val["descripcion"] or val["modusOperandi"] or val["habilidades"]:
-            cleaned[cid] = val
+    cleaned = {k: v for k, v in sorted(lore.items()) if v["descripcion"] or v["modusOperandi"] or v["habilidades"]}
+
+    # Pulido final determinista para erratas puntuales de maquetación en los PDFs
+    for cid, val in cleaned.items():
+        # Limpiar pie de nota residual de Claudia Dalca y separar Notas Curiosas
+        if cid == "ext-ser-praefectus-claudia-dalca":
+            paras = [
+                p for p in val["descripcion"].split("\n\n")
+                if not p.startswith("a La Máquina, o bien al poder de Pretoriano")
+            ]
+            val["descripcion"] = "\n\n".join(paras)
+            new_habs: list[dict[str, str]] = []
+            for h in val["habilidades"]:
+                m_nc = re.split(r"\s*N\s+o\s+ta\s+s\s+C\s+u\s+r\s+i\s+o\s+s\s+a\s+s\s*", h["texto"], maxsplit=1)
+                if len(m_nc) == 2:
+                    new_habs.append({"titulo": h["titulo"], "texto": m_nc[0].strip()})
+                    notas = re.sub(r"\s*-\s*", "\n• ", m_nc[1].strip()).lstrip("\n").strip()
+                    new_habs.append({"titulo": "Notas Curiosas", "texto": notas})
+                else:
+                    new_habs.append(h)
+            val["habilidades"] = new_habs
+        # Fusionar título accidental "terminado. Las siete reglas son" dentro de "Reglas"
+        if cid == "lqc-ser-al-djinn":
+            merged: list[dict[str, str]] = []
+            for h in val["habilidades"]:
+                if h["titulo"].lower().startswith("terminado.") and merged:
+                    merged[-1]["texto"] = f"{merged[-1]['texto']} {h['titulo']}: {h['texto']}".strip()
+                else:
+                    merged.append(h)
+            val["habilidades"] = merged
+        # Arreglar "Sentir Vida: ..." y pie de ilustración en Observador Espectral
+        if cid == "lqc-ser-observador-espectral":
+            for h in val["habilidades"]:
+                if ":" in h["titulo"]:
+                    head, tail = h["titulo"].split(":", 1)
+                    h["titulo"] = head.strip()
+                    h["texto"] = f"{tail.strip()}, {h['texto']}".strip()
+                h["texto"] = re.sub(r"\s+El\s+niño$", "", h["texto"]).strip()
+        # Capitalizar "Cualquiera..." en Aura de terror de Malekith
+        if cid == "ext-ser-malekith-senor-de-las-pesadillas":
+            for h in val["habilidades"]:
+                if h["texto"] and h["texto"][0].islower():
+                    h["texto"] = h["texto"][0].upper() + h["texto"][1:]
+        # Limpiar colas y prefijos de variantes residuales mínimas
+        if cid.startswith("core-ser-dragon-"):
+            val["descripcion"] = re.sub(r"^(?:Menor|Mayor|Antiguo)(?:\s+(?:Menor|Mayor|Antiguo))*\s+", "", val["descripcion"]).strip()
+        val["modusOperandi"] = re.sub(r"\s+Dron\s+Menor$", "", val["modusOperandi"]).strip()
+        for h in val["habilidades"]:
+            h["texto"] = re.sub(r"\s+Elhaym$", "", h["texto"]).strip()
+            h["texto"] = h["texto"].replace("Dr ones", "Drones")
+            h["texto"] = h["texto"].replace("m e g a", "mega")
+            h["texto"] = re.sub(r"\s+j\s+i\s+n\s+n\s+", " ", h["texto"], flags=re.I).strip()
 
     OUT_PATH.write_text(json.dumps(cleaned, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    total_creatures = len(core) + len(lqc) + len(web) + len(extra)
-    with_desc = sum(1 for v in cleaned.values() if v["descripcion"])
-    with_modus = sum(1 for v in cleaned.values() if v["modusOperandi"])
-    with_hab = sum(1 for v in cleaned.values() if v["habilidades"])
+    total = len(core) + len(lqc) + len(web) + len(extra)
     missing = [e["id"] for e in (core + lqc + web + extra) if e["id"] not in cleaned]
+    no_desc = [k for k, v in cleaned.items() if not v["descripcion"]]
+    no_mod = [k for k, v in cleaned.items() if not v["modusOperandi"]]
+    no_hab = [k for k, v in cleaned.items() if not v["habilidades"]]
     print(f"Generado {OUT_PATH} ({OUT_PATH.stat().st_size / 1024:.1f} kB)")
-    print(f"Cobertura: {len(cleaned)}/{total_creatures} criaturas")
-    print(f"  con descripcion:   {with_desc}")
-    print(f"  con modusOperandi: {with_modus}")
-    print(f"  con habilidades:   {with_hab}")
-    if missing:
-        print(f"  sin texto ({len(missing)}): {missing}")
+    print(f"Cobertura: {len(cleaned)}/{total} criaturas")
+    print(f"  sin texto ({len(missing)}): {missing}")
+    print(f"  sin descripcion ({len(no_desc)}): {no_desc}")
+    print(f"  sin modusOperandi ({len(no_mod)}): {len(no_mod)}")
+    print(f"  sin habilidades ({len(no_hab)}): {len(no_hab)}")
 
 
 if __name__ == "__main__":
