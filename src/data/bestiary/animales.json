@@ -1,0 +1,3323 @@
+[
+  {
+    "id": "ani-core-mastin",
+    "nombre": "Mastín",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 6,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 9,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 50,
+    "haTexto": "50",
+    "hd": 50,
+    "hdTipo": "HE",
+    "hdTexto": "50",
+    "armasTexto": "Natural",
+    "danoTexto": "45",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Mordisco y garras (PEN), Sentidos agudos: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-lobo",
+    "nombre": "Lobo",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 6,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 10,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": 60,
+    "haTexto": "60",
+    "hd": 50,
+    "hdTipo": "HE",
+    "hdTexto": "50",
+    "armasTexto": "Natural",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Mordisco y garras (PEN), Sentidos agudos: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-caballo",
+    "nombre": "Caballo",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 300,
+    "pvTexto": "300",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 10,
+      "DES": 3,
+      "CON": 8,
+      "FUE": 10,
+      "PER": 4,
+      "INT": 2,
+      "VOL": 2,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 20,
+      "RP": 5
+    },
+    "turno": 40,
+    "turnoTexto": "40",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "55",
+    "taTexto": "3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Arma natural: Coz (CON).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-purasangre",
+    "nombre": "Purasangre",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 310,
+    "pvTexto": "310",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 11,
+      "DES": 3,
+      "CON": 8,
+      "FUE": 10,
+      "PER": 5,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "55",
+    "taTexto": "3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural: Coz (CON).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 175,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-caballo-de-guerra",
+    "nombre": "Caballo de Guerra",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 620,
+    "pvTexto": "620",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 10,
+      "DES": 3,
+      "CON": 9,
+      "FUE": 11,
+      "PER": 5,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "60",
+    "taTexto": "3 (5 con bardas)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural; Coz (CON).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 140,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-oso",
+    "nombre": "Oso",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 760,
+    "pvTexto": "760",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 12,
+      "FUE": 11,
+      "PER": 5,
+      "INT": 3,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 35,
+      "RP": 30
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "60",
+    "taTexto": "4",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural; Fauces y garras (FIL) limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 130,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-elefante",
+    "nombre": "Elefante",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 1600,
+    "pvTexto": "1.600",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 13,
+      "FUE": 13,
+      "PER": 4,
+      "INT": 2,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 65,
+      "RE": 65,
+      "RV": 65,
+      "RM": 40,
+      "RP": 35
+    },
+    "turno": 26,
+    "turnoTexto": "26",
+    "ha": 60,
+    "haTexto": "60",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "80",
+    "taTexto": "6",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural; Embestida (CON) limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 170,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 45,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-core-aguila-imperial",
+    "nombre": "Águila imperial",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Core Exxet",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 75,
+    "pvTexto": "75",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 4,
+      "CON": 5,
+      "FUE": 7,
+      "PER": 11,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 60,
+    "haTexto": "60",
+    "hd": 40,
+    "hdTipo": "HE",
+    "hdTexto": "40",
+    "armasTexto": "Natural",
+    "danoTexto": "40",
+    "taTexto": "4",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Características físicas sobrehumanas, Vuelo natural 12, Sentidos agudos: vista, Arma natural; garras PEN limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 90,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-zorro",
+    "nombre": "Zorro",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 55,
+    "pvTexto": "55",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 4,
+      "FUE": 4,
+      "PER": 7,
+      "INT": 4,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 15,
+      "RE": 15,
+      "RV": 15,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": 55,
+    "haTexto": "55",
+    "hd": 35,
+    "hdTipo": "HE",
+    "hdTexto": "35",
+    "armasTexto": "Garras y fauces",
+    "danoTexto": "25",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Visión nocturna, Sentido agudizado: olfato, Arma natural; Mordisco y garras (PEN) limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-leon",
+    "nombre": "León",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 6,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 7,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 70,
+    "hdTipo": "HE",
+    "hdTexto": "70",
+    "armasTexto": "Garras, Mordisco",
+    "danoTexto": "60",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Mordisco y garras (Daño incrementado +10, PEN), Sentido agudizado: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": "(70)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 35,
+        "nota": "(65)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 40,
+        "nota": "(70)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-buho",
+    "nombre": "Búho",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 4,
+      "FUE": 3,
+      "PER": 7,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 15,
+      "RE": 15,
+      "RV": 15,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 30,
+    "turnoTexto": "30",
+    "ha": 30,
+    "haTexto": "30",
+    "hd": 5,
+    "hdTipo": "HE",
+    "hdTexto": "5",
+    "armasTexto": "Garras y pico",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; garras y pico (PEN) limitada, Vuelo natural 10, Visión nocturna, Sentido agudizado: vista y oído.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": "(70)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": "(50)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 35,
+        "nota": "(65)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-ilona",
+    "nombre": "Ilona",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 875,
+    "pvTexto": "875",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 12,
+      "DES": 4,
+      "CON": 9,
+      "FUE": 11,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 8,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 45,
+      "RP": 50
+    },
+    "turno": 70,
+    "turnoTexto": "70",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Coz",
+    "danoTexto": "60",
+    "taTexto": "3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural; Coz (CON), Lazo espiritual con su jinete.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-caballo-purasangre-de-baho",
+    "nombre": "Caballo purasangre de Baho",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 875,
+    "pvTexto": "875",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 12,
+      "DES": 3,
+      "CON": 9,
+      "FUE": 10,
+      "PER": 4,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Coz",
+    "danoTexto": "55",
+    "taTexto": "3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural; Coz (CON).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 135,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-yourgoulat",
+    "nombre": "Yoürgoulat",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 975,
+    "pvTexto": "975",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 12,
+      "FUE": 12,
+      "PER": 5,
+      "INT": 3,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 60,
+      "RE": 60,
+      "RV": 60,
+      "RM": 40,
+      "RP": 35
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 120,
+    "haTexto": "120",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Fauces y garras",
+    "danoTexto": "100",
+    "taTexto": "4",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Arma natural: Fauces y garras (Daño incrementado +20, FIL), Características físicas sobrehumanas.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 190,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-nya-leusi",
+    "nombre": "Nya Leusi",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 3,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 9,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 8,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 100,
+    "turnoTexto": "100",
+    "ha": 135,
+    "haTexto": "135",
+    "hd": 110,
+    "hdTipo": "HE",
+    "hdTexto": "110",
+    "armasTexto": "Fauces y garras",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Características físicas sobrehumanas, Sentido agudizado: olfato, Arma natural; Mordisco y garras (FIL), Ver lo sobrenatural.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 155,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": "(70)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": "(70)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 100,
+        "nota": "(70)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-acinonyx",
+    "nombre": "Acinonyx",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 3,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 9,
+      "CON": 7,
+      "FUE": 9,
+      "PER": 9,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 45,
+      "RP": 40
+    },
+    "turno": 100,
+    "turnoTexto": "100",
+    "ha": 125,
+    "haTexto": "125",
+    "hd": 120,
+    "hdTipo": "HE",
+    "hdTexto": "120",
+    "armasTexto": "Garras y fauces / Tentaculo",
+    "danoTexto": "90 / 25",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Características físicas sobrehumanas, Sentido agudizado: olfato, Arma natural; Garras (Daño incrementado +40, FIL) y tentaculo (Presa 10, CON), Ver lo sobrenatural.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 90,
+        "nota": "(60)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 90,
+        "nota": "(50)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 80,
+        "nota": "(50)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-mamut",
+    "nombre": "Mamut",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 298,
+    "nivel": 4,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 2100,
+    "pvTexto": "2.100",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 14,
+      "FUE": 14,
+      "PER": 4,
+      "INT": 2,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 60,
+      "RE": 60,
+      "RV": 60,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 25,
+    "turnoTexto": "25",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Embestida y aplastamiento",
+    "danoTexto": "100",
+    "taTexto": "6",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Arma natural: Embestida y aplastamiento (CON) limitada, Características físicas sobrehumanas.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 170,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 15,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-mono",
+    "nombre": "Mono",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 7,
+      "CON": 5,
+      "FUE": 4,
+      "PER": 6,
+      "INT": 4,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 20,
+      "RE": 20,
+      "RV": 20,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 40,
+    "hdTipo": "HE",
+    "hdTexto": "40",
+    "armasTexto": "Mordisco",
+    "danoTexto": "5",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-dientes-de-sable",
+    "nombre": "Dientes de sable",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 3,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 8,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 100,
+    "turnoTexto": "100",
+    "ha": 130,
+    "haTexto": "130",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Fauces y garras",
+    "danoTexto": "60",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Características físicas sobrehumanas, Sentido agudizado: olfato, Arma natural; Fauces y garras (Daño incrementado +10, FIL).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": "(70)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": "(70)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 100,
+        "nota": "(70)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-tiranosaurio",
+    "nombre": "Tiranosaurio",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 6,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 2765,
+    "pvTexto": "2.765",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 5,
+      "CON": 13,
+      "FUE": 13,
+      "PER": 6,
+      "INT": 2,
+      "VOL": 3,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 80,
+      "RE": 80,
+      "RV": 80,
+      "RM": 55,
+      "RP": 45
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 165,
+    "haTexto": "165",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Garras y fauces",
+    "danoTexto": "165",
+    "taTexto": "6",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Armas naturales; Garras y fauces (Daño incrementado +40, PEN), Barrera de daño 60, Características físicas sobrehumanas.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-cocodrilo",
+    "nombre": "Cocodrilo",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 930,
+    "pvTexto": "930",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 3,
+      "DES": 5,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 4,
+      "INT": 2,
+      "VOL": 3,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 30,
+      "RP": 20
+    },
+    "turno": 35,
+    "turnoTexto": "35",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Mordisco",
+    "danoTexto": "70",
+    "taTexto": "3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Arma natural; Mordisco (Daño +20, Presa 8, PEN), Movimiento acuático, Barrera de daño 40.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-mesagardon",
+    "nombre": "Mesagardón",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 1675,
+    "pvTexto": "1.675",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 4,
+      "DES": 5,
+      "CON": 12,
+      "FUE": 12,
+      "PER": 6,
+      "INT": 2,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 60,
+      "RE": 60,
+      "RV": 60,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 40,
+    "turnoTexto": "40",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Mordisco",
+    "danoTexto": "80",
+    "taTexto": "6 Natural",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Barrera de daño 60, Armadura natural 4 (Abierta; panza), Arma natural; Mordisco y garras (PEN), Características físicas sobrehumanas.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-gato",
+    "nombre": "Gato",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 5,
+      "CON": 3,
+      "FUE": 2,
+      "PER": 8,
+      "INT": 3,
+      "VOL": 3,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 10,
+      "RE": 10,
+      "RV": 10,
+      "RM": 20,
+      "RP": 10
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 40,
+    "hdTipo": "HE",
+    "hdTexto": "40",
+    "armasTexto": "Garras y fauces",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Garras y fauces (PEN) limitada, Ver lo sobrenatural.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-perro",
+    "nombre": "Perro",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 55,
+    "pvTexto": "55",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 5,
+      "CON": 4,
+      "FUE": 4,
+      "PER": 8,
+      "INT": 3,
+      "VOL": 3,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 15,
+      "RE": 15,
+      "RV": 15,
+      "RM": 20,
+      "RP": 10
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 30,
+    "haTexto": "30",
+    "hd": 20,
+    "hdTipo": "HE",
+    "hdTexto": "20",
+    "armasTexto": "Mordisco",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Garras y fauces (PEN) limitada, Sentido agudizado: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": "(90)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": "(60)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 50,
+        "nota": "(80)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-lobo-de-wulfgar",
+    "nombre": "Lobo de Wulfgar",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 9,
+      "DES": 6,
+      "CON": 8,
+      "FUE": 9,
+      "PER": 10,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 70,
+    "hdTipo": "HE",
+    "hdTexto": "70",
+    "armasTexto": "Mordisco y garras",
+    "danoTexto": "60",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Mordisco y garras (Daño incrementado +10, PEN), Sentido agudizado: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": "(110)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 55,
+        "nota": "(85)"
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 65,
+        "nota": "(95)"
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-tigre",
+    "nombre": "Tigre",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 9,
+      "DES": 5,
+      "CON": 6,
+      "FUE": 8,
+      "PER": 7,
+      "INT": 3,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 30
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Mordisco y garras",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Arma natural; Mordisco y garras (PEN), Sentido agudizado: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 45,
+        "nota": "(75)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 35,
+        "nota": "(65)"
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 40,
+        "nota": "(70)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-comadreja",
+    "nombre": "Comadreja",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 6,
+      "CON": 3,
+      "FUE": 3,
+      "PER": 6,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 15,
+      "RE": 15,
+      "RV": 15,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": 30,
+    "haTexto": "30",
+    "hd": 30,
+    "hdTipo": "HE",
+    "hdTexto": "30",
+    "armasTexto": "Mordisco",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Visión nocturna, Arma natural; Mordisco (PEN) Limitada, Sentido agudizado: olfato.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-culastis",
+    "nombre": "Culastis",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 260,
+    "pvTexto": "260",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 8,
+      "DES": 6,
+      "CON": 4,
+      "FUE": 4,
+      "PER": 7,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 70,
+    "turnoTexto": "70",
+    "ha": 50,
+    "haTexto": "50",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Mordisco",
+    "danoTexto": "5",
+    "taTexto": "2 Natural",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Arma natural; Mordisco (Veneno Nivel 60 [RV 80 o muerte instantanea] PEN) Limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 35,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g1-lija-coralina",
+    "nombre": "Lija coralina",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. I",
+    "fuente": "Gaïa Vol. I",
+    "pagina": 299,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 6,
+      "CON": 3,
+      "FUE": 4,
+      "PER": 8,
+      "INT": 2,
+      "VOL": 3,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 20,
+      "RE": 20,
+      "RV": 20,
+      "RM": 30,
+      "RP": 20
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": 50,
+    "haTexto": "50",
+    "hd": 40,
+    "hdTipo": "HE",
+    "hdTexto": "40",
+    "armasTexto": "Fauces",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Sentido agudizado: olfato, Arma natural; Mordisco (Daño incrementado +30, PEN), Movimiento acuático.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 70,
+        "nota": "(sangre)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g2-avestruz-roja",
+    "nombre": "Avestruz Roja",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. II · Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 300,
+    "pvTexto": "300",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 10,
+      "DES": 3,
+      "CON": 8,
+      "FUE": 10,
+      "PER": 4,
+      "INT": 2,
+      "VOL": 2,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 20,
+      "RP": 5
+    },
+    "turno": 40,
+    "turnoTexto": "40",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "40",
+    "taTexto": "3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Arma natural: Pico y Garras (FIL) Limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g2-bufalo-de-monta",
+    "nombre": "Búfalo de Monta",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. II · Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 760,
+    "pvTexto": "760",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 9,
+      "DES": 6,
+      "CON": 12,
+      "FUE": 11,
+      "PER": 5,
+      "INT": 3,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 35,
+      "RP": 30
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "50",
+    "taTexto": "4",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural; Cuernos Y pezuñas (PEN) limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 160,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g2-lobo-de-cubal",
+    "nombre": "Lobo de Cubal",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. II · Pristina",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 56,
+    "nivel": 2,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 120,
+    "pvTexto": "120",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 6,
+      "CON": 9,
+      "FUE": 9,
+      "PER": 10,
+      "INT": 3,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 75,
+    "turnoTexto": "75",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 75,
+    "hdTipo": "HE",
+    "hdTexto": "75",
+    "armasTexto": "Mordisco y garras",
+    "danoTexto": "60",
+    "taTexto": "1",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Sentido agudo (olfato), Arma natural: Mordisco y garras (+10 al daño, PEN).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 95,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 75,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "ani-g2-gorila-gigante-alejandrino",
+    "nombre": "Gorila Gigante Alejandrino",
+    "subtitulo": "",
+    "seccion": "animales",
+    "subseccion": "Gaïa Vol. II · Pristina",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 56,
+    "nivel": 4,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero Acróbata",
+    "tipoCriatura": "Natural",
+    "gnosis": 0,
+    "claseTexto": "",
+    "pv": 1715,
+    "pvTexto": "1715",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 13,
+      "FUE": 13,
+      "PER": 5,
+      "INT": 4,
+      "VOL": 4,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 70,
+      "RE": 70,
+      "RV": 70,
+      "RM": 45,
+      "RP": 40
+    },
+    "turno": 70,
+    "turnoTexto": "70",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "Natural",
+    "danoTexto": "40",
+    "taTexto": "6",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Acumulación de daño, Características físicas sobrehumanas, Arma natural: Fauces y Garras (FIL) Limitada.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 125,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 135,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 65,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  }
+]

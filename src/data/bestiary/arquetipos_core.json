@@ -1,0 +1,4967 @@
+[
+  {
+    "id": "core-arq-campesino",
+    "nombre": "Campesino",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 20,
+      "RE": 20,
+      "RV": 20,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 40,
+    "turnoTexto": "40",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 20,
+    "hdTipo": "HE",
+    "hdTexto": "20",
+    "armasTexto": "No",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-cazador",
+    "nombre": "Cazador",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 0,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 20,
+      "RE": 20,
+      "RV": 20,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 50,
+    "turnoTexto": "50/0",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": 30,
+    "hdTipo": "HE",
+    "hdTexto": "30",
+    "armasTexto": "Arco",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-cortesano",
+    "nombre": "Cortesano",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 20,
+      "RE": 20,
+      "RV": 20,
+      "RM": 25,
+      "RP": 20
+    },
+    "turno": 40,
+    "turnoTexto": "40",
+    "ha": 10,
+    "haTexto": "10",
+    "hd": 10,
+    "hdTipo": "HE",
+    "hdTexto": "10",
+    "armasTexto": "No",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-herrero",
+    "nombre": "Herrero",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 45,
+    "turnoTexto": "45/5",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 20,
+    "hdTipo": "HP",
+    "hdTexto": "20",
+    "armasTexto": "Martillo",
+    "danoTexto": "35",
+    "taTexto": "Cuero",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Forja",
+        "nombreOriginal": "Forja",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-juglar",
+    "nombre": "Juglar",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 5,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 36,
+      "RP": 30
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 10,
+    "haTexto": "10",
+    "hd": 20,
+    "hdTipo": "HE",
+    "hdTexto": "20",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robo",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-monje",
+    "nombre": "Monje",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 5,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 45,
+    "turnoTexto": "45",
+    "ha": 10,
+    "haTexto": "10",
+    "hd": 10,
+    "hdTipo": "HE",
+    "hdTexto": "10",
+    "armasTexto": "Manos",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-montaraz",
+    "nombre": "Montaraz",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 2,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 115,
+    "pvTexto": "115",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 60,
+    "turnoTexto": "60/55",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 80,
+    "hdTipo": "HE",
+    "hdTexto": "80",
+    "armasTexto": "Esp. Corta",
+    "danoTexto": "45",
+    "taTexto": "Cuero",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Cazador.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-bardo-celebre",
+    "nombre": "Bardo célebre",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 100,
+    "pvTexto": "100",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 5,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 45,
+      "RP": 40
+    },
+    "turno": 65,
+    "turnoTexto": "65/65",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 50,
+    "hdTipo": "HE",
+    "hdTexto": "50",
+    "armasTexto": "Estilete",
+    "danoTexto": "25",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robo",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-erudito",
+    "nombre": "Erudito",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 300,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 8,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 10,
+    "haTexto": "10",
+    "hd": 10,
+    "hdTipo": "HE",
+    "hdTexto": "10",
+    "armasTexto": "No",
+    "danoTexto": "10",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-maestro-armero",
+    "nombre": "Maestro armero",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 6,
+      "FUE": 7,
+      "PER": 5,
+      "INT": 6,
+      "VOL": 7,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 45,
+      "RP": 45
+    },
+    "turno": 65,
+    "turnoTexto": "65/25",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": 40,
+    "hdTipo": "HP",
+    "hdTexto": "40",
+    "armasTexto": "Martillo",
+    "danoTexto": "35",
+    "taTexto": "Cuero Endurecido",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Forja",
+        "nombreOriginal": "Forja",
+        "valor": 210,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 145,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-noble-ilustre",
+    "nombre": "Noble ilustre",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Comunes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 7,
+      "INT": 7,
+      "VOL": 7,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 45,
+      "RP": 45
+    },
+    "turno": 65,
+    "turnoTexto": "65/60",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Estoque",
+    "danoTexto": "45",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 60,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-bandido",
+    "nombre": "Bandido",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 45,
+    "turnoTexto": "45/25",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Garrote",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Bandido.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-cabecilla-de-banda",
+    "nombre": "Cabecilla de banda",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 40
+    },
+    "turno": 50,
+    "turnoTexto": "50/45",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": 70,
+    "hdTipo": "HE",
+    "hdTexto": "70",
+    "armasTexto": "Espada Corta",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Bandido.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-asesino-profesional",
+    "nombre": "Asesino profesional",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 4,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 115,
+    "pvTexto": "115",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 5,
+      "PER": 8,
+      "INT": 7,
+      "VOL": 8,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 45,
+      "RP": 55
+    },
+    "turno": 100,
+    "turnoTexto": "100",
+    "ha": 120,
+    "haTexto": "120",
+    "hd": 110,
+    "hdTipo": "HE",
+    "hdTexto": "110",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Asesino.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 70,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-espia-profesional",
+    "nombre": "Espía profesional",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 4,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 10,
+      "INT": 8,
+      "VOL": 8,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 50,
+      "RP": 55
+    },
+    "turno": 90,
+    "turnoTexto": "90",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 175,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 210,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 130,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-maestro-ejecutor",
+    "nombre": "Maestro ejecutor",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 6,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 9,
+      "DES": 9,
+      "CON": 7,
+      "FUE": 5,
+      "PER": 10,
+      "INT": 8,
+      "VOL": 8,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 60,
+      "RE": 60,
+      "RV": 60,
+      "RM": 60,
+      "RP": 65
+    },
+    "turno": 120,
+    "turnoTexto": "120",
+    "ha": 150,
+    "haTexto": "150",
+    "hd": 130,
+    "hdTipo": "HE",
+    "hdTexto": "130",
+    "armasTexto": "Espada Corta",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Asesino.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 90,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-ninja",
+    "nombre": "Ninja",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 3,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 115,
+    "pvTexto": "115",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 9,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 5,
+      "PER": 9,
+      "INT": 7,
+      "VOL": 8,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 45,
+      "RP": 55
+    },
+    "turno": 90,
+    "turnoTexto": "90",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Tanto",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Ninja y Arte Marcial (Shotokan).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-maestro-shinobi",
+    "nombre": "Maestro shinobi",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 5,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 9,
+      "CON": 7,
+      "FUE": 5,
+      "PER": 10,
+      "INT": 7,
+      "VOL": 8,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 55,
+      "RP": 60
+    },
+    "turno": 115,
+    "turnoTexto": "115",
+    "ha": 140,
+    "haTexto": "140",
+    "hd": 140,
+    "hdTipo": "HE",
+    "hdTexto": "140",
+    "armasTexto": "Tanto",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Uso del Ki, Control del Ki, Eliminación de Peso, Uso de la Energía Necesaria.",
+      "acumulacionesTexto": "",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Eliminación de Peso, Uso de la Energía Necesaria.",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Ninja y Arte Marcial (Shotokan).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 190,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 190,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 90,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-shinobi-legendario",
+    "nombre": "Shinobi legendario",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 8,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 150,
+    "pvTexto": "150",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 11,
+      "CON": 8,
+      "FUE": 6,
+      "PER": 11,
+      "INT": 9,
+      "VOL": 9,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 75,
+      "RE": 75,
+      "RV": 75,
+      "RM": 70,
+      "RP": 75
+    },
+    "turno": 155,
+    "turnoTexto": "155",
+    "ha": 200,
+    "haTexto": "200",
+    "hd": 200,
+    "hdTipo": "HE",
+    "hdTexto": "200",
+    "armasTexto": "Tanto",
+    "danoTexto": "55",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Uso del Ki, Control del Ki, Eliminación de Peso, Uso de la Energía Necesaria, Ocultación del",
+      "acumulacionesTexto": "",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Eliminación de Peso, Uso de la Energía Necesaria, Ocultación del",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Ninja y Arte Marcial (Shotokan).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 220,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 220,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 220,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 130,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-cortabolsas",
+    "nombre": "Cortabolsas",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 1,
+    "categoria": "Ladrón",
+    "categoriaOriginal": "Ladrón",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 75,
+    "pvTexto": "75",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": 50,
+    "haTexto": "50",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Cerrajería",
+        "nombreOriginal": "Abrir Cerraduras",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-ladron-de-guante-blanco",
+    "nombre": "Ladrón de guante blanco",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 3,
+    "categoria": "Ladrón",
+    "categoriaOriginal": "Ladrón",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 85,
+    "turnoTexto": "85",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 120,
+    "hdTipo": "HE",
+    "hdTexto": "120",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Cerrajería",
+        "nombreOriginal": "Abrir Cerraduras",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-maestro-del-robo",
+    "nombre": "Maestro del robo",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 5,
+    "categoria": "Ladrón",
+    "categoriaOriginal": "Ladrón",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 50,
+      "RP": 50
+    },
+    "turno": 115,
+    "turnoTexto": "115",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": 140,
+    "hdTipo": "HE",
+    "hdTexto": "140",
+    "armasTexto": "Estilete",
+    "danoTexto": "25",
+    "taTexto": "0",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Cerrajería",
+        "nombreOriginal": "Abrir Cerraduras",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robar",
+        "valor": 220,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-principe-de-los-ladrones",
+    "nombre": "Príncipe de los ladrones",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Maleantes",
+    "fuente": "Core Exxet",
+    "pagina": 301,
+    "nivel": 8,
+    "categoria": "Ladrón",
+    "categoriaOriginal": "Ladrón",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 8,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 11,
+      "INT": 8,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 70,
+      "RE": 70,
+      "RV": 70,
+      "RM": 70,
+      "RP": 70
+    },
+    "turno": 145,
+    "turnoTexto": "145/140",
+    "ha": 150,
+    "haTexto": "150",
+    "hd": 200,
+    "hdTipo": "HE",
+    "hdTexto": "200",
+    "armasTexto": "Espada Corta",
+    "danoTexto": "40",
+    "taTexto": "0",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Cerrajería",
+        "nombreOriginal": "Abrir Cerraduras",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robar",
+        "valor": 230,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 130,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-milicia-guardia-de-pueblo",
+    "nombre": "Milicia / Guardia de pueblo",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 75,
+    "pvTexto": "75",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 45,
+    "turnoTexto": "45/25",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": 40,
+    "hdTipo": "HP",
+    "hdTexto": "40",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "50",
+    "taTexto": "Cuero",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-guardia",
+    "nombre": "Guardia",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 1,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 100,
+    "pvTexto": "100",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 50,
+    "turnoTexto": "50/30",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 70,
+    "hdTipo": "HP",
+    "hdTexto": "70",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "55",
+    "taTexto": "Cuero Endurecido",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-soldado-regular",
+    "nombre": "Soldado regular",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 2,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 55,
+    "turnoTexto": "55/35",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 90,
+    "hdTipo": "HP",
+    "hdTexto": "90",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "50",
+    "taTexto": "Cuero Tachonado",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 45,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-batidor",
+    "nombre": "Batidor",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 2,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 50,
+    "turnoTexto": "50/20",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": 80,
+    "hdTipo": "HE",
+    "hdTexto": "80",
+    "armasTexto": "Arco Corto",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Cazador).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-caballero",
+    "nombre": "Caballero",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 2,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro de Armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 135,
+    "pvTexto": "135",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 40
+    },
+    "turno": 55,
+    "turnoTexto": "55/35/5",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 90,
+    "hdTipo": "HP",
+    "hdTexto": "90",
+    "armasTexto": "Espada Larga / Lanza de Caballería",
+    "danoTexto": "55/85",
+    "taTexto": "Placas",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Caballero.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 35,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-soldado-veterano",
+    "nombre": "Soldado Veterano",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 3,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 40,
+      "RP": 45
+    },
+    "turno": 65,
+    "turnoTexto": "65/45",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": 110,
+    "hdTipo": "HP",
+    "hdTexto": "110",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "55",
+    "taTexto": "Mallas",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 75,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-samurai",
+    "nombre": "Samurai",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 3,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero acróbata",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 7,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 40,
+      "RP": 45
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": 110,
+    "hdTipo": "HE",
+    "hdTexto": "110",
+    "armasTexto": "Katana",
+    "danoTexto": "60",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Un arte marcial (Shotokan).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-soldado-de-elite",
+    "nombre": "Soldado de elite",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 4,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 170,
+    "pvTexto": "170",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 45,
+      "RP": 50
+    },
+    "turno": 60,
+    "turnoTexto": "60/55",
+    "ha": 125,
+    "haTexto": "125",
+    "hd": 125,
+    "hdTipo": "HP",
+    "hdTexto": "125",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "60",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-caballero-de-elite",
+    "nombre": "Caballero de elite",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 4,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro de Armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 170,
+    "pvTexto": "170",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 45,
+      "RP": 50
+    },
+    "turno": 65,
+    "turnoTexto": "65/45/15",
+    "ha": 125,
+    "haTexto": "125",
+    "hd": 125,
+    "hdTipo": "HP",
+    "hdTexto": "125",
+    "armasTexto": "Espada Larga / Lanza de Caballería",
+    "danoTexto": "60/90",
+    "taTexto": "Completa",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Caballero",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 70,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-pretoriano",
+    "nombre": "Pretoriano",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 5,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 180,
+    "pvTexto": "180",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 10,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 8,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 60,
+      "RE": 60,
+      "RV": 60,
+      "RM": 50,
+      "RP": 55
+    },
+    "turno": 60,
+    "turnoTexto": "60/65",
+    "ha": 145,
+    "haTexto": "145",
+    "hd": 145,
+    "hdTipo": "HP",
+    "hdTexto": "145",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "60",
+    "taTexto": "Semicompleta",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 90,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-capitan-teniente",
+    "nombre": "Capitán / Teniente",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 3,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 6,
+      "INT": 7,
+      "VOL": 8,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 45,
+      "RP": 50
+    },
+    "turno": 50,
+    "turnoTexto": "50/45",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": 110,
+    "hdTipo": "HP",
+    "hdTexto": "110",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "55",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 90,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-comandante",
+    "nombre": "Comandante",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Luchadores y soldados",
+    "fuente": "Core Exxet",
+    "pagina": 302,
+    "nivel": 5,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 160,
+    "pvTexto": "160",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 7,
+      "INT": 8,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 60,
+      "RP": 60
+    },
+    "turno": 65,
+    "turnoTexto": "65/60",
+    "ha": 130,
+    "haTexto": "130",
+    "hd": 130,
+    "hdTipo": "HP",
+    "hdTexto": "130",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "55",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 180,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-aprendiz",
+    "nombre": "Aprendiz",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Místicos",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 1,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 75,
+    "pvTexto": "75",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 8,
+      "VOL": 6,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 30,
+      "RE": 30,
+      "RV": 30,
+      "RM": 50,
+      "RP": 35
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 40,
+      "actTexto": "40",
+      "zeon": 560,
+      "proyeccionMagica": 60,
+      "proyeccionMagicaTexto": "60",
+      "nivelMagiaTexto": "20 Resistencias: RF 30, RE 30, RV 30, RM 50, RP 35",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-mago-experto",
+    "nombre": "Mago experto",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Místicos",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 3,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 10,
+      "VOL": 7,
+      "POD": 10
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 65,
+      "RP": 45
+    },
+    "turno": 65,
+    "turnoTexto": "65",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 50,
+      "actTexto": "50",
+      "zeon": 685,
+      "proyeccionMagica": 100,
+      "proyeccionMagicaTexto": "100",
+      "nivelMagiaTexto": "40 Resistencias: RF 40, RE 40, RV 40, RM 65, RP 45",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 95,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-maestro-hechicero",
+    "nombre": "Maestro hechicero",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Místicos",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 5,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 11,
+      "VOL": 8,
+      "POD": 12
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 80,
+      "RP": 60
+    },
+    "turno": 70,
+    "turnoTexto": "70",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 75,
+      "actTexto": "75",
+      "zeon": 1160,
+      "proyeccionMagica": 130,
+      "proyeccionMagicaTexto": "130",
+      "nivelMagiaTexto": "60 Resistencias: RF 50, RE 50, RV 50, RM 80, RP 60",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 110,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-archimago",
+    "nombre": "Archimago",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Místicos",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 8,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 12,
+      "VOL": 8,
+      "POD": 13
+    },
+    "resistencias": {
+      "RF": 65,
+      "RE": 65,
+      "RV": 65,
+      "RM": 100,
+      "RP": 75
+    },
+    "turno": 86,
+    "turnoTexto": "86",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 90,
+      "actTexto": "90",
+      "zeon": 1600,
+      "proyeccionMagica": 175,
+      "proyeccionMagicaTexto": "175",
+      "nivelMagiaTexto": "80 Resistencias: RF 65, RE 65, RV 65, RM 100, RP 75",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 230,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-invocador",
+    "nombre": "Invocador",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Místicos",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 2,
+    "categoria": "Conjurador",
+    "categoriaOriginal": "Convocador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 7,
+      "VOL": 9,
+      "POD": 10
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 60,
+      "RP": 55
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 30,
+      "actTexto": "30",
+      "zeon": 685,
+      "proyeccionMagica": 10,
+      "proyeccionMagicaTexto": "10",
+      "nivelMagiaTexto": "10 Convocar: 80 Dominar: 90 Atar: 85 Desconvocar: 80 Resistencias: RF 35, RE 35, RV 35, RM 60, RP 55",
+      "convocatoria": {
+        "convocar": 80,
+        "dominar": 90,
+        "atar": 85,
+        "desconvocar": 80
+      }
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "core-arq-senor-de-las-bestias",
+    "nombre": "Señor de las bestias",
+    "subtitulo": "",
+    "seccion": "arquetipos_core",
+    "subseccion": "Místicos",
+    "fuente": "Core Exxet",
+    "pagina": 303,
+    "nivel": 5,
+    "categoria": "Conjurador",
+    "categoriaOriginal": "Convocador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 5,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 10,
+      "VOL": 10,
+      "POD": 11
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 80,
+      "RP": 65
+    },
+    "turno": 70,
+    "turnoTexto": "70",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 40,
+      "actTexto": "40",
+      "zeon": 975,
+      "proyeccionMagica": 20,
+      "proyeccionMagicaTexto": "20",
+      "nivelMagiaTexto": "30 Convocar: 125 Dominar: 120 Atar: 125 Desconvocar: 120 Resistencias: RF 50, RE ,50 RV 50, RM 80, RP 65",
+      "convocatoria": {
+        "convocar": 125,
+        "dominar": 120,
+        "atar": 125,
+        "desconvocar": 120
+      }
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 265,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 145,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  }
+]

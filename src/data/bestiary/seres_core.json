@@ -1,0 +1,2448 @@
+[
+  {
+    "id": "core-ser-luminaria",
+    "nombre": "Luminaria",
+    "subtitulo": "Elemental Menor de Luz",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 320,
+    "nivel": 3,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero acróbata",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 15,
+    "claseTexto": "Entre mundos, elemental 15",
+    "pv": 140,
+    "pvTexto": "140",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 50,
+      "RP": 50
+    },
+    "turno": 90,
+    "turnoTexto": "90 Natural",
+    "ha": 130,
+    "haTexto": "130 Garras de luz (60 en tierra)",
+    "hd": 120,
+    "hdTipo": "HE",
+    "hdTexto": "120 Esquiva (50 en tierra)",
+    "armasTexto": "",
+    "danoTexto": "50 Garras de luz FIL",
+    "taTexto": "Ninguna",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Tamaño innatural"
+    ],
+    "poderes": [
+      "Arma natural: Garras de luz (Daña energía, Ataque elemental: Luz, Ataque sobrenatural)",
+      "Abrasión espiritual (Efectos: Daño 120 RF)",
+      "Forma elemental",
+      "Vuelo místico (tipo 10)",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "",
+    "tamanoTexto": "11 Medio",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "4 / 10",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 45,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Posee valores condicionales según forma o entorno.",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-lagor",
+    "nombre": "Lagor",
+    "subtitulo": "Araña Psíquica",
+    "seccion": "seres_core",
+    "subseccion": "Natural",
+    "fuente": "Core Exxet",
+    "pagina": 320,
+    "nivel": 4,
+    "categoria": "Guerrero Mentalista",
+    "categoriaOriginal": "Guerrero Mentalista",
+    "tipoCriatura": "Natural",
+    "gnosis": 5,
+    "claseTexto": "Natural 5",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 13,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 45,
+      "RP": 70
+    },
+    "turno": 80,
+    "turnoTexto": "80 Natural",
+    "ha": 100,
+    "haTexto": "100 Mordisco",
+    "hd": 120,
+    "hdTipo": "HE",
+    "hdTexto": "120 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "40 Mordisco PEN",
+    "taTexto": "Ninguna",
+    "magia": null,
+    "psiquicos": {
+      "potencialTexto": "+80",
+      "cvLibresTexto": "4",
+      "disciplinasTexto": "Telequinesis: Detección de movimiento, Impacto telequinético Telepatía: Comunicación mental, Lectura mental +10, Escaneo de zona, Asalto psíquico +20, Control mental",
+      "innatosTexto": "2",
+      "proyeccionPsiquica": 115,
+      "proyeccionPsiquicaTexto": "115"
+    },
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Características anímicas sobrehumanas",
+      "Acceso a disciplinas psíquicas",
+      "Inmune a venenos naturales",
+      "Concentración extrema",
+      "Carencia de un sentido"
+    ],
+    "poderes": [
+      "Arma natural: Mordisco",
+      "Veneno índigo (Nv 60)",
+      "Movimiento de araña"
+    ],
+    "especial": "",
+    "tamanoTexto": "11 Medio",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "8",
+    "cansancioTexto": "6",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 75,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-nezuacuatil",
+    "nombre": "Nezuacuatil",
+    "subtitulo": "Enjambre de Cucarachas",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 321,
+    "nivel": 5,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos 20",
+    "pv": 960,
+    "pvTexto": "960 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 12,
+      "FUE": 12,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 70,
+      "RE": 70,
+      "RV": 70,
+      "RM": 60,
+      "RP": 60
+    },
+    "turno": 100,
+    "turnoTexto": "100 Natural",
+    "ha": 160,
+    "haTexto": "160 Aplastamiento o Presa (Fue 12)",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "80 Aplastamiento CON",
+    "taTexto": "Natural 4",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Características físicas sobrehumanas",
+      "Inhumanidad",
+      "Inmune a enfermedades naturales",
+      "Vulnerable"
+    ],
+    "poderes": [
+      "Visión extrasensorial",
+      "Cuerpo de enjambre (Metamorfismo básico, Movimiento sin peso)",
+      "Arma natural: Aplastamiento",
+      "Beso de vida (Presa 12, Efecto: Asfixia condicionada)",
+      "Daña energía"
+    ],
+    "especial": "",
+    "tamanoTexto": "24 Grande",
+    "regeneracionTexto": "6",
+    "movimientoTexto": "8",
+    "cansancioTexto": "12",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 170,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 240,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 200,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (960 Acumulación). Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-sombra",
+    "nombre": "Sombra",
+    "subtitulo": "Elemental Menor de Oscuridad",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 322,
+    "nivel": 3,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 15,
+    "claseTexto": "Entre mundos, elemental 15",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 50,
+      "RP": 50
+    },
+    "turno": 90,
+    "turnoTexto": "90 Natural",
+    "ha": 120,
+    "haTexto": "120 Garras de sombra",
+    "hd": 110,
+    "hdTipo": "HE",
+    "hdTexto": "110 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "50 Garras de sombra FRI",
+    "taTexto": "Ninguna",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Miedo racial"
+    ],
+    "poderes": [
+      "Arma natural: Garras de sombra (Daña energía, Ataque elemental: Frío, Ataque sobrenatural)",
+      "Toque helado (Efectos: Negativo y muerte Condicionados)",
+      "Forma elemental",
+      "Visión nocturna completa",
+      "Vulnerable a la luz"
+    ],
+    "especial": "",
+    "tamanoTexto": "16 Medio",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 165,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 135,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-doncella-de-la-luz",
+    "nombre": "Doncella de la Luz",
+    "subtitulo": "Elemental Mayor",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 323,
+    "nivel": 10,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 30,
+    "claseTexto": "Entre mundos, elemental 30",
+    "pv": 210,
+    "pvTexto": "210",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 13,
+      "CON": 8,
+      "FUE": 9,
+      "PER": 13,
+      "INT": 13,
+      "VOL": 12,
+      "POD": 14
+    },
+    "resistencias": {
+      "RF": 85,
+      "RE": 85,
+      "RV": 85,
+      "RM": 120,
+      "RP": 95
+    },
+    "turno": 130,
+    "turnoTexto": "130 Natural, 105 Alabarda, 120 Espada larga",
+    "ha": 230,
+    "haTexto": "230 con Espada o Alabarda +10",
+    "hd": 250,
+    "hdTipo": "HP",
+    "hdTexto": "250 con Espada o Alabarda +10",
+    "armasTexto": "",
+    "danoTexto": "100 Alabarda FIL / CON, 70 Espada larga FIL",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 80,
+      "actTexto": "80 Conjuros de Luz, 60 Otras",
+      "zeon": 1150,
+      "proyeccionMagica": 180,
+      "proyeccionMagicaTexto": "180 Ofensiva, 200 Defensiva",
+      "nivelMagiaTexto": "90 Luz",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Inmunidad",
+      "Inhumanidad",
+      "Don",
+      "Inutilidad somática",
+      "Tamaño innatural",
+      "Características anímicas sobrenaturales",
+      "Características físicas sobrehumanas"
+    ],
+    "poderes": [
+      "Filo de luz (Daña energía, Ataque elemental)",
+      "Alas luminosas (tipo 12)",
+      "RM incrementada +20",
+      "Forma elemental condicionada",
+      "Forma física a voluntad",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "Proyección Mágica como ataque y defensa.",
+    "tamanoTexto": "11 Medio",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "10/12",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 130,
+        "nota": "(180)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": "(120)"
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 190,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 190,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 100,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 30 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-silfo-elemental-de-aire",
+    "nombre": "Silfo, elemental de aire",
+    "subtitulo": "Silfo, elemental de aire",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 324,
+    "nivel": 6,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos, elemental 20",
+    "pv": 130,
+    "pvTexto": "130",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 13,
+      "DES": 13,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 10,
+      "INT": 8,
+      "VOL": 6,
+      "POD": 11
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 85,
+      "RP": 60
+    },
+    "turno": 120,
+    "turnoTexto": "120 Natural",
+    "ha": 175,
+    "haTexto": "175 Golpe de viento",
+    "hd": 180,
+    "hdTipo": "HE",
+    "hdTexto": "180 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "40 Golpe de viento CON",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 60,
+      "actTexto": "60 Aire, 40 Otras",
+      "zeon": 685,
+      "proyeccionMagica": 130,
+      "proyeccionMagicaTexto": "130 Ofensiva",
+      "nivelMagiaTexto": "Entre 60 y 80 de Aire",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Inmunidad",
+      "Inhumanidad",
+      "Don",
+      "Características anímicas sobrehumanas",
+      "Características físicas sobrehumanas",
+      "Conocimiento natural de una vía 80",
+      "Inutilidad somática",
+      "Magia condicionada"
+    ],
+    "poderes": [
+      "Arma natural: Golpe de viento (Ataque elemental)",
+      "RM +10",
+      "Forma elemental (física a voluntad)",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "Proyección Mágica como ataque.",
+    "tamanoTexto": "10 Medio",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "13 / 13",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-efreet-elemental-de-fuego",
+    "nombre": "Efreet, elemental de fuego",
+    "subtitulo": "",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 324,
+    "nivel": 6,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos, elemental 20",
+    "pv": 210,
+    "pvTexto": "210",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 10,
+      "CON": 11,
+      "FUE": 12,
+      "PER": 8,
+      "INT": 8,
+      "VOL": 11,
+      "POD": 11
+    },
+    "resistencias": {
+      "RF": 75,
+      "RE": 75,
+      "RV": 75,
+      "RM": 75,
+      "RP": 75
+    },
+    "turno": 75,
+    "turnoTexto": "75 Natural, 30 Hacha de guerra +5",
+    "ha": 170,
+    "haTexto": "170 Garras de fuego, 175 Hacha de guerra +5",
+    "hd": 155,
+    "hdTipo": "HP",
+    "hdTexto": "155 Garras de fuego, 160 Hacha de guerra +5",
+    "armasTexto": "",
+    "danoTexto": "80 Garras CAL, 100 Hacha de guerra +5 FIL",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 50,
+      "actTexto": "50 Conjuros de Fuego, 30 Otras",
+      "zeon": 610,
+      "proyeccionMagica": 140,
+      "proyeccionMagicaTexto": "140 Ofensiva",
+      "nivelMagiaTexto": "Entre 60 y 80 de Fuego",
+      "convocatoria": {}
+    },
+    "psiquicos": {
+      "potencialTexto": "+70",
+      "cvLibresTexto": "1",
+      "disciplinasTexto": "Piroquinesis: Crear fuego",
+      "innatosTexto": "Ninguno",
+      "proyeccionPsiquica": 10,
+      "proyeccionPsiquicaTexto": "10"
+    },
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Inmunidad",
+      "Inhumanidad",
+      "Don",
+      "Acceso a una disciplina psíquica",
+      "Características anímicas sobrehumanas",
+      "Características físicas sobrehumanas",
+      "Conocimiento natural de una vía 80",
+      "Inutilidad somática"
+    ],
+    "poderes": [
+      "Arma natural: Garras (Ataque elemental)",
+      "Daña energía",
+      "Forma elemental",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "Proyección Mágica como ataque, Uso de un arma (habitualmente hacha de guerra)",
+    "tamanoTexto": "23 Grande",
+    "regeneracionTexto": "5",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Forja",
+        "nombreOriginal": "Forja",
+        "valor": 110,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-titan-elemental-de-tierra",
+    "nombre": "Titán, elemental de tierra",
+    "subtitulo": "",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 324,
+    "nivel": 6,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos, elemental 20",
+    "pv": 2025,
+    "pvTexto": "2.025 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 13,
+      "FUE": 13,
+      "PER": 8,
+      "INT": 8,
+      "VOL": 10,
+      "POD": 11
+    },
+    "resistencias": {
+      "RF": 100,
+      "RE": 100,
+      "RV": 100,
+      "RM": 75,
+      "RP": 90
+    },
+    "turno": 50,
+    "turnoTexto": "50 Natural",
+    "ha": 160,
+    "haTexto": "160 Aplastamiento",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "130 Aplastamiento CON",
+    "taTexto": "Cuerpo de piedra + natural; Fil 9 Con 9 Pen 9 Cal 9 Ele 9 Fri 9 Ene 6",
+    "magia": {
+      "act": 50,
+      "actTexto": "50 Conjuros de Piedra, 30 Otras.",
+      "zeon": 710,
+      "proyeccionMagica": 20,
+      "proyeccionMagicaTexto": "20 Ofensiva",
+      "nivelMagiaTexto": "Entre 60 y 80 de Piedra",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Inmunidad",
+      "Inhumanidad",
+      "Don",
+      "Características anímicas sobrehumanas",
+      "Características físicas sobrehumanas",
+      "Conocimiento natural de una vía 80",
+      "Inutilidad somática"
+    ],
+    "poderes": [
+      "Arma natural: Puños de piedra (Ataque elemental)",
+      "Movimiento subterráneo superior",
+      "Resistencias incrementadas +20",
+      "Forma elemental",
+      "Barrera de daño 140 / 70",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "",
+    "tamanoTexto": "26 Enorme",
+    "regeneracionTexto": "6",
+    "movimientoTexto": "4",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 120,
+        "nota": "(geología)"
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resisitir el dolor",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Forja",
+        "nombreOriginal": "Forja",
+        "valor": 95,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (2.025 Acumulación). Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-ondina-elemental-de-agua",
+    "nombre": "Ondina, elemental de agua",
+    "subtitulo": "",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 324,
+    "nivel": 6,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos, elemental 20",
+    "pv": 170,
+    "pvTexto": "170",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 11,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 10,
+      "INT": 10,
+      "VOL": 8,
+      "POD": 11
+    },
+    "resistencias": {
+      "RF": 65,
+      "RE": 65,
+      "RV": 65,
+      "RM": 75,
+      "RP": 65
+    },
+    "turno": 110,
+    "turnoTexto": "110 Natural",
+    "ha": 170,
+    "haTexto": "170 Cuchillas de agua",
+    "hd": 170,
+    "hdTipo": "HE",
+    "hdTexto": "170 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "60 Cuchillas de agua FIL",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 60,
+      "actTexto": "60 Conjuros de Agua, 40 Otras",
+      "zeon": 685,
+      "proyeccionMagica": 140,
+      "proyeccionMagicaTexto": "140 Ofensiva",
+      "nivelMagiaTexto": "Entre 60 y 80 de Agua, (a veces, de 10 a 40 en Ilusión)",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Inmunidad",
+      "Inhumanidad",
+      "Don",
+      "Características anímicas sobrehumanas",
+      "Características físicas sobrehumanas",
+      "Tamaño innatural",
+      "Conocimiento natural de una vía 80",
+      "Inutilidad somática"
+    ],
+    "poderes": [
+      "Daña energía",
+      "Movimiento acuático",
+      "Forma elemental (física a voluntad)",
+      "Ver lo sobrenatural",
+      "Vulnerable"
+    ],
+    "especial": "Proyección Mágica como ataque.",
+    "tamanoTexto": "13 Medio (Var.)",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "8 / 11",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Navegación",
+        "nombreOriginal": "Navegación",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 145,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 65,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-hecatondies",
+    "nombre": "Hecatondies",
+    "subtitulo": "Golem Superior de Combate",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 326,
+    "nivel": 9,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 25,
+    "claseTexto": "Entre mundos 25",
+    "pv": 295,
+    "pvTexto": "295",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 10,
+      "CON": 12,
+      "FUE": 12,
+      "PER": 10,
+      "INT": 8,
+      "VOL": 8,
+      "POD": 10
+    },
+    "resistencias": {
+      "RF": 90,
+      "RE": 90,
+      "RV": 90,
+      "RM": 85,
+      "RP": 80
+    },
+    "turno": 105,
+    "turnoTexto": "105 Natural",
+    "ha": 230,
+    "haTexto": "230 Garras de dragón + 210 Presa con la cola; o 230 Cúpula destructora",
+    "hd": 220,
+    "hdTipo": "HP",
+    "hdTexto": "220 Garras de dragón",
+    "armasTexto": "",
+    "danoTexto": "80 Garras de dragón FIL",
+    "taTexto": "Caparazón de metal Fil 6 Con 6 Pen 6 Cal 6 Ele 6 Fri 6 Ene 3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Fue 14 Des 10 Agi 10 Con 14 Pod 10 Vol 8",
+      "acumulacionesTexto": "Fue 2 Des 1 Agi 1 Con 2 Pod 1 Vol 1",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición.",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [
+      "Inhumanidad",
+      "Exención física",
+      "Ambidiestro",
+      "Características físicas inhumanas",
+      "Inmunidad psicológica",
+      "Inmunidad elemental",
+      "Necesidad extrema",
+      "Vulnerabilidad"
+    ],
+    "poderes": [
+      "Arma natural: Garras de dragón",
+      "Cola prensil (Ataque adicional, Presa 14)",
+      "Daña energía",
+      "Cúpula destructora (Conjuro innato Condicionado)",
+      "Vuelo místico 12",
+      "Armadura física 6 y mística 3",
+      "Barrera de daño 100",
+      "Ver lo sobrenatural",
+      "Regeneración"
+    ],
+    "especial": "",
+    "tamanoTexto": "24 Grande",
+    "regeneracionTexto": "0",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Detección Ki",
+        "nombreOriginal": "Detección del Ki",
+        "valor": 150,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 25 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-grendel",
+    "nombre": "Grendel",
+    "subtitulo": "Cazador Oscuro",
+    "seccion": "seres_core",
+    "subseccion": "Natural",
+    "fuente": "Core Exxet",
+    "pagina": 327,
+    "nivel": 3,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "Natural 10",
+    "pv": 150,
+    "pvTexto": "150",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 9,
+      "FUE": 9,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 80,
+      "RM": 45,
+      "RP": 45
+    },
+    "turno": 75,
+    "turnoTexto": "75 Natural, 55 Espada larga; o como arma",
+    "ha": 120,
+    "haTexto": "120 Espada larga, Garras o Armas de cazador",
+    "hd": 100,
+    "hdTipo": "HP",
+    "hdTexto": "100 Espada larga, Garras o Armas de cazador",
+    "armasTexto": "",
+    "danoTexto": "50 Garras FIL, 60 Espada larga FIL, o como arma",
+    "taTexto": "Armadura quitinosa Fil 4 Con 4 Pen 4 Cal 4 Ele 4 Fri 4 Ene 0",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Resistencia al cansancio",
+      "Inmune a los fenómenos climáticos"
+    ],
+    "poderes": [
+      "Arma natural: Garras",
+      "Armadura física 4 Abierta",
+      "RV incrementada +30",
+      "Camuflaje camaleónico Limitado",
+      "Visión nocturna"
+    ],
+    "especial": "Tabla de armas de Cazador",
+    "tamanoTexto": "18 Medio",
+    "regeneracionTexto": "3",
+    "movimientoTexto": "8",
+    "cansancioTexto": "12",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-dragon-menor",
+    "nombre": "Dragón (Menor)",
+    "subtitulo": "La Simiente del Mundo",
+    "seccion": "seres_core",
+    "subseccion": "Natural",
+    "fuente": "Core Exxet",
+    "pagina": 328,
+    "nivel": 7,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 20,
+    "claseTexto": "Natural 20",
+    "pv": 3005,
+    "pvTexto": "3.005 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 9,
+      "CON": 14,
+      "FUE": 14,
+      "PER": 10,
+      "INT": 8,
+      "VOL": 10,
+      "POD": 12
+    },
+    "resistencias": {
+      "RF": 95,
+      "RE": 95,
+      "RV": 95,
+      "RM": 110,
+      "RP": 75
+    },
+    "turno": 70,
+    "turnoTexto": "70 Natural",
+    "ha": 190,
+    "haTexto": "190 Garras + 170 Mordisco; o 190 Aliento; o 140 Coletazo",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "130 Garras FIL, 150 Mordisco PEN, 100 Coletazo CON, 120 Aliento (Variable)",
+    "taTexto": "Natural + escamas: Fil 7 Con 7 Pen 7 Cal 7 Ele 7 Fri 7 Ene 6",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Características físicas sobrenaturales",
+      "Características anímicas sobrehumanas",
+      "Sentido agudizado",
+      "Zen",
+      "Inmunidad",
+      "Vulnerabilidad"
+    ],
+    "poderes": [
+      "Arma natural: Garras",
+      "Mordisco (Ataque adicional, Daño incrementado +20, Armadura -1) y Cola",
+      "Aliento",
+      "Daña energía",
+      "Armadura natural",
+      "Vuelo natural 12",
+      "Batir de alas",
+      "Resistencias incrementadas +10",
+      "RM incrementada +30",
+      "Barrera de daño 80",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "",
+    "tamanoTexto": "28 Enorme",
+    "regeneracionTexto": "8",
+    "movimientoTexto": "7 / 12",
+    "cansancioTexto": "14",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": "(Escuchar 130)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 85,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (3.005 Acumulación). Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-dragon-mayor",
+    "nombre": "Dragón (Mayor)",
+    "subtitulo": "",
+    "seccion": "seres_core",
+    "subseccion": "Natural",
+    "fuente": "Core Exxet",
+    "pagina": 328,
+    "nivel": 9,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 25,
+    "claseTexto": "Natural 25",
+    "pv": 5000,
+    "pvTexto": "5.000 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 9,
+      "CON": 15,
+      "FUE": 15,
+      "PER": 11,
+      "INT": 10,
+      "VOL": 11,
+      "POD": 12
+    },
+    "resistencias": {
+      "RF": 110,
+      "RE": 110,
+      "RV": 110,
+      "RM": 120,
+      "RP": 90
+    },
+    "turno": 70,
+    "turnoTexto": "70 Natural",
+    "ha": 220,
+    "haTexto": "220 Garras + 200 Mordisco; o 220 Aliento; o 170 Coletazo",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "150 Garras FIL, 170 Mordisco PEN, 120 Coletazo CON, 150 Aliento (Variable)",
+    "taTexto": "Natural + escamas: Fil 9 Con 9 Pen 9 Cal 9 Ele 9 Fri 9 Ene 8",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Características físicas sobrenaturales",
+      "Características anímicas sobrehumanas",
+      "Sentido agudizado",
+      "Zen",
+      "Inmunidad",
+      "Vulnerabilidad"
+    ],
+    "poderes": [
+      "Arma natural: Garras",
+      "Mordisco (Ataque adicional, Daño incrementado +20, Armadura -2) y Cola",
+      "Aliento",
+      "Daña energía",
+      "Armadura natural",
+      "Vuelo natural 12",
+      "Batir de alas",
+      "Resistencias incrementadas +10",
+      "RM incrementada +30",
+      "Barrera de daño 120",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "",
+    "tamanoTexto": "30 Gigantesco",
+    "regeneracionTexto": "9",
+    "movimientoTexto": "8 / 12",
+    "cansancioTexto": "15",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 115,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 130,
+        "nota": "(160 Escuchar)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 115,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 155,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 160,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (5.000 Acumulación). Gnosis 25 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-dragon-antiguo",
+    "nombre": "Dragón (Antiguo)",
+    "subtitulo": "",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 329,
+    "nivel": 11,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 30,
+    "claseTexto": "Entre mundos 30",
+    "pv": 7015,
+    "pvTexto": "7.015 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 9,
+      "CON": 17,
+      "FUE": 17,
+      "PER": 11,
+      "INT": 12,
+      "VOL": 12,
+      "POD": 13
+    },
+    "resistencias": {
+      "RF": 125,
+      "RE": 125,
+      "RV": 125,
+      "RM": 135,
+      "RP": 100
+    },
+    "turno": 70,
+    "turnoTexto": "70 Natural",
+    "ha": 240,
+    "haTexto": "240 Garras + 220 Mordisco; o 240 Aliento; o 190 Coletazo",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "170 Garras FIL, 190 Mordisco PEN, 140 Coletazo CON, 250 Aliento (Variable)",
+    "taTexto": "Natural + escamas: Fil 12 Con 12 Pen 12 Cal 12 Ele 12 Fri 12 Ene 12",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Características físicas divinas",
+      "Características anímicas sobrehumanas",
+      "Sentido agudizado",
+      "Zen",
+      "Inmunidad natural",
+      "Vulnerabilidad"
+    ],
+    "poderes": [
+      "Arma natural: Garras",
+      "Mordisco (Ataque adicional, Daño incrementado +20, Armadura -3) y Cola",
+      "Aliento",
+      "Daña energía",
+      "Armadura natural",
+      "Vuelo natural 12",
+      "Batir de alas",
+      "Resistencias incrementadas +10",
+      "RM incrementada +30",
+      "Barrera de daño 160",
+      "Ver lo sobrenatural"
+    ],
+    "especial": "",
+    "tamanoTexto": "34 Colosal",
+    "regeneracionTexto": "11",
+    "movimientoTexto": "9 / 12",
+    "cansancioTexto": "17",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 95,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 160,
+        "nota": "(190 Escuchar)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 120,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (7.015 Acumulación). Gnosis 30 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-zombi",
+    "nombre": "Zombi",
+    "subtitulo": "Cadáver Animado",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 329,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 10,
+    "claseTexto": "Entre mundos, no muerto 10",
+    "pv": 345,
+    "pvTexto": "345 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 5,
+      "INT": 2,
+      "VOL": 1,
+      "POD": 1
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 25,
+      "RV": 25,
+      "RM": 0,
+      "RP": 0
+    },
+    "turno": 40,
+    "turnoTexto": "40 Natural; o como arma",
+    "ha": 50,
+    "haTexto": "50 Mordisco, Golpes o Arma",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "20 Mordiscos y Golpes CON / PEN, o como Arma",
+    "taTexto": "Natural 3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Sentido agudizado: Olfato",
+      "Visión nocturna completa",
+      "Inmunidad psicológica",
+      "Tamaño innatural"
+    ],
+    "poderes": [
+      "RF Incrementada +20"
+    ],
+    "especial": "",
+    "tamanoTexto": "15 Medio",
+    "regeneracionTexto": "0",
+    "movimientoTexto": "5",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": "(Olfato 60)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (345 Acumulación).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-degollador",
+    "nombre": "Degollador",
+    "subtitulo": "Quimera No Muerta",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 330,
+    "nivel": 5,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro en armas",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos, no muerto 20",
+    "pv": 380,
+    "pvTexto": "380",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 6,
+      "CON": 12,
+      "FUE": 13,
+      "PER": 7,
+      "INT": 5,
+      "VOL": 6,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 70,
+      "RE": 70,
+      "RV": 70,
+      "RM": 60,
+      "RP": 55
+    },
+    "turno": 70,
+    "turnoTexto": "70 Natural",
+    "ha": 160,
+    "haTexto": "160 Garras y huesos",
+    "hd": 140,
+    "hdTipo": "HP",
+    "hdTexto": "140 Garras y huesos",
+    "armasTexto": "",
+    "danoTexto": "100 Garras y huesos FIL / CON",
+    "taTexto": "Natural Fil 6 Con 6 Pen 6 Cal 6 Ele 6 Fri 6 Ene 0",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Inhumanidad",
+      "Exención física",
+      "Características físicas inhumanas",
+      "Inmunidad psicológica",
+      "Tamaño innatural"
+    ],
+    "poderes": [
+      "Arma natural: Garras y huesos (Daño incrementado)",
+      "Daña energía",
+      "Resistencia incrementada +20",
+      "Armadura física 6 Abierta",
+      "Barrera de daño 60",
+      "Regeneración 16 Limitada",
+      "Visión extrasensorial"
+    ],
+    "especial": "",
+    "tamanoTexto": "24 Grande",
+    "regeneracionTexto": "0 / 16",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastreas",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 135,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-asagiri",
+    "nombre": "Asagiri",
+    "subtitulo": "Espíritu de la Caza",
+    "seccion": "seres_core",
+    "subseccion": "Ánima",
+    "fuente": "Core Exxet",
+    "pagina": 331,
+    "nivel": 4,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Ánima",
+    "gnosis": 20,
+    "claseTexto": "Ánima 20",
+    "pv": 105,
+    "pvTexto": "105 Bestia / 130 Espíritu",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 9,
+      "INT": 6,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 55,
+      "RP": 55
+    },
+    "turno": 120,
+    "turnoTexto": "120 Bestia / 100 Espíritu",
+    "ha": 140,
+    "haTexto": "140 Garras y fauces",
+    "hd": 110,
+    "hdTipo": "HE",
+    "hdTexto": "110 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "60 Garras y fauces",
+    "taTexto": "Natural Fil 6 Con 6 Pen 6 Cal 6 Ele 6 Fri 6 Ene 3",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Inhumanidad",
+      "Exención física",
+      "Características físicas inhumanas especiales",
+      "Sentidos agudizados: olfato y oído",
+      "Afinidad"
+    ],
+    "poderes": [
+      "Posesión Condicionada",
+      "Forma de bestia (Metamorfismo básico Condicionado, Arma natural: Garras y fauces, Reacción incrementada +20)",
+      "La senda de las bestias (Movimiento +2, Movimiento libre por la naturaleza)",
+      "Inmunidad física 80 Condicionada",
+      "Debilidad"
+    ],
+    "especial": "",
+    "tamanoTexto": "12 Medio",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "10 / 8",
+    "cansancioTexto": "8 / Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 90,
+        "nota": "(Olfato y oído 120)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 120,
+        "nota": "(Olfato 150)"
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 130,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con valores múltiples/estructura (105 Bestia / 130 Espíritu). Gnosis 20 (ser sobrenatural / Creación de Seres). Posee valores condicionales según forma o entorno.",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-filisnogos",
+    "nombre": "Filisnogos",
+    "subtitulo": "La Venganza de la Antigüedad",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 331,
+    "nivel": 15,
+    "categoria": "Paladín Oscuro",
+    "categoriaOriginal": "Paladín oscuro",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 40,
+    "claseTexto": "Entre mundos 40",
+    "pv": 8565,
+    "pvTexto": "8.565",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 8,
+      "DES": 12,
+      "CON": 18,
+      "FUE": 18,
+      "PER": 12,
+      "INT": 10,
+      "VOL": 15,
+      "POD": 15
+    },
+    "resistencias": {
+      "RF": 140,
+      "RE": 140,
+      "RV": 140,
+      "RM": 180,
+      "RP": 180
+    },
+    "turno": 105,
+    "turnoTexto": "105 Natural",
+    "ha": 300,
+    "haTexto": "300 Pilar de almas + 260 Apéndices (6 ataques); 300 Destrucción gravitacional",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "200 Pilar de almas FIL, 180 Apéndices CON",
+    "taTexto": "Natural 10",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Características físicas divinas",
+      "Características anímicas sobrenaturales",
+      "Exención física",
+      "Zen",
+      "Inmunidad",
+      "Inmunidad psicológica",
+      "Vulnerabilidad",
+      "Necesidad física"
+    ],
+    "poderes": [
+      "Arma natural: Pilar de almas (Daño incrementado +20) y apéndices (Seis ataques adicionales)",
+      "Daña energía",
+      "Destrucción gravitacional (Conjuro innato)",
+      "Desplazamiento subterráneo superior",
+      "Resistencia magia y psíquica incrementadas +50",
+      "Regeneración 17 Condicionada",
+      "Inmunidad física 80",
+      "Ver lo sobrenatural",
+      "Vulnerable"
+    ],
+    "especial": "",
+    "tamanoTexto": "36 Colosal",
+    "regeneracionTexto": "17 / 10",
+    "movimientoTexto": "8 / 4",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 280,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 240,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 260,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 190,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 40 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-aberracion",
+    "nombre": "Aberración",
+    "subtitulo": "Engendro del Dolor",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 333,
+    "nivel": 4,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro en armas",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 20,
+    "claseTexto": "Entre mundos 20",
+    "pv": 900,
+    "pvTexto": "900 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 9,
+      "FUE": 11,
+      "PER": 6,
+      "INT": 3,
+      "VOL": 6,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 55,
+      "RP": 50
+    },
+    "turno": 70,
+    "turnoTexto": "70 Natural",
+    "ha": 140,
+    "haTexto": "140 Garras y fauces",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "70 Garras y fauces FIL",
+    "taTexto": "Natural 3 Habilidades esenciales: Inhumanidad, Resistencia al cansancio, Características físicas inhumanas, Sin Inconsciencia.",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Arma natural: Garras y fauces serradas (Crítico incrementado, Daño incrementado +10)",
+      "Regeneración 12 condicionada",
+      "Lazo de sufrimiento (Aura: Dolor condicionado)",
+      "Visión nocturna completa"
+    ],
+    "especial": "",
+    "tamanoTexto": "20 Medio",
+    "regeneracionTexto": "12 / 3",
+    "movimientoTexto": "6",
+    "cansancioTexto": "13",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (900 Acumulación). Gnosis 20 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "core-ser-senor-de-las-tinieblas",
+    "nombre": "Señor de las Tinieblas",
+    "subtitulo": "Elemental Mayor",
+    "seccion": "seres_core",
+    "subseccion": "Entre mundos",
+    "fuente": "Core Exxet",
+    "pagina": 333,
+    "nivel": 10,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 30,
+    "claseTexto": "Entre mundos, elemental 30",
+    "pv": 275,
+    "pvTexto": "275",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 13,
+      "CON": 13,
+      "FUE": 12,
+      "PER": 11,
+      "INT": 12,
+      "VOL": 12,
+      "POD": 13
+    },
+    "resistencias": {
+      "RF": 100,
+      "RE": 100,
+      "RV": 100,
+      "RM": 120,
+      "RP": 95
+    },
+    "turno": 115,
+    "turnoTexto": "115 Natural, 125 En forma humana",
+    "ha": 250,
+    "haTexto": "250 Garras de sombra",
+    "hd": 230,
+    "hdTipo": "HP",
+    "hdTexto": "230 Garras de sombra",
+    "armasTexto": "",
+    "danoTexto": "120 Garras de sombra FIL / FRI",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 80,
+      "actTexto": "80 Conjuros de Oscuridad, 60 Otras",
+      "zeon": 1150,
+      "proyeccionMagica": 200,
+      "proyeccionMagicaTexto": "200 Ofensiva",
+      "nivelMagiaTexto": "90 Oscuridad",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Exención física",
+      "Inmunidad elemental: Oscuridad (mitad de daño)",
+      "Inhumanidad",
+      "Don",
+      "Inutilidad somática",
+      "Características anímicas sobrenaturales",
+      "Características físicas sobrehumanas"
+    ],
+    "poderes": [
+      "Arma natural: Garras oscuras (Armadura -1, Daña energía, Daño incrementado +40, Ataque elemental)",
+      "Metamorfismo condicionado",
+      "RM incrementada +20",
+      "Forma elemental condicionada",
+      "Forma física a voluntad",
+      "Ojos de sombra (Ver lo sobrenatural, visión nocturna completa)"
+    ],
+    "especial": "Proyección Mágica como ataque.",
+    "tamanoTexto": "24 Grande (Var.)",
+    "regeneracionTexto": "7",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 90,
+        "nota": "(130)"
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 85,
+        "nota": "(135)"
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 30 (ser sobrenatural / Creación de Seres). Posee valores condicionales según forma o entorno.",
+    "formatoOrigen": "completo"
+  }
+]

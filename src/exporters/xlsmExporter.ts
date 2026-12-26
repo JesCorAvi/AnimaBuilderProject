@@ -985,7 +985,15 @@ function buildAllSheetEdits(
   }
 
   setCell(wsP, 'F31', sheet.armaDesarrollada || 'Desarmado');
-  setCell(wsP, 'AB13', sheet.general.gnosis || null);
+  setCell(wsP, 'D30', sheet.bonoEspecialTurno || null);
+  setCell(wsP, 'L13', sheet.bonoEspecialRegen || null);
+  setCell(wsP, 'O18', sheet.bonoEspecialCansancio || null);
+  setCell(wsP, 'I58', sheet.bonoEspecialResistencias.RF || null);
+  setCell(wsP, 'I59', sheet.bonoEspecialResistencias.RE || null);
+  setCell(wsP, 'I60', sheet.bonoEspecialResistencias.RV || null);
+  setCell(wsP, 'I61', sheet.bonoEspecialResistencias.RM || null);
+  setCell(wsP, 'I62', sheet.bonoEspecialResistencias.RP || null);
+  setCell(wsP, 'AB13', sheet.general.gnosis ?? null);
   setCell(wsP, 'Y11', sheet.general.tipoCriatura || 'Natural');
   setCell(wsP, 'Y24', sheet.ajusteLegadosComoNivel ? null : 'No');
 
@@ -1188,7 +1196,7 @@ function buildAllSheetEdits(
     setCell(wsPDs, `Z${r}`, esp !== 0 ? esp : null);
   }
 
-  // Múltiplos de vida (PDs!K188:S188 almacenan PD = múltiplos * CosteMultiploPV; U188 es fórmula)
+  // Múltiplos de vida (PDs!K188:S188 almacenan PD = múltiplos * CosteMultiploPV; U188 es fórmula; X188 bono especial PV)
   ['K', 'M', 'O', 'Q', 'S'].forEach((col, ci) => {
     const cnt = sheet.multiplosVidaComprados[ci] ?? 0;
     const cat = sheet.categorias[ci];
@@ -1196,6 +1204,7 @@ function buildAllSheetEdits(
     const pds = cnt > 0 && cost > 0 ? cnt * cost : 0;
     setCell(wsPDs, `${col}188`, pds > 0 ? pds : null);
   });
+  setCell(wsPDs, 'X188', sheet.bonoEspecialVida || null);
 
   // Tablas sobrenaturales y patrones mentales (PDs!E102:E103, E113, E114:E119)
   const sobrenatCost = (name: string): number => {

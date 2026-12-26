@@ -3,6 +3,7 @@ import {
   AlertCircle,
   ArrowLeft,
   BarChart3,
+  BookOpen,
   Brain,
   Check,
   Cloud,
@@ -89,6 +90,9 @@ const DisclaimerDialog = React.lazy(() =>
 );
 const CampaignsView = React.lazy(() =>
   import('@/ui/components/CampaignsView').then((m) => ({ default: m.CampaignsView })),
+);
+const BestiarioView = React.lazy(() =>
+  import('@/ui/components/BestiarioView').then((m) => ({ default: m.BestiarioView })),
 );
 
 function ViewSkeleton() {
@@ -232,7 +236,11 @@ export function App() {
   }
 
   const inSheet =
-    (isReadOnlySheet || (activeTab !== 'dashboard' && activeTab !== 'campaigns' && Boolean(activeSheet))) &&
+    (isReadOnlySheet ||
+      (activeTab !== 'dashboard' &&
+        activeTab !== 'campaigns' &&
+        activeTab !== 'bestiario' &&
+        Boolean(activeSheet))) &&
     Boolean(computed);
   const activeBook = getBookForTab(activeTab);
 
@@ -307,7 +315,7 @@ export function App() {
               <span className="h-6 w-6 rounded-[2px] border border-brass bg-primary-solid text-primary-foreground flex items-center justify-center font-title font-bold text-xs leading-none">
                 A
               </span>
-              <span className="font-title font-semibold tracking-[0.08em] text-[13.5px] text-primary leading-none">
+              <span className="font-title font-semibold tracking-[0.08em] text-[13.5px] text-primary leading-none hidden sm:inline">
                 ANIMA
               </span>
               {!inSheet && (
@@ -318,11 +326,11 @@ export function App() {
             </button>
 
             {!isAnyReadOnlyMode && !inSheet && (
-              <nav aria-label="Secciones principales" className="flex items-center gap-1 pl-2 border-l border-border">
+              <nav aria-label="Secciones principales" className="flex items-center gap-0.5 sm:gap-1 pl-1.5 sm:pl-2 border-l border-border">
                 <Button
                   size="sm"
                   variant={activeTab === 'dashboard' ? 'secondary' : 'ghost'}
-                  className="h-7 px-2 text-xs"
+                  className="h-7 px-1.5 sm:px-2 text-[11px] sm:text-xs"
                   onClick={() => setActiveTab('dashboard')}
                 >
                   Personajes
@@ -330,14 +338,23 @@ export function App() {
                 <Button
                   size="sm"
                   variant={activeTab === 'campaigns' ? 'secondary' : 'ghost'}
-                  className="h-7 px-2 text-xs"
+                  className="h-7 px-1.5 sm:px-2 text-[11px] sm:text-xs"
                   onClick={() => {
                     setActiveCampaignId(null);
                     setActiveTab('campaigns');
                   }}
                 >
-                  <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                  <Users className="h-3.5 w-3.5 hidden sm:inline" aria-hidden="true" />
                   <span>Campañas</span>
+                </Button>
+                <Button
+                  size="sm"
+                  variant={activeTab === 'bestiario' ? 'secondary' : 'ghost'}
+                  className="h-7 px-1.5 sm:px-2 text-[11px] sm:text-xs"
+                  onClick={() => setActiveTab('bestiario')}
+                >
+                  <BookOpen className="h-3.5 w-3.5 hidden sm:inline" aria-hidden="true" />
+                  <span>Bestiario</span>
                 </Button>
               </nav>
             )}
@@ -701,6 +718,10 @@ export function App() {
           ) : activeTab === 'campaigns' && !isReadOnlySheet ? (
             <React.Suspense fallback={<ViewSkeleton />}>
               <CampaignsView />
+            </React.Suspense>
+          ) : activeTab === 'bestiario' && !isReadOnlySheet ? (
+            <React.Suspense fallback={<ViewSkeleton />}>
+              <BestiarioView />
             </React.Suspense>
           ) : !inSheet || !activeSheet || !computed ? (
             <DashboardView />

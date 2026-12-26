@@ -1,0 +1,418 @@
+[
+  {
+    "id": "web-ser-goul",
+    "nombre": "Goul",
+    "subtitulo": "Devorador de cadáveres",
+    "seccion": "seres_web",
+    "subseccion": "Entre mundos",
+    "fuente": "Complemento Web Vol. 1",
+    "pagina": 7,
+    "nivel": 2,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 10,
+    "claseTexto": "Entre mundos, no muerto 10",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 7,
+      "PER": 6,
+      "INT": 4,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 75,
+    "turnoTexto": "75 Natural",
+    "ha": 90,
+    "haTexto": "90 Garras y fauces",
+    "hd": 80,
+    "hdTipo": "HE",
+    "hdTexto": "80 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "45 Garras",
+    "taTexto": "Ninguna",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Sentido agudizado (Olfato)",
+      "Inmune a las enfermedades naturales",
+      "No respira",
+      "Vicio racial",
+      "Necesidad física",
+      "Miedo racial",
+      "Vulnerable"
+    ],
+    "poderes": [
+      "Arma natural: garras y fauces",
+      "Movimiento subterráneo",
+      "Regeneración 14 (Condicionada)",
+      "Visión nocturna"
+    ],
+    "especial": "",
+    "tamanoTexto": "13 Medio",
+    "regeneracionTexto": "0 / 14",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": "(100 olfato)"
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": "(80 olfato)"
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "web-ser-karridor",
+    "nombre": "Karridor",
+    "subtitulo": "Portador de plagas",
+    "seccion": "seres_web",
+    "subseccion": "Entre mundos",
+    "fuente": "Complemento Web Vol. 1",
+    "pagina": 8,
+    "nivel": 8,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 25,
+    "claseTexto": "Entre mundos, no muerto 25",
+    "pv": 1710,
+    "pvTexto": "1.710 Acumulación",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 10,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 8,
+      "VOL": 10,
+      "POD": 12
+    },
+    "resistencias": {
+      "RF": 80,
+      "RE": 80,
+      "RV": 80,
+      "RM": 85,
+      "RP": 80
+    },
+    "turno": 90,
+    "turnoTexto": "90 Natural",
+    "ha": 200,
+    "haTexto": "200 Toque corruptor",
+    "hd": null,
+    "hdTipo": "Acumulación",
+    "hdTexto": "Acumulación",
+    "armasTexto": "",
+    "danoTexto": "50 Toque corruptor",
+    "taTexto": "Huesos reforzados + Natural: Fil 6 Con 6 Pen 6 Cal 6 Ele 6 Fri 6 Ene 3 Habilidades esenciales: Exención física, Características anímicas sobrehumanas, Inmunidad psicológica, Inmune a todas las enfermedades, Vulnerable (fuego, doble).",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Arma natural: Toque corruptor (Daña energía)",
+      "Armadura natural",
+      "Regeneración",
+      "Debilidad ante el agua sagrada",
+      "Ver lo sobrenatural",
+      "Aliento de enfermedad",
+      "Maestro de los muertos"
+    ],
+    "especial": "",
+    "tamanoTexto": "13 Medio",
+    "regeneracionTexto": "15",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "PV con Acumulación de daño (1.710 Acumulación). Gnosis 25 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "web-ser-harekawa",
+    "nombre": "Harekawa",
+    "subtitulo": "Señor de los bosques",
+    "seccion": "seres_web",
+    "subseccion": "Ánima",
+    "fuente": "Complemento Web Vol. 1",
+    "pagina": 10,
+    "nivel": 9,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Ánima",
+    "gnosis": 30,
+    "claseTexto": "Espíritu 30",
+    "pv": 180,
+    "pvTexto": "180",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 8,
+      "CON": null,
+      "FUE": 8,
+      "PER": 10,
+      "INT": 12,
+      "VOL": 12,
+      "POD": 14
+    },
+    "resistencias": {
+      "RF": 85,
+      "RE": 85,
+      "RV": 85,
+      "RM": 120,
+      "RP": 95
+    },
+    "turno": 110,
+    "turnoTexto": "110 Natural",
+    "ha": 40,
+    "haTexto": "40 Armas naturales",
+    "hd": 40,
+    "hdTipo": "HE",
+    "hdTexto": "40 Esquiva",
+    "armasTexto": "",
+    "danoTexto": "50 Armas naturales",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 90,
+      "actTexto": "90",
+      "zeon": 1100,
+      "proyeccionMagica": 200,
+      "proyeccionMagicaTexto": "200",
+      "nivelMagiaTexto": "90 Esencia",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [
+      "Don",
+      "Inutilidad somática",
+      "Inutilidad oral",
+      "Características anímicas sobrenaturales",
+      "Afinidad"
+    ],
+    "poderes": [
+      "Espíritu de los bosques",
+      "Metamorfismo",
+      "Alma del bosque",
+      "Transporte a través de la naturaleza",
+      "Regeneración"
+    ],
+    "especial": "",
+    "tamanoTexto": "18 Medio (variable)",
+    "regeneracionTexto": "17",
+    "movimientoTexto": "8",
+    "cansancioTexto": "Incansable",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Sin atributo (CON: '-') en el libro; se exporta como 0. Gnosis 30 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  },
+  {
+    "id": "web-ser-gandalfhon",
+    "nombre": "Gandalfhon",
+    "subtitulo": "Ogro de la Desesperación",
+    "seccion": "seres_web",
+    "subseccion": "Entre mundos",
+    "fuente": "Complemento Web Vol. 1",
+    "pagina": 11,
+    "nivel": 6,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Entre mundos",
+    "gnosis": 25,
+    "claseTexto": "Entre mundos 25",
+    "pv": 250,
+    "pvTexto": "250",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 4,
+      "DES": 6,
+      "CON": 12,
+      "FUE": 13,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 10,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 75,
+      "RE": 75,
+      "RV": 75,
+      "RM": 65,
+      "RP": 70
+    },
+    "turno": 50,
+    "turnoTexto": "50 Natural, 15 Angurolax",
+    "ha": 170,
+    "haTexto": "170 Garras de cuchilla + 175 Angulorax; o 145 Agarre + 175 Angulorax; o 175 Rayo.",
+    "hd": 175,
+    "hdTipo": "HP",
+    "hdTexto": "175 Angulorax, 150 Garras de cuchilla",
+    "armasTexto": "",
+    "danoTexto": "130 Angurolax CON / ELE, 120 Garras de cuchilla PEN, 100 Rayo ELE.",
+    "taTexto": "Fragmento + Natural: Fil 6 Con 5 Pen 5 Cal 5 Ele 5 Fri 5 Ene 0",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Fue 16 Des 6 Agi 4 Con 14 Pod 8 Vol 10 Per 8",
+      "acumulacionesTexto": "Fue 3 Des 1 Agi 1 Con 2 Pod 1 Vol 2 Per 1",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Técnica; Despedazador.",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [
+      "Características físicas sobrehumanas",
+      "Inhumanidad",
+      "Ambidiestro",
+      "Sin inconsciencia",
+      "Inmunidad"
+    ],
+    "poderes": [
+      "Angurolax",
+      "Arma natural; Garras de cuchillas (Armadura -2, Crítico incrementado +20, Daña energía)",
+      "Angurolax",
+      "Llamar el rayo",
+      "Barrera de daño 60",
+      "Armadura física 4",
+      "Ojos de la Desesperación (Ver lo sobrenatural, Visión extrasensorial)"
+    ],
+    "especial": "Tabla de agarre, Combate desarmado.",
+    "tamanoTexto": "25 Enorme",
+    "regeneracionTexto": "4",
+    "movimientoTexto": "5",
+    "cansancioTexto": "12",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Gnosis 25 (ser sobrenatural / Creación de Seres).",
+    "formatoOrigen": "completo"
+  }
+]

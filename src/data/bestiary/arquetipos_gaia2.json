@@ -1,0 +1,5482 @@
+[
+  {
+    "id": "g2-arq-indigena",
+    "nombre": "Indígena",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 1,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 55,
+    "turnoTexto": "55/45",
+    "ha": 65,
+    "haTexto": "65",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Espada Corta",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Aborigen.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-guardia-manterro",
+    "nombre": "Guardia Manterro",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 5,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 45,
+    "turnoTexto": "45/25",
+    "ha": 40,
+    "haTexto": "40",
+    "hd": 50,
+    "hdTipo": "HE",
+    "hdTexto": "50",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "60",
+    "taTexto": "Cuero",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-soldado-manterro",
+    "nombre": "Soldado Manterro",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 1,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 55,
+    "turnoTexto": "55/25",
+    "ha": 65,
+    "haTexto": "65",
+    "hd": 65,
+    "hdTipo": "HP",
+    "hdTexto": "65",
+    "armasTexto": "Espada larga",
+    "danoTexto": "60",
+    "taTexto": "Cuero tachonado",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Soldado",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 5,
+        "nota": "(15)"
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 5,
+        "nota": "(15)"
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 10,
+        "nota": "(20)"
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 5,
+        "nota": "(15)"
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-caballero-de-libra",
+    "nombre": "Caballero de Libra",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 3,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro en armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 220,
+    "pvTexto": "220",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 65,
+    "turnoTexto": "65/20",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": 105,
+    "hdTipo": "HP",
+    "hdTexto": "105/125",
+    "armasTexto": "Espada larga / Escudo medio",
+    "danoTexto": "60 / 30",
+    "taTexto": "Semicompleta",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Caballero",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-agente-basico-de-equilibrium",
+    "nombre": "Agente Básico de Equilibrium",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 5,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 120,
+    "pvTexto": "120",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 8,
+      "INT": 7,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 60,
+      "RP": 60
+    },
+    "turno": 110,
+    "turnoTexto": "110/100",
+    "ha": 140,
+    "haTexto": "140",
+    "hd": 140,
+    "hdTipo": "HE",
+    "hdTexto": "140",
+    "armasTexto": "Espada larga (especial)",
+    "danoTexto": "70",
+    "taTexto": "Gabardina armada (especial)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Fue 12 Des 8 Agi 8 Con 7 Pod 12 Vol 8 Total: 55",
+      "acumulacionesTexto": "Fue 1 Des 2 Agi 1 Con 1 Pod 2 Vol 1",
+      "habilidadesTexto": "",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Uso del Ki, Control del Ki, Uso de la energía Necesaria, Ocultación del Ki 1 Técnica variada de Ki.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilio",
+        "valor": 125,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 125,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robo",
+        "valor": 95,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 115,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-noble-local",
+    "nombre": "Noble Local",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Manterra",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 29,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 7,
+      "VOL": 7,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 60,
+    "turnoTexto": "60/50",
+    "ha": 50,
+    "haTexto": "50",
+    "hd": 50,
+    "hdTipo": "HE",
+    "hdTexto": "50",
+    "armasTexto": "Sable",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-colono",
+    "nombre": "Colono",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 7,
+      "PER": 7,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 30,
+    "haTexto": "30",
+    "hd": 45,
+    "hdTipo": "HE",
+    "hdTexto": "45",
+    "armasTexto": "Daga",
+    "danoTexto": "35",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-barbaro-de-las-llanuras",
+    "nombre": "Bárbaro de las Llanuras",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 1,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro en armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 130,
+    "pvTexto": "130",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 55,
+    "turnoTexto": "55/5/35",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 65,
+    "hdTipo": "HP",
+    "hdTexto": "65",
+    "armasTexto": "Espada bastarda / Hacha de mano",
+    "danoTexto": "90 / 55",
+    "taTexto": "Piel",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Bárbaro",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-barbaro-jayan-de-las-llanuras",
+    "nombre": "Bárbaro Jayán de las Llanuras",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 2,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro en armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 175,
+    "pvTexto": "175",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 10,
+      "FUE": 10,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 15,
+      "RP": 35
+    },
+    "turno": 60,
+    "turnoTexto": "60/10/40",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 95,
+    "hdTipo": "HP",
+    "hdTexto": "95",
+    "armasTexto": "Espada bastarda / Hacha de mano",
+    "danoTexto": "100 / 70",
+    "taTexto": "Piel",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Bárbaro",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-chaman-jayan",
+    "nombre": "Chamán Jayán",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 2,
+    "categoria": "Conjurador",
+    "categoriaOriginal": "Convocador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 130,
+    "pvTexto": "130",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 9,
+      "FUE": 9,
+      "PER": 7,
+      "INT": 8,
+      "VOL": 6,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 25,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 30,
+      "actTexto": "30",
+      "zeon": 910,
+      "proyeccionMagica": 70,
+      "proyeccionMagicaTexto": "70",
+      "nivelMagiaTexto": "10 Convocar 50 Controlar 30 Atar 30 Desconvocar 50 Resistencias: RF 45, RE 45, RV 45, RM 25, RP 40",
+      "convocatoria": {
+        "convocar": 50,
+        "dominar": 30,
+        "atar": 30,
+        "desconvocar": 50
+      }
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-habitante-de-la-cicatriz",
+    "nombre": "Habitante de la Cicatriz",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 2,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 11,
+      "PER": 7,
+      "INT": 3,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60/35",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 90,
+    "hdTipo": "HE",
+    "hdTexto": "90",
+    "armasTexto": "Lanza",
+    "danoTexto": "60",
+    "taTexto": "Piel",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Nómada",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultación",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 45,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-generico-del-clan-blanco",
+    "nombre": "Miembro genérico del Clan Blanco",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Corinia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 38,
+    "nivel": 3,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 7,
+      "INT": 5,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 70,
+    "turnoTexto": "70/45",
+    "ha": 130,
+    "haTexto": "130",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Cimitarra",
+    "danoTexto": "60",
+    "taTexto": "Piel",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Asesino",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 95,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Esta ficha refleja al miembro típico del clan, sin muchas de las habilidades Sobrenaturales que muchos poseen.",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-ciudadano-arabales-medio",
+    "nombre": "Ciudadano Arabalés medio",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Arabal",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 46,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 7,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 25,
+    "hdTipo": "HE",
+    "hdTexto": "25",
+    "armasTexto": "Cualquiera",
+    "danoTexto": "Variable",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Navegación",
+        "nombreOriginal": "Navegación",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 5,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 5,
+        "nota": "(local)"
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Bailar",
+        "valor": 15,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-marinero-arabales",
+    "nombre": "Marinero Arabalés",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Arabal",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 47,
+    "nivel": 1,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 5,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 55,
+    "turnoTexto": "55/45",
+    "ha": 60,
+    "haTexto": "60",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Sable",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Navegación",
+        "nombreOriginal": "Navegación",
+        "valor": 95,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-capitan-arabales",
+    "nombre": "Capitán Arabalés",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Arabal",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 47,
+    "nivel": 3,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 100,
+    "pvTexto": "100",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 5,
+      "INT": 7,
+      "VOL": 6,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 45,
+      "RP": 45
+    },
+    "turno": 75,
+    "turnoTexto": "75/65",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Sable",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Navegación",
+        "nombreOriginal": "Navegación",
+        "valor": 120,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-cazador-pristino",
+    "nombre": "Cazador Pristino",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Pristina",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 56,
+    "nivel": 1,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 35,
+      "RP": 30
+    },
+    "turno": 60,
+    "turnoTexto": "60/40",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 80,
+    "hdTipo": "HE",
+    "hdTexto": "80",
+    "armasTexto": "Espada larga",
+    "danoTexto": "55",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Cazador",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 10,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-montaraz-de-elna",
+    "nombre": "Montaraz de Elna",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Pristina",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 56,
+    "nivel": 2,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 35,
+      "RP": 35
+    },
+    "turno": 55,
+    "turnoTexto": "55/30",
+    "ha": 85,
+    "haTexto": "85",
+    "hd": 90,
+    "hdTipo": "HE",
+    "hdTexto": "90",
+    "armasTexto": "Espada Corta/ Arco",
+    "danoTexto": "45/30",
+    "taTexto": "Cuero",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Cazador.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 50,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-explorador-de-arces-daimah",
+    "nombre": "Explorador de Arces (Daimah)",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Pristina",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 56,
+    "nivel": 4,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 135,
+    "pvTexto": "135",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 9,
+      "CON": 7,
+      "FUE": 5,
+      "PER": 9,
+      "INT": 7,
+      "VOL": 5,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 50,
+      "RP": 45
+    },
+    "turno": 90,
+    "turnoTexto": "90/85/60",
+    "ha": 130,
+    "haTexto": "130",
+    "hd": 130,
+    "hdTipo": "HE",
+    "hdTexto": "130",
+    "armasTexto": "Arco corto / Tanto",
+    "danoTexto": "Flecha descarga 50 / Tanto 50",
+    "taTexto": "Piel",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Ninja",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-campesino",
+    "nombre": "Campesino",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Ygdramar",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 67,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 7,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 20,
+      "RP": 20
+    },
+    "turno": 50,
+    "turnoTexto": "50",
+    "ha": 20,
+    "haTexto": "20",
+    "hd": 25,
+    "hdTipo": "HE",
+    "hdTexto": "25",
+    "armasTexto": "Daga",
+    "danoTexto": "35",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 15,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-caballero-regular",
+    "nombre": "Caballero Regular",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Ygdramar",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 67,
+    "nivel": 2,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro en armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 135,
+    "pvTexto": "135",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 7,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 65,
+    "turnoTexto": "65/10",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": 80,
+    "hdTipo": "HP",
+    "hdTexto": "80",
+    "armasTexto": "Lanza de caballería / Espada larga",
+    "danoTexto": "140 / 60",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Soldado",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-noble",
+    "nombre": "Noble",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Ygdramar",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 67,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 7,
+      "VOL": 7,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 65,
+    "turnoTexto": "65/50",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 70,
+    "hdTipo": "HE",
+    "hdTexto": "70",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "50",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Soldado",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-del-jardin-de-las-sinfonias",
+    "nombre": "Miembro del Jardín de las Sinfonias",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 76,
+    "nivel": 3,
+    "categoria": "Ladrón",
+    "categoriaOriginal": "Ladrón",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 8,
+      "INT": 8,
+      "VOL": 7,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 50,
+      "RP": 45
+    },
+    "turno": 80,
+    "turnoTexto": "80/75",
+    "ha": 60,
+    "haTexto": "60",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-de-lionise",
+    "nombre": "Miembro de Lionise",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 77,
+    "nivel": 2,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60/40",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 80,
+    "hdTipo": "HE",
+    "hdTexto": "80",
+    "armasTexto": "Espada larga",
+    "danoTexto": "60",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Cazador",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 115,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-de-gatislambrogio",
+    "nombre": "Miembro de Gatislambrogio",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 77,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 7,
+      "VOL": 6,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60/50",
+    "ha": 60,
+    "haTexto": "60",
+    "hd": 65,
+    "hdTipo": "HE",
+    "hdTexto": "65",
+    "armasTexto": "Sable",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Navegación",
+        "nombreOriginal": "Navegación",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Forja",
+        "nombreOriginal": "Forja",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Cerrajería",
+        "nombreOriginal": "Cerrajería",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Esconderse",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-de-el-circulo",
+    "nombre": "Miembro de el Círculo",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 77,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 7,
+      "VOL": 7,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60/50",
+    "ha": 50,
+    "haTexto": "50",
+    "hd": 50,
+    "hdTipo": "HE",
+    "hdTexto": "50",
+    "armasTexto": "Sable",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-de-cuervo-de-sombras",
+    "nombre": "Miembro de Cuervo de Sombras",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 77,
+    "nivel": 2,
+    "categoria": "Asesino",
+    "categoriaOriginal": "Asesino",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 5,
+      "PER": 8,
+      "INT": 6,
+      "VOL": 7,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 40
+    },
+    "turno": 80,
+    "turnoTexto": "80",
+    "ha": 80,
+    "haTexto": "80",
+    "hd": 70,
+    "hdTipo": "HE",
+    "hdTexto": "70",
+    "armasTexto": "Daga",
+    "danoTexto": "30",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Asesino.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-de-la-mano-de-hierro",
+    "nombre": "Miembro de la Mano de Hierro",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 77,
+    "nivel": 2,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 5,
+      "INT": 6,
+      "VOL": 7,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60/20",
+    "ha": 30,
+    "haTexto": "30",
+    "hd": 30,
+    "hdTipo": "HP",
+    "hdTexto": "30",
+    "armasTexto": "Martillo",
+    "danoTexto": "35",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Forja",
+        "nombreOriginal": "Forja",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 105,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-miembro-de-lobos-del-crepusculo",
+    "nombre": "Miembro de Lobos del Crepúsculo",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Elcia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 77,
+    "nivel": 3,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 8,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 45,
+      "RE": 45,
+      "RV": 45,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 65,
+    "turnoTexto": "65/35",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 100,
+    "hdTipo": "HP",
+    "hdTexto": "100",
+    "armasTexto": "Espada larga",
+    "danoTexto": "60",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Soldado",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 20,
+        "nota": "(30)"
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 5,
+        "nota": "(15)"
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 35,
+        "nota": "(15)"
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 5,
+        "nota": "(15)"
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-hechicero-reglamentado",
+    "nombre": "Hechicero Reglamentado",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Espheria",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 87,
+    "nivel": 2,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 5,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 10,
+      "VOL": 7,
+      "POD": 10
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 60,
+      "RP": 40
+    },
+    "turno": 60,
+    "turnoTexto": "60",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 40,
+      "actTexto": "40",
+      "zeon": 545,
+      "proyeccionMagica": 80,
+      "proyeccionMagicaTexto": "80",
+      "nivelMagiaTexto": "40 Resistencias: RF 35, RE 35, RV 35, RM 60, RP 40",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 75,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-aborigen",
+    "nombre": "Aborigen",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Itzi",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 96,
+    "nivel": 1,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 6,
+      "VOL": 5,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 35,
+      "RP": 30
+    },
+    "turno": 60,
+    "turnoTexto": "60/45",
+    "ha": 65,
+    "haTexto": "65",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Lanza",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Aborigen.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-chaman",
+    "nombre": "Chamán",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Itzi",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 96,
+    "nivel": 2,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 7,
+      "INT": 9,
+      "VOL": 6,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 45,
+      "RP": 40
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 40,
+      "actTexto": "40",
+      "zeon": 810,
+      "proyeccionMagica": 70,
+      "proyeccionMagicaTexto": "70",
+      "nivelMagiaTexto": "30 Resistencias: RF 40, RE 40, RV 40, RM 45, RP 40",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 60,
+        "nota": "(local)"
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-soldado-de-las-rosas",
+    "nombre": "Soldado de las Rosas",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Dafne",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 105,
+    "nivel": 1,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero acróbata",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 35,
+      "RP": 30
+    },
+    "turno": 65,
+    "turnoTexto": "65/60/45",
+    "ha": 70,
+    "haTexto": "70",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Estoque / Daga de parada / Pistola",
+    "danoTexto": "50/40/50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Duelista.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 30,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-dama-noble-de-alta-alcurnia",
+    "nombre": "Dama Noble de Alta Alcurnia",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Dafne",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 105,
+    "nivel": 4,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 5,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 50,
+      "RE": 50,
+      "RV": 50,
+      "RM": 50,
+      "RP": 50
+    },
+    "turno": 75,
+    "turnoTexto": "75/70/55",
+    "ha": 110,
+    "haTexto": "110",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Estoque / Daga de parada / Pistola",
+    "danoTexto": "50/40/50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Duelista.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Tasación",
+        "nombreOriginal": "Tasación",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "T. Manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-nomada-de-los-hielos",
+    "nombre": "Nómada de los Hielos",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Bekent",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 112,
+    "nivel": 1,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 6,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 8,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 30,
+      "RP": 30
+    },
+    "turno": 55,
+    "turnoTexto": "55/50",
+    "ha": 65,
+    "haTexto": "65",
+    "hd": 60,
+    "hdTipo": "HE",
+    "hdTexto": "60",
+    "armasTexto": "Espada Corta",
+    "danoTexto": "45",
+    "taTexto": "Piel",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Cazador.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 20,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-chaman-bekent",
+    "nombre": "Chamán",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Bekent",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 112,
+    "nivel": 1,
+    "categoria": "Hechicero",
+    "categoriaOriginal": "Hechicero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 5,
+      "PER": 6,
+      "INT": 8,
+      "VOL": 6,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 35,
+      "RE": 35,
+      "RV": 35,
+      "RM": 50,
+      "RP": 35
+    },
+    "turno": 55,
+    "turnoTexto": "55",
+    "ha": null,
+    "haTexto": "",
+    "hd": null,
+    "hdTipo": "",
+    "hdTexto": "",
+    "armasTexto": "",
+    "danoTexto": "",
+    "taTexto": "No",
+    "magia": {
+      "act": 40,
+      "actTexto": "40",
+      "zeon": 510,
+      "proyeccionMagica": 60,
+      "proyeccionMagicaTexto": "60",
+      "nivelMagiaTexto": "25 Agua Resistencias: RF 35, RE 35, RV 35, RM 50, RP 35",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 15,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "V. Mágica",
+        "nombreOriginal": "Valoración mágica",
+        "valor": 60,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-habitante-de-heinlein",
+    "nombre": "Habitante de Heinlein",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Heinlein",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 128,
+    "nivel": 0,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 85,
+    "pvTexto": "85",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 6,
+      "CON": 6,
+      "FUE": 6,
+      "PER": 6,
+      "INT": 5,
+      "VOL": 5,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 25,
+      "RE": 25,
+      "RV": 25,
+      "RM": 25,
+      "RP": 25
+    },
+    "turno": 50,
+    "turnoTexto": "50 / 45",
+    "ha": 25,
+    "haTexto": "25",
+    "hd": 25,
+    "hdTipo": "HE",
+    "hdTexto": "25",
+    "armasTexto": "Espada corta",
+    "danoTexto": "40",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-cazador-de-monstruos-veterano",
+    "nombre": "Cazador de Monstruos Veterano",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Heinlein",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 128,
+    "nivel": 4,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 170,
+    "pvTexto": "170",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 45,
+      "RP": 50
+    },
+    "turno": 60,
+    "turnoTexto": "60/-20",
+    "ha": 125,
+    "haTexto": "125",
+    "hd": 125,
+    "hdTipo": "HP",
+    "hdTexto": "125",
+    "armasTexto": "Mandoble",
+    "danoTexto": "110",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-nomada-de-ark-morpheon",
+    "nombre": "Nómada de Ark Morpheon",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Heinlein",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 128,
+    "nivel": 5,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 160,
+    "pvTexto": "160",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 10,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 10,
+      "INT": 8,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 75,
+      "RE": 75,
+      "RV": 75,
+      "RM": 75,
+      "RP": 75
+    },
+    "turno": 120,
+    "turnoTexto": "120 / 105",
+    "ha": 150,
+    "haTexto": "150",
+    "hd": 140,
+    "hdTipo": "HE",
+    "hdTexto": "140",
+    "armasTexto": "Zebah",
+    "danoTexto": "70",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Fue 11 Des 10 Agi 8 Con 8 Pod 15 Vol 8 Total: 60",
+      "acumulacionesTexto": "Fue 1 Des 2 Agi 2 Con 1 Pod 2 Vol 1",
+      "habilidadesTexto": "",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Uso del Ki, Control del Ki, Uso de la energía Necesaria, Ocultación del Ki 1 Técnica variada de Ki.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 190,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 190,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-soldado-de-la-gran-guerra",
+    "nombre": "Soldado de la Gran Guerra",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Dravenor",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 136,
+    "nivel": 2,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 7,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 6
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 40,
+      "RP": 40
+    },
+    "turno": 55,
+    "turnoTexto": "55/35",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 90,
+    "hdTipo": "HP",
+    "hdTexto": "90",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "50",
+    "taTexto": "Cuero Tachonado",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Soldado.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 25,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-capitan-de-la-gran-guerra",
+    "nombre": "Capitán de la Gran Guerra",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Dravenor",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 136,
+    "nivel": 5,
+    "categoria": "Guerrero",
+    "categoriaOriginal": "Guerrero",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 185,
+    "pvTexto": "185",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 7,
+      "PER": 7,
+      "INT": 8,
+      "VOL": 8,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 60,
+      "RE": 60,
+      "RV": 60,
+      "RM": 60,
+      "RP": 60
+    },
+    "turno": 65,
+    "turnoTexto": "65/60",
+    "ha": 130,
+    "haTexto": "130",
+    "hd": 130,
+    "hdTipo": "HP",
+    "hdTexto": "130",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "55",
+    "taTexto": "Peto",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas de Soldado.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 55,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-agente-de-operaciones-especiales",
+    "nombre": "Agente de Operaciones Especiales",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Dravenor",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 136,
+    "nivel": 4,
+    "categoria": "Explorador",
+    "categoriaOriginal": "Explorador",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 150,
+    "pvTexto": "150",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 7,
+      "CON": 8,
+      "FUE": 5,
+      "PER": 7,
+      "INT": 7,
+      "VOL": 7,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 50,
+      "RP": 55
+    },
+    "turno": 75,
+    "turnoTexto": "75/60",
+    "ha": 100,
+    "haTexto": "100",
+    "hd": 100,
+    "hdTipo": "HE",
+    "hdTexto": "100",
+    "armasTexto": "Arco Largo",
+    "danoTexto": "50",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas de Soldado.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Navegación",
+        "nombreOriginal": "Navegación",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 60,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-soldado-imperial",
+    "nombre": "Soldado Imperial",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Theresia",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 149,
+    "nivel": 2,
+    "categoria": "Maestro en Armas",
+    "categoriaOriginal": "Maestro de Armas",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 135,
+    "pvTexto": "135",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 5,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 7,
+      "PER": 5,
+      "INT": 5,
+      "VOL": 6,
+      "POD": 5
+    },
+    "resistencias": {
+      "RF": 40,
+      "RE": 40,
+      "RV": 40,
+      "RM": 35,
+      "RP": 40
+    },
+    "turno": 55,
+    "turnoTexto": "55/35/5",
+    "ha": 90,
+    "haTexto": "90",
+    "hd": 90,
+    "hdTipo": "HP",
+    "hdTexto": "90",
+    "armasTexto": "Espada Larga / Lanza de Caballería",
+    "danoTexto": "55/85",
+    "taTexto": "Placas",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de armas de Caballero.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 10,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 35,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-cazador-de-pesadillas-arquetipico",
+    "nombre": "Cazador de Pesadillas Arquetípico",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Deloran",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 156,
+    "nivel": 4,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero acróbata",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 150,
+    "pvTexto": "150",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 9,
+      "DES": 8,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 6,
+      "INT": 6,
+      "VOL": 6,
+      "POD": 7
+    },
+    "resistencias": {
+      "RF": 55,
+      "RE": 55,
+      "RV": 55,
+      "RM": 50,
+      "RP": 50
+    },
+    "turno": 95,
+    "turnoTexto": "95/80",
+    "ha": 125,
+    "haTexto": "125",
+    "hd": 125,
+    "hdTipo": "HE",
+    "hdTexto": "125",
+    "armasTexto": "Espada Larga",
+    "danoTexto": "60",
+    "taTexto": "Gabardina armada",
+    "magia": null,
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Una Tabla de armas (habitualmente Soldado).",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  },
+  {
+    "id": "g2-arq-guardia-de-sangre-arquetipico",
+    "nombre": "Guardia de Sangre Arquetípico",
+    "subtitulo": "",
+    "seccion": "arquetipos_gaia2",
+    "subseccion": "Deloran",
+    "fuente": "Gaïa Vol. II",
+    "pagina": 156,
+    "nivel": 4,
+    "categoria": "Guerrero Mentalista",
+    "categoriaOriginal": "Guerrero mentalista",
+    "tipoCriatura": "Natural",
+    "gnosis": 10,
+    "claseTexto": "",
+    "pv": 150,
+    "pvTexto": "150",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 9,
+      "CON": 8,
+      "FUE": 8,
+      "PER": 9,
+      "INT": 7,
+      "VOL": 10,
+      "POD": 8
+    },
+    "resistencias": {
+      "RF": 70,
+      "RE": 70,
+      "RV": 70,
+      "RM": 70,
+      "RP": 75
+    },
+    "turno": 85,
+    "turnoTexto": "85/70",
+    "ha": 140,
+    "haTexto": "140",
+    "hd": 140,
+    "hdTipo": "HE",
+    "hdTexto": "140",
+    "armasTexto": "Zebah",
+    "danoTexto": "70",
+    "taTexto": "No",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Fue 8 Des 9 Agi 10 Con 8 Pod 8 Vol 10 Total: 53",
+      "acumulacionesTexto": "Fue 1 Des 1 Agi 2 Con 1 Pod 1 Vol 2",
+      "habilidadesTexto": "",
+      "tecnicasTexto": ""
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [],
+    "especial": "Tabla de Proyección Psíquica, Uso del Ki, Control del Ki, 1 Técnica variada de Ki.",
+    "tamanoTexto": "",
+    "regeneracionTexto": "",
+    "movimientoTexto": "",
+    "cansancioTexto": "",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "P. Fuerza",
+        "nombreOriginal": "Proezas de fuerza",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Res. Dolor",
+        "nombreOriginal": "Resistir el dolor",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 90,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "",
+    "formatoOrigen": "compacto"
+  }
+]
