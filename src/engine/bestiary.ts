@@ -13,6 +13,7 @@ export const BestiarySectionIdSchema = z.enum([
   'seres_core',
   'seres_lqc',
   'seres_web',
+  'seres_extra',
   'arquetipos_core',
   'arquetipos_gaia1',
   'arquetipos_gaia2',
@@ -53,6 +54,14 @@ export const BESTIARY_SECTIONS: BestiarySectionMeta[] = [
     description: 'Criaturas adicionales poco frecuentes y espíritus singulares.',
     bookTheme: 'dominus',
     expectedCount: 4,
+  },
+  {
+    id: 'seres_extra',
+    label: 'Seres Adicionales',
+    shortLabel: 'Adicionales',
+    description: 'Marionetas, guardianes, constructos mecánicos y entidades singulares.',
+    bookTheme: 'dominus',
+    expectedCount: 43,
   },
   {
     id: 'arquetipos_core',
@@ -124,18 +133,18 @@ export interface CreatureGroupMeta {
 }
 
 export const CREATURE_GROUPS: CreatureGroupMeta[] = [
-  { id: 'elementales', label: 'Elementales', bookTheme: 'arcana', expectedCount: 23 },
-  { id: 'no_muertos', label: 'No Muertos', bookTheme: 'dominus', expectedCount: 19 },
-  { id: 'demonios', label: 'Demonios', bookTheme: 'core', expectedCount: 14 },
-  { id: 'espiritus', label: 'Espíritus y Celestiales', bookTheme: 'elan', expectedCount: 13 },
+  { id: 'elementales', label: 'Elementales', bookTheme: 'arcana', expectedCount: 25 },
+  { id: 'no_muertos', label: 'No Muertos', bookTheme: 'dominus', expectedCount: 20 },
+  { id: 'demonios', label: 'Demonios', bookTheme: 'core', expectedCount: 15 },
+  { id: 'espiritus', label: 'Espíritus y Celestiales', bookTheme: 'elan', expectedCount: 16 },
   { id: 'dragones', label: 'Dragones y Sierpes', bookTheme: 'core', expectedCount: 7 },
-  { id: 'constructos', label: 'Constructos y Máquinas', bookTheme: 'psychic', expectedCount: 12 },
-  { id: 'bestias', label: 'Bestias y Plantas', bookTheme: 'elan', expectedCount: 24 },
-  { id: 'aberraciones', label: 'Aberraciones y Entidades', bookTheme: 'arcana', expectedCount: 11 },
+  { id: 'constructos', label: 'Constructos y Máquinas', bookTheme: 'psychic', expectedCount: 37 },
+  { id: 'bestias', label: 'Bestias y Plantas', bookTheme: 'elan', expectedCount: 27 },
+  { id: 'aberraciones', label: 'Aberraciones y Entidades', bookTheme: 'arcana', expectedCount: 19 },
 ];
 
 export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
-  // Elementales (23)
+  // Elementales (25)
   'Luminaria': 'elementales',
   'Sombra': 'elementales',
   'Doncella de la Luz': 'elementales',
@@ -159,8 +168,10 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Salamandra Ígnea': 'elementales',
   'Simbiosis (Faceta Oscura)': 'elementales',
   'Simbiosis (Faceta Luminosa)': 'elementales',
+  'Stribog (Elemental de Hielo)': 'elementales',
+  'Elemental Básico': 'elementales',
 
-  // No Muertos (19)
+  // No Muertos (20)
   'Zombi': 'no_muertos',
   'Degollador': 'no_muertos',
   'Bestia Espectral': 'no_muertos',
@@ -180,8 +191,9 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Valkyria': 'no_muertos',
   'Goul': 'no_muertos',
   'Karridor': 'no_muertos',
+  'Lúgubres': 'no_muertos',
 
-  // Demonios (14)
+  // Demonios (15)
   'Ignis': 'demonios',
   'Cerberus': 'demonios',
   'Barroque': 'demonios',
@@ -196,8 +208,9 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Súcubo (Hija de Abrael)': 'demonios',
   'Súcubo (Hija de Lilith)': 'demonios',
   'Gandalfhon': 'demonios',
+  'Avatar de Baal': 'demonios',
 
-  // Espíritus y Celestiales (13)
+  // Espíritus y Celestiales (16)
   'Asagiri': 'espiritus',
   'Alius': 'espiritus',
   'Banshee': 'espiritus',
@@ -211,6 +224,9 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Seraphim Potestas': 'espiritus',
   'Shinigami menor': 'espiritus',
   'Shinigami mayor': 'espiritus',
+  'Caballero Dorado': 'espiritus',
+  'Pesadilla Viviente': 'espiritus',
+  'Malekith, Señor de las Pesadillas': 'espiritus',
 
   // Dragones y Sierpes (7)
   'Dragón (Menor)': 'dragones',
@@ -221,7 +237,7 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Sierpe (Menor)': 'dragones',
   'Sierpe (Mayor)': 'dragones',
 
-  // Constructos y Máquinas (12)
+  // Constructos y Máquinas (37)
   'Hecatondies': 'constructos',
   'Hecatondies Sigma': 'constructos',
   'Armadura Animada': 'constructos',
@@ -234,8 +250,33 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Portador Menor (La Máquina)': 'constructos',
   'Portador Mayor (La Máquina)': 'constructos',
   'Pretoriano': 'constructos',
+  'Marioneta de los Recuerdos': 'constructos',
+  'Marioneta de Fuego': 'constructos',
+  'Guardián de los Recuerdos': 'constructos',
+  'Sello Defensor': 'constructos',
+  'Guardián del Nexo': 'constructos',
+  'Marioneta de Nascal': 'constructos',
+  'Marioneta de Ghestal': 'constructos',
+  'Prototipo de Nascal': 'constructos',
+  'Tótem Guardián': 'constructos',
+  'Dron Menor': 'constructos',
+  'Dron Mayor': 'constructos',
+  'Nascal, Maestro Marionetista': 'constructos',
+  'Araña de Tierra': 'constructos',
+  'Sabueso': 'constructos',
+  'Sabueso Alfa': 'constructos',
+  'Cangrejo': 'constructos',
+  'Colosal': 'constructos',
+  'Fundidor': 'constructos',
+  'Cascarón': 'constructos',
+  'Camaleón': 'constructos',
+  'Leviatán': 'constructos',
+  'Orbe': 'constructos',
+  'Portador Leviatán': 'constructos',
+  'Portador Abisal': 'constructos',
+  'Praefectus Claudia Dalca': 'constructos',
 
-  // Bestias y Plantas (24)
+  // Bestias y Plantas (27)
   'Lagor': 'bestias',
   'Nezuacuatil': 'bestias',
   'Grendel': 'bestias',
@@ -260,8 +301,11 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Rana Globo': 'bestias',
   'Zaqqun': 'bestias',
   'Zopo': 'bestias',
+  'Hidra Reina': 'bestias',
+  'Procasian Menor': 'bestias',
+  'Procasian Mayor (Alfa)': 'bestias',
 
-  // Aberraciones y Entidades (11)
+  // Aberraciones y Entidades (19)
   'Filisnogos': 'aberraciones',
   'Aberración': 'aberraciones',
   'Abominación': 'aberraciones',
@@ -273,6 +317,14 @@ export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
   'Omega (El Señor del Infinito)': 'aberraciones',
   'Orbe del Infinito': 'aberraciones',
   'Rudraskha': 'aberraciones',
+  'Ophanim': 'aberraciones',
+  'Noth Principado': 'aberraciones',
+  'Noth Potestas': 'aberraciones',
+  'Dama Roja': 'aberraciones',
+  'Druaga, El Caído': 'aberraciones',
+  'Kappel': 'aberraciones',
+  'El Sin Nombre': 'aberraciones',
+  'Ergo Mundus, El Monstruo Definitivo': 'aberraciones',
 };
 
 export function getCreatureGroupId(entry: BestiaryEntry): CreatureGroupId | null {

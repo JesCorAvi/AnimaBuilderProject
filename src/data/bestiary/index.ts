@@ -1,5 +1,5 @@
 /**
- * Carga diferida por sección de los 7 catálogos JSON del Bestiario oficial
+ * Carga diferida por sección de los 8 catálogos JSON del Bestiario oficial
  * para no penalizar el bundle inicial de la aplicación.
  */
 import { BestiaryEntrySchema, type BestiaryEntry, type BestiarySectionId } from '@/engine/bestiary';
@@ -16,6 +16,8 @@ async function importSectionRaw(section: BestiarySectionId): Promise<unknown> {
       return (await import('./seres_lqc.json')).default;
     case 'seres_web':
       return (await import('./seres_web.json')).default;
+    case 'seres_extra':
+      return (await import('./seres_extra.json')).default;
     case 'arquetipos_core':
       return (await import('./arquetipos_core.json')).default;
     case 'arquetipos_gaia1':

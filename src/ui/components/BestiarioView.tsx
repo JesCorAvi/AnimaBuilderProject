@@ -56,9 +56,9 @@ const TOP_TABS: TopTabMeta[] = [
   {
     id: 'criaturas',
     label: 'Criaturas',
-    count: 123,
+    count: 166,
     bookTheme: 'core',
-    sections: ['seres_core', 'seres_lqc', 'seres_web'],
+    sections: ['seres_core', 'seres_lqc', 'seres_web', 'seres_extra'],
   },
   {
     id: 'arquetipos',

@@ -29,17 +29,22 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
   const bySection = loadAll();
   const allEntries = Object.values(bySection).flat();
 
-  it('valida las 7 secciones y los conteos exactos (321 fichas totales)', () => {
+  it('valida las 8 secciones y los conteos exactos (364 fichas totales)', () => {
     for (const sec of BESTIARY_SECTIONS) {
       expect(bySection[sec.id].length, `Sección ${sec.id}`).toBe(sec.expectedCount);
     }
-    expect(allEntries.length).toBe(321);
+    expect(allEntries.length).toBe(364);
     const ids = new Set(allEntries.map((e) => e.id));
     expect(ids.size).toBe(allEntries.length);
 
-    // 123/123 criaturas clasificadas explícitamente por tipo temático
-    const creatures = [...bySection.seres_core, ...bySection.seres_lqc, ...bySection.seres_web];
-    expect(creatures.length).toBe(123);
+    // 166/166 criaturas clasificadas explícitamente por tipo temático
+    const creatures = [
+      ...bySection.seres_core,
+      ...bySection.seres_lqc,
+      ...bySection.seres_web,
+      ...bySection.seres_extra,
+    ];
+    expect(creatures.length).toBe(166);
     const unmapped = creatures.filter((e) => getCreatureGroupId(e) === null).map((e) => e.nombre);
     expect(unmapped, `Criaturas sin grupo temático: ${unmapped.join(', ')}`).toEqual([]);
     for (const grp of CREATURE_GROUPS) {
@@ -67,6 +72,16 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
     expect(has('seres_web', 'Karridor')).toBe(true);
     expect(has('seres_web', 'Harekawa')).toBe(true);
     expect(has('seres_web', 'Gandalfhon')).toBe(true);
+    expect(has('seres_extra', 'Ophanim')).toBe(true);
+    expect(has('seres_extra', 'Noth Potestas')).toBe(true);
+    expect(has('seres_extra', 'Prototipo de Nascal')).toBe(true);
+    expect(has('seres_extra', 'Stribog (Elemental de Hielo)')).toBe(true);
+    expect(has('seres_extra', 'Avatar de Baal')).toBe(true);
+    expect(has('seres_extra', 'Ergo Mundus, El Monstruo Definitivo')).toBe(true);
+    expect(has('seres_extra', 'Araña de Tierra')).toBe(true);
+    expect(has('seres_extra', 'Colosal')).toBe(true);
+    expect(has('seres_extra', 'Portador Abisal')).toBe(true);
+    expect(has('seres_extra', 'Praefectus Claudia Dalca')).toBe(true);
     expect(has('arquetipos_core', 'Bandido')).toBe(true);
     expect(has('arquetipos_core', 'Samurai')).toBe(true);
     expect(has('arquetipos_core', 'Maestro shinobi')).toBe(true);
@@ -101,7 +116,7 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
     checkMeta('animales', 'Gorila Gigante Alejandrino', 'Guerrero Acróbata', 4);
   });
 
-  it('calibra con exactitud 321/321 fichas frente a computeCharacter()', () => {
+  it('calibra con exactitud 364/364 fichas frente a computeCharacter()', () => {
     const mismatches: string[] = [];
     for (const entry of allEntries) {
       const sheet = buildBestiaryCharacterSheet(entry);
@@ -189,7 +204,7 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
     expect(mismatches, mismatches.slice(0, 20).join('\n')).toEqual([]);
   });
 
-  it('exporta a .xlsm sin errores fichas representativas de las 7 secciones', () => {
+  it('exporta a .xlsm sin errores fichas representativas de las 8 secciones', () => {
     if (!fs.existsSync(TEMPLATE_PATH)) return;
     const templateBytes = new Uint8Array(fs.readFileSync(TEMPLATE_PATH));
     const picks: BestiaryEntry[] = [
@@ -199,6 +214,10 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
       bySection.seres_lqc.find((e) => e.nombre === 'Armadura Animada')!,
       bySection.seres_lqc.find((e) => e.nombre === 'Orbe del Infinito')!,
       bySection.seres_web.find((e) => e.nombre === 'Harekawa')!,
+      bySection.seres_extra.find((e) => e.nombre === 'Ophanim')!,
+      bySection.seres_extra.find((e) => e.nombre === 'El Sin Nombre')!,
+      bySection.seres_extra.find((e) => e.nombre === 'Avatar de Baal')!,
+      bySection.seres_extra.find((e) => e.nombre === 'Praefectus Claudia Dalca')!,
       bySection.arquetipos_core.find((e) => e.nombre === 'Samurai')!,
       bySection.arquetipos_core.find((e) => e.nombre === 'Bandido')!,
       bySection.arquetipos_gaia1.find((e) => e.nombre === 'Soldado samurái')!,

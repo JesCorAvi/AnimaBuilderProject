@@ -20,9 +20,9 @@ test.describe('Bestiario y Arquetipos', () => {
     await expect(page).toHaveURL(/\?view=bestiario/);
 
     // Verificar las 3 pestañas principales
-    for (const label of ['Criaturas', 'Arquetipos', 'Animales']) {
-      await expect(page.getByRole('tab', { name: new RegExp(`^${label} \\(`) })).toBeVisible();
-    }
+    await expect(page.getByRole('tab', { name: 'Criaturas (166)' })).toBeVisible();
+    await expect(page.getByRole('tab', { name: 'Arquetipos (165)' })).toBeVisible();
+    await expect(page.getByRole('tab', { name: 'Animales (33)' })).toBeVisible();
 
     // Verificar los 8 grupos temáticos de criaturas (sin división por libros)
     const creatureTabs = [
@@ -50,11 +50,25 @@ test.describe('Bestiario y Arquetipos', () => {
     await expect(page.getByText('7.015').first()).toBeVisible();
     await page.screenshot({ path: `${SHOT_DIR}/bestiario_criaturas_dragones.png`, fullPage: true });
 
-    // 2. Criaturas -> Constructos y Máquinas: Armadura Animada (VOL: '—')
+    // 2. Criaturas -> Constructos y Máquinas: Armadura Animada (VOL: '—') y nuevas criaturas
     await page.getByRole('tab', { name: /^Constructos y Máquinas \(/ }).click();
+    await expect(page.getByRole('cell', { name: /Prototipo de Nascal/ })).toBeVisible();
+    await expect(page.getByRole('cell', { name: /Praefectus Claudia Dalca/ })).toBeVisible();
     await page.getByRole('cell', { name: /Armadura Animada/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Armadura Animada' })).toBeVisible();
     await expect(page.getByText(/Sin atributo \(VOL: '-'/)).toBeVisible();
+
+    // 2b. Criaturas -> Aberraciones y Entidades: Ophanim
+    await page.getByRole('tab', { name: /^Aberraciones y Entidades \(/ }).click();
+    await expect(page.getByRole('cell', { name: /^Ophanim/ })).toBeVisible();
+
+    // 2c. Criaturas -> Demonios: Avatar de Baal
+    await page.getByRole('tab', { name: /^Demonios \(/ }).click();
+    await expect(page.getByRole('cell', { name: /Avatar de Baal/ })).toBeVisible();
+
+    // 2d. Criaturas -> Elementales: Stribog (Elemental de Hielo)
+    await page.getByRole('tab', { name: /^Elementales \(/ }).click();
+    await expect(page.getByRole('cell', { name: /Stribog \(Elemental de Hielo\)/ })).toBeVisible();
 
     // 3. Criaturas -> No Muertos: verificar que conviven Zombi, Goul, Karridor y Señor de los Muertos
     await page.getByRole('tab', { name: /^No Muertos \(/ }).click();
