@@ -162,12 +162,15 @@ export function computeCharacter(sheet: CharacterSheet): ComputedCharacter {
     modFisico: combat.modFisico,
   });
 
-  // Pass 2: Development with exact modATA, modFisico, secondary PDs, and combat table PDs
+  const creatures = computeCreatures(sheet, devPass1.pdTotales);
+
+  // Pass 2: Development with exact modATA, modFisico, secondary PDs, combat table PDs, and creature essence/power PDs (PDs!W20)
   const dev = computeDevelopment(sheet, char, {
     modATA: combat.modATA,
     modFisico: combat.modFisico,
     pdSecundariasTotal: secondary.pdGastadosTotal,
     pdTablasYArtesTotal: combat.pdTablasYArtes,
+    pdCriaturaTotal: Math.max(0, creatures.pcEsenciales + creatures.pdPoderes),
   });
 
   // Re-evaluate Ki detection/stealth using PDs!AA (Advertir_final / Ocultarse_final: incluye modATA, excluye Principal!O)
@@ -197,7 +200,6 @@ export function computeCharacter(sheet: CharacterSheet): ComputedCharacter {
   });
   const sheele = computeSheele(sheet, dev.nivelTotal, magic.controlar);
   const elanRes = computeElan(sheet);
-  const creatures = computeCreatures(sheet, dev.pdTotales);
 
   // PC summary (Principal!J34 / J49)
   const { ventajasPC, legadosPC, desventajasPC } = computeAdvantagePCs(sheet);

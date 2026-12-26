@@ -14,10 +14,14 @@
 import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate';
 import {
   ADVANTAGES_DATA,
+  COMBAT_ARTS_DATA,
+  CORE_TABLES,
   KI_TECHNIQUES_DATA,
   METAMAGIC_NODES,
+  PSYCHIC_DATA,
   SECONDARY_SKILLS,
 } from '@/data';
+import { excelTrunc, getCategoryRecord } from '@/engine/helpers';
 import {
   KI_STAT_KEYS,
   getCategoryNum,
@@ -954,9 +958,14 @@ function buildAllSheetEdits(
   if (advTrasfondo.length > 6) {
     warnings.push(`Principal: solo caben 6 ventajas de Trasfondo en G35:G40 (hay ${advTrasfondo.length}).`);
   }
-  sheet.legados.slice(0, 7).forEach((l, i) => setCell(wsP, `G${41 + i}`, l));
-  if (sheet.legados.length > 7) {
-    warnings.push(`Principal: solo caben 7 Legados de Sangre en G41:G47 (hay ${sheet.legados.length}).`);
+  // Tablas!P256 añade automáticamente +P257: si Armas Naturales (2) está presente, no escribir (1) para no duplicar PC en Excel
+  const hasArmasNat2 = sheet.legados.some((l) => normText(l) === 'armas naturales (2)');
+  const legadosExport = hasArmasNat2
+    ? sheet.legados.filter((l) => normText(l) !== 'armas naturales (1)')
+    : sheet.legados;
+  legadosExport.slice(0, 7).forEach((l, i) => setCell(wsP, `G${41 + i}`, l));
+  if (legadosExport.length > 7) {
+    warnings.push(`Principal: solo caben 7 Legados de Sangre en G41:G47 (hay ${legadosExport.length}).`);
   }
   sheet.desventajas.slice(0, 3).forEach((d, i) => setCell(wsP, `C${51 + i}`, d));
   if (sheet.desventajas.length > 3) {
@@ -976,6 +985,7 @@ function buildAllSheetEdits(
   }
 
   setCell(wsP, 'F31', sheet.armaDesarrollada || 'Desarmado');
+  setCell(wsP, 'AB13', sheet.general.gnosis || null);
   setCell(wsP, 'Y11', sheet.general.tipoCriatura || 'Natural');
   setCell(wsP, 'Y24', sheet.ajusteLegadosComoNivel ? null : 'No');
 
@@ -983,7 +993,7 @@ function buildAllSheetEdits(
   const wsPers = getSheetEdits(all, 'Personalización');
   setCell(wsPers, 'E12', sheet.general.aplicarRaicesCulturales || 'No');
   setCell(wsPers, 'F6', sheet.nivelSobrenatural || 'No aplicar');
-  setCell(wsPers, 'F9', yesNo(sheet.criaturaConPCs, false));
+  setCell(wsPers, 'F9', sheet.criaturaConPCs ? 'Sí (No oficial)' : 'No');
   setCell(wsPers, 'L7', sheet.sinAjusteLegados ? 'Sin ajuste' : null);
   setCell(wsPers, 'O6', sheet.sinAjusteArtefactos ? 'Sí' : null);
   setCell(wsPers, 'O7', sheet.sinAjustePDs ? 'Sí' : null);
@@ -1137,6 +1147,36 @@ function buildAllSheetEdits(
     setCell(wsPDs, `S${r}`, cat ? cat.nivel : null);
   });
 
+  // Coste de cambio de categoría multiclase (PDs!Z7:AA13): todo asignado a Nueva (AA7..AA13) para que
+  // PDs!AA194 incluya el coste exacto igual que `development.ts`.
+  const hasVersatil = sheet.ventajas.some((v) => normText(v) === 'versátil');
+  for (const r of [7, 9, 11, 13]) {
+    setCell(wsPDs, `Z${r}`, null);
+    setCell(wsPDs, `AA${r}`, null);
+  }
+  for (let i = 1; i < Math.min(sheet.categorias.length, 5); i++) {
+    const prev = getCategoryRecord(sheet.categorias[i - 1].nombre);
+    const curr = getCategoryRecord(sheet.categorias[i].nombre);
+    let cost = 60;
+    if (
+      prev &&
+      curr &&
+      (normText(prev.nombre) === 'novel' ||
+        normText(curr.nombre) === 'novel' ||
+        normText(prev.arquetipo) === normText(curr.arquetipo))
+    ) {
+      cost = 20;
+    } else if (prev && curr) {
+      const p1 = normText(prev.arquetipo1);
+      const p2 = normText(prev.arquetipo2);
+      const c1 = normText(curr.arquetipo1);
+      const c2 = normText(curr.arquetipo2);
+      if (p1 === c1 || p1 === c2 || (p2 !== 'sin' && (p2 === c1 || p2 === c2))) cost = 40;
+    }
+    if (hasVersatil) cost = excelTrunc(cost * 0.5);
+    setCell(wsPDs, `AA${catRows[i - 1]}`, cost);
+  }
+
   const pdPrimCols = ['M', 'O', 'Q', 'S', 'U'];
   for (const [key, r] of PRIMARY_ROWS) {
     const vals = sheet.pdPrimarias[key] ?? [];
@@ -1157,13 +1197,46 @@ function buildAllSheetEdits(
     setCell(wsPDs, `${col}188`, pds > 0 ? pds : null);
   });
 
-  // Tablas sobrenaturales y patrones mentales (PDs!E114:E119)
+  // Tablas sobrenaturales y patrones mentales (PDs!E102:E103, E113, E114:E119)
+  const sobrenatCost = (name: string): number => {
+    const norm = name.trim().toLowerCase();
+    if (!norm) return 0;
+    return CORE_TABLES.tablasSobrenat.find((t) => t.nombre.trim().toLowerCase() === norm)?.coste ?? 0;
+  };
   setCell(wsPDs, 'E102', sheet.tablaSobrenatural1 || null);
-  setCell(wsPDs, 'E103', sheet.tablaSobrenatural2 || null);
+  setCell(wsPDs, 'M102', sheet.tablaSobrenatural1 ? sobrenatCost(sheet.tablaSobrenatural1) || null : null);
+  const dupMagic =
+    Boolean(sheet.tablaSobrenatural2) &&
+    sheet.tablaSobrenatural2.trim().toLowerCase() === sheet.tablaSobrenatural1.trim().toLowerCase();
+  setCell(wsPDs, 'E103', dupMagic ? null : sheet.tablaSobrenatural2 || null);
+  setCell(wsPDs, 'M103', !dupMagic && sheet.tablaSobrenatural2 ? sobrenatCost(sheet.tablaSobrenatural2) || null : null);
   setCell(wsPDs, 'E113', sheet.tablaSobrenaturalPsi || null);
-  for (let r = 114; r <= 119; r++) setCell(wsPDs, `E${r}`, null);
-  sheet.psiquicos.patronesMentales.slice(0, 6).forEach((pm, i) => {
+  setCell(wsPDs, 'M113', sheet.tablaSobrenaturalPsi ? sobrenatCost(sheet.tablaSobrenaturalPsi) || null : null);
+  for (let r = 114; r <= 119; r++) {
+    setCell(wsPDs, `E${r}`, null);
+    setCell(wsPDs, `M${r}`, null);
+  }
+  // Ordenar: 1) Cancelación: X, 2) X (cancelado), 3) resto.
+  // Evita falsos positivos en PDs!AF115:AF119 (que solo mira filas anteriores $E$114:$E{r-1}).
+  const cancelledSet = new Set(
+    sheet.psiquicos.patronesMentales
+      .map((p) => normText(p))
+      .filter((p) => p.startsWith('cancelación:'))
+      .map((p) => p.replace(/^cancelación:\s*/, '')),
+  );
+  const patternRank = (p: string): number => {
+    const k = normText(p);
+    if (k.startsWith('cancelación:')) return 0;
+    if (cancelledSet.has(k)) return 1;
+    return 2;
+  };
+  const sortedPatrones = [...sheet.psiquicos.patronesMentales].sort(
+    (a, b) => patternRank(a) - patternRank(b),
+  );
+  sortedPatrones.slice(0, 6).forEach((pm, i) => {
     setCell(wsPDs, `E${114 + i}`, pm);
+    const pmDef = PSYCHIC_DATA.patronesMentales.find((x) => normText(x.nombre) === normText(pm));
+    setCell(wsPDs, `M${114 + i}`, pmDef && pmDef.coste > 0 ? pmDef.coste : null);
   });
 
   // Tablas de Armas (43..48), Estilos (49..58), Artes Marciales (59..80), Ars Magnus (81..85)
@@ -1199,10 +1272,28 @@ function buildAllSheetEdits(
     }
   });
 
-  for (let r = 59; r <= 80; r++) setCell(wsPDs, `E${r}`, null);
-  sheet.combate.artesMarciales.slice(0, 22).forEach((am, i) => setCell(wsPDs, `E${59 + i}`, am));
-  for (let r = 81; r <= 85; r++) setCell(wsPDs, `E${r}`, null);
-  sheet.combate.arsMagnus.slice(0, 5).forEach((ar, i) => setCell(wsPDs, `E${81 + i}`, ar));
+  const isWeaponMaster = sheet.categorias.some((c) => normText(c.nombre) === 'maestro en armas');
+  const isTao = sheet.categorias.some((c) => normText(c.nombre) === 'tao');
+  for (let r = 59; r <= 80; r++) {
+    setCell(wsPDs, `E${r}`, null);
+    for (const c of pdPrimCols) setCell(wsPDs, `${c}${r}`, null);
+  }
+  sheet.combate.artesMarciales.slice(0, 22).forEach((am, i) => {
+    setCell(wsPDs, `E${59 + i}`, am);
+  });
+  for (let r = 81; r <= 85; r++) {
+    setCell(wsPDs, `E${r}`, null);
+    for (const c of pdPrimCols) setCell(wsPDs, `${c}${r}`, null);
+  }
+  sheet.combate.arsMagnus.slice(0, 5).forEach((ar, i) => {
+    setCell(wsPDs, `E${81 + i}`, ar);
+    const arsDef = COMBAT_ARTS_DATA.arsMagnus.find((x) => normText(x.nombre) === normText(ar));
+    if (arsDef && arsDef.pd > 0) {
+      const half = isWeaponMaster || (isTao && normText(arsDef.nombre) === 'kiai');
+      const pdVal = excelTrunc(arsDef.pd * (half ? 0.5 : 1));
+      setCell(wsPDs, `M${81 + i}`, pdVal > 0 ? pdVal : null);
+    }
+  });
 
   // Habilidades secundarias (PDs!K,M,O,Q,S, W,X,Y,Z, I; y E,H para extra 52..56)
   const pdSecCols = ['K', 'M', 'O', 'Q', 'S'];
@@ -1305,10 +1396,14 @@ function buildAllSheetEdits(
   setCell(wsKi, 'I10', sheet.ki.unificacion);
 
   // Limpiar Q10:Q64 (incluye Q10=40 y Q12=30 por defecto de la plantilla!)
+  // Ki!P50 ya deja en 0 CM Ocultación del Ki para D'Anjayni / Nephilim D'Anjayni cuando Q50 es vacío.
+  const isDanjayni =
+    sheet.general.raza === "D'Anjayni" || sheet.general.nephilim === "Nephilim D'Anjayni";
   const activeKiSet = new Set(sheet.ki.habilidadesActivas.map(normText));
   for (const h of KI_TECHNIQUES_DATA.habilidadesKi) {
     const active = activeKiSet.has(normText(h.nombre));
-    setCell(wsKi, `Q${h.fila}`, active ? h.costeCM : null);
+    const freeOcultacion = isDanjayni && normText(h.nombre) === 'ocultación del ki';
+    setCell(wsKi, `Q${h.fila}`, active && !freeOcultacion ? h.costeCM : null);
   }
   // Limpiar I43:I64 y escribir habilidades de Némesis activas
   const activeNemSet = new Set(sheet.ki.nemesisActivas.map(normText));
@@ -1459,6 +1554,7 @@ function buildAllSheetEdits(
   });
   setCell(wsPsi, 'M10', sheet.psiquicos.cvPotencial || null);
   setCell(wsPsi, 'M13', sheet.psiquicos.cvInnatos || null);
+  setCell(wsPsi, 'J13', sheet.psiquicos.cristalPsi ? sheet.psiquicos.cristalPsi : null);
   for (let r = 11; r <= 63; r += 2) {
     setCell(wsPsi, `V${r}`, null);
     setCell(wsPsi, `AA${r}`, null);

@@ -2,7 +2,7 @@
  * Motor de Desarrollo, Multiclase y Compra de PDs en Primarias.
  * Referencias exactas: hoja `PDs` (filas 7-17, 25-42, 93-112, 188-194) de Ficha Anima v8.7.0.xlsm.
  */
-import { CORE_TABLES, METAMAGIC_NODES } from '@/data';
+import { COMBAT_ARTS_DATA, CORE_TABLES, METAMAGIC_NODES, PSYCHIC_DATA } from '@/data';
 import {
   excelTrunc,
   getCategoryNum,
@@ -143,6 +143,7 @@ export function computeDevelopment(
     modFisico?: number;
     pdSecundariasTotal?: number;
     pdTablasYArtesTotal?: number;
+    pdCriaturaTotal?: number;
     maestroMarcialBonusCM?: number;
     extraKiPointsFromAdv?: number;
     extraActBase?: number;
@@ -457,6 +458,27 @@ export function computeDevelopment(
     };
   }
 
+  // Tablas sobrenaturales (PDs!E102:E103 -> M104=SUM(M93:M103), E113 -> M120=SUM(M111:M119))
+  const getSobrenatCost = (name: string): number => {
+    const trimmed = name.trim();
+    if (!trimmed) return 0;
+    return CORE_TABLES.tablasSobrenat.find((t) => normText(t.nombre) === normText(trimmed))?.coste ?? 0;
+  };
+  const magicTableNames = new Set(
+    [sheet.tablaSobrenatural1, sheet.tablaSobrenatural2].map((n) => normText(n)).filter(Boolean),
+  );
+  for (const tName of magicTableNames) {
+    pdPrimariasMagia += getSobrenatCost(tName);
+  }
+  if (sheet.tablaSobrenaturalPsi.trim()) {
+    pdPrimariasPsi += getSobrenatCost(sheet.tablaSobrenaturalPsi);
+  }
+  // PDs!M120 = SUM(M111:M119): Patrones Mentales (30/20/10 PD según Tablas!$D$1210:$R$1225)
+  for (const pmName of sheet.psiquicos.patronesMentales) {
+    const pmDef = PSYCHIC_DATA.patronesMentales.find((pm) => normText(pm.nombre) === normText(pmName));
+    if (pmDef && pmDef.coste > 0) pdPrimariasPsi += pmDef.coste;
+  }
+
   // Multiplos de vida (PDs!T188)
   const pdMultiplosVida = sheet.multiplosVidaComprados.reduce((acc, cnt, idx) => {
     const cat = categorias[idx];
@@ -466,6 +488,7 @@ export function computeDevelopment(
 
   const pdSecundarias = opts.pdSecundariasTotal ?? 0;
   const pdTablasYArtes = opts.pdTablasYArtesTotal ?? 0;
+  const pdCriatura = Math.max(0, opts.pdCriaturaTotal ?? 0); // PDs!W20 / Principal!AJ10 + AJ40
   const pdGastadosTotal =
     pdMulticlase +
     pdPrimariasCombate +
@@ -473,7 +496,8 @@ export function computeDevelopment(
     pdPrimariasPsi +
     pdSecundarias +
     pdTablasYArtes +
-    pdMultiplosVida;
+    pdMultiplosVida +
+    pdCriatura;
   const pdLibres = pdTotales - pdGastadosTotal;
 
   // 3. Validaciones de límites (PDs!Z29, límites por categoría)
@@ -528,6 +552,44 @@ export function computeDevelopment(
     magia: lastCat ? Math.floor(pdTotales * lastCat.limiteMagia) : pdTotales,
     psi: lastCat ? Math.floor(pdTotales * lastCat.limitePsi) : pdTotales,
   };
+  // PDs!V86: CM <= 10 % PD totales; PDs!V104: NivelMagia <= 10 % PD totales y ProyMag <= 50 % límite místico;
+  // PDs!V120: ProyPsi <= 50 % límite psíquico.
+  const cmPd = (sheet.pdPrimarias['CM'] ?? []).reduce((a, b) => a + b, 0);
+  if (cmPd > pdTotales * 0.1) {
+    warnings.push({
+      id: 'limit-cm-10',
+      severity: 'warning',
+      module: 'PDs',
+      message: `Exceso de PDs en Conocimiento Marcial (${cmPd} / ${Math.floor(pdTotales * 0.1)} PD; máx. 10 %).`,
+    });
+  }
+  const nivelMagiaPd = (sheet.pdPrimarias['NivelMagia'] ?? []).reduce((a, b) => a + b, 0);
+  if (nivelMagiaPd > pdTotales * 0.1) {
+    warnings.push({
+      id: 'limit-magic-level-10',
+      severity: 'warning',
+      module: 'PDs',
+      message: `Exceso de PDs en Nivel de Magia (${nivelMagiaPd} / ${Math.floor(pdTotales * 0.1)} PD; máx. 10 %).`,
+    });
+  }
+  const proyMagPd = (sheet.pdPrimarias['ProyMag'] ?? []).reduce((a, b) => a + b, 0);
+  if (proyMagPd * 2 > limites.magia && limites.magia > 0) {
+    warnings.push({
+      id: 'limit-proy-mag-50',
+      severity: 'warning',
+      module: 'PDs',
+      message: `Exceso en Proyección Mágica (${proyMagPd} PD; máx. 50 % del límite místico: ${Math.floor(limites.magia / 2)} PD).`,
+    });
+  }
+  const proyPsiPd = (sheet.pdPrimarias['ProyPsi'] ?? []).reduce((a, b) => a + b, 0);
+  if (proyPsiPd * 2 > limites.psi && limites.psi > 0) {
+    warnings.push({
+      id: 'limit-proy-psi-50',
+      severity: 'warning',
+      module: 'PDs',
+      message: `Exceso en Proyección Psíquica (${proyPsiPd} PD; máx. 50 % del límite psíquico: ${Math.floor(limites.psi / 2)} PD).`,
+    });
+  }
   if (lastCat) {
     const maxComb = limites.combate;
     const maxMag = limites.magia;
@@ -556,6 +618,75 @@ export function computeDevelopment(
         message: `Límite psíquico excedido: ${pdPrimariasPsi} / ${Math.floor(maxPsi)} PD (${Math.round(lastCat.limitePsi * 100)} %).`,
       });
     }
+  }
+
+  // PDs!T194: Límite por Categoría excedido (K194>J194 || M194>L194 || ... || S194>R194)
+  if (categorias.length > 0) {
+    const catSpend = categorias.map(() => 0);
+    const isWM = categorias.some((c) => normText(c.nombre) === 'maestro en armas');
+    const isTaoCat = categorias.some((c) => normText(c.nombre) === 'tao');
+    for (const def of PRIMARY_SKILL_DEFS) {
+      const pdArr = (sheet.pdPrimarias[def.key] ?? []).slice(0, categorias.length);
+      pdArr.forEach((pd, ci) => {
+        catSpend[ci] += pd ?? 0;
+      });
+    }
+    for (const vals of Object.values(sheet.pdSecundarias)) {
+      vals.slice(0, categorias.length).forEach((pd, ci) => {
+        catSpend[ci] += pd ?? 0;
+      });
+    }
+    sheet.multiplosVidaComprados.slice(0, categorias.length).forEach((cnt, ci) => {
+      const cost = getCategoryNum(categorias[ci].nombre, 'CosteMultiploPV');
+      catSpend[ci] += cnt * cost;
+    });
+    for (const tw of sheet.combate.tablasArmas) {
+      if (tw.pdPorCat && tw.pdPorCat.some((v) => v > 0)) {
+        tw.pdPorCat.slice(0, categorias.length).forEach((pd, ci) => {
+          catSpend[ci] += pd ?? 0;
+        });
+      } else {
+        const def = CORE_TABLES.tablasArmas.find((x) => normText(x.nombre) === normText(tw.tabla));
+        const ci = Math.max(0, Math.min(categorias.length - 1, tw.catIdx));
+        if (def) catSpend[ci] += excelTrunc(def.coste * (isWM ? 0.5 : 1));
+      }
+    }
+    for (const te of sheet.combate.tablasEstilo) {
+      if (te.pdPorCat && te.pdPorCat.some((v) => v > 0)) {
+        te.pdPorCat.slice(0, categorias.length).forEach((pd, ci) => {
+          catSpend[ci] += pd ?? 0;
+        });
+      } else {
+        const def = COMBAT_ARTS_DATA.tablasEstilo.find((x) => normText(x.nombre) === normText(te.nombre));
+        const ci = Math.max(0, Math.min(categorias.length - 1, te.catIdx));
+        if (def) catSpend[ci] += excelTrunc(def.coste * (isWM ? 0.5 : 1)) * Math.max(1, te.cantidad);
+      }
+    }
+    for (const tName of magicTableNames) catSpend[0] += getSobrenatCost(tName);
+    if (sheet.tablaSobrenaturalPsi.trim()) catSpend[0] += getSobrenatCost(sheet.tablaSobrenaturalPsi);
+    for (const pmName of sheet.psiquicos.patronesMentales) {
+      const pmDef = PSYCHIC_DATA.patronesMentales.find((pm) => normText(pm.nombre) === normText(pmName));
+      if (pmDef && pmDef.coste > 0) catSpend[0] += pmDef.coste;
+    }
+    for (const arsName of sheet.combate.arsMagnus) {
+      const ars = COMBAT_ARTS_DATA.arsMagnus.find((x) => normText(x.nombre) === normText(arsName));
+      if (ars && ars.pd > 0) {
+        const half = isWM || (isTaoCat && normText(ars.nombre) === 'kiai');
+        catSpend[0] += excelTrunc(ars.pd * (half ? 0.5 : 1));
+      }
+    }
+    catSpend[0] += pdCriatura; // PDs!K194 incluye +W20
+    categorias.forEach((cat, ci) => {
+      if (ci > 0) catSpend[ci] += cat.costeCambio;
+      if (catSpend[ci] > cat.pdNivel) {
+        warnings.push({
+          id: `limit-cat-budget-${ci}`,
+          severity: 'warning',
+          module: 'PDs',
+          message: `Límite por Categoría excedido en ${cat.nombre || `Categoría ${ci + 1}`}: ${catSpend[ci]} / ${cat.pdNivel} PD.`,
+        });
+      }
+    });
   }
 
   return {

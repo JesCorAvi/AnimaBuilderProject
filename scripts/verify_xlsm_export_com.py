@@ -154,7 +154,7 @@ def read_excel_metrics(xlsx_path: str):
         },
         "misticos": {
             "zeonMax": num_or_none(g("Místicos", "K18")) or 0,
-            "regZeonFinal": num_or_none(g("Místicos", "J9")) or 0,
+            "regZeonFinal": num_or_none(g("Místicos", "J12")) or 0,
             "actFinal": num_or_none(g("Místicos", "L12")) or 0,
             "nivelMagiaMax": num_or_none(g("Místicos", "C12")) or 0,
             "nivelMagiaUsado": num_or_none(g("Místicos", "E12")) or 0,
@@ -385,9 +385,12 @@ def main():
 
             sheets_ok = exp_m["sheets"] == blank_sheets
             new_errors = exp_m["errors"] - blank_errors
-            # Bug conocido del Excel oficial v8.7.0 (DEC-022): Tablas!AB2013 evalúa W2013-AF2013 ('-'-(-pen))
-            # cuando el personaje lleva armadura con penalizador natural y no ha entrenado Baile.
-            known_upstream = {("Tablas", 2013, 28, "#VALUE!")}
+            # Bugs conocidos de la plantilla oficial v8.7.0 (no modificamos fórmulas <f> del Excel):
+            # - DEC-022: Tablas!AB2013 evalúa W2013-AF2013 ('-'-(-pen)) si Baile sin entrenar + penNatural < 0.
+            # - PDs!T114:T119 evalúa VLOOKUP(M114, Tablas!$D$1210:$R$1225, ...) usando el coste numérico M en vez del nombre E.
+            known_upstream = {("Tablas", 2013, 28, "#VALUE!")} | {
+                ("PDs", r, 20, "#N/A") for r in range(114, 120)
+            }
             upstream_hits = sorted(list(new_errors & known_upstream))
             new_errors = new_errors - known_upstream
             diffs_vs_web = compare_metrics(slug, exp_m, item["engine"])

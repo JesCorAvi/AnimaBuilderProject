@@ -160,6 +160,7 @@ export function createBlankCharacter(overrides: Partial<CharacterSheet> = {}): C
       disciplinas: [],
       cvPotencial: 0,
       cvInnatos: 0,
+      cristalPsi: 0,
       poderes: [],
       innatosActivos: [],
       patronesMentales: [],

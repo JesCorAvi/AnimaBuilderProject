@@ -2217,15 +2217,16 @@ export function validateCharacterRules(
     });
   }
   for (const p of sheet.psiquicos.poderes) {
-    if (p.cvBonus > 5) {
+    // Core Exxet p.214 / Psíquicos!AB11: máximo 10 CV por poder (+100 potencial)
+    if (p.cvBonus > 10) {
       push({
         id: `psi-cvbonus-${normText(p.nombre)}`,
         gapRef: 'GAP-029',
         severity: 'error',
         module: 'Psíquicos',
         targetTab: 'psiquicos',
-        source: 'Psíquicos!AI17',
-        message: `El poder «${p.nombre}» tiene +${p.cvBonus} CV (máximo 5 CV por poder).`,
+        source: 'Psíquicos!AB11',
+        message: `El poder «${p.nombre}» tiene +${p.cvBonus} CV (máximo 10 CV por poder).`,
       });
     }
     const pDef = PSYCHIC_DATA.poderes.find((d) => normText(d.nombre) === normText(p.nombre));
@@ -2288,7 +2289,8 @@ export function validateCharacterRules(
     sheet.psiquicos.cvPotencial === 0
       ? 0
       : lookupApprox(PSYCHIC_DATA.potencialPorCV, (r) => r.cvs, sheet.psiquicos.cvPotencial, PSYCHIC_DATA.potencialPorCV[0]).bonusPotPsi;
-  const maxPot = hasAdv(sheet.ventajas, 'Calibre') ? 100 : 50;
+  // Tabla_PotPsitporCV permite hasta 55 CV (+100 Potencial Psíquico) sin depender de Calibre.
+  const maxPot = 100;
   if (potCVBonus > maxPot) {
     push({
       id: 'psi-pot-cap',

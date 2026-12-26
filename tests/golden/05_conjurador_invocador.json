@@ -1524,7 +1524,7 @@
       "nivelMagiaMax": 40,
       "nivelMagiaUsado": 0,
       "zeonMax": 960,
-      "regZeonFinal": 20,
+      "regZeonFinal": -5,
       "regZeonBase": 20,
       "actFinal": 20,
       "magiaInnata": 10,

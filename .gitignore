@@ -7,6 +7,7 @@ tmp/
 referencia/
 public/templates/*.xlsm
 tmp_export_audit/
+fichas_generadas/
 .agents/
 skills-lock.json
 *.log

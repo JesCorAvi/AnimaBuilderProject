@@ -223,13 +223,11 @@ export function computeKi(
     if (def) cmNemesis += def.costeCM;
   }
 
-  // Primer límite es libre? En Ki!E29 suma I40 + I41 si hay extra límites
+  // Ki!E29 suma I40 + I41 directamente (cada Límite cuesta 20 CM en Tablas!$D$1065:$M$1071)
   let cmLimites = 0;
-  if (ki.limites.length > 1) {
-    for (const lim of ki.limites.slice(1)) {
-      const def = CORE_TABLES.limitesKi.find((l) => normText(l.nombre) === normText(lim));
-      if (def) cmLimites += def.coste;
-    }
+  for (const lim of ki.limites) {
+    const def = CORE_TABLES.limitesKi.find((l) => normText(l.nombre) === normText(lim));
+    if (def) cmLimites += def.coste;
   }
 
   // Sellos del Dragón: Menor = 30 CM, Mayor = 60 CM (Ki!E29)

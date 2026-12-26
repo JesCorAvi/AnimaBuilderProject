@@ -47,6 +47,7 @@ function getSkillCost(catName: string, skillName: string, group: string): number
     Atléticas: 'CosteAtléticas',
     Sociales: 'CosteSociales',
     Perceptivas: 'CostePerceptivas',
+    'Perc.': 'CostePerceptivas', // secondary_skills.json etiqueta Advertir como "Perc."
     Intelectuales: 'CosteIntelectuales',
     Vigor: 'CosteVigor',
     Subterfugio: 'CosteSubterfugio',
@@ -96,11 +97,59 @@ export function computeSecondarySkills(
   const modFisico = opts.modFisico ?? 0;
   const hasConTodasMaterias = hasAdv(sheet.ventajas, 'Con. de todas las materias');
   const hasSentidosAgudos = hasAdv(sheet.ventajas, 'Sentidos agudos');
+  const hasInmPsiquica = hasAdv(sheet.ventajas, 'Inmunidad psíquica'); // PDs!AD158: Tablas!$G$374 (+60 Frialdad)
+  const hasHabilidoso = hasAdv(sheet.ventajas, 'Habilidoso'); // PDs!AD175: Tablas!$G$375 (+30 T. Manos)
   const sentidosAgudosBonus = hasSentidosAgudos
     ? sheet.general.raza === 'Tuan Dalyr'
       ? 80
       : 50
     : 0;
+  // Bonos de dones de Elan a habilidades secundarias (PDs!AD136:AD174 -> Tablas!K1805:K1934)
+  const getElanGiftVal = (deity: string, gift: string): number => {
+    const entry = sheet.elan.entradas.find((e) => normText(e.deidad) === normText(deity));
+    if (!entry) return 0;
+    return entry.dones.some((d) => normText(d) === normText(gift)) ? entry.valor : 0;
+  };
+  const elanPolitica = getElanGiftVal('Jedah', 'Don de la política'); // K1805
+  const elanConocimiento = Math.floor(getElanGiftVal('Jedah', 'El poder del conocimiento') / 2); // K1809
+  const elanArtistica = getElanGiftVal('Gabriel', 'Aptitud artística'); // K1819
+  const elanNaturaleza = getElanGiftVal('Rafael', 'Conocimiento de la naturaleza'); // K1845
+  const elanAnimal = getElanGiftVal('Rafael', 'Conocimiento Animal'); // K1846
+  const elanSobrenatural = getElanGiftVal('Erebus', 'Conocimiento sobrenatural'); // K1859
+  const elanTenebrosa = getElanGiftVal('Erebus', 'Presencia tenebrosa'); // K1860
+  const elanLider = getElanGiftVal('Azrael', 'Líder'); // K1871
+  const elanHeroes = getElanGiftVal('Azrael', 'El valor de los héroes'); // K1872
+  const elanEstetica = getElanGiftVal('Barakiel', 'Estética'); // K1896
+  const elanCiencia = getElanGiftVal('Barakiel', 'Saber de la ciencia'); // K1898
+  const elanMelancolia = getElanGiftVal('Meseguis', 'La serenidad de la melancolía'); // K1934
+  const getADBonus = (skillName: string): number => {
+    switch (skillName) {
+      case 'Estilo': return elanEstetica;
+      case 'Intimidar': return elanTenebrosa;
+      case 'Liderazgo': return elanPolitica + elanLider;
+      case 'Persuasión': return elanPolitica;
+      case 'Advertir':
+      case 'Buscar': return sentidosAgudosBonus;
+      case 'Animales': return elanConocimiento + elanAnimal;
+      case 'Ciencia': return elanConocimiento + elanCiencia;
+      case 'Herbolaria': return elanConocimiento + elanNaturaleza;
+      case 'Ocultismo': return elanConocimiento + elanSobrenatural;
+      case 'Ley':
+      case 'Historia':
+      case 'Tactica':
+      case 'Medicina':
+      case 'Memorizar':
+      case 'Navegación':
+      case 'Tasación':
+      case 'V. Mágica': return elanConocimiento;
+      case 'Frialdad': return elanHeroes + elanMelancolia + (hasInmPsiquica ? 60 : 0);
+      case 'Res. Dolor': return elanMelancolia;
+      case 'Arte':
+      case 'Música': return elanArtistica;
+      case 'T. Manos': return hasHabilidoso ? 30 : 0;
+      default: return 0;
+    }
+  };
   const modFisicoSkills = new Set(['Acrobacias', 'Atletismo', 'Montar', 'Nadar', 'Trepar', 'Saltar', 'Pilotar']);
   const penNatSkills = new Set(['Acrobacias', 'Atletismo', 'Trepar', 'Saltar', 'P. Fuerza', 'Ocultarse', 'Baile']);
 
@@ -179,9 +228,8 @@ export function computeSecondarySkills(
       sheet.general.aplicarRaicesCulturales === 'Como base (No oficial)' ? bonoRaizCultural : 0;
 
     const bonoEspecial = (sheet.bonoEspSecundarias[def.nombre] ?? 0) + rcAppliedAsSpecial;
-    // PDs!AD143:AD144: ventaja "Sentidos agudos" (+50 Advertir/Buscar, +80 para Tuan Dalyr)
-    const bonoSentidos =
-      def.nombre === 'Advertir' || def.nombre === 'Buscar' ? sentidosAgudosBonus : 0;
+    // PDs!AD129:AD184: ventajas (Sentidos agudos, Inmunidad psíquica, Habilidoso) + dones de Elan
+    const bonoSentidos = getADBonus(def.nombre);
 
     // Penalizador por equipo / armadura / yelmo (Principal!O22:O77)
     let penalizadorEquipo = 0;
@@ -232,7 +280,7 @@ export function computeSecondarySkills(
         ? [{ label: `Hab. natural (${habNatCount}×)`, value: bonoHabNatural, source: `PDs!X${def.filaPDs}` }]
         : []),
       ...(bonoEspecial !== 0 ? [{ label: 'Especial / RC', value: bonoEspecial, source: `PDs!Z${def.filaPDs}` }] : []),
-      ...(bonoSentidos !== 0 ? [{ label: 'Sentidos agudos', value: bonoSentidos, source: `PDs!AD${def.filaPDs}` }] : []),
+      ...(bonoSentidos !== 0 ? [{ label: 'Ventaja / Elan (AD)', value: bonoSentidos, source: `PDs!AD${def.filaPDs}` }] : []),
       ...(specBonus !== 0 ? [{ label: `Especialidad (${specText})`, value: specBonus, source: `PDs!I${def.filaPDs}` }] : []),
       ...(unskilledPen !== 0 ? [{ label: 'Sin entrenar (<5 base)', value: unskilledPen, source: `PDs!AA${def.filaPDs}` }] : []),
       ...(penalizadorEquipo !== 0

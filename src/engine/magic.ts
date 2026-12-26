@@ -3,7 +3,7 @@
  * Referencias exactas: hojas `Místicos` y `Metamagia` de Ficha Anima v8.7.0.xlsm.
  */
 import { MAGIC_DATA, METAMAGIC_NODES } from '@/data';
-import { excelTrunc, hasAdv, lookupApprox, normText } from './helpers';
+import { excelRoundUp, excelTrunc, hasAdv, lookupApprox, normText } from './helpers';
 import type { DevelopmentResult } from './development';
 import type { CharacterSheet, StatBreakdown, ValidationWarning } from './types';
 
@@ -178,9 +178,11 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
     });
   }
 
-  // 4. Zeón y Regeneración Zeónica (Místicos!K18, I12, J12, J9)
+  // 4. Zeón y Regeneración Zeónica (Místicos!K18, I12, J12, J9, H61)
   // PDs!Z94 y PDs!Z95 son los bonos Especiales de ACT y Múltiplo de regeneración (NO los comprados V94/V95)
-  const zeonMax = (dev.primarias.Zeon?.total ?? 0) + misticos.bonoEspZeon;
+  const contenedorZeon = misticos.contenedorZeon ?? 0;
+  const amplificadorZeon = misticos.amplificadorZeon ?? 0;
+  const zeonMax = (dev.primarias.Zeon?.total ?? 0) + contenedorZeon + misticos.bonoEspZeon;
   const multRegTotal = dev.primarias.MultReg?.total ?? 0;
   const espACT = dev.primarias.ACT?.bonoEsp ?? 0;
   const espMultReg = dev.primarias.MultReg?.bonoEsp ?? 0;
@@ -196,14 +198,28 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
       ? 0.5
       : 1;
 
+  // Místicos!I12: (multBase + multBase*recSupMult + L21) * slowMult + Z94 + Z95
   const regZeonBase =
-    (multBase + multBase * recSupMult + misticos.bonoEspACT) * slowMult +
+    (multBase + multBase * recSupMult + amplificadorZeon) * slowMult +
     espACT +
     espMultReg;
-  const regZeonFinal = Math.max(0, regZeonBase - misticos.mantenimientosActivos);
+  // Místicos!H61: SUM(H33:H60) + IF(Sheele!O5="No", 0, Sheele!I5), donde I5 = ROUNDUP(IF(Nv=0,5,10*Nv)/2, 0)
+  const activeSpellsSum = (misticos.conjurosActivos ?? []).reduce(
+    (s, c) => s + Math.max(0, c.zeonDiario),
+    0,
+  );
+  const sheeleMaint =
+    sheet.sheele.vinculada === 'No'
+      ? 0
+      : excelRoundUp((dev.nivelTotal === 0 ? 5 : 10 * dev.nivelTotal) / 2);
+  const totalMant =
+    misticos.mantenimientosActivos > 0
+      ? Math.max(misticos.mantenimientosActivos, activeSpellsSum + sheeleMaint)
+      : activeSpellsSum + sheeleMaint;
+  const regZeonFinal = regZeonBase - totalMant;
 
   // 5. ACT y Magia Innata (Místicos!L12, L14)
-  const actFinal = (dev.primarias.ACT?.total ?? 0) + misticos.bonoEspACT;
+  const actFinal = (dev.primarias.ACT?.total ?? 0) + amplificadorZeon + misticos.bonoEspACT;
   const magiaInnata = lookupApprox(
     MAGIC_DATA.magiaInnata,
     (r) => r.act,
@@ -265,6 +281,7 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
         total: zeonMax,
         items: [
           ...dev.primarias.Zeon.breakdown.items,
+          ...(contenedorZeon !== 0 ? [{ label: 'Contenedor de Zeón', value: contenedorZeon, source: 'Místicos!L20' }] : []),
           ...(misticos.bonoEspZeon !== 0 ? [{ label: 'Especial Místicos', value: misticos.bonoEspZeon }] : []),
         ],
         formulaRef: 'Místicos!K18 / PDs!AA93',
@@ -273,8 +290,10 @@ export function computeMagic(sheet: CharacterSheet, dev: DevelopmentResult): Mag
         total: regZeonFinal,
         items: [
           { label: 'Regeneración base', value: regZeonBase, source: 'Místicos!I12' },
-          ...(misticos.mantenimientosActivos !== 0
-            ? [{ label: 'Mantenimientos activos', value: -misticos.mantenimientosActivos, source: 'Místicos!H61' }]
+          ...(amplificadorZeon !== 0 ? [{ label: 'Amplificador / Bono ACT', value: amplificadorZeon, source: 'Místicos!L21' }] : []),
+          ...(sheeleMaint !== 0 ? [{ label: 'Mantenimiento Sheele', value: -sheeleMaint, source: 'Sheele!I5' }] : []),
+          ...(totalMant - sheeleMaint > 0
+            ? [{ label: 'Mantenimientos activos', value: -(totalMant - sheeleMaint), source: 'Místicos!H61' }]
             : []),
         ],
         formulaRef: 'Místicos!I12 / J12',

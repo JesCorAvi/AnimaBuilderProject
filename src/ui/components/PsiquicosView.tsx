@@ -664,6 +664,24 @@ export function PsiquicosView({
               }
             />
           </Field>
+          <Field label="Cristal Psi (bono a Potencial)">
+            <Input
+              type="number"
+              min={0}
+              value={sheet.psiquicos.cristalPsi ?? 0}
+              onChange={(e) =>
+                updateActive((s) => ({
+                  ...s,
+                  psiquicos: { ...s.psiquicos, cristalPsi: Math.max(0, Number(e.target.value) || 0) },
+                }))
+              }
+            />
+            {(sheet.psiquicos.cristalPsi ?? 0) > 0 && (
+              <p className="mt-1 text-[11px] text-muted">
+                Fatiga extra al usar el cristal: +{psychic.fatigaExtraPotencial} (Psíquicos!K11).
+              </p>
+            )}
+          </Field>
         </div>
       </SlideOverDrawer>
     </div>

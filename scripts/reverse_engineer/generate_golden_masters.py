@@ -291,7 +291,7 @@ def snapshot_workbook(wb: Any, profile_id: str, description: str, is_real: bool 
                 "nivelMagiaMax": ser(ws_m.Range("C12").Value),
                 "nivelMagiaUsado": ser(ws_m.Range("E12").Value),
                 "zeonMax": ser(ws_m.Range("K18").Value),
-                "regZeonFinal": ser(ws_m.Range("J9").Value),
+                "regZeonFinal": ser(ws_m.Range("J12").Value),
                 "regZeonBase": ser(ws_m.Range("I12").Value),
                 "actFinal": ser(ws_m.Range("L12").Value),
                 "magiaInnata": ser(ws_m.Range("L14").Value),

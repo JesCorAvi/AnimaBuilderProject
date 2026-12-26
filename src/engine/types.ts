@@ -520,6 +520,7 @@ export const CharacterSheetSchema = z.object({
     // Tablas!$L$1104:$L$1113 (Tabla_PotPsitporCV): 10 escalones de 1 (+10) hasta 55 (+100) CV.
     cvPotencial: z.number().int().min(0).max(55).default(0),
     cvInnatos: z.number().int().min(0).default(0),
+    cristalPsi: z.number().min(0).optional(),
     poderes: z.array(z.object({ nombre: z.string(), cvBonus: z.number().min(0).default(0) })).default([]),
     innatosActivos: z.array(z.string()).default([]),
     patronesMentales: z.array(z.string()).default([]),

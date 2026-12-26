@@ -287,10 +287,13 @@ export function computeCombat(
       amHE += amw.he;
     }
   }
+  const isTao = sheet.categorias.some((c) => normText(c.nombre) === 'tao');
   for (const arsName of combate.arsMagnus) {
     const ars = COMBAT_ARTS_DATA.arsMagnus.find((x) => normText(x.nombre) === normText(arsName));
     if (ars) {
-      pdTablasYArtes += ars.pd;
+      // PDs!L81: Maestro en Armas paga 0,5x en Ars Magnus; Tao paga 0,5x en Kiai.
+      const half = isWeaponMaster || (isTao && normText(ars.nombre) === 'kiai');
+      pdTablasYArtes += excelTrunc(ars.pd * (half ? 0.5 : 1));
       cmArtesYArs += ars.cm;
     }
   }
@@ -398,10 +401,11 @@ export function computeCombat(
   const penNaturalTotal = Math.min(Math.max(llev - armaduraReqTotal, 0) + armaduraPenNatTotal, 0) + extraLayerPen;
   const penNadar =
     penNaturalTotal - Math.min(Math.max(llev - armaduraReqTotal, 0) + armaduraPenNatTotal, 0) + armaduraPenNatTotal;
+  // Principal!O58 usa ROUNDDOWN(Combate!H17/2, 0) (truncar hacia cero, no Math.floor)
   const penSigilo =
     penNaturalTotal -
     Math.min(Math.max(llev - armaduraReqTotal, 0) + armaduraPenNatTotal, 0) +
-    Math.min(armaduraPenNatTotal + Math.max(llev - armaduraReqTotal, 0), Math.floor(armaduraPenNatTotal / 2));
+    Math.min(armaduraPenNatTotal + Math.max(llev - armaduraReqTotal, 0), excelTrunc(armaduraPenNatTotal / 2));
   const penPercepcionYelmo = yelmo?.penNatural ?? 0;
 
   // Fatiga (Combate!AU5:AW5)

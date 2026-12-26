@@ -50,11 +50,13 @@ export function computeSheele(sheet: CharacterSheet, nivelAmo: number, controlar
   for (const [k, v] of Object.entries(typeDef.stats)) {
     stats[k] = v + (sheele.bonoEspStats[k] ?? 0);
   }
-  const hasMej = (name: string) => sheele.mejorasActivas.some((m) => normText(m).includes(normText(name)));
+  const hasMejExact = (name: string) => sheele.mejorasActivas.some((m) => normText(m) === normText(name));
   const presencia = 25 + 5 * nivelAmo; // Sheele!L27
+  // Sheele!J9 = IF('Tablas Sheele'!F107>0, L27*4, L27*2) + IF('Tablas Sheele'!F148>0, 250, 0)
+  // C107 = 'Aguante Mejorado', C148 = 'Aguante'
   const zeonMax =
-    (hasMej('Reservorio') ? presencia * 4 : presencia * 2) +
-    (hasMej('Fuente de Zeón') ? 250 : 0); // Sheele!J9
+    (hasMejExact('Aguante Mejorado') ? presencia * 4 : presencia * 2) +
+    (hasMejExact('Aguante') ? 250 : 0); // Sheele!J9
   const pv = excelTrunc(20 + 10 * excelTrunc(controlarAmo / 50)); // Sheele!J36 base
   const conVal = stats.CON ?? 2;
   const regenBase = lookupApprox(CORE_TABLES.regeneracion, (r) => r.con, conVal, CORE_TABLES.regeneracion[0]).regeneracion;

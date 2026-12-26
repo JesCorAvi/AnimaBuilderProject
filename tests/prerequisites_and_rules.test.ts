@@ -390,7 +390,7 @@ describe('Prerrequisitos — Magia, Subvías, Grimorio, Metamagia, Sheele, Psíq
     expect(repHidden.hidden.some((e) => e.id === target.id)).toBe(true);
   });
 
-  it('valida Psíquicos: acceso, disciplina, cvBonus > 5, innatos y Patrones Opuestos + Cancelación', () => {
+  it('valida Psíquicos: acceso, disciplina, cvBonus > 10, innatos y Patrones Opuestos + Cancelación', () => {
     const s = makeBase();
     const pow = PSYCHIC_DATA.poderes[0];
     expect(checkPsychicDisciplineEligibility(pow.disciplina, s, computeCharacter(s)).available).toBe(false);
@@ -398,7 +398,7 @@ describe('Prerrequisitos — Magia, Subvías, Grimorio, Metamagia, Sheele, Psíq
 
     s.ventajas = ['Acceso a poderes psíquicos'];
     s.psiquicos.disciplinas = [];
-    s.psiquicos.poderes = [{ nombre: pow.nombre, cvBonus: 6 }];
+    s.psiquicos.poderes = [{ nombre: pow.nombre, cvBonus: 11 }];
     s.psiquicos.innatosActivos = ['Poder Fantasma'];
     s.psiquicos.patronesMentales = ['Introversión', 'Extroversión'];
     const rep = validateCharacterRules(s, computeCharacter(s));

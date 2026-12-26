@@ -581,8 +581,8 @@ export function PDsUnifiedView({
                 onChange={(e) => updateActive((s) => ({ ...s, tablaSobrenatural1: e.target.value }))}
               >
                 <option value="">Ninguna</option>
-                <option value="Proyección Mágica como ataque">Proyección Mágica como ataque</option>
-                <option value="Proyección Mágica como defensa">Proyección Mágica como defensa</option>
+                <option value="Proyección Mágica como ataque">Proyección Mágica como ataque (75 PD)</option>
+                <option value="Proyección Mágica como defensa">Proyección Mágica como defensa (75 PD)</option>
               </Select>
             </Field>
             <Field label="Tablas — Sobrenatural 2">
@@ -592,8 +592,8 @@ export function PDsUnifiedView({
                 onChange={(e) => updateActive((s) => ({ ...s, tablaSobrenatural2: e.target.value }))}
               >
                 <option value="">Ninguna</option>
-                <option value="Proyección Mágica como ataque">Proyección Mágica como ataque</option>
-                <option value="Proyección Mágica como defensa">Proyección Mágica como defensa</option>
+                <option value="Proyección Mágica como ataque">Proyección Mágica como ataque (75 PD)</option>
+                <option value="Proyección Mágica como defensa">Proyección Mágica como defensa (75 PD)</option>
               </Select>
             </Field>
           </div>
@@ -630,9 +630,15 @@ export function PDsUnifiedView({
                 onChange={(e) => updateActive((s) => ({ ...s, tablaSobrenaturalPsi: e.target.value }))}
               >
                 <option value="">Ninguna</option>
-                <option value="Proyección Psíquica como ataque">Proyección Psíquica como ataque</option>
-                <option value="Proyección Psíquica como defensa">Proyección Psíquica como defensa</option>
+                <option value="Tabla de Proyección Psíquica">
+                  Tabla de Proyección Psíquica (Ataque y Defensa)
+                </option>
               </Select>
+              {sheet.tablaSobrenaturalPsi === 'Tabla de Proyección Psíquica' && (
+                <p className="mt-1 text-[11px] text-muted">
+                  Permite usar Ataque y Defensa como Proyección Psíquica (100 PD).
+                </p>
+              )}
             </Field>
             <div className="flex items-center justify-between gap-2 text-xs">
               <div className="min-w-0">

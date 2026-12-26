@@ -288,7 +288,7 @@ export function computeCharacteristics(
   const regeneracionTexto = `${regenRow.descansando}${regenRow.unidad}`;
   const regeneracionPen = regenRow.redNegativos;
 
-  // 5. Cansancio (Principal!AO22, AQ22, AS22, N16)
+  // 5. Cansancio (Principal!AO22, AQ22, AS22, N16; Incansable = Tablas!AA58)
   const cansBase = stats.CON.final;
   const cansRace = (raceObj?.cansancio ?? 0) + (nephilimObj?.cansancio ?? 0);
   const cansAdv =
@@ -296,7 +296,24 @@ export function computeCharacteristics(
     (hasAdvantage('Infatigable (2)') ? 6 : 0) +
     (hasAdvantage('Infatigable (3)') ? 9 : 0) -
     (hasDisadv('Exhausto') ? 1 : 0);
-  const cansTotal = Math.max(0, cansBase + cansRace + cansAdv + sheet.bonoEspecialCansancio);
+  const tirelessCreatureTypes = new Set([
+    'Entre mundos, Creación',
+    'Ánima',
+    'Ánima, Elemental',
+    'No muerto',
+    'No muerto, Creación',
+    'No muerto, Espectro',
+  ]);
+  const isIncansable =
+    tirelessCreatureTypes.has(general.tipoCriatura) ||
+    sheet.habilidadesEsenciales.some((h) => {
+      const k = normText(h.nombre);
+      return k === 'incansable' || k === 'exención física';
+    }) ||
+    sheet.elan.entradas.some((e) => e.dones.some((d) => normText(d) === 'cuerpo perfecto'));
+  const cansTotal = isIncansable
+    ? Math.max(0, sheet.bonoEspecialCansancio)
+    : Math.max(0, cansBase + cansRace + cansAdv + sheet.bonoEspecialCansancio);
 
   // 6. Tipo de Movimiento (Principal!AO20, AQ20, J16, K17, L16)
   const movBase = stats.AGI.final;
@@ -331,6 +348,13 @@ export function computeCharacteristics(
   const presenciaBase = nivelTotal === 0 ? 20 : 25 + nivelTotal * 5;
   const presenciaTotal = presenciaBase;
   const resistencias = {} as Record<ResistanceKey, StatBreakdown>;
+  const elanValue = (deity: string, gift: string): number => {
+    const entry = sheet.elan.entradas.find((e) => normText(e.deidad) === normText(deity));
+    if (!entry) return 0;
+    return entry.dones.some((d) => normText(d) === normText(gift)) ? entry.valor : 0;
+  };
+  const noahResistente = Math.floor(elanValue('Noah', 'Resistente') / 2); // Tablas!K1834 -> Principal!J58
+
   const resConfig: Array<{
     key: ResistanceKey;
     stat: StatKey;
@@ -345,7 +369,11 @@ export function computeCharacteristics(
       adv1: 'Res. física excepcional (1)',
       adv2: 'Res. física excepcional (2)',
       halfDisadv: 'Debilidad física', // Principal!J58: Tablas!$G$514
-      extra: (kiHas('Dominio físico') ? 10 : 0) + (nemHas('Cuerpo de vacío') ? 20 : 0) + (opts.psiRFBonus ?? 0),
+      extra:
+        (kiHas('Dominio físico') ? 10 : 0) +
+        (nemHas('Cuerpo de vacío') ? 20 : 0) +
+        noahResistente +
+        (opts.psiRFBonus ?? 0),
     },
     {
       key: 'RE',
@@ -367,8 +395,8 @@ export function computeCharacteristics(
     {
       key: 'RM',
       stat: 'POD',
-      adv1: 'Res. mística excepcional (1)',
-      adv2: 'Res. mística excepcional (2)',
+      adv1: 'Res. mágica excepcional (1)', // Principal!J61: Tablas!E269
+      adv2: 'Res. mágica excepcional (2)', // Principal!J61: Tablas!E270
       halfDisadv: 'Vulnerable a la magia', // Principal!J61: Tablas!$G$511
       extra:
         (nemHas('Cuerpo de vacío') ? 20 : 0) +
@@ -377,8 +405,8 @@ export function computeCharacteristics(
     {
       key: 'RP',
       stat: 'VOL',
-      adv1: 'Res. psíquica excepcional (1)',
-      adv2: 'Res. psíquica excepcional (2)',
+      adv1: 'Res. psi. excepcional (1)', // Principal!J62: Tablas!E271
+      adv2: 'Res. psi. excepcional (2)', // Principal!J62: Tablas!E272
       halfDisadv: '',
       extra: (nemHas('Cuerpo de vacío') ? 20 : 0) + (opts.psiRPBonus ?? 0),
     },
@@ -416,7 +444,7 @@ export function computeCharacteristics(
   let turnoBase = isCreature
     ? lookupApprox(CORE_TABLES.creacionSeres, (r) => r.fuePlusCon, tamanoVal, CORE_TABLES.creacionSeres[0]).turnoBase
     : 20;
-  if (general.raza === 'Nephilim Turak') turnoBase -= 10;
+  if (general.raza === 'Nephilim Turak') turnoBase -= 10; // Principal!D24: IF(Raza="Nephilim Turak",-10)
   if (general.raza === 'Turak') turnoBase -= 20;
   if (tamanoCategoria === 'Grande' && (general.raza === 'Turak' || general.raza === 'Jayán')) {
     turnoBase -= 10;
@@ -491,7 +519,7 @@ export function computeCharacteristics(
     general.usarGnosisComoPD || general.gnosis === 0
       ? 0
       : lookupApprox(CORE_TABLES.gnosis, (r) => r.gnosis, general.gnosis, CORE_TABLES.gnosis[0]).pcs;
-  const pcBaseTotal = (isCreature ? 0 : 3) + gnosisPC + sheet.pcExtraManual;
+  const pcBaseTotal = (isCreature && !sheet.criaturaConPCs ? 0 : 3) + gnosisPC + sheet.pcExtraManual;
   const pcGastados = 0; // populated accurately by computeCharacter from advantages/disadvantages/legacies
 
   // Principal!J48: Bonos a Características disponibles por nivel
@@ -591,7 +619,7 @@ export function computeCharacteristics(
     pcBase: {
       total: pcBaseTotal,
       items: [
-        { label: isCreature ? 'Criatura' : 'Base humano/nephilim', value: isCreature ? 0 : 3, source: 'Principal!J34' },
+        { label: isCreature && !sheet.criaturaConPCs ? 'Criatura' : 'Base humano/nephilim', value: isCreature && !sheet.criaturaConPCs ? 0 : 3, source: 'Principal!J34' },
         ...(gnosisPC !== 0 ? [{ label: 'Gnosis', value: gnosisPC, source: 'Tabla_Gnosis' }] : []),
         ...(sheet.pcExtraManual !== 0
           ? [{ label: 'Ajuste manual / Desv.', value: sheet.pcExtraManual, source: 'Principal!J49' }]

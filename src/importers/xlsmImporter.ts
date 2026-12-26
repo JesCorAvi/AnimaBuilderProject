@@ -868,6 +868,13 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     const l = getStr(wsP, `G${r}`);
     if (l) legados.push(l);
   }
+  // Tablas!P256 añade automáticamente Armas Naturales (1) cuando está Armas Naturales (2)
+  const hasAN2 = legados.some((l) => normText(l) === 'armas naturales (2)');
+  const hasAN1 = legados.some((l) => normText(l) === 'armas naturales (1)');
+  if (hasAN2 && !hasAN1) {
+    const idx2 = legados.findIndex((l) => normText(l) === 'armas naturales (2)');
+    legados.splice(idx2, 0, 'Armas Naturales (1)');
+  }
   // IMPORTANTE: solo C51:C53 son entradas de desventajas (C55 es el TEXTJOIN concatenado)
   const desventajas: string[] = [];
   for (let r = 51; r <= 53; r++) {
@@ -1102,6 +1109,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   );
   const tablaSobrenatural1 = getStr(wsPDs, 'E102');
   const tablaSobrenatural2 = getStr(wsPDs, 'E103');
+  const tablaSobrenaturalPsi = getStr(wsPDs, 'E113');
 
   const pdSecCols = ['K', 'M', 'O', 'Q', 'S'];
   const pdSecundarias: Record<string, number[]> = {};
@@ -1452,6 +1460,13 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   });
   const bonoEspRegen = getNum(wsSh, 'L16');
   const bonoEspMov = getNum(wsSh, 'L25');
+  const mejorasActivas: string[] = [];
+  for (const col of ['C', 'F']) {
+    for (let r = 24; r <= 35; r++) {
+      const mj = getStr(wsSh, `${col}${r}`);
+      if (mj) mejorasActivas.push(mj);
+    }
+  }
 
   // 9. Psíquicos
   const disciplinas: string[] = [];
@@ -1461,10 +1476,21 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
   }
   const cvPotencial = Math.max(0, Math.round(getNum(wsPsi, 'M10')));
   const cvInnatos = Math.max(0, Math.round(getNum(wsPsi, 'M13')));
+  const cristalPsi = Math.max(0, getNum(wsPsi, 'J13'));
   const poderes: CharacterSheet['psiquicos']['poderes'] = [];
   for (let r = 11; r <= 63; r += 2) {
     const pn = getStr(wsPsi, `V${r}`);
     if (pn) poderes.push({ nombre: pn, cvBonus: getNum(wsPsi, `AA${r}`) });
+  }
+  const innatosActivos: string[] = [];
+  for (let r = 17; r <= 61; r += 2) {
+    const inn = getStr(wsPsi, `AD${r}`);
+    if (inn) innatosActivos.push(inn);
+  }
+  const patronesMentales: string[] = [];
+  for (let r = 114; r <= 119; r++) {
+    const pm = getStr(wsPDs, `E${r}`);
+    if (pm) patronesMentales.push(pm);
   }
 
   // 10. Elan (2 ranuras de deidad + dones)
@@ -1542,7 +1568,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       famaInfamia,
       famaHabilidad,
       tipoCriatura,
-      gnosis: 10,
+      gnosis: Math.max(0, Math.round(getNum(wsP, 'AB13') || 10)),
     },
     stats,
     bonosCaractNivel,
@@ -1563,6 +1589,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
     multiplosVidaComprados,
     tablaSobrenatural1,
     tablaSobrenatural2,
+    tablaSobrenaturalPsi,
     pdSecundarias,
     bonoNatSecundarias,
     habNatSecundarias,
@@ -1628,6 +1655,7 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       ...base.sheele,
       vinculada,
       tipo: sheeleTipo,
+      mejorasActivas,
       bonoEspStats,
       bonoEspRegen,
       bonoEspMov,
@@ -1637,7 +1665,10 @@ export function importAnimaXlsm(buffer: ArrayBuffer | Uint8Array): XlsmImportRes
       disciplinas,
       cvPotencial,
       cvInnatos,
+      cristalPsi,
       poderes,
+      innatosActivos,
+      patronesMentales,
     },
     elan: {
       ...base.elan,

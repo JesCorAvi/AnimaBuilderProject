@@ -3,7 +3,7 @@
  * Referencias exactas: hoja `Psíquicos` y `Tablas psiquica` de Ficha Anima v8.7.0.xlsm.
  */
 import { PSYCHIC_DATA } from '@/data';
-import { excelTrunc, hasAdv, lookupApprox, normText } from './helpers';
+import { excelTrunc, lookupApprox, normText } from './helpers';
 import type { DevelopmentResult } from './development';
 import type { CharacterSheet, StatBreakdown, ValidationWarning } from './types';
 
@@ -73,7 +73,7 @@ export function computePsychic(
     });
   }
 
-  // 2. Potencial Psíquico (Psíquicos!H11)
+  // 2. Potencial Psíquico (Psíquicos!H11) y Cristal Psi (Psíquicos!J13 / K11)
   const potVol =
     opts.volFinal === 0
       ? 0
@@ -82,8 +82,10 @@ export function computePsychic(
     psiquicos.cvPotencial === 0
       ? 0
       : lookupApprox(PSYCHIC_DATA.potencialPorCV, (r) => r.cvs, psiquicos.cvPotencial, PSYCHIC_DATA.potencialPorCV[0]).bonusPotPsi;
+  const cristalPsi = Math.max(0, psiquicos.cristalPsi ?? 0);
+  const fatigaExtraPotencial = excelTrunc(cristalPsi / 5); // Psíquicos!K11 = TRUNC(J13/5, 0)
   const ataPen = Math.min(0, opts.modATA);
-  const potencialPsi = potVol + potCV + ataPen;
+  const potencialPsi = potVol + potCV + cristalPsi + ataPen;
 
   // 3. Proyección Psíquica (Psíquicos!P12, Q12)
   const proyBase = dev.primarias.ProyPsi?.total ?? 0;
@@ -94,10 +96,8 @@ export function computePsychic(
     ? proyBase - proyComprado + Math.max(dev.primarias.HP?.comprado ?? 0, dev.primarias.HE?.comprado ?? 0)
     : proyBase;
 
-  // 4. Poderes (Psíquicos!AB11:AB63)
-  const hasCalibre = hasAdv(sheet.ventajas, 'Calibre');
-  const perCv = hasCalibre ? 20 : 10;
-  const maxBonus = hasCalibre ? 100 : 50;
+  // 4. Poderes (Psíquicos!AB11:AB63 y Core Exxet p.214: siempre +10/CV, tope +100;
+  // Calibre aplica al gasto temporal de Proyección Psíquica, Psíquicos!K18 / Core Exxet p.23).
   const poderes = psiquicos.poderes.map((p) => {
     const def = PSYCHIC_DATA.poderes.find((d) => normText(d.nombre) === normText(p.nombre));
     return {
@@ -105,11 +105,11 @@ export function computePsychic(
       disciplina: def?.disciplina ?? '',
       nivel: def?.nivel ?? 1,
       cvBonus: p.cvBonus,
-      bonusFinal: Math.min(maxBonus, p.cvBonus * perCv),
+      bonusFinal: Math.min(100, Math.max(0, p.cvBonus) * 10),
     };
   });
 
-  // 5. Patrones Mentales y validación de opuestos
+  // 5. Patrones Mentales
   const patronesMentales = psiquicos.patronesMentales.map((name) => {
     const def = PSYCHIC_DATA.patronesMentales.find((pm) => normText(pm.nombre) === normText(name));
     return {
@@ -140,7 +140,7 @@ export function computePsychic(
     cvGastados,
     cvLibres,
     potencialPsi,
-    fatigaExtraPotencial: excelTrunc(0),
+    fatigaExtraPotencial,
     proyPsiOfensiva,
     proyPsiDefensiva,
     disciplinas: psiquicos.disciplinas,
@@ -152,6 +152,7 @@ export function computePsychic(
         items: [
           { label: `Base VOL (${opts.volFinal})`, value: potVol, source: 'Tabla_PotPsi' },
           ...(potCV !== 0 ? [{ label: `CV invertidos (${psiquicos.cvPotencial})`, value: potCV, source: 'Tabla_PotPsitporCV' }] : []),
+          ...(cristalPsi !== 0 ? [{ label: 'Cristal Psi', value: cristalPsi, source: 'Psíquicos!J13' }] : []),
           ...(ataPen !== 0 ? [{ label: 'Pen. Toda Acción', value: ataPen, source: 'Psíquicos!H11' }] : []),
         ],
         formulaRef: 'Psíquicos!H11',
