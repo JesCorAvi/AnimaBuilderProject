@@ -13,14 +13,18 @@ import {
 } from 'lucide-react';
 import { loadBestiarySection } from '@/data/bestiary';
 import {
-  BESTIARY_SECTIONS,
   buildBestiaryCharacterSheet,
+  CREATURE_GROUPS,
   exportCharacterJson,
   formatBestiaryNote,
   formatBestiarySubsection,
+  getCreatureGroupId,
+  getCreatureGroupLabel,
   STAT_KEYS,
   type BestiaryEntry,
   type BestiarySectionId,
+  type BestiaryTopTabId,
+  type CreatureGroupId,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import {
@@ -38,6 +42,58 @@ import {
 import { Button, Input } from '@/ui/primitives/ui';
 
 type SortKey = 'nombre' | 'nivel_asc' | 'nivel_desc' | 'gnosis_desc' | 'pv_desc';
+type AnimaBookTheme = 'core' | 'dominus' | 'arcana' | 'psychic' | 'elan';
+
+interface TopTabMeta {
+  id: BestiaryTopTabId;
+  label: string;
+  count: number;
+  bookTheme: AnimaBookTheme;
+  sections: BestiarySectionId[];
+}
+
+const TOP_TABS: TopTabMeta[] = [
+  {
+    id: 'criaturas',
+    label: 'Criaturas',
+    count: 123,
+    bookTheme: 'core',
+    sections: ['seres_core', 'seres_lqc', 'seres_web'],
+  },
+  {
+    id: 'arquetipos',
+    label: 'Arquetipos',
+    count: 165,
+    bookTheme: 'elan',
+    sections: ['arquetipos_core', 'arquetipos_gaia1', 'arquetipos_gaia2'],
+  },
+  {
+    id: 'animales',
+    label: 'Animales',
+    count: 33,
+    bookTheme: 'psychic',
+    sections: ['animales'],
+  },
+];
+
+const ARCHETYPE_GROUPS: Array<{ id: string; label: string; count: number; bookTheme: AnimaBookTheme }> = [
+  { id: 'arquetipos_core', label: 'Comunes', count: 41, bookTheme: 'core' },
+  { id: 'arquetipos_gaia1', label: 'Viejo Continente', count: 80, bookTheme: 'elan' },
+  { id: 'arquetipos_gaia2', label: 'Tierras Lejanas', count: 44, bookTheme: 'psychic' },
+];
+
+const ANIMAL_GROUPS: Array<{ id: string; label: string; count: number; bookTheme: AnimaBookTheme }> = [
+  { id: 'domesticos', label: 'Domésticos y comunes', count: 8, bookTheme: 'core' },
+  { id: 'salvajes', label: 'Salvajes y antiguos', count: 21, bookTheme: 'elan' },
+  { id: 'lejanos', label: 'Tierras Lejanas', count: 4, bookTheme: 'psychic' },
+];
+
+function getAnimalGroupId(entry: BestiaryEntry): string {
+  const sub = formatBestiarySubsection(entry.subseccion);
+  if (sub === 'Fauna doméstica y común') return 'domesticos';
+  if (sub === 'Fauna salvaje y antigua') return 'salvajes';
+  return 'lejanos';
+}
 
 function normalizeSearch(s: string): string {
   return s
@@ -63,7 +119,8 @@ function safeSlug(name: string): string {
 export function BestiarioView() {
   const createCharacter = useCharacterStore((s) => s.createCharacter);
 
-  const [sectionId, setSectionId] = React.useState<BestiarySectionId>('seres_core');
+  const [topTab, setTopTab] = React.useState<BestiaryTopTabId>('criaturas');
+  const [groupFilter, setGroupFilter] = React.useState<string>('todas');
   const [entries, setEntries] = React.useState<BestiaryEntry[]>([]);
   const [loading, setLoading] = React.useState(true);
   const [loadError, setLoadError] = React.useState<string | null>(null);
@@ -82,22 +139,24 @@ export function BestiarioView() {
     outcome: XlsmExportOutcome | null;
   } | null>(null);
 
-  const sectionMeta = React.useMemo(
-    () => BESTIARY_SECTIONS.find((s) => s.id === sectionId) ?? BESTIARY_SECTIONS[0],
-    [sectionId],
+  const topMeta = React.useMemo(
+    () => TOP_TABS.find((t) => t.id === topTab) ?? TOP_TABS[0],
+    [topTab],
   );
 
   React.useEffect(() => {
     let alive = true;
     setLoading(true);
     setLoadError(null);
+    setGroupFilter('todas');
     setSubFilter('Todas');
     setCatFilter('Todas');
-    loadBestiarySection(sectionId)
-      .then((data) => {
+    Promise.all(topMeta.sections.map((sec) => loadBestiarySection(sec)))
+      .then((chunks) => {
         if (!alive) return;
-        setEntries(data);
-        setSelectedId(data[0]?.id ?? null);
+        const merged = chunks.flat();
+        setEntries(merged);
+        setSelectedId(merged[0]?.id ?? null);
       })
       .catch((err: unknown) => {
         if (!alive) return;
@@ -109,27 +168,49 @@ export function BestiarioView() {
     return () => {
       alive = false;
     };
-  }, [sectionId]);
+  }, [topMeta]);
+
+  const activeBookTheme: AnimaBookTheme = React.useMemo(() => {
+    if (groupFilter === 'todas') return topMeta.bookTheme;
+    if (topTab === 'criaturas') {
+      return CREATURE_GROUPS.find((g) => g.id === groupFilter)?.bookTheme ?? topMeta.bookTheme;
+    }
+    if (topTab === 'arquetipos') {
+      return ARCHETYPE_GROUPS.find((g) => g.id === groupFilter)?.bookTheme ?? topMeta.bookTheme;
+    }
+    return ANIMAL_GROUPS.find((g) => g.id === groupFilter)?.bookTheme ?? topMeta.bookTheme;
+  }, [topTab, groupFilter, topMeta.bookTheme]);
+
+  const groupScopedEntries = React.useMemo(() => {
+    if (groupFilter === 'todas') return entries;
+    if (topTab === 'criaturas') {
+      return entries.filter((e) => getCreatureGroupId(e) === (groupFilter as CreatureGroupId));
+    }
+    if (topTab === 'arquetipos') {
+      return entries.filter((e) => e.seccion === groupFilter);
+    }
+    return entries.filter((e) => getAnimalGroupId(e) === groupFilter);
+  }, [entries, topTab, groupFilter]);
 
   const subsections = React.useMemo(() => {
     const vals = new Set<string>();
-    for (const e of entries) {
+    for (const e of groupScopedEntries) {
       if (e.subseccion) vals.add(formatBestiarySubsection(e.subseccion));
     }
     return Array.from(vals).sort((a, b) => a.localeCompare(b, 'es'));
-  }, [entries]);
+  }, [groupScopedEntries]);
 
   const categories = React.useMemo(() => {
     const vals = new Set<string>();
-    for (const e of entries) {
+    for (const e of groupScopedEntries) {
       if (e.categoria) vals.add(e.categoria);
     }
     return Array.from(vals).sort((a, b) => a.localeCompare(b, 'es'));
-  }, [entries]);
+  }, [groupScopedEntries]);
 
   const filtered = React.useMemo(() => {
     const q = normalizeSearch(query.trim());
-    const list = entries.filter((e) => {
+    const list = groupScopedEntries.filter((e) => {
       if (subFilter !== 'Todas' && formatBestiarySubsection(e.subseccion) !== subFilter) return false;
       if (catFilter !== 'Todas' && e.categoria !== catFilter) return false;
       if (!q) return true;
@@ -137,6 +218,7 @@ export function BestiarioView() {
         [
           e.nombre,
           e.subtitulo,
+          topTab === 'criaturas' ? getCreatureGroupLabel(e) : '',
           formatBestiarySubsection(e.subseccion),
           e.categoria,
           e.tipoCriatura,
@@ -166,17 +248,47 @@ export function BestiarioView() {
       }
     });
     return sorted;
-  }, [entries, query, subFilter, catFilter, sortBy]);
+  }, [groupScopedEntries, topTab, query, subFilter, catFilter, sortBy]);
 
   const activeEntry = React.useMemo(() => {
     if (filtered.length === 0) return null;
     return filtered.find((e) => e.id === selectedId) ?? filtered[0];
   }, [filtered, selectedId]);
 
+  const listBandTitle = React.useMemo(() => {
+    if (groupFilter === 'todas') return topMeta.label;
+    if (topTab === 'criaturas') {
+      return CREATURE_GROUPS.find((g) => g.id === groupFilter)?.label ?? topMeta.label;
+    }
+    if (topTab === 'arquetipos') {
+      return ARCHETYPE_GROUPS.find((g) => g.id === groupFilter)?.label ?? topMeta.label;
+    }
+    return ANIMAL_GROUPS.find((g) => g.id === groupFilter)?.label ?? topMeta.label;
+  }, [topTab, groupFilter, topMeta.label]);
+
+  const groupTabs = React.useMemo(() => {
+    if (topTab === 'criaturas') {
+      return CREATURE_GROUPS.map((g) => ({
+        id: g.id,
+        label: g.label,
+        count: g.expectedCount,
+        bookTheme: g.bookTheme,
+      }));
+    }
+    if (topTab === 'arquetipos') return ARCHETYPE_GROUPS;
+    return ANIMAL_GROUPS;
+  }, [topTab]);
+
   const totalCatalogCount = React.useMemo(
-    () => BESTIARY_SECTIONS.reduce((acc, s) => acc + s.expectedCount, 0),
+    () => TOP_TABS.reduce((acc, s) => acc + s.count, 0),
     [],
   );
+
+  const handleGroupChange = (nextGroup: string) => {
+    setGroupFilter(nextGroup);
+    setSubFilter('Todas');
+    setCatFilter('Todas');
+  };
 
   const handleExportXlsm = async (entry: BestiaryEntry) => {
     if (exportBusy) return;
@@ -211,7 +323,7 @@ export function BestiarioView() {
   };
 
   return (
-    <div className="space-y-3" data-book={sectionMeta.bookTheme}>
+    <div className="space-y-3" data-book={activeBookTheme}>
       {/* Cabecera editorial */}
       <AnimaPlate
         headerVariant="rule"
@@ -220,44 +332,86 @@ export function BestiarioView() {
       >
         <div className="px-3 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
           <p className="max-w-3xl leading-relaxed">
-            Compendio de criaturas, entidades sobrenaturales, arquetipos genéricos y fauna.
-            Cada entrada genera una ficha calibrada y lista para exportar a{' '}
+            Compendio de criaturas, arquetipos genéricos y fauna organizados por tipo.
+            Cada entrada genera una ficha calibrada lista para exportar a{' '}
             <code>.xlsm</code>, <code>JSON</code> o abrir en el editor.
           </p>
         </div>
 
-        {/* Selector horizontal de secciones */}
+        {/* Pestañas principales: Criaturas / Arquetipos / Animales */}
         <div
           role="tablist"
-          aria-label="Secciones del bestiario"
-          className="flex items-end gap-0.5 overflow-x-auto px-2 pt-1 border-t border-border"
+          aria-label="Categorías del bestiario"
+          className="flex items-end gap-1 overflow-x-auto px-2 pt-1 border-t border-border"
           style={{ backgroundColor: 'var(--tab-bar)' }}
         >
-          {BESTIARY_SECTIONS.map((sec) => {
-            const selected = sec.id === sectionId;
+          {TOP_TABS.map((tab) => {
+            const selected = tab.id === topTab;
             return (
               <button
-                key={sec.id}
+                key={tab.id}
                 type="button"
                 role="tab"
-                data-book={sec.bookTheme}
+                data-book={tab.bookTheme}
                 aria-selected={selected}
-                onClick={() => setSectionId(sec.id)}
-                className={`sheet-tab flex items-center gap-1.5 px-3 py-1.5 text-[12px] whitespace-nowrap shrink-0 cursor-pointer ${
+                onClick={() => setTopTab(tab.id)}
+                className={`sheet-tab flex items-center gap-1.5 px-4 py-1.5 text-[12.5px] whitespace-nowrap shrink-0 cursor-pointer ${
                   selected
-                    ? 'text-foreground'
+                    ? 'text-foreground font-semibold'
                     : 'text-muted hover:text-foreground hover:bg-surface/45 font-medium'
                 }`}
               >
-                <span className="truncate">{sec.label}</span>
-                <span className="text-[10px] tabular-nums opacity-75">({sec.expectedCount})</span>
+                <span>{tab.label}</span>
+                <span className="text-[10.5px] tabular-nums opacity-75">({tab.count})</span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Sub-pestañas temáticas según categoría (Elementales, No Muertos, Demonios, Dragones…) */}
+        <div
+          role="tablist"
+          aria-label={topTab === 'criaturas' ? 'Tipos de criatura' : topTab === 'arquetipos' ? 'Regiones de arquetipos' : 'Grupos de animales'}
+          className="flex items-center gap-1 overflow-x-auto sm:flex-wrap px-2.5 py-2 border-t border-border/70 bg-surface-elevated/35"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={groupFilter === 'todas'}
+            onClick={() => handleGroupChange('todas')}
+            className={`px-2 py-1 rounded-[2px] border text-[11px] whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+              groupFilter === 'todas'
+                ? 'border-primary bg-primary-solid text-primary-foreground font-semibold'
+                : 'border-border-strong/60 bg-surface text-muted hover:text-foreground hover:bg-surface-elevated'
+            }`}
+          >
+            {topTab === 'criaturas' ? 'Todas' : 'Todos'}{' '}
+            <span className="tabular-nums opacity-80">({topMeta.count})</span>
+          </button>
+          {groupTabs.map((g) => {
+            const active = groupFilter === g.id;
+            return (
+              <button
+                key={g.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                data-book={g.bookTheme}
+                onClick={() => handleGroupChange(g.id)}
+                className={`px-2 py-1 rounded-[2px] border text-[11px] whitespace-nowrap shrink-0 cursor-pointer transition-colors ${
+                  active
+                    ? 'border-primary bg-primary-solid text-primary-foreground font-semibold'
+                    : 'border-border-strong/60 bg-surface text-muted hover:text-foreground hover:bg-surface-elevated'
+                }`}
+              >
+                {g.label} <span className="tabular-nums opacity-80">({g.count})</span>
               </button>
             );
           })}
         </div>
       </AnimaPlate>
 
-      {/* Filtros de la sección activa */}
+      {/* Filtros de la lista activa */}
       <div className="anima-plate px-3 py-2 flex flex-wrap items-center gap-2">
         <div className="relative flex-1 min-w-[200px]">
           <Search
@@ -268,7 +422,7 @@ export function BestiarioView() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder={`Buscar en ${sectionMeta.shortLabel} (nombre, poder, región, categoría…)`}
+            placeholder={`Buscar en ${listBandTitle} (nombre, poder, región, categoría…)`}
             aria-label="Buscar en el bestiario"
             className="pl-8 h-8 text-xs"
           />
@@ -276,7 +430,9 @@ export function BestiarioView() {
 
         {subsections.length > 1 && (
           <label className="flex items-center gap-1.5 text-[11px] text-muted">
-            <span className="whitespace-nowrap">Subsección:</span>
+            <span className="whitespace-nowrap">
+              {topTab === 'criaturas' ? 'Tipo:' : 'Subsección:'}
+            </span>
             <select
               value={subFilter}
               onChange={(e) => setSubFilter(e.target.value)}
@@ -324,14 +480,14 @@ export function BestiarioView() {
         </label>
 
         <span className="text-[11px] tabular-nums text-muted ml-auto">
-          {filtered.length} de {entries.length}
+          {filtered.length} de {groupScopedEntries.length}
         </span>
       </div>
 
       {/* Layout maestro-detalle */}
       {loading ? (
         <div className="anima-plate p-8 text-center text-sm text-muted font-display">
-          Cargando {sectionMeta.label}…
+          Cargando {topMeta.label}…
         </div>
       ) : loadError ? (
         <div className="anima-plate p-6 text-center text-sm text-danger">
@@ -342,8 +498,8 @@ export function BestiarioView() {
           {/* Columna izquierda: índice tabular */}
           <div className="anima-plate overflow-hidden lg:sticky lg:top-[56px]">
             <AnimaBand
-              title={sectionMeta.label}
-              book={sectionMeta.bookTheme}
+              title={listBandTitle}
+              book={activeBookTheme}
               right={<span className="tabular-nums opacity-90">{filtered.length}</span>}
             />
             <div className="max-h-[min(72vh,46rem)] overflow-y-auto">
@@ -364,6 +520,10 @@ export function BestiarioView() {
                   <tbody>
                     {filtered.map((entry) => {
                       const isSel = activeEntry?.id === entry.id;
+                      const subtitleLine =
+                        topTab === 'criaturas'
+                          ? `${getCreatureGroupLabel(entry)} · ${entry.tipoCriatura}`
+                          : formatBestiarySubsection(entry.subseccion) || entry.subtitulo || entry.categoria;
                       return (
                         <tr
                           key={entry.id}
@@ -383,7 +543,7 @@ export function BestiarioView() {
                               <div className="min-w-0">
                                 <div className="leading-tight truncate">{entry.nombre}</div>
                                 <div className="text-[10.5px] font-normal text-muted truncate">
-                                  {formatBestiarySubsection(entry.subseccion) || entry.subtitulo || entry.categoria}
+                                  {subtitleLine}
                                 </div>
                               </div>
                             </div>
@@ -409,7 +569,7 @@ export function BestiarioView() {
             {activeEntry ? (
               <BestiaryStatCard
                 entry={activeEntry}
-                bookTheme={sectionMeta.bookTheme}
+                bookTheme={activeBookTheme}
                 exportBusy={exportBusy}
                 openingSheet={openingSheet}
                 onExportXlsm={() => void handleExportXlsm(activeEntry)}
@@ -453,7 +613,7 @@ function BestiaryStatCard({
   onOpenAsSheet,
 }: {
   entry: BestiaryEntry;
-  bookTheme: 'core' | 'dominus' | 'arcana' | 'psychic' | 'elan';
+  bookTheme: AnimaBookTheme;
   exportBusy: boolean;
   openingSheet: boolean;
   onExportXlsm: () => void;
@@ -461,6 +621,7 @@ function BestiaryStatCard({
   onOpenAsSheet: () => void;
 }) {
   const isCreature = entry.formatoOrigen === 'completo';
+  const groupTag = isCreature ? getCreatureGroupLabel(entry) : formatBestiarySubsection(entry.subseccion);
 
   return (
     <article className="anima-plate overflow-hidden" data-book={bookTheme}>
@@ -469,7 +630,7 @@ function BestiaryStatCard({
         book={bookTheme}
         right={
           <span className="tabular-nums opacity-95">
-            Nv {entry.nivel} · {entry.categoria}
+            Nv {entry.nivel} · {groupTag || entry.categoria}
           </span>
         }
       />
@@ -482,10 +643,9 @@ function BestiaryStatCard({
           </h2>
           <p className="text-xs text-muted italic">
             {[
-              entry.subtitulo,
-              formatBestiarySubsection(entry.subseccion) && formatBestiarySubsection(entry.subseccion) !== entry.subtitulo
-                ? formatBestiarySubsection(entry.subseccion)
-                : '',
+              isCreature ? getCreatureGroupLabel(entry) : '',
+              entry.subtitulo && entry.subtitulo !== entry.nombre && entry.subtitulo !== '1' ? entry.subtitulo : '',
+              !isCreature && groupTag && groupTag !== entry.subtitulo ? groupTag : '',
               entry.categoria,
               entry.claseTexto ? `Clase: ${entry.claseTexto}` : '',
             ]
@@ -759,7 +919,7 @@ function BestiaryStatCard({
             className="mb-1.5"
           />
           {entry.habilidadesSecundarias.length === 0 ? (
-            <p className="text-xs text-muted italic">Variables / sin listar en el bloque oficial.</p>
+            <p className="text-xs text-muted italic">Variables / sin listar en el bloque de referencia.</p>
           ) : (
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-1.5">
               {entry.habilidadesSecundarias.map((sk, idx) => (
@@ -782,7 +942,7 @@ function BestiaryStatCard({
           )}
         </div>
 
-        {/* Nota de adaptación / excepciones del libro */}
+        {/* Nota de adaptación */}
         {entry.notaMecanica && (
           <div className="flex items-start gap-2 rounded-[2px] border border-warning/40 bg-surface-elevated/60 px-3 py-2 text-[11.5px] text-foreground/90">
             <AlertTriangle className="h-3.5 w-3.5 text-warning shrink-0 mt-0.5" aria-hidden="true" />

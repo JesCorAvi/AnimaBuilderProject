@@ -6,6 +6,8 @@ import {
   BestiaryEntrySchema,
   buildBestiaryCharacterSheet,
   computeCharacter,
+  CREATURE_GROUPS,
+  getCreatureGroupId,
   type BestiaryEntry,
   type BestiarySectionId,
 } from '@/engine';
@@ -34,6 +36,16 @@ describe('Bestiario oficial — esquema, cobertura y calibración exacta', () =>
     expect(allEntries.length).toBe(321);
     const ids = new Set(allEntries.map((e) => e.id));
     expect(ids.size).toBe(allEntries.length);
+
+    // 123/123 criaturas clasificadas explícitamente por tipo temático
+    const creatures = [...bySection.seres_core, ...bySection.seres_lqc, ...bySection.seres_web];
+    expect(creatures.length).toBe(123);
+    const unmapped = creatures.filter((e) => getCreatureGroupId(e) === null).map((e) => e.nombre);
+    expect(unmapped, `Criaturas sin grupo temático: ${unmapped.join(', ')}`).toEqual([]);
+    for (const grp of CREATURE_GROUPS) {
+      const cnt = creatures.filter((e) => getCreatureGroupId(e) === grp.id).length;
+      expect(cnt, `Grupo ${grp.id}`).toBe(grp.expectedCount);
+    }
   });
 
   it('incluye todas las criaturas, arquetipos y animales solicitados clave', () => {

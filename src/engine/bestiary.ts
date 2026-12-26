@@ -104,6 +104,187 @@ export function formatBestiaryNote(note: string): string {
   return note.replace(/en el libro/gi, 'en el bloque base');
 }
 
+export type BestiaryTopTabId = 'criaturas' | 'arquetipos' | 'animales';
+
+export type CreatureGroupId =
+  | 'elementales'
+  | 'no_muertos'
+  | 'demonios'
+  | 'espiritus'
+  | 'dragones'
+  | 'constructos'
+  | 'bestias'
+  | 'aberraciones';
+
+export interface CreatureGroupMeta {
+  id: CreatureGroupId;
+  label: string;
+  bookTheme: 'core' | 'dominus' | 'arcana' | 'psychic' | 'elan';
+  expectedCount: number;
+}
+
+export const CREATURE_GROUPS: CreatureGroupMeta[] = [
+  { id: 'elementales', label: 'Elementales', bookTheme: 'arcana', expectedCount: 23 },
+  { id: 'no_muertos', label: 'No Muertos', bookTheme: 'dominus', expectedCount: 19 },
+  { id: 'demonios', label: 'Demonios', bookTheme: 'core', expectedCount: 14 },
+  { id: 'espiritus', label: 'Espíritus y Celestiales', bookTheme: 'elan', expectedCount: 13 },
+  { id: 'dragones', label: 'Dragones y Sierpes', bookTheme: 'core', expectedCount: 7 },
+  { id: 'constructos', label: 'Constructos y Máquinas', bookTheme: 'psychic', expectedCount: 12 },
+  { id: 'bestias', label: 'Bestias y Plantas', bookTheme: 'elan', expectedCount: 24 },
+  { id: 'aberraciones', label: 'Aberraciones y Entidades', bookTheme: 'arcana', expectedCount: 11 },
+];
+
+export const CREATURE_GROUP_BY_NAME: Record<string, CreatureGroupId> = {
+  // Elementales (23)
+  'Luminaria': 'elementales',
+  'Sombra': 'elementales',
+  'Doncella de la Luz': 'elementales',
+  'Silfo, elemental de aire': 'elementales',
+  'Efreet, elemental de fuego': 'elementales',
+  'Titán, elemental de tierra': 'elementales',
+  'Ondina, elemental de agua': 'elementales',
+  'Señor de las Tinieblas': 'elementales',
+  'Agni': 'elementales',
+  'Arias Vayu': 'elementales',
+  'Chthon': 'elementales',
+  'Varuna': 'elementales',
+  'Arhiman': 'elementales',
+  'Belphe': 'elementales',
+  'Doncella del Hielo': 'elementales',
+  'Etrien Gnosos': 'elementales',
+  'Ira de la Naturaleza': 'elementales',
+  'Maestro de las Sombras': 'elementales',
+  'Nyx': 'elementales',
+  'Rosa de Sangre': 'elementales',
+  'Salamandra Ígnea': 'elementales',
+  'Simbiosis (Faceta Oscura)': 'elementales',
+  'Simbiosis (Faceta Luminosa)': 'elementales',
+
+  // No Muertos (19)
+  'Zombi': 'no_muertos',
+  'Degollador': 'no_muertos',
+  'Bestia Espectral': 'no_muertos',
+  'Caballero del Vacío': 'no_muertos',
+  'Cazador (Type-012)': 'no_muertos',
+  'Esqueleto': 'no_muertos',
+  'Fantasma (Menor)': 'no_muertos',
+  'Fantasma (Mayor)': 'no_muertos',
+  'Fantasma (Arcano)': 'no_muertos',
+  'Gwyllgi': 'no_muertos',
+  'Necrogolem (Type-042)': 'no_muertos',
+  'Observador Espectral': 'no_muertos',
+  'Raziel Archetypum (Type-100)': 'no_muertos',
+  'Raziel NK-X Ver. 1.0 (Type-666)': 'no_muertos',
+  'Señor de los Muertos': 'no_muertos',
+  'Type-005': 'no_muertos',
+  'Valkyria': 'no_muertos',
+  'Goul': 'no_muertos',
+  'Karridor': 'no_muertos',
+
+  // Demonios (14)
+  'Ignis': 'demonios',
+  'Cerberus': 'demonios',
+  'Barroque': 'demonios',
+  'Stribog': 'demonios',
+  'Manfeitor': 'demonios',
+  'Duque Infernal': 'demonios',
+  'Dúllahan': 'demonios',
+  'Hijo de Baal': 'demonios',
+  'Oni Ashura (Oni Menor)': 'demonios',
+  'Oni Ashura (Oni Mayor)': 'demonios',
+  'Oni Menor': 'demonios',
+  'Súcubo (Hija de Abrael)': 'demonios',
+  'Súcubo (Hija de Lilith)': 'demonios',
+  'Gandalfhon': 'demonios',
+
+  // Espíritus y Celestiales (13)
+  'Asagiri': 'espiritus',
+  'Alius': 'espiritus',
+  'Banshee': 'espiritus',
+  'Carroñero de Almas': 'espiritus',
+  'Al-Djinn': 'espiritus',
+  'Yinnun': 'espiritus',
+  'Hamadría': 'espiritus',
+  'Huldra': 'espiritus',
+  'Harekawa': 'espiritus',
+  'Señor de las Pesadillas Dementia': 'espiritus',
+  'Seraphim Potestas': 'espiritus',
+  'Shinigami menor': 'espiritus',
+  'Shinigami mayor': 'espiritus',
+
+  // Dragones y Sierpes (7)
+  'Dragón (Menor)': 'dragones',
+  'Dragón (Mayor)': 'dragones',
+  'Dragón (Antiguo)': 'dragones',
+  'Dragón de C’iel': 'dragones',
+  'Dragón de Gaira': 'dragones',
+  'Sierpe (Menor)': 'dragones',
+  'Sierpe (Mayor)': 'dragones',
+
+  // Constructos y Máquinas (12)
+  'Hecatondies': 'constructos',
+  'Hecatondies Sigma': 'constructos',
+  'Armadura Animada': 'constructos',
+  'Emeth': 'constructos',
+  'Humbaba': 'constructos',
+  'Marioneta menor': 'constructos',
+  'Marioneta mayor': 'constructos',
+  'Drone': 'constructos',
+  'Tecnócrita': 'constructos',
+  'Portador Menor (La Máquina)': 'constructos',
+  'Portador Mayor (La Máquina)': 'constructos',
+  'Pretoriano': 'constructos',
+
+  // Bestias y Plantas (24)
+  'Lagor': 'bestias',
+  'Nezuacuatil': 'bestias',
+  'Grendel': 'bestias',
+  'Archiquimera': 'bestias',
+  'Balzak (Guerrero)': 'bestias',
+  'Balzak (Sacerdote)': 'bestias',
+  'Behemoth': 'bestias',
+  'Cath Flidais': 'bestias',
+  'Chichusei': 'bestias',
+  'Esfinge': 'bestias',
+  'Gurmah-Gharus': 'bestias',
+  'Gusanos de las Profundidades': 'bestias',
+  'Helleborum Gnidium': 'bestias',
+  'Hormiga Roja (Obrera)': 'bestias',
+  'Hormiga Roja (Guerrera)': 'bestias',
+  'Lapsia': 'bestias',
+  'Mantícora': 'bestias',
+  'Medusa': 'bestias',
+  'Meragrifo': 'bestias',
+  'Minotauro': 'bestias',
+  'Quimera Ártica': 'bestias',
+  'Rana Globo': 'bestias',
+  'Zaqqun': 'bestias',
+  'Zopo': 'bestias',
+
+  // Aberraciones y Entidades (11)
+  'Filisnogos': 'aberraciones',
+  'Aberración': 'aberraciones',
+  'Abominación': 'aberraciones',
+  'Blatoddea': 'aberraciones',
+  'Ginnungaus': 'aberraciones',
+  'Recolector de Huesos': 'aberraciones',
+  'La Sombra de Omega': 'aberraciones',
+  'Lucifer': 'aberraciones',
+  'Omega (El Señor del Infinito)': 'aberraciones',
+  'Orbe del Infinito': 'aberraciones',
+  'Rudraskha': 'aberraciones',
+};
+
+export function getCreatureGroupId(entry: BestiaryEntry): CreatureGroupId | null {
+  return CREATURE_GROUP_BY_NAME[entry.nombre] ?? null;
+}
+
+export function getCreatureGroupLabel(entry: BestiaryEntry): string {
+  const id = getCreatureGroupId(entry);
+  if (!id) return entry.tipoCriatura;
+  return CREATURE_GROUPS.find((g) => g.id === id)?.label ?? entry.tipoCriatura;
+}
+
 export const BestiarySkillSchema = z.object({
   nombre: z.string(),
   nombreOriginal: z.string(),
@@ -276,10 +457,13 @@ function parseArmorTA(taTexto: string): {
 
 function buildSummaryLines(entry: BestiaryEntry): string {
   const parts: string[] = [];
-  const secLabel = BESTIARY_SECTIONS.find((s) => s.id === entry.seccion)?.label ?? 'Bestiario';
+  const secLabel =
+    entry.formatoOrigen === 'completo'
+      ? getCreatureGroupLabel(entry)
+      : BESTIARY_SECTIONS.find((s) => s.id === entry.seccion)?.label ?? 'Bestiario';
   const cleanSub = formatBestiarySubsection(entry.subseccion);
   if (entry.subtitulo) parts.push(entry.subtitulo);
-  parts.push(`Categoría de compendio: ${secLabel}${cleanSub ? ` (${cleanSub})` : ''}.`);
+  parts.push(`Grupo: ${secLabel}${cleanSub && cleanSub !== secLabel ? ` (${cleanSub})` : ''}.`);
   if (entry.claseTexto) parts.push(`Clase: ${entry.claseTexto}.`);
   if (entry.pvTexto) parts.push(`PV oficiales: ${entry.pvTexto}.`);
   if (entry.turnoTexto) parts.push(`Turno oficial: ${entry.turnoTexto}.`);
@@ -357,10 +541,13 @@ export function buildBestiaryCharacterSheet(entry: BestiaryEntry): CharacterShee
   sheet.general.gnosis = entry.gnosis;
   sheet.general.tipoCriatura = isArchetype ? 'Natural' : entry.tipoCriatura || 'Natural';
   sheet.general.idiomas = isArchetype ? ['Latín'] : [];
-  const secLabel = BESTIARY_SECTIONS.find((s) => s.id === entry.seccion)?.label ?? 'Bestiario';
+  const secLabel =
+    entry.formatoOrigen === 'completo'
+      ? getCreatureGroupLabel(entry)
+      : BESTIARY_SECTIONS.find((s) => s.id === entry.seccion)?.label ?? 'Bestiario';
   const cleanSub = formatBestiarySubsection(entry.subseccion);
   sheet.general.particularidades = buildSummaryLines(entry);
-  sheet.general.historia = `Ficha del compendio · ${secLabel}${cleanSub ? ` (${cleanSub})` : ''}. Estadísticas calibradas según el bloque de referencia.`;
+  sheet.general.historia = `Ficha del compendio · ${secLabel}${cleanSub && cleanSub !== secLabel ? ` (${cleanSub})` : ''}. Estadísticas calibradas según el bloque de referencia.`;
   sheet.general.titulos = entry.subtitulo || (isArchetype ? cleanSub : entry.claseTexto);
 
   sheet.categorias = [{ nombre: entry.categoria, nivel: entry.nivel }];

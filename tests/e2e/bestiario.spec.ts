@@ -19,73 +19,82 @@ test.describe('Bestiario y Arquetipos', () => {
     await expect(page.getByText('Bestiario y Arquetipos', { exact: true })).toBeVisible();
     await expect(page).toHaveURL(/\?view=bestiario/);
 
-    // Verificar las 7 pestañas ambiguas sin referencias a libros
-    const tabs = [
-      'Criaturas y Elementales',
-      'Entidades Superiores',
-      'Seres Raros',
-      'Arquetipos Comunes',
-      'Arquetipos del Viejo Continente',
-      'Arquetipos de Tierras Lejanas',
-      'Animales',
+    // Verificar las 3 pestañas principales
+    for (const label of ['Criaturas', 'Arquetipos', 'Animales']) {
+      await expect(page.getByRole('tab', { name: new RegExp(`^${label} \\(`) })).toBeVisible();
+    }
+
+    // Verificar los 8 grupos temáticos de criaturas (sin división por libros)
+    const creatureTabs = [
+      'Todas',
+      'Elementales',
+      'No Muertos',
+      'Demonios',
+      'Espíritus y Celestiales',
+      'Dragones y Sierpes',
+      'Constructos y Máquinas',
+      'Bestias y Plantas',
+      'Aberraciones y Entidades',
     ];
-    for (const label of tabs) {
-      const escaped = label.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      await expect(page.getByRole('tab', { name: new RegExp(`^${escaped} \\(`) })).toBeVisible();
+    for (const label of creatureTabs) {
+      await expect(page.getByRole('tab', { name: new RegExp(`^${label} \\(`) })).toBeVisible();
     }
 
     // Confirmar que no aparecen títulos de libros en la vista
     await expect(page.getByText(/Core Exxet|Los que Caminaron|Complemento Web|Gaïa Vol\./i)).toHaveCount(0);
 
-    // 1. Criaturas y Elementales: seleccionar Dragón (Antiguo) y capturar escritorio
+    // 1. Criaturas -> Dragones y Sierpes: seleccionar Dragón (Antiguo) y capturar escritorio
+    await page.getByRole('tab', { name: /^Dragones y Sierpes \(/ }).click();
     await page.getByRole('cell', { name: /Dragón \(Antiguo\)/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Dragón (Antiguo)' })).toBeVisible();
     await expect(page.getByText('7.015').first()).toBeVisible();
-    await page.screenshot({ path: `${SHOT_DIR}/bestiario_core_desktop.png`, fullPage: true });
+    await page.screenshot({ path: `${SHOT_DIR}/bestiario_criaturas_dragones.png`, fullPage: true });
 
-    // 2. Entidades Superiores: buscar Armadura Animada y comprobar "Vol: —"
-    await page.getByRole('tab', { name: /^Entidades Superiores \(/ }).click();
-    await page.getByLabel('Buscar en el bestiario').fill('Armadura Animada');
+    // 2. Criaturas -> Constructos y Máquinas: Armadura Animada (VOL: '—')
+    await page.getByRole('tab', { name: /^Constructos y Máquinas \(/ }).click();
     await page.getByRole('cell', { name: /Armadura Animada/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Armadura Animada' })).toBeVisible();
     await expect(page.getByText(/Sin atributo \(VOL: '-'/)).toBeVisible();
-    await page.screenshot({ path: `${SHOT_DIR}/bestiario_lqc_armadura.png` });
 
-    // 3. Seres Raros: comprobar Goul, Karridor, Harekawa, Gandalfhon
-    await page.getByLabel('Buscar en el bestiario').fill('');
-    await page.getByRole('tab', { name: /^Seres Raros \(/ }).click();
+    // 3. Criaturas -> No Muertos: verificar que conviven Zombi, Goul, Karridor y Señor de los Muertos
+    await page.getByRole('tab', { name: /^No Muertos \(/ }).click();
+    await expect(page.getByRole('cell', { name: /^Goul/ })).toBeVisible();
+    await expect(page.getByRole('cell', { name: /^Zombi/ })).toBeVisible();
+    await expect(page.getByRole('cell', { name: /^Karridor/ })).toBeVisible();
+
+    // 4. Criaturas -> Espíritus y Celestiales: verificar Harekawa
+    await page.getByRole('tab', { name: /^Espíritus y Celestiales \(/ }).click();
     await expect(page.getByRole('cell', { name: /Harekawa/ })).toBeVisible();
 
-    // 4. Arquetipos Comunes: verificar Samurai y Bandido
-    await page.getByRole('tab', { name: /^Arquetipos Comunes \(/ }).click();
+    // 5. Arquetipos -> Comunes: verificar Samurai
+    await page.getByRole('tab', { name: /^Arquetipos \(/ }).click();
+    await page.getByRole('tab', { name: /^Comunes \(/ }).click();
     await page.getByLabel('Buscar en el bestiario').fill('Samurai');
     await page.getByRole('cell', { name: /^Samurai/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Samurai' })).toBeVisible();
 
-    // 5. Arquetipos del Viejo Continente: filtrar Lannet y comprobar Soldado samurái
+    // 6. Arquetipos -> Viejo Continente -> Lannet: Soldado samurái
     await page.getByLabel('Buscar en el bestiario').fill('');
-    await page.getByRole('tab', { name: /^Arquetipos del Viejo Continente \(/ }).click();
+    await page.getByRole('tab', { name: /^Viejo Continente \(/ }).click();
     await page.getByLabel('Subsección:').selectOption('Lannet');
     await page.getByRole('cell', { name: /Soldado samurái/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Soldado samurái' })).toBeVisible();
-    await page.screenshot({ path: `${SHOT_DIR}/bestiario_gaia1_lannet.png` });
 
-    // 6. Arquetipos de Tierras Lejanas: verificar Agente Básico de Equilibrium
-    await page.getByRole('tab', { name: /^Arquetipos de Tierras Lejanas \(/ }).click();
+    // 7. Arquetipos -> Tierras Lejanas: Agente Básico de Equilibrium
+    await page.getByRole('tab', { name: /^Tierras Lejanas \(/ }).click();
     await expect(page.getByRole('cell', { name: /Agente Básico de Equilibrium/ })).toBeVisible();
 
-    // 7. Animales: seleccionar Tiranosaurio y abrir como ficha
+    // 8. Animales: Tiranosaurio y abrir como ficha
     await page.getByRole('tab', { name: /^Animales \(/ }).click();
     await expect(page.getByText(/Core Exxet|Gaïa Vol\./i)).toHaveCount(0);
     await page.getByRole('cell', { name: /Tiranosaurio/ }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Tiranosaurio' })).toBeVisible();
-    await page.screenshot({ path: `${SHOT_DIR}/bestiario_animales.png` });
 
     // Verificar persistencia al recargar
     await page.reload();
     await expect(page.getByText('Bestiario y Arquetipos', { exact: true })).toBeVisible();
 
-    // Abrir como ficha y comprobar que Principal muestra el PV exacto (Tiranosaurio = 2765)
+    // Abrir como ficha y comprobar PV exacto (Tiranosaurio = 2765)
     await page.getByRole('tab', { name: /^Animales \(/ }).click();
     await page.getByRole('cell', { name: /Tiranosaurio/ }).click();
     await page.getByRole('button', { name: 'Abrir como ficha' }).click();
