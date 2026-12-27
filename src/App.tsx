@@ -13,6 +13,7 @@ import {
   Flame,
   Globe,
   Info,
+  Library,
   LogIn,
   LogOut,
   Monitor,
@@ -95,6 +96,9 @@ const CampaignsView = React.lazy(() =>
 );
 const BestiarioView = React.lazy(() =>
   import('@/ui/components/BestiarioView').then((m) => ({ default: m.BestiarioView })),
+);
+const WikiView = React.lazy(() =>
+  import('@/ui/components/wiki/WikiView').then((m) => ({ default: m.WikiView })),
 );
 const GlobalSearchDialog = React.lazy(() =>
   import('@/ui/components/GlobalSearchDialog').then((m) => ({ default: m.GlobalSearchDialog })),
@@ -277,6 +281,7 @@ export function App() {
       (activeTab !== 'dashboard' &&
         activeTab !== 'campaigns' &&
         activeTab !== 'bestiario' &&
+        activeTab !== 'wiki' &&
         Boolean(activeSheet))) &&
     Boolean(computed);
   const activeBook = getBookForTab(activeTab);
@@ -393,6 +398,15 @@ export function App() {
                   <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Bestiario</span>
                 </Button>
+                <Button
+                  size="sm"
+                  variant={activeTab === 'wiki' ? 'secondary' : 'ghost'}
+                  className="h-7 px-2 text-xs"
+                  onClick={() => setActiveTab('wiki')}
+                >
+                  <Library className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Wiki</span>
+                </Button>
               </nav>
             )}
 
@@ -428,8 +442,20 @@ export function App() {
             </div>
           )}
 
-          {/* Derecha: buscador global + validación + utilidades + sincronización + sesión */}
+          {/* Derecha: buscador global + wiki + validación + utilidades + sincronización + sesión */}
           <div className="flex items-center gap-1 shrink-0">
+            {inSheet && !isAnyReadOnlyMode && (
+              <Button
+                size="icon"
+                variant="ghost"
+                className="hidden sm:inline-flex"
+                onClick={() => setActiveTab('wiki')}
+                aria-label="Abrir Wiki Enciclopédica"
+                title="Abrir Wiki Enciclopédica"
+              >
+                <Library className="h-3.5 w-3.5" aria-hidden="true" />
+              </Button>
+            )}
             <Button
               size="sm"
               variant="outline"
@@ -774,6 +800,10 @@ export function App() {
             <React.Suspense fallback={<ViewSkeleton />}>
               <BestiarioView />
             </React.Suspense>
+          ) : activeTab === 'wiki' && !isReadOnlySheet ? (
+            <React.Suspense fallback={<ViewSkeleton />}>
+              <WikiView onOpenSearch={() => setGlobalSearchOpen(true)} />
+            </React.Suspense>
           ) : !inSheet || !activeSheet || !computed ? (
             <DashboardView />
           ) : (
@@ -819,7 +849,7 @@ export function App() {
           aria-label="Navegación móvil"
           className="md:hidden no-print fixed bottom-0 inset-x-0 z-30 border-t border-border-strong bg-surface/95 backdrop-blur-sm mobile-bottom-nav"
         >
-          <div className={`grid ${inSheet ? 'grid-cols-5' : 'grid-cols-4'} gap-0.5 px-1 pt-1`}>
+          <div className="grid grid-cols-5 gap-0.5 px-1 pt-1">
             <button
               type="button"
               onClick={() => setActiveTab('dashboard')}
@@ -856,19 +886,17 @@ export function App() {
               <BookOpen className="h-4 w-4" aria-hidden="true" />
               <span>Bestiario</span>
             </button>
-            {inSheet && (
-              <button
-                type="button"
-                onClick={() => setActiveTab('partida')}
-                aria-current={activeTab === 'partida' ? 'page' : undefined}
-                className={`min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium cursor-pointer ${
-                  activeTab === 'partida' ? 'text-success bg-success-soft/70 font-semibold' : 'text-muted'
-                }`}
-              >
-                <Play className="h-4 w-4" aria-hidden="true" />
-                <span>Partida</span>
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => setActiveTab('wiki')}
+              aria-current={activeTab === 'wiki' ? 'page' : undefined}
+              className={`min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium cursor-pointer ${
+                activeTab === 'wiki' ? 'text-primary bg-primary-soft/60 font-semibold' : 'text-muted'
+              }`}
+            >
+              <Library className="h-4 w-4" aria-hidden="true" />
+              <span>Wiki</span>
+            </button>
             <button
               type="button"
               onClick={() => setGlobalSearchOpen(true)}

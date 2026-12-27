@@ -30,6 +30,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Build Wiki Index
+        run: npm run build:wiki
+
       - name: Build
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/

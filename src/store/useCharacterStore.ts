@@ -44,6 +44,7 @@ export type ActiveTab =
   | 'dashboard'
   | 'campaigns'
   | 'bestiario'
+  | 'wiki'
   | 'principal'
   | 'pds'
   | 'combate'
@@ -382,6 +383,8 @@ function buildUrlFromState(state: CharacterStoreState): string | null {
     if (state.activeCampaignId) params.set('campaign', state.activeCampaignId);
   } else if (state.activeTab === 'bestiario') {
     params.set('view', 'bestiario');
+  } else if (state.activeTab === 'wiki') {
+    params.set('view', 'wiki');
   } else if (state.activeTab !== 'dashboard' && state.activeId) {
     params.set('char', state.activeId);
     params.set('tab', state.activeTab);
@@ -626,6 +629,10 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     }
     if (route.view === 'bestiario') {
       set({ activeTab: 'bestiario' });
+      return;
+    }
+    if (route.view === 'wiki') {
+      set({ activeTab: 'wiki' });
       return;
     }
 

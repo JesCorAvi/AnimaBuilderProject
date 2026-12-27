@@ -39,11 +39,33 @@ export interface HomebrewCreatureRecord {
   updatedAt: string;
 }
 
+export interface WikiPinRecord {
+  slug: string;
+  sortOrder: number;
+  pinnedAt: string;
+}
+
+export interface WikiFavoriteRecord {
+  slug: string;
+  savedAt: string;
+}
+
+export interface WikiHistoryRecord {
+  id: string;
+  kind: 'article' | 'query';
+  value: string;
+  label: string;
+  visitedAt: string;
+}
+
 export class AnimaDatabase extends Dexie {
   characters!: Table<CharacterSheet, string>;
   characterNotebookPages!: Table<LocalNotebookPage, string>;
   characterSnapshots!: Table<CharacterSnapshot, string>;
   homebrewCreatures!: Table<HomebrewCreatureRecord, string>;
+  wikiPins!: Table<WikiPinRecord, string>;
+  wikiFavorites!: Table<WikiFavoriteRecord, string>;
+  wikiHistory!: Table<WikiHistoryRecord, string>;
 
   constructor() {
     super('AnimaBeyondFantasyWebDB');
@@ -59,6 +81,15 @@ export class AnimaDatabase extends Dexie {
       characterNotebookPages: 'id, characterId, [characterId+sortOrder]',
       characterSnapshots: 'id, characterId, [characterId+createdAt]',
       homebrewCreatures: 'id, campaignId, updatedAt',
+    });
+    this.version(4).stores({
+      characters: 'id, updatedAt, general.nombre',
+      characterNotebookPages: 'id, characterId, [characterId+sortOrder]',
+      characterSnapshots: 'id, characterId, [characterId+createdAt]',
+      homebrewCreatures: 'id, campaignId, updatedAt',
+      wikiPins: 'slug, sortOrder, pinnedAt',
+      wikiFavorites: 'slug, savedAt',
+      wikiHistory: 'id, kind, visitedAt',
     });
   }
 }
@@ -193,4 +224,63 @@ export async function saveHomebrewCreature(record: {
 
 export async function deleteHomebrewCreature(id: string): Promise<void> {
   await db.homebrewCreatures.delete(id);
+}
+
+// ---------------------------------------------------------------------------
+// Estado persistido local de la Wiki (pines, favoritos e historial)
+// ---------------------------------------------------------------------------
+
+export async function listWikiPins(): Promise<WikiPinRecord[]> {
+  const rows = await db.wikiPins.orderBy('sortOrder').toArray();
+  return rows;
+}
+
+export async function replaceWikiPins(slugs: string[]): Promise<void> {
+  const now = new Date().toISOString();
+  await db.transaction('rw', db.wikiPins, async () => {
+    await db.wikiPins.clear();
+    if (slugs.length > 0) {
+      await db.wikiPins.bulkPut(
+        slugs.map((slug, idx) => ({ slug, sortOrder: idx, pinnedAt: now })),
+      );
+    }
+  });
+}
+
+export async function listWikiFavorites(): Promise<WikiFavoriteRecord[]> {
+  return db.wikiFavorites.orderBy('savedAt').reverse().toArray();
+}
+
+export async function setWikiFavorite(slug: string, favorite: boolean): Promise<void> {
+  if (favorite) {
+    await db.wikiFavorites.put({ slug, savedAt: new Date().toISOString() });
+  } else {
+    await db.wikiFavorites.delete(slug);
+  }
+}
+
+export async function listWikiHistory(limit = 20): Promise<WikiHistoryRecord[]> {
+  const rows = await db.wikiHistory.orderBy('visitedAt').reverse().toArray();
+  return rows.slice(0, limit);
+}
+
+export async function addWikiHistoryEntry(
+  entry: Omit<WikiHistoryRecord, 'id' | 'visitedAt'>,
+  maxEntries = 16,
+): Promise<void> {
+  const id = `${entry.kind}:${entry.value}`;
+  await db.wikiHistory.put({
+    ...entry,
+    id,
+    visitedAt: new Date().toISOString(),
+  });
+  const all = await db.wikiHistory.orderBy('visitedAt').reverse().toArray();
+  if (all.length > maxEntries) {
+    const staleIds = all.slice(maxEntries).map((r) => r.id);
+    await db.wikiHistory.bulkDelete(staleIds);
+  }
+}
+
+export async function clearWikiHistory(): Promise<void> {
+  await db.wikiHistory.clear();
 }

@@ -40,8 +40,10 @@ import {
   type ResistanceKey,
 } from '@/engine';
 import { useCharacterStore, type ActiveTab } from '@/store/useCharacterStore';
+import { useWikiStore } from '@/store/useWikiStore';
 import { AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
 import { Badge, Button, Input, ProgressBar, Textarea } from '@/ui/primitives/ui';
+import { WikiPinBar } from '@/ui/components/wiki/WikiPinBar';
 
 type QuickFocus = 'todo' | 'magia' | 'ki' | 'psiquicos' | 'elan';
 
@@ -58,6 +60,7 @@ export function ModoPartidaView({
   const rollAnimaDice = useCharacterStore((s) => s.rollAnimaDice);
   const diceLog = useCharacterStore((s) => s.diceLog);
   const clearDiceLog = useCharacterStore((s) => s.clearDiceLog);
+  const openWikiArticle = useWikiStore((s) => s.openArticle);
 
   const [deltaPV, setDeltaPV] = React.useState(10);
   const [deltaZeon, setDeltaZeon] = React.useState(20);
@@ -370,6 +373,16 @@ export function ModoPartidaView({
           </button>
         ))}
       </div>
+
+      {/* Reglas y tablas fijadas (colapsables, vista rápida sin perder estado de combate) */}
+      <WikiPinBar
+        collapsible
+        mode="quick-dialog"
+        onOpenInWiki={(slug, title) => {
+          openWikiArticle(slug, title);
+          setActiveTab('wiki');
+        }}
+      />
 
       {/* Contadores vitales interactivos en vivo */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">

@@ -63,6 +63,58 @@ export default defineConfig({
               test: /node_modules[\\/](zustand|dexie|zod|fflate)[\\/]/,
             },
             {
+              name: 'vendor-minisearch',
+              test: /node_modules[\\/]minisearch[\\/]/,
+            },
+            {
+              name: 'wiki-manifest',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]manifest\.json$/,
+            },
+            {
+              name: 'wiki-search-index',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]search-index\.json$/,
+            },
+            {
+              name: 'wiki-chunk-combate',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]combate\.json$/,
+            },
+            {
+              name: 'wiki-chunk-creacion',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]creacion\.json$/,
+            },
+            {
+              name: 'wiki-chunk-magia',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]magia\.json$/,
+            },
+            {
+              name: 'wiki-chunk-ki',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]ki\.json$/,
+            },
+            {
+              name: 'wiki-chunk-psiquicos',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]psiquicos\.json$/,
+            },
+            {
+              name: 'wiki-chunk-artefactos',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]artefactos\.json$/,
+            },
+            {
+              name: 'wiki-chunk-bestiario',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]bestiario\.json$/,
+            },
+            {
+              name: 'wiki-chunk-gaia',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]gaia\.json$/,
+            },
+            {
+              name: 'wiki-chunk-faq',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]faq\.json$/,
+            },
+            {
+              name: 'wiki-chunk-campana',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]campana\.json$/,
+            },
+            {
               name: 'data-magic',
               test: /src[\\/]data[\\/]magic\.json$/,
             },
@@ -104,7 +156,7 @@ export default defineConfig({
             },
             {
               name: 'data-core-meta',
-              test: /src[\\/]data[\\/].+\.json$/,
+              test: /src[\\/]data[\\/](?!wiki[\\/]).+\.json$/,
             },
           ],
         },

@@ -14,10 +14,11 @@ window.addEventListener('storage', (e) => {
   }
 });
 
-// Registro seguro del Service Worker offline (solo en producción HTTPS/localhost)
+// Registro seguro del Service Worker offline (compatible con Cloudflare Workers y subruta GitHub Pages)
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    void navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => undefined);
+    const baseUrl = import.meta.env.BASE_URL || '/';
+    void navigator.serviceWorker.register(`${baseUrl}sw.js`, { scope: baseUrl }).catch(() => undefined);
   });
 }
 

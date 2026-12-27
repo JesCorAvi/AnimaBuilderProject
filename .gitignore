@@ -17,3 +17,5 @@ playwright-report/
 test-results/
 __pycache__/
 *.pyc
+.wiki-staging/
+src/data/wiki/generated/
