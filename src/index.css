@@ -1054,3 +1054,43 @@ input[type="number"] {
   pointer-events: none;
   opacity: 0.75;
 }
+
+/* ============================================================
+   Accesibilidad, atajos de foco y experiencia móvil profesional (PWA)
+   ============================================================ */
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.tab-strip {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.tab-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-bottom-nav {
+  padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+@media (max-width: 767px) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  .mobile-safe-main {
+    padding-bottom: calc(4.4rem + env(safe-area-inset-bottom));
+  }
+
+  .modal-dialog {
+    width: calc(100vw - 0.75rem);
+    max-width: calc(100vw - 0.75rem) !important;
+    max-height: 92dvh;
+    margin: auto;
+  }
+}

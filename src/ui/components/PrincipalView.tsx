@@ -20,11 +20,8 @@ import {
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
 import { PortraitAvatar, PortraitUrlField } from '@/ui/primitives/PortraitAvatar';
-import {
-  AdvantageBrowserPanel,
-  type AdvantageBrowserTab,
-  type AdvantageSubSection,
-} from '@/ui/components/AdvantageBrowserPanel';
+import { AdvantageBrowserPanel, type AdvantageBrowserTab, type AdvantageSubSection } from '@/ui/components/AdvantageBrowserPanel';
+import { LevelUpDialog } from '@/ui/components/LevelUpDialog';
 import { AnimaDiamondRule, AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
@@ -71,9 +68,9 @@ export function PrincipalView({
   computed: ComputedCharacter;
 }) {
   const updateActive = useCharacterStore((s) => s.updateActive);
-  const levelUpActive = useCharacterStore((s) => s.levelUpActive);
   const setActiveTab = useCharacterStore((s) => s.setActiveTab);
   const [identityDrawerOpen, setIdentityDrawerOpen] = React.useState(false);
+  const [levelUpOpen, setLevelUpOpen] = React.useState(false);
   const [editingStat, setEditingStat] = React.useState<StatKey | null>(null);
   const [vitalsDrawerOpen, setVitalsDrawerOpen] = React.useState(false);
   const [resDrawerOpen, setResDrawerOpen] = React.useState(false);
@@ -163,9 +160,9 @@ export function PrincipalView({
               <Pencil className="h-3 w-3" aria-hidden="true" />
               Editar datos
             </Button>
-            <Button size="sm" onClick={() => levelUpActive()}>
+            <Button size="sm" onClick={() => setLevelUpOpen(true)}>
               <ArrowUpCircle className="h-3 w-3" aria-hidden="true" />
-              Subir +1 nivel
+              Subir de nivel
             </Button>
           </>
         }
@@ -1544,6 +1541,12 @@ export function PrincipalView({
             }));
           }
         }}
+      />
+      <LevelUpDialog
+        open={levelUpOpen}
+        onClose={() => setLevelUpOpen(false)}
+        sheet={sheet}
+        computed={computed}
       />
     </div>
   );

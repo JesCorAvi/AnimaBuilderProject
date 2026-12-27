@@ -887,3 +887,102 @@ export async function deleteHandout(
     throw new CampaignError(404, 'Recurso no encontrado.', 'NOT_FOUND');
   }
 }
+
+export interface CampaignCreatureDto {
+  id: string;
+  campaignId: string;
+  name: string;
+  entry: unknown;
+  lore: unknown | null;
+  updatedAt: string;
+}
+
+const MAX_CREATURE_JSON_BYTES = 128 * 1024;
+
+export async function listCampaignCreatures(
+  db: D1Database,
+  campaignId: string,
+  userId: string,
+): Promise<CampaignCreatureDto[]> {
+  await requireMaster(db, campaignId, userId);
+  const res = await db
+    .prepare(
+      `SELECT id, campaign_id, name, entry_json, lore_json, updated_at
+       FROM campaign_creatures
+       WHERE campaign_id = ?
+       ORDER BY updated_at DESC`,
+    )
+    .bind(campaignId)
+    .all<{
+      id: string;
+      campaign_id: string;
+      name: string;
+      entry_json: string;
+      lore_json: string | null;
+      updated_at: string;
+    }>();
+
+  return (res.results ?? []).map((r) => ({
+    id: r.id,
+    campaignId: r.campaign_id,
+    name: r.name,
+    entry: JSON.parse(r.entry_json) as unknown,
+    lore: r.lore_json ? (JSON.parse(r.lore_json) as unknown) : null,
+    updatedAt: r.updated_at,
+  }));
+}
+
+export async function upsertCampaignCreature(
+  db: D1Database,
+  campaignId: string,
+  creatureId: string,
+  userId: string,
+  input: { name: string; entry: unknown; lore?: unknown | null },
+): Promise<CampaignCreatureDto> {
+  await requireMaster(db, campaignId, userId);
+  const entryJson = JSON.stringify(input.entry);
+  const loreJson = input.lore != null ? JSON.stringify(input.lore) : null;
+  if (entryJson.length + (loreJson?.length ?? 0) > MAX_CREATURE_JSON_BYTES) {
+    throw new CampaignError(413, 'La criatura supera el tamaño máximo permitido.', 'PAYLOAD_TOO_LARGE');
+  }
+  const updatedAt = new Date().toISOString();
+  const safeName = input.name.trim().slice(0, 120) || 'Criatura';
+  await db
+    .prepare(
+      `INSERT INTO campaign_creatures (id, campaign_id, owner_user_id, name, entry_json, lore_json, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(id) DO UPDATE SET
+         name = excluded.name,
+         entry_json = excluded.entry_json,
+         lore_json = excluded.lore_json,
+         updated_at = excluded.updated_at
+       WHERE campaign_creatures.campaign_id = excluded.campaign_id`,
+    )
+    .bind(creatureId, campaignId, userId, safeName, entryJson, loreJson, updatedAt)
+    .run();
+
+  return {
+    id: creatureId,
+    campaignId,
+    name: safeName,
+    entry: input.entry,
+    lore: input.lore ?? null,
+    updatedAt,
+  };
+}
+
+export async function deleteCampaignCreature(
+  db: D1Database,
+  campaignId: string,
+  creatureId: string,
+  userId: string,
+): Promise<void> {
+  await requireMaster(db, campaignId, userId);
+  const res = await db
+    .prepare(`DELETE FROM campaign_creatures WHERE id = ? AND campaign_id = ?`)
+    .bind(creatureId, campaignId)
+    .run();
+  if ((res.meta?.changes ?? 0) === 0) {
+    throw new CampaignError(404, 'Criatura no encontrada en esta campaña.', 'NOT_FOUND');
+  }
+}

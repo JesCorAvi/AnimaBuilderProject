@@ -1,12 +1,21 @@
 import * as React from 'react';
 import {
   AlertTriangle,
+  ArrowUp,
   Copy,
   Download,
   FileSpreadsheet,
+  Pencil,
   Search,
+  Sparkles,
+  Trash2,
 } from 'lucide-react';
 import { loadBestiaryLore, loadBestiarySection } from '@/data/bestiary';
+import {
+  deleteHomebrewCreature,
+  listHomebrewCreatures,
+  type HomebrewCreatureRecord,
+} from '@/db/charactersDb';
 import {
   buildBestiaryCharacterSheet,
   CREATURE_GROUPS,
@@ -23,6 +32,8 @@ import {
   type CreatureGroupId,
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { CreatureBuilderDialog } from '@/ui/components/CreatureBuilderDialog';
+import { HomebrewEditorDialog } from '@/ui/components/HomebrewEditorDialog';
 import {
   runXlsmExport,
   saveTemplateAndExport,
@@ -38,6 +49,7 @@ import { Button, Input } from '@/ui/primitives/ui';
 
 type SortKey = 'nombre' | 'nivel_asc' | 'nivel_desc' | 'gnosis_desc' | 'pv_desc';
 type AnimaBookTheme = 'core' | 'dominus' | 'arcana' | 'psychic' | 'elan';
+type ExtendedTopTabId = BestiaryTopTabId | 'propios';
 
 interface TopTabMeta {
   id: BestiaryTopTabId;
@@ -114,9 +126,10 @@ function safeSlug(name: string): string {
 export function BestiarioView() {
   const createCharacter = useCharacterStore((s) => s.createCharacter);
 
-  const [topTab, setTopTab] = React.useState<BestiaryTopTabId>('criaturas');
+  const [topTab, setTopTab] = React.useState<ExtendedTopTabId>('criaturas');
   const [groupFilter, setGroupFilter] = React.useState<string>('todas');
   const [entries, setEntries] = React.useState<BestiaryEntry[]>([]);
+  const [homebrewRecords, setHomebrewRecords] = React.useState<HomebrewCreatureRecord[]>([]);
   const [loreMap, setLoreMap] = React.useState<BestiaryLoreMap | null>(null);
   const [loading, setLoading] = React.useState(true);
   const [loadError, setLoadError] = React.useState<string | null>(null);
@@ -127,6 +140,15 @@ export function BestiarioView() {
   const [sortBy, setSortBy] = React.useState<SortKey>('nombre');
   const [selectedId, setSelectedId] = React.useState<string | null>(null);
 
+  const [builderOpen, setBuilderOpen] = React.useState(false);
+  const [editorState, setEditorState] = React.useState<{
+    entry: BestiaryEntry;
+    lore: BestiaryLoreEntry | null;
+    isClone: boolean;
+  } | null>(null);
+  const listRef = React.useRef<HTMLDivElement>(null);
+  const detailRef = React.useRef<HTMLDivElement>(null);
+
   const [exportBusy, setExportBusy] = React.useState(false);
   const [openingSheet, setOpeningSheet] = React.useState(false);
   const [xlsmModal, setXlsmModal] = React.useState<{
@@ -134,6 +156,16 @@ export function BestiarioView() {
     entry: BestiaryEntry;
     outcome: XlsmExportOutcome | null;
   } | null>(null);
+
+  const refreshHomebrew = React.useCallback(async () => {
+    const list = await listHomebrewCreatures().catch(() => []);
+    setHomebrewRecords(list);
+    return list;
+  }, []);
+
+  React.useEffect(() => {
+    void refreshHomebrew();
+  }, [refreshHomebrew]);
 
   const topMeta = React.useMemo(
     () => TOP_TABS.find((t) => t.id === topTab) ?? TOP_TABS[0],
@@ -147,6 +179,21 @@ export function BestiarioView() {
     setGroupFilter('todas');
     setSubFilter('Todas');
     setCatFilter('Todas');
+    if (topTab === 'propios') {
+      refreshHomebrew()
+        .then((list) => {
+          if (!alive) return;
+          const mapped = list.map((r) => r.entry);
+          setEntries(mapped);
+          setSelectedId((prev) => (prev && mapped.some((m) => m.id === prev) ? prev : mapped[0]?.id ?? null));
+        })
+        .finally(() => {
+          if (alive) setLoading(false);
+        });
+      return () => {
+        alive = false;
+      };
+    }
     Promise.all(topMeta.sections.map((sec) => loadBestiarySection(sec)))
       .then((chunks) => {
         if (!alive) return;
@@ -164,7 +211,7 @@ export function BestiarioView() {
     return () => {
       alive = false;
     };
-  }, [topMeta]);
+  }, [topTab, topMeta, refreshHomebrew]);
 
   React.useEffect(() => {
     if (topTab !== 'criaturas' || loreMap !== null) return;
@@ -182,6 +229,7 @@ export function BestiarioView() {
   }, [topTab, loreMap]);
 
   const activeBookTheme: AnimaBookTheme = React.useMemo(() => {
+    if (topTab === 'propios') return 'dominus';
     if (groupFilter === 'todas') return topMeta.bookTheme;
     if (topTab === 'criaturas') {
       return CREATURE_GROUPS.find((g) => g.id === groupFilter)?.bookTheme ?? topMeta.bookTheme;
@@ -193,7 +241,7 @@ export function BestiarioView() {
   }, [topTab, groupFilter, topMeta.bookTheme]);
 
   const groupScopedEntries = React.useMemo(() => {
-    if (groupFilter === 'todas') return entries;
+    if (topTab === 'propios' || groupFilter === 'todas') return entries;
     if (topTab === 'criaturas') {
       return entries.filter((e) => getCreatureGroupId(e) === (groupFilter as CreatureGroupId));
     }
@@ -267,6 +315,7 @@ export function BestiarioView() {
   }, [filtered, selectedId]);
 
   const listBandTitle = React.useMemo(() => {
+    if (topTab === 'propios') return 'Bestiario propio';
     if (groupFilter === 'todas') return topMeta.label;
     if (topTab === 'criaturas') {
       return CREATURE_GROUPS.find((g) => g.id === groupFilter)?.label ?? topMeta.label;
@@ -278,6 +327,7 @@ export function BestiarioView() {
   }, [topTab, groupFilter, topMeta.label]);
 
   const groupTabs = React.useMemo(() => {
+    if (topTab === 'propios') return [];
     if (topTab === 'criaturas') {
       return CREATURE_GROUPS.map((g) => ({
         id: g.id,
@@ -291,9 +341,36 @@ export function BestiarioView() {
   }, [topTab]);
 
   const totalCatalogCount = React.useMemo(
-    () => TOP_TABS.reduce((acc, s) => acc + s.count, 0),
-    [],
+    () => TOP_TABS.reduce((acc, s) => acc + s.count, 0) + homebrewRecords.length,
+    [homebrewRecords.length],
   );
+
+  const activeLore: BestiaryLoreEntry | null = React.useMemo(() => {
+    if (!activeEntry) return null;
+    if (topTab === 'propios') {
+      return homebrewRecords.find((r) => r.id === activeEntry.id)?.lore ?? null;
+    }
+    return loreMap?.[activeEntry.id] ?? null;
+  }, [activeEntry, topTab, homebrewRecords, loreMap]);
+
+  const handleSelectEntry = (id: string) => {
+    setSelectedId(id);
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      setTimeout(() => {
+        detailRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 40);
+    }
+  };
+
+  const handleDeleteHomebrew = async (id: string) => {
+    await deleteHomebrewCreature(id);
+    const updated = await refreshHomebrew();
+    if (topTab === 'propios') {
+      const mapped = updated.map((r) => r.entry);
+      setEntries(mapped);
+      setSelectedId(mapped[0]?.id ?? null);
+    }
+  };
 
   const handleGroupChange = (nextGroup: string) => {
     setGroupFilter(nextGroup);
@@ -339,9 +416,17 @@ export function BestiarioView() {
       <AnimaPlate
         headerVariant="rule"
         title="Bestiario y Arquetipos"
-        right={<span className="whitespace-nowrap">{totalCatalogCount} fichas</span>}
+        right={
+          <div className="flex items-center gap-2">
+            <span className="whitespace-nowrap hidden sm:inline">{totalCatalogCount} fichas</span>
+            <Button size="sm" onClick={() => setBuilderOpen(true)}>
+              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+              Crear ser
+            </Button>
+          </div>
+        }
       >
-        {/* Pestañas principales: Criaturas / Arquetipos / Animales */}
+        {/* Pestañas principales: Criaturas / Arquetipos / Animales / Propios */}
         <div
           role="tablist"
           aria-label="Categorías del bestiario"
@@ -358,7 +443,7 @@ export function BestiarioView() {
                 data-book={tab.bookTheme}
                 aria-selected={selected}
                 onClick={() => setTopTab(tab.id)}
-                className={`sheet-tab flex items-center gap-1.5 px-4 py-1.5 text-[12.5px] whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`sheet-tab flex items-center gap-1.5 px-3 sm:px-4 py-1.5 text-[12.5px] whitespace-nowrap shrink-0 cursor-pointer ${
                   selected
                     ? 'text-foreground font-semibold'
                     : 'text-muted hover:text-foreground hover:bg-surface/45 font-medium'
@@ -369,9 +454,25 @@ export function BestiarioView() {
               </button>
             );
           })}
+          <button
+            type="button"
+            role="tab"
+            data-book="dominus"
+            aria-selected={topTab === 'propios'}
+            onClick={() => setTopTab('propios')}
+            className={`sheet-tab flex items-center gap-1.5 px-3 sm:px-4 py-1.5 text-[12.5px] whitespace-nowrap shrink-0 cursor-pointer ${
+              topTab === 'propios'
+                ? 'text-foreground font-semibold'
+                : 'text-muted hover:text-foreground hover:bg-surface/45 font-medium'
+            }`}
+          >
+            <span>Propios</span>
+            <span className="text-[10.5px] tabular-nums opacity-75">({homebrewRecords.length})</span>
+          </button>
         </div>
 
         {/* Sub-pestañas temáticas según categoría (Elementales, No Muertos, Demonios, Dragones…) */}
+        {groupTabs.length > 0 && (
         <div
           role="tablist"
           aria-label={topTab === 'criaturas' ? 'Tipos de criatura' : topTab === 'arquetipos' ? 'Regiones de arquetipos' : 'Grupos de animales'}
@@ -412,6 +513,7 @@ export function BestiarioView() {
             );
           })}
         </div>
+        )}
       </AnimaPlate>
 
       {/* Filtros de la lista activa */}
@@ -432,14 +534,14 @@ export function BestiarioView() {
         </div>
 
         {subsections.length > 1 && (
-          <label className="flex items-center gap-1.5 text-[11px] text-muted">
+          <label className="flex items-center justify-between gap-1.5 text-[11px] text-muted w-full sm:w-auto">
             <span className="whitespace-nowrap">
               {topTab === 'criaturas' ? 'Tipo:' : 'Subsección:'}
             </span>
             <select
               value={subFilter}
               onChange={(e) => setSubFilter(e.target.value)}
-              className="h-8 rounded-[2px] border border-border-strong bg-surface px-2 text-xs text-foreground"
+              className="h-8 flex-1 sm:flex-none rounded-[2px] border border-border-strong bg-surface px-2 text-xs text-foreground"
             >
               <option value="Todas">Todas ({subsections.length})</option>
               {subsections.map((s) => (
@@ -451,12 +553,12 @@ export function BestiarioView() {
           </label>
         )}
 
-        <label className="flex items-center gap-1.5 text-[11px] text-muted">
+        <label className="flex items-center justify-between gap-1.5 text-[11px] text-muted w-full sm:w-auto">
           <span className="whitespace-nowrap">Categoría:</span>
           <select
             value={catFilter}
             onChange={(e) => setCatFilter(e.target.value)}
-            className="h-8 rounded-[2px] border border-border-strong bg-surface px-2 text-xs text-foreground"
+            className="h-8 flex-1 sm:flex-none rounded-[2px] border border-border-strong bg-surface px-2 text-xs text-foreground"
           >
             <option value="Todas">Todas</option>
             {categories.map((c) => (
@@ -467,12 +569,12 @@ export function BestiarioView() {
           </select>
         </label>
 
-        <label className="flex items-center gap-1.5 text-[11px] text-muted">
+        <label className="flex items-center justify-between gap-1.5 text-[11px] text-muted w-full sm:w-auto">
           <span className="whitespace-nowrap">Orden:</span>
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as SortKey)}
-            className="h-8 rounded-[2px] border border-border-strong bg-surface px-2 text-xs text-foreground"
+            className="h-8 flex-1 sm:flex-none rounded-[2px] border border-border-strong bg-surface px-2 text-xs text-foreground"
           >
             <option value="nombre">Nombre (A–Z)</option>
             <option value="nivel_asc">Nivel (menor a mayor)</option>
@@ -499,7 +601,7 @@ export function BestiarioView() {
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(265px,26%)_1fr] gap-3 items-start">
           {/* Columna izquierda: índice tabular */}
-          <div className="anima-plate overflow-hidden lg:sticky lg:top-[56px]">
+          <div ref={listRef} className="anima-plate overflow-hidden lg:sticky lg:top-[56px]">
             <AnimaBand
               title={listBandTitle}
               book={activeBookTheme}
@@ -530,7 +632,7 @@ export function BestiarioView() {
                       return (
                         <tr
                           key={entry.id}
-                          onClick={() => setSelectedId(entry.id)}
+                          onClick={() => handleSelectEntry(entry.id)}
                           className={`cursor-pointer transition-colors ${
                             isSel
                               ? 'bg-primary-soft/85 font-semibold text-foreground'
@@ -568,21 +670,36 @@ export function BestiarioView() {
           </div>
 
           {/* Columna derecha: ficha editorial completa */}
-          <div className="min-w-0">
+          <div ref={detailRef} className="min-w-0 scroll-mt-14">
             {activeEntry ? (
               <BestiaryStatCard
                 entry={activeEntry}
-                lore={loreMap?.[activeEntry.id] ?? null}
+                lore={activeLore}
                 bookTheme={activeBookTheme}
                 exportBusy={exportBusy}
                 openingSheet={openingSheet}
+                isHomebrew={topTab === 'propios'}
+                onBackToList={() => listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+                onClone={() => setEditorState({ entry: activeEntry, lore: activeLore, isClone: true })}
+                onEdit={() => setEditorState({ entry: activeEntry, lore: activeLore, isClone: false })}
+                onDelete={() => void handleDeleteHomebrew(activeEntry.id)}
                 onExportXlsm={() => void handleExportXlsm(activeEntry)}
                 onExportJson={() => handleExportJson(activeEntry)}
                 onOpenAsSheet={() => void handleOpenAsSheet(activeEntry)}
               />
             ) : (
-              <div className="anima-plate p-8 text-center text-sm text-muted">
-                Selecciona una entrada de la lista para ver sus estadísticas completas.
+              <div className="anima-plate p-8 text-center text-sm text-muted space-y-2">
+                <p>
+                  {topTab === 'propios'
+                    ? 'Aún no has creado ninguna criatura propia. Pulsa «Crear ser» o clona cualquier entrada del Bestiario.'
+                    : 'Selecciona una entrada de la lista para ver sus estadísticas completas.'}
+                </p>
+                {topTab === 'propios' && (
+                  <Button size="sm" onClick={() => setBuilderOpen(true)}>
+                    <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                    Crear ser / invocación
+                  </Button>
+                )}
               </div>
             )}
           </div>
@@ -603,6 +720,36 @@ export function BestiarioView() {
           }}
         />
       )}
+
+      <CreatureBuilderDialog
+        open={builderOpen}
+        onClose={() => setBuilderOpen(false)}
+        onExportXlsm={(entry) => void handleExportXlsm(entry)}
+        onSaved={({ entry }) => {
+          void refreshHomebrew().then((list) => {
+            if (topTab === 'propios') {
+              setEntries(list.map((r) => r.entry));
+            }
+            setTopTab('propios');
+            setSelectedId(entry.id);
+          });
+        }}
+      />
+
+      <HomebrewEditorDialog
+        open={Boolean(editorState)}
+        onClose={() => setEditorState(null)}
+        entry={editorState?.entry ?? null}
+        lore={editorState?.lore ?? null}
+        isClone={editorState?.isClone ?? false}
+        onSaved={({ entry }) => {
+          void refreshHomebrew().then((list) => {
+            setTopTab('propios');
+            setEntries(list.map((r) => r.entry));
+            setSelectedId(entry.id);
+          });
+        }}
+      />
     </div>
   );
 }
@@ -626,6 +773,11 @@ function BestiaryStatCard({
   bookTheme,
   exportBusy,
   openingSheet,
+  isHomebrew = false,
+  onBackToList,
+  onClone,
+  onEdit,
+  onDelete,
   onExportXlsm,
   onExportJson,
   onOpenAsSheet,
@@ -635,6 +787,11 @@ function BestiaryStatCard({
   bookTheme: AnimaBookTheme;
   exportBusy: boolean;
   openingSheet: boolean;
+  isHomebrew?: boolean;
+  onBackToList?: () => void;
+  onClone?: () => void;
+  onEdit?: () => void;
+  onDelete?: () => void;
   onExportXlsm: () => void;
   onExportJson: () => void;
   onOpenAsSheet: () => void;
@@ -704,6 +861,16 @@ function BestiaryStatCard({
       {/* Cabecera editorial estilo página de libro */}
       <header className="px-5 sm:px-6 pt-4 pb-3 border-b border-border-strong/65 flex flex-wrap items-end justify-between gap-3 bg-surface/40">
         <div className="min-w-0">
+          {onBackToList && (
+            <button
+              type="button"
+              onClick={onBackToList}
+              className="lg:hidden inline-flex items-center gap-1 text-[11px] text-primary hover:underline mb-1 cursor-pointer"
+            >
+              <ArrowUp className="h-3 w-3" aria-hidden="true" />
+              Volver a la lista
+            </button>
+          )}
           <h2 className="font-title text-[22px] sm:text-[26px] font-semibold tracking-wide text-primary leading-tight">
             {entry.nombre}
           </h2>
@@ -715,6 +882,18 @@ function BestiaryStatCard({
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+          {isHomebrew && onEdit && (
+            <Button size="sm" variant="secondary" onClick={onEdit}>
+              <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+              Editar
+            </Button>
+          )}
+          {onClone && (
+            <Button size="sm" variant="outline" onClick={onClone}>
+              <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+              Clonar
+            </Button>
+          )}
           <Button size="sm" onClick={onExportXlsm} disabled={exportBusy}>
             <FileSpreadsheet className="h-3.5 w-3.5" aria-hidden="true" />
             {exportBusy ? 'Exportando…' : 'Exportar .xlsm'}
@@ -724,9 +903,19 @@ function BestiaryStatCard({
             JSON
           </Button>
           <Button size="sm" variant="outline" onClick={onOpenAsSheet} disabled={openingSheet}>
-            <Copy className="h-3.5 w-3.5" aria-hidden="true" />
             {openingSheet ? 'Creando…' : 'Abrir como ficha'}
           </Button>
+          {isHomebrew && onDelete && (
+            <Button
+              size="icon"
+              variant="ghost"
+              aria-label={`Eliminar ${entry.nombre}`}
+              onClick={onDelete}
+              className="text-danger hover:bg-danger-soft"
+            >
+              <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+            </Button>
+          )}
         </div>
       </header>
 

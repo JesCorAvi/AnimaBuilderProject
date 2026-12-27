@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { BookOpen, Lock, Plus, Search, SlidersHorizontal, Trash2, Wand2 } from 'lucide-react';
+import { BookOpen, Lock, Plus, Search, SlidersHorizontal, Sparkles, Trash2, Wand2 } from 'lucide-react';
 import { MAGIC_DATA, PREREQUISITES_RULES, SHEELE_DATA } from '@/data';
 import {
   checkMagicPathEligibility,
@@ -11,6 +11,7 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { formatSourceBook } from '@/ui/lib/formatSource';
+import { CreatureBuilderDialog } from '@/ui/components/CreatureBuilderDialog';
 import { MetamagiaTreeSvg } from '@/ui/components/trees/MetamagiaTreeSvg';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
@@ -66,6 +67,7 @@ export function MagiaView({
   const [onlyMyVias, setOnlyMyVias] = React.useState(false);
   const [selectedSpellId, setSelectedSpellId] = React.useState<string | null>(null);
   const [newInvocacion, setNewInvocacion] = React.useState(MAGIC_DATA.invocaciones[0]?.nombre ?? '');
+  const [creatureBuilderOpen, setCreatureBuilderOpen] = React.useState(false);
 
   // Identificador único garantizado (evita las 110 colisiones `Libre acceso2/12/...` de magic.json)
   const spellUid = React.useCallback(
@@ -450,6 +452,15 @@ export function MagiaView({
                 <CardHeader className="py-3">
                   <CardTitle className="text-sm">Invocaciones y Encarnaciones ({sheet.misticos.invocaciones.length})</CardTitle>
                   <div className="flex items-center gap-2">
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={() => setCreatureBuilderOpen(true)}
+                      title="Abrir constructor guiado de seres e invocaciones"
+                    >
+                      <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                      Crear ser
+                    </Button>
                     <Select className="h-8 text-xs w-44" value={newInvocacion} onChange={(e) => setNewInvocacion(e.target.value)}>
                       {MAGIC_DATA.invocaciones.map((inv) => (
                         <option key={inv.nombre} value={inv.nombre}>{inv.nombre}</option>
@@ -1193,6 +1204,10 @@ export function MagiaView({
             },
           }));
         }}
+      />
+      <CreatureBuilderDialog
+        open={creatureBuilderOpen}
+        onClose={() => setCreatureBuilderOpen(false)}
       />
     </div>
   );

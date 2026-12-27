@@ -1,9 +1,16 @@
 /**
- * Base de datos local IndexedDB con Dexie.js para persistencia multi-personaje
- * y páginas locales de cuaderno (separadas de CharacterSheet para no incluirse en exportaciones).
+ * Base de datos local IndexedDB con Dexie.js para persistencia multi-personaje,
+ * páginas locales de cuaderno, snapshots de subida de nivel y bestiario propio (homebrew).
  */
 import Dexie, { type Table } from 'dexie';
-import { CharacterSheetSchema, type CharacterSheet } from '@/engine';
+import {
+  BestiaryEntrySchema,
+  BestiaryLoreEntrySchema,
+  CharacterSheetSchema,
+  type BestiaryEntry,
+  type BestiaryLoreEntry,
+  type CharacterSheet,
+} from '@/engine';
 import { sanitizeCharacterPortraits } from '@/ui/lib/portraitUrl';
 
 export interface LocalNotebookPage {
@@ -15,9 +22,28 @@ export interface LocalNotebookPage {
   updatedAt: string;
 }
 
+export interface CharacterSnapshot {
+  id: string;
+  characterId: string;
+  level: number;
+  label: string;
+  createdAt: string;
+  sheet: CharacterSheet;
+}
+
+export interface HomebrewCreatureRecord {
+  id: string;
+  campaignId: string | null;
+  entry: BestiaryEntry;
+  lore: BestiaryLoreEntry | null;
+  updatedAt: string;
+}
+
 export class AnimaDatabase extends Dexie {
   characters!: Table<CharacterSheet, string>;
   characterNotebookPages!: Table<LocalNotebookPage, string>;
+  characterSnapshots!: Table<CharacterSnapshot, string>;
+  homebrewCreatures!: Table<HomebrewCreatureRecord, string>;
 
   constructor() {
     super('AnimaBeyondFantasyWebDB');
@@ -27,6 +53,12 @@ export class AnimaDatabase extends Dexie {
     this.version(2).stores({
       characters: 'id, updatedAt, general.nombre',
       characterNotebookPages: 'id, characterId, [characterId+sortOrder]',
+    });
+    this.version(3).stores({
+      characters: 'id, updatedAt, general.nombre',
+      characterNotebookPages: 'id, characterId, [characterId+sortOrder]',
+      characterSnapshots: 'id, characterId, [characterId+createdAt]',
+      homebrewCreatures: 'id, campaignId, updatedAt',
     });
   }
 }
@@ -53,6 +85,7 @@ export async function saveCharacter(sheet: CharacterSheet): Promise<void> {
 
 export async function deleteCharacterById(id: string): Promise<void> {
   await db.characterNotebookPages.where('characterId').equals(id).delete().catch(() => undefined);
+  await db.characterSnapshots.where('characterId').equals(id).delete().catch(() => undefined);
   await db.characters.delete(id);
 }
 
@@ -83,4 +116,81 @@ export async function reorderLocalNotebookPages(characterId: string, pageIds: st
         .modify({ sortOrder: i });
     }
   });
+}
+
+// ---------------------------------------------------------------------------
+// Snapshots de evolución / subida de nivel
+// ---------------------------------------------------------------------------
+
+export async function listCharacterSnapshots(characterId: string): Promise<CharacterSnapshot[]> {
+  const rows = await db.characterSnapshots.where('characterId').equals(characterId).toArray();
+  return rows.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+export async function saveCharacterSnapshot(
+  sheet: CharacterSheet,
+  level: number,
+  label: string,
+): Promise<CharacterSnapshot> {
+  const clone = JSON.parse(JSON.stringify(sanitizeCharacterPortraits(sheet).sheet)) as CharacterSheet;
+  const snap: CharacterSnapshot = {
+    id: `snap_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`,
+    characterId: sheet.id,
+    level,
+    label,
+    createdAt: new Date().toISOString(),
+    sheet: clone,
+  };
+  await db.characterSnapshots.put(snap);
+  return snap;
+}
+
+export async function deleteCharacterSnapshot(snapshotId: string): Promise<void> {
+  await db.characterSnapshots.delete(snapshotId);
+}
+
+// ---------------------------------------------------------------------------
+// Bestiario propio (homebrew) local
+// ---------------------------------------------------------------------------
+
+export async function listHomebrewCreatures(): Promise<HomebrewCreatureRecord[]> {
+  const rows = await db.homebrewCreatures.orderBy('updatedAt').reverse().toArray();
+  return rows.flatMap((r) => {
+    const parsedEntry = BestiaryEntrySchema.safeParse(r.entry);
+    if (!parsedEntry.success) return [];
+    const parsedLore = r.lore ? BestiaryLoreEntrySchema.safeParse(r.lore) : null;
+    return [
+      {
+        id: r.id,
+        campaignId: r.campaignId ?? null,
+        entry: parsedEntry.data,
+        lore: parsedLore?.success ? parsedLore.data : null,
+        updatedAt: r.updatedAt,
+      },
+    ];
+  });
+}
+
+export async function saveHomebrewCreature(record: {
+  id?: string;
+  campaignId?: string | null;
+  entry: BestiaryEntry;
+  lore: BestiaryLoreEntry | null;
+}): Promise<HomebrewCreatureRecord> {
+  const id = record.id || record.entry.id;
+  const entry = BestiaryEntrySchema.parse({ ...record.entry, id });
+  const lore = record.lore ? BestiaryLoreEntrySchema.parse(record.lore) : null;
+  const saved: HomebrewCreatureRecord = {
+    id,
+    campaignId: record.campaignId ?? null,
+    entry,
+    lore,
+    updatedAt: new Date().toISOString(),
+  };
+  await db.homebrewCreatures.put(saved);
+  return saved;
+}
+
+export async function deleteHomebrewCreature(id: string): Promise<void> {
+  await db.homebrewCreatures.delete(id);
 }

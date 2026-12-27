@@ -1,16 +1,19 @@
 import * as React from 'react';
 import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import {
+  AlertTriangle,
   ArrowUpRight,
   Brain,
   ChevronDown,
   ChevronRight,
   Dices,
+  Droplets,
   Flame,
   Heart,
   RotateCcw,
   Search,
   Shield,
+  Sparkles,
   Star,
   Swords,
   Wand2,
@@ -27,7 +30,9 @@ import {
 import {
   DAMAGE_TYPE_KEYS,
   KI_STAT_KEYS,
+  STATUS_EFFECT_DEFS,
   STAT_KEYS,
+  computeLiveSessionModifiers,
   hasDon,
   hasPsychicAccess,
   type CharacterSheet,
@@ -74,6 +79,48 @@ export function ModoPartidaView({
 
   const tempATA = sheet.partida.modTemporalATA;
   const tempFis = sheet.partida.modTemporalFisico;
+
+  const live = React.useMemo(
+    () => computeLiveSessionModifiers(sheet, computed),
+    [sheet, computed],
+  );
+  const activeStatusIds = sheet.partida.estadosActivos ?? [];
+  const hasAnyStatusOrPenalty =
+    activeStatusIds.length > 0 ||
+    live.globalPenalty !== 0 ||
+    (sheet.partida.sangradoPorAsalto ?? 0) > 0;
+
+  const turnoMod = tempATA + live.turnoDelta;
+  const haMod = tempATA + live.ataqueDelta;
+  const hpMod = tempATA + live.paradaDelta;
+  const heMod = tempATA + live.esquivaDelta;
+  const proyMod = tempATA + live.proyeccionDelta;
+  const secMod = tempATA + live.secundariasDelta;
+  const liveTurno = computed.char.turnoNatural.total + live.turnoDelta;
+  const liveMov = Math.max(1, computed.char.tipoMovimiento.total + live.movimientoDelta);
+  const getDefMod = (defTipo: string) => (defTipo.toLowerCase().includes('esquiva') ? heMod : hpMod);
+
+  const toggleStatusEffect = (id: string) => {
+    updateActive((s) => {
+      const cur = s.partida.estadosActivos ?? [];
+      const next = cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id];
+      return { ...s, partida: { ...s.partida, estadosActivos: next } };
+    });
+  };
+
+  const clearStatusEffects = () => {
+    updateActive((s) => ({
+      ...s,
+      partida: {
+        ...s.partida,
+        estadosActivos: [],
+        penalizadorGlobal: 0,
+        sangradoPorAsalto: 0,
+      },
+    }));
+  };
+
+  const formatSigned = (n: number) => (n > 0 ? `+${n}` : `${n}`);
 
   const setPV = (val: number) => {
     const nextVal = Math.max(-200, Math.min(pvMax, val));
@@ -135,6 +182,9 @@ export function ModoPartidaView({
           kiPorStatActual: fullKiMap,
           modTemporalATA: 0,
           modTemporalFisico: 0,
+          estadosActivos: [],
+          penalizadorGlobal: 0,
+          sangradoPorAsalto: 0,
         },
       }),
       {
@@ -285,8 +335,17 @@ export function ModoPartidaView({
             {computed.resumen.nombre} · {formatCategoryAndLevel(computed)}
           </span>
           <span className="text-[11px] text-muted tabular-nums">
-            Turno <strong>{computed.char.turnoNatural.total}</strong> · Mov.{' '}
-            <strong>{computed.char.tipoMovimiento.total}</strong> ({computed.char.movimientoTexto}) ·{' '}
+            Turno{' '}
+            <strong className={live.turnoDelta < 0 ? 'text-danger' : ''}>{liveTurno}</strong>
+            {live.turnoDelta !== 0 && (
+              <span className="text-danger text-[10px]"> ({formatSigned(live.turnoDelta)})</span>
+            )}{' '}
+            · Mov.{' '}
+            <strong className={live.movimientoDelta < 0 ? 'text-warning' : ''}>{liveMov}</strong>
+            {live.movimientoDelta !== 0 && (
+              <span className="text-warning text-[10px]"> ({formatSigned(live.movimientoDelta)})</span>
+            )}{' '}
+            ({computed.char.movimientoTexto}) ·{' '}
             <strong>{computed.char.numAcciones}</strong> acc. · Reg.{' '}
             <strong>{computed.char.regeneracion.total}</strong>
           </span>
@@ -466,6 +525,123 @@ export function ModoPartidaView({
         </AnimaPlate>
       </div>
 
+      {/* Barra de estados alterados (1 clic) y penalizadores en vivo */}
+      <AnimaPlate
+        title="Estados alterados y penalizadores en vivo"
+        headerVariant="rule"
+        right={
+          hasAnyStatusOrPenalty ? (
+            <button
+              type="button"
+              onClick={clearStatusEffects}
+              className="text-[11px] text-primary hover:underline cursor-pointer inline-flex items-center gap-1"
+            >
+              <Sparkles className="h-3 w-3" aria-hidden="true" />
+              Limpiar estados
+            </button>
+          ) : (
+            <span className="text-[10.5px] text-muted">1 clic · se limpian al descansar</span>
+          )
+        }
+      >
+        <div className="p-2.5 space-y-2.5">
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Estados alterados">
+            {STATUS_EFFECT_DEFS.map((eff) => {
+              const active = activeStatusIds.includes(eff.id);
+              return (
+                <button
+                  key={eff.id}
+                  type="button"
+                  aria-pressed={active}
+                  title={eff.resumen}
+                  onClick={() => toggleStatusEffect(eff.id)}
+                  className={`min-h-[34px] sm:min-h-[28px] px-2.5 py-1 rounded-[2px] border text-[11.5px] font-medium cursor-pointer transition-colors ${
+                    active
+                      ? 'border-danger bg-danger-soft text-danger font-semibold'
+                      : 'border-border-strong/60 bg-surface text-foreground hover:border-primary hover:bg-surface-elevated'
+                  }`}
+                >
+                  {eff.nombre}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5 pt-2 border-t border-border/60 text-[11.5px]">
+            <label className="inline-flex items-center gap-1.5">
+              <span className="text-muted whitespace-nowrap">Penalizador global:</span>
+              <Input
+                type="number"
+                aria-label="Penalizador global a toda acción"
+                className="h-7 w-16 text-xs text-center"
+                value={sheet.partida.penalizadorGlobal ?? 0}
+                onChange={(e) =>
+                  updateActive((s) => ({
+                    ...s,
+                    partida: { ...s.partida, penalizadorGlobal: Number(e.target.value) || 0 },
+                  }))
+                }
+              />
+            </label>
+
+            {activeStatusIds.includes('sangrado') && (
+              <div className="inline-flex items-center gap-1.5">
+                <label className="inline-flex items-center gap-1">
+                  <Droplets className="h-3.5 w-3.5 text-danger" aria-hidden="true" />
+                  <span className="text-muted whitespace-nowrap">Sangrado / asalto:</span>
+                  <Input
+                    type="number"
+                    min={0}
+                    aria-label="PV perdidos por sangrado en cada asalto"
+                    className="h-7 w-14 text-xs text-center"
+                    value={sheet.partida.sangradoPorAsalto ?? 0}
+                    onChange={(e) =>
+                      updateActive((s) => ({
+                        ...s,
+                        partida: { ...s.partida, sangradoPorAsalto: Math.max(0, Number(e.target.value) || 0) },
+                      }))
+                    }
+                  />
+                </label>
+                {live.bleedPerRound > 0 && (
+                  <Button
+                    size="sm"
+                    variant="danger"
+                    className="h-7 px-2 text-[11px]"
+                    onClick={() => setPV(pvCur - live.bleedPerRound)}
+                  >
+                    Aplicar −{live.bleedPerRound} PV
+                  </Button>
+                )}
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-center gap-1.5 ml-auto tabular-nums">
+              {live.encumbranceStatus !== 'normal' && (
+                <Badge variant={live.encumbranceStatus === 'exceso' ? 'danger' : 'warning'} title={live.encumbranceNote}>
+                  <AlertTriangle className="h-3 w-3 mr-1" aria-hidden="true" />
+                  {live.encumbranceStatus === 'exceso' ? 'Exceso carga' : 'Sobrepeso'} ({formatSigned(live.movimientoDelta)} Mov)
+                </Badge>
+              )}
+              {hasAnyStatusOrPenalty && (
+                <span className="text-[11px] font-mono text-danger bg-danger-soft/70 border border-danger/30 rounded-[2px] px-2 py-0.5">
+                  Turno {formatSigned(live.turnoDelta)} · HA {formatSigned(live.ataqueDelta)} · HP{' '}
+                  {formatSigned(live.paradaDelta)} · HE {formatSigned(live.esquivaDelta)} · Sec{' '}
+                  {formatSigned(live.secundariasDelta)} · Proy {formatSigned(live.proyeccionDelta)}
+                </span>
+              )}
+            </div>
+          </div>
+
+          {live.impideAccionesActivas && (
+            <div className="rounded-[2px] border border-danger/40 bg-danger-soft/80 px-2.5 py-1.5 text-[11.5px] text-danger flex items-center gap-1.5">
+              <AlertTriangle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>Uno o más estados activos impiden realizar acciones activas.</span>
+            </div>
+          )}
+        </div>
+      </AnimaPlate>
+
       {/* Cuerpo principal: 8 cols Acción y Recursos | 4 cols Tiradas, Stats, Ventajas y Notas */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-3.5 items-start">
         <div className="xl:col-span-8 space-y-3 min-w-0">
@@ -519,28 +695,28 @@ export function ModoPartidaView({
                       <td className="text-center">
                         <button
                           type="button"
-                          onClick={() => rollAnimaDice(`Turno (${w.nombre})`, w.turnoFinal + tempATA)}
-                          className="font-mono font-bold tabular-nums px-2 py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
+                          onClick={() => rollAnimaDice(`Turno (${w.nombre})`, w.turnoFinal + turnoMod)}
+                          className="font-mono font-bold tabular-nums px-2 py-1 sm:py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
                         >
-                          {w.turnoFinal + tempATA}
+                          {w.turnoFinal + turnoMod}
                         </button>
                       </td>
                       <td className="text-center">
                         <button
                           type="button"
-                          onClick={() => rollAnimaDice(`Ataque (${w.nombre})`, w.haFinal + tempATA)}
-                          className="font-mono font-bold tabular-nums px-2 py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
+                          onClick={() => rollAnimaDice(`Ataque (${w.nombre})`, w.haFinal + haMod)}
+                          className="font-mono font-bold tabular-nums px-2 py-1 sm:py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
                         >
-                          {w.haFinal + tempATA}
+                          {w.haFinal + haMod}
                         </button>
                       </td>
                       <td className="text-center">
                         <button
                           type="button"
-                          onClick={() => rollAnimaDice(`${w.defensaTipo} (${w.nombre})`, w.hdFinal + tempATA)}
-                          className="font-mono font-bold tabular-nums px-2 py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
+                          onClick={() => rollAnimaDice(`${w.defensaTipo} (${w.nombre})`, w.hdFinal + getDefMod(w.defensaTipo))}
+                          className="font-mono font-bold tabular-nums px-2 py-1 sm:py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
                         >
-                          {w.hdFinal + tempATA}
+                          {w.hdFinal + getDefMod(w.defensaTipo)}
                         </button>
                       </td>
                       <td className="text-center font-mono font-bold tabular-nums">{w.danoFinal}</td>
@@ -555,28 +731,28 @@ export function ModoPartidaView({
                     <td className="text-center">
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Turno (Desarmado)', computed.combat.sinArmas.turno + tempATA)}
-                        className="font-mono font-bold tabular-nums px-2 py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
+                        onClick={() => rollAnimaDice('Turno (Desarmado)', computed.combat.sinArmas.turno + turnoMod)}
+                        className="font-mono font-bold tabular-nums px-2 py-1 sm:py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
                       >
-                        {computed.combat.sinArmas.turno + tempATA}
+                        {computed.combat.sinArmas.turno + turnoMod}
                       </button>
                     </td>
                     <td className="text-center">
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Ataque (Desarmado)', computed.combat.sinArmas.ha + tempATA)}
-                        className="font-mono font-bold tabular-nums px-2 py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
+                        onClick={() => rollAnimaDice('Ataque (Desarmado)', computed.combat.sinArmas.ha + haMod)}
+                        className="font-mono font-bold tabular-nums px-2 py-1 sm:py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
                       >
-                        {computed.combat.sinArmas.ha + tempATA}
+                        {computed.combat.sinArmas.ha + haMod}
                       </button>
                     </td>
                     <td className="text-center">
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Defensa (Desarmado)', computed.combat.sinArmas.hd + tempATA)}
-                        className="font-mono font-bold tabular-nums px-2 py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
+                        onClick={() => rollAnimaDice('Defensa (Desarmado)', computed.combat.sinArmas.hd + hpMod)}
+                        className="font-mono font-bold tabular-nums px-2 py-1 sm:py-0.5 rounded-[2px] border border-border hover:border-primary hover:bg-primary-soft cursor-pointer"
                       >
-                        {computed.combat.sinArmas.hd + tempATA}
+                        {computed.combat.sinArmas.hd + hpMod}
                       </button>
                     </td>
                     <td className="text-center font-mono font-bold tabular-nums">{computed.combat.sinArmas.dano}</td>
@@ -701,17 +877,17 @@ export function ModoPartidaView({
                     <div className="flex items-center gap-2 text-[11px]">
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Proy. Mágica Ofensiva', computed.magic.proyMagOfensiva + tempATA)}
+                        onClick={() => rollAnimaDice('Proy. Mágica Ofensiva', computed.magic.proyMagOfensiva + proyMod)}
                         className="font-mono font-bold px-1.5 py-0.5 border border-border rounded-[2px] hover:border-primary cursor-pointer"
                       >
-                        At. {computed.magic.proyMagOfensiva + tempATA}
+                        At. {computed.magic.proyMagOfensiva + proyMod}
                       </button>
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Proy. Mágica Defensiva', computed.magic.proyMagDefensiva + tempATA)}
+                        onClick={() => rollAnimaDice('Proy. Mágica Defensiva', computed.magic.proyMagDefensiva + proyMod)}
                         className="font-mono font-bold px-1.5 py-0.5 border border-border rounded-[2px] hover:border-primary cursor-pointer"
                       >
-                        Def. {computed.magic.proyMagDefensiva + tempATA}
+                        Def. {computed.magic.proyMagDefensiva + proyMod}
                       </button>
                       <button
                         type="button"
@@ -911,17 +1087,17 @@ export function ModoPartidaView({
                       </button>
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Proy. Psíquica Of.', computed.psychic.proyPsiOfensiva + tempATA)}
+                        onClick={() => rollAnimaDice('Proy. Psíquica Of.', computed.psychic.proyPsiOfensiva + proyMod)}
                         className="font-mono font-bold px-1.5 py-0.5 border border-border rounded-[2px] hover:border-primary cursor-pointer"
                       >
-                        At. {computed.psychic.proyPsiOfensiva + tempATA}
+                        At. {computed.psychic.proyPsiOfensiva + proyMod}
                       </button>
                       <button
                         type="button"
-                        onClick={() => rollAnimaDice('Proy. Psíquica Def.', computed.psychic.proyPsiDefensiva + tempATA)}
+                        onClick={() => rollAnimaDice('Proy. Psíquica Def.', computed.psychic.proyPsiDefensiva + proyMod)}
                         className="font-mono font-bold px-1.5 py-0.5 border border-border rounded-[2px] hover:border-primary cursor-pointer"
                       >
-                        Def. {computed.psychic.proyPsiDefensiva + tempATA}
+                        Def. {computed.psychic.proyPsiDefensiva + proyMod}
                       </button>
                       <button type="button" onClick={() => setActiveTab('psiquicos')} className="text-primary underline cursor-pointer">
                         Psíquicos →
@@ -1045,19 +1221,22 @@ export function ModoPartidaView({
                 {filteredSec.length === 0 ? (
                   <span className="text-xs text-muted">Sin resultados. Prueba mostrando «Todas».</span>
                 ) : (
-                  filteredSec.map((sk) => (
-                    <button
-                      key={sk.orden}
-                      type="button"
-                      onClick={() => rollAnimaDice(sk.nombre, sk.total + tempATA + (sk.penalizadorEquipo !== 0 ? tempFis : 0))}
-                      className="inline-flex items-center gap-1.5 px-2 py-1 rounded-[2px] border border-border bg-surface-elevated/40 hover:border-primary hover:bg-primary-soft text-[11.5px] cursor-pointer tabular-nums"
-                    >
-                      <span className="text-foreground font-medium">{sk.nombre}</span>
-                      <span className={`font-mono font-bold ${sk.total < 0 ? 'text-danger' : 'text-foreground'}`}>
-                        {sk.total >= 0 ? `+${sk.total}` : sk.total}
-                      </span>
-                    </button>
-                  ))
+                  filteredSec.map((sk) => {
+                    const effectiveVal = sk.total + secMod + (sk.penalizadorEquipo !== 0 ? tempFis : 0);
+                    return (
+                      <button
+                        key={sk.orden}
+                        type="button"
+                        onClick={() => rollAnimaDice(sk.nombre, effectiveVal)}
+                        className="inline-flex items-center gap-1.5 px-2 py-1.5 sm:py-1 rounded-[2px] border border-border bg-surface-elevated/40 hover:border-primary hover:bg-primary-soft text-[11.5px] cursor-pointer tabular-nums"
+                      >
+                        <span className="text-foreground font-medium">{sk.nombre}</span>
+                        <span className={`font-mono font-bold ${effectiveVal < 0 ? 'text-danger' : 'text-foreground'}`}>
+                          {effectiveVal >= 0 ? `+${effectiveVal}` : effectiveVal}
+                        </span>
+                      </button>
+                    );
+                  })
                 )}
               </div>
             </div>

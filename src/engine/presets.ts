@@ -203,6 +203,9 @@ export function createBlankCharacter(overrides: Partial<CharacterSheet> = {}): C
       modTemporalATA: 0,
       modTemporalFisico: 0,
       notasSesion: '',
+      estadosActivos: [],
+      penalizadorGlobal: 0,
+      sangradoPorAsalto: 0,
     },
   };
 

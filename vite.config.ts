@@ -45,7 +45,7 @@ export default defineConfig({
     },
   },
   build: {
-    chunkSizeWarningLimit: 900,
+    chunkSizeWarningLimit: 1200,
     rolldownOptions: {
       output: {
         codeSplitting: {
@@ -63,19 +63,47 @@ export default defineConfig({
               test: /node_modules[\\/](zustand|dexie|zod|fflate)[\\/]/,
             },
             {
-              name: 'data-magic-creatures',
-              test: /src[\\/]data[\\/](magic|creatures|metamagic|sheele)\.json$/,
+              name: 'data-magic',
+              test: /src[\\/]data[\\/]magic\.json$/,
+            },
+            {
+              name: 'data-creatures-meta',
+              test: /src[\\/]data[\\/](creatures|metamagic|sheele)\.json$/,
             },
             {
               name: 'data-bestiary-lore',
               test: /src[\\/]data[\\/]bestiary[\\/]seres_lore\.json$/,
             },
             {
-              name: 'data-bestiary',
+              name: 'data-bestiary-arquetipos',
+              test: /src[\\/]data[\\/]bestiary[\\/]arquetipos_.+\.json$/,
+            },
+            {
+              name: 'data-bestiary-seres',
               test: /src[\\/]data[\\/]bestiary[\\/].+\.json$/,
             },
             {
-              name: 'data-core-catalogs',
+              name: 'data-shop',
+              test: /src[\\/]data[\\/]shop_catalog\.json$/,
+            },
+            {
+              name: 'data-advantages',
+              test: /src[\\/]data[\\/]advantages\.json$/,
+            },
+            {
+              name: 'data-equipment',
+              test: /src[\\/]data[\\/]equipment\.json$/,
+            },
+            {
+              name: 'data-ki-combat',
+              test: /src[\\/]data[\\/](combat_arts|ki_techniques|preset_ki_techniques)\.json$/,
+            },
+            {
+              name: 'data-psychic-elan',
+              test: /src[\\/]data[\\/](psychic|elan|prerequisites_rules)\.json$/,
+            },
+            {
+              name: 'data-core-meta',
               test: /src[\\/]data[\\/].+\.json$/,
             },
           ],

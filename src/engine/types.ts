@@ -172,6 +172,7 @@ export const InventoryItemSchema = z.object({
   ubicacion: z.string().default('Mochila'),
   notas: z.string().default(''),
 });
+export type InventoryItem = z.infer<typeof InventoryItemSchema>;
 
 export const CustomKiEffectSchema = z.object({
   efecto: z.string().default(''),
@@ -585,6 +586,9 @@ export const CharacterSheetSchema = z.object({
     modTemporalATA: z.number().default(0),
     modTemporalFisico: z.number().default(0),
     notasSesion: z.string().default(''),
+    estadosActivos: z.array(z.string()).default([]),
+    penalizadorGlobal: z.number().default(0),
+    sangradoPorAsalto: z.number().min(0).default(0),
   }),
 });
 

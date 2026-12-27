@@ -1,0 +1,48 @@
+{
+  "name": "Anima: Beyond Fantasy — Ficha Web",
+  "short_name": "Anima Web",
+  "description": "Ficha interactiva, Bestiario, Tienda, Modo Partida y Campañas para Anima: Beyond Fantasy con paridad v8.7.0 y modo sin conexión.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E5D4B7",
+  "theme_color": "#8C2D10",
+  "categories": ["games", "utilities", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mis Personajes",
+      "url": "/"
+    },
+    {
+      "name": "Bestiario",
+      "url": "/?view=bestiario"
+    },
+    {
+      "name": "Campañas",
+      "url": "/?view=campaigns"
+    }
+  ]
+}

@@ -21,6 +21,7 @@ import {
   Printer,
   RefreshCw,
   ScrollText,
+  Search,
   Share2,
   SlidersHorizontal,
   Star,
@@ -95,6 +96,9 @@ const CampaignsView = React.lazy(() =>
 const BestiarioView = React.lazy(() =>
   import('@/ui/components/BestiarioView').then((m) => ({ default: m.BestiarioView })),
 );
+const GlobalSearchDialog = React.lazy(() =>
+  import('@/ui/components/GlobalSearchDialog').then((m) => ({ default: m.GlobalSearchDialog })),
+);
 
 function ViewSkeleton() {
   return (
@@ -161,7 +165,39 @@ export function App() {
   } | null>(null);
   const [xlsmExporting, setXlsmExporting] = React.useState(false);
   const [copyingShared, setCopyingShared] = React.useState(false);
+  const [globalSearchOpen, setGlobalSearchOpen] = React.useState(false);
   const sharedScopeRef = React.useRef<HTMLDivElement>(null);
+
+  // Atajos globales de teclado: Ctrl+K / Cmd+K (buscador global) y '/' (enfocar búsqueda local)
+  React.useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const isTyping =
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable);
+
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setGlobalSearchOpen((open) => !open);
+        return;
+      }
+
+      if (e.key === '/' && !isTyping && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        const localSearch = document.querySelector<HTMLInputElement>(
+          'main input[type="search"]:not([disabled])',
+        );
+        if (localSearch) {
+          e.preventDefault();
+          localSearch.focus();
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   const isSharedMode = Boolean(sharedView);
   const isSharedReady = sharedView?.status === 'ready' && Boolean(sharedView.sheet);
@@ -327,11 +363,11 @@ export function App() {
             </button>
 
             {!isAnyReadOnlyMode && !inSheet && (
-              <nav aria-label="Secciones principales" className="flex items-center gap-0.5 sm:gap-1 pl-1.5 sm:pl-2 border-l border-border">
+              <nav aria-label="Secciones principales" className="hidden md:flex items-center gap-1 pl-2 border-l border-border">
                 <Button
                   size="sm"
                   variant={activeTab === 'dashboard' ? 'secondary' : 'ghost'}
-                  className="h-7 px-1.5 sm:px-2 text-[11px] sm:text-xs"
+                  className="h-7 px-2 text-xs"
                   onClick={() => setActiveTab('dashboard')}
                 >
                   Personajes
@@ -339,22 +375,22 @@ export function App() {
                 <Button
                   size="sm"
                   variant={activeTab === 'campaigns' ? 'secondary' : 'ghost'}
-                  className="h-7 px-1.5 sm:px-2 text-[11px] sm:text-xs"
+                  className="h-7 px-2 text-xs"
                   onClick={() => {
                     setActiveCampaignId(null);
                     setActiveTab('campaigns');
                   }}
                 >
-                  <Users className="h-3.5 w-3.5 hidden sm:inline" aria-hidden="true" />
+                  <Users className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Campañas</span>
                 </Button>
                 <Button
                   size="sm"
                   variant={activeTab === 'bestiario' ? 'secondary' : 'ghost'}
-                  className="h-7 px-1.5 sm:px-2 text-[11px] sm:text-xs"
+                  className="h-7 px-2 text-xs"
                   onClick={() => setActiveTab('bestiario')}
                 >
-                  <BookOpen className="h-3.5 w-3.5 hidden sm:inline" aria-hidden="true" />
+                  <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Bestiario</span>
                 </Button>
               </nav>
@@ -392,8 +428,22 @@ export function App() {
             </div>
           )}
 
-          {/* Derecha: validación + utilidades + sincronización + sesión */}
+          {/* Derecha: buscador global + validación + utilidades + sincronización + sesión */}
           <div className="flex items-center gap-1 shrink-0">
+            <Button
+              size="sm"
+              variant="outline"
+              className="h-7 px-2 text-[11px] gap-1.5"
+              onClick={() => setGlobalSearchOpen(true)}
+              aria-label="Buscador global (Ctrl+K)"
+              title="Buscador global del compendio (Ctrl+K)"
+            >
+              <Search className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden lg:inline">Buscar</span>
+              <kbd className="hidden xl:inline text-[9.5px] font-mono text-muted border border-border rounded-[2px] px-1">
+                Ctrl+K
+              </kbd>
+            </Button>
             {inSheet && activeSheet && validationReport && !isAnyReadOnlyMode && (
               <ValidationPanel sheet={activeSheet} report={validationReport} />
             )}
@@ -674,7 +724,7 @@ export function App() {
       </header>
 
       {/* Lienzo completo de hoja */}
-      <main className="flex-1 min-w-0 px-2.5 sm:px-4 lg:px-5 py-3">
+      <main className={`flex-1 min-w-0 px-2.5 sm:px-4 lg:px-5 py-3 ${!isAnyReadOnlyMode ? 'mobile-safe-main' : ''}`}>
         <div className="max-w-[1600px] mx-auto">
           {sharedView && sharedView.status === 'auth_required' ? (
             <div
@@ -763,8 +813,76 @@ export function App() {
         </div>
       </main>
 
+      {/* Barra de navegación inferior móvil (PWA / accesibilidad táctil >= 44px) */}
+      {!isAnyReadOnlyMode && (
+        <nav
+          aria-label="Navegación móvil"
+          className="md:hidden no-print fixed bottom-0 inset-x-0 z-30 border-t border-border-strong bg-surface/95 backdrop-blur-sm mobile-bottom-nav"
+        >
+          <div className={`grid ${inSheet ? 'grid-cols-5' : 'grid-cols-4'} gap-0.5 px-1 pt-1`}>
+            <button
+              type="button"
+              onClick={() => setActiveTab('dashboard')}
+              aria-current={activeTab === 'dashboard' ? 'page' : undefined}
+              className={`min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium cursor-pointer ${
+                activeTab === 'dashboard' ? 'text-primary bg-primary-soft/60 font-semibold' : 'text-muted'
+              }`}
+            >
+              <UserCheck className="h-4 w-4" aria-hidden="true" />
+              <span>Fichas</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setActiveCampaignId(null);
+                setActiveTab('campaigns');
+              }}
+              aria-current={activeTab === 'campaigns' ? 'page' : undefined}
+              className={`min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium cursor-pointer ${
+                activeTab === 'campaigns' ? 'text-primary bg-primary-soft/60 font-semibold' : 'text-muted'
+              }`}
+            >
+              <Users className="h-4 w-4" aria-hidden="true" />
+              <span>Campañas</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('bestiario')}
+              aria-current={activeTab === 'bestiario' ? 'page' : undefined}
+              className={`min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium cursor-pointer ${
+                activeTab === 'bestiario' ? 'text-primary bg-primary-soft/60 font-semibold' : 'text-muted'
+              }`}
+            >
+              <BookOpen className="h-4 w-4" aria-hidden="true" />
+              <span>Bestiario</span>
+            </button>
+            {inSheet && (
+              <button
+                type="button"
+                onClick={() => setActiveTab('partida')}
+                aria-current={activeTab === 'partida' ? 'page' : undefined}
+                className={`min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium cursor-pointer ${
+                  activeTab === 'partida' ? 'text-success bg-success-soft/70 font-semibold' : 'text-muted'
+                }`}
+              >
+                <Play className="h-4 w-4" aria-hidden="true" />
+                <span>Partida</span>
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setGlobalSearchOpen(true)}
+              className="min-h-[46px] flex flex-col items-center justify-center gap-0.5 rounded-[2px] text-[10px] font-medium text-muted cursor-pointer"
+            >
+              <Search className="h-4 w-4" aria-hidden="true" />
+              <span>Buscar</span>
+            </button>
+          </div>
+        </nav>
+      )}
+
       {/* Pie discreto con créditos */}
-      <footer className="no-print border-t border-border/60 py-2 px-4 text-[11px] text-muted">
+      <footer className="no-print hidden md:block border-t border-border/60 py-2 px-4 text-[11px] text-muted">
         <div className="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-2">
           <span>
             Ficha Anima: Beyond Fantasy · Paridad exacta con v8.7.0 ·{' '}
@@ -784,6 +902,9 @@ export function App() {
       <React.Suspense fallback={null}>
         {wizardOpen && <CharacterWizardDialog open={wizardOpen} onClose={() => setWizardOpen(false)} />}
         {disclaimerOpen && <DisclaimerDialog open={disclaimerOpen} onClose={() => setDisclaimerOpen(false)} />}
+        {globalSearchOpen && (
+          <GlobalSearchDialog open={globalSearchOpen} onClose={() => setGlobalSearchOpen(false)} />
+        )}
       </React.Suspense>
 
       <AuthDialog open={authDialogOpen} onClose={() => setAuthDialogOpen(false)} />

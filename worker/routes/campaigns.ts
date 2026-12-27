@@ -10,16 +10,19 @@ import {
   createCampaign,
   createHandout,
   deleteCampaign,
+  deleteCampaignCreature,
   deleteHandout,
   getCampaignCharacterSheetForMaster,
   getCampaignDetailForUser,
   getCampaignInviteInfo,
   joinCampaignByInvite,
+  listCampaignCreatures,
   listCampaignsForUser,
   removeCampaignMember,
   setMemberVisibility,
   updateCampaign,
   updateHandout,
+  upsertCampaignCreature,
 } from '../db/campaignRepository.ts';
 import type { Env } from '../env.ts';
 import { errorResponse, jsonResponse, verifyCsrfOrigin } from '../http.ts';
@@ -57,6 +60,12 @@ const UpdateHandoutSchema = z.object({
   content: z.string().max(MAX_HANDOUT_CONTENT_LENGTH).optional(),
   url: z.string().max(1200).nullable().optional(),
   isRevealed: z.boolean().optional(),
+});
+
+const UpsertCreatureSchema = z.object({
+  name: z.string().trim().min(1).max(120),
+  entry: z.record(z.string(), z.unknown()),
+  lore: z.record(z.string(), z.unknown()).nullable().optional(),
 });
 
 export async function handleCampaignRoutes(
@@ -232,6 +241,46 @@ export async function handleCampaignRoutes(
       }
       if (method === 'DELETE') {
         await deleteHandout(env.DB, campaignId, handoutId, session.user.id);
+        return jsonResponse({ ok: true });
+      }
+      return errorResponse(405, 'Método no permitido.');
+    }
+
+    // GET /api/campaigns/:id/creatures (solo Máster)
+    const creaturesListMatch = pathname.match(/^\/api\/campaigns\/([^/]+)\/creatures$/);
+    if (creaturesListMatch && method === 'GET') {
+      const campaignId = decodeURIComponent(creaturesListMatch[1]);
+      const creatures = await listCampaignCreatures(env.DB, campaignId, session.user.id);
+      return jsonResponse({ creatures });
+    }
+
+    // PUT | DELETE /api/campaigns/:id/creatures/:creatureId (solo Máster)
+    const creatureItemMatch = pathname.match(/^\/api\/campaigns\/([^/]+)\/creatures\/([^/]+)$/);
+    if (creatureItemMatch) {
+      const campaignId = decodeURIComponent(creatureItemMatch[1]);
+      const creatureId = decodeURIComponent(creatureItemMatch[2]);
+      if (method === 'PUT') {
+        let json: unknown;
+        try {
+          json = await request.json();
+        } catch {
+          return errorResponse(400, 'JSON inválido.');
+        }
+        const parsed = UpsertCreatureSchema.safeParse(json);
+        if (!parsed.success) {
+          return errorResponse(400, 'Datos de criatura inválidos.');
+        }
+        const creature = await upsertCampaignCreature(
+          env.DB,
+          campaignId,
+          creatureId,
+          session.user.id,
+          parsed.data,
+        );
+        return jsonResponse({ creature });
+      }
+      if (method === 'DELETE') {
+        await deleteCampaignCreature(env.DB, campaignId, creatureId, session.user.id);
         return jsonResponse({ ok: true });
       }
       return errorResponse(405, 'Método no permitido.');

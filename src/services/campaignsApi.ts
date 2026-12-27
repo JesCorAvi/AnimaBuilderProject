@@ -292,3 +292,47 @@ export async function deleteHandoutApi(campaignId: string, handoutId: string): P
     { method: 'DELETE' },
   );
 }
+
+export interface CampaignCreatureRecord {
+  id: string;
+  campaignId: string;
+  name: string;
+  entry: unknown;
+  lore: unknown | null;
+  updatedAt: string;
+}
+
+export async function listCampaignCreaturesApi(
+  campaignId: string,
+): Promise<CampaignCreatureRecord[]> {
+  const res = await requestJson<{ creatures: CampaignCreatureRecord[] }>(
+    `/api/campaigns/${encodeURIComponent(campaignId)}/creatures`,
+    { method: 'GET' },
+  );
+  return res.creatures ?? [];
+}
+
+export async function upsertCampaignCreatureApi(
+  campaignId: string,
+  creatureId: string,
+  input: { name: string; entry: unknown; lore?: unknown | null },
+): Promise<CampaignCreatureRecord> {
+  const res = await requestJson<{ creature: CampaignCreatureRecord }>(
+    `/api/campaigns/${encodeURIComponent(campaignId)}/creatures/${encodeURIComponent(creatureId)}`,
+    {
+      method: 'PUT',
+      body: JSON.stringify(input),
+    },
+  );
+  return res.creature;
+}
+
+export async function deleteCampaignCreatureApi(
+  campaignId: string,
+  creatureId: string,
+): Promise<void> {
+  await requestJson(
+    `/api/campaigns/${encodeURIComponent(campaignId)}/creatures/${encodeURIComponent(creatureId)}`,
+    { method: 'DELETE' },
+  );
+}

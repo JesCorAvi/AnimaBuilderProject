@@ -15,6 +15,7 @@ import {
   Plus,
   RefreshCw,
   ScrollText,
+  Shield,
   Trash2,
   UserMinus,
   Users,
@@ -36,6 +37,7 @@ import {
   type CampaignSummary,
   type HandoutType,
 } from '@/services/campaignsApi';
+import { CampaignBestiaryPanel, CampaignDjScreenPanel } from '@/ui/components/CampaignMasterTools';
 import { CampaignNotebooksPanel } from '@/ui/components/CampaignNotebooksPanel';
 import { RichTextEditor } from '@/ui/components/RichTextEditor';
 import { useCharacterStore } from '@/store/useCharacterStore';
@@ -124,6 +126,7 @@ export function CampaignsView() {
   const [savingHandout, setSavingHandout] = React.useState(false);
   const [confirmDeleteHandout, setConfirmDeleteHandout] = React.useState<CampaignHandout | null>(null);
   const [zoomImage, setZoomImage] = React.useState<{ url: string; title: string } | null>(null);
+  const [masterSubTab, setMasterSubTab] = React.useState<'general' | 'dj' | 'bestiario'>('general');
 
   const refreshList = React.useCallback(async () => {
     if (!authUser) return;
@@ -158,6 +161,7 @@ export function CampaignsView() {
   React.useEffect(() => {
     if (!authUser) return;
     if (activeCampaignId) {
+      setMasterSubTab('general');
       void refreshDetail(activeCampaignId);
     } else {
       setDetail(null);
@@ -450,8 +454,45 @@ export function CampaignsView() {
                   </Button>
                 </div>
               )}
+              {detail.role === 'master' && (
+                <div className="pt-2 mt-2 border-t border-border/70 flex items-center gap-1 overflow-x-auto" role="tablist" aria-label="Vistas de Máster">
+                  {(
+                    [
+                      ['general', 'Jugadores y Recursos'],
+                      ['dj', 'Pantalla del DJ'],
+                      ['bestiario', 'Bestiario de campaña'],
+                    ] as const
+                  ).map(([id, lbl]) => (
+                    <button
+                      key={id}
+                      type="button"
+                      role="tab"
+                      aria-selected={masterSubTab === id}
+                      onClick={() => setMasterSubTab(id)}
+                      className={`min-h-[34px] px-3 py-1 rounded-[2px] border text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1.5 ${
+                        masterSubTab === id
+                          ? 'border-primary bg-primary-solid text-primary-foreground font-semibold'
+                          : 'border-border-strong/60 bg-surface text-muted hover:text-foreground'
+                      }`}
+                    >
+                      {id === 'dj' && <Shield className="h-3.5 w-3.5" aria-hidden="true" />}
+                      {lbl}
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
 
+            {detail.role === 'master' && masterSubTab === 'dj' ? (
+              <CampaignDjScreenPanel
+                campaignId={detail.campaign.id}
+                members={detail.members}
+                onOpenSheet={(characterId) => void openMasterReadOnlySheet(detail.campaign.id, characterId)}
+              />
+            ) : detail.role === 'master' && masterSubTab === 'bestiario' ? (
+              <CampaignBestiaryPanel campaignId={detail.campaign.id} />
+            ) : (
+            <>
             {/* SECCIÓN JUGADORES Y PERSONAJES */}
             <AnimaPlate
               title={detail.role === 'master' ? 'Jugadores y Personajes' : 'Compañeros de grupo'}
@@ -741,6 +782,8 @@ export function CampaignsView() {
               campaignId={detail.campaign.id}
               isMaster={detail.role === 'master'}
             />
+            </>
+            )}
           </>
         )}
 
