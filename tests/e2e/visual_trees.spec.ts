@@ -16,28 +16,23 @@ test('árboles SVG interactivos (Ki, Némesis, Metamagia), Sheele y Elan poblado
   await page.getByRole('button', { name: /Ficha en blanco/i }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Principal' })).toBeVisible();
 
-  // 1. Verificar árbol SVG de Ki: nodo raíz -> clic -> inspector -> toggle lista -> desbloqueo
+  // 1. Verificar lista de habilidades del Ki y del Némesis (sin modo jerarquía/árbol)
   await navClick(page, 'Ki');
   await expect(page.locator('[data-tree-node="ki:Uso del Ki"]')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Árbol', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Lista', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Acercar árbol' })).toHaveCount(0);
   await page.locator('[data-tree-node="ki:Control del Ki"]').click();
   await expect(page.getByRole('heading', { level: 3, name: 'Control del Ki' })).toBeVisible();
   await expect(page.getByRole('button', { name: /Añadir Control del Ki/i })).toBeDisabled();
 
-  // Botón zoom y Ajustar
-  await page.getByRole('button', { name: 'Acercar árbol' }).click();
-  await page.getByRole('button', { name: 'Ajustar a pantalla' }).click();
-
-  // Toggle Vista Lista
-  await page.getByRole('button', { name: 'Lista', exact: true }).click();
-  await expect(page.locator('[data-tree-node="ki:Uso del Ki"]')).toHaveCount(0);
-  await page.getByRole('button', { name: 'Árbol', exact: true }).click();
-  await expect(page.locator('[data-tree-node="ki:Uso del Ki"]')).toBeVisible();
-
-  // Cambiar a árbol de Némesis (21 nodos incl. Inhumanidad / Zen)
+  // Cambiar a lista de Némesis (21 entradas incl. Inhumanidad / Zen, solo modo lista)
   await page.getByRole('button', { name: /Uso del Némesis/i }).click();
   await expect(page.locator('[data-tree-node="nemesis:Uso del Némesis"]')).toBeVisible();
   await expect(page.locator('[data-tree-node="nemesis:Inhumanidad"]')).toBeVisible();
   await expect(page.locator('[data-tree-node="nemesis:Zen"]')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Árbol', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Lista', exact: true })).toHaveCount(0);
 
   // 2. Verificar árbol SVG de Metamagia (68 esferas + inspector + zoom/fit + búsqueda)
   await navClick(page, 'Místicos');
