@@ -3,6 +3,7 @@ import { BookOpen, Download, FileSpreadsheet, Printer, ScrollText } from 'lucide
 import { ADVANTAGES_DATA, CORE_TABLES } from '@/data';
 import { STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
+import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import { CharacterNotebookPanel } from '@/ui/components/CharacterNotebookPanel';
 import { InventarioView } from '@/ui/components/InventarioView';
 import {
@@ -157,7 +158,7 @@ export function ResumenGeneralView({
                   </h2>
                   <p className="text-xs text-muted truncate">
                     {sheet.general.raza}
-                    {sheet.general.nephilim ? ` · ${sheet.general.nephilim}` : ''} — {computed.resumen.categoriasTexto} · Nv {computed.resumen.nivelTexto}
+                    {sheet.general.nephilim ? ` · ${sheet.general.nephilim}` : ''} — {formatCategoryAndLevel(computed)}
                   </p>
                 </div>
               </div>

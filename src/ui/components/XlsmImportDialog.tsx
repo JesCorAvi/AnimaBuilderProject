@@ -1,4 +1,5 @@
 import { AlertTriangle, CheckCircle2, FileSpreadsheet, ImageOff } from 'lucide-react';
+import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import type { XlsmImportResult } from '@/importers/xlsmImporter';
 import { isForbiddenImageScheme } from '@/ui/lib/portraitUrl';
 import { ModalDialog } from '@/ui/primitives/Dialog';
@@ -41,7 +42,7 @@ export function XlsmImportDialog({
               <p className="text-xs text-muted truncate">
                 {result.sheet.general.raza}
                 {result.sheet.general.nephilim ? ` · ${result.sheet.general.nephilim}` : ''} —{' '}
-                {result.computed.resumen.categoriasTexto} · Nivel {result.computed.resumen.nivelTexto}
+                {formatCategoryAndLevel(result.computed, 'Nivel')}
               </p>
               <div className="flex flex-wrap gap-1.5 mt-2">
                 <Badge variant="neutral">Versión: {result.detectedVersion}</Badge>

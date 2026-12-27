@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import {
   ArrowUpRight,
   Brain,
@@ -281,7 +282,7 @@ export function ModoPartidaView({
             Modo Partida
           </h1>
           <span className="font-display text-sm text-muted">
-            {computed.resumen.nombre} · {computed.resumen.categoriasTexto} Nv {computed.resumen.nivelTexto}
+            {computed.resumen.nombre} · {formatCategoryAndLevel(computed)}
           </span>
           <span className="text-[11px] text-muted tabular-nums">
             Turno <strong>{computed.char.turnoNatural.total}</strong> · Mov.{' '}

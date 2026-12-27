@@ -1,6 +1,7 @@
 import { Printer } from 'lucide-react';
 import { ADVANTAGES_DATA, MAGIC_DATA, PSYCHIC_DATA } from '@/data';
 import { DAMAGE_TYPE_KEYS, STAT_KEYS, type CharacterSheet, type ComputedCharacter } from '@/engine';
+import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { groupSecondarySkills } from '@/ui/lib/secondaryGroups';
 import { PortraitAvatar } from '@/ui/primitives/PortraitAvatar';
@@ -91,8 +92,7 @@ export function PrintSheetView({
             <h1 className="text-2xl font-bold tracking-tight">{computed.resumen.nombre}</h1>
             <p className="text-xs text-neutral-700">
               {sheet.general.raza}
-              {sheet.general.nephilim ? ` · ${sheet.general.nephilim}` : ''} — {computed.resumen.categoriasTexto} · Nivel{' '}
-              {computed.resumen.nivelTexto}
+              {sheet.general.nephilim ? ` · ${sheet.general.nephilim}` : ''} — {formatCategoryAndLevel(computed, 'Nivel')}
             </p>
             {sheet.general.jugador && (
               <p className="text-[11px] text-neutral-600">

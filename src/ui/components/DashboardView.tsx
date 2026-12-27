@@ -19,6 +19,7 @@ import { createBlankCharacter, type CharacterSheet } from '@/engine';
 import { importAnimaXlsm, type XlsmImportResult } from '@/importers/xlsmImporter';
 import type { CloudCharacterMeta } from '@/services/cloudApi';
 import { computeCached, useCharacterStore } from '@/store/useCharacterStore';
+import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import { pluralEs } from '@/ui/lib/formatSource';
 import { sanitizeCharacterPortraits } from '@/ui/lib/portraitUrl';
 import { PortraitAvatar } from '@/ui/primitives/PortraitAvatar';
@@ -95,7 +96,7 @@ function DashboardCharacterCard({
 
   const book = sheet ? getBookThemeForSheet(sheet) : 'core';
   const bandTitle = c
-    ? `${c.resumen.categoriasTexto} · Nv ${c.resumen.nivelTexto}`
+    ? formatCategoryAndLevel(c)
     : `${meta?.category ?? 'Novel'} · Nv ${meta?.level ?? 0}`;
   const isPublic = meta?.isPublic ?? false;
   const portraitUrl = sheet ? sheet.general.retratoDataUrl : (meta?.portraitUrl ?? '');

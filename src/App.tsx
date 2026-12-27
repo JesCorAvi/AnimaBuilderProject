@@ -31,6 +31,7 @@ import {
   Wand2,
 } from 'lucide-react';
 import { validateCharacterRules } from '@/engine';
+import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
 import {
   computeCached,
   selectActiveSheet,
@@ -365,7 +366,7 @@ export function App() {
                   {computed.resumen.nombre}
                 </span>
                 <span className="text-[11px] text-muted truncate hidden xl:inline">
-                  {activeSheet.general.raza} · {computed.resumen.categoriasTexto} · Nv {computed.resumen.nivelTexto}
+                  {activeSheet.general.raza} · {formatCategoryAndLevel(computed)}
                 </span>
               </div>
             )}
