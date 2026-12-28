@@ -620,12 +620,12 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     // Consultas Lote F — Lore de Gaïa (ámbito lore y todo)
     const loreCases: Array<{ query: string; expected: string[] }> = [
       { query: 'vigilia', expected: ['cosmologia-y-la-vigilia'] },
-      { query: 'imperio de abel', expected: ['el-imperio-de-abel-y-la-iglesia'] },
-      { query: 'wissenschaft', expected: ['organizaciones-secretas-de-gaia'] },
-      { query: 'samael', expected: ['organizaciones-secretas-de-gaia'] },
-      { query: 'varja', expected: ['alianza-azur-y-naciones-del-viejo-continente'] },
+      { query: 'imperio de abel', expected: ['el-imperio-de-abel-y-la-iglesia', 'abel'] },
+      { query: 'wissenschaft', expected: ['wissenschaft', 'organizaciones-secretas-de-gaia'] },
+      { query: 'samael', expected: ['samael', 'organizaciones-secretas-de-gaia'] },
+      { query: 'varja', expected: ['alianza-azur-y-naciones-del-viejo-continente', 'el-culto-a-las-estaciones'] },
       { query: 'eurakia', expected: ['eurakia-y-los-interregnos'] },
-      { query: 'wissenshaft', expected: ['organizaciones-secretas-de-gaia'] },
+      { query: 'wissenshaft', expected: ['wissenschaft', 'organizaciones-secretas-de-gaia'] },
       { query: 'vigila', expected: ['cosmologia-y-la-vigilia'] },
     ];
     for (const c of loreCases) {

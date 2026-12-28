@@ -61,4 +61,10 @@ lot: F
 La ausencia aparente de razas sobrenaturales y magia pública no significa que estén extintas: *Nephilim*, *Sylvain*, *Duk'zarist* y otras minorías viven camufladas bajo [[organizaciones-secretas-de-gaia|Samael]] o integradas en urbes cosmopolitas, mientras la **Inquisición** y el propio olvido colectivo sostienen el velo cotidiano impuesto tras el año `233`.
 :::
 
+## Índice de religiones, credos y panteones
+
+- **Religiones mayoritarias:** [[la-fe-cristiana|La Fe Cristiana]], [[lillium|Lillium]], [[shukyokami|Shukyokami]], [[credo-aityr|Credo Aityr]] ([[aityr-valdyr|Aityr Valdyr]], [[aityr-njordt|Aityr Njordt]], [[aityr-valhein|Aityr Valhein]]) y [[fe-enneath|La Fe Enneath]].
+- **Cultos de *Gaïa Vol. II*:** [[los-viejos-dioses-del-abismo|Los Viejos Dioses del Abismo]], [[culto-a-los-antiguos|Culto a los Antiguos]], [[los-cultos-corruptos|Los Cultos Corruptos]], [[el-culto-a-las-estaciones|El Culto a las Estaciones]] y [[tu-tam|Tu'tam]].
+- **Credos minoritarios e históricos:** [[hijos-de-judas|Hijos de Judas]], [[luminus-lacrimae|Luminus Lacrimae]], [[tenebrae-carmen|Tenebrae Carmen]], [[oposum|Oposium]], [[arium|Arium]], [[fe-aramense|La fe aramense]] y [[los-ascendidos|Culto a los Ascendidos]].
+
 Consulta [[el-imperio-de-abel-y-la-iglesia|El Imperio de Abel y la Iglesia]], [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur y Viejo Continente]] y [[eurakia-y-los-interregnos|Eurakia y los Interregnos]].
