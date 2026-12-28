@@ -1,13 +1,13 @@
 ---
 slug: la-mano-del-emperador
 title: "La Mano del Emperador"
-aliases: ["La Mano del Emperador", "La Mano", "Servicio de inteligencia imperial"]
+aliases: ["La Mano del Emperador", "La Mano", "Vértice de Palabras", "Servicio de inteligencia imperial"]
 namespace: lore
 category: organizaciones
 bookTheme: core
 coverage: breve
 priority: 52
-tldr: "Servicio de inteligencia y operaciones encubiertas del Sacro Santo Imperio de Abel. Emplea agentes infiltrados por toda Gaïa y la red sobrenatural Vértice de Palabras."
+tldr: "Servicio de inteligencia y operaciones encubiertas del Sacro Santo Imperio de Abel. Integra caballeros del Cuarto y Quinto Cielo junto a informadores civiles desde la corte hasta Varja, enlazados por el sistema sobrenatural Vértice de Palabras."
 infobox:
   tipo: "Servicio de inteligencia imperial"
   subsistema: "El Sacro Santo Imperio de Abel"
@@ -16,15 +16,26 @@ infobox:
     book: "Gaïa Vol. I"
     pages: "270"
     section: "La Mano del Emperador"
-  terminosClave: ["Vértice de Palabras", "Cuarto y Quinto Cielo", "Espionaje imperial"]
+  terminosClave: ["Cuarto y Quinto Cielo", "Vértice de Palabras", "Logias de Sólomon", "Espionaje imperial"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "270"
-    section: "La Mano del Emperador"
+    pages: "270, 284"
+    section: "La Mano del Emperador; Logias Perdidas"
 status: revisado
 lot: G3
 ---
 
-**La Mano del Emperador** es la agencia de espionaje y neutralización encubierta de [[abel|Abel]] (*Gaïa Vol. I*, p. 270). Nutre sus mandos con caballeros del Cuarto y Quinto Cielo de **[[orden-del-cielo|La Orden del Cielo]]**, pero también emplea civiles infiltrados —posaderos, cortesanas, viajeros— desde la corte imperial hasta *Varja*.
+**La Mano del Emperador** es el servicio de inteligencia del Sacro Santo Imperio de [[abel|Abel]] (*Gaïa Vol. I*, p. 270). Su cometido es doble: mantener al Emperador informado de todo acontecimiento relevante y **eliminar de manera encubierta** cualquier amenaza potencial contra el trono.
 
-Para transmitir informes instantáneos a larga distancia utiliza el sistema sobrenatural *Vértice de Palabras*.
+## Composición y alcance
+
+- **Núcleo marcial:** muchos de sus miembros proceden de los caballeros del **Cuarto y Quinto Cielo** de **[[orden-del-cielo|La Orden del Cielo]]**.
+- **Red de informadores civiles:** para cubrir todos los estratos sociales, incorpora agentes de lo más variado —desde posaderos hasta cortesanas— repartidos por toda *Gaïa*, desde la corte de [[abel|Abel]] hasta los confines orientales de *Varja* (*Gaïa Vol. I*, p. 270).
+
+## Comunicaciones y secretos
+
+- **Vértice de Palabras:** sistema sobrenatural de transmisión que permite a los agentes de La Mano enviar informes a gran velocidad de un punto a otro del mundo (*Gaïa Vol. I*, p. 270).
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Tanto la Emperatriz como los líderes de la Alianza Azur evitan verse asociados públicamente con hallazgos de las *Logias Perdidas* de *Sólomon*. En el Imperio, únicamente los cargos más altos de **La Mano del Emperador** (al igual que la cúpula de **[[les-jaeger|Les Jaeger]]** en Azur) supervisan de cerca las excavaciones y avances arqueológicos sobre esos restos (*Gaïa Vol. I*, p. 284).
+:::

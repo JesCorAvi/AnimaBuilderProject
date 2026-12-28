@@ -1,33 +1,43 @@
 ---
 slug: orden-de-yehudah
-title: "La Orden de Yehudah"
-aliases: ["Orden de Yehudah", "Yehudah", "Lughnasadh", "Círculos de poder"]
+title: La Orden de Yehudah
+aliases: [Orden de Yehudah, Yehudah, Lughnasadh, Círculos de poder, Nules]
 namespace: lore
 category: organizaciones
 bookTheme: arcana
 coverage: completo
 priority: 57
-tldr: "Antigua sociedad secreta de brujos e invocadores heredera del imperio de Yehudah. Defiende la supremacía de los dotados sobre los «nules» y se estructura en cinco círculos regidos por Azathoth."
+tldr: "Sociedad secreta de brujos e invocadores heredera del antiguo imperio de Yehudah. Defiende la supremacía de los dotados sobre los «nules», opera en cinco círculos de poder regidos por duelos formales y obedece al cónclave nómada de diez Azathoth."
 infobox:
-  tipo: "Sociedad secreta de hechiceros e invocadores"
-  subsistema: "Organizaciones ocultas"
-  lider: "Cónclave Azathoth"
+  tipo: Sociedad secreta de hechiceros e invocadores
+  subsistema: Organizaciones ocultas
+  origen: Togarini (heredera del imperio de Yehudah)
+  lider: Cónclave Azathoth (10 miembros)
   libroPrincipal:
-    book: "Gaïa Vol. I"
+    book: Gaïa Vol. I
     pages: "267"
     section: "La Orden de Yehudah"
-  terminosClave: ["Nules", "Círculos de poder", "Lughnasadh", "Azathoth", "Togarini"]
+  terminosClave: [Nules, Círculos de poder, Lughnasadh, Azathoth, Duelo formal, Togarini]
 references:
-  - book: "Gaïa Vol. I"
+  - book: Gaïa Vol. I
     pages: "267"
     section: "La Orden de Yehudah"
 status: revisado
-lot: G3
+lot: E3B
 ---
 
-**La Orden de Yehudah** aspira a restaurar el antiguo orden clasista del imperio de Yehudah, donde los usuarios de magia dominaban absolutamente a los no dotados (*nules*) (*Gaïa Vol. I*, p. 267). Tras caer contra el primer Emperador en [[togarini|Togarini]], volvió a crecer entre las sombras durante los últimos dos siglos.
+## Herencia histórica y objetivos
 
-## Estructura por círculos
-Se organiza en **cinco círculos de poder** (el quinto es el inferior y el primero el superior). Todo miembro puede ascender retando en duelo formal a un superior; si pierde, queda obligado a servirlo. Quienes no responden ante nadie salvo el primer círculo reciben el título de *Lughnasadh*. Su dirección suprema recae en el cónclave **[[azathoth|Azathoth]]**.
+**La Orden de Yehudah** es la heredera ideológica del antiguo imperio homónimo que dominó gran parte de la humanidad tras la caída de Sólomon (*Gaïa Vol. I*, p. 267). En aquella magnocracia los poseedores del Don eran alta nobleza con poder absoluto sobre los **«nules»** (no dotados), tratados casi como esclavos o animales.
 
-Es perseguida activamente por **[[la-inquisicion|La Inquisición]]**, odia a la **[[orden-de-magus|Orden de Magus]]** y es eliminada siempre que es posible por **[[los-hijos-del-dragon|Los Hijos del Dragón]]** (*Gaïa Vol. II*, p. 176).
+* **Resurgimiento y clandestinidad:** destruida por la llegada del Mesías, renació en la sombra y muchos de sus brujos lucharon junto a *Rah*. Poco después de la Guerra de Dios se alzó brevemente en [[togarini|Togarini]], pero la merma mágica causada por la Máquina de Rah permitió a [[zhorne-giovanni|Zhorne Giovanni]] derrotarla. Desde hace dos siglos crece sutilmente aguardando el momento de revelarse de nuevo; para el público es ya solo una leyenda, aunque [[la-inquisicion|la Inquisición]] la persigue implacablemente (ejecutando incluso a inocentes acusados de pertenecer a ella).
+* **Meta y métodos:** instaurar el dominio absoluto de los dotados. Profesan abierto desprecio hacia los no dotados y suelen actuar a través de **espíritus y criaturas atadas** para reducir riesgos propios. Buscan nodos mágicos, artefactos antiguos, saber místico perdido y nobleza menor dependiente de su ayuda, repartidos en múltiples bases ocultas de experimentación.
+
+## Estructura: los cinco círculos y *Azathoth*
+
+El estatus se rige estrictamente por el **poder personal**. Los dotados con el Don forman la verdadera élite, aunque también se respeta a invocadores no dotados excepcionalmente poderosos.
+
+* **Cinco Círculos de Poder:** del **5.º** (base) al **1.º** (cúpula previa a *Azathoth*). Cualquiera puede ascender **retando a un superior a combate formal**; si el aspirante pierde, queda obligado a servirle como agente sin derecho a volver a desafiarlo.
+* **Árbol de subordinación:** cada miembro admite un máximo de **`5` subordinados directos** (y estos, otros 5 cada uno).
+* **Lughnasadh:** miembros independientes que no sirven a nadie salvo a los designios directos del Primer Círculo.
+* **[[azathoth|Azathoth]]:** cónclave supremo de los **`10`** miembros más poderosos. Nómadas e imprevisibles (ni el Primer Círculo conoce sus paraderos ni dónde se reunirán); solo miembros del Primer Círculo pueden desafiarlos.
