@@ -1,11 +1,11 @@
 {
   "slug": "seline-luna",
   "statblockOrigin": "oficial",
-  "sourceNote": "Ficha oficial verificada de Dramatis Personae Vol. II, pp. 14–17 (en plenitud de poder).",
+  "sourceNote": "Ficha oficial verificada página a página contra Dramatis Personae Vol. II, pp. 14–17 (poder pleno; actualmente recuperándose en Corvinus). Historia (*) figura en cursiva en el PDF por longevidad.",
   "entry": {
     "id": "dp2-seline-luna",
     "nombre": "Seline Luna",
-    "subtitulo": "Señora de las Pesadillas · Antigua soberana de La Red Oscura",
+    "subtitulo": "Señora de las Pesadillas · Señora de los Espejos",
     "seccion": "seres_lqc",
     "subseccion": "Dramatis Personae Vol. II",
     "fuente": "Dramatis Personae Vol. II",
@@ -14,8 +14,8 @@
     "categoria": "Hechicero",
     "categoriaOriginal": "Hechicero",
     "tipoCriatura": "Entre Mundos (Espectro de La Vigilia)",
-    "gnosis": 30,
-    "claseTexto": "Entre Mundos 30/35",
+    "gnosis": 35,
+    "claseTexto": "Entre Mundos 30/35 (Espectro de La Vigilia)",
     "pv": 180,
     "pvTexto": "180",
     "acumulacionDano": false,
@@ -23,21 +23,21 @@
     "resistencias": { "RF": 105, "RM": 125, "RP": 115, "RV": 105, "RE": 105 },
     "turno": 150,
     "turnoTexto": "150 Natural",
-    "ha": null,
-    "haTexto": "— (combatiente mágica)",
+    "ha": 0,
+    "haTexto": "— (lanzadora pura)",
     "hd": 200,
     "hdTipo": "Esquiva",
     "hdTexto": "200 Esquiva en forma de gato calicó",
-    "armasTexto": "Anillo Lunar (+5 ACT; +10 en luna llena o nueva)",
+    "armasTexto": "Anillo Lunar (Vetala: +5 ACT, +10 en luna llena o luna nueva)",
     "danoTexto": "—",
     "taTexto": "Ninguna (solo dañable por energía)",
     "magia": {
       "act": 200,
-      "actTexto": "200 (×3 reg. en zonas oscuras)",
+      "actTexto": "200 (100 en forma de gato; +5/+10 Anillo Lunar)",
       "zeon": 2200,
       "proyeccionMagica": 310,
-      "proyeccionMagicaTexto": "310",
-      "nivelMagiaTexto": "90 Oscuridad (90 Umbral), 80 Ilusión (80 Sueños), 30 conjuros escogidos",
+      "proyeccionMagicaTexto": "310 (+30/+20/+10 en enfrentadas por Precognición)",
+      "nivelMagiaTexto": "90 Oscuridad (90 Umbral), 80 Ilusión (80 Sueños), 30 niveles escogidos",
       "convocatoria": {}
     },
     "psiquicos": null,
@@ -49,11 +49,15 @@
       "Características Anímicas Sobrenaturales"
     ],
     "poderes": [
-      "Metamorfismo (gato calicó: ACT mitad, Esquiva 200) · Ojo de la Luna (observación ilimitada bajo luz lunar; detectable por Gnosis 35+)",
-      "Resistencia Sobrenatural (solo dañable por energía) · Precognición (+30 controles enfrentados; +20 Gnosis 30; +10 Gnosis 35)",
-      "Pseudo Señora de las Pesadillas (Gnosis 35 en lugares de miedo): Barrera Existencial, Señora de los Sueños, Señora del Miedo, Regeneración Superior ×3, Miedo Cardinal Umbra"
+      "Ver lo Sobrenatural · Resistencia Sobrenatural (solo dañable por energía)",
+      "Metamorfismo (Limitado): gato calicó a voluntad (equipo desaparece, ACT/2, Esquiva 200)",
+      "Ojo de la Luna: observa a distancia ilimitada cualquier punto iluminado por la luna en Gaïa o La Vigilia (invulnerable; solo detectable por Gnosis 35+)",
+      "Precognición (heredada de su muerte origen): ~1 min al futuro; en enfrentadas +30 normales, +20 vs Gnosis 30 (+15 Natura), +10 vs Gnosis 35 (+20 Natura), 0 superiores",
+      "Pseudo Señora de las Pesadillas (en zonas cargadas de miedo, Gnosis 35): Barrera Existencial (al llegar ≤0 PV queda en 0, se quiebra como cristal y reaparece a 50 m el turno sig.); Señora de los Sueños (objetos presencia 40/50/60 en 1/5/20 asaltos; 60 directo a pleno dominio); Señora del Miedo (siente mayor temor de seres que sueñen < nivel); Regeneración Superior de Magia (3x Zeón en oscuridad; 4x pleno dominio); Miedo Cardinal Umbra (equivalente al don de Erebus)",
+      "Antiguos Lobos Fantasma (ambos vivos sin ella saberlo): Murn (Nv 10 Sombra) y Hors (Nv 10 Guerrero Acróbata, ahora con Malekith)",
+      "Anillo Lunar (Vetala, piedra lunar): +5 ACT (+10 en luna llena o nueva)"
     ],
-    "especial": "Ficha en plenitud de poder; reside en la isla de Corvinus tras perder La Red Oscura ante Malekith.",
+    "especial": "Antigua señora de La Red Oscura (>50 Hilos; aún quedan >20 libres como La Calle 33, El Circo Milloneti y La Montaña Embrujada). Reside actualmente en Corvinus tras ser liberada de Galael.",
     "tamanoTexto": "18",
     "regeneracionTexto": "2",
     "movimientoTexto": "10",
@@ -63,7 +67,7 @@
       { "nombre": "Advertir", "nombreOriginal": "Advertir", "valor": 145, "nota": "" },
       { "nombre": "Buscar", "nombreOriginal": "Buscar", "valor": 135, "nota": "" },
       { "nombre": "Animales", "nombreOriginal": "Animales", "valor": 60, "nota": "" },
-      { "nombre": "Historia", "nombreOriginal": "Historia", "valor": 95, "nota": "" },
+      { "nombre": "Historia", "nombreOriginal": "Historia", "valor": 95, "nota": "*" },
       { "nombre": "Medicina", "nombreOriginal": "Medicina", "valor": 50, "nota": "" },
       { "nombre": "Memorizar", "nombreOriginal": "Memorizar", "valor": 115, "nota": "" },
       { "nombre": "Navegación", "nombreOriginal": "Navegación", "valor": 90, "nota": "" },
@@ -80,7 +84,7 @@
       { "nombre": "Música", "nombreOriginal": "Música", "valor": 105, "nota": "" },
       { "nombre": "Trucos de Manos", "nombreOriginal": "T. Manos", "valor": 110, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae Vol. II, pp. 14–17 (plenitud de poder).",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae Vol. II, pp. 14–17. (*): Historia figura en cursiva por su longevidad. Los valores reflejan su plenitud de poder; actualmente es ligeramente inferior.",
     "formatoOrigen": "completo"
   }
 }

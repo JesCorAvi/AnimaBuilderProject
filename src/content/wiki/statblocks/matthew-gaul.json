@@ -1,11 +1,11 @@
 {
   "slug": "matthew-gaul",
   "statblockOrigin": "oficial",
-  "sourceNote": "Ficha oficial verificada de Dramatis Personae Vol. II, pp. 18–22 (Anima Project Studio © 2005–2020).",
+  "sourceNote": "Ficha oficial verificada página a página contra Dramatis Personae Vol. II, pp. 18–22. Logias Perdidas (*) figura en cursiva (acceso a bancos de datos de Sólomon por Sangre Antigua; no permite crear diseños nuevos).",
   "entry": {
     "id": "dp2-matthew-gaul",
     "nombre": "Matthew Gaul",
-    "subtitulo": "Arconte Supremo de la Alianza Azur",
+    "subtitulo": "Arconte Supremo de Togarini · Líder de la Alianza Azur",
     "seccion": "arquetipos_core",
     "subseccion": "Dramatis Personae Vol. II",
     "fuente": "Dramatis Personae Vol. II",
@@ -13,9 +13,9 @@
     "nivel": 12,
     "categoria": "Warlock",
     "categoriaOriginal": "Warlock",
-    "tipoCriatura": "Natural (Humano)",
+    "tipoCriatura": "Natural (Humano, Sangre Antigua Primus Imperator)",
     "gnosis": 15,
-    "claseTexto": "Natural (Natura 15 · Sangre Antigua: Primus Imperator)",
+    "claseTexto": "Natural (Natura 15 · Primus Imperator, +3 ajuste nivel por ventaja)",
     "pv": 230,
     "pvTexto": "230",
     "acumulacionDano": false,
@@ -28,16 +28,16 @@
     "hd": 305,
     "hdTipo": "Parada",
     "hdTexto": "305 Primum (Alabarda +20), 335 Roma",
-    "armasTexto": "Primum (Alabarda/Lanza/Vara +20), Roma: El Manto del Emperador (Escudo corporal +20 / Hacha +10), drones Rómulo y Remo",
+    "armasTexto": "Primum (Vara/Lanza/Alabarda +20 ENE, 3 piezas metal negro) y Roma: El Manto del Emperador (Escudo corporal +20 ENE / Hacha de guerra +10 sin FUE)",
     "danoTexto": "130 Primum (Alabarda +20), 100 Roma",
-    "taTexto": "Armadura de Árbitro: Gainum (Semicompleta +15): FIL 7 CON 7 PEN 7 CAL 5 ELE 3 FRI 4 ENE 5 (Llevar Armadura 70)",
+    "taTexto": "Armadura de Árbitro Gainum (Semicompleta +15): FIL 7 CON 7 PEN 7 CAL 5 ELE 3 FRI 4 ENE 5 (Llevar Armadura 70)",
     "magia": {
       "act": 150,
       "actTexto": "150 (170 a través de Primum)",
       "zeon": 1175,
       "proyeccionMagica": 250,
-      "proyeccionMagicaTexto": "250 Ofensiva (+20 con Primum)",
-      "nivelMagiaTexto": "80 Destrucción, 70 Oscuridad",
+      "proyeccionMagicaTexto": "250 Ofensiva (+20 con Primum; PM como ataque)",
+      "nivelMagiaTexto": "80 Destrucción, 70 Oscuridad (Nepranum; fórmulas matemáticas)",
       "convocatoria": {}
     },
     "psiquicos": null,
@@ -45,16 +45,20 @@
       "kiTexto": "Ki Genérico: 61 (FUE 8, DES 12, AGI 9, CON 8, POD 14, VOL 10)",
       "acumulacionesTexto": "FUE 1, DES 2, AGI 1, CON 1, POD 2, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición del Ki, Extrusión de Presencia, Armadura de Energía, Extensión del aura al arma, Velocidad Incrementada, Uso de la energía necesaria, Eliminación de penalizadores, Dominio Físico, Control de la Edad.",
-      "tecnicasTexto": "Solomon Imperus: Protocolo Ofensivo 01: Pilum (Nv 1, 30 CM, DES 3 AGI 2 POD 3, +40 Ataque, +50 Turno)."
+      "tecnicasTexto": "Solomon Imperus (árbol ligado a Sangre Antigua, al menos 3 técnicas más por despertar): Protocolo Ofensivo 01: Pilum (Nv 1, 30 CM, DES 3/AGI 2/POD 3, Red. Ki 2, req. Sangre Antigua, Acción Ataque: +40 HA, +50 Turno)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
-      "Sangre Antigua: Primus Imperator (descendiente de Andromalius; +3 ajuste de nivel, acceso a Primum, Roma y drones Rómulo y Remo)",
-      "Armadura de Árbitro Gainum (El Juez): Armadura Magus (1.200 Zeón, +30 Reg.), Equilibrio (mitad penalizadores), Soporte (+5 derribo), Poderes de Árbitro (Motum, Opugnis, Credo, Judicium)",
-      "Elan: Jedah 50, Noah 40, Barakiel 50",
-      "Ventajas/Desventajas: Don, Sangre Antigua, Uso de Armadura, Inutilidad Somática, Vulnerable al Dolor, Fobia Grave (tormentas/rayos), Obligación Oral"
+      "Sangre Antigua: Primus Imperator (2 PC, +3 ajuste nivel, req. humano con suma atributos ≥ 75): autoridad y control sobre tecnología de Sólomon",
+      "Elan: Jedah 50 (Don de la Política, Afinidad Oscura, El Poder del Conocimiento); Noah 40 (Resistente, Inhumano, Ignorar Penalizadores); Barakiel 50 (Estética, Atrayente, Saber de la Ciencia)",
+      "Armadura de Árbitro: Gainum / El Juez (Semicompleta +15): Armadura Magus (pila 1.200 Zeón, +30 Reg. Zeónica), Equilibrio (CdU 3: reduce penalizadores de combate/adicionales a la mitad redondeo arriba de 5 en 5, no sorpresa), Soporte (CdU 1: +5 contra derribo), Máscara (+80 RM/RP identidad; no la usa)",
+      "Poderes de Alto Árbitro (subordinados voluntarios ≤ nivel; no marionetas ni gólems): Motum (1 km, 3 puntos, 1 Ki o 5 Zeón/5 asaltos), Opugnis (+30 acción of., 5 Ki o 50 Zeón), Credo (pasivo, +10 combate 1 km), Judicium (orden absoluta incl. suicida; RM/RP 120 solo si Gnosis ≥ Natura + 5)",
+      "Primum (cetro de Andromalius, Vara/Lanza/Alabarda +20 ENE): Potenciador Mágico (CdU 2: +20 ACT, +20 PM), Cambiante (CdU 1: 1 turno), Área (CdU 1: 20 m frontales), Maximizar Reservas (CdU 1: mitad Ki ofensivo), Memoria Gnóstica (CdU 4: +30 defensa tras 3 asaltos analizando cada ataque/grado sobrenatural), Vinculada (RF 120 o mitad fracaso eléctrico), D.E.U.S-ex-IMPERATOR (CdU 5 Ritual: llave al satélite Gravestone y armas Sólomon; faltan las 13 claves perdidas)",
+      "Roma: El Manto del Emperador (Escudo corporal +20 ENE / Hacha de guerra +10 sin FUE; no ataca y defiende mismo asalto): Fibra Viva (10 m agarrar, sin presa), Reserva de Oxígeno (30 min), Conexión Sináptica, Defensa Automática (HD 280 sin pen. entorno salvo def. adic.; Adv./Det. Ki 320), Impoluta, Ignífuga, Vinculada",
+      "Rómulo y Remo (drones autónomos de nanomáquinas, Mov. 10, TA 8/ENE 4, 50 daño para romper, reg. 1 h si Gaul vive): Láser Sobrenatural (HA 280, 500 m, CAL 120 ENE, -4 TA) o Barrido (HA 250, 10 objetivos en 100 m); Esquiva 280",
+      "Ventajas/Desventajas: Don, Sangre Antigua, Uso de Armadura, Inutilidad Somática, Vulnerable al Dolor, Fobia Grave (tormentas/rayos por nanomáquinas), Obligación Oral"
     ],
-    "especial": "Se proclamó Arconte Supremo de Togarini y fundó la Alianza Azur durante la Ruptura de los Cielos.",
+    "especial": "Último descendiente ignorado del Emperador Andromalius. Especial: Proyección Mágica como Ataque. Vulnerable al Dolor + Eliminación de penalizadores solo quita la mitad eliminable (CB 19/06/2020).",
     "tamanoTexto": "16",
     "regeneracionTexto": "2",
     "movimientoTexto": "9 (8)",
@@ -62,12 +66,12 @@
     "habilidadesSecundarias": [
       { "nombre": "Atletismo", "nombreOriginal": "Atletismo", "valor": 45, "nota": "" },
       { "nombre": "Montar", "nombreOriginal": "Montar", "valor": 65, "nota": "" },
-      { "nombre": "Nadar", "nombreOriginal": "Nadar", "valor": 45, "nota": "40 con armadura" },
+      { "nombre": "Nadar", "nombreOriginal": "Nadar", "valor": 45, "nota": "40 arm." },
       { "nombre": "Frialdad", "nombreOriginal": "Frialdad", "valor": 90, "nota": "" },
       { "nombre": "Advertir", "nombreOriginal": "Advertir", "valor": 100, "nota": "" },
       { "nombre": "Buscar", "nombreOriginal": "Buscar", "valor": 100, "nota": "" },
       { "nombre": "Ciencia", "nombreOriginal": "Ciencia", "valor": 180, "nota": "" },
-      { "nombre": "Logias Perdidas", "nombreOriginal": "Logias Perdidas", "valor": 240, "nota": "Solo reconocer/reparar" },
+      { "nombre": "Logias Perdidas", "nombreOriginal": "Logias Perdidas", "valor": 240, "nota": "*" },
       { "nombre": "Historia", "nombreOriginal": "Historia", "valor": 130, "nota": "" },
       { "nombre": "Memorizar", "nombreOriginal": "Memorizar", "valor": 125, "nota": "" },
       { "nombre": "Ocultismo", "nombreOriginal": "Ocultismo", "valor": 130, "nota": "" },
@@ -80,7 +84,7 @@
       { "nombre": "Disfraz", "nombreOriginal": "Disfraz", "valor": 65, "nota": "" },
       { "nombre": "Detección del Ki", "nombreOriginal": "Detección del Ki", "valor": 170, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae Vol. II, pp. 18–22.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae Vol. II, pp. 18–22. (*): Logias Perdidas figura en cursiva por Sangre Antigua (solo reconocer/reparar bancos de datos de Sólomon, no crear). Valores entre paréntesis: con armadura de Árbitro.",
     "formatoOrigen": "completo"
   }
 }
