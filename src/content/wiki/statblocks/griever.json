@@ -28,23 +28,24 @@
     "hd": 270,
     "hdTipo": "Parada",
     "hdTexto": "270 Mandoble +10, 260 Pankration",
-    "armasTexto": "Mandoble +10",
+    "armasTexto": "Mandoble +10 (no sobrenatural)",
     "danoTexto": "160 Mandoble +10, 50 Pankration",
-    "taTexto": "Septimus Induviae (Gabardina +10): FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 4 ENE 2 (Llevar Armadura 130)",
+    "taTexto": "Septimus Induviae (Gabardina +10 no sobrenatural): FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 4 ENE 2 (Llevar Armadura 130)",
     "magia": null,
     "psiquicos": null,
     "ki": {
       "kiTexto": "Ki Genérico: 64 (CM 150)",
       "acumulacionesTexto": "FUE 2, DES 2, AGI 1, CON 2, POD 1, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Inhumanidad.",
-      "tecnicasTexto": "Ninguna."
+      "tecnicasTexto": "Ninguna (confirmado en El Círculo de Bardos: no posee técnicas de Ki; suple su ausencia con maniobras de combate con cansancio con nombre propio, como «Cicatriz» o «Fin del mundo»)."
     },
     "habilidadesEsenciales": ["Inhumanidad"],
     "poderes": [
       "Ventajas: Maestro marcial, Al límite, Infatigable",
-      "Habilidades naturales: Tabla de área, Tabla de ataque encadenado, Tabla de defensa contra proyectiles, Tabla de sujeción, Tabla de crítico incrementado, Guardaespaldas, Arma distinta, Ars Magnus: Ataque Final, Pankration (Avanzado)"
+      "Habilidades naturales: Tabla de área, Tabla de ataque encadenado, Tabla de defensa contra proyectiles, Tabla de sujeción, Tabla de crítico incrementado, Guardaespaldas, Arma distinta, Ars Magnus: Ataque Final, Pankration (Avanzado)",
+      "Equipo notable (El Círculo de Bardos): rechaza depender de artefactos sobrenaturales; solo lleva un anillo de resistencias que le «coló» Elisabetta"
     ],
-    "especial": "Hijo de Baphomet y guardián personal de la Emperatriz Elisabetta Barbados.",
+    "especial": "Nombre real: Jonathan Grimm · Abel · 38 años · Asher · 2,35 m · 142 kg · Aprecia: el Imperio · Detesta: fallar. Hijo de Baphomet y guardián personal de Elisabetta Barbados.",
     "tamanoTexto": "21",
     "regeneracionTexto": "3",
     "movimientoTexto": "7",
@@ -62,7 +63,7 @@
       { "nombre": "Resistir el dolor", "nombreOriginal": "Resistir el dolor", "valor": 120, "nota": "" },
       { "nombre": "Trucos de manos", "nombreOriginal": "Trucos de manos", "valor": 105, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae, pp. 18–19.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae, pp. 18–19 (el PDF lista exactamente 11 habilidades secundarias y «Técnicas: Ninguna»).",
     "formatoOrigen": "completo"
   }
 }

@@ -45,16 +45,16 @@
       "kiTexto": "Ki Genérico: 79 (CM 170)",
       "acumulacionesTexto": "FUE 2, DES 2, AGI 1, CON 2, POD 2, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma.",
-      "tecnicasTexto": "Ignis."
+      "tecnicasTexto": "Estilo Ignis (Core Exxet, p. 113; atadura elemental al fuego; DP1 no especifica técnicas individuales)."
     },
     "habilidadesEsenciales": ["Inhumanidad"],
     "poderes": [
-      "Canal al Infierno (+2 nivel): recupera 10 Zeón y 1 Ki/asalto fuera de lugares sagrados; Ojos Infernales",
-      "Alto Árbitro (subordinados voluntarios, radio 1 km): Motum (1 Ki/5 Zeón cada 5 asaltos), Opugnis (+30 a 1 ataque, 5 Ki/50 Zeón), Credo (+10 combate en grupo concentrado), Términus (detonar subordinado como Mina de Fuego 4×Presencia, 5 Ki/50 Zeón)",
-      "Ventajas/Desventajas: Difícil de matar, Sentido del Combate, Fobia",
+      "Canal al Infierno (mod. de nivel +2): Canal de Poder Ilimitado (recupera 10 Zeón y 1 Ki/asalto fuera de lugares sagrados o con energía positiva); Ojos Infernales (percibe fuerzas mágicas y seres espirituales)",
+      "Alto Árbitro (solo subordinados voluntarios que lo acepten como superior, armadura/máscara puestas): Motum (1 km, 1 Ki o 5 Zeón / 5 asaltos: señala hasta 3 posiciones); Opugnis (5 Ki o 50 Zeón: +30 a 1 ataque); Credo (1 km, concentración: +10 acciones de combate); Términus (5 Ki o 50 Zeón: detona un subordinado como Mina de Fuego con valor zeónico 4×Presencia)",
+      "Ventajas/Desventajas: Difícil de matar, Sentido del Combate, Fobia (grave)",
       "Habilidades naturales: Tabla de Área, Ars Magnus Magnum: Liberación de Poder"
     ],
-    "especial": "Comanda oficialmente las órdenes de caballería de Bellafonte; busca Logias de Sólomon en secreto para Gaul.",
+    "especial": "Nombre real desconocido · 33 años · Tayahar · 2,53 m · 164 kg · Aprecia: estar por encima de los demás · Detesta: la traición. Comanda las órdenes de caballería de Bellafonte (incl. Hermanos de la Alianza); busca Logias de Sólomon en secreto para Gaul.",
     "tamanoTexto": "25",
     "regeneracionTexto": "5",
     "movimientoTexto": "6/8",
@@ -74,7 +74,7 @@
       { "nombre": "Proezas de fuerza", "nombreOriginal": "Proezas de fuerza", "valor": 180, "nota": "" },
       { "nombre": "Resistir el dolor", "nombreOriginal": "Resistir el dolor", "valor": 100, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae, pp. 29–30.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae, pp. 29–30 (el PDF lista exactamente 13 habilidades secundarias).",
     "formatoOrigen": "completo"
   }
 }

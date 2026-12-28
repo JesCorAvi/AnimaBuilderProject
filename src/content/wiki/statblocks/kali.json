@@ -1,6 +1,7 @@
 {
   "slug": "kali",
-  "sourceNote": "Ficha oficial transcrita y verificada de Dramatis Personae, p. 6 (Anima Project Studio / Edge Entertainment).",
+  "statblockOrigin": "oficial",
+  "sourceNote": "Ficha oficial transcrita y verificada de Dramatis Personae, pp. 6–7 (Anima Project Studio / Edge Entertainment).",
   "entry": {
     "id": "dp1-kali",
     "nombre": "Kali",
@@ -51,14 +52,14 @@
       "kiTexto": "Ki Genérico: 57 (CM 290)",
       "acumulacionesTexto": "FUE 1, DES 2, AGI 2, CON 1, POD 2, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Eliminación de peso, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Ocultación del Ki, Falsa muerte, Inhumanidad.",
-      "tecnicasTexto": "Salto de Sombras, Hija de la Luna, Sinalma, Festival de las Cuatro Estaciones."
+      "tecnicasTexto": "Salto de Sombras, Hija de la Luna, Sinalma, Festival de las Cuatro Estaciones (DP1 no desglosa costes/efectos individuales; según El Círculo de Bardos posee la versión oficial de 40 CM como «hueco» previo para la técnica ancestral verdadera)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas: Sentidos Agudos, Ambidestría, Maestro Marcial 1",
       "Habilidades naturales: Aikido (Avanzado), Selene (Base), Tabla de Selene"
     ],
-    "especial": "Domina cuatro técnicas ancestrales originales de Selene (Salto de Sombras, Hija de la Luna, Sinalma y Festival de las Cuatro Estaciones).",
+    "especial": "Nombre real: Kali Ul Del Serendis · Isla de Selene · 20 años · Vildiana con sangre Sylvain · 1,74 m · 41 kg · Hobbies: coleccionar pañuelos · Aprecia: colgante regalo de Celia · Detesta: fallarle a su madre. Hija de Alaxa; domina cuatro técnicas ancestrales de Selene.",
     "tamanoTexto": "12",
     "regeneracionTexto": "2",
     "movimientoTexto": "13",

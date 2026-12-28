@@ -28,7 +28,7 @@
     "hd": 210,
     "hdTipo": "Parada",
     "hdTexto": "210 Angelus (Bastarda +20), 210 Katana +10",
-    "armasTexto": "Angelus (Bastarda +20), Katana +10",
+    "armasTexto": "Angelus (Bastarda +20; Legislador), Katana +10",
     "danoTexto": "130 Angelus (Bastarda +20) / 90 Katana +10",
     "taTexto": "Ninguna (Llevar Armadura 75)",
     "magia": null,
@@ -37,15 +37,15 @@
       "kiTexto": "Ki Genérico: 75 (CM 180)",
       "acumulacionesTexto": "FUE 1, DES 2, AGI 2, CON 1, POD 2, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Extrusión de presencia, Extensión del aura al arma, Velocidad incrementada, Uso de la energía necesaria, Ocultación del Ki.",
-      "tecnicasTexto": "Last Song."
+      "tecnicasTexto": "Last Song (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
-      "Elan 50 con Mikael, Uriel, Jedah, Gabriel, Noah, Rafael, Erebus, Azrael, Barakiel, Eriol y Meseguis",
+      "Elan 50 con once entidades: Mikael 50, Uriel 50, Jedah 50, Gabriel 50, Noah 50, Rafael 50, Erebus 50, Azrael 50, Barakiel 50, Eriol 50, Meseguis 50",
       "Ventajas: Ver lo Sobrenatural, Encanto, Afortunado, Maestro Marcial",
       "Habilidades naturales: Tabla de Arma mixta (Katana)"
     ],
-    "especial": "Emperatriz del Sacro Santo Imperio de Abel que viaja de incógnito como Anna Never; posee una de las mayores Gnosis humanas conocidas.",
+    "especial": "Nombre real: Elisabetta Barbados · 13 años · Aionense · 1,38 m · 38 kg · Hobbies: viajar de incógnito · Aprecia: demasiadas cosas · Detesta: su incapacidad para cambiar las cosas. Una de las mayores Gnosis humanas conocidas; dispone en secreto de un círculo de hechiceros leales.",
     "tamanoTexto": "11",
     "regeneracionTexto": "1",
     "movimientoTexto": "11",
@@ -87,7 +87,7 @@
       { "nombre": "Detección del Ki", "nombreOriginal": "Detección del Ki", "valor": 150, "nota": "" },
       { "nombre": "Ocultación del Ki", "nombreOriginal": "Ocultación del Ki", "valor": 125, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae, pp. 10–11.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae, pp. 10–11 (35 habilidades secundarias exactas). Elan 50 con 11 Beryls y Shajads; porta uno de los Legisladores activos (Prometheus Exxet, p. 92).",
     "formatoOrigen": "completo"
   }
 }
