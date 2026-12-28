@@ -9,6 +9,7 @@ import {
   getAlphaBucket,
   getAlphaBucket6,
   WikiArticleSearchDocSchema,
+  WikiBacklinksMapSchema,
   WikiChunkSchema,
   WikiFrontmatterSchema,
   WikiManifestSchema,
@@ -331,6 +332,9 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     expect(fs.existsSync(combateChunkPath)).toBe(true);
 
     const manifest = WikiManifestSchema.parse(JSON.parse(fs.readFileSync(manifestPath, 'utf-8')));
+    const backlinksPath = path.join(GENERATED_DIR, 'backlinks.json');
+    expect(fs.existsSync(backlinksPath)).toBe(true);
+    const backlinks = WikiBacklinksMapSchema.parse(JSON.parse(fs.readFileSync(backlinksPath, 'utf-8')));
     expect(manifest.version).toBe(2);
     expect(manifest.totalArticles).toBeGreaterThanOrEqual(69);
     expect(manifest.countsByNamespace.campana).toBe(0);
@@ -338,9 +342,9 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     expect(manifest.previews.presa?.hasAuthorFaq).toBe(true);
     expect(manifest.previews.kali?.hasStatblock).toBe(true);
     expect(manifest.previews.nascal?.hasStatblock).toBe(true);
-    expect((manifest.backlinks.presa ?? []).length).toBeGreaterThanOrEqual(1);
-    expect((manifest.backlinks.kali ?? []).length).toBeGreaterThanOrEqual(1);
-    expect((manifest.backlinks.nascal ?? []).length).toBeGreaterThanOrEqual(1);
+    expect((backlinks.presa ?? []).length).toBeGreaterThanOrEqual(1);
+    expect((backlinks.kali ?? []).length).toBeGreaterThanOrEqual(1);
+    expect((backlinks.nascal ?? []).length).toBeGreaterThanOrEqual(1);
     expect(getAlphaBucket('abel')).toBe('a-f');
     expect(getAlphaBucket('kali')).toBe('g-m');
     expect(getAlphaBucket('nascal')).toBe('n-z');
@@ -424,14 +428,14 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
         (a) => a.slug === 'nascal' && a.bestiaryRefId === 'ext-ser-nascal-maestro-marionetista',
       ),
     ).toBe(true);
-    expect((manifest.backlinks['estados-alterados'] ?? []).length).toBeGreaterThanOrEqual(2);
-    expect((manifest.backlinks['caracteristicas-y-resistencias'] ?? []).length).toBeGreaterThanOrEqual(3);
-    expect((manifest.backlinks['fundamentos-de-la-magia'] ?? []).length).toBeGreaterThanOrEqual(3);
-    expect((manifest.backlinks['fundamentos-del-ki'] ?? []).length).toBeGreaterThanOrEqual(4);
-    expect((manifest.backlinks['fundamentos-psiquicos'] ?? []).length).toBeGreaterThanOrEqual(2);
-    expect((manifest.backlinks['fundamentos-de-artefactos'] ?? []).length).toBeGreaterThanOrEqual(2);
-    expect((manifest.backlinks['gnosis-y-natura'] ?? []).length).toBeGreaterThanOrEqual(3);
-    expect((manifest.backlinks['cosmologia-y-la-vigilia'] ?? []).length).toBeGreaterThanOrEqual(3);
+    expect((backlinks['estados-alterados'] ?? []).length).toBeGreaterThanOrEqual(2);
+    expect((backlinks['caracteristicas-y-resistencias'] ?? []).length).toBeGreaterThanOrEqual(3);
+    expect((backlinks['fundamentos-de-la-magia'] ?? []).length).toBeGreaterThanOrEqual(3);
+    expect((backlinks['fundamentos-del-ki'] ?? []).length).toBeGreaterThanOrEqual(4);
+    expect((backlinks['fundamentos-psiquicos'] ?? []).length).toBeGreaterThanOrEqual(2);
+    expect((backlinks['fundamentos-de-artefactos'] ?? []).length).toBeGreaterThanOrEqual(2);
+    expect((backlinks['gnosis-y-natura'] ?? []).length).toBeGreaterThanOrEqual(3);
+    expect((backlinks['cosmologia-y-la-vigilia'] ?? []).length).toBeGreaterThanOrEqual(3);
 
     const combateChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(combateChunkPath, 'utf-8')),

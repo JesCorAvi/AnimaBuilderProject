@@ -111,11 +111,13 @@ function buildLoaderTs(chunkIds: string[]): string {
   return `/* eslint-disable */
 // Archivo generado automáticamente por scripts/build_wiki.ts. NO editar a mano.
 import {
+  WikiBacklinksMapSchema,
   WikiChunkSchema,
   WikiManifestSchema,
   WikiQuickTablesMapSchema,
   type WikiArticle,
   type WikiArticleSearchDoc,
+  type WikiBacklinksMap,
   type WikiChunk,
   type WikiManifest,
   type WikiQuickTablesMap,
@@ -134,6 +136,9 @@ let manifestPromise: Promise<WikiManifest> | null = null;
 
 let quickTablesCache: WikiQuickTablesMap | null = null;
 let quickTablesPromise: Promise<WikiQuickTablesMap> | null = null;
+
+let backlinksCache: WikiBacklinksMap | null = null;
+let backlinksPromise: Promise<WikiBacklinksMap> | null = null;
 
 let searchIndexCache: MiniSearch<WikiArticleSearchDoc> | null = null;
 let searchIndexPromise: Promise<MiniSearch<WikiArticleSearchDoc>> | null = null;
@@ -176,6 +181,23 @@ export async function loadWikiQuickTables(): Promise<WikiQuickTablesMap> {
       });
   }
   return quickTablesPromise;
+}
+
+export async function loadWikiBacklinks(): Promise<WikiBacklinksMap> {
+  if (backlinksCache) return backlinksCache;
+  if (!backlinksPromise) {
+    backlinksPromise = import('./backlinks.json')
+      .then((m) => {
+        const parsed = WikiBacklinksMapSchema.parse(m.default);
+        backlinksCache = parsed;
+        return parsed;
+      })
+      .catch((err) => {
+        backlinksPromise = null;
+        throw err;
+      });
+  }
+  return backlinksPromise;
 }
 
 export async function loadWikiSearchIndex(): Promise<MiniSearch<WikiArticleSearchDoc>> {
@@ -542,7 +564,7 @@ function main(): void {
   }
   cleanStaleFiles(CHUNKS_DIR, emittedFiles);
 
-  // 6) Emitir manifest.json ligero + quick-tables.json separado
+  // 6) Emitir manifest.json ligero + quick-tables.json + backlinks.json separados
   const manifest: WikiManifest = WikiManifestSchema.parse({
     version: 2,
     generatedAt: new Date().toISOString(),
@@ -555,10 +577,12 @@ function main(): void {
     slugToChunk,
     statblockSlugToBucket,
     previews,
-    backlinks: backlinksMap,
   });
   const manifestStr = JSON.stringify(manifest);
   fs.writeFileSync(path.join(OUT_DIR, 'manifest.json'), manifestStr, 'utf-8');
+
+  const backlinksStr = JSON.stringify(backlinksMap);
+  fs.writeFileSync(path.join(OUT_DIR, 'backlinks.json'), backlinksStr, 'utf-8');
 
   const quickTablesValidated = WikiQuickTablesMapSchema.parse(quickTables);
   const quickTablesStr = JSON.stringify(quickTablesValidated);

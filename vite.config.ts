@@ -75,6 +75,10 @@ export default defineConfig({
               test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]quick-tables\.json$/,
             },
             {
+              name: 'wiki-backlinks',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]backlinks\.json$/,
+            },
+            {
               name: 'wiki-search-index',
               test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]search-index\.json$/,
             },

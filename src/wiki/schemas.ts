@@ -320,6 +320,9 @@ export type WikiArticlePreview = z.infer<typeof WikiArticlePreviewSchema>;
 export const WikiQuickTablesMapSchema = z.record(z.string(), WikiQuickTableSchema);
 export type WikiQuickTablesMap = z.infer<typeof WikiQuickTablesMapSchema>;
 
+export const WikiBacklinksMapSchema = z.record(z.string(), z.array(WikiBacklinkSchema));
+export type WikiBacklinksMap = z.infer<typeof WikiBacklinksMapSchema>;
+
 export const WikiStatblockBucketSchema = z.enum(['a-f', 'g-m', 'n-z']);
 export type WikiStatblockBucket = z.infer<typeof WikiStatblockBucketSchema>;
 
@@ -333,7 +336,6 @@ export const WikiManifestSchema = z.object({
   slugToChunk: z.record(z.string(), z.string()),
   statblockSlugToBucket: z.record(z.string(), WikiStatblockBucketSchema).default({}),
   previews: z.record(z.string(), WikiArticlePreviewSchema),
-  backlinks: z.record(z.string(), z.array(WikiBacklinkSchema)),
 });
 export type WikiManifest = z.infer<typeof WikiManifestSchema>;
 
