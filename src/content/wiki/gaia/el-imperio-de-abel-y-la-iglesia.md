@@ -57,7 +57,7 @@ lot: F
 
 Fundado por *Zhorne Giovanni* en `233`, el **Sacro Santo Imperio** unió el mundo dejando amplia autonomía interna a cada principado bajo el **Alto Senado** y los cuatro **Señores de la Guerra**. Tras la [[historia-y-cronologia-de-gaia|Ruptura de los Cielos]] (`988`), la joven **Elisabetta Barbados** conserva *Abel* y siete principados centrales (*Ilmora, Helenia, Dalaborn, Alberia, Galgados, Arlan* y *Kanon*), rodeada de escisiones y de la rival [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]].
 
-La guardia personal de la corona es la **Orden del Cielo** (*Core*, `p. 262`): los rangos `4.º` y `5.º Cielo` ejecutan misiones encubiertas; el `6.º` y `7.º Cielo` actúan como pretorianos de élite de Elisabetta. Solo existen **cuatro caballeros del Séptimo Cielo**: **Kisidan** (mentor de la emperatriz), **Griever**, **Lilith** y **Tiamat**.
+La guardia personal de la corona es la **Orden del Cielo** (*Core*, `p. 262`): los rangos `4.º` y `5.º Cielo` ejecutan misiones encubiertas (como [[yuri-olson|Yuri Olson]] en *La Mano de la Emperatriz*, y antiguamente [[killrayne|Killrayne]]); el `6.º` y `7.º Cielo` actúan como pretorianos de élite de [[anna-never|Elisabetta Barbados]]. Solo existen **cuatro caballeros del Séptimo Cielo**: [[kisidan|Kisidan]] (mentor de la emperatriz), [[griever|Griever]], **Lilith** y **Tiamat**.
 
 :::author-faq{id="faq-abel-elisabetta-boda"}:::
 
@@ -65,7 +65,7 @@ La guardia personal de la corona es la **Orden del Cielo** (*Core*, `p. 262`): l
 
 Tras la desaparición de Eljared, la Iglesia nombró un nuevo Sumo Arzobispo sin el aval de Elisabetta y se mantiene neutral mientras varias ramas radicales se escinden (*Core*, `p. 260`). Su territorio teocrático directo es **El Dominio** (capital *Albídion*, nivel tec. `4`).
 
-La **Inquisición** opera de forma **independiente**, dirigida por el **13.er Cardenal (Sumo Inquisidor)**, quien responde únicamente ante el Sumo Arzobispo. Sus agentes son huérfanos «especiales» criados en aislamiento en *Albídion*, entrenados para purgar brujos, demonios y criaturas sobrenaturales —armados a menudo con [[reliquias-maldiciones-y-complementos|Legisladores]]— justificando sus propias habilidades como dones divinos.
+La **Inquisición** opera de forma **independiente**, dirigida por el **13.er Cardenal (Sumo Inquisidor)** y con [[romeo-exxet|Romeo Exxet]] como Supremo Alto Inquisidor visible, quienes responden únicamente ante el Sumo Arzobispo. Sus agentes son huérfanos «especiales» criados en aislamiento en *Albídion*, entrenados para purgar brujos, demonios y criaturas sobrenaturales —armados a menudo con [[reliquias-maldiciones-y-complementos|Legisladores]]— justificando sus propias habilidades como dones divinos.
 
 :::author-faq{id="faq-abel-ki-inquisicion"}:::
 

@@ -40,7 +40,7 @@ lot: F
 
 ## Bloques geopolíticos principales
 
-- **Alianza Azur (`pp. 089–108`):** coalición surgida tras la [[historia-y-cronologia-de-gaia|Ruptura de los Cielos]] impulsada por el ex Señor de la Guerra *Matthew Gaul* en torno a **Togarini** (dictadura tec. `5`), **Remo** (arrasada en `988`) y **Bellafonte**.
+- **Alianza Azur (`pp. 089–108`):** coalición surgida tras la [[historia-y-cronologia-de-gaia|Ruptura de los Cielos]] impulsada por el ex Señor de la Guerra [[matthew-gaul|Matthew Gaul]] en torno a **Togarini** (dictadura tec. `5`), **Remo** (arrasada en `988`) y **Bellafonte**, respaldada por [[el-coronel|El Coronel]] (*Les Jaeger*) y Altos Árbitros como [[alastor|Alastor]] y [[balthassar|Balthassar]].
 - **Costa de Comercio (`pp. 146–161`):** **Gabriel** (potencia financiera plutocrática, *Chaville*) y **Phaion Eien Seimon** (oligarquía corporativa controlada por la *Asociación de Mercaderes de Eien*, *Markushias*).
 - **Yermos Gélidos y Tierras Oscuras (`pp. 109–145`):** los clanes de **Goldar**, los reinos norteños de **Haufman** y **Hendell** (donde sobrevive la fe *Aityr*), la sombría **Moth** y las ciudades libres de **Dwänholf** (bastión de piratas y contrabando).
 - **Al-Enneth (`pp. 173–193`):** **Kushistán** (teocracia *Enneath zafir* hostil a la Iglesia), **Estigia** (*Al Kairr*) y los desiertos indómitos de **Salazar**.

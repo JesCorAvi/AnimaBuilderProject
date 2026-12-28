@@ -58,11 +58,13 @@ lot: F
 
 ## Sociedades conocidas o semiconocidas
 
-- **Tol Rauko (`Core p. 261`):** orden familiar fundada en `272` en la isla del Mar Interior; custodia cerca de la mitad de los [[fundamentos-de-artefactos|artefactos]] del mundo. Sus templarios visten uniforme pardo y armadura roja personal.
-- **Samael (`Core pp. 262–263`):** alianza encubierta de razas y seres sobrenaturales supervivientes. Sufre una fractura creciente entre bloques afines a la luz (*Gabriel, Helenia*) y a la oscuridad (*Alberia*).
-- **Sol Negro (`Core p. 263`):** primera corporación global de Gaïa; negocios legales de transporte cubren el mercado negro de reliquias (precios en [[reliquias-maldiciones-y-complementos|Reliquias y Precios]]).
+- **Tol Rauko (`Core p. 261`):** orden familiar fundada en `272` en la isla del Mar Interior; custodia cerca de la mitad de los [[fundamentos-de-artefactos|artefactos]] del mundo. Sus templarios visten uniforme pardo y armadura roja personal, liderados en el campo por figuras como [[konrad-von-rikker|Konrad Von Rikker]].
+- **Samael (`Core pp. 262–263`):** alianza encubierta de razas y seres sobrenaturales supervivientes encabezada por los Ángeles Caídos (como [[ophiel|Ophiel Akerontes Zeros]]). Sufre una fractura creciente entre bloques afines a la luz (*Gabriel, Helenia*) y a la oscuridad (*Alberia*).
+- **Sol Negro (`Core p. 263`):** primera corporación global de Gaïa; negocios legales de transporte cubren el mercado negro de reliquias (precios en [[reliquias-maldiciones-y-complementos|Reliquias y Precios]]) y proyectos nigrománticos como el [[angel-fantasma|Ángel Fantasma (Dumah Type-1.000)]].
 - **Orden de Magus y Orden de Yehudah (`Gaïa I pp. 266–267`):** *Magus* (fundada por *Ambrose Magus*, regida por *Magius Locci* y *Alexei Magus*) investiga en academias encubiertas; *Yehudah* (conclave *Azathoth*, cinco círculos) busca someter a los «nules».
-- **Wissenschaft (`Core p. 264`), Selene (`p. 265`) y El Consorcio (`Gaïa I p. 267`):** *Wissenschaft* nació bajo *Lucanor Giovanni* (impulsada por una pieza de metal negro entregada por *Eljared*); *Selene* adiestra huérfanas bajo la Sylvain *Alaxa* y cuenta con [[kali|Kali, la Ejecutora]] como su asesina suprema; *El Consorcio* protege la economía de manipulaciones mágicas.
+- **Wissenschaft (`Core p. 264`), Selene (`p. 265`) y El Consorcio (`Gaïa I p. 267`):** *Wissenschaft* nació bajo *Lucanor Giovanni* (impulsada por una pieza de metal negro entregada por *Eljared*) y cuenta con [[xii|XII (El Colgado)]] y [[valis-ul-del-vilfain|Valis Ul Del Vilfain]]; *Selene* adiestra huérfanas bajo la Sylvain *Alaxa* y cuenta con [[kali|Kali, la Ejecutora]] como su asesina suprema; *El Consorcio* protege la economía de manipulaciones mágicas.
+
+Figuras independientes y entidades destacadas vinculadas a estas tramas: [[nerelas-ul-del-sylvanus|Nerelas Ul Del Sylvanus]], [[kujaku|Kujaku Asakura]], [[ilumina|Ilumina]], [[seline-luna|Seline Luna]] y [[hringham|Hringham]].
 
 :::author-faq{id="faq-org-magus-relaciones"}:::
 
