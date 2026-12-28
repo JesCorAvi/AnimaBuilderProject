@@ -77,17 +77,8 @@ function processNormalizedTerm(term: string): string {
 export const ARTICLE_SEARCH_OPTIONS: MiniSearchOptions<WikiArticleSearchDoc> = {
   idField: 'id',
   fields: ['title', 'aliasesText', 'termsText', 'tldr', 'headingsText', 'bodyText'],
-  storeFields: [
-    'slug',
-    'title',
-    'tldr',
-    'namespace',
-    'category',
-    'bookTheme',
-    'primaryBook',
-    'priority',
-    'hasAuthorFaq',
-  ],
+  // storeFields vacío: todos los metadatos viven en manifest.json (evita ~455 KB duplicados).
+  storeFields: [],
   tokenize: tokenizeNormalized,
   processTerm: processNormalizedTerm,
   searchOptions: {

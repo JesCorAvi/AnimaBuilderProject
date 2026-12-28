@@ -9,9 +9,9 @@ test('buscador global Ctrl+K, estados en Modo Partida, subida de nivel, tienda y
 
   // 1) Buscador global Ctrl+K
   await page.keyboard.press('Control+k');
-  const searchDialog = page.getByRole('dialog', { name: 'Buscador global del compendio' });
+  const searchDialog = page.getByRole('dialog', { name: /Buscador Modo Partida/i });
   await expect(searchDialog).toBeVisible();
-  await searchDialog.getByPlaceholder(/Busca conjuros/i).fill('Archiquimera');
+  await searchDialog.getByPlaceholder(/Busca reglas/i).fill('Archiquimera');
   await expect(searchDialog.getByText('Archiquimera').first()).toBeVisible({ timeout: 10000 });
   await page.keyboard.press('Escape');
   await expect(searchDialog).toBeHidden();
@@ -91,7 +91,7 @@ test('experiencia móvil profesional (390x844 y 360x800) sin desbordamiento hori
   await page.setViewportSize({ width: 360, height: 800 });
   await page.getByRole('navigation', { name: 'Navegación móvil' }).getByRole('button', { name: 'Fichas' }).click();
   await page.getByRole('button', { name: 'Ficha en blanco' }).click();
-  await page.getByRole('navigation', { name: 'Navegación móvil' }).getByRole('button', { name: 'Partida' }).click();
+  await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Modo Partida' }).click();
   await expect(page.getByText('Estados alterados y penalizadores en vivo')).toBeVisible();
   await checkNoOverflow('partida-360');
   await page.screenshot({ path: `${SCRATCH}/mobile_partida_360.png`, fullPage: false });

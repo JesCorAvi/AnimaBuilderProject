@@ -685,7 +685,7 @@ export function GlobalSearchDialog({
             {/* Panel dual: Resultados (izq.) + Vista previa "En partida" (dcha.) */}
             <div className="grid grid-cols-1 md:grid-cols-12 gap-3 flex-1 min-h-[17rem]">
               <ScrollArea.Root className="md:col-span-6 border border-border rounded-[2px] overflow-hidden max-h-[min(50vh,25rem)]">
-                <ScrollArea.Viewport className="h-full w-full">
+                <ScrollArea.Viewport className="h-full w-full [&>div]:!block [&>div]:min-w-0">
                   {results.length === 0 ? (
                     <p className="p-6 text-center text-xs text-muted">
                       {scope === 'campana' && !query.trim()
@@ -709,11 +709,11 @@ export function GlobalSearchDialog({
                             type="button"
                             onClick={() => setCursor(idx)}
                             onDoubleClick={() => openSelected(item)}
-                            className={`w-full px-3 py-2 text-left flex items-center justify-between gap-2 text-xs cursor-pointer ${
+                            className={`w-full pl-3 pr-3.5 py-2 text-left flex items-center justify-between gap-2 text-xs cursor-pointer ${
                               active ? 'bg-primary-soft/85' : 'hover:bg-surface-elevated/60'
                             }`}
                           >
-                            <div className="flex items-center gap-2 min-w-0">
+                            <div className="flex items-center gap-2 min-w-0 flex-1">
                               <Icon className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
                               <div className="min-w-0">
                                 <div className={`truncate text-foreground flex items-center gap-1.5 ${active ? 'font-semibold' : 'font-medium'}`}>

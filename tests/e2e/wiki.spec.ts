@@ -1,0 +1,296 @@
+import { expect, test } from '@playwright/test';
+
+async function checkNoHorizontalOverflow(page: import('@playwright/test').Page, label: string) {
+  const dims = await page.evaluate(() => ({
+    scrollW: document.documentElement.scrollWidth,
+    innerW: window.innerWidth,
+  }));
+  expect(dims.scrollW, `Desbordamiento horizontal en ${label}: ${dims.scrollW} > ${dims.innerW}`).toBeLessThanOrEqual(
+    dims.innerW + 2,
+  );
+}
+
+test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
+  test('Ctrl+K (alias, erratas, preview, badges, pin + Enter), navegación enciclopédica y Catálogos sin seres_lore', async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    const bestiaryLoreRequests: string[] = [];
+
+    page.on('console', (m) => {
+      if (m.type() === 'error') consoleErrors.push(m.text());
+    });
+    page.on('pageerror', (e) => pageErrors.push(e.message));
+    page.on('request', (req) => {
+      if (req.url().includes('data-bestiary-lore')) {
+        bestiaryLoreRequests.push(req.url());
+      }
+    });
+
+    await page.setViewportSize({ width: 1366, height: 860 });
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Ficha en blanco' }).waitFor();
+
+    // 1. Abrir Ctrl+K desde fuera de la Wiki (Dashboard)
+    await page.keyboard.press('Control+k');
+    const dialog = page.getByRole('dialog', { name: /Buscador Modo Partida/i });
+    await expect(dialog).toBeVisible();
+    const input = dialog.getByRole('searchbox', { name: 'Buscar en la Wiki y catálogos' });
+
+    // Alias TA, ACT, CM + quickTable en vista previa
+    for (const [abbr, expectedText] of [
+      ['TA', /Daño y Armadura|Tipo de Armadura/i],
+      ['ACT', /Acumulación de Zeón|Lanzamiento|Fundamentos de la Magia/i],
+      ['CM', /Conocimiento Marcial|Técnicas de Dominio|Artes Marciales/i],
+    ] as const) {
+      await input.fill(abbr);
+      await expect(dialog.getByText(/Alias expandidos:/i)).toBeVisible();
+      await expect(dialog.getByText(expectedText).first()).toBeVisible({ timeout: 10000 });
+    }
+
+    // Erratas tipográficas (top 3 en resultados)
+    await input.fill('tencica');
+    await expect(dialog.getByRole('button', { name: /Técnicas de/i }).first()).toBeVisible({ timeout: 10000 });
+    await input.fill('gnossis');
+    await expect(dialog.getByRole('heading', { level: 3, name: /Gnosis y Natura/i })).toBeVisible({ timeout: 10000 });
+
+    // Personaje fan-made (Sylvia -> badge Ficha (Fan)), nación (Abel) y organización (Wissenschaft)
+    await input.fill('Sylvia');
+    await expect(dialog.getByText('Sylvia Ul Del Sylvanus').first()).toBeVisible({ timeout: 10000 });
+    await expect(dialog.getByText('Ficha (Fan)').first()).toBeVisible();
+
+    await input.fill('Romeo Exxet');
+    await expect(dialog.getByRole('heading', { level: 3, name: 'Romeo Exxet' })).toBeVisible({ timeout: 10000 });
+    await expect(dialog.getByText('Ficha', { exact: true }).first()).toBeVisible();
+
+    await input.fill('Abel');
+    await expect(dialog.getByText(/Imperio de Abel/i).first()).toBeVisible({ timeout: 10000 });
+
+    await input.fill('Wissenschaft');
+    await expect(dialog.getByText(/Wissenschaft/i).first()).toBeVisible({ timeout: 10000 });
+
+    // Presa: flechas ↑/↓, vista previa con TL;DR, quickTable, badge Aclaración del Autor, fijar y Enter
+    await input.fill('Presa');
+    await expect(dialog.getByRole('heading', { level: 3, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+    await expect(dialog.getByText('En partida', { exact: true })).toBeVisible();
+    await expect(dialog.getByText('Parálisis menor').first()).toBeVisible();
+    await expect(dialog.getByText('FAQ Autor').first()).toBeVisible();
+
+    await page.keyboard.press('ArrowDown');
+    await expect(dialog.getByRole('heading', { level: 3 })).not.toHaveText('Presa');
+    await page.keyboard.press('ArrowUp');
+    await expect(dialog.getByRole('heading', { level: 3, name: 'Presa' })).toBeVisible();
+
+    await dialog.getByRole('button', { name: 'Fijar en barra de partida' }).click();
+    await expect(dialog.getByRole('button', { name: 'Desfijar' })).toBeVisible();
+
+    await page.keyboard.press('Enter');
+    await expect(dialog).toBeHidden();
+
+    // 2. WikiView sobre artículo Presa: Infobox, Aclaración del Autor, :::catalog, WikiLinkPopover, backlinks y pestañas
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible();
+    await expect(page.getByLabel('Resumen en partida')).toBeVisible();
+    await expect(page.locator('aside[aria-label^="Aclaración del autor:"]').first()).toBeVisible();
+    await expect(page.getByText('Estado Presa').first()).toBeVisible();
+    await expect(page.getByText('Grados de Parálisis').first()).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: /Qué enlaza aquí \(\d+\)/ })).toBeVisible();
+    // Infobox lateral
+    await expect(page.getByText('Maniobra de combate').first()).toBeVisible();
+
+    // Hover preview en [[wikilink]]
+    const linkBtn = page.locator('article').getByRole('button', { name: 'Maniobras de Combate' }).first();
+    await linkBtn.hover();
+    await expect(page.getByRole('button', { name: 'Abrir artículo →' })).toBeVisible({ timeout: 5000 });
+
+    // Abrir segundo artículo para comprobar pestañas múltiples
+    await page.getByRole('button', { name: 'Abrir artículo →' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Maniobras de Combate' })).toBeVisible();
+    const openTabs = page.getByRole('tablist', { name: 'Artículos abiertos' });
+    await expect(openTabs.getByRole('tab', { name: 'Presa' })).toBeVisible();
+    await expect(openTabs.getByRole('tab', { name: 'Maniobras de Combate' })).toBeVisible();
+
+    // 3. Portada/Índice: ámbitos, FAQ Autor, Personajes A-Z, paginación y Con ficha
+    await openTabs.getByRole('tab', { name: 'Índice' }).click();
+    await expect(page.getByRole('button', { name: /^Reglas\s*\d+/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: /^Lore\s*\d+/ })).toBeVisible();
+    const catalogosTab = page.getByRole('button', { name: /^Catálogos\s*\d+/ });
+    await expect(catalogosTab).toBeVisible();
+    const catalogosText = (await catalogosTab.innerText()).replace(/\s+/g, ' ');
+    expect(catalogosText).not.toMatch(/\b0$/);
+
+    // Reglas -> FAQ Autor (>= 65 artículos con aclaración integrada)
+    await page.getByRole('button', { name: /^Reglas\s*\d+/ }).click();
+    const faqPill = page.getByRole('button', { name: /^FAQ Autor\s*\d+/ });
+    await expect(faqPill).toBeVisible();
+    const faqMatch = (await faqPill.innerText()).match(/(\d+)/);
+    expect(Number(faqMatch?.[1] ?? 0)).toBeGreaterThanOrEqual(65);
+    await faqPill.click();
+    await expect(page.getByText(/FAQ Autor/i).first()).toBeVisible();
+
+    // Lore -> Personajes: A–Z, paginación y Con ficha (Incl. Fan-Made vs Solo oficiales)
+    await page.getByRole('button', { name: /^Lore\s*\d+/ }).click();
+    await page.getByRole('button', { name: /^Personajes\s*\d+/ }).click();
+    await expect(page.getByText(/Mostrando 1–48 de \d+ artículos/)).toBeVisible();
+    await page.getByRole('button', { name: 'Siguiente', exact: true }).click();
+    await expect(page.getByText(/Mostrando 49–\d+ de \d+ artículos/)).toBeVisible();
+    await page.getByRole('button', { name: 'Anterior', exact: true }).click();
+
+    await page.getByRole('button', { name: 'S', exact: true }).click();
+    await expect(page.getByRole('button', { name: /Sylvia Ul Del Sylvanus/i })).toBeVisible();
+    await page.getByRole('button', { name: 'Todas', exact: true }).last().click();
+
+    await page.getByRole('button', { name: 'Con ficha' }).click();
+    const readFilteredCount = async () => {
+      const footer = page.getByText(/Mostrando 1–\d+ de (\d+) artículos/);
+      if (await footer.count()) {
+        const text = (await footer.textContent()) ?? '';
+        return Number(text.match(/de (\d+) artículos/)?.[1] ?? 0);
+      }
+      return page.locator('button.anima-plate').count();
+    };
+    const countAll = await readFilteredCount();
+    await expect(page.getByRole('button', { name: 'Incl. Fan-Made' })).toBeVisible();
+    await page.getByRole('button', { name: 'Incl. Fan-Made' }).click();
+    await expect(page.getByRole('button', { name: 'Solo oficiales' })).toBeVisible();
+    const countOfficial = await readFilteredCount();
+    expect(countAll).toBeGreaterThan(countOfficial);
+    expect(countOfficial).toBeGreaterThanOrEqual(40);
+
+    // 4. Catálogos vivos sin arrastrar data-bestiary-lore (seres_lore.json)
+    await catalogosTab.click();
+    await expect(page.getByRole('button', { name: /Conjuros/i }).first()).toBeVisible();
+    await page.getByRole('button', { name: /Ars Magnus/i }).first().click();
+    await expect(page.getByText(/Ars Magnus menores/i).first()).toBeVisible();
+    await page.getByRole('button', { name: /Bestiario \(Índice\)/i }).first().click();
+    await expect(page.getByRole('button', { name: 'Abrir Bestiario completo' })).toBeVisible();
+    expect(bestiaryLoreRequests).toEqual([]);
+
+    expect(consoleErrors).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test('Anexos de Combate: oficial (Romeo Exxet), Bestiario en vivo (Nascal) y fan-made Opción A (Sylvia)', async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    page.on('console', (m) => {
+      if (m.type() === 'error') consoleErrors.push(m.text());
+    });
+    page.on('pageerror', (e) => pageErrors.push(e.message));
+
+    await page.setViewportSize({ width: 1366, height: 900 });
+
+    // Oficial (JSON statblock)
+    await page.goto('/?view=wiki&article=romeo-exxet');
+    await expect(page.getByRole('heading', { level: 1, name: 'Romeo Exxet' })).toBeVisible({ timeout: 10000 });
+    await page.getByRole('tab', { name: 'Anexo: Ficha de Combate' }).click();
+    await expect(page.getByText('Anexo · Ficha')).toBeVisible({ timeout: 10000 });
+    await expect(page.getByRole('button', { name: /Abrir como ficha/i })).toBeVisible();
+
+    // Enlazada en vivo al Bestiario (sin duplicar stats)
+    await page.goto('/?view=wiki&article=nascal');
+    await expect(page.getByRole('heading', { level: 1, name: /Nascal/i })).toBeVisible({ timeout: 10000 });
+    await page.getByRole('tab', { name: 'Anexo: Ficha de Combate' }).click();
+    await expect(page.getByText(/Enlazada en vivo desde Bestiario oficial/i)).toBeVisible({ timeout: 10000 });
+
+    // Fan-made Opción A (Sylvia): lore canon oficial + banner obligatorio encima del anexo
+    await page.goto('/?view=wiki&article=sylvia-ul-del-sylvanus');
+    await expect(page.getByRole('heading', { level: 1, name: 'Sylvia Ul Del Sylvanus' })).toBeVisible({
+      timeout: 10000,
+    });
+    const lorePanel = page.getByRole('tabpanel', { name: 'Lore y perfil' });
+    await expect(lorePanel).toContainText('POD');
+    await expect(lorePanel).toContainText('15');
+    await expect(lorePanel).toContainText('no utiliza arco ni flechas');
+    await expect(lorePanel).not.toContainText('Kaithel Real');
+
+    await page.getByRole('tab', { name: 'Anexo: Ficha de Combate' }).click();
+    const banner = page.locator('aside[aria-label="Aviso de conversión fan-made"]');
+    await expect(banner).toBeVisible({ timeout: 10000 });
+    await expect(banner).toContainText('Conversión fan-made · no oficial');
+    await expect(banner).toContainText('Compilación de los Foros');
+    await expect(page.getByText('Anexo · Fan-Made')).toBeVisible();
+    await expect(page.getByRole('button', { name: /Abrir como ficha/i })).toBeVisible();
+
+    expect(consoleErrors).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test('persistencia de pines en ModoPartidaView, deep-link, responsive móvil (390x844) y modo claro/oscuro', async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    page.on('console', (m) => {
+      if (m.type() === 'error') consoleErrors.push(m.text());
+    });
+    page.on('pageerror', (e) => pageErrors.push(e.message));
+
+    await page.setViewportSize({ width: 1280, height: 820 });
+
+    // 1. Fijar Presa desde deep-link
+    await page.goto('/?view=wiki&article=presa');
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+    await page.getByRole('button', { name: 'Fijar', exact: true }).click();
+    await expect(page.getByRole('button', { name: 'Fijado', exact: true })).toBeVisible();
+    await expect(page.getByText(/Fijadas \(1\/5\)/)).toBeVisible();
+    // Dar margen para que la transacción asíncrona de IndexedDB (Dexie) termine antes de recargar
+    await page.waitForTimeout(300);
+
+    // 2. Recargar página y comprobar persistencia de pines en ModoPartidaView
+    await page.reload();
+    await expect(page.getByText(/Fijadas \(1\/5\)/)).toBeVisible({ timeout: 10000 });
+
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Ficha en blanco' }).click();
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Modo Partida' }).click();
+    await expect(page.getByText('Estados alterados y penalizadores en vivo')).toBeVisible();
+
+    const pinToggle = page.getByRole('button', { name: /Reglas fijadas \(1\/5\)/i });
+    await expect(pinToggle).toBeVisible();
+    // Si está colapsada, expandir
+    if ((await pinToggle.getAttribute('aria-expanded')) === 'false') {
+      await pinToggle.click();
+    }
+    await page.getByRole('button', { name: /^Presa\s+FAQ Autor/i }).click();
+    const quickDialog = page.getByRole('dialog', { name: 'Presa' });
+    await expect(quickDialog).toBeVisible({ timeout: 10000 });
+    await expect(quickDialog.getByRole('button', { name: 'Abrir en Wiki' })).toBeVisible();
+    // Modo Partida sigue activo detrás del diálogo
+    await expect(page.getByText('Estados alterados y penalizadores en vivo')).toBeAttached();
+    await page.keyboard.press('Escape');
+    await expect(quickDialog).toBeHidden();
+
+    // 3. Deep-link + móvil (390x844) sin desbordamiento horizontal + temas claro/oscuro
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/?view=wiki&article=presa');
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+    await checkNoHorizontalOverflow(page, 'wiki-presa-390');
+
+    // Cambiar a modo oscuro y luego claro comprobando cambio de color real
+    const getBg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+    const themeBtn = page.getByRole('button', { name: /Cambiar tema/i });
+    const bgBefore = await getBg();
+    await themeBtn.click();
+    await page.waitForTimeout(100);
+    const bgStep1 = await getBg();
+    await themeBtn.click();
+    await page.waitForTimeout(100);
+    const bgStep2 = await getBg();
+    expect(new Set([bgBefore, bgStep1, bgStep2]).size).toBeGreaterThanOrEqual(2);
+
+    // También comprobar anexo fan-made en móvil sin overflow horizontal
+    await page.goto('/?view=wiki&article=sylvia-ul-del-sylvanus');
+    await expect(page.getByRole('heading', { level: 1, name: 'Sylvia Ul Del Sylvanus' })).toBeVisible({
+      timeout: 10000,
+    });
+    await page.getByRole('tab', { name: 'Anexo: Ficha de Combate' }).click();
+    await expect(page.locator('aside[aria-label="Aviso de conversión fan-made"]')).toBeVisible({ timeout: 10000 });
+    await checkNoHorizontalOverflow(page, 'wiki-sylvia-anexo-390');
+
+    expect(consoleErrors).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
+});

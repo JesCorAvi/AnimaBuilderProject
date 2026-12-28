@@ -385,6 +385,12 @@ function buildUrlFromState(state: CharacterStoreState): string | null {
     params.set('view', 'bestiario');
   } else if (state.activeTab === 'wiki') {
     params.set('view', 'wiki');
+    const currentParams = new URLSearchParams(window.location.search);
+    const articleParam =
+      currentParams.get('view') === 'wiki' ? currentParams.get('article')?.trim() : null;
+    if (articleParam && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(articleParam)) {
+      params.set('article', articleParam);
+    }
   } else if (state.activeTab !== 'dashboard' && state.activeId) {
     params.set('char', state.activeId);
     params.set('tab', state.activeTab);
@@ -394,7 +400,10 @@ function buildUrlFromState(state: CharacterStoreState): string | null {
   return `${window.location.pathname}${qs ? `?${qs}` : ''}`;
 }
 
+let urlSyncEnabled = false;
+
 function syncUrlFromState(state: CharacterStoreState): void {
+  if (!urlSyncEnabled) return;
   const next = buildUrlFromState(state);
   if (!next || typeof window === 'undefined') return;
   const current = `${window.location.pathname}${window.location.search}`;
@@ -497,6 +506,8 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
 
   init: async () => {
     if (get().initialized) return;
+    urlSyncEnabled = false;
+    try {
 
     const shareId = getSharedIdFromUrl();
     const inviteCode = getInviteCodeFromUrl() ?? getPendingInviteFromStorage();
@@ -651,6 +662,9 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       }
       // Si el personaje no existe en esta biblioteca, limpiar URL y volver a inicio
       set({ activeTab: 'dashboard' });
+    }
+    } finally {
+      urlSyncEnabled = true;
       syncUrlFromState(get());
     }
   },

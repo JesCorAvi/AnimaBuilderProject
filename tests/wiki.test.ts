@@ -496,7 +496,7 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
 
     const searchIndex = loadArticleSearchIndex(fs.readFileSync(searchIndexPath, 'utf-8'));
     const hits = searchIndex.search('agarre');
-    expect(hits.some((h) => h.slug === 'presa')).toBe(true);
+    expect(hits.some((h) => String(h.slug ?? h.id) === 'presa')).toBe(true);
   });
 
   it('resuelve consultas reales de combate "Modo Partida" en el top 3 con insignias de FAQ', () => {

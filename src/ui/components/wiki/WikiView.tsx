@@ -89,14 +89,16 @@ export function WikiView({
     if (!hydrated) void hydrate();
   }, [hydrated, hydrate]);
 
-  // Restaurar deep-link ?view=wiki&article=<slug> al montar
+  // Restaurar deep-link ?view=wiki&article=<slug> al montar sin que la sincronización lo borre antes
   const restoredUrlRef = React.useRef(false);
+  const pendingDeepLinkRef = React.useRef<string | null>(null);
   React.useEffect(() => {
     if (restoredUrlRef.current || typeof window === 'undefined') return;
     restoredUrlRef.current = true;
     const params = new URLSearchParams(window.location.search);
     const articleParam = params.get('article')?.trim();
     if (articleParam && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(articleParam)) {
+      pendingDeepLinkRef.current = articleParam;
       openArticle(articleParam);
     }
   }, [openArticle]);
@@ -104,6 +106,13 @@ export function WikiView({
   // Sincronizar ?article=<slug> en URL sin tocar el store de personaje
   React.useEffect(() => {
     if (typeof window === 'undefined') return;
+    if (pendingDeepLinkRef.current) {
+      if (activeSlug === pendingDeepLinkRef.current) {
+        pendingDeepLinkRef.current = null;
+      } else {
+        return;
+      }
+    }
     const url = new URL(window.location.href);
     if (url.searchParams.get('view') !== 'wiki') return;
     if (activeSlug) url.searchParams.set('article', activeSlug);
