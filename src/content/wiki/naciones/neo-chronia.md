@@ -55,7 +55,7 @@ Los **Trece Ministros** (electos democráticamente al formarse el Interregno) pr
 * **La Infección y Clariata:** hace tres siglos una plaga mutó a miles de ciudadanos (destruyendo el Primer Piso, >50.000 muertos). Se repitió hace 20 años; hoy el barrio de **Clariata** (~`40 km²`) está amurallado con mutantes dentro (soldados tienen prohibido entrar, pero saqueadores se arriesgan).
 * **Las Tierras Exteriores:** montañas y ruinas periféricas con bestias y laboratorios secretos de dos Ministros y de *Remiel*.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Remiel y la droga *Neah***
 * **[[remiel|Remiel]] (*Lady Rushaldia Salazar*):** la diosa elemental caída de la *Cofradía de Rah* vive oculta como noble excéntrica e influyente del Primer Piso, investigando desde sus laboratorios exteriores cómo cruzar La Barrera para reencontrar al hombre que amaba.
 * **Neah:** droga obtenida filtrando residuos de *El Sistema* (alucinaciones, euforia y poderes sobrenaturales temporales). La comercializan bandas criminales sin saber que detrás está el **Ministerio de Justicia**, buscando fabricar supersoldados obedientes.

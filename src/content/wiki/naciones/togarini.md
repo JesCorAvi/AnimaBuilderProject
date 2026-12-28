@@ -66,7 +66,7 @@ Antiguo dominio de *Sólomon* sumido en mil años de guerras (humanos, *Jayán*,
 * **El Pozo de los Rechazados *(deshabitado)*:** inmenso mausoleo subterráneo en *Términus* sellado por Tol Rauko (alberga restos de no humanos y criaturas poderosas en niveles profundos).
 * **El Monasterio de la Sagrada Iluminación *(`200+` hab.)*:** **cuartel principal de la Orden de Yehudah** (sustituyeron a los monjes hace `50+` años). Abad público *Nevin Roxis* (`Ilusionista Nv 4`), director real **Maestro Margulis** (`Convocador Nv 7`) y cámaras selladas para los *Azathoth*. *Otras poblaciones:* Schank, Hausburz, Reine.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Togarini"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Togarini"}
 * **La librería robada:** **Sirius Derenme** (`Convocador Nv 5`, Yehudah) asaltó la cámara de artefactos de Sol Negro en *Reindhold* incriminando a *Akalaxis* (hermano de Athalux). *Albert Schulz* oculta el robo antes de que llegue un auditor en dos semanas.
 * **La guerra del vino:** pugna envenenada entre los *condes de Lecler* y los *barones Daserot*.
 :::

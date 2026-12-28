@@ -101,7 +101,7 @@ Armadura semicompleta `+15` (`FIL 7, CON 7, PEN 7, CAL 5, ELE 3, FRI 4, ENE 5`; 
 * **Roma: El Manto del Emperador:** capa de millones de nanomáquinas (`Escudo corporal +20` capaz de parar `ENE`, o `Hacha de guerra +10` sin bono `FUE`; no ataca y defiende el mismo asalto). *Fibra Viva* (cambia forma/color y agarra objetos hasta `10 m`, sin presa), *Reserva de Oxígeno* (`30 min`), *Conexión Sináptica*, *Defensa Automática* (`HD 280` sin pen. entorno salvo def. adicionales; `Advertir`/`Detección Ki 320`), *Impoluta*, *Ignífuga* y *Vinculada*.
 * **[[romulo-y-remo|Rómulo y Remo]]:** dos drones autónomos de nanomáquinas (suelen adoptar aspecto de aves exóticas; `Mov. 10`, `TA 8 / ENE 4`, `50` puntos de daño antes de romperse, se regeneran en `1 h` si Gaul vive). Actúan en el turno de Gaul (o al final si pierde acción): **Láser Sobrenatural** (`HA 280`, `500 m`, `CAL 120`, `-4 TA`, daña energía) o **Barrido** (`HA 250`, hasta `10` blancos en `100 m` frontales); **Esquiva `280`**.
 
-:::callout{type="aviso" title="Solo Director de Juego — Contra Mundum, Aizen y el plan final"}
+:::callout{variant="aviso" title="Solo Director de Juego — Contra Mundum, Aizen y el plan final"}
 Gaul **sabe que [[aizen|Aizen]] planea matarlo** y mantiene un plan de contingencia listo (Aizen es el único Árbitro capaz de matarlo; *CB*, 19/06/2020). Además, negocia con supervivientes que él cree antiguos agentes de Sólomon cuando en realidad son restos del escuadrón de [[jurgand|Jürgand]] *Contra Mundum*, algo que ni [[imperium|Imperium]] conoce (*DP2*, p. 22).
 :::
 

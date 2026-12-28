@@ -97,7 +97,7 @@ Bajo Dafne duerme una consciencia ancestral masculina (*El Guardián*, *La Serpi
 * **Bloomport (28.000+ hab.):** puerto más cercano a Eurakia y con fuerte despliegue militar; regido por la duquesa *Phaedra* (Tao Nv 8, ♀, Orden de la Rosa, manipula gravedad/peso) con consejo senatorial. Mantiene restricciones para filtrar noticias de [[espheria|Espheria]].
 * **Otras poblaciones:** Southam, Spennymoor, Sleaford, Rothwell, Ramsgate, Prudhoe, Otley, Northallerton, Melksham, Marlborough, Carterton, Amesbury.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Conspiraciones y secretos**
 * **Lady Regina y la Orden Sombría:** convencida de ser la verdadera primogénita apartada por superar a su madre, Regina conspira hace dos décadas con los *Hijos del Dragón* y la *Orden Sombría* para matar a Celianes. En **Annwn**, la Rosa Gris *Alieal Ul Del Fasyel* (Warlock Nv 6, ♀ *Sylvain*) trabaja para Regina.
 * **Hijos del Dragón:** tienen agentes en las alcantarillas de Luciel, en Blightlands, en Eve (con permiso de Regina) y su base principal en **Prut**, custodiada por la dragona adulta *Phitios* (incapaz de salir sin derrumbar la cueva sobre las crías *Turak*).

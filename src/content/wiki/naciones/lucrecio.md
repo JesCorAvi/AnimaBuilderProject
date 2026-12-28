@@ -72,7 +72,7 @@ Tras la desaparición de *La Dama*, todos los zepelines llevan guardia de elite 
 * **Hirsch *(`2.200+` hab.)*:** aldea en reconstrucción tras un choque entre Altos Inquisidores y el Cónclave; su mansión superior alberga una fuerte anomalía de [[cosmologia-y-la-vigilia|La Vigilia]].
 * **Holzburg *(pueblo fantasma)*:** arrasado hace semanas por el procesado fugitivo **13** (capaz de crear parásitos necróticos en cadáveres), aún oculto a *Wissenschaft*. *Otras poblaciones:* Lenard, Korin, Creixburg.
 
-:::callout{type="aviso" title="Solo Director de Juego — Lucanor, Daaku y tramas"}
+:::callout{variant="aviso" title="Solo Director de Juego — Lucanor, Daaku y tramas"}
 * **Lucanor y *El Proceso*:** encerrado de los `5` a los `9` años por su padre *Lascar*, escapó en silencio, mató al Emperador a los `10` y estudió luego con **Loctus Khan Schwarzwald** en [[ilmora|Ilmora]]. Obtuvo de *Eljared* una de las **`30` piezas de metal negro de Sólomon** para completar *El Proceso*. Su guardián inseparable es **Daaku**, pantera negra recogida en [[nanwe|Nanwe]] y el procesado más poderoso tras Schwarzwald (arrasó `10` *Hecatondies* en segundos; evoluciona cada vez que «muere»).
 * **Desaparecido:** *Hanna Syl* (`Novel Nv 1`) busca a su padre médico; fue secuestrado por *Wissenschaft* para investigar circulación sanguínea para *El Proceso* (coopera para protegerla).
 * **Sombras en el callejón:** *Talia Ul Del Valiel* (`Ilusionista Nv 4`, *Sylvain*, *Réquiem* y *Samael*) es perseguida en una trama de *Samael* para romper su pacto con *Réquiem*.

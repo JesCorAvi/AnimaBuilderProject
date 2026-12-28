@@ -62,7 +62,7 @@ Sin gobernante único desde hace más de un siglo (oficialmente regido por un co
 * **Monasterio de Kirion *(`100+` hab.)*:** prestigiosa escuela neutral de asesinos fundada hace dos siglos (`>20` profesores), dirigida por **Aramis Malik** (`Asesina Nv 8`), marcada en el rostro y resentida contra [[selene|Selene]].
 * **[[mnemosite|Mnemósite]] *(ruinas subterráneas)*:** antigua metrópolis *Duk'zarist* sepultada cerca de la Llaga del Mártir. *Otras poblaciones:* Lukka, Anateri.
 
-:::callout{type="aviso" title="Solo Director de Juego — El fin de Terrasanta y el barco fantasma"}
+:::callout{variant="aviso" title="Solo Director de Juego — El fin de Terrasanta y el barco fantasma"}
 * **El fin de Terrasanta:** un equipo de elite de la familia *Steiner* desactivó accidentalmente la contención de los laboratorios de Sol Negro buscando pruebas contra sus rivales. Sol Negro selló místicamente la ciudad (condenando a sus `121.000` habitantes a una masacre de no muertos). El investigador **Serguei Colbert** (`Novel Nv 7`) ultimaba **Ragnarok**, un arma viviente superior a los *Raziel*, mientras **Locerot Greim** (`Sombra Nv 8`, cuervo de [[wissenschaft|Wissenschaft]]) busca allí la copia incompleta del *Libro de los Muertos*.
 * **Pirata fantasma:** *Maltus Acab* (`Asesino Nv 4`), enviado de *Dux*, recluta tripulación desechable (sin cañones, planea matarlos luego) para capturar intacto un navío perdido en La Vigilia que ahora sirve al *Príncipe de los Cuervos* ([[malekith|Malekith]]).
 :::

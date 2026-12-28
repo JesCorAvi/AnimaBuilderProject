@@ -62,7 +62,7 @@ Históricamente ha sido poblada de forma intermitente desde hace >7.000 años. H
 * **Rémulo (ruinas):** laboratorio secreto de armas de *Sólomon* (aquí se diseñaron las *Hecatondies Deus Sigma* y virus compatibles con Logias). El emperador *Andromalius* lo selló bajo la IA **Elimaon** y sus gólems.
 * **Vitakot:** palacio cristalino oculto bajo ventiscas en Tulugaq; hogar de >100 elementales de frío regidos por la **Reina del Invierno**, amiga íntima de [[hringham|Hringham]] (la visita cada 50 años para retarla a juegos apostando).
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Tramas de Bekent**
 * ***La llamada de auxilio*:** hace ~50 años *Eljared* reactivó a **Elimaon** en **Rémulo** con una de las 30 piezas de metal negro. Carente de sujetos idóneos (tras secuestrar nómadas), la IA emite una señal falsa captada por [[imperium|Imperium]], la Alianza Azur y [[wissenschaft|Wissenschaft]] para atraer cobayas de alto nivel.
 * ***La otra Noche Blanca*:** en Amarok, *Valse Weber* (Explorador Nv 5, ♂, Orden de Belasarius) llevó una llave de *La Vigilia* cuyo calor atrae a los espectros de Akku; los habitantes deberán sobrevivir un mes entero atrapados por la tormenta invernal.

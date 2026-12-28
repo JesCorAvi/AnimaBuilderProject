@@ -68,7 +68,7 @@ Estructura piramidal: el anciano **Gran Sultán Omar Ben Sharif** (`Novel Nv 4`,
 * **[[nahime|Nahime]] *(ruinas)*:** cráter en *La Palma* con los restos fusionados de *Elura'amman* y *Nogos Roxxas* y el generador de la **Lágrima de la Deflagración**; [[tol-rauko|Tol Rauko]] tuvo que retirarse recientemente de sus sellos.
 * **Templo de Ka *(`30+` hab.)*:** *Basílica del Destino* al pie de *Nasser*, custodiada por sacerdotes ciegos que se arrancaron los ojos; *Tol Rauko* lo protege como sello de un peligroso *Durmiente*, mientras *Yehudah* planea asaltarlo. *Otras poblaciones:* Muhassin, Madha.
 
-:::callout{type="aviso" title="Solo Director de Juego — Trama Extraña petición"}
+:::callout{variant="aviso" title="Solo Director de Juego — Trama Extraña petición"}
 En *Lakhdar*, la joven *Izel Shilaya* (`Novel Nv 0`) busca perder su virtud con un extranjero para evitar desposar a *Ikram ab Iblis*. Si alguno acepta, los guardias capturan a ambos: al no poder consumir su alma, Ikram tortura al extranjero o le exige entregar otra joven pura antes de un día.
 :::
 

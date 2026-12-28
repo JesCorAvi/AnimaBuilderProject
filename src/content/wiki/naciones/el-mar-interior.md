@@ -54,7 +54,7 @@ En el centro del Viejo Continente se dispersan centenares de islas (`24` princip
 * **Isla de Pálias *(`300+` hab. aparentes, puerto Ferrant)*:** el enloquecido ex *Magus Rex* **Origal** transfirió el alma de su hija moribunda *Alice* a una muñeca y sustituyó toda vida isleña por marionetas vivientes (incluidos él y *Momo*) desde el *Faro de las Maravillas*, atrapando barcos menores.
 * **Kirdan *(`1.800+` hab.)*:** el conde **Augustus Reig** halló bajo su castillo una **Madre de La Máquina** latente con larvas y se convirtió en *tecnócrita* dominando la isla con zánganos, drones y cristales de control mental. *Otras poblaciones:* Khora, Trias, Veria, Yid, Nisi, Arias, Yura, Ovens.
 
-:::callout{type="aviso" title="Solo Director de Juego — El cofre de Kristoff"}
+:::callout{variant="aviso" title="Solo Director de Juego — El cofre de Kristoff"}
 El cofre del Rey Pirata *Kristoff* en Puertonegro lleva vacío mucho tiempo, pero **los grabados interiores forman el mapa** hacia su verdadero tesoro. El viejo pirata *Skerlinton* (`Ladrón Nv 2`) busca socios para robarlo y descifrarlo en *Presta*.
 :::
 

@@ -65,7 +65,7 @@ Antiguas ciudades-estado enfrentadas que se unificaron en paz antes de ser anexi
 * **Conservatorio de las Artes *(`400+` hab.)*:** mayor escuela de artes plásticas y música de Gaïa, con exposición anual de mecenazgo. Varios profesores son miembros encubiertos de [[samael|Samael]], incluida su nueva e inesperada directora, la sylvain **Shirael Ul Del Travius** (`Ilusionista Nv 4`, alias *lady Shirius Trevigne*).
 * **Sophia Ilmora:** última descendiente de *Calandra Ilmora*.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Ilmora"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Ilmora"}
 * **El despertar de Ygoronath:** el mercenario **Caimus Legna** (`Explorador Nv 6`, *Nephilim Ebudan* sin saberlo) busca artefactos sobrenaturales para despertar al dragón ancestral, ya asistido por su cría *Zarachzafir*.
 * **La sombra del Palacio:** el psicótico *Duk'zarist* **Asklepios** (`Sombra Nv 6`) asesina artistas en el Palacio de la Música por encargo de un burgués humillado; la leyenda *Umbra* (posible *Phaetor Tummler* o fuerza de La Vigilia) intenta proteger a la debutante *Melissa Langrey*.
 * **El homúnculo de Hausser:** un filósofo alquimista contrata mercenarios para robar manuscritos de Sólomon al noble **Stephan Xenos**, ignorando —como [[wissenschaft|Wissenschaft]]— que Xenos es él mismo un homúnculo vivo desde la caída de Sólomon.

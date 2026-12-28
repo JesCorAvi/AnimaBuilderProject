@@ -58,7 +58,7 @@ Tradicionalmente seis caciques elegían al *Señor de las Llanuras*; la última,
 * **Tuwileh *(secreto)*:** cementerio natural de animales gigantes y **dragones antiguos** al pie de *Sharanya*, rico en **Malebolgia**. Durante la Guerra de Dios, un nigromante estigio intentó animar a un dragón y fue destruido; el **dragón no muerto** yace dormido allí salvo profanación.
 * **Sawmathaba *(ruinas)*:** kilómetros de túneles colapsados bajo Sharanya demasiado inestables para explorarse. *Otras poblaciones:* Rodenia, Kwa Lubilo, Wuppertal.
 
-:::callout{type="aviso" title="Solo Director de Juego — El cazador y la presa"}
+:::callout{variant="aviso" title="Solo Director de Juego — El cazador y la presa"}
 **Gunju** (`Explorador Nv 6`), el mayor cazador de Kashmir, mató tres leones en *Sharanya* y despertó a un espíritu bestial que lo posee y empuja a cazar **humanos dignos** en un largo acoso psicológico por la sabana.
 :::
 

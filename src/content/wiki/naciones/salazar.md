@@ -61,7 +61,7 @@ Más que un país, **Salazar** es el mayor desierto de Gaïa, independiente por 
 * **[[la-ciudad-olvidada|La Ciudad Olvidada]] *(ruinas bajo cúpula)*:** metrópolis de hace `>5.000` años construida sobre uno de los **`17` nodos de magia**. Sellada bajo una cúpula de metal oscuro, atrapó parte de la esencia de **Ulrioka Yama** en un reloj de arena encadenado para eternizar una fiesta en estatuas de cristal (robar tesoros es seguro; dañar estatuas desata espíritus atrapados en el bucle).
 * **La Torre de los Sueños *(deshabitada)*:** torre de barro de `4` pisos llena de celdas de `<2 m²` y una sala negra; alzóla un brujo devorado por un *Djinn* de pesadilla y provoca terribles sueños de cautiverio a quien pernocta en ella.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Salazar"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Salazar"}
 * **Descubrimiento:** el mercader kushistaní *Yabir Fahliya* (`Explorador Nv 2`) halló bajo la arena la **tumba perdida del faraón Atmanhoteph** (milenaria ciudadela subterránea con parte del tesoro de los *Salones de los Reyes*) y contrata escoltas para explorarla.
 * **Caprichoso destino:** el marqués gabrielense *Jacques Clairac* (`Explorador Nv 3`) envía sirvientes a recoger barriles de arena donde conoció a su esposa *Fathi*. Un **huevo de Gusano de la Profundidad** acaba en un barril y meses después devora a Fathi en su jardín, desatando la venganza del marqués contra toda la expedición.
 :::

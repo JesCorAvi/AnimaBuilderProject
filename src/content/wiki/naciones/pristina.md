@@ -60,7 +60,7 @@ Fundada hace `~3.000` años por *Daimah* de Varja sobre un nodo descomunal, **Ar
 * **Leafall *(`4.500+` hab.)*:** ciclo vegetal anual cada `2` semanas (cosechas que se pudren rápido) y misteriosos «duendes» vistos por niños.
 * **Pilote *(atacada)*:** recién asaltada por **`5.000` tropas** del general **Gregor Combi** (`Paladín oscuro Nv 6`), vanguardia del Rey Negro de [[ygdramar|Ygdramar]]. *Otras poblaciones:* Lamid, Romedau, Elianas, Devanna, Galion, Erekoses, Ashen.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Pristina"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Pristina"}
 * **La Droga del Pasado:** el alquimista prófugo *Emiliano Cortes* fabrica una droga inestable (locura) con flores de *Las Lágrimas*.
 * **El sacrificio innecesario:** *Lamid* exige sacrificar a la primogénita del alcalde por una plaga mundana; **si la sacrifican, despertarán espíritus sanguinarios reales**.
 * **El tesoro de Kristoff:** piratas buscan el supuesto botín del rey pirata en *Olmos*, enfrentándose a otros piratas fieles a la paz del puerto.

@@ -74,7 +74,7 @@ Separada de Abel en el **`284`** bajo *Ernest Bruningham*, la estirpe murió en 
 * **Faro de Bronwen *(`100+` hab.)*:** ruina del `332` derribada en el terremoto del `711`; sus grutas ocultan contrabandistas que simulan luces fantasma.
 * **Arboleda de Gwenlynn *(`100+` hab.)*:** valle oculto de seguidores de *Rafael* (liderados por *Gaius*) que proveen hierbas curativas únicas al Consejo. *Otras poblaciones:* Kalmar, Ennis, Renvyl, Navan.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Arlan"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Arlan"}
 * **La joven esclava:** **Gaika Mzilaki** (`Novel Nv 1`), princesa tribal de [[itzi|Itzi]] huida de los *Rotermaiyer*, lleva la marca anímica del demonio de podredumbre **Kuazkelmonde**, que cruza el océano por La Vigilia tras ella.
 * **Las muertes de la luna llena:** en *Londure*, el alcalde **Sorah Baxter** (`Novel Nv 1`) oculta a su esposa *Eleonore* (poseída por una *Asagiri*) creyéndola licántropa, contratando a la banda *Los Cantores* —ahora guardias— para secuestrar víctimas.
 * **Vino peligroso:** el vecino vinícola **Paul Wedger** (`Asesino Nv 4`, espía de [[les-jaeger|Les Jaeger]]) chantajea a *Christina*, prometida de *Simón Gudmunson*, amenazando con delatar sus envíos clandestinos de vino hacia Togarini.

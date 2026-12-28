@@ -73,7 +73,7 @@ La entidad denominada **Malakalruwh** o **Ángel Fantasma** es un ente anímico 
 
 Está ligado de algún modo a [[el-libro-de-los-muertos|El Libro de los Muertos]] (*Prometheus Exxet*, p. 111), aunque se ignora si es la fuerza tras el artefacto o uno de sus sirvientes. Los portadores del Legado de Sangre de los muertos sentirían náuseas extremas ante su presencia, pero al estar vivos no se ven obligados a servirle (*El Círculo de Bardos*, 06/05/2020).
 
-:::callout{type="aviso" title="Solo Director de Juego — Encarnaciones previas y presencia de la pieza de Metal Negro"}
+:::callout{variant="aviso" title="Solo Director de Juego — Encarnaciones previas y presencia de la pieza de Metal Negro"}
 El Ángel Fantasma ha tenido **cuatro encarnaciones** conocidas (*El Círculo de Bardos*, 06/05/2020). La **3.ª encarnación** (anterior a la activación de *Upnapistim*) adoptó forma femenina, empleó [[nemesis|Némesis]] propio de aquel cuerpo y fue destruida por agentes de [[jurgand|Jürgand]] ([[imperium|Imperium]]) en un incidente observado por [[millenium|Millenium]]. La **2.ª**, aún más grotesca que *Dumah*, fue destruida por la *Máquina de Rah* en épocas remotas. El autor no ha revelado la **1.ª**, ni si el Ángel pertenece a los «Cinco que son Siete».
 
 Físicamente, **el Libro de los Muertos** reposa cerca de su cámara de gestación (a unas salas de distancia) sin estar en su posesión directa; en cambio, **la pieza de metal negro** sí está junto a él (pero no dentro de su cuerpo). [[hringham|Hringham]] nunca se ha cruzado con una encarnación activa, pero sí sus siervos, por lo que el Rey de la No Vida es plenamente consciente del peligro y evita el encuentro.

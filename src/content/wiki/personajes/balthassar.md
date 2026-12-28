@@ -94,7 +94,7 @@ Debido a su baja regeneración zeónica, utiliza artefactos para sostener atadur
 * **Sistema Cicada:** arnés de tubos y contenedores (ocultable bajo la armadura, difícil de colocar) que inyecta sangre humana y *Grendel* directamente en garganta, estómago y axilas. El primer asalto aplica **`-10` a toda acción** (ahogo, dolor y presión); después entra en **Éxtasis Sanguíneo** (`+1 DES`, `+10` a toda acción; `+15` efectivo en habilidades de `DES` y combate). Por su altísima adicción, lo limita a **1 o 2 usos al año**.
 * **El Príncipe Azul:** entidad escapada del *Interregno de Tereshia* (equivalente a un Guerrero Acróbata Nv 12; un «cuento perdido» vinculado a *El Principito*, *El Círculo de Bardos*, 12/05/2020). Solo lucha junto a Balthassar si este lo solicita explícitamente, y **cada invocación cuesta al Árbitro 1 año de vida**. Ningún cuento revela jamás su procedencia.
 
-:::callout{type="aviso" title="Solo Director de Juego — La verdadera naturaleza de El Príncipe Azul y Caliburn"}
+:::callout{variant="aviso" title="Solo Director de Juego — La verdadera naturaleza de El Príncipe Azul y Caliburn"}
 Los *cuentos* creados por *El Escritor* fueron arrancados del nexo de almas: no pueden ser convocados ni regresan al [[cosmologia-y-la-vigilia|Flujo de Almas]] si mueren (*El Círculo de Bardos*, 12/05/2020). Ni Balthassar ni El Príncipe Azul saben que la espada entregada es una **copia existencial** forjada por *Evermilion* (con poderes de *Apros* y un matiz oscuro capaz de volverse contra su dueño). El coste de un año de vida no es una exigencia del Príncipe —ni él lo supo al principio— sino consecuencia automática de su propia naturaleza de entelequia.
 :::
 

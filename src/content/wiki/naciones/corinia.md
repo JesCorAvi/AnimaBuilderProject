@@ -54,7 +54,7 @@ Tras caer *Nyhakryenzarath* los *Jayán* ocuparon la estepa y chocaron siglos co
 * **Sephae *(`100+` hab., secreto)*:** monasterio subterráneo a oscuras cuyos monjes custodian el nodo agotado donde duerme la **ascendida Selene**.
 * **Akionantes *(laberinto de madera *Jayán* con brutal reflejo en La Vigilia)*, Hohokam *(tumbas malditas *Vanuqee*)* y Mezaros Ulroack *(ruinas *Vetala*)*.** *Otras poblaciones:* Kurn, Tunia, Valakar, Valessa, Lores, Racknos, Parion, Masnos, Ziorca, Witcha, Proveon, Cedural, Cristonella, Trespiedras.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Corinia"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Corinia"}
 * **¿Robots Vampiro?:** la desequilibrada investigadora de [[wissenschaft|Wissenschaft]] **Sasharalia Von Der Linger** se cree *Nephilim Vetala* tras cortarse en unas ruinas y caza aldeanos para extraer sangre usando *marionetas y una exoarmadura decoradas como vampiros*.
 * **Monstruos humanos:** *Epicartes Soma* contrató a **Marissa Scarlet** (`Guerrera Convocadora Nv 9`, *Azathoth* de [[orden-de-yehudah|Yehudah]] enamorada de él) para crear soldados híbridos.
 * **La Cría:** la *Arena de Sangre* de *Rhundar* capturó una cría de dragón de arena cuya madre avanza sobre la ciudad.

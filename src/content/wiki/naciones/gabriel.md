@@ -68,7 +68,7 @@ Núcleo del Reino Santo de *Joachim*, se rindió sin luchar ante los agentes de 
 * **La Academia de Astria *(`300+` hab.)*:** antiguo monasterio en el monte *Ástrega* que forma a las mejores Divas, custodiado por `12` agentes encubiertas de [[selene|Selene]] bajo la ex hermana **Antoniette d'Roüan** (`Asesina Nv 7`).
 * **Chateau de Justine *(`100+` hab.)*:** sede de la corrupta **Orden de Justine** (fundada por el idealista *Dominic de Lys* y hoy dirigida por *Louis de Calabrielle*, `Guerrero acróbata Nv 5`). Sus miembros honorables más populares («*le pair du Justine*») son el *conde de la Fethe* (`Nv 5`) y *Fortune d'Avernne* (`Nv 7`). *Otras poblaciones:* Heverville, Voillemont, Saulxerotte, Ourges, Le Drac.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Gabriel"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Gabriel"}
 * **El torneo Noir:** *René Noir* (semivivo con apariencia juvenil que sustituyó su mano por el artefacto nigromántico **Mano de Lenas**) organiza un torneo clandestino trienal en La Roche para atraer y devorar almas poderosas.
 * **El baile:** salvar a *Eloise Du Ferdeine* en Dupois desencadena una invitación forzada por *Madame du Le Sardon* y emboscadas de pretendientes celosos.
 * **Un duelo peligroso:** el *Marqués du Malache* intenta impedir por todos los medios que el duelista rival llegue al amanecer contra su hijo.

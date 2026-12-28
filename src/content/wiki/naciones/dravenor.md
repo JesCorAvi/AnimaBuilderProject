@@ -57,7 +57,7 @@ Tras hallar hace tres décadas una **nave de combate de *Sólomon***, *Mazikeen*
 * **Colosales:** humanoides de 8–20 m hechos con cientos de cuerpos vivos, exoarmadura y cañones *Legate* potenciados psíquicamente.
 * **Sabuesos:** exploradores lupinos rápidos, regenerativos y con camuflaje termo-óptico, creados a partir de cuerpos *Vetala*.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — La verdad tras la guerra y Donis Krieger**
 * **Mazikeen** pudo aniquilar Dravenor en menos de un año. Alarga el conflicto adrede para estudiar patrones, desesperación y tácticas antes de reunirse con las otras **cinco Madres** al cruzar La Barrera; planea cerrar la guerra en 3–4 años.
 * **Dr. Donis Krieger (*Mensajero de La Máquina*):** discípulo de *Loctus Khan Schwarzwald* (condiscípulo de [[lucanor-giovanni|Lucanor Giovanni]]), transportado a Dravenor hace 20 años por una *Logia Perdida*. Asimilado como pretoriano único (conserva aspecto humano y gran telequinesis), viajó a Gaïa hace **un año** con larvas para construir una Logia gemela que abra un portal entre ambos mundos. Sin embargo, su **segunda personalidad humana aislada** sigue saboteándolo sutilmente.
@@ -76,7 +76,7 @@ Tras hallar hace tres décadas una **nave de combate de *Sólomon***, *Mazikeen*
 * **Prianna (20.000+ hab.):** ciudad rebelde subterránea *D'anjayni* (edificios colgantes como estalactitas) oculta en las Tierras Asimiladas y protegida por el demonio de 3.ª jerarquía **Reverus** (detesta que *La Máquina* toque «sus» humanos). Al borde de agotar alimentos.
 * **Otras poblaciones:** Sariel, Cirno, Prismriver, Keine, Nazrin, Kashen, Nue, Murasa, Vorbone, Skyler, Davenfort, Heisenberg, Vic, Bendrel, Gardocki, Wagenbach, Acebeda, Crichton, D'Argo, Xenon.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Trama *El Arca***
 El Alto Consejo construyó el navío autosuficiente **El Arca** (capacidad ~10.000 personas) y prepara **El Salvador**. *Vicent Metan*, traumatizado y decidido a huir ya, reúne ~1.000 desertores para secuestrar *El Arca* y asesina a opositores (como el veterano *William Thross*, que deja pistas antes de morir).
 :::

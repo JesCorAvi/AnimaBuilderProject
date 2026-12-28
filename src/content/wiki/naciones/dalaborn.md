@@ -69,7 +69,7 @@ Originalmente clanes independientes de jinetes unidos contra la tribu *jayán* d
 * **[[castillo-deniesil|Castillo Deniesil]] *(deshabitado)*:** abandonado en el **`972`** por una plaga fulminante surgida tras obras en sus sótanos; en cuarentena bajo vigilancia de Tol Rauko ([[sol-negro|Sol Negro]] investiga el hallazgo). *Confirmación del autor:* el enfrentamiento de [[konrad-von-rikker|Konrad Von Rikker]] contra un Primigenio guarda relación directa con la plaga de Deniesil (*El Círculo de Bardos*, 30/06/2020).
 * **Puerto Leena *(`36.000+` hab.)*:** principal puerto hacia los Yermos Gélidos (pieles de foca, carne de ballena, astilleros y burguesía poderosa). *Otras poblaciones:* Sendel, Sillermay, Rakvara, Taranov, Tzer, Shkar.
 
-:::callout{type="aviso" title="Solo Director de Juego — El levantamiento de los caídos"}
+:::callout{variant="aviso" title="Solo Director de Juego — El levantamiento de los caídos"}
 El nigromante demente **Baldius Okad** (`Hechicero Nv 7`), contratado originalmente por *Alystayre Fardelys* para sembrar el caos, pretende alzar los `100.000` cadáveres de la *Llanura de los Mil Truenos*. Pactó con los espectros de los **Diez Jinetes** ejecutados en el `516`: ya materializó dos sacrificando a una descendiente inocente y busca a los ocho restantes (incluyendo la estirpe *Vale*). *Balthasar Ender* (`Hechicero Nv 5`), antiguo tutor de Okad, vigila el asunto mientras la Orden de Magus lo subestima.
 :::
 

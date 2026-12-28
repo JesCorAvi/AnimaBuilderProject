@@ -97,7 +97,7 @@ Konrad lidera una pequeña sociedad idealista desconocida para el resto de Tol R
 2. **Negociación con [[espheria|Espheria]]:** convencer a [[etheldrea|Etheldrea]] para acoger también razas no humanas dispuestas a coexistir (la Primera Bruja pide a cambio favores aún fuera del alcance de Konrad).
 3. **Agnosia global *(descartado por Konrad)*:** emplear una Logia de Sólomon y el mayor cristal psíquico existente (una *Madre de La Máquina* dormida bajo una fortaleza secundaria de Tol Rauko) con amplificadores de Rah. Konrad lo abandonó por su inmenso peligro, pero algunos discípulos aún contemplan ejecutarlo en secreto.
 
-:::callout{type="aviso" title="Solo Director de Juego — Secretos de Von Rikker, Imperium y Tol Rauko"}
+:::callout{variant="aviso" title="Solo Director de Juego — Secretos de Von Rikker, Imperium y Tol Rauko"}
 * Konrad conoce la verdadera identidad del **XIII Cardenal** y de la **Sombra del Emperador** (*DP2*, p. 25).
 * A los **49 años**, [[imperium|Imperium]] le ofreció reclutamiento; al rechazarlo para no servir a dos amos, le borraron la memoria (*DP2*, p. 25). El puesto pasó al comandante gabrielense **Hyacinthe** —razón por la cual Konrad siente una inquietud inexplicable hacia él (*CB*, 30/06/2020).
 * Tol Rauko aún guarda reservas del **metal del trono de Rah** bajo múltiples protecciones en la Isla Central, e Imperium les ayudó originalmente a imitar las cinco armaduras fundacionales (*CB*, 30/06/2020).

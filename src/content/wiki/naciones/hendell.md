@@ -63,7 +63,7 @@ La dinastía **Sterki** detenta el poder absoluto. El actual rey **Erick Sterki 
 * **Isla de Alessa *(secreta)*:** comprada hace `19` años por **Jean Pierre Delacroix** ([[sol-negro|Sol Negro]]), centro máximo de I+D donde se crearon *Degolladores*, *Acechadores* y *Raziel* (posible paradero del *Libro de los Muertos* original). Incomunicada hace **`3` años** tras obtener Delacroix un fragmento de metal oscuro; su hijo *Adrien Delacroix* bloquea accesos desde entonces. El último mensaje emitido fue: **«[[angel-fantasma|Ángel Fantasma]]»**.
 * **Ritgernhauf *(`280+` hab.)*:** fortín oculto en las Charcas dirigido por **Belu Greingel Sterki** (`Asesina Nv 4`), que reclama ser heredera de la rama norteña de *Brui Sterki* y reúne silenciosamente `~200` guerreros. *Otras poblaciones:* Nackasen.
 
-:::callout{type="aviso" title="Solo Director de Juego — Trama El Albatros"}
+:::callout{variant="aviso" title="Solo Director de Juego — Trama El Albatros"}
 El marino *Rutger* (`Explorador Nv 1`) recluta rescate para el carguero **Albatros**, atrapado en el hielo del Archipiélago de Hild. La tripulación abrió en secreto cajas de Sol Negro con armas nigrománticas (`2` *Degolladores* y zombis alterados de combate), desatando una matanza sobre el mar helado.
 :::
 

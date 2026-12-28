@@ -71,7 +71,7 @@ Dos siglos tras la división, el emperador *Hisao no Mikoto* robó a *Shivat* la
 * **Kagami Jiin *(`100+` hab.)*:** santuario femenino custodiado por *Doncellas de la Espada* sobre la mayor *Puerta del Infierno* (víctimas de la guerra con Abel); liderado por **Arishu Hasegawa** (`Convocadora Nv 7`) y **Kikyo Takahime** (`Nv 6`).
 * **Puerta de Occidente *(`1.100+` hab.)*:** columnas rojas de `>100 m` encaradas a *Phaion*, célebre escenario de duelos. *Otras poblaciones:* Urashiro.
 
-:::callout{type="aviso" title="Solo Director de Juego — Yogoreta y tramas"}
+:::callout{variant="aviso" title="Solo Director de Juego — Yogoreta y tramas"}
 * **Yogoreta (*Devotos de la Sombra*):** liderados por **[[sho-ravengale|Sho Ravengale]]** (`Warlock Nv 11`, autoproclamado *Shogun de las Sombras*), preparan infiltrados en Kurai Hanko, Lannet y Shivat para reanudar la *Eterna Guerra de la Sombra*.
 * **El secreto:** la geisha *Mariko* oyó hablar de un secuestro para robar una espada ancestral; tras morir los ronin implicados, el anciano *shugenja* **Arata Kamyu** (`Hechicero Nv 7`) manipula a la casa *Tamotsu* para recuperarla.
 * **Enemigo invisible:** un duelo frustrado descubre un mosquito sin alas de los pantanos de *Qing* ([[shivat|Shivat]]) en el kimono del samurái muerto —y más aparecen en los cuartos de los implicados.

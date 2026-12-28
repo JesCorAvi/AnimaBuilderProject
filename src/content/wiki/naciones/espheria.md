@@ -49,7 +49,7 @@ Su economía es agraria y artesanal (frutas y cereales muy demandados en la Cost
 * **Vithrigo (*Tierras de Vithra*):** región alterada por el **Sistema Metatron**: flora azulada y retorcida, fauna mutada con poderes sobrenaturales (teletransporte, invisibilidad, poderes mentales) y fenómenos espirituales visibles a simple vista. Quedan menos de diez pueblos y una gran ciudad (cosechas prósperas pero difíciles de vender por desconfianza).
 * **El Ojo de la Oscuridad (N, cerca de [[dafne|Dafne]]):** golfo artificial cóncavo formado al estallar el *Metatron* sobre una Línea de Dragón; la gravedad sigue anómala y un remolino rodea un islote central en el punto cero.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Movimientos ocultos**
 En las **Llanuras de los Fundadores**, soldados encubiertos del Rey Negro de [[ygdramar|Ygdramar]] asaltan caravanas haciéndose pasar por bandidos para obtener armas y suministros.
 :::
@@ -86,7 +86,7 @@ El gobierno recae en el **Congreso de Espheria** (`128` congresistas electos cad
 * **Drakkan (ruinas):** torre de basalto y metal de 250 m coronada por una escultura de dragón, obra *Turak* sellada oficialmente por [[tol-rauko|Tol Rauko]].
 * **Otras poblaciones:** Belter, Blanding, Greseword, Ferming, Meade, Seward, Sharon, Dregon, Girard, Hutch, Coldwater.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Secretos y tramas**
 * **Osborne:** viven 12 miembros ocultos de [[samael|Samael]] y [[sol-negro|Sol Negro]] abrió una tienda pública de artefactos sin rastro corporativo.
 * **Otatown:** el templo luminoso oculta una de las armas de *Zemial*; agentes de [[los-cinco|Los Cinco]] empiezan a investigar el lugar.

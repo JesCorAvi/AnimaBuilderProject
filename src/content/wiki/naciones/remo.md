@@ -64,7 +64,7 @@ Integrada en el **`242`** tras conflictos con refugiados no humanos, Remo monopo
 * **Bastel *(ruinas)*:** enormes ruinas selladas por Tol Rauko; *secreto:* es una **prisión milenaria** subterránea vigilada por gigantescas serpientes negras.
 * **Itzelhaya *(ruinas)*:** único lugar donde Remo aniquiló un campamento imperial; los obreros enviados a reconstruirla desaparecen porque agentes de **Matthew Gaul** bloquean la zona mientras investigan si la victoria tuvo origen sobrenatural. *Otras poblaciones:* Caoria, Harma, Terravecchia.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Remo"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Remo"}
 * **El anillo de plata y los sueños perdidos:** el **barón Andrei Bercello** (`Novel Nv 3`) obtuvo un anillo en *La Linterna Oscura* que vincula sus emociones con seis desconocidos (sentados en una mesa redonda onírica); ahora los caza convencido de que le roban sus sentimientos.
 * **El niño invisible:** **Marcelino** (`Ladrón Nv 1`, *D'Anjayni* que ignora su propia raza) es perseguido por la *Orden de Yehudah* para experimentar e intercambiarlo con Samael.
 * **Un nuevo comienzo:** el viejo capitán **Costanzo Dulio** (`Novel Nv 2`) busca escolta para rescatar y reparar un navío de un cementerio de barcos vigilado por soldados, bestias marinas y espectros.

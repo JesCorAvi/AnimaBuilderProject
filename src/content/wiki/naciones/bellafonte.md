@@ -69,7 +69,7 @@ Próspero Reino Santo arrasado por *Rah* y reorganizado por *Zhorne* en el **`23
 * **Cedonia *(`16.000+` hab.)*:** puerto industrial de mármol que fabrica los lentos pero enormes *«mercantes cedonios»*.
 * **Puerto de Ripia *(`46.000+` hab.)*:** principal puerto, bullicioso y lleno de carteristas y almacenes de [[sol-negro|Sol Negro]]. Gobernado por **Gido Másimo** (`Guerrero Acróbata Nv 6`, estrella mundial de *Edén*). *Otras poblaciones:* Enna, Ciavolo, Musevera.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Bellafonte"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Bellafonte"}
 * **La inundación:** la Inquisición (`Dino Macrio`, `Guerrero Acróbata Nv 5`) tortura en Ascani a *Cicada*, hermana *D'Anjayni* de **Humberto «Sinrostro» Prino**. Él compró pólvora en *Americh* para **volar la presa del río Bellio** e inundar la ciudad dejando pruebas falsas que incriminen al Imperio.
 * **Mercader de Fe:** los estafadores **Dunaz** (`Novel Nv 2`) y **Culer** (`Ladrón Nv 1`) venden falsas reliquias sagradas (*dedo de Iscariote*, *cráneo de Judiel*) por los *Llanos Santos*.
 :::

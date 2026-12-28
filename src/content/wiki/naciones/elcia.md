@@ -50,7 +50,7 @@ Su economía descansa en ganadería, especias y artesanía de alta calidad expor
 * **Montañas de la Sombra:** antigua primera línea defensiva de *Nyhakryenzarath*, salpicada de ruinas y fortalezas *Vetala* de más de un milenio.
 * **Grietas de Lorne (NO de La Doncella):** zona estéril surcada por abismos tectónicos de 50–200 m unidos por puentes caóticos. Alberga más de una decena de minas verticales de metales preciosos.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Secretos geográficos**
 En las profundidades del **Bosque Vlades**, [[sol-negro|Sol Negro]] oculta instalaciones donde prueba nuevos no muertos destinados a la guerra de [[ygdramar|Ygdramar]]. En el fondo de las **Grietas de Lorne** duerme un centenar de manifestaciones de la *Ira de la Naturaleza* de origen desconocido. En *La Vigilia*, el **Río Carmil** es un torrente de brazos y rostros sufrientes surcado por la barca-tumba del Señor de las Pesadillas *Hecarius*.
 :::
@@ -104,7 +104,7 @@ Aunque crecen rodeados de tradiciones ceremoniales que hablan de fuerzas ocultas
 * **Dresdent (1.000+ hab.):** próspero pueblo de 200 casas de basalto que adora a *Kurios*, deidad real despertada hace 30 años que concede favores a cambio de rituales para fomentar su esfuerzo (unos ocultistas lo confunden con un demonio).
 * **Otras poblaciones:** Carei, Suceava, Albatecuci, Slatena, Razin, Bruzaila, Tulcia, Mircurea, Dorohei, Vilcea, Calarasi, Resta.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Tramas y secretos urbanos**
 * **Xem Cortana:** no recuerda nada anterior al día en que apareció rodeado de cadáveres calcinados en el salón del trono de Barrabás; es virtualmente inmortal (resiste destrucción del corazón o cabeza) y tampoco conoce el origen real de *Gigi* y *Nana*. En *La Vigilia* de Aydin vaga la biblioteca móvil **Galería del Conocimiento** (requiere llave y localizador). [[sol-negro|Sol Negro]] tiene delegación comercial en Aydin.
 * **Catedral del Pecado / Mycela:** la Catedral es morada de súcubos lideradas por la madre demoníaca *Abrael*; en Mycela reside *Ambrosía* (Reina Oscura del Triunvirato) rodeada de sirvientes tenebrosos.

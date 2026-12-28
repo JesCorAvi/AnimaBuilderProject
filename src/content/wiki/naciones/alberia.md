@@ -71,7 +71,7 @@ Clanes humanos meridionales coexistieron con las naciones *Sylvain* del norte ha
 * **[[herne|Herne]] *(`500+` hab.)*:** aldea en declive de los mejores cazadores y guías de Alberia.
 * **[[faolan|Faolan]] *(`300+` hab.)*:** **única aldea sedentaria de Tuan Dalyr**, fundada hace `30` años bajo **Kellan el Lobo** (`Explorador Nv 6`); su hijo **Raghnall** (`Sombra Nv 5`) sabotea la convivencia para regresar a la vida nómada salvaje. *Otras poblaciones:* Annan, Keith, Reston, Gretma, Nairn.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Alberia"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Alberia"}
 * **El hombre sin pasado:** **Délano** (`Warlock Nv 5`) busca el *Bosque del Espejo* para curar su amnesia; en realidad es un reflejo creado por el bosque que mató al Délano real y enloquecerá al recordarlo.
 * **Falsas sospechas:** asesinatos brutales cerca de *Faolan* parecen obra de *Tuan Dalyr*, pero en realidad proceden de doncellas poseídas por *Asagiri* liberadas por la personalidad oscura de **Meriel Roy**.
 * **Mansión Ferris:** **[[nuala|Nuala Ferris]]** (`Hechicera Nv 6`, Sol Negro) pretende usar mercenarios como carne de cañón con un transmisor para reabrir la mansión aislada (que deja entrar pero bloquea la salida hasta desactivar sus nodos).

@@ -40,7 +40,7 @@ El **Imperio de Vatiel** controla el centro con caminos pavimentados, nobleza co
 
 * **Otras potencias menores:** **Los Tabruck** (clanes bárbaros humanos y *Jayán* en las fronteras), **Daikaiot** (comunidades *Daimah*/*Ebudan*/elementales al sur bajo *Ru Phalanx*, hermano menor de *Kai Phalanx*, aliados de Eclessia) y **Sylein** (nación secreta *Sylvain* en Tresh).
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — La verdad sobre Theresia**
 * **[[erebus|Erebus]] y El Dragón:** horas antes de La Barrera, *Erebus* rebelándose contra *Gaira* escondió en Theresia al primer y último *Aeon*, **El Dragón** (esencia de la fantasía), y cortó el vínculo existencial del Interregno usando la *Gigas Depranus* (abriendo sin querer la brecha del *Portal*). *(El manual considera improbable que este Dragón sea el mismo que duerme en [[dafne|Dafne]].)*
 * **El Escritor (*Apros*):** un joven escritor despertó al Dragón y recibió **«el libro»**, que plasma en la realidad cuanto escribe. La mayoría de los habitantes son «fantasía» moldeable por sus cuentos; los «reales» (previos a La Barrera o descendientes) escapan a su guion, y los mestizos improvisan imprevisiblemente.

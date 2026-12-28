@@ -49,7 +49,7 @@ La población es escasa (dos ciudades notables y ~800 tribus muy fragmentadas co
   * **Malakual:** paraíso de playas blancas, cráteres volcánicos extintos y tribus amistosas; [[empresas-providence|Empresas Providence]] opera allí residencias de lujo para ricos del Viejo Continente.
   * **Yucatec:** la menor y más fresca (lluvias, vendavales, desiertos volcánicos y lagos), **borrada de los mapas oficiales**.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Secretos territoriales**
 * **Pantanos de Karaz:** hogar infernal del príncipe demonio *Abigar* (señor de la podredumbre), ligado a un árbol de *ramalen* podrido y aliado al Círculo Demoníaco *Tartarus*; lleva >2.000 años repeliendo a *Balzak* y semillas primigenias.
 * **Yucatec (*Complejo Sylmas*):** [[sol-negro|Sol Negro]] ocupa media isla tras muros con un arsenal nigromántico y un campo de pruebas (usa a la tribu local como sujetos/mano de obra). En la trama ***Las dos empresas***, Providence descubre Sylmas cerca de Malakual y contrata mercenarios para espiarlo o destruirlo.
@@ -79,7 +79,7 @@ Las ~800 tribus (la mitad aisladas del resto) viven de caza, cacao, maíz y past
 * **Malatec (templo sumergido):** descubierto por *Sophia Ilmora* en un lago selvático (~50 cámaras secas accesibles; <50 % exploradas). Se debate si honra al mítico rey **Ce Ácatl** («el más cercano a los dioses», portador de una máscara con pico de pájaro y posibles «regalos divinos» ocultos por Itzi) o si servía para unir humanos y *Balzak*. Universidad de [[ilmora|Ilmora]] y *Los Ojos del Sol* preparan una expedición.
 * **Otras poblaciones:** Manaclan, Erula, Agualulec, Maexcela, Tepec, Aculma, Tangatep, Ximaloacun, Acatlan, Tlacaxuxuquis, Napaluca, Xonaijocan, Tocolango, Michitlan, Cotehulco.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Los Ojos del Sol y *La melodía de los niños***
 * **Los Ojos del Sol:** fachada filantrópica vinculada a [[ilmora|Ilmora]] que postula una civilización prehumana de nivel *Sólomon*. En verdad estudian a los **Dioses Primigenios** para apropiarse de su ciencia sobrenatural despertando semillas primigenias; poseen numerosos artefactos y recientemente adquirieron un **Triterpazerton**.
 * ***La melodía de los niños*:** desapariciones infantiles culpadas entre tribus rivales son obra de *Gretela*, vieja hechicera casi inmortal ex sierva del Mensajero *Deimos*, que drena energía vital infantil mientras recrea el secreto contra la muerte (protegida por tres réplicas de sí misma en distintas edades).

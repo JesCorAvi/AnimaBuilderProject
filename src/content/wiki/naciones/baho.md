@@ -58,7 +58,7 @@ Cada **`10` años**, una difícil competición elige a los dos líderes supremos
 * **Vishe *(`350+` hab.)*:** aldea oculta tras una catarata en Vishvakarman; cuna de los **mejores sanadores de Gaïa** (nunca rechazan ayuda).
 * **Tían *(`13.000+` hab.)*:** puerto colonial fundado hace `~30` años por náufragos de [[shivat|Shivat]] (hoy reforzado con un noble enviado por el Emperador); recientes ataques a caravanas hacen temer una invasión de Varja. *Otras poblaciones:* Magdala, Parsa.
 
-:::callout{type="aviso" title="Solo Director de Juego — Sueños profundos"}
+:::callout{variant="aviso" title="Solo Director de Juego — Sueños profundos"}
 El niño **Zhirbat** (`Novel Nv 0`) predice erróneamente un derrumbe en una gruta; en realidad el ex mago de la [[orden-de-magus|Orden de Magus]] **Rabdinath** (`Warlock Nv 4`) sospecha que es un *Nephilim* soñando con el pasado de una comunidad *Daimah* sepultada e intenta secuestrarlo para hallar sus reliquias.
 :::
 

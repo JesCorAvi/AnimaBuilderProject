@@ -60,7 +60,7 @@ El príncipe **Misha Mashen'ka** (`Paladín Nv 5`, ambicioso y separatista) dese
 * **Kalio *(`1.200+` hab., «ciudad carretera»)*:** `5 km` en dos filas de casas con excéntricos habitantes. Alcalde **Jack Veilon** (`Sombra Nv 9`, ex Alto Inquisidor desertor) y alcaldesa **Lydiel Ul Del Zeruel** (`Ilusionista Nv 6`, *Sylvain* a quien debía eliminar).
 * **Ikitka *(ruinas *Jayán*)* y Khemi *(cráter volcánico de `>1.000.000` de muertos)*.** *Ikitka* sigue intacta en [[cosmologia-y-la-vigilia|La Vigilia]] como sede del *Rey de los Espíritus* y *La Vieja Ley*. *Otras poblaciones:* Benia, Collera, Pucella, Vallaver, Cuerba, Jatoba, Organe, Kafresna, Andacielo, Udal, Detora.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Manterra"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Manterra"}
 * **Miguelino:** el conde *Hernández* pactó con el espíritu oscuro **Ambosr** para desencadenar sangre y elevarlo a *Señor de las Pesadillas*.
 * **Los turistas perdidos:** un destacamento de *Sol Negro* ejecutó a turistas de [[gabriel|Gabriel]] en la *Selva de Jade*; uno era hijo de un ejecutivo gabrielense de la propia organización, quien contrata asesinos para vengarse de la división manterra.
 :::

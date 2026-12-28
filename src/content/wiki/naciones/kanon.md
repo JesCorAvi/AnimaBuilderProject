@@ -66,7 +66,7 @@ Tierra salvaje llena de dragones y elementales durante la Era del Caos (ni los S
 * **[[kassia|Kassia]] *(`8.000+` hab.)*:** fortaleza alzada en el `653` frente a Lucrecio y Azur, mandada por la comandante **Lidia Piryk** (`Guerrero Nv 5`).
 * **[[aldon|Aldon]] *(`5.000+` hab.)*:** comunidad rural unida gobernada por **Taid y Olesia de Roza** (`Novel Nv 2` / `Guerrero Acróbata Nv 3`). *Otras poblaciones:* Berke, Reisz, Terhel.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas activas en Kanon"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Kanon"}
 * **La Anciana:** la simpática **Roza Telki** es en realidad una *reina ghoul* de casi dos siglos que droga huéspedes para arrojarlos a sus «hijos» *gules* en túneles bajo su granja y devorar sus corazones.
 * **El encargo de los barones:** **Gerick y Gizella de Rasia** (`Mentalista Nv 5` / `Ilusionista Nv 6`), refugiados en Bellafonte, contratan agentes para recuperar el artefacto *Salaeth Darh* y notas ocultas en *Odessa* —pero la ruta de fuga libera sus experimentos monstruosos.
 :::

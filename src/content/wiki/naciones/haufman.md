@@ -66,7 +66,7 @@ En el **`373`** estalló la **Llegada de la Noche Blanca**: una hueste de no mue
 * **Castillo de Gaïtende *(`300+` hab.)*:** puerto inconcluso en la isla helada de la Bahía de Eiss, hoy «Castillo de los Mercenarios». Lo regenta la vendada y misteriosa **Nadya Chernomyrdin** (`Paladín oscuro Nv 9`), intermediaria de encargos con una tropa disciplinada (se rumorea que podría ser un Árbitro desertor).
 * **Castillo de la Medianoche *(mítico)*:** residencia del rey de los no muertos **[[hringham|Hringham]]**, que solo se manifiesta de `23:00` a `00:00` en las noches de luna nueva (permite explorar y llevarse tesoros mientras no se falte al respeto). *Otras poblaciones:* Schild.
 
-:::callout{type="aviso" title="Solo Director de Juego — Leyenda de Hringham y tramas"}
+:::callout{variant="aviso" title="Solo Director de Juego — Leyenda de Hringham y tramas"}
 * **La Leyenda de Hringham:** antiguo guerrero que se arrancó el corazón para desafiar y derrotar a la parca *Aishia* por la muerte de su esposa; esta reconoció su derrota condenándolo a la no-muerte eterna. Derrotado por *Thuriz* y maldecido por *Kenaz* (quemado por la luz), desprecia la nigromancia tecnomágica de [[sol-negro|Sol Negro]] y del *Libro de los Muertos*. Su lugarteniente *Alkaiser* fue quien desató la Noche Blanca durante el letargo del rey y acabó ejecutado por él.
 * **La niña de hielo:** *Álbini*, niña mestiza de humano *Saerinmir* y una *Arnleif* (elemental mayor de hielo), busca a su padre con un medallón mientras su madre está cautiva en una esfera de contención de Tol Rauko en Mullenheinn.
 * **Por unos simples huesos:** los *Delacroix* buscan los restos de *Alkaiser* en la *Garganta de la Niebla* (ocultándoselo a los *Steiner*); están custodiados por el espectro *Asdis Kyrbreger*.

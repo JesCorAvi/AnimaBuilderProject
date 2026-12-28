@@ -91,7 +91,7 @@ En vez de un único territorio, **La Red Oscura** enlazaba más de medio centena
 * **El Circo Milloneti:** regentado por *Popo* y sus payasos, aparece 1–2 días antes que un circo real, reparte entradas gratis y desaparece tras la primera noche. Libres de las reglas de Seline, los payasos han convertido la función en un matadero cruel. **Nunca actúa en el Nuevo Continente**, bloqueado existencialmente por el circo demoníaco rival de *Halloway* (*CB*, 05/06/2020).
 * **La Montaña Embrujada** (*CB*, 05/06/2020): encabezada por un kami menor asesino huido de Varja y una familia arquetípica de pesadillas (aparece en cualquier sitio salvo Varja).
 
-:::callout{type="aviso" title="Solo Director de Juego — El secreto de su nacimiento y Eljared"}
+:::callout{variant="aviso" title="Solo Director de Juego — El secreto de su nacimiento y Eljared"}
 La joven de cuyo miedo nació Seline era en realidad una **agente de [[imperium|Imperium]] asesinada por *Eljared*** mientras transportaba los restos de una Dama moribunda: de esa muerte simultánea heredó su Precognición (*DP2*, p. 17). Tras la caída de la Red Oscura, *Eljared* usó brevemente a Seline para reactivar el cuerpo de aquella agente (antes de [[la-ruptura-de-los-cielos|La Ruptura de los Cielos]]) y después **entregó a la propia Seline a Tol Rauko** para que la sellaran.
 :::
 

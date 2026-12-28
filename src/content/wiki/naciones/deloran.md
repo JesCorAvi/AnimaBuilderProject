@@ -70,7 +70,7 @@ Antaño eran **seis** entidades alimentadas por emociones negativas que lucharon
 * **Pedregal:** menhires con musgo escrito cerca del Flujo de Almas; inmune a la oscuridad, evoca voces y sombras de difuntos y viejos enemigos.
 * **Otras poblaciones:** Soraka, Orhen, Balatena, Savrin, Drokia, Rezena, Caenari, Rudiger, Leist.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Trama *El Pueblo Encadenado***
 En la aldea amurallada de **Mirande**, *Xarabas* robó una reliquia de la *Beryl* *Mikael* y maldijo a sus gentes a ser guls caníbales; los PJ quedan sellados hasta destruir **tres runas** (cementerio, viejo templo y una encima de la alcaldesa).
 :::

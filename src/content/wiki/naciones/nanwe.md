@@ -66,7 +66,7 @@ Grabados antiguos sugieren una guerra remota liderada por los *Rakushian* contra
 * **Ciudadela de Sauda *(ruinas silenciosas)*:** rodeada de **lotos grises** (aroma aturdidor; ingerir su néctar borra la memoria y genera adicción) y vigilada desde fuera por decenas de *Adian*. En su pozo duerme **Yaldabaoth Veda** (*la niña de la nada*, hija de la *Portadora de la Nada*, encarnación de *Edamiel Beryl*, de piel alquitrán y pelo plateado, custodiada por `4` *Etrien Nosos*).
 * **Zarb Kiná *(`150+` hab.)*:** aldea de los *Kinai* construida sobre un antiguo asentamiento de *Devas*; sus *iznaya* (elementales oscuros atados) obedecen a los aldeanos. Su jefe **Zaadun («Fred»)** (`Sombra Nv 2`) habla latín. *Otras poblaciones:* Sirakoro.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Nanwe"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Nanwe"}
 * **El historiador y la nada:** el joven erudito de [[ilmora|Ilmora]] *Santos Shupronia* (`Novel Nv 3`) ignora portar sangre ligada a *Edamiel*; guiado por sueños hacia *Sauda* (y traicionado por su guía), **podría despertar a Yaldabaoth Veda**.
 * **La Bestia:** nobles de [[gabriel|Gabriel]] organizan `3` expediciones rivales en Mabanu para capturar vivo a un **tiranosaurio negro** (adorado como deidad por una tribu) y soltarlo como presa definitiva en el *Bosque l'Ark*.
 :::

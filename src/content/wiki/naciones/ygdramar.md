@@ -70,7 +70,7 @@ Levantada en el corazón del extinto imperio *Vetala* de *Nyhakryenzarath*, **Yg
 * **Sheol Anakathoumenos *(ruinas)*:** antigua capital *Vetala*; genera **el reflejo más temido de [[cosmologia-y-la-vigilia|La Vigilia]]** (basalto negro sangrante que hasta los Señores de las Pesadillas evitan) y túneles con «esclavos» inmortales.
 * **La Isla de la Niebla *(Ygdragd)* y Regalia *(leyenda)*:** la primera encierra al misterioso «*Rey sin Reino*» en el *Lago de la Dama*; **Regalia** («la Ciudad de Fantasía») es en realidad un **Aeon** sin consciencia que se manifiesta esporádicamente en Ygdramar y habita en la corteza del Flujo de Almas (posible vínculo con *Zouzo*). *Otras poblaciones:* Prana, Robur, Zamerot, Avadios, Blunn, Ludwig, Thor, Marhaus, Mercia, Sigan, Nimueh.
 
-:::callout{type="aviso" title="Solo Director de Juego — El prisionero de Sheol"}
+:::callout{variant="aviso" title="Solo Director de Juego — El prisionero de Sheol"}
 Un superviviente confuso que dice escapar de torturas recientes en *Sheol* es en realidad un **espectro milenario de La Vigilia** con poder para manifestarse físicamente; tanto **Malekith** como **Tsukiyomi** envían agentes a capturarlo buscando secretos de *Sheol*.
 :::
 

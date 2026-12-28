@@ -60,7 +60,7 @@ El **Sumo Arzobispo** ejerce poder absoluto junto a cardenales y sacerdotes (la 
 * **Basílica de Celes *(`5.000+` hab.)*:** fortaleza militar de entrenamiento para la *Guardia Eclesiástica* y sede de los **Templarios del Santuario**, regida por el cardenal **Yanichel** (`Paladín Nv 5`, fiel a *Magnus*).
 * **La Fe *(`1.300+` hab.)*:** lujoso puerto de entrada a Narses flanqueado por estatuas de mármol de `80 m` de *Mikael* y *Gabriel*, siempre con `≥2` inquisidores de guardia. *Otras poblaciones:* Ancona, Lazio, Arzano.
 
-:::callout{type="aviso" title="Solo Director de Juego — Infiltración y tramas"}
+:::callout{variant="aviso" title="Solo Director de Juego — Infiltración y tramas"}
 * **La sombra de los Ángeles Caídos:** [[samael|Samael]] sustituyó al cardenal *Maurice di Almao* por **Ozz** (`Sombra Nv 8`, *D'Anjayni*) y planea suplantar al propio Sumo Arzobispo bajo supervisión directa de *Ophiel*. En respuesta, el **Decimotercer Cardenal** ejecuta una criba secreta en la que mueren también clérigos inocentes como «mártires necesarios».
 * **El cardenal negro:** hace `16` años el cardenal de Baldemar *Malfleur Bourne* fue ejecutado por *Pascal Reinhauer* tras sacrificar niños invocando a *Zeamon* (espíritu mayor al servicio de *Orgullo*). Ahora ha regresado en semivida en los barrios bajos para completar los rituales; que unos testigos le vean el rostro impide su resurrección definitiva.
 * **Ave migratoria:** el jinete de cabalgavientos de [[galgados|Galgados]] *Ryke Cliffrider* (`Guerrero acróbata Nv 2`) intenta coronar los picos vírgenes de *Reiz* mientras misteriosos atacantes disfrazados de mendigos intentan detenerlo.

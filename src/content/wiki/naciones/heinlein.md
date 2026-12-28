@@ -83,7 +83,7 @@ El prestigio social descansa en los **cazadores de monstruos**, financiados por 
 * **Eviriel (54.000+ hab.):** ciudad boscosa de raíz *Sylvain* (únicos *Daimah* de Heinlein), sede de los *Jardines de Isa*, la academia *Belengeriol*, el *Templo de la Luz* y el **IECF** (*Instituto de Estudio de Criaturas y Fenómenos*). Regida por *Daimiel Ul Del Noster* (Guerrero Convocador Nv 7, ♂ *Sylvain*).
 * **Otras poblaciones:** Oregrund, Rejmyre, Lindersberg, Vendelan, Ljunvagerk, Hammerstrend, Nernusand, Gunhern, Vidsel, Moskesel, Absyn, Bergsvik, Hoskvi, Norsju.
 
-:::callout{type="aviso"}
+:::callout{variant="aviso"}
 **Solo Director de Juego — Tramas**
 * **Corrupción de Rygar Svarty:** hace 60 años derrotó a la bestia *Trigón*, pero su sangre le corrompió el alma (y retrasó su vejez). Fabrica artefactos para **atraer monstruos de la próxima *Lágrima*** contra las ciudades opositoras a su unificación.
 * ***El hijo oscuro*:** *Achilles* (hijo de *Euphrosyne* y n.º 3 de Ark Morpheon) conspira para asesinar al n.º 2 *Melancton* culpando a cazadores humanos (los PJ); *Melancton* finge morir para desenmascarar a los asesinos.

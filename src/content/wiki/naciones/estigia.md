@@ -63,7 +63,7 @@ El **Rey-Faraón** es considerado descendiente divino de *Amenhotep* y dueño ab
 * **Salones de los Reyes *(`200+` hab.)*:** tesoro milenario oculto al sureste de Al Kairr (descubierto hace `<30` años), protegido por trampas místicas y los **Asim Bomani** (guerreros enviados de niños con la frente marcada; salir significa ejecución inmediata).
 * **[[enuma-jannah|Enuma Jannah]] *(`5.000+` hab.)*:** oasis secreto sin esclavitud centrado en la pirámide de cristal **Jannah**, donde duerme en coma **Lapis Lázuli** desde el fin de la Era del Caos (despertada antaño por el faraón *Atem* en una ciudadela azul, y protegida en el *Jardín Eterno* por *Shetos*; incluso el faraón solo puede entrar `3` veces en su vida). **Propiedades del agua (*p. 190*):** **`+2` Regeneración** (máx. `12`), repetir control de enfermedad con **`+20` a `RE`**, antídoto genérico de **Nv `70`** (natural o místico) y longevidad hasta `~150` años. *Otras poblaciones:* Ikwah.
 
-:::callout{type="aviso" title="Solo Director de Juego — Tramas de Estigia"}
+:::callout{variant="aviso" title="Solo Director de Juego — Tramas de Estigia"}
 * **El portador de plagas:** una tormenta descubre una ciudadela en Meskhenet donde duerme un **Karridor** original rodeado de cadáveres y moscas vivas.
 * **¿Dios, demonio o impostor?:** un supuesto avatar de *Kalih Ampune* (**Isonatón**, `Guerrero acróbata Nv 4`, `~50` seguidores) es en realidad un **Tuan Dalyr** de [[alberia|Alberia]] que se transforma en gato; si se descubre, ordenarán ejecutarlo por sacrilegio.
 * **El agua de la vida:** *Ingel Youmarhy* (`Guerrero Nv 4`) finge buscar agua pura de *Jannah* para su hija enferma; en realidad es un agente de *Sol Negro* caído en desgracia que busca aplicarla a la nigromancia.

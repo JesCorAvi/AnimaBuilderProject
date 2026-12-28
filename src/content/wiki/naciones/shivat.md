@@ -65,7 +65,7 @@ Fundado por la hija de *Amaterasu*, **Shivat no Mikoto**. Perdió sus dos *Magat
 * **[[maisen|Maisen]] *(`250+` hab.)*:** cumbre secreta de *Sen Monogatari*, mejor escuela de combate sin armas (`21` maestros, tatuaje de bestia al graduarse) y **torneo quinquenal por invitación** (todo permitido salvo magia).
 * **Templo de Ning Shi *(`300+` hab.)*:** monjes compasivos del **Maestro Po** (`Tao Nv 10`, `>200` años, múltiple campeón de *Maisen*); el renegado **Shang** (`Tao Nv 7`) atentó contra un hijo imperial. *Otras poblaciones:* Hung Whan, Qianfu, Nanmiaozui, Sihsien.
 
-:::callout{type="aviso" title="Solo Director de Juego — El Tratado"}
+:::callout{variant="aviso" title="Solo Director de Juego — El Tratado"}
 Los Meisters de [[phaion-eien-seimon|Phaion]] **Wong Ransfield** y **Orland Kalahand** conspiran por libre para sabotear el tratado entre *Huan Zhou* y *Gabriel*: planean que occidentales maten al hijo de *Lo Pao* y un artista marcial asesine al embajador *duque Ferrel*.
 :::
 

@@ -58,7 +58,7 @@ Sociedad secreta de `6` líderes (`~50` agentes) forjada en tiempos de *Nyhakrye
 * **Chalchiuhtlatonal *(`100+` hab.)*:** fortaleza semisumergida de `>1.000` años; oculta huevos de dragón marino y la esencia del **Aeon Ran Kraken**.
 * **Valefan *(`2.000+` hab., falso pozo curativo que ahora vuelve a despertar magia)* y Kuburan *(`5.000+` hab., aldea-cementerio protegida por espíritus familiares en La Vigilia)*.** *Otras poblaciones:* Mircea, Raduh, Sergiu, Violel, Dragomir, Fane, Lenuta, Tatiana, Sorina, Rusandra, Viorica, Crina, Nicoleta, Ankah, Illye, Aicaterin, Kamel.
 
-:::callout{type="aviso" title="Solo Director de Juego — Revuelta y tramas"}
+:::callout{variant="aviso" title="Solo Director de Juego — Revuelta y tramas"}
 * **Revuelta en el oeste:** el caudillo **Edan Scifo** (`Paladín Nv 8`) lidera en secreto **Les Jaeger**, enviados por el Triunvirato de Azur para forzar al Rey de las Aguas a aliarse con [[matthew-gaul|Matthew Gaul]].
 * **La nueva isla:** una isla volcánica con ruinas pre-*Rah* emergió cerca de la costa; su primera expedición desapareció sin rastro.
 * **El jugador de Edén:** *Milen* fue incriminado en un incendio mortal por criminales ligados a *los Hijos del Dragón* tras aceptar un soborno.
