@@ -56,4 +56,11 @@ lot: F
 La versión eclesiástica oculta dos verdades capitales: primero, Cristo no fue un enviado espontáneo de la divinidad sino una creación controlada de **[[organizaciones-secretas-de-gaia|Imperium]]** para unificar y contener a la humanidad bajo la ignorancia de lo sobrenatural (*Core*, `p. 269`). Segundo, la «desaparición» de *Khalis* y los continentes antiguos no solo se debió a la Máquina de Rah, sino a la creación deliberada de **[[cosmologia-y-la-vigilia|La Barrera]]**.
 :::
 
+## Índice enciclopédico de historia, guerras secretas, mitos y culturas
+
+- **Eras y acontecimientos oficiales:** [[la-era-del-caos|La Era del Caos]], [[las-guerras-de-la-cruz|Las Guerras de la Cruz]], [[el-reino-de-los-cielos|El Reino de los Cielos]], [[los-once-reinos-santos|Los Once Reinos Santos]], [[la-guerra-de-dios|La Guerra de Dios]], [[terminus-y-el-oscuro-dia-despues|Términus y el Oscuro Día Después]], [[los-siete-siglos|Los Siete Siglos]] y [[la-ruptura-de-los-cielos|La Ruptura de los Cielos]].
+- **Guerras Secretas (*Gaïa Vol. II*):** [[las-guerras-secretas|Índice de las Guerras Secretas]], [[primera-guerra-secreta-primigenios|1.ª Primigenios]], [[segunda-guerra-secreta-consorcio-de-las-sombras|2.ª Consorcio de las Sombras]], [[tercera-guerra-secreta-baal|3.ª Baal]] y [[cuarta-guerra-secreta-ergo-mundus|4.ª Ergo Mundus]].
+- **Cuentos, mitos y misterios:** [[sylvania|Sylvania]], [[himmelmeister-el-senor-de-los-cielos|Himmelmeister]], [[lazarus-leyenda|Lazarus]], [[el-arbol-de-almas|El Árbol de Almas]], [[la-sombra-del-emperador|La Sombra del Emperador]], [[eljared-historia|Eljared]], [[logias-perdidas|Logias Perdidas]], [[los-mensajeros|Los Mensajeros]], [[el-cielo-de-sangre|El Cielo de Sangre]], [[los-tres-reyes|Los Tres Reyes]], [[el-ojo-de-dios|El Ojo de Dios]], [[el-preludio-del-fin|El Preludio del Fin]] y [[la-mascarada-de-elcia|La Mascarada de Elcia]].
+- **Culturas no humanas (*Gaïa Vol. II*, Cap. 6):** [[cultura-sylvain|Sylvain]], [[cultura-dukzarist|Duk'zarist]], [[cultura-daimah|Daimah]], [[cultura-devah|Devah]], [[cultura-ebudan|Ebudan]], [[cultura-danjayni|D'Anjayni]], [[cultura-jayan|Jayán]], [[cultura-vetala|Vetala]], [[cultura-turak|Turak]] y [[cultura-nephilim|Nephilim]].
+
 Consulta también [[culturas-religiones-y-vida-en-gaia|Culturas, Religiones y Vida en Gaïa]] y [[eurakia-y-los-interregnos|Eurakia y los Interregnos]].
