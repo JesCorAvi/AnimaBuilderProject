@@ -26,79 +26,190 @@ export function slugifyHeading(text: string): string {
   return base || 'seccion';
 }
 
+function pushStyledText(
+  tokens: WikiInlineToken[],
+  value: string,
+  bold: boolean,
+  italic: boolean,
+): void {
+  if (!value) return;
+  const kind: 'text' | 'bold' | 'italic' | 'bold_italic' =
+    bold && italic ? 'bold_italic' : bold ? 'bold' : italic ? 'italic' : 'text';
+  const prev = tokens[tokens.length - 1];
+  if (prev && prev.kind === kind) {
+    prev.value += value;
+    return;
+  }
+  tokens.push({ kind, value });
+}
+
+function findClosingDoubleStar(raw: string, start: number): number {
+  let inSingle = false;
+  let i = start;
+  while (i < raw.length) {
+    if (raw[i] === '[' && raw[i + 1] === '[') {
+      const end = raw.indexOf(']]', i + 2);
+      if (end !== -1) {
+        i = end + 2;
+        continue;
+      }
+    }
+    if (raw[i] === '`') {
+      const end = raw.indexOf('`', i + 1);
+      if (end !== -1) {
+        i = end + 1;
+        continue;
+      }
+    }
+    if (raw[i] === '*' && raw[i + 1] === '*') {
+      // Caso `**texto *cursiva***`: el primer `*` cierra la cursiva interna y `**` cierra la negrita.
+      if (inSingle && raw[i + 2] === '*') {
+        return i + 1;
+      }
+      if (!inSingle) {
+        return i;
+      }
+    }
+    if (raw[i] === '*') {
+      if (!inSingle) {
+        if (i + 1 < raw.length && !/\s/.test(raw[i + 1])) {
+          inSingle = true;
+        }
+      } else {
+        inSingle = false;
+      }
+    }
+    i += 1;
+  }
+  return -1;
+}
+
+function findClosingSingleStar(raw: string, start: number): number {
+  let i = start;
+  while (i < raw.length && raw[i] !== '\n') {
+    if (raw[i] === '[' && raw[i + 1] === '[') {
+      const end = raw.indexOf(']]', i + 2);
+      if (end !== -1) {
+        i = end + 2;
+        continue;
+      }
+    }
+    if (raw[i] === '`') {
+      const end = raw.indexOf('`', i + 1);
+      if (end !== -1) {
+        i = end + 1;
+        continue;
+      }
+    }
+    if (raw[i] === '*' && raw[i + 1] !== '*') {
+      return i;
+    }
+    if (raw[i] === '*' && raw[i + 1] === '*' && raw[i + 2] === '*') {
+      return i;
+    }
+    if (raw[i] === '*' && raw[i + 1] === '*') {
+      const endDouble = findClosingDoubleStar(raw, i + 2);
+      if (endDouble !== -1) {
+        i = endDouble + 2;
+        continue;
+      }
+    }
+    i += 1;
+  }
+  return -1;
+}
+
+function scanInlineTokens(
+  raw: string,
+  bold: boolean,
+  italic: boolean,
+  out: WikiInlineToken[],
+): void {
+  let i = 0;
+  while (i < raw.length) {
+    // Wikilink o catalog_link
+    if (raw[i] === '[' && raw[i + 1] === '[') {
+      const end = raw.indexOf(']]', i + 2);
+      if (end !== -1) {
+        const inner = raw.slice(i + 2, end).trim();
+        const [rawTarget, ...labelParts] = inner.split('|');
+        const target = rawTarget.trim();
+        const explicitLabel = labelParts.join('|').trim();
+        if (target.startsWith('cat:')) {
+          const parts = target.split(':');
+          const catalogType = parts[1] ?? '';
+          const itemTarget = parts.slice(2).join(':').trim();
+          out.push({
+            kind: 'catalog_link',
+            catalogType,
+            target: itemTarget,
+            label: explicitLabel || itemTarget,
+          });
+        } else {
+          out.push({
+            kind: 'wikilink',
+            slug: target,
+            label: explicitLabel || target.replace(/-/g, ' '),
+          });
+        }
+        i = end + 2;
+        continue;
+      }
+    }
+
+    // Código inline
+    if (raw[i] === '`') {
+      const end = raw.indexOf('`', i + 1);
+      if (end !== -1) {
+        out.push({ kind: 'code', value: raw.slice(i + 1, end) });
+        i = end + 1;
+        continue;
+      }
+    }
+
+    // Negrita+cursiva directa `***texto***`
+    if (!bold && !italic && raw[i] === '*' && raw[i + 1] === '*' && raw[i + 2] === '*') {
+      const endTriple = raw.indexOf('***', i + 3);
+      if (endTriple !== -1 && endTriple > i + 3 && !raw.slice(i + 3, endTriple).includes('\n')) {
+        scanInlineTokens(raw.slice(i + 3, endTriple), true, true, out);
+        i = endTriple + 3;
+        continue;
+      }
+    }
+
+    // Negrita `**...**` (soporta `*cursiva*`, `` `código` `` y `[[wikilink]]` anidados)
+    if (!bold && raw[i] === '*' && raw[i + 1] === '*') {
+      const endDouble = findClosingDoubleStar(raw, i + 2);
+      if (endDouble !== -1 && endDouble > i + 2) {
+        scanInlineTokens(raw.slice(i + 2, endDouble), true, italic, out);
+        i = endDouble + 2;
+        continue;
+      }
+    }
+
+    // Cursiva `*...*` (soporta `` `código` `` y `[[wikilink]]` anidados; ignora `* ` sueltos)
+    if (!italic && raw[i] === '*' && raw[i + 1] !== '*' && i + 1 < raw.length && !/\s/.test(raw[i + 1])) {
+      const endSingle = findClosingSingleStar(raw, i + 1);
+      if (endSingle !== -1 && endSingle > i + 1) {
+        scanInlineTokens(raw.slice(i + 1, endSingle), bold, true, out);
+        i = endSingle + 1;
+        continue;
+      }
+    }
+
+    pushStyledText(out, raw[i], bold, italic);
+    i += 1;
+  }
+}
+
 /**
  * Tokeniza texto inline seguro hacia `WikiInlineToken[]`.
- * Crea una instancia local de RegExp en cada llamada para permitir recursión segura
- * cuando un wikilink aparece dentro de `**negrita**` o `*cursiva*`.
+ * Escáner recursivo lineal que admite `*cursiva*` dentro de `**negrita**`,
+ * `***negrita+cursiva***`, `` `código` `` y `[[wikilink]]` anidados sin regex frágiles.
  */
 export function parseInlineTokens(raw: string): WikiInlineToken[] {
-  const inlinePattern = /(\[\[[^[\]]+\]\]|`[^`]+`|\*\*[^*]+\*\*|\*[^*\n]+\*)/g;
   const tokens: WikiInlineToken[] = [];
-  let lastIndex = 0;
-
-  let match: RegExpExecArray | null;
-  while ((match = inlinePattern.exec(raw)) !== null) {
-    if (match.index > lastIndex) {
-      tokens.push({ kind: 'text', value: raw.slice(lastIndex, match.index) });
-    }
-    const seg = match[0];
-    if (seg.startsWith('[[') && seg.endsWith(']]')) {
-      const inner = seg.slice(2, -2).trim();
-      const [rawTarget, ...labelParts] = inner.split('|');
-      const target = rawTarget.trim();
-      const explicitLabel = labelParts.join('|').trim();
-      if (target.startsWith('cat:')) {
-        const parts = target.split(':');
-        const catalogType = parts[1] ?? '';
-        const itemTarget = parts.slice(2).join(':').trim();
-        tokens.push({
-          kind: 'catalog_link',
-          catalogType,
-          target: itemTarget,
-          label: explicitLabel || itemTarget,
-        });
-      } else {
-        tokens.push({
-          kind: 'wikilink',
-          slug: target,
-          label: explicitLabel || target.replace(/-/g, ' '),
-        });
-      }
-    } else if (seg.startsWith('`') && seg.endsWith('`')) {
-      tokens.push({ kind: 'code', value: seg.slice(1, -1) });
-    } else if (seg.startsWith('**') && seg.endsWith('**')) {
-      const inner = seg.slice(2, -2);
-      if (inner.includes('[[')) {
-        for (const sub of parseInlineTokens(inner)) {
-          if (sub.kind === 'text') {
-            if (sub.value) tokens.push({ kind: 'bold', value: sub.value });
-          } else {
-            tokens.push(sub);
-          }
-        }
-      } else {
-        tokens.push({ kind: 'bold', value: inner });
-      }
-    } else if (seg.startsWith('*') && seg.endsWith('*')) {
-      const inner = seg.slice(1, -1);
-      if (inner.includes('[[')) {
-        for (const sub of parseInlineTokens(inner)) {
-          if (sub.kind === 'text') {
-            if (sub.value) tokens.push({ kind: 'italic', value: sub.value });
-          } else {
-            tokens.push(sub);
-          }
-        }
-      } else {
-        tokens.push({ kind: 'italic', value: inner });
-      }
-    }
-    lastIndex = inlinePattern.lastIndex;
-  }
-
-  if (lastIndex < raw.length) {
-    tokens.push({ kind: 'text', value: raw.slice(lastIndex) });
-  }
+  scanInlineTokens(raw, false, false, tokens);
   return tokens.length > 0 ? tokens : [{ kind: 'text', value: '' }];
 }
 

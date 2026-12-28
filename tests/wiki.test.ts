@@ -158,6 +158,15 @@ Caso de **prueba**.
       'raices-culturales-y-economia',
       'presa',
     ]);
+
+    const nested = parseInlineTokens(
+      '**Otros *Godkillers***, **Compañeros caídos ante *Et Tcher*** y **[[griever|Griever]] y *Tiamat*** · ***Énfasis***',
+    );
+    expect(nested.some((t) => t.kind === 'bold_italic' && t.value === 'Godkillers')).toBe(true);
+    expect(nested.some((t) => t.kind === 'bold_italic' && t.value === 'Et Tcher')).toBe(true);
+    expect(nested.some((t) => t.kind === 'bold_italic' && t.value === 'Tiamat')).toBe(true);
+    expect(nested.some((t) => t.kind === 'bold_italic' && t.value === 'Énfasis')).toBe(true);
+    expect(nested.every((t) => !('value' in t) || !t.value.includes('*'))).toBe(true);
   });
 
   it('calcula backlinks inversos ignorando auto-enlaces y slugs inexistentes', () => {

@@ -201,6 +201,7 @@ export const WikiInlineTokenSchema = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('text'), value: z.string() }),
   z.object({ kind: z.literal('bold'), value: z.string() }),
   z.object({ kind: z.literal('italic'), value: z.string() }),
+  z.object({ kind: z.literal('bold_italic'), value: z.string() }),
   z.object({ kind: z.literal('code'), value: z.string() }),
   z.object({
     kind: z.literal('wikilink'),

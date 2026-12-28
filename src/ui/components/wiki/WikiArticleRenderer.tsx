@@ -55,6 +55,12 @@ function renderInlineTokens(
             {tok.value}
           </em>
         );
+      case 'bold_italic':
+        return (
+          <strong key={idx} className="font-semibold italic text-foreground">
+            {tok.value}
+          </strong>
+        );
       case 'code':
         return (
           <code
