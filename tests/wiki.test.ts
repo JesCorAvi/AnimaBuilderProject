@@ -416,15 +416,20 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     expect(sbGM.statblocks.kali?.entry.nivel).toBe(10);
     expect(manifest.statblockSlugToBucket.kali).toBe('g-m');
 
-    // Chunk de personajes
-    const personajesChunkPath = path.join(GENERATED_DIR, 'chunks', 'personajes.json');
-    expect(fs.existsSync(personajesChunkPath)).toBe(true);
-    const personajesChunk = WikiChunkSchema.parse(
-      JSON.parse(fs.readFileSync(personajesChunkPath, 'utf-8')),
+    // Chunk de personajes (soporta sub-chunking automático 1 -> 3 -> 6 bloques)
+    const kaliChunkId = manifest.slugToChunk.kali;
+    const nascalChunkId = manifest.slugToChunk.nascal;
+    expect(kaliChunkId).toBeTruthy();
+    expect(nascalChunkId).toBeTruthy();
+    const kaliChunk = WikiChunkSchema.parse(
+      JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', `${kaliChunkId}.json`), 'utf-8')),
     );
-    expect(personajesChunk.articles.some((a) => a.slug === 'kali' && a.statblockRef === 'kali')).toBe(true);
+    const nascalChunk = WikiChunkSchema.parse(
+      JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', `${nascalChunkId}.json`), 'utf-8')),
+    );
+    expect(kaliChunk.articles.some((a) => a.slug === 'kali' && a.statblockRef === 'kali')).toBe(true);
     expect(
-      personajesChunk.articles.some(
+      nascalChunk.articles.some(
         (a) => a.slug === 'nascal' && a.bestiaryRefId === 'ext-ser-nascal-maestro-marionetista',
       ),
     ).toBe(true);
