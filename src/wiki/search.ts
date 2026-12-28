@@ -14,6 +14,7 @@ import type {
   WikiArticleSearchDoc,
   WikiBookTheme,
   WikiCategory,
+  WikiCoverage,
   WikiNamespace,
   WikiQuickTable,
   WikiSourceBook,
@@ -48,6 +49,9 @@ export interface UnifiedSearchResult {
   bookTheme: WikiBookTheme;
   score: number;
   hasAuthorFaq: boolean;
+  hasStatblock?: boolean;
+  statblockOrigin?: 'oficial' | 'fanmade';
+  coverage?: WikiCoverage;
   // Preview "En partida"
   tldr: string;
   tldrSteps: string[];
@@ -206,6 +210,9 @@ export interface ArticlePreviewLookup {
   primaryBook: WikiSourceBook;
   primaryPages: string;
   hasAuthorFaq: boolean;
+  hasStatblock?: boolean;
+  statblockOrigin?: 'oficial' | 'fanmade';
+  coverage?: WikiCoverage;
 }
 
 export interface UnifiedSearchParams {
@@ -214,6 +221,7 @@ export interface UnifiedSearchParams {
   facet: string; // 'todas' | WikiCategory | CatalogSearchKind
   articleIndex: MiniSearch<WikiArticleSearchDoc> | null;
   articlePreviews: Record<string, ArticlePreviewLookup>;
+  quickTables?: Record<string, WikiQuickTable>;
   catalogIndex: MiniSearch<InternalCatalogDoc> | null;
   catalogById: Map<string, CatalogSearchItem>;
   allCatalogItems: CatalogSearchItem[];
@@ -230,6 +238,7 @@ export function searchUnified(params: UnifiedSearchParams): {
     facet,
     articleIndex,
     articlePreviews,
+    quickTables,
     catalogIndex,
     catalogById,
     allCatalogItems,
@@ -271,9 +280,12 @@ export function searchUnified(params: UnifiedSearchParams): {
           bookTheme: a.bookTheme,
           score: a.priority * NAMESPACE_RANK_BOOST[a.namespace],
           hasAuthorFaq: a.hasAuthorFaq,
+          hasStatblock: Boolean(a.hasStatblock),
+          ...(a.statblockOrigin ? { statblockOrigin: a.statblockOrigin } : {}),
+          coverage: a.coverage,
           tldr: a.tldr,
           tldrSteps: a.tldrSteps,
-          quickTable: a.quickTable,
+          quickTable: quickTables?.[a.slug] ?? a.quickTable,
           articleSlug: a.slug,
         });
       }
@@ -353,13 +365,20 @@ export function searchUnified(params: UnifiedSearchParams): {
 
           const priorityBoost = 0.75 + preview.priority / 100;
           const bookBoost = computePrimaryBookBoost(preview.primaryBook);
+          const coverageBoost =
+            preview.coverage === 'mencion'
+              ? 0.84
+              : preview.coverage === 'breve'
+                ? 0.92
+                : 1;
           const finalScore =
             hit.score *
             variantWeight *
             exactBonus *
             NAMESPACE_RANK_BOOST[preview.namespace] *
             priorityBoost *
-            bookBoost;
+            bookBoost *
+            coverageBoost;
 
           const prev = scoredWiki.get(slug);
           if (!prev || finalScore > prev.score) {
@@ -374,9 +393,12 @@ export function searchUnified(params: UnifiedSearchParams): {
               bookTheme: preview.bookTheme,
               score: finalScore,
               hasAuthorFaq: preview.hasAuthorFaq,
+              hasStatblock: Boolean(preview.hasStatblock),
+              ...(preview.statblockOrigin ? { statblockOrigin: preview.statblockOrigin } : {}),
+              coverage: preview.coverage,
               tldr: preview.tldr,
               tldrSteps: preview.tldrSteps,
-              quickTable: preview.quickTable,
+              quickTable: quickTables?.[slug] ?? preview.quickTable,
               articleSlug: slug,
             });
           }

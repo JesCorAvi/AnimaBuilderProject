@@ -6,12 +6,19 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { expandAliasesForTerms, expandSearchQuery, normalizeWikiText } from '@/wiki/aliases';
 import {
+  getAlphaBucket,
+  getAlphaBucket6,
   WikiArticleSearchDocSchema,
   WikiChunkSchema,
   WikiFrontmatterSchema,
   WikiManifestSchema,
+  WikiQuickTablesMapSchema,
   type WikiArticleSearchDoc,
 } from '@/wiki/schemas';
+import {
+  WikiNpcStatblockFileSchema,
+  WikiStatblockBucketPayloadSchema,
+} from '@/wiki/statblocks';
 import {
   createArticleMiniSearch,
   createCatalogMiniSearch,
@@ -324,11 +331,99 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     expect(fs.existsSync(combateChunkPath)).toBe(true);
 
     const manifest = WikiManifestSchema.parse(JSON.parse(fs.readFileSync(manifestPath, 'utf-8')));
-    expect(manifest.totalArticles).toBeGreaterThanOrEqual(67);
+    expect(manifest.version).toBe(2);
+    expect(manifest.totalArticles).toBeGreaterThanOrEqual(69);
     expect(manifest.countsByNamespace.campana).toBe(0);
-    expect(manifest.countsByNamespace.lore).toBeGreaterThanOrEqual(7);
+    expect(manifest.countsByNamespace.lore).toBeGreaterThanOrEqual(9);
     expect(manifest.previews.presa?.hasAuthorFaq).toBe(true);
+    expect(manifest.previews.kali?.hasStatblock).toBe(true);
+    expect(manifest.previews.nascal?.hasStatblock).toBe(true);
     expect((manifest.backlinks.presa ?? []).length).toBeGreaterThanOrEqual(1);
+    expect((manifest.backlinks.kali ?? []).length).toBeGreaterThanOrEqual(1);
+    expect((manifest.backlinks.nascal ?? []).length).toBeGreaterThanOrEqual(1);
+    expect(getAlphaBucket('abel')).toBe('a-f');
+    expect(getAlphaBucket('kali')).toBe('g-m');
+    expect(getAlphaBucket('nascal')).toBe('n-z');
+    expect(getAlphaBucket6('abel')).toBe('a-d');
+    expect(getAlphaBucket6('faust')).toBe('e-h');
+    expect(getAlphaBucket6('kali')).toBe('i-l');
+    expect(getAlphaBucket6('nascal')).toBe('m-p');
+    expect(getAlphaBucket6('romeo')).toBe('q-t');
+    expect(getAlphaBucket6('zhorne')).toBe('u-z');
+    expect(manifest.previews.kali?.statblockOrigin).toBe('oficial');
+    expect(manifest.previews.nascal?.statblockOrigin).toBe('oficial');
+
+    // Blindajes Opción A en WikiNpcStatblockFileSchema
+    const sampleSb = JSON.parse(
+      fs.readFileSync(path.join(import.meta.dirname, '..', 'src', 'content', 'wiki', 'statblocks', 'kali.json'), 'utf-8'),
+    );
+    expect(
+      WikiNpcStatblockFileSchema.safeParse({
+        ...sampleSb,
+        statblockOrigin: 'fanmade',
+        lore: { nombre: 'No permitido' },
+        sourceNote: 'Suplemento Fan-Made p. 1',
+        authorReview: { source: 'Compilación de los Foros, p. 12', verdict: 'fiel', summary: 'OK' },
+      }).success,
+    ).toBe(false);
+    expect(
+      WikiNpcStatblockFileSchema.safeParse({
+        ...sampleSb,
+        statblockOrigin: 'fanmade',
+        sourceNote: '',
+        authorReview: { source: 'Compilación de los Foros, p. 12', verdict: 'fiel', summary: 'OK' },
+      }).success,
+    ).toBe(false);
+    expect(
+      WikiNpcStatblockFileSchema.safeParse({
+        ...sampleSb,
+        statblockOrigin: 'fanmade',
+        sourceNote: 'Suplemento Fan-Made p. 1',
+      }).success,
+    ).toBe(false);
+    expect(
+      WikiNpcStatblockFileSchema.safeParse({
+        ...sampleSb,
+        statblockOrigin: 'fanmade',
+        sourceNote: 'Suplemento Fan-Made p. 1',
+        authorReview: {
+          source: 'Compilación de los Foros, p. 12',
+          verdict: 'parcial',
+          summary: 'Verificado por el autor.',
+        },
+      }).success,
+    ).toBe(true);
+
+    // Quick tables extraídas a mini-chunk separado
+    const quickTablesPath = path.join(GENERATED_DIR, 'quick-tables.json');
+    expect(fs.existsSync(quickTablesPath)).toBe(true);
+    const quickTables = WikiQuickTablesMapSchema.parse(
+      JSON.parse(fs.readFileSync(quickTablesPath, 'utf-8')),
+    );
+    expect(Object.keys(quickTables).length).toBeGreaterThanOrEqual(30);
+
+    // Anexos estadísticos compilados en buckets diferidos
+    const sbGMPath = path.join(GENERATED_DIR, 'statblocks', 'g-m.json');
+    expect(fs.existsSync(sbGMPath)).toBe(true);
+    const sbGM = WikiStatblockBucketPayloadSchema.parse(
+      JSON.parse(fs.readFileSync(sbGMPath, 'utf-8')),
+    );
+    expect(sbGM.statblocks.kali?.entry.nombre).toBe('Kali');
+    expect(sbGM.statblocks.kali?.entry.nivel).toBe(10);
+    expect(manifest.statblockSlugToBucket.kali).toBe('g-m');
+
+    // Chunk de personajes
+    const personajesChunkPath = path.join(GENERATED_DIR, 'chunks', 'personajes.json');
+    expect(fs.existsSync(personajesChunkPath)).toBe(true);
+    const personajesChunk = WikiChunkSchema.parse(
+      JSON.parse(fs.readFileSync(personajesChunkPath, 'utf-8')),
+    );
+    expect(personajesChunk.articles.some((a) => a.slug === 'kali' && a.statblockRef === 'kali')).toBe(true);
+    expect(
+      personajesChunk.articles.some(
+        (a) => a.slug === 'nascal' && a.bestiaryRefId === 'ext-ser-nascal-maestro-marionetista',
+      ),
+    ).toBe(true);
     expect((manifest.backlinks['estados-alterados'] ?? []).length).toBeGreaterThanOrEqual(2);
     expect((manifest.backlinks['caracteristicas-y-resistencias'] ?? []).length).toBeGreaterThanOrEqual(3);
     expect((manifest.backlinks['fundamentos-de-la-magia'] ?? []).length).toBeGreaterThanOrEqual(3);

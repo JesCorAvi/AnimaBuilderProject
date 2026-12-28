@@ -100,6 +100,30 @@ PDF_SOURCES: list[dict[str, str]] = [
         "role": "faq_autor",
         "filename": "Compilacion_de_los_Foros.pdf",
     },
+    {
+        "slug": "dramatis-personae-1",
+        "book": "Dramatis Personae",
+        "role": "personajes",
+        "filename": "dramatis_personae_es.pdf",
+    },
+    {
+        "slug": "dramatis-personae-2-final",
+        "book": "Dramatis Personae Vol. II",
+        "role": "personajes",
+        "filename": "Dramatis Personae Vol.II [Revisado FINAL].pdf",
+    },
+    {
+        "slug": "dramatis-personae-2-alt",
+        "book": "Dramatis Personae Vol. II (Alt)",
+        "role": "personajes_alt",
+        "filename": "DramatisPersonaeVolumen2.pdf",
+    },
+    {
+        "slug": "dramatis-personae-jaeger",
+        "book": "Dramatis Personae: Les Jaeger",
+        "role": "personajes",
+        "filename": "Dramatis Personae. Les Jaeger.pdf",
+    },
 ]
 
 CIRCULO_FILENAME = "El Círculo de Bardos.md"
@@ -199,6 +223,7 @@ def process_pdf(src: dict[str, str]) -> dict[str, Any]:
     page_records: list[dict[str, Any]] = []
     total_chars = 0
     empty_pages = 0
+    low_text_pages: list[int] = []
     out_jsonl = PAGES_DIR / f"{src['slug']}.jsonl"
 
     with out_jsonl.open("w", encoding="utf-8") as fh:
@@ -208,6 +233,8 @@ def process_pdf(src: dict[str, str]) -> dict[str, Any]:
             total_chars += len(text)
             if len(text) < 20:
                 empty_pages += 1
+            if len(text) < 80:
+                low_text_pages.append(page_num)
             rec = {
                 "book": src["book"],
                 "slug": src["slug"],
@@ -231,6 +258,7 @@ def process_pdf(src: dict[str, str]) -> dict[str, Any]:
         "sizeBytes": path.stat().st_size,
         "pages": page_count,
         "emptyPages": empty_pages,
+        "lowTextPages": low_text_pages,
         "totalChars": total_chars,
         "tocCount": len(toc),
         "toc": toc,
@@ -375,7 +403,7 @@ def main() -> int:
             compilacion_meta = meta
         print(
             f"  [OK] {meta['book']}: {meta['pages']} págs., "
-            f"TOC={meta['tocCount']}, chars={meta['totalChars']:,}"
+            f"TOC={meta['tocCount']}, vacías={meta['emptyPages']}, chars={meta['totalChars']:,}"
         )
 
     assert compilacion_meta is not None

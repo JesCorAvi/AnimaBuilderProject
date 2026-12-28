@@ -70,7 +70,7 @@ lot: F
 - **No-Muertos:** el libro separa **cuerpos animados** (*Zombi, Esqueleto, Armadura animada*) de **espectros** (*Fantasma Menor/Mayor/Arcano, Banshee, Observador Espectral, Señor de los Muertos*). No pertenecen al [[cosmologia-y-la-vigilia|Flujo de Almas]].
 - **Demonios (5 Jerarquías):** estructurados en *LQC* (`pp. 38–48`) con ejemplos como *Ignis, Cerberus, Barroque, Stribog, Manfeitor* y *Duque Infernal*.
 - **Seres de la Vigilia y Hadas:** *Súcubos*, *Hamadrías*, *Dúllahan*, *Valkyrias*, *Asagiri* y entidades ligadas a bosques o sueños (ver [[sheele-y-espiritus|Sheele]] y [[familiares-y-vinculos|Familiares]]).
-- **Razas de la Oscuridad y creaciones:** *Balzak*, *Blatoddea*, *Caballeros del Vacío*, *Type-005 / Cazador (Type-012)* y *Hecatondies Sigma*.
+- **Razas de la Oscuridad y creaciones:** *Balzak*, *Blatoddea*, *Caballeros del Vacío*, *Type-005 / Cazador (Type-012)*, *Hecatondies Sigma* y creadores singulares como [[nascal|Nascal, Maestro Marionetista]].
 
 :::author-faq{id="faq-tax-espectros-telepatia"}:::
 :::author-faq{id="faq-tax-demonios-jerarquia"}:::

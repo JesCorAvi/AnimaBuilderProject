@@ -27,7 +27,11 @@ import {
 } from '@/data';
 import { loadBestiarySection } from '@/data/bestiary';
 import { loadShopCatalog } from '@/data/shop';
-import { loadWikiManifest, loadWikiSearchIndex } from '@/data/wiki/generated/loader';
+import {
+  loadWikiManifest,
+  loadWikiQuickTables,
+  loadWikiSearchIndex,
+} from '@/data/wiki/generated/loader';
 import { listHomebrewCreatures } from '@/db/charactersDb';
 import {
   buildBestiaryCharacterSheet,
@@ -43,6 +47,7 @@ import {
   type WikiArticleSearchDoc,
   type WikiCategory,
   type WikiManifest,
+  type WikiQuickTable,
 } from '@/wiki/schemas';
 import {
   createCatalogMiniSearch,
@@ -55,7 +60,7 @@ import {
 } from '@/wiki/search';
 import type MiniSearch from 'minisearch';
 import { Badge, Button, Input } from '@/ui/primitives/ui';
-import { WikiAuthorFaqBadge, WikiNamespaceBadge } from './wiki/WikiBadge';
+import { WikiAuthorFaqBadge, WikiNamespaceBadge, WikiStatblockBadge } from './wiki/WikiBadge';
 
 const ALL_SECTIONS: BestiarySectionId[] = [
   'seres_core',
@@ -97,6 +102,12 @@ const WIKI_FACETS: WikiCategory[] = [
   'artefactos',
   'bestiario',
   'gaia',
+  'personajes',
+  'naciones',
+  'organizaciones',
+  'lugares',
+  'historia',
+  'reliquias',
   'faq',
   'campana',
 ];
@@ -295,9 +306,10 @@ export function GlobalSearchDialog({
   const [cursor, setCursor] = React.useState(0);
   const [pinWarning, setPinWarning] = React.useState<string | null>(null);
 
-  // Estado lazy de Wiki (manifest + índice MiniSearch precompilado)
+  // Estado lazy de Wiki (manifest + índice MiniSearch + quickTables bajo demanda)
   const [wikiManifest, setWikiManifest] = React.useState<WikiManifest | null>(null);
   const [wikiIndex, setWikiIndex] = React.useState<MiniSearch<WikiArticleSearchDoc> | null>(null);
+  const [wikiQuickTables, setWikiQuickTables] = React.useState<Record<string, WikiQuickTable>>({});
   const loadedWikiRef = React.useRef(false);
 
   // Estado lazy de catálogos dinámicos (bestiario + homebrew + tienda)
@@ -317,13 +329,14 @@ export function GlobalSearchDialog({
     setPinWarning(null);
     setTimeout(() => inputRef.current?.focus(), 20);
 
-    // 1) Cargar manifest + índice MiniSearch precompilado de la Wiki (lazy)
+    // 1) Cargar manifest + índice MiniSearch + quickTables de la Wiki (lazy)
     if (!loadedWikiRef.current) {
       loadedWikiRef.current = true;
-      void Promise.all([loadWikiManifest(), loadWikiSearchIndex()])
-        .then(([manifest, idx]) => {
+      void Promise.all([loadWikiManifest(), loadWikiSearchIndex(), loadWikiQuickTables()])
+        .then(([manifest, idx, quickTables]) => {
           setWikiManifest(manifest);
           setWikiIndex(idx);
+          setWikiQuickTables(quickTables);
         })
         .catch(() => {
           loadedWikiRef.current = false;
@@ -438,12 +451,13 @@ export function GlobalSearchDialog({
         facet,
         articleIndex: wikiIndex,
         articlePreviews: wikiManifest?.previews ?? {},
+        quickTables: wikiQuickTables,
         catalogIndex,
         catalogById,
         allCatalogItems,
         limit: 60,
       }),
-    [query, scope, facet, wikiIndex, wikiManifest, catalogIndex, catalogById, allCatalogItems],
+    [query, scope, facet, wikiIndex, wikiManifest, wikiQuickTables, catalogIndex, catalogById, allCatalogItems],
   );
 
   const safeCursor = Math.min(cursor, Math.max(0, results.length - 1));
@@ -704,6 +718,13 @@ export function GlobalSearchDialog({
                               <div className="min-w-0">
                                 <div className={`truncate text-foreground flex items-center gap-1.5 ${active ? 'font-semibold' : 'font-medium'}`}>
                                   <span className="truncate">{item.title}</span>
+                                  {item.hasStatblock && (
+                                    <WikiStatblockBadge
+                                      compact
+                                      origin={item.statblockOrigin}
+                                      className="px-1 py-0 text-[9px]"
+                                    />
+                                  )}
                                   {item.hasAuthorFaq && <WikiAuthorFaqBadge compact className="px-1 py-0 text-[9px]" />}
                                   {isPinned && <Pin className="h-2.5 w-2.5 text-primary shrink-0" aria-label="Fijado" />}
                                 </div>
@@ -747,6 +768,9 @@ export function GlobalSearchDialog({
                             <Badge variant={CATALOG_KIND_META[selected.catalogKind!].badge}>
                               {CATALOG_KIND_META[selected.catalogKind!].label}
                             </Badge>
+                          )}
+                          {selected.hasStatblock && (
+                            <WikiStatblockBadge compact origin={selected.statblockOrigin} />
                           )}
                           {selected.hasAuthorFaq && <WikiAuthorFaqBadge compact />}
                         </div>

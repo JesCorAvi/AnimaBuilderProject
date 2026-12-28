@@ -202,8 +202,8 @@ export function parseWikiMarkdownBody(markdown: string): ParsedMarkdownBody {
       continue;
     }
 
-    // Directiva inline de una línea: :::author-faq{...}::: o :::catalog{...}:::
-    const singleDir = trimmed.match(/^:::(author-faq|catalog)\{([^}]*)\}(?::::)?$/);
+    // Directiva inline de una línea: :::author-faq{...}:::, :::catalog{...}::: o :::npc-statblock{...}:::
+    const singleDir = trimmed.match(/^:::(author-faq|catalog|npc-statblock)\{([^}]*)\}(?::::)?$/);
     if (singleDir) {
       const kind = singleDir[1];
       const attrs = parseDirectiveAttrs(singleDir[2]);
@@ -212,6 +212,11 @@ export function parseWikiMarkdownBody(markdown: string): ParsedMarkdownBody {
           throw new Error(`Directiva :::author-faq sin atributo id en línea ${i + 1}`);
         }
         blocks.push({ kind: 'author_faq', faqId: attrs.id });
+      } else if (kind === 'npc-statblock') {
+        if (!attrs.id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(attrs.id)) {
+          throw new Error(`Directiva :::npc-statblock requiere un id válido en línea ${i + 1}`);
+        }
+        blocks.push({ kind: 'npc_statblock', statblockId: attrs.id });
       } else {
         const parsedType = WikiCatalogEmbedTypeSchema.safeParse(attrs.type);
         if (!parsedType.success) {
@@ -353,7 +358,7 @@ export function parseWikiMarkdownBody(markdown: string): ParsedMarkdownBody {
       if (
         !lt ||
         /^---+$/.test(lt) ||
-        /^:::(author-faq|catalog|formula|callout)\{/.test(lt) ||
+        /^:::(author-faq|catalog|npc-statblock|formula|callout)\{/.test(lt) ||
         /^```/.test(lt) ||
         /^#{2,4}\s+/.test(lt) ||
         /^[-*]\s+/.test(lt) ||
@@ -409,6 +414,7 @@ export function extractWikilinkSlugs(blocks: WikiBlock[]): string[] {
       case 'formula':
       case 'author_faq':
       case 'catalog_embed':
+      case 'npc_statblock':
       case 'separator':
         break;
     }
@@ -454,6 +460,7 @@ export function extractPlainTextFromBlocks(blocks: WikiBlock[]): string {
         break;
       case 'author_faq':
       case 'catalog_embed':
+      case 'npc_statblock':
       case 'separator':
         break;
     }

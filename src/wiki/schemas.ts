@@ -16,10 +16,19 @@ export const WikiCategorySchema = z.enum([
   'artefactos',
   'bestiario',
   'gaia',
+  'personajes',
+  'naciones',
+  'organizaciones',
+  'lugares',
+  'historia',
+  'reliquias',
   'faq',
   'campana',
 ]);
 export type WikiCategory = z.infer<typeof WikiCategorySchema>;
+
+export const WikiCoverageSchema = z.enum(['completo', 'breve', 'mencion']);
+export type WikiCoverage = z.infer<typeof WikiCoverageSchema>;
 
 export const WikiBookThemeSchema = z.enum(['core', 'dominus', 'arcana', 'psychic', 'elan']);
 export type WikiBookTheme = z.infer<typeof WikiBookThemeSchema>;
@@ -38,6 +47,10 @@ export const WikiSourceBookSchema = z.enum([
   'Complemento Web Vol. 3',
   'Compilación de los Foros',
   'El Círculo de Bardos',
+  'Dramatis Personae',
+  'Dramatis Personae Vol. II',
+  'Dramatis Personae Vol. II (Alt)',
+  'Dramatis Personae: Les Jaeger',
 ]);
 export type WikiSourceBook = z.infer<typeof WikiSourceBookSchema>;
 
@@ -81,6 +94,21 @@ export const WikiInfoboxSchema = z.object({
       }),
     )
     .default([]),
+  // Metadatos enciclopédicos opcionales (personajes, naciones, organizaciones, lugares, reliquias)
+  afiliacion: z.string().optional(),
+  origen: z.string().optional(),
+  estado: z.string().optional(),
+  tituloCargo: z.string().optional(),
+  raza: z.string().optional(),
+  nivel: z.union([z.number().int().min(0), z.string()]).optional(),
+  primeraAparicion: z.string().optional(),
+  capital: z.string().optional(),
+  gobierno: z.string().optional(),
+  nivelTecnologico: z.string().optional(),
+  nivelSobrenatural: z.string().optional(),
+  bloque: z.string().optional(),
+  lider: z.string().optional(),
+  sede: z.string().optional(),
 });
 export type WikiInfobox = z.infer<typeof WikiInfoboxSchema>;
 
@@ -132,8 +160,13 @@ export const WikiFrontmatterSchema = z
     authorFaqs: z.array(WikiAuthorFaqSchema).default([]),
     references: z.array(WikiCitationSchema).min(1),
     catalogRefs: z.array(z.string()).default([]),
+    coverage: WikiCoverageSchema.optional(),
+    hasStatblock: z.boolean().optional(),
+    statblockRef: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).optional(),
+    bestiaryRefId: z.string().min(1).optional(),
+    bestiarySection: z.string().min(1).optional(),
     status: z.enum(['borrador', 'revisado', 'canon']).default('revisado'),
-    lot: z.enum(['A', 'B', 'C', 'D', 'E', 'F']).optional(),
+    lot: z.string().regex(/^[A-Z0-9-]+$/).optional(),
   })
   .superRefine((data, ctx) => {
     if (data.category === 'campana' && data.namespace !== 'campana') {
@@ -227,6 +260,10 @@ export const WikiBlockSchema = z.discriminatedUnion('kind', [
     limit: z.number().int().positive().max(200).optional(),
   }),
   z.object({
+    kind: z.literal('npc_statblock'),
+    statblockId: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+  }),
+  z.object({
     kind: z.literal('separator'),
   }),
 ]);
@@ -241,7 +278,7 @@ export const WikiBacklinkSchema = z.object({
 });
 export type WikiBacklink = z.infer<typeof WikiBacklinkSchema>;
 
-export const WikiArticleSchema = WikiFrontmatterSchema.extend({
+export const WikiArticleSchema = WikiFrontmatterSchema.safeExtend({
   toc: z.array(
     z.object({
       id: z.string(),
@@ -256,6 +293,10 @@ export const WikiArticleSchema = WikiFrontmatterSchema.extend({
 });
 export type WikiArticle = z.infer<typeof WikiArticleSchema>;
 
+/**
+ * Vista previa ligera para `manifest.json` (sin `quickTable`, extraída a `quick-tables.json`
+ * para mantener ágil el manifiesto cuando la enciclopedia supere 500–1.000+ artículos).
+ */
 export const WikiArticlePreviewSchema = z.object({
   slug: z.string(),
   title: z.string(),
@@ -265,22 +306,32 @@ export const WikiArticlePreviewSchema = z.object({
   bookTheme: WikiBookThemeSchema,
   priority: z.number().int(),
   tldr: z.string(),
-  tldrSteps: z.array(z.string()),
-  quickTable: WikiQuickTableSchema.optional(),
+  tldrSteps: z.array(z.string()).default([]),
   primaryBook: WikiSourceBookSchema,
   primaryPages: z.string(),
   hasAuthorFaq: z.boolean(),
   authorFaqCount: z.number().int().nonnegative(),
+  coverage: WikiCoverageSchema.optional(),
+  hasStatblock: z.boolean().default(false),
+  statblockOrigin: z.enum(['oficial', 'fanmade']).optional(),
 });
 export type WikiArticlePreview = z.infer<typeof WikiArticlePreviewSchema>;
 
+export const WikiQuickTablesMapSchema = z.record(z.string(), WikiQuickTableSchema);
+export type WikiQuickTablesMap = z.infer<typeof WikiQuickTablesMapSchema>;
+
+export const WikiStatblockBucketSchema = z.enum(['a-f', 'g-m', 'n-z']);
+export type WikiStatblockBucket = z.infer<typeof WikiStatblockBucketSchema>;
+
 export const WikiManifestSchema = z.object({
-  version: z.literal(1),
+  version: z.literal(2),
   generatedAt: z.string(),
   totalArticles: z.number().int().nonnegative(),
   chunks: z.record(WikiCategorySchema, z.number().int().nonnegative()),
+  chunkFiles: z.array(z.string()).default([]),
   countsByNamespace: z.record(WikiNamespaceSchema, z.number().int().nonnegative()),
-  slugToChunk: z.record(z.string(), WikiCategorySchema),
+  slugToChunk: z.record(z.string(), z.string()),
+  statblockSlugToBucket: z.record(z.string(), WikiStatblockBucketSchema).default({}),
   previews: z.record(z.string(), WikiArticlePreviewSchema),
   backlinks: z.record(z.string(), z.array(WikiBacklinkSchema)),
 });
@@ -288,6 +339,7 @@ export type WikiManifest = z.infer<typeof WikiManifestSchema>;
 
 export const WikiChunkSchema = z.object({
   category: WikiCategorySchema,
+  chunkId: z.string().optional(),
   articles: z.array(WikiArticleSchema),
 });
 export type WikiChunk = z.infer<typeof WikiChunkSchema>;
@@ -307,6 +359,7 @@ export const WikiArticleSearchDocSchema = z.object({
   primaryBook: WikiSourceBookSchema,
   priority: z.number().int(),
   hasAuthorFaq: z.boolean(),
+  hasStatblock: z.boolean().default(false),
 });
 export type WikiArticleSearchDoc = z.infer<typeof WikiArticleSearchDocSchema>;
 
@@ -326,9 +379,40 @@ export const WIKI_CATEGORY_LABELS: Record<WikiCategory, string> = {
   artefactos: 'Artefactos',
   bestiario: 'Bestiario',
   gaia: 'Gaia',
+  personajes: 'Personajes',
+  naciones: 'Naciones',
+  organizaciones: 'Organizaciones',
+  lugares: 'Lugares',
+  historia: 'Historia',
+  reliquias: 'Reliquias',
   faq: 'FAQ Autor',
   campana: 'Campaña',
 };
+
+export const WIKI_COVERAGE_LABELS: Record<WikiCoverage, string> = {
+  completo: 'Completo',
+  breve: 'Breve',
+  mencion: 'Mención',
+};
+
+export type WikiAlphaBucket6 = 'a-d' | 'e-h' | 'i-l' | 'm-p' | 'q-t' | 'u-z';
+
+export function getAlphaBucket(slug: string): WikiStatblockBucket {
+  const ch = (slug[0] ?? 'a').toLowerCase();
+  if (ch <= 'f') return 'a-f';
+  if (ch <= 'm') return 'g-m';
+  return 'n-z';
+}
+
+export function getAlphaBucket6(slug: string): WikiAlphaBucket6 {
+  const ch = (slug[0] ?? 'a').toLowerCase();
+  if (ch <= 'd') return 'a-d';
+  if (ch <= 'h') return 'e-h';
+  if (ch <= 'l') return 'i-l';
+  if (ch <= 'p') return 'm-p';
+  if (ch <= 't') return 'q-t';
+  return 'u-z';
+}
 
 export const WIKI_MAX_PINS = 5;
 export const WIKI_MAX_HISTORY = 16;

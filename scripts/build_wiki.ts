@@ -1,13 +1,16 @@
 /**
- * Compilador offline de la Wiki enciclopédica de Anima: Beyond Fantasy.
+ * Compilador offline de la Wiki enciclopédica de Anima: Beyond Fantasy (v2 escalable).
  *
  * Lee:      src/content/wiki/<categoria>/<slug>.md
- * Valida:   Esquemas Zod 4, unicidad de slugs, IDs de authorFaqs, integridad de [[wikilinks]]
- *           y aislamiento estricto de namespace "campana".
+ *           src/content/wiki/statblocks/<slug>.json (anexos estadísticos opcionales)
+ * Valida:   Esquemas Zod 4, unicidad de slugs, IDs de authorFaqs, statblockRefs,
+ *           integridad de [[wikilinks]] y aislamiento estricto de namespace "campana".
  * Genera:   src/data/wiki/generated/
- *             - manifest.json
+ *             - manifest.json (ligero, SIN quickTable)
+ *             - quick-tables.json (mapa slug -> quickTable, cargado al abrir Ctrl+K)
  *             - search-index.json (MiniSearch precompilado)
- *             - chunks/<categoria>.json (10 chunks lazy)
+ *             - chunks/<chunkId>.json (sub-chunking automático A-F / G-M / N-Z si > 60 entradas)
+ *             - statblocks/{a-f,g-m,n-z}.json (anexos de fichas en carga diferida)
  *             - loader.ts (registro tipado con import() dinámico)
  *
  * Uso: npm run build:wiki
@@ -17,10 +20,14 @@ import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { expandAliasesForTerms } from '../src/wiki/aliases';
 import {
+  getAlphaBucket,
+  getAlphaBucket6,
   WikiArticleSchema,
   WikiCategorySchema,
   WikiFrontmatterSchema,
   WikiManifestSchema,
+  WikiQuickTablesMapSchema,
+  type WikiAlphaBucket6,
   type WikiArticle,
   type WikiArticlePreview,
   type WikiArticleSearchDoc,
@@ -28,17 +35,30 @@ import {
   type WikiChunk,
   type WikiManifest,
   type WikiNamespace,
+  type WikiQuickTable,
+  type WikiStatblockBucket,
 } from '../src/wiki/schemas';
 import { serializeArticleSearchIndex } from '../src/wiki/search';
+import {
+  WikiNpcStatblockFileSchema,
+  WikiStatblockBucketPayloadSchema,
+  type WikiNpcStatblockFile,
+} from '../src/wiki/statblocks';
 import { computeBacklinks, parseWikiMarkdownBody } from '../src/wiki/wikilinks';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const CONTENT_DIR = path.join(ROOT, 'src', 'content', 'wiki');
+const STATBLOCKS_DIR = path.join(CONTENT_DIR, 'statblocks');
 const OUT_DIR = path.join(ROOT, 'src', 'data', 'wiki', 'generated');
 const CHUNKS_DIR = path.join(OUT_DIR, 'chunks');
+const OUT_STATBLOCKS_DIR = path.join(OUT_DIR, 'statblocks');
 
 const ALL_CATEGORIES: WikiCategory[] = [...WikiCategorySchema.options];
 const ALL_NAMESPACES: WikiNamespace[] = ['reglas', 'lore', 'catalogos', 'campana'];
+const ALL_BUCKETS: WikiStatblockBucket[] = ['a-f', 'g-m', 'n-z'];
+const ALL_BUCKETS_6: WikiAlphaBucket6[] = ['a-d', 'e-h', 'i-l', 'm-p', 'q-t', 'u-z'];
+const SUBCHUNK_THRESHOLD = 60;
+const SUBCHUNK_6_THRESHOLD = 180;
 
 function listMarkdownFiles(dir: string): string[] {
   if (!fs.existsSync(dir)) return [];
@@ -47,12 +67,22 @@ function listMarkdownFiles(dir: string): string[] {
   for (const entry of entries) {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
+      if (path.resolve(full) === path.resolve(STATBLOCKS_DIR)) continue;
       files.push(...listMarkdownFiles(full));
     } else if (entry.isFile() && entry.name.endsWith('.md')) {
       files.push(full);
     }
   }
   return files.sort();
+}
+
+function listStatblockFiles(dir: string): string[] {
+  if (!fs.existsSync(dir)) return [];
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((e) => e.isFile() && e.name.endsWith('.json'))
+    .map((e) => path.join(dir, e.name))
+    .sort();
 }
 
 function splitFrontmatter(raw: string, filePath: string): { frontmatterRaw: string; bodyRaw: string } {
@@ -64,10 +94,18 @@ function splitFrontmatter(raw: string, filePath: string): { frontmatterRaw: stri
   return { frontmatterRaw: match[1], bodyRaw: match[2] };
 }
 
-function buildLoaderTs(): string {
-  const cases = ALL_CATEGORIES.map(
-    (cat) => `    case '${cat}':
-      return (await import('./chunks/${cat}.json')).default;`,
+function buildLoaderTs(chunkIds: string[]): string {
+  const chunkCases = chunkIds
+    .sort()
+    .map(
+      (cid) => `    case '${cid}':
+      return (await import('./chunks/${cid}.json')).default;`,
+    )
+    .join('\n');
+
+  const bucketCases = ALL_BUCKETS.map(
+    (b) => `    case '${b}':
+      return (await import('./statblocks/${b}.json')).default;`,
   ).join('\n');
 
   return `/* eslint-disable */
@@ -75,23 +113,36 @@ function buildLoaderTs(): string {
 import {
   WikiChunkSchema,
   WikiManifestSchema,
+  WikiQuickTablesMapSchema,
   type WikiArticle,
-  type WikiCategory,
+  type WikiArticleSearchDoc,
   type WikiChunk,
   type WikiManifest,
+  type WikiQuickTablesMap,
+  type WikiStatblockBucket,
 } from '@/wiki/schemas';
+import {
+  WikiStatblockBucketPayloadSchema,
+  type WikiNpcStatblockFile,
+  type WikiStatblockBucketPayload,
+} from '@/wiki/statblocks';
 import { loadArticleSearchIndex } from '@/wiki/search';
 import type MiniSearch from 'minisearch';
-import type { WikiArticleSearchDoc } from '@/wiki/schemas';
 
 let manifestCache: WikiManifest | null = null;
 let manifestPromise: Promise<WikiManifest> | null = null;
 
+let quickTablesCache: WikiQuickTablesMap | null = null;
+let quickTablesPromise: Promise<WikiQuickTablesMap> | null = null;
+
 let searchIndexCache: MiniSearch<WikiArticleSearchDoc> | null = null;
 let searchIndexPromise: Promise<MiniSearch<WikiArticleSearchDoc>> | null = null;
 
-const chunkCache = new Map<WikiCategory, WikiChunk>();
-const chunkPromises = new Map<WikiCategory, Promise<WikiChunk>>();
+const chunkCache = new Map<string, WikiChunk>();
+const chunkPromises = new Map<string, Promise<WikiChunk>>();
+
+const statblockBucketCache = new Map<WikiStatblockBucket, WikiStatblockBucketPayload>();
+const statblockBucketPromises = new Map<WikiStatblockBucket, Promise<WikiStatblockBucketPayload>>();
 
 export async function loadWikiManifest(): Promise<WikiManifest> {
   if (manifestCache) return manifestCache;
@@ -108,6 +159,23 @@ export async function loadWikiManifest(): Promise<WikiManifest> {
       });
   }
   return manifestPromise;
+}
+
+export async function loadWikiQuickTables(): Promise<WikiQuickTablesMap> {
+  if (quickTablesCache) return quickTablesCache;
+  if (!quickTablesPromise) {
+    quickTablesPromise = import('./quick-tables.json')
+      .then((m) => {
+        const parsed = WikiQuickTablesMapSchema.parse(m.default);
+        quickTablesCache = parsed;
+        return parsed;
+      })
+      .catch((err) => {
+        quickTablesPromise = null;
+        throw err;
+      });
+  }
+  return quickTablesPromise;
 }
 
 export async function loadWikiSearchIndex(): Promise<MiniSearch<WikiArticleSearchDoc>> {
@@ -129,46 +197,128 @@ export async function loadWikiSearchIndex(): Promise<MiniSearch<WikiArticleSearc
   return searchIndexPromise;
 }
 
-async function importChunkRaw(category: WikiCategory): Promise<unknown> {
-  switch (category) {
-${cases}
+async function importChunkRaw(chunkId: string): Promise<unknown> {
+  switch (chunkId) {
+${chunkCases}
+    default:
+      throw new Error(\`Chunk Wiki desconocido: \${chunkId}\`);
   }
 }
 
-export async function loadWikiChunk(category: WikiCategory): Promise<WikiChunk> {
-  const cached = chunkCache.get(category);
+export async function loadWikiChunk(chunkId: string): Promise<WikiChunk> {
+  const cached = chunkCache.get(chunkId);
   if (cached) return cached;
-  let promise = chunkPromises.get(category);
+  let promise = chunkPromises.get(chunkId);
   if (!promise) {
-    promise = importChunkRaw(category)
+    promise = importChunkRaw(chunkId)
       .then((raw) => {
         const parsed = WikiChunkSchema.parse(raw);
-        chunkCache.set(category, parsed);
+        chunkCache.set(chunkId, parsed);
         return parsed;
       })
       .catch((err) => {
-        chunkPromises.delete(category);
+        chunkPromises.delete(chunkId);
         throw err;
       });
-    chunkPromises.set(category, promise);
+    chunkPromises.set(chunkId, promise);
   }
   return promise;
 }
 
 export async function loadWikiArticle(slug: string): Promise<WikiArticle | null> {
   const manifest = await loadWikiManifest();
-  const category = manifest.slugToChunk[slug];
-  if (!category) return null;
-  const chunk = await loadWikiChunk(category);
+  const chunkId = manifest.slugToChunk[slug];
+  if (!chunkId) return null;
+  const chunk = await loadWikiChunk(chunkId);
   return chunk.articles.find((a) => a.slug === slug) ?? null;
 }
+
+async function importStatblockBucketRaw(bucket: WikiStatblockBucket): Promise<unknown> {
+  switch (bucket) {
+${bucketCases}
+  }
+}
+
+export async function loadWikiStatblock(statblockId: string): Promise<WikiNpcStatblockFile | null> {
+  const manifest = await loadWikiManifest();
+  const bucket = manifest.statblockSlugToBucket[statblockId];
+  if (!bucket) return null;
+  let cached = statblockBucketCache.get(bucket);
+  if (!cached) {
+    let promise = statblockBucketPromises.get(bucket);
+    if (!promise) {
+      promise = importStatblockBucketRaw(bucket)
+        .then((raw) => {
+          const parsed = WikiStatblockBucketPayloadSchema.parse(raw);
+          statblockBucketCache.set(bucket, parsed);
+          return parsed;
+        })
+        .catch((err) => {
+          statblockBucketPromises.delete(bucket);
+          throw err;
+        });
+      statblockBucketPromises.set(bucket, promise);
+    }
+    cached = await promise;
+  }
+  return cached.statblocks[statblockId] ?? null;
+}
 `;
+}
+
+function cleanStaleFiles(dir: string, keepNames: Set<string>): void {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir)) {
+    if (entry.endsWith('.json') && !keepNames.has(entry)) {
+      fs.unlinkSync(path.join(dir, entry));
+    }
+  }
 }
 
 function main(): void {
   const t0 = performance.now();
   fs.mkdirSync(CHUNKS_DIR, { recursive: true });
+  fs.mkdirSync(OUT_STATBLOCKS_DIR, { recursive: true });
 
+  // 1) Cargar y validar anexos estadísticos (src/content/wiki/statblocks/*.json)
+  const statblocksByBucket: Record<WikiStatblockBucket, Record<string, WikiNpcStatblockFile>> = {
+    'a-f': {},
+    'g-m': {},
+    'n-z': {},
+  };
+  const statblockSlugToBucket: Record<string, WikiStatblockBucket> = {};
+  const statblockOriginBySlug: Record<string, 'oficial' | 'fanmade'> = {};
+  const statblockFiles = listStatblockFiles(STATBLOCKS_DIR);
+  for (const filePath of statblockFiles) {
+    const rel = path.relative(ROOT, filePath);
+    const raw: unknown = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+    const parsed = WikiNpcStatblockFileSchema.safeParse(raw);
+    if (!parsed.success) {
+      throw new Error(`Statblock inválido en ${rel}:\n${parsed.error.message}`);
+    }
+    const sb = parsed.data;
+    if (statblockSlugToBucket[sb.slug]) {
+      throw new Error(`Statblock duplicado "${sb.slug}" en ${rel}`);
+    }
+    const bucket = getAlphaBucket(sb.slug);
+    statblocksByBucket[bucket][sb.slug] = sb;
+    statblockSlugToBucket[sb.slug] = bucket;
+    statblockOriginBySlug[sb.slug] = sb.statblockOrigin ?? 'oficial';
+  }
+
+  for (const bucket of ALL_BUCKETS) {
+    const payload = WikiStatblockBucketPayloadSchema.parse({
+      bucket,
+      statblocks: statblocksByBucket[bucket],
+    });
+    fs.writeFileSync(
+      path.join(OUT_STATBLOCKS_DIR, `${bucket}.json`),
+      JSON.stringify(payload),
+      'utf-8',
+    );
+  }
+
+  // 2) Leer y validar artículos Markdown
   const files = listMarkdownFiles(CONTENT_DIR);
   const rawArticles: Array<{
     filePath: string;
@@ -194,18 +344,38 @@ function main(): void {
     }
     slugSet.add(fm.slug);
 
+    if (fm.statblockRef && !statblockSlugToBucket[fm.statblockRef]) {
+      throw new Error(
+        `statblockRef "${fm.statblockRef}" en ${rel} no existe en src/content/wiki/statblocks/`,
+      );
+    }
+
     const parsedBody = parseWikiMarkdownBody(bodyRaw);
     const faqIds = new Set(fm.authorFaqs.map((f) => f.id));
+    let hasDirectiveStatblock = false;
     for (const b of parsedBody.blocks) {
       if (b.kind === 'author_faq' && !faqIds.has(b.faqId)) {
         throw new Error(
           `Directiva :::author-faq referencia id inexistente "${b.faqId}" en ${rel}`,
         );
       }
+      if (b.kind === 'npc_statblock') {
+        if (!statblockSlugToBucket[b.statblockId]) {
+          throw new Error(
+            `Directiva :::npc-statblock referencia id inexistente "${b.statblockId}" en ${rel}`,
+          );
+        }
+        hasDirectiveStatblock = true;
+      }
     }
+
+    const hasStatblock = Boolean(
+      fm.hasStatblock || fm.statblockRef || fm.bestiaryRefId || hasDirectiveStatblock,
+    );
 
     const article: WikiArticle = WikiArticleSchema.parse({
       ...fm,
+      hasStatblock,
       toc: parsedBody.toc,
       blocks: parsedBody.blocks,
       linksOut: parsedBody.linksOut,
@@ -221,7 +391,7 @@ function main(): void {
     });
   }
 
-  // Validación estricta de integridad referencial de [[wikilinks]]
+  // 3) Validación estricta de integridad referencial de [[wikilinks]]
   const brokenLinks: string[] = [];
   for (const entry of rawArticles) {
     for (const target of entry.article.linksOut) {
@@ -234,10 +404,10 @@ function main(): void {
     throw new Error(`Enlaces internos rotos detectados:\n  - ${brokenLinks.join('\n  - ')}`);
   }
 
-  // Calcular grafo inverso de backlinks
+  // 4) Calcular grafo inverso de backlinks
   const backlinksMap = computeBacklinks(rawArticles.map((r) => r.article));
 
-  // Adjuntar backlinks a cada artículo y agrupar por categoría
+  // 5) Agrupar artículos y aplicar sub-chunking automático por letra si una categoría supera SUBCHUNK_THRESHOLD
   const articlesByCategory = new Map<WikiCategory, WikiArticle[]>();
   for (const cat of ALL_CATEGORIES) articlesByCategory.set(cat, []);
 
@@ -247,8 +417,8 @@ function main(): void {
     catalogos: 0,
     campana: 0,
   };
-  const slugToChunk: Record<string, WikiCategory> = {};
   const previews: Record<string, WikiArticlePreview> = {};
+  const quickTables: Record<string, WikiQuickTable> = {};
   const searchDocs: WikiArticleSearchDoc[] = [];
 
   for (const entry of rawArticles) {
@@ -258,7 +428,10 @@ function main(): void {
     };
     articlesByCategory.get(withBacklinks.category)!.push(withBacklinks);
     countsByNamespace[withBacklinks.namespace] += 1;
-    slugToChunk[withBacklinks.slug] = withBacklinks.category;
+
+    if (withBacklinks.quickTable) {
+      quickTables[withBacklinks.slug] = withBacklinks.quickTable;
+    }
 
     previews[withBacklinks.slug] = {
       slug: withBacklinks.slug,
@@ -270,12 +443,32 @@ function main(): void {
       priority: withBacklinks.priority,
       tldr: withBacklinks.tldr,
       tldrSteps: withBacklinks.tldrSteps,
-      ...(withBacklinks.quickTable ? { quickTable: withBacklinks.quickTable } : {}),
       primaryBook: withBacklinks.infobox.libroPrincipal.book,
       primaryPages: withBacklinks.infobox.libroPrincipal.pages,
       hasAuthorFaq: withBacklinks.hasAuthorFaq,
       authorFaqCount: withBacklinks.authorFaqs.length,
+      ...(withBacklinks.coverage ? { coverage: withBacklinks.coverage } : {}),
+      hasStatblock: Boolean(withBacklinks.hasStatblock),
+      ...(withBacklinks.hasStatblock
+        ? {
+            statblockOrigin: withBacklinks.statblockRef
+              ? (statblockOriginBySlug[withBacklinks.statblockRef] ?? 'oficial')
+              : 'oficial',
+          }
+        : {}),
     };
+
+    const infoExtras = [
+      withBacklinks.infobox.afiliacion,
+      withBacklinks.infobox.origen,
+      withBacklinks.infobox.tituloCargo,
+      withBacklinks.infobox.raza,
+      withBacklinks.infobox.capital,
+      withBacklinks.infobox.bloque,
+      withBacklinks.infobox.lider,
+    ]
+      .filter((x): x is string => Boolean(x))
+      .join(' ');
 
     const aliasTerms = expandAliasesForTerms([
       withBacklinks.title,
@@ -291,7 +484,7 @@ function main(): void {
       slug: withBacklinks.slug,
       title: withBacklinks.title,
       aliasesText: aliasTerms.join(' '),
-      termsText: withBacklinks.infobox.terminosClave.join(' '),
+      termsText: `${withBacklinks.infobox.terminosClave.join(' ')} ${infoExtras}`.trim(),
       tldr: withBacklinks.tldr,
       headingsText: entry.headingsText,
       bodyText: `${entry.bodyText} ${faqText}`.trim(),
@@ -301,50 +494,93 @@ function main(): void {
       primaryBook: withBacklinks.infobox.libroPrincipal.book,
       priority: withBacklinks.priority,
       hasAuthorFaq: withBacklinks.hasAuthorFaq,
+      hasStatblock: Boolean(withBacklinks.hasStatblock),
     });
   }
 
-  // Emitir los 10 chunks (incluso vacíos para garantizar import() dinámico seguro)
   const chunkCounts = {} as Record<WikiCategory, number>;
+  const slugToChunk: Record<string, string> = {};
+  const chunkIds: string[] = [];
+  const emittedFiles = new Set<string>();
+
   for (const cat of ALL_CATEGORIES) {
     const list = (articlesByCategory.get(cat) ?? []).sort((a, b) =>
       a.title.localeCompare(b.title, 'es'),
     );
-    const chunkPayload: WikiChunk = { category: cat, articles: list };
     chunkCounts[cat] = list.length;
-    fs.writeFileSync(
-      path.join(CHUNKS_DIR, `${cat}.json`),
-      JSON.stringify(chunkPayload),
-      'utf-8',
-    );
-  }
 
-  // Emitir manifest.json
+    if (list.length > SUBCHUNK_6_THRESHOLD) {
+      for (const bucket of ALL_BUCKETS_6) {
+        const sub = list.filter((a) => getAlphaBucket6(a.slug) === bucket);
+        const chunkId = `${cat}-${bucket}`;
+        const chunkPayload: WikiChunk = { category: cat, chunkId, articles: sub };
+        const filename = `${chunkId}.json`;
+        fs.writeFileSync(path.join(CHUNKS_DIR, filename), JSON.stringify(chunkPayload), 'utf-8');
+        chunkIds.push(chunkId);
+        emittedFiles.add(filename);
+        for (const a of sub) slugToChunk[a.slug] = chunkId;
+      }
+    } else if (list.length > SUBCHUNK_THRESHOLD) {
+      for (const bucket of ALL_BUCKETS) {
+        const sub = list.filter((a) => getAlphaBucket(a.slug) === bucket);
+        const chunkId = `${cat}-${bucket}`;
+        const chunkPayload: WikiChunk = { category: cat, chunkId, articles: sub };
+        const filename = `${chunkId}.json`;
+        fs.writeFileSync(path.join(CHUNKS_DIR, filename), JSON.stringify(chunkPayload), 'utf-8');
+        chunkIds.push(chunkId);
+        emittedFiles.add(filename);
+        for (const a of sub) slugToChunk[a.slug] = chunkId;
+      }
+    } else {
+      const chunkPayload: WikiChunk = { category: cat, chunkId: cat, articles: list };
+      const filename = `${cat}.json`;
+      fs.writeFileSync(path.join(CHUNKS_DIR, filename), JSON.stringify(chunkPayload), 'utf-8');
+      chunkIds.push(cat);
+      emittedFiles.add(filename);
+      for (const a of list) slugToChunk[a.slug] = cat;
+    }
+  }
+  cleanStaleFiles(CHUNKS_DIR, emittedFiles);
+
+  // 6) Emitir manifest.json ligero + quick-tables.json separado
   const manifest: WikiManifest = WikiManifestSchema.parse({
-    version: 1,
+    version: 2,
     generatedAt: new Date().toISOString(),
     totalArticles: rawArticles.length,
     chunks: chunkCounts,
+    chunkFiles: chunkIds.sort(),
     countsByNamespace: Object.fromEntries(
       ALL_NAMESPACES.map((ns) => [ns, countsByNamespace[ns]]),
     ) as Record<WikiNamespace, number>,
     slugToChunk,
+    statblockSlugToBucket,
     previews,
     backlinks: backlinksMap,
   });
-  fs.writeFileSync(path.join(OUT_DIR, 'manifest.json'), JSON.stringify(manifest), 'utf-8');
+  const manifestStr = JSON.stringify(manifest);
+  fs.writeFileSync(path.join(OUT_DIR, 'manifest.json'), manifestStr, 'utf-8');
 
-  // Emitir search-index.json (MiniSearch serializado)
+  const quickTablesValidated = WikiQuickTablesMapSchema.parse(quickTables);
+  const quickTablesStr = JSON.stringify(quickTablesValidated);
+  fs.writeFileSync(path.join(OUT_DIR, 'quick-tables.json'), quickTablesStr, 'utf-8');
+
+  // 7) Emitir search-index.json (MiniSearch serializado)
   const serializedIndex = serializeArticleSearchIndex(searchDocs);
   fs.writeFileSync(path.join(OUT_DIR, 'search-index.json'), serializedIndex, 'utf-8');
 
-  // Emitir loader.ts
-  fs.writeFileSync(path.join(OUT_DIR, 'loader.ts'), buildLoaderTs(), 'utf-8');
+  // 8) Emitir loader.ts
+  fs.writeFileSync(path.join(OUT_DIR, 'loader.ts'), buildLoaderTs(chunkIds), 'utf-8');
 
   const elapsed = (performance.now() - t0).toFixed(0);
+  const manifestKb = Buffer.byteLength(manifestStr) / 1024;
   console.log(
-    `[build:wiki] OK · ${rawArticles.length} artículos, ${Object.keys(backlinksMap).length} destinos con backlinks, índice MiniSearch ${(Buffer.byteLength(serializedIndex) / 1024).toFixed(1)} KB (${elapsed} ms)`,
+    `[build:wiki] OK · ${rawArticles.length} artículos, ${statblockFiles.length} fichas NPC, ${Object.keys(backlinksMap).length} destinos con backlinks, manifest ${manifestKb.toFixed(1)} KB, quick-tables ${(Buffer.byteLength(quickTablesStr) / 1024).toFixed(1)} KB, índice ${(Buffer.byteLength(serializedIndex) / 1024).toFixed(1)} KB (${elapsed} ms)`,
   );
+  if (manifestKb > 350) {
+    console.warn(
+      `[build:wiki] AVISO · manifest.json supera 350 KB (${manifestKb.toFixed(1)} KB); considerar extraer tldr/backlinks a chunk diferido.`,
+    );
+  }
 }
 
 main();

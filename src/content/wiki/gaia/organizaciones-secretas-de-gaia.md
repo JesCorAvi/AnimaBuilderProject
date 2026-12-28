@@ -62,7 +62,7 @@ lot: F
 - **Samael (`Core pp. 262–263`):** alianza encubierta de razas y seres sobrenaturales supervivientes. Sufre una fractura creciente entre bloques afines a la luz (*Gabriel, Helenia*) y a la oscuridad (*Alberia*).
 - **Sol Negro (`Core p. 263`):** primera corporación global de Gaïa; negocios legales de transporte cubren el mercado negro de reliquias (precios en [[reliquias-maldiciones-y-complementos|Reliquias y Precios]]).
 - **Orden de Magus y Orden de Yehudah (`Gaïa I pp. 266–267`):** *Magus* (fundada por *Ambrose Magus*, regida por *Magius Locci* y *Alexei Magus*) investiga en academias encubiertas; *Yehudah* (conclave *Azathoth*, cinco círculos) busca someter a los «nules».
-- **Wissenschaft (`Core p. 264`), Selene (`p. 265`) y El Consorcio (`Gaïa I p. 267`):** *Wissenschaft* nació bajo *Lucanor Giovanni* (impulsada por una pieza de metal negro entregada por *Eljared*); *Selene* adiestra huérfanas bajo la Sylvain *Alaxa*; *El Consorcio* protege la economía de manipulaciones mágicas.
+- **Wissenschaft (`Core p. 264`), Selene (`p. 265`) y El Consorcio (`Gaïa I p. 267`):** *Wissenschaft* nació bajo *Lucanor Giovanni* (impulsada por una pieza de metal negro entregada por *Eljared*); *Selene* adiestra huérfanas bajo la Sylvain *Alaxa* y cuenta con [[kali|Kali, la Ejecutora]] como su asesina suprema; *El Consorcio* protege la economía de manipulaciones mágicas.
 
 :::author-faq{id="faq-org-magus-relaciones"}:::
 

@@ -2,8 +2,10 @@ import { BookOpen } from 'lucide-react';
 import { AnimaPlate } from '@/ui/primitives/AnimaOrnament';
 import {
   WIKI_CATEGORY_LABELS,
+  WIKI_COVERAGE_LABELS,
   type WikiBookTheme,
   type WikiCategory,
+  type WikiCoverage,
   type WikiInfobox as WikiInfoboxData,
   type WikiNamespace,
 } from '@/wiki/schemas';
@@ -16,6 +18,8 @@ export function WikiInfobox({
   bookTheme,
   infobox,
   hasAuthorFaq,
+  hasStatblock,
+  coverage,
 }: {
   title: string;
   namespace: WikiNamespace;
@@ -23,7 +27,26 @@ export function WikiInfobox({
   bookTheme: WikiBookTheme;
   infobox: WikiInfoboxData;
   hasAuthorFaq: boolean;
+  hasStatblock?: boolean;
+  coverage?: WikiCoverage;
 }) {
+  const extraRows: Array<{ label: string; value: string }> = [
+    infobox.tituloCargo ? { label: 'Cargo / Título', value: infobox.tituloCargo } : null,
+    infobox.afiliacion ? { label: 'Afiliación', value: infobox.afiliacion } : null,
+    infobox.raza ? { label: 'Raza / Clase', value: infobox.raza } : null,
+    infobox.nivel !== undefined ? { label: 'Nivel', value: String(infobox.nivel) } : null,
+    infobox.origen ? { label: 'Origen', value: infobox.origen } : null,
+    infobox.estado ? { label: 'Estado', value: infobox.estado } : null,
+    infobox.primeraAparicion ? { label: '1.ª aparición', value: infobox.primeraAparicion } : null,
+    infobox.bloque ? { label: 'Bloque', value: infobox.bloque } : null,
+    infobox.capital ? { label: 'Capital', value: infobox.capital } : null,
+    infobox.gobierno ? { label: 'Gobierno', value: infobox.gobierno } : null,
+    infobox.lider ? { label: 'Líder', value: infobox.lider } : null,
+    infobox.sede ? { label: 'Sede', value: infobox.sede } : null,
+    infobox.nivelTecnologico ? { label: 'Nivel tec.', value: infobox.nivelTecnologico } : null,
+    infobox.nivelSobrenatural ? { label: 'Nivel sobrenat.', value: infobox.nivelSobrenatural } : null,
+  ].filter((x): x is { label: string; value: string } => x !== null);
+
   return (
     <AnimaPlate
       book={bookTheme}
@@ -48,6 +71,12 @@ export function WikiInfobox({
               <dd className="text-right font-medium text-foreground">{infobox.subsistema}</dd>
             </div>
           )}
+          {extraRows.map((row) => (
+            <div key={row.label} className="py-1.5 flex items-baseline justify-between gap-2">
+              <dt className="text-muted shrink-0">{row.label}</dt>
+              <dd className="text-right font-medium text-foreground">{row.value}</dd>
+            </div>
+          ))}
           <div className="py-1.5 flex items-baseline justify-between gap-2">
             <dt className="text-muted shrink-0 inline-flex items-center gap-1">
               <BookOpen className="h-3 w-3" aria-hidden="true" />
@@ -57,6 +86,20 @@ export function WikiInfobox({
               {infobox.libroPrincipal.book}, pp. {infobox.libroPrincipal.pages}
             </dd>
           </div>
+          {coverage && (
+            <div className="py-1.5 flex items-baseline justify-between gap-2">
+              <dt className="text-muted shrink-0">Cobertura</dt>
+              <dd className="text-right font-medium text-foreground">
+                {WIKI_COVERAGE_LABELS[coverage]}
+              </dd>
+            </div>
+          )}
+          {hasStatblock && (
+            <div className="py-1.5 flex items-baseline justify-between gap-2">
+              <dt className="text-muted shrink-0">Anexo estadístico</dt>
+              <dd className="text-right font-semibold text-primary">Ficha disponible</dd>
+            </div>
+          )}
           {hasAuthorFaq && (
             <div className="py-1.5 flex items-baseline justify-between gap-2">
               <dt className="text-muted shrink-0">FAQs integradas</dt>

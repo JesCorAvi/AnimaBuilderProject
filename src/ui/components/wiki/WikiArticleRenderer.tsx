@@ -1,15 +1,17 @@
 import * as React from 'react';
 import {
+  AlertCircle,
   ArrowUpRight,
   BookOpen,
   Lightbulb,
   Pin,
   PinOff,
+  Shield,
   SlidersHorizontal,
   Star,
-  AlertCircle,
 } from 'lucide-react';
 import * as Separator from '@radix-ui/react-separator';
+import * as Tabs from '@radix-ui/react-tabs';
 import type {
   WikiArticle,
   WikiArticlePreview,
@@ -19,10 +21,17 @@ import type {
 import { AnimaDiamondRule } from '@/ui/primitives/AnimaOrnament';
 import { Button } from '@/ui/primitives/ui';
 import { WikiAuthorFaqCallout } from './WikiAuthorFaqCallout';
-import { WikiAuthorFaqBadge, WikiCategoryBadge, WikiNamespaceBadge } from './WikiBadge';
+import {
+  WikiAuthorFaqBadge,
+  WikiCategoryBadge,
+  WikiCoverageBadge,
+  WikiNamespaceBadge,
+  WikiStatblockBadge,
+} from './WikiBadge';
 import { WikiCatalogEmbed } from './WikiCatalogEmbed';
 import { WikiInfobox } from './WikiInfobox';
 import { WikiLinkPopover } from './WikiLinkPopover';
+import { WikiNpcStatblock } from './WikiNpcStatblock';
 
 function renderInlineTokens(
   tokens: WikiInlineToken[],
@@ -250,6 +259,13 @@ function renderBlock(
         />
       );
 
+    case 'npc_statblock':
+      return (
+        <div key={idx} className="my-4">
+          <WikiNpcStatblock statblockRef={block.statblockId} bookTheme={article.bookTheme} />
+        </div>
+      );
+
     case 'separator':
       return <AnimaDiamondRule key={idx} className="my-5" />;
   }
@@ -286,6 +302,49 @@ export function WikiArticleRenderer({
   );
   const trailingFaqs = article.authorFaqs.filter((f) => !placedFaqIds.has(f.id));
 
+  const hasInlineStatblock = article.blocks.some((b) => b.kind === 'npc_statblock');
+  const showStatblockTab =
+    Boolean(article.hasStatblock) &&
+    !hasInlineStatblock &&
+    Boolean(article.statblockRef || (article.bestiaryRefId && article.bestiarySection));
+
+  const loreBody = (
+    <>
+      {/* Mini índice de secciones (móvil o compacto) */}
+      {article.toc.length >= 2 && (
+        <nav
+          aria-label="Índice del artículo"
+          className="mt-4 rounded-[2px] border border-border bg-surface/60 px-3 py-2 xl:hidden"
+        >
+          <div className="text-[10px] font-semibold uppercase tracking-wider text-muted mb-1">
+            Contenido
+          </div>
+          <ul className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
+            {article.toc.map((item) => (
+              <li key={item.id}>
+                <a href={`#${item.id}`} className="text-primary hover:underline">
+                  {item.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+
+      {/* Desarrollo estructurado */}
+      <div className="mt-3">
+        {article.blocks.map((b, i) =>
+          renderBlock(b, i, article, previews, onNavigate, onOpenCatalog),
+        )}
+      </div>
+
+      {/* FAQs de autor no colocadas manualmente */}
+      {trailingFaqs.map((faq) => (
+        <WikiAuthorFaqCallout key={faq.id} faq={faq} />
+      ))}
+    </>
+  );
+
   return (
     <article
       data-book={article.bookTheme}
@@ -297,6 +356,12 @@ export function WikiArticleRenderer({
           <div className="flex flex-wrap items-center gap-1.5">
             <WikiNamespaceBadge namespace={article.namespace} />
             <WikiCategoryBadge category={article.category} />
+            {article.coverage && article.coverage !== 'completo' && (
+              <WikiCoverageBadge coverage={article.coverage} />
+            )}
+            {article.hasStatblock && (
+              <WikiStatblockBadge origin={previews[article.slug]?.statblockOrigin} />
+            )}
             {article.hasAuthorFaq && <WikiAuthorFaqBadge />}
             {article.namespace === 'campana' && (
               <span className="text-[10.5px] font-medium text-psychic">
@@ -374,38 +439,45 @@ export function WikiArticleRenderer({
           )}
         </section>
 
-        {/* Mini índice de secciones (móvil o compacto) */}
-        {article.toc.length >= 2 && (
-          <nav
-            aria-label="Índice del artículo"
-            className="mt-4 rounded-[2px] border border-border bg-surface/60 px-3 py-2 xl:hidden"
-          >
-            <div className="text-[10px] font-semibold uppercase tracking-wider text-muted mb-1">
-              Contenido
-            </div>
-            <ul className="flex flex-wrap gap-x-3 gap-y-1 text-xs">
-              {article.toc.map((item) => (
-                <li key={item.id}>
-                  <a href={`#${item.id}`} className="text-primary hover:underline">
-                    {item.text}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+        {/* Desarrollo: con pestaña de Anexo si el artículo tiene ficha estadística */}
+        {showStatblockTab ? (
+          <Tabs.Root defaultValue="lore" className="mt-4 space-y-3">
+            <Tabs.List
+              aria-label="Secciones del artículo y anexo"
+              className="flex items-end gap-1 border-b border-border-strong/70"
+            >
+              <Tabs.Trigger
+                value="lore"
+                className="px-3.5 py-2 text-xs font-medium rounded-t-[2px] border border-b-0 border-transparent text-muted hover:text-foreground data-[state=active]:border-border-strong data-[state=active]:bg-surface data-[state=active]:text-primary data-[state=active]:font-semibold cursor-pointer inline-flex items-center gap-1.5"
+              >
+                <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                Lore y perfil
+              </Tabs.Trigger>
+              <Tabs.Trigger
+                value="ficha"
+                className="px-3.5 py-2 text-xs font-medium rounded-t-[2px] border border-b-0 border-transparent text-muted hover:text-foreground data-[state=active]:border-border-strong data-[state=active]:bg-surface data-[state=active]:text-primary data-[state=active]:font-semibold cursor-pointer inline-flex items-center gap-1.5"
+              >
+                <Shield className="h-3.5 w-3.5" aria-hidden="true" />
+                Anexo: Ficha de Combate
+              </Tabs.Trigger>
+            </Tabs.List>
+
+            <Tabs.Content value="lore" className="focus:outline-none">
+              {loreBody}
+            </Tabs.Content>
+
+            <Tabs.Content value="ficha" className="focus:outline-none">
+              <WikiNpcStatblock
+                statblockRef={article.statblockRef}
+                bestiaryRefId={article.bestiaryRefId}
+                bestiarySection={article.bestiarySection}
+                bookTheme={article.bookTheme}
+              />
+            </Tabs.Content>
+          </Tabs.Root>
+        ) : (
+          loreBody
         )}
-
-        {/* Desarrollo estructurado */}
-        <div className="mt-3">
-          {article.blocks.map((b, i) =>
-            renderBlock(b, i, article, previews, onNavigate, onOpenCatalog),
-          )}
-        </div>
-
-        {/* FAQs de autor no colocadas manualmente */}
-        {trailingFaqs.map((faq) => (
-          <WikiAuthorFaqCallout key={faq.id} faq={faq} />
-        ))}
 
         <Separator.Root className="my-6 h-px bg-border-strong/50" />
 
@@ -463,6 +535,8 @@ export function WikiArticleRenderer({
             bookTheme={article.bookTheme}
             infobox={article.infobox}
             hasAuthorFaq={article.hasAuthorFaq}
+            hasStatblock={article.hasStatblock}
+            coverage={article.coverage}
           />
 
           {article.toc.length >= 2 && (
