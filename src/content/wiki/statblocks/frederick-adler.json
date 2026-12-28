@@ -1,0 +1,167 @@
+{
+  "slug": "frederick-adler",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 5 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 12",
+    "verdict": "discrepante",
+    "summary": "El autor aclaró que en canon es bastante diferente: Novel / Paladín Oscuro de nivel 9 o 10, con mucho Dominar y VOL muy alta."
+  },
+  "entry": {
+    "id": "fan-dp2-frederick-adler",
+    "nombre": "Frederick Adler",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 5,
+    "nivel": 6,
+    "categoria": "Paladín Oscuro",
+    "categoriaOriginal": "Paladín oscuro",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano",
+    "pv": 185,
+    "pvTexto": "185",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 10,
+      "CON": 7,
+      "FUE": 7,
+      "INT": 10,
+      "PER": 8,
+      "POD": 10,
+      "VOL": 11
+    },
+    "resistencias": {
+      "RF": 60,
+      "RM": 70,
+      "RP": 75,
+      "RV": 60,
+      "RE": 60
+    },
+    "turno": 95,
+    "turnoTexto": "95 Natural / Espada corta +5 / 40 Bastarda +5",
+    "ha": 150,
+    "haTexto": "150 Bastarda +5 / Espada corta +5",
+    "hd": 150,
+    "hdTipo": "Parada",
+    "hdTexto": "150 Bastarda +5 / Espada corta +5",
+    "armasTexto": "Espada bastarda +5, Espada corta +5",
+    "danoTexto": "100 Bastarda +5 / 65 Espada corta +5",
+    "taTexto": "Piezas +5 — FIL 5 CON 4 PEN 3 CAL 4 ELE 3 FRI 3 ENE 0 (Llevar armadura 60)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 66 (CM 135)",
+      "acumulacionesTexto": "FUE 2, DES 2, AGI 1, CON 1, POD 2, VOL 2",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Aura, Extensión de Aura al Arma.",
+      "tecnicasTexto": "Kortana (Nv 1, CM 45)."
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Inquietante, Aprendizaje innato (Liderazgo), Sentido del peligro",
+      "Habilidades naturales: Uso de Bastarda, Uso de espada corta"
+    ],
+    "especial": "En canon es Novel / Paladín Oscuro Nv 9–10 con mucho Dominar y VOL muy alta.",
+    "tamanoTexto": "14",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "8",
+    "cansancioTexto": "7",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 170,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Ley",
+        "nombreOriginal": "Ley",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Táctica",
+        "nombreOriginal": "Táctica",
+        "valor": 160,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). Muy distinta en nivel y reparto al concepto oficial confirmado por el autor.",
+    "formatoOrigen": "completo"
+  }
+}

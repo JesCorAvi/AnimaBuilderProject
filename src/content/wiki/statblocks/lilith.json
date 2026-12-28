@@ -1,0 +1,170 @@
+{
+  "slug": "lilith",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 15 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 13",
+    "verdict": "fiel",
+    "summary": "El autor valoró la conversión como muy acertada: señala que tiene algo más de Destreza y algunos ajustes en defensa, pero destaca que el ACT está clavado."
+  },
+  "entry": {
+    "id": "fan-dp2-lilith",
+    "nombre": "Lilith",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 15,
+    "nivel": 12,
+    "categoria": "Hechicero / Warlock",
+    "categoriaOriginal": "Hechicero/ Warlock",
+    "tipoCriatura": "Humana",
+    "gnosis": 10,
+    "claseTexto": "Humana",
+    "pv": 175,
+    "pvTexto": "175",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 9,
+      "CON": 7,
+      "FUE": 6,
+      "INT": 13,
+      "PER": 8,
+      "POD": 12,
+      "VOL": 10
+    },
+    "resistencias": {
+      "RF": 90,
+      "RM": 115,
+      "RP": 110,
+      "RV": 90,
+      "RE": 90
+    },
+    "turno": 130,
+    "turnoTexto": "130 Natural / 120 Alraune (Espada) / 110 Alraune (Látigo)",
+    "ha": 240,
+    "haTexto": "240 Alraune (Scorpio +10)",
+    "hd": 20,
+    "hdTipo": "Parada",
+    "hdTexto": "20 Alraune (Scorpio +10) [sic en el impreso]",
+    "armasTexto": "Alraune (Scorpio +10, Espada-Látigo)",
+    "danoTexto": "85 Alraune (Espada) / 75 Alraune (Látigo)",
+    "taTexto": "Guardarropa Arcano — FIL 4 CON 4 PEN 4 CAL 4 ELE 4 FRI 4 ENE 4 (Llevar armadura 5)",
+    "magia": {
+      "act": 105,
+      "actTexto": "105",
+      "zeon": 1860,
+      "proyeccionMagica": 200,
+      "proyeccionMagicaTexto": "200 Ofensiva / 240 Defensiva (210/250 Alraune)",
+      "nivelMagiaTexto": "80 Luz, 50 Aire (Nobleza); Reg. zeónica 105 (120 Alraune) · Libre Acceso: Apertura, Aseamiento, Bolsa Infinita, Pasar sin Dejar Marca, Comprensión de Idiomas, Protección Anticonceptiva, Eliminar Conjuros, Percibir Sentimientos, Anulación de Magia, Mostrar lo Invisible, Eliminar Cansancio, Montura Mágica, Estancar Conjuro.",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 54 (CM 170)",
+      "acumulacionesTexto": "FUE 1, DES 1, AGI 1, CON 1, POD 2, VOL 2",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Presencia, Extensión de Aura al Arma, Ataque Elemental (Luz), Velocidad Incrementada, Inhumanidad.",
+      "tecnicasTexto": "Dream of Lust"
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Don, Naturaleza Mágica, Inutilidad Somática",
+      "Habilidades naturales: Uso de Látigo, Uso de Espada larga, Ars Magnus Scorpio (Espada-Látigo)",
+      "Metamagia: Sentir la Magia, Forzar Velocidad (Básico), Erudición Defensiva (Básico), Escudos Potenciados (Básico), Eliminar Protección (Básico)"
+    ],
+    "especial": "ACT 120 a través de Alraune; HD impreso como 20 en el PDF original.",
+    "tamanoTexto": "12",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "8",
+    "cansancioTexto": "7",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 75,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 115,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 230,
+        "nota": ""
+      },
+      {
+        "nombre": "Valoración Mágica",
+        "nombreOriginal": "Valoración Mágica",
+        "valor": 280,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 45,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). En el impreso p. 15 la HD aparece como «20» (probable errata tipográfica de 200+); se transcribe literal sin inventar.",
+    "formatoOrigen": "completo"
+  }
+}

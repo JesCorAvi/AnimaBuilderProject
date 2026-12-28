@@ -26,8 +26,12 @@ references:
   - book: "El Círculo de Bardos"
     pages: "Parte II"
     section: "Dereck Shezzard"
+hasStatblock: true
+statblockRef: dereck-shezzard
 status: revisado
 lot: G6A
 ---
 
 **Dereck Shezzard** es uno de los raros individuos conocidos en *El Círculo de Bardos* vinculado a **[[imperium|Imperium]]**. El autor precisa en *Compilación de los Foros* (p. 13) que su estilo real gira en torno a un daño y velocidad extremos y que dispone de los **Sellos del Dragón**.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

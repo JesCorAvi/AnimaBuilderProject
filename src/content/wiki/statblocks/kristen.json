@@ -1,0 +1,161 @@
+{
+  "slug": "kristen",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made de Dramatis Personae. Les Jaeger.pdf, p. 6 (no oficial).",
+  "authorReview": {
+    "source": "Sin evaluación oficial en Compilación de los Foros",
+    "verdict": "sin_evaluar",
+    "summary": "El personaje figura en Dominus Exxet (p. 104), pero esta ficha fan-made no recibió revisión cifra a cifra del autor."
+  },
+  "entry": {
+    "id": "fan-jaeger-kristen",
+    "nombre": "Kristen",
+    "subtitulo": "Conversión fan-made (Les Jaeger)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae: Les Jaeger (Fan-Made)",
+    "pagina": 6,
+    "nivel": 6,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero acróbata",
+    "tipoCriatura": "Humana",
+    "gnosis": 10,
+    "claseTexto": "Humana",
+    "pv": 155,
+    "pvTexto": "155",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 11,
+      "CON": 7,
+      "FUE": 6,
+      "INT": 7,
+      "PER": 11,
+      "POD": 8,
+      "VOL": 8
+    },
+    "resistencias": {
+      "RF": 60,
+      "RM": 65,
+      "RP": 65,
+      "RV": 80,
+      "RE": 60
+    },
+    "turno": 140,
+    "turnoTexto": "140 Natural / Estiletes +10 / Sagittarius",
+    "ha": 210,
+    "haTexto": "210 Estiletes +10 / 210 Sagittarius +10",
+    "hd": 170,
+    "hdTipo": "Esquiva",
+    "hdTexto": "170 Esquiva",
+    "armasTexto": "Estiletes +10, Sagittarius",
+    "danoTexto": "60 Estiletes +10 / 50 Sagittarius",
+    "taTexto": "Cuero +10 — FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 3 ENE 2 (Llevar armadura 5)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 53 (CM 190)",
+      "acumulacionesTexto": "FUE 1, DES 2, AGI 2, CON 1, POD 1, VOL 1",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Eliminación de peso, Extrusión de presencia, Extensión del aura al arma, Inhumanidad.",
+      "tecnicasTexto": "Ninguna listada."
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas: Maestro Marcial, Inmune al Dolor y al Cansancio, Esencia Venenosa",
+      "Habilidades naturales: Tabla de Lanzamiento, Sagittarius (Objetos Arrojadizos), Sagittarius Magister"
+    ],
+    "especial": "Con estiletes y Sagittarius Magister aplica Área, Precisión absoluta y Exterminador.",
+    "tamanoTexto": "13",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "11",
+    "cansancioTexto": "7",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Trucos de manos",
+        "nombreOriginal": "Trucos de manos",
+        "valor": 140,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made de Grifith & Sadrith (no evaluada en Compilación de los Foros).",
+    "formatoOrigen": "completo"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "morrigan",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 19 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 13",
+    "verdict": "parcial",
+    "summary": "Acertada en combate (el autor confirma HA exactamente 260), pero sus poderes de tiempo oficiales son existenciales y muy distintos a la magia estándar."
+  },
+  "entry": {
+    "id": "fan-dp2-morrigan",
+    "nombre": "Morrigan",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 19,
+    "nivel": 12,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Demonio",
+    "gnosis": 40,
+    "claseTexto": "Demonio (Gnosis 40)",
+    "pv": 6085,
+    "pvTexto": "6085",
+    "acumulacionDano": true,
+    "stats": {
+      "AGI": 14,
+      "DES": 12,
+      "CON": 14,
+      "FUE": 13,
+      "INT": 14,
+      "PER": 12,
+      "POD": 16,
+      "VOL": 14
+    },
+    "resistencias": {
+      "RF": 110,
+      "RM": 150,
+      "RP": 110,
+      "RV": 110,
+      "RE": 110
+    },
+    "turno": 155,
+    "turnoTexto": "155 Natural",
+    "ha": 260,
+    "haTexto": "260 Apéndices Demoníacos",
+    "hd": null,
+    "hdTipo": "Esquiva",
+    "hdTexto": "Acumulación",
+    "armasTexto": "Apéndices Demoníacos",
+    "danoTexto": "125 Apéndices Demoníacos (CON/PEN)",
+    "taTexto": "Natural 6, Mística 6",
+    "magia": {
+      "act": 120,
+      "actTexto": "120",
+      "zeon": 1170,
+      "proyeccionMagica": 210,
+      "proyeccionMagicaTexto": "210 Ofensiva",
+      "nivelMagiaTexto": "90 Oscuridad (Tiempo) · Metamagia: Forzar Velocidad (Intermedio), Aguante al Daño Sobrenatural, Magia Vital (Básico), Bucle Existencial (Arcano), Doble Conjuro Innato, Control del Espacio, Transmisión de Magia, Magia Oculta.",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 106 (CM 240)",
+      "acumulacionesTexto": "FUE 3, DES 2, AGI 3, CON 3, POD 4, VOL 3",
+      "habilidadesTexto": "Uso del Ki, Control del Ki.",
+      "tecnicasTexto": "Thanatos, Hypnos, Hades."
+    },
+    "habilidadesEsenciales": [
+      "Características Físicas Sobrehumanas",
+      "Características Anímicas Sobrenaturales",
+      "Don",
+      "Poder Natural",
+      "Inutilidad Somática",
+      "Inutilidad Oral",
+      "Zen",
+      "Exención Física"
+    ],
+    "poderes": [
+      "Ars Magnus: Infinium",
+      "Apéndices Demoníacos (Armas Naturales: -3 TA, +15 Rotura, Área 1 m)",
+      "Reacción Incrementada +30, Dañar Energía, +20 RM, Metamorfismo Completo (Condicionado)",
+      "Control del Espacio (Aura 5 m, RM 100, Paralización Parcial), Ver lo Sobrenatural",
+      "Existencia Compacta (Colosal), Barrera Existencial (3000 PV)"
+    ],
+    "especial": "Entidad demoníaca con Gnosis 40 y Barrera Existencial de 3000 PV en esta conversión fan-made.",
+    "tamanoTexto": "27",
+    "regeneracionTexto": "7",
+    "movimientoTexto": "15",
+    "cansancioTexto": "14",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Valoración Mágica",
+        "nombreOriginal": "Valoración Mágica",
+        "valor": 240,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 130,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). Veredicto oficial parcial: HA 260 exacta, pero sus poderes temporales son distintos en canon.",
+    "formatoOrigen": "completo"
+  }
+}

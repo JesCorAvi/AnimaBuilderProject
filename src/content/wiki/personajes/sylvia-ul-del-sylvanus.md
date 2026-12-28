@@ -30,6 +30,8 @@ references:
   - book: "El Círculo de Bardos"
     pages: "Parte II"
     section: "Los elegidos"
+hasStatblock: true
+statblockRef: sylvia-ul-del-sylvanus
 status: revisado
 lot: G6A
 ---
@@ -37,3 +39,5 @@ lot: G6A
 **Sylvia Ul Del Sylvanus** fue la inquieta y libre hermana menor de [[nerelas-ul-del-sylvanus|Nérelas]] en la desaparecida **[[sylvania|Sylvania]]** (*Gaïa Vol. I*, p. 273).
 
 En el canon oficial (*Compilación de los Foros*, p. 12; *El Círculo de Bardos*), **su `POD` es `15`** (un rasgo innatural compartido por los elegidos), domina vías mágicas y técnicas de Ki superiores a las estimaciones de terceros, posee numerosos objetos sobrenaturales sustraídos de casa y **no utiliza arco ni flechas**.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

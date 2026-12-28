@@ -24,8 +24,12 @@ references:
   - book: "Compilación de los Foros"
     pages: "13"
     section: "Mijhail"
+hasStatblock: true
+statblockRef: mijhail
 status: revisado
 lot: G6A
 ---
 
 **Mijhail** es un *Árbitro* canónico cuya armadura posee propiedades aún más particulares que sus armas (*Compilación de los Foros*, p. 13; *El Círculo de Bardos*).
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

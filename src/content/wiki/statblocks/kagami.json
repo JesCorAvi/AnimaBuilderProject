@@ -1,0 +1,199 @@
+{
+  "slug": "kagami",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 36 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 14",
+    "verdict": "discrepante",
+    "summary": "El autor indicó que en canon «tiene demasiado truco» por ser de Jürgand: su atributo más bajo suele ser 12 gracias a su armadura y posee INT 15."
+  },
+  "entry": {
+    "id": "fan-dp2-kagami",
+    "nombre": "Kagami",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 36,
+    "nivel": 14,
+    "categoria": "Warlock",
+    "categoriaOriginal": "Warlock",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano",
+    "pv": 250,
+    "pvTexto": "250",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 11,
+      "CON": 8,
+      "FUE": 7,
+      "INT": 14,
+      "PER": 7,
+      "POD": 15,
+      "VOL": 9
+    },
+    "resistencias": {
+      "RF": 145,
+      "RM": 175,
+      "RP": 145,
+      "RV": 145,
+      "RE": 145
+    },
+    "turno": 140,
+    "turnoTexto": "Natural 140 / 175 Arma de Alma (Leo +25)",
+    "ha": 275,
+    "haTexto": "275 Arma de Alma",
+    "hd": 275,
+    "hdTipo": "Parada",
+    "hdTexto": "275 Arma de Alma",
+    "armasTexto": "Arma de Alma (Leo +25, Espada-Pistola)",
+    "danoTexto": "155/150 Espada / Bala",
+    "taTexto": "Jürgeneth — FIL 10 CON 10 PEN 10 CAL 10 ELE 10 FRI 10 ENE 10 (Llevar armadura 5)",
+    "magia": {
+      "act": 210,
+      "actTexto": "210",
+      "zeon": 2480,
+      "proyeccionMagica": 275,
+      "proyeccionMagicaTexto": "Proyección mágica como ataque y defensa (275 con Arma de Alma)",
+      "nivelMagiaTexto": "65 Creación, 50 Oscuridad, 40 Ilusión · Metamagia: Erudición Ofensiva (1 Esfera), Eliminar Protección (1 Esfera), Precisión Mística (1 Esfera), Área Potenciada (1 Esfera). Hechizo seleccionado: Transmigrar Almas (Esencia). Libre Acceso: Aseamiento, Mensaje Estático, Mover Objetos, Bolsa Infinita, Encantar, Pasar sin Dejar Marca, Cerrar Mágicamente, Comprensión de Idiomas, Enviar Mensaje, Cambio de Aspecto, Eliminar Conjuros, Resistir el Dolor, Leer la Mente, Enlentecer, Eliminar Cansancio Nivel, Aumento de Características Mentales.",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 104 (64 + 40 Armadura) (CM 280)",
+      "acumulacionesTexto": "FUE 1, DES 2, AGI 1, CON 1, POD 3, VOL 1",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Extrusión del Aura, Extensión del Aura al Arma, Transmisión del Ki, Uso de la Energía Necesaria, Ocultación del Ki, Inhumanidad.",
+      "tecnicasTexto": "Prometeo, Heyoka, Veles"
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Don completo, Naturaleza Mágica, Aprendizaje innato (Ciencia), Miopía",
+      "Habilidades naturales: Uso de Espada Larga, Uso de Pistola, Ars Magnus: Leo (Espada-Pistola), Tabla de Sujeción, Proyección Mágica como ataque y defensa"
+    ],
+    "especial": "La nota del autor precisa que el atributo mínimo oficial de Kagami suele ser 12 gracias a su armadura e INT 15.",
+    "tamanoTexto": "15",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "12 (8+4)",
+    "cansancioTexto": "8",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Pilotar",
+        "nombreOriginal": "Pilotar",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 300,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Valoración Mágica",
+        "nombreOriginal": "Valoración Mágica",
+        "valor": 240,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Detección del Ki",
+        "nombreOriginal": "Detección del Ki",
+        "valor": 192,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultación del Ki",
+        "nombreOriginal": "Ocultación del Ki",
+        "valor": 200,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). En el impreso p. 36 Erudición Ofensiva aparece duplicada en la lista de Metamagia.",
+    "formatoOrigen": "completo"
+  }
+}

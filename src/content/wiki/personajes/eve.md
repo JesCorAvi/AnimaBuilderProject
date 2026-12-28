@@ -23,8 +23,12 @@ references:
   - book: "Gaïa Vol. II"
     pages: "101–103"
     section: "Dafne"
+hasStatblock: true
+statblockRef: eve
 status: revisado
 lot: G6A
 ---
 
 **Eve** figura en el arco insular de [[dafne|Dafne]] (*Gaïa Vol. II*, pp. 101–103). En *El Círculo de Bardos* se la caracteriza conceptualmente como un «lienzo en blanco» ligado a ilusiones de [[fundamentos-del-ki|Ki]].
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

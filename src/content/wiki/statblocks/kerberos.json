@@ -1,0 +1,167 @@
+{
+  "slug": "kerberos",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 11 (ref. Les Jaeger p. 12, no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 13",
+    "verdict": "discrepante",
+    "summary": "El autor aclaró que aunque se parece conceptualmente, en canon «no es así en general»; eso sí, confirma que ataca aproximadamente con 230."
+  },
+  "entry": {
+    "id": "fan-dp2-kerberos",
+    "nombre": "Kerberos",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final / Les Jaeger)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 11,
+    "nivel": 8,
+    "categoria": "Paladín Oscuro / Guerrero",
+    "categoriaOriginal": "Paladín oscuro /Guerrero",
+    "tipoCriatura": "Vetala (fan-made)",
+    "gnosis": 10,
+    "claseTexto": "Vetala (ajuste +3 en esta conversión)",
+    "pv": 240,
+    "pvTexto": "240",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 11,
+      "DES": 11,
+      "CON": 8,
+      "FUE": 11,
+      "INT": 9,
+      "PER": 8,
+      "POD": 9,
+      "VOL": 11
+    },
+    "resistencias": {
+      "RF": 75,
+      "RM": 75,
+      "RP": 85,
+      "RV": 75,
+      "RE": 75
+    },
+    "turno": 110,
+    "turnoTexto": "110 Natural",
+    "ha": 230,
+    "haTexto": "230 Garras de Sangre",
+    "hd": 225,
+    "hdTipo": "Parada",
+    "hdTexto": "225 Garras de Sangre",
+    "armasTexto": "Garras de Sangre (Armas naturales)",
+    "danoTexto": "70/75 Garras de Sangre",
+    "taTexto": "Gabardina de Mando (Gabardina Armada +10) — FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 4 ENE 2 (Llevar armadura 60/65)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 77 (CM 250)",
+      "acumulacionesTexto": "FUE 2 (3), DES 2, AGI 1, CON 1, POD 1 (2), VOL 2",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Presencia, Extensión de Aura al Arma, Inhumanidad.",
+      "tecnicasTexto": "Bendición de Medianoche, Derecho de Sangre, Sanguinis Vitae."
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas: Sentido del combate (parada), Sangre de las Grandes Bestias",
+      "Habilidades naturales: Uso de Armas naturales"
+    ],
+    "especial": "FUE 11/12/13, POD 9/10, RM 75/80, Reg 2/6 según estado en la conversión original.",
+    "tamanoTexto": "19",
+    "regeneracionTexto": "2/6",
+    "movimientoTexto": "8",
+    "cansancioTexto": "9",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 185,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Proezas de Fuerza",
+        "nombreOriginal": "Proezas de Fuerza",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Alquimia",
+        "nombreOriginal": "Alquimia",
+        "valor": 100,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made unificada (DP Vol. II [Revisado FINAL] p. 11 y Les Jaeger p. 12). Alquimia 100 (Pociones 180), Liderazgo 185/190, Proezas 100/120.",
+    "formatoOrigen": "completo"
+  }
+}

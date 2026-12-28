@@ -27,6 +27,8 @@ references:
   - book: "Compilación de los Foros"
     pages: "14"
     section: "Kagami"
+hasStatblock: true
+statblockRef: kagami
 status: revisado
 lot: G6A
 ---
@@ -34,3 +36,5 @@ lot: G6A
 **Kagami** (*El Renegado*) desertó de **[[jurgand|Jürgand]]** hace unos quince años tras descubrir secretos de **[[imperium|Imperium]]** mientras manipulaba la base de datos (*Gaïa Vol. II*, pp. 176–177). Tiene problemas de vista (usa lentes especiales) y transmigra su conciencia a avatares temporales para evitar ser detectado.
 
 Actualmente coopera con [[nerelas-ul-del-sylvanus|Nérelas]] para reactivar **[[el-ojo-de-dios|El Ojo de Dios]]**, planeando apropiarse de él (*Gaïa Vol. II*, p. 178). Según *Compilación de los Foros* (p. 14), su atributo más bajo ronda `12` por efecto de su armadura y posee `INT 15`.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

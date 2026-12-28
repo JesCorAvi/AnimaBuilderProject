@@ -1,0 +1,241 @@
+{
+  "slug": "sylvia-ul-del-sylvanus",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 9 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 12",
+    "verdict": "parcial",
+    "summary": "Combate bastante acertado, pero el autor puntualizó que su POD real es 15, sus vías y técnicas de Ki son mayores, lleva más objetos y NO usa arco ni flechas."
+  },
+  "entry": {
+    "id": "fan-dp2-sylvia-ul-del-sylvanus",
+    "nombre": "Sylvia Ul Del Sylvanus",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 9,
+    "nivel": 11,
+    "categoria": "Explorador / Warlock",
+    "categoriaOriginal": "Explorador /Warlock",
+    "tipoCriatura": "Sylvain",
+    "gnosis": 10,
+    "claseTexto": "Sylvain",
+    "pv": 220,
+    "pvTexto": "220",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 13,
+      "DES": 13,
+      "CON": 8,
+      "FUE": 6,
+      "INT": 12,
+      "PER": 11,
+      "POD": 13,
+      "VOL": 9
+    },
+    "resistencias": {
+      "RF": 90,
+      "RM": 145,
+      "RP": 120,
+      "RV": 100,
+      "RE": 110
+    },
+    "turno": 145,
+    "turnoTexto": "145 Natural / 105 Kaithel Real [fan-made] / 135 Espada Ceremonial Sylvanus",
+    "ha": 260,
+    "haTexto": "260 Kaithel Real [fan-made] / 260 Espada Ceremonial Sylvanus",
+    "hd": 255,
+    "hdTipo": "Esquiva",
+    "hdTexto": "255 Esquiva",
+    "armasTexto": "Espada Ceremonial Sylvanus, Kaithel Real [NO canon según el autor]",
+    "danoTexto": "85 Flecha descarga +5 / 85 Espada Ceremonial Sylvanus",
+    "taTexto": "Traje Ceremonial de Sylvanus — FIL 4 CON 4 PEN 4 CAL 4 ELE 4 FRI 4 ENE 5 (Llevar armadura 5)",
+    "magia": {
+      "act": 100,
+      "actTexto": "100",
+      "zeon": 800,
+      "proyeccionMagica": 200,
+      "proyeccionMagicaTexto": "200",
+      "nivelMagiaTexto": "50 Luz, 10 Esencia · Metamagia: Incremento Destructivo (Arcano), Eliminar Protección (Básico), Precisión Mística (Básico), Erudición Ofensiva (Básico). Libre Acceso: Aseamiento, Crear música, Niebla, Celeridad, Eliminar conjuros, Transporte rápido.",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 70 (CM 220)",
+      "acumulacionesTexto": "FUE 1, DES 3, AGI 3, CON 1, POD 3, VOL 1",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Extrusión de Aura, Extensión del Aura al Arma, Uso de la Energía Necesaria, Ocultación del Ki, Técnicas Improvisadas.",
+      "tecnicasTexto": "Fantaisie Impromptu"
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Don, Inutilidad somática, Encanto",
+      "Habilidades naturales: Uso de Espada larga, Uso de Arco largo [no canon según el autor]"
+    ],
+    "especial": "En canon oficial Sylvia posee POD 15, más magia, más técnicas de Ki y NO usa arco ni flechas.",
+    "tamanoTexto": "13",
+    "regeneracionTexto": "4",
+    "movimientoTexto": "13",
+    "cansancioTexto": "8",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Rastrear",
+        "nombreOriginal": "Rastrear",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Animales",
+        "nombreOriginal": "Animales",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Herbolaria",
+        "nombreOriginal": "Herbolaria",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 130,
+        "nota": ""
+      },
+      {
+        "nombre": "Valoración Mágica",
+        "nombreOriginal": "Valoración Mágica",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Etiqueta",
+        "nombreOriginal": "Etiqueta",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Música",
+        "nombreOriginal": "Música",
+        "valor": 95,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Trampería",
+        "nombreOriginal": "Trampería",
+        "valor": 110,
+        "nota": ""
+      },
+      {
+        "nombre": "Detección del Ki",
+        "nombreOriginal": "Detección del Ki",
+        "valor": 270,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultación del Ki",
+        "nombreOriginal": "Ocultación del Ki",
+        "valor": 170,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). ¡Atención! El arco Kaithel Real es invención fan-made: el autor desmintió que Sylvia use arco o flechas.",
+    "formatoOrigen": "completo"
+  }
+}

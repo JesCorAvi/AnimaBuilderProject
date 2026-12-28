@@ -23,8 +23,12 @@ references:
   - book: "Compilación de los Foros"
     pages: "12, 15–16"
     section: "Las paradojas de la familia Delacroix"
+hasStatblock: true
+statblockRef: luther-delacroix
 status: revisado
 lot: G6A
 ---
 
 **Luther Delacroix** actúa como representante y patriarca activo de los *Delacroix* dentro de **[[sol-negro|Sol Negro]]**, en nombre de su padre ausente (*Compilación de los Foros*, pp. 15–16; *Core Exxet*, p. 263).
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

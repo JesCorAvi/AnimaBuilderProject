@@ -1,0 +1,191 @@
+{
+  "slug": "dereck-shezzard",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 33 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 13",
+    "verdict": "discrepante",
+    "summary": "El autor rechazó la conversión («Mnn... No.»): en canon se basa en daño desmedido y velocidad extrema (tecnología de Imperium), aunque sí posee los Sellos del Dragón."
+  },
+  "entry": {
+    "id": "fan-dp2-dereck-shezzard",
+    "nombre": "Dereck Shezzard",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 33,
+    "nivel": 12,
+    "categoria": "Guerrero / Tecnicista / Tao",
+    "categoriaOriginal": "Guerrero/ Tecnicista/ Tao",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano",
+    "pv": 225,
+    "pvTexto": "225",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 8,
+      "DES": 13,
+      "CON": 8,
+      "FUE": 11,
+      "INT": 7,
+      "PER": 6,
+      "POD": 11,
+      "VOL": 9
+    },
+    "resistencias": {
+      "RF": 120,
+      "RM": 105,
+      "RP": 95,
+      "RV": 120,
+      "RE": 120
+    },
+    "turno": 155,
+    "turnoTexto": "155 Artes Marciales",
+    "ha": 270,
+    "haTexto": "270 Artes Marciales",
+    "hd": 270,
+    "hdTipo": "Parada",
+    "hdTexto": "270 Artes Marciales",
+    "armasTexto": "Artes Marciales",
+    "danoTexto": "130 Artes Marciales",
+    "taTexto": "Ninguna (Llevar armadura 40)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 110 (CM 505)",
+      "acumulacionesTexto": "FUE 3, DES 3, AGI 1, CON 1, POD 2, VOL 1",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Extrusión de Presencia, Extensión de Aura al Arma, Uso de la Energía Necesaria, Ocultación del Ki, Inhumanidad.",
+      "tecnicasTexto": "Neokinesis, Neo Bala, Neo Génesis"
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas: Sangre del Dragón, Al Límite, Resistencia Física Excepcional",
+      "Habilidades naturales: Uso de Espada Larga, Moai Thai (Supremo), Lama (Base), Kardad (Avanzado), Hakyouken (Base), Ars Magnus: Transformación, Ars Magnus: Los Sellos del Dragón (10 Sellos)"
+    ],
+    "especial": "Confirmado en canon el uso de los Sellos del Dragón.",
+    "tamanoTexto": "17",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "8",
+    "cansancioTexto": "8",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 50,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 35,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 125,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Táctica",
+        "nombreOriginal": "Táctica",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Proezas de Fuerza",
+        "nombreOriginal": "Proezas de Fuerza",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 105,
+        "nota": ""
+      },
+      {
+        "nombre": "Detección del Ki",
+        "nombreOriginal": "Detección del Ki",
+        "valor": 305,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultación del Ki",
+        "nombreOriginal": "Ocultación del Ki",
+        "valor": 305,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). Veredicto oficial discrepante: solo coincide la posesión de los Sellos del Dragón.",
+    "formatoOrigen": "completo"
+  }
+}

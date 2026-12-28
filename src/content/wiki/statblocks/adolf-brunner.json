@@ -1,0 +1,170 @@
+{
+  "slug": "adolf-brunner",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made de Dramatis Personae. Les Jaeger.pdf, p. 16 (no oficial).",
+  "authorReview": {
+    "source": "El Círculo de Bardos (Adolf Brunner)",
+    "verdict": "fiel",
+    "summary": "Coincide conceptualmente con lo confirmado por el autor: Hechicero 9 / Novel 5, vías de Creación y Esencia (Sangre) y naturaleza de quimera."
+  },
+  "entry": {
+    "id": "fan-jaeger-adolf-brunner",
+    "nombre": "Adolf Brunner",
+    "subtitulo": "Conversión fan-made (Les Jaeger)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae: Les Jaeger (Fan-Made)",
+    "pagina": 16,
+    "nivel": 9,
+    "categoria": "Novel / Hechicero",
+    "categoriaOriginal": "Novel/Hechicero",
+    "tipoCriatura": "Humano (Quimera)",
+    "gnosis": 10,
+    "claseTexto": "Humano (Quimera)",
+    "pv": 180,
+    "pvTexto": "180",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 6,
+      "DES": 8,
+      "CON": 10,
+      "FUE": 8,
+      "INT": 13,
+      "PER": 7,
+      "POD": 11,
+      "VOL": 9
+    },
+    "resistencias": {
+      "RF": 85,
+      "RM": 100,
+      "RP": 80,
+      "RV": 85,
+      "RE": 85
+    },
+    "turno": 100,
+    "turnoTexto": "100 Natural",
+    "ha": 0,
+    "haTexto": "Sin armas listadas",
+    "hd": 0,
+    "hdTipo": "Esquiva",
+    "hdTexto": "Sin HD listada",
+    "armasTexto": "Ninguna",
+    "danoTexto": "Ninguno",
+    "taTexto": "Ninguna",
+    "magia": {
+      "act": 60,
+      "actTexto": "60",
+      "zeon": 1400,
+      "proyeccionMagica": 200,
+      "proyeccionMagicaTexto": "200",
+      "nivelMagiaTexto": "80 Esencia (Sangre), 40 Creación · Libre Acceso: Atar, Mensaje estático, Recrear imagen, Atraer alimañas menores, Serenidad, Enviar mensaje, Modificar el tamaño, Resistencia al dolor, Absorber información, Fusionar con el cuerpo, Plaga, Contención.",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": null,
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Don, Apto para un campo (Intelectuales), Miopía",
+      "Mutaciones Quimera (ajuste +3): órganos de repuesto, cuatro corazones, nube de tinta, feromonas de mando, flotación gaseosa"
+    ],
+    "especial": "Categorías, vías (Creación + Esencia/Sangre) y naturaleza quimérica coinciden conceptualmente con El Círculo de Bardos.",
+    "tamanoTexto": "18",
+    "regeneracionTexto": "3",
+    "movimientoTexto": "6",
+    "cansancioTexto": "10",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Valoración Mágica",
+        "nombreOriginal": "Valoración Mágica",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 140,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made de Grifith & Sadrith. Ciencia 120 (200 Biología), Medicina 200 (280 Cirugía).",
+    "formatoOrigen": "completo"
+  }
+}

@@ -695,4 +695,64 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     ).toBe(true);
     expect(faqFacetRes.results.some((r) => r.articleSlug === 'metarreglas-y-erratas-generales')).toBe(true);
   });
+
+  it('valida los 18 anexos fan-made Opción A (G8) con authorReview, sin lore y canon intacto', () => {
+    const manifest = WikiManifestSchema.parse(
+      JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'manifest.json'), 'utf-8')),
+    );
+    const fanmadeSlugs = [
+      'lilith',
+      'morrigan',
+      'reinhold',
+      'mijhail',
+      'kristen',
+      'adolf-brunner',
+      'eve',
+      'hiro',
+      'faust-orbatos',
+      'vayl',
+      'dereck-shezzard',
+      'kagami',
+      'rah-sith',
+      'marchosias-lostaroth',
+      'frederick-adler',
+      'luther-delacroix',
+      'sylvia-ul-del-sylvanus',
+      'kerberos',
+    ];
+    for (const slug of fanmadeSlugs) {
+      const preview = manifest.previews[slug];
+      expect(preview, `Falta artículo ${slug} en manifest`).toBeTruthy();
+      expect(preview?.hasStatblock).toBe(true);
+      expect(preview?.statblockOrigin).toBe('fanmade');
+
+      const bucket = manifest.statblockSlugToBucket[slug];
+      expect(bucket, `Falta bucket statblock para ${slug}`).toBeTruthy();
+      const payload = WikiStatblockBucketPayloadSchema.parse(
+        JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'statblocks', `${bucket}.json`), 'utf-8')),
+      );
+      const sb = payload.statblocks[slug];
+      expect(sb, `Falta ficha ${slug} en bucket ${bucket}`).toBeTruthy();
+      expect(sb?.statblockOrigin).toBe('fanmade');
+      expect(sb?.lore).toBeUndefined();
+      expect(sb?.authorReview?.summary.length ?? 0).toBeGreaterThan(10);
+      expect(sb?.sourceNote?.length ?? 0).toBeGreaterThan(10);
+    }
+
+    // El Coronel se mantiene estrictamente oficial (DP1)
+    expect(manifest.previews['el-coronel']?.statblockOrigin).toBe('oficial');
+    // Kyler y Frey/Freya excluidos del canon
+    expect(manifest.previews.kyler).toBeUndefined();
+    expect(manifest.previews['frey-y-freya']).toBeUndefined();
+    // Sylvia no afirma usar arco Kaithel Real en su lore oficial
+    const sylviaMd = fs.readFileSync(
+      path.join(process.cwd(), 'src', 'content', 'wiki', 'personajes', 'sylvia-ul-del-sylvanus.md'),
+      'utf-8',
+    );
+    expect(sylviaMd).toContain('POD');
+    expect(sylviaMd).toContain('no utiliza arco ni flechas');
+    expect(sylviaMd).not.toContain('Kaithel Real');
+    // Volumen total de la enciclopedia expandida
+    expect(manifest.totalArticles).toBeGreaterThanOrEqual(1150);
+  });
 });

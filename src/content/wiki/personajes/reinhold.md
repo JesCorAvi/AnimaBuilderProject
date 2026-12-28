@@ -22,8 +22,12 @@ references:
   - book: "Compilación de los Foros"
     pages: "13"
     section: "Reinhold"
+hasStatblock: true
+statblockRef: reinhold
 status: revisado
 lot: G6A
 ---
 
 **Reinhold** es un combatiente canónico de *Anima: Beyond Fantasy* cuya fidelidad conceptual en conversión fan-made fue avalada por el autor en *Compilación de los Foros* (p. 13).
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

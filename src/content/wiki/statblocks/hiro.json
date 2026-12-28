@@ -1,0 +1,150 @@
+{
+  "slug": "hiro",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 26 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 13",
+    "verdict": "fiel",
+    "summary": "El autor indicó no haber hecho ficha oficial de rol para Hiro (solo AT) y elogió esta conversión («está genial»)."
+  },
+  "entry": {
+    "id": "fan-dp2-hiro",
+    "nombre": "Hiro",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 26,
+    "nivel": 7,
+    "categoria": "Guerrero Acróbata",
+    "categoriaOriginal": "Guerrero Acróbata",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano (ajuste +2 Proceso)",
+    "pv": 180,
+    "pvTexto": "180",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 13,
+      "DES": 11,
+      "CON": 8,
+      "FUE": 8,
+      "INT": 7,
+      "PER": 6,
+      "POD": 7,
+      "VOL": 10
+    },
+    "resistencias": {
+      "RF": 70,
+      "RM": 65,
+      "RP": 75,
+      "RV": 70,
+      "RE": 70
+    },
+    "turno": 180,
+    "turnoTexto": "180 Artes Marciales",
+    "ha": 215,
+    "haTexto": "215 Artes Marciales",
+    "hd": 215,
+    "hdTipo": "Esquiva",
+    "hdTexto": "215 Esquiva",
+    "armasTexto": "Artes Marciales",
+    "danoTexto": "60 Artes Marciales",
+    "taTexto": "Trajes de Combate Ranger Avenger (Completa de Cuero +10) — FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 3 ENE 2 (Llevar armadura 10)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 61 (CM 255)",
+      "acumulacionesTexto": "FUE 2, DES 3, AGI 3, CON 1, POD 1, VOL 2",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Eliminación de Peso, Extrusión de Presencia.",
+      "tecnicasTexto": "Shooting Star Flash, Garo Fang, Rider Kick"
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas: Reflejos Rápidos, Maestro Marcial",
+      "Habilidades naturales: Combate Desarmado, Shotokan (Supremo), Ars Magnus: Ataque Final",
+      "Ajuste +2: Físico sobrehumano (DES/AGI Inhumanas, Inhumanidad), Regeneración de tejidos (+4 Reg, +30 RF críticos), Potencia reactiva (Impacto 10), Vuelo telequinético (Muy Difícil, recarga 5 asaltos)"
+    ],
+    "especial": "Sin ficha oficial de rol ni arcano asignado en canon.",
+    "tamanoTexto": "16",
+    "regeneracionTexto": "6",
+    "movimientoTexto": "13",
+    "cansancioTexto": "8",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Pilotar",
+        "nombreOriginal": "Pilotar",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 85,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 65,
+        "nota": ""
+      },
+      {
+        "nombre": "Trucos de Manos",
+        "nombreOriginal": "Trucos de Manos",
+        "valor": 125,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues).",
+    "formatoOrigen": "completo"
+  }
+}

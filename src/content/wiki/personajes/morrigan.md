@@ -25,8 +25,12 @@ references:
   - book: "Compilación de los Foros"
     pages: "13"
     section: "Morrigan"
+hasStatblock: true
+statblockRef: morrigan
 status: revisado
 lot: G6A
 ---
 
 **Morrigan** es mencionada en *Gaïa Vol. II* (p. 170) y evaluada en *Compilación de los Foros* (p. 13), donde se confirma que su `HA` oficial es exactamente **`260`** y que sus poderes temporales son de naturaleza existencial, no meramente mágica.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

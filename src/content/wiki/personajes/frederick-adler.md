@@ -28,8 +28,12 @@ references:
   - book: "El Círculo de Bardos"
     pages: "Parte II"
     section: "La Mano del Emperador"
+hasStatblock: true
+statblockRef: frederick-adler
 status: revisado
 lot: G6A
 ---
 
 **Frederick Adler** es uno de los agentes más célebres de **[[la-mano-del-emperador|La Mano del Emperador]]** (*El Círculo de Bardos*). El autor precisa en *Compilación de los Foros* (p. 12) que conceptualmente es *Novel / Paladín Oscuro* de nivel `9–10`, con gran dominio de *Dominar* y una *Voluntad* muy elevada.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

@@ -24,8 +24,12 @@ references:
   - book: "El Círculo de Bardos"
     pages: "Parte II"
     section: "Adolf Brunner"
+hasStatblock: true
+statblockRef: adolf-brunner
 status: revisado
 lot: G6A
 ---
 
 Según **El Círculo de Bardos**, **Adolf Brunner** es *Hechicero Nv 9 / Novel Nv 5* versado en las vías de *Creación* y *Esencia* (subvía *Sangre*), amigo personal de [[kerberos|Kerberos]] y crítico con el desperdicio de talento de Balthassar.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

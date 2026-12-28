@@ -1,0 +1,167 @@
+{
+  "slug": "marchosias-lostaroth",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 3 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 12",
+    "verdict": "fiel",
+    "summary": "El autor la consideró casi perfecta: en canon tiene DES 13, algo más de INT (8) y técnicas de Ki ligeramente distintas salvo Neokinesis."
+  },
+  "entry": {
+    "id": "fan-dp2-marchosias-lostaroth",
+    "nombre": "Marchosias Lostaroth",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 3,
+    "nivel": 10,
+    "categoria": "Tecnicista",
+    "categoriaOriginal": "Tecnicista",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano",
+    "pv": 260,
+    "pvTexto": "260",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 11,
+      "CON": 8,
+      "FUE": 10,
+      "INT": 6,
+      "PER": 8,
+      "POD": 12,
+      "VOL": 7
+    },
+    "resistencias": {
+      "RF": 85,
+      "RM": 95,
+      "RP": 80,
+      "RV": 85,
+      "RE": 85
+    },
+    "turno": 125,
+    "turnoTexto": "125 Natural / 95 Platinum / 115 Platina y Algol",
+    "ha": 260,
+    "haTexto": "260 Platinum, 260 Platina, 250 Algol",
+    "hd": 260,
+    "hdTipo": "Parada",
+    "hdTexto": "260 Parada (Platinum, Platina y Algol)",
+    "armasTexto": "Platinum, Platina, Algol",
+    "danoTexto": "140 Platinum / 115 Platina y Algol",
+    "taTexto": "Ninguna (Llevar armadura 15)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 104 (CM 510)",
+      "acumulacionesTexto": "FUE 4 (5), DES 5, AGI 5, CON 1, POD 5, VOL 1",
+      "habilidadesTexto": "Uso del ki, Control del ki, Extrusión de presencia, Extensión del aura al arma, Aura de combate, Inhumanidad.",
+      "tecnicasTexto": "Neokinesis, Señor de la Masacre, Neo Genocidio, Aura de Muerte, Aniquilación Final."
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Sentido del combate (parada), Ambidestría, Difícil de matar, Poder innato, Fácil posesión",
+      "Habilidades naturales: Tabla de Espada larga, Tabla de bárbaro, Ars Magnus Berserker, Agon: Límite de la Guerra"
+    ],
+    "especial": "En esta conversión sufre daño doble de armas sagradas tras fallar un Control de Poder de Avatar del Infierno.",
+    "tamanoTexto": "18",
+    "regeneracionTexto": "2",
+    "movimientoTexto": "10",
+    "cansancioTexto": "8",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 25,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Memorizar",
+        "nombreOriginal": "Memorizar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 170,
+        "nota": ""
+      },
+      {
+        "nombre": "Proezas de Fuerza",
+        "nombreOriginal": "Proezas de Fuerza",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 120,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues).",
+    "formatoOrigen": "completo"
+  }
+}

@@ -26,8 +26,12 @@ references:
   - book: "Compilación de los Foros"
     pages: "13"
     section: "Kerberos"
+hasStatblock: true
+statblockRef: kerberos
 status: revisado
 lot: G6A
 ---
 
 Según **El Círculo de Bardos**, **Kerberos** es un antiguo noble vampírico (*no* un Vrykolakas) que fue sellado en su ataúd por crímenes contra su propia raza tras intentar forjar su propio reino. Respeta a [[adolf-brunner|Adolf Brunner]] como uno de los pocos humanos dignos de conversar sobre filosofía. *Compilación de los Foros* (p. 13) señala que su ataque real ronda **`230`**.
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

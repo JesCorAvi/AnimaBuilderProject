@@ -1,0 +1,199 @@
+{
+  "slug": "luther-delacroix",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 7 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 12",
+    "verdict": "discrepante",
+    "summary": "El autor indicó expresamente que es «la menos parecida de todas al concepto original»."
+  },
+  "entry": {
+    "id": "fan-dp2-luther-delacroix",
+    "nombre": "Luther Delacroix",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 7,
+    "nivel": 7,
+    "categoria": "Novel",
+    "categoriaOriginal": "Novel",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano",
+    "pv": 130,
+    "pvTexto": "130",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 7,
+      "DES": 8,
+      "CON": 7,
+      "FUE": 5,
+      "INT": 10,
+      "PER": 6,
+      "POD": 13,
+      "VOL": 8
+    },
+    "resistencias": {
+      "RF": 65,
+      "RM": 85,
+      "RP": 70,
+      "RV": 65,
+      "RE": 65
+    },
+    "turno": 90,
+    "turnoTexto": "90 Natural / 75 Pistola de mecha +5",
+    "ha": 65,
+    "haTexto": "65 Pistola de mecha +5",
+    "hd": 5,
+    "hdTipo": "Esquiva",
+    "hdTexto": "5",
+    "armasTexto": "Pistola de mecha +5",
+    "danoTexto": "75 Pistola de mecha +5",
+    "taTexto": "Gabardina Armada +5 — FIL 2 CON 1 PEN 3 CAL 2 ELE 3 FRI 3 ENE 0 (Llevar armadura 5)",
+    "magia": {
+      "act": 55,
+      "actTexto": "55",
+      "zeon": 995,
+      "proyeccionMagica": 10,
+      "proyeccionMagicaTexto": "10",
+      "nivelMagiaTexto": "Ninguno listado (95 ACT Nigromancia) · Metamagia: Proyección Mágica Predeterminada (5), Regeneración Zeónica Avanzada (2), Efectos Persistentes, Explotación de la Energía Física (1), Magia Combinada, Forzar Velocidad (1), Magia Oculta.",
+      "convocatoria": {}
+    },
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 51 (CM 140)",
+      "acumulacionesTexto": "FUE 1, DES 1, AGI 1, CON 1, POD 3, VOL 1",
+      "habilidadesTexto": "Ninguna.",
+      "tecnicasTexto": "Ninguna."
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas/Desventajas: Don Limitado, Poder Natural, Dicción Mágica, Desequilibrio Elemental (Nigromancia), Lenta Recuperación de Magia",
+      "Habilidades naturales: Uso de Pistola de mecha"
+    ],
+    "especial": "RM 105 frente a Nigromancia / 65 Otras.",
+    "tamanoTexto": "12",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "7",
+    "cansancioTexto": "7",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Intimidar",
+        "nombreOriginal": "Intimidar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Etiqueta",
+        "nombreOriginal": "Etiqueta",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Comercio",
+        "nombreOriginal": "Comercio",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Ciencia",
+        "nombreOriginal": "Ciencia",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Historia",
+        "nombreOriginal": "Historia",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Ley",
+        "nombreOriginal": "Ley",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Medicina",
+        "nombreOriginal": "Medicina",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultismo",
+        "nombreOriginal": "Ocultismo",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Valoración Mágica",
+        "nombreOriginal": "Valoración Mágica",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Táctica",
+        "nombreOriginal": "Táctica",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Baile",
+        "nombreOriginal": "Baile",
+        "valor": 40,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). El autor la señaló como la menos parecida de todo el volumen. Ocultismo 140 (180, 240 No Muertos).",
+    "formatoOrigen": "completo"
+  }
+}

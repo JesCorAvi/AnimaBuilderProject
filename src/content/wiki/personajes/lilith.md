@@ -26,8 +26,12 @@ references:
   - book: "Compilación de los Foros"
     pages: "13"
     section: "Lilith"
+hasStatblock: true
+statblockRef: lilith
 status: revisado
 lot: G6A
 ---
 
 **Lilith** surgió del ritual prohibido con que una joven convocadora se fusionó con un antiguo príncipe-demonio asistida por [[eljared-historia|Eljared]] (*Gaïa Vol. I*, p. 269). Puede cambiar de forma y alberga decenas de demonios atados en su cuerpo; tras la Ruptura de los Cielos actúa por libre, manteniendo amistad con [[dorian-dee|Dorian Dee]].
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

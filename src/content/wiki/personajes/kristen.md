@@ -22,8 +22,12 @@ references:
   - book: "Dominus Exxet"
     pages: "104"
     section: "Kristen"
+hasStatblock: true
+statblockRef: kristen
 status: revisado
 lot: G6A
 ---
 
 **Kristen** aparece referenciada de forma oficial en *Dominus Exxet* (p. 104).
+
+*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.

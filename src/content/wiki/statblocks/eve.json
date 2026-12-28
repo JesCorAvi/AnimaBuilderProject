@@ -1,0 +1,191 @@
+{
+  "slug": "eve",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made de Dramatis Personae. Les Jaeger.pdf, p. 21 (no oficial).",
+  "authorReview": {
+    "source": "El Círculo de Bardos (Eve)",
+    "verdict": "fiel",
+    "summary": "Alineada conceptualmente con las notas del autor (ilusiones de Ki / lienzo en blanco), aunque no dispone de ficha oficial en manual."
+  },
+  "entry": {
+    "id": "fan-jaeger-eve",
+    "nombre": "Eve",
+    "subtitulo": "Conversión fan-made (Les Jaeger)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae: Les Jaeger (Fan-Made)",
+    "pagina": 21,
+    "nivel": 9,
+    "categoria": "Tecnicista / Guerrero Acróbata",
+    "categoriaOriginal": "Tecnicista / G. Acrobata",
+    "tipoCriatura": "Humana (Híbrido fantasmal)",
+    "gnosis": 10,
+    "claseTexto": "Humana (Híbrido fantasmal)",
+    "pv": 225,
+    "pvTexto": "225",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 13,
+      "DES": 9,
+      "CON": null,
+      "FUE": 6,
+      "INT": 9,
+      "PER": 8,
+      "POD": 11,
+      "VOL": 10
+    },
+    "resistencias": {
+      "RF": 90,
+      "RM": 90,
+      "RP": 85,
+      "RV": 90,
+      "RE": 90
+    },
+    "turno": 150,
+    "turnoTexto": "150 Natural / 150 Nihilim (Estoque +10)",
+    "ha": 240,
+    "haTexto": "240 Nihilim (Estoque +10)",
+    "hd": 230,
+    "hdTipo": "Esquiva",
+    "hdTexto": "230 Esquiva",
+    "armasTexto": "Nihilim (Estoque +10)",
+    "danoTexto": "75 Nihilim (Estoque +10)",
+    "taTexto": "Gabardina de Mando (Gabardina +10) — FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 4 ENE 3 (Llevar armadura 5)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 131 (CM 300)",
+      "acumulacionesTexto": "FUE 1, DES 1, AGI 3, CON 1, POD 5, VOL 5",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Eliminación de peso, Extrusión de presencia, Armadura de energía, Extensión del aura al arma, Uso de la energía necesaria, Ocultación del Ki, Inhumanidad.",
+      "tecnicasTexto": "Schachmatt, Geister Springen, Schlechter Apfel (Puppenspieler)."
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas: Ki imperceptible, Aprendizaje natural (Subterfugio)",
+      "Sygil Fantasma (ajuste +2): estado corpóreo/espiritual (usa POD en vez de CON), Ver la realidad, Falsa Realidad (+20 dificultad en ilusiones de Ki)"
+    ],
+    "especial": "En el original CON aparece como «-» (sustituida por POD 11 como Ánima).",
+    "tamanoTexto": "13",
+    "regeneracionTexto": "4",
+    "movimientoTexto": "13",
+    "cansancioTexto": "11",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 220,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 180,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Trepar",
+        "nombreOriginal": "Trepar",
+        "valor": 30,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 150,
+        "nota": ""
+      },
+      {
+        "nombre": "Liderazgo",
+        "nombreOriginal": "Liderazgo",
+        "valor": 90,
+        "nota": ""
+      },
+      {
+        "nombre": "Persuasión",
+        "nombreOriginal": "Persuasión",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Táctica",
+        "nombreOriginal": "Táctica",
+        "valor": 120,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 70,
+        "nota": ""
+      },
+      {
+        "nombre": "Disfraz",
+        "nombreOriginal": "Disfraz",
+        "valor": 100,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 160,
+        "nota": ""
+      },
+      {
+        "nombre": "Robo",
+        "nombreOriginal": "Robo",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 140,
+        "nota": ""
+      },
+      {
+        "nombre": "Venenos",
+        "nombreOriginal": "Venenos",
+        "valor": 60,
+        "nota": ""
+      },
+      {
+        "nombre": "Trucos de Manos",
+        "nombreOriginal": "Trucos de Manos",
+        "valor": 80,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made de Grifith & Sadrith. CON es null («-» en el original; usa POD 11 como Ánima).",
+    "formatoOrigen": "completo"
+  }
+}

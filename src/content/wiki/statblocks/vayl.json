@@ -1,0 +1,167 @@
+{
+  "slug": "vayl",
+  "statblockOrigin": "fanmade",
+  "sourceNote": "Conversión fan-made transcrita visualmente de Dramatis Personae Vol. II [Revisado FINAL].pdf, p. 31 (no oficial).",
+  "authorReview": {
+    "source": "Compilación de los Foros, p. 13",
+    "verdict": "parcial",
+    "summary": "Atributos y ficha muy apropiados, aunque el autor aclara que sus armas funcionan de manera muy distinta en canon."
+  },
+  "entry": {
+    "id": "fan-dp2-vayl",
+    "nombre": "Vayl",
+    "subtitulo": "Conversión fan-made (DP Vol. II Rev. Final)",
+    "seccion": "arquetipos_core",
+    "subseccion": "Dramatis Personae (Fan-Made)",
+    "fuente": "Dramatis Personae Vol. II (Fan-Made)",
+    "pagina": 31,
+    "nivel": 6,
+    "categoria": "Sombra",
+    "categoriaOriginal": "Sombra",
+    "tipoCriatura": "Humano",
+    "gnosis": 10,
+    "claseTexto": "Humano",
+    "pv": 125,
+    "pvTexto": "125",
+    "acumulacionDano": false,
+    "stats": {
+      "AGI": 10,
+      "DES": 13,
+      "CON": 7,
+      "FUE": 7,
+      "INT": 8,
+      "PER": 10,
+      "POD": 8,
+      "VOL": 9
+    },
+    "resistencias": {
+      "RF": 70,
+      "RM": 65,
+      "RP": 65,
+      "RV": 60,
+      "RE": 60
+    },
+    "turno": 165,
+    "turnoTexto": "165 Natural / 155 Filos de Chronos",
+    "ha": 195,
+    "haTexto": "195 y 185 Filos de Chronos",
+    "hd": 190,
+    "hdTipo": "Esquiva",
+    "hdTexto": "190 Esquiva",
+    "armasTexto": "Filos de Chronos (Espadas Cortas +10 emparejadas)",
+    "danoTexto": "75 Filos de Chronos",
+    "taTexto": "Gabardina Armada +10 — FIL 3 CON 2 PEN 4 CAL 3 ELE 4 FRI 4 ENE 2 (Llevar armadura 5)",
+    "magia": null,
+    "psiquicos": null,
+    "ki": {
+      "kiTexto": "Ki Genérico: 57 (CM 200)",
+      "acumulacionesTexto": "FUE 1, DES 3, AGI 2, CON 1, POD 3, VOL 3",
+      "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Eliminación de Peso, Extrusión de Presencia, Extensión de Aura al Arma, Uso de la Energía Necesaria, Ocultación del Ki, Dominio Físico.",
+      "tecnicasTexto": "Destructor del Tiempo"
+    },
+    "habilidadesEsenciales": [],
+    "poderes": [
+      "Ventajas: Reflejos Rápidos, Ambidestría, Maestro Marcial",
+      "Habilidades naturales: Uso de Espada Corta, Tabla de Crítico Incrementado"
+    ],
+    "especial": "Arte 0 (80 Literatura). En canon sus armas operan de forma muy distinta.",
+    "tamanoTexto": "14",
+    "regeneracionTexto": "1",
+    "movimientoTexto": "10",
+    "cansancioTexto": "7",
+    "habilidadesSecundarias": [
+      {
+        "nombre": "Acrobacias",
+        "nombreOriginal": "Acrobacias",
+        "valor": 80,
+        "nota": ""
+      },
+      {
+        "nombre": "Atletismo",
+        "nombreOriginal": "Atletismo",
+        "valor": 55,
+        "nota": ""
+      },
+      {
+        "nombre": "Montar",
+        "nombreOriginal": "Montar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Nadar",
+        "nombreOriginal": "Nadar",
+        "valor": 40,
+        "nota": ""
+      },
+      {
+        "nombre": "Saltar",
+        "nombreOriginal": "Saltar",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Advertir",
+        "nombreOriginal": "Advertir",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Buscar",
+        "nombreOriginal": "Buscar",
+        "valor": 155,
+        "nota": ""
+      },
+      {
+        "nombre": "Estilo",
+        "nombreOriginal": "Estilo",
+        "valor": 20,
+        "nota": ""
+      },
+      {
+        "nombre": "Frialdad",
+        "nombreOriginal": "Frialdad",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Resistir el Dolor",
+        "nombreOriginal": "Resistir el Dolor",
+        "valor": 45,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultarse",
+        "nombreOriginal": "Ocultarse",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Sigilo",
+        "nombreOriginal": "Sigilo",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Arte",
+        "nombreOriginal": "Arte",
+        "valor": 0,
+        "nota": ""
+      },
+      {
+        "nombre": "Detección del Ki",
+        "nombreOriginal": "Detección del Ki",
+        "valor": 200,
+        "nota": ""
+      },
+      {
+        "nombre": "Ocultación del Ki",
+        "nombreOriginal": "Ocultación del Ki",
+        "valor": 260,
+        "nota": ""
+      }
+    ],
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). Veredicto oficial parcial respecto al funcionamiento de sus armas.",
+    "formatoOrigen": "completo"
+  }
+}
