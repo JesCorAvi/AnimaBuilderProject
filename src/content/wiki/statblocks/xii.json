@@ -28,7 +28,7 @@
     "hd": 265,
     "hdTipo": "Esquiva",
     "hdTexto": "265 Esquiva",
-    "armasTexto": "Nillium y Ether (espada-pistola y revólver automático tecnomágicos)",
+    "armasTexto": "Nillium y Ether (espada-pistola y revólver automático tecnomágicos, con silenciador según El Círculo de Bardos)",
     "danoTexto": "110 Espada / 80 Balas / 90 E. Larga +10",
     "taTexto": "Ninguna (Llevar Armadura 10)",
     "magia": null,
@@ -44,18 +44,16 @@
       "kiTexto": "Ki Genérico: 96 (CM 250)",
       "acumulacionesTexto": "FUE 1, DES 3, AGI 3, CON 1, POD 1, VOL 3",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Eliminación de peso, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Ocultación del Ki, Aura de ocultación.",
-      "tecnicasTexto": "Veritas, Versus, Visio Dei."
+      "tecnicasTexto": "Veritas, Versus, Visio Dei (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": ["Inhumanidad", "Zen"],
     "poderes": [
-      "Procesado (Mod. nivel +3): Adaptabilidad (al inicio del asalto, máx. 5 min/día: +20 HA, +20 HD, +20 Turno, TA 5 total, +30 Resistencias, +4 FUE, +1 AGI o +50 Advertir/Buscar)",
-      "Regeneración 14 (por el Proceso)",
-      "Más que humano (sin puntos vulnerables en cabeza ni corazón, aunque recibe críticos normales)",
-      "Necesidad Física (sangre procesada semanal o -20 a toda acción e inestabilidad)",
-      "Ventajas/Desventajas: Ambidestría, Fobia Grave, Ki Imperceptible, Visión Nocturna, Inmune al dolor y al cansancio",
-      "Habilidades naturales: Ars Magnus: Leo, E. Larga"
+      "Procesado (Mod. nivel +3; pureza ~10 %, 5 años en criogenización sin deformaciones): Adaptabilidad (al inicio del asalto, máx. 5 min/día: +20 HA, +20 HD, +20 Turno, TA 5 todo, +30 Resistencias, +4 FUE, +1 AGI o +50 Advertir/Buscar)",
+      "Regeneración 14 (1 base, +13 por el Proceso) · Más que humano (sin puntos vulnerables en cabeza ni corazón; recibe críticos normales)",
+      "Necesidad Física (sangre procesada semanal; tras 7 días -20 a toda acción e inestabilidad, demencia y muerte en 1–2 meses)",
+      "Ventajas/Desventajas: Ambidestría, Fobia Grave (ruido), Ki Imperceptible, Visión Nocturna, Inmune al dolor y al cansancio · Naturales: Ars Magnus: Leo, E. Larga"
     ],
-    "especial": "Supervisor de los Cuervos de Wissenschaft; porta las armas tecnomágicas Nillium y Ether.",
+    "especial": "Nombre real desconocido · ~28 años · Asher · 1,81 m · 81 kg · Detesta: el ruido. Supervisor de los Cuervos; escolta y vigila en secreto a Reist Ebersbacher.",
     "tamanoTexto": "15",
     "regeneracionTexto": "14 (1 base)",
     "movimientoTexto": "15",

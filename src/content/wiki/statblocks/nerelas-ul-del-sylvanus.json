@@ -28,7 +28,7 @@
     "hd": 330,
     "hdTipo": "Parada",
     "hdTexto": "330 Pilar de Almas (Vara +20)",
-    "armasTexto": "Pilar de Almas (Vara +20)",
+    "armasTexto": "Gilgamesh / Pilar de Almas (Vara +20; Prometheus Exxet, p. 80)",
     "danoTexto": "100 Pilar de Almas (Vara +20)",
     "taTexto": "Traje Ceremonial de Sylvanus: FIL 4 CON 4 PEN 4 CAL 4 ELE 4 FRI 4 ENE 5 (Llevar Armadura 10)",
     "magia": {
@@ -45,14 +45,15 @@
       "kiTexto": "Ki Genérico: 76 (CM 280)",
       "acumulacionesTexto": "FUE 1, DES 3, AGI 2, CON 1, POD 4, VOL 2 (DES 4, POD 5, VOL 3 con Pilar de Almas)",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria.",
-      "tecnicasTexto": "Fin de la Fantasía, Dedalus, Metatron."
+      "tecnicasTexto": "Fin de la Fantasía, Dedalus, Metatron (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
+      "Gilgamesh, La Vara del Dominador (Prometheus Exxet, p. 80; Nivel 4+): indestructible, +20 PM/PP (+40 con 50 Zeón/turno), Namenoth (POD dif. 16, 3 min: -60 ACT, -100 PP, -2 Acum., -40 TA a Seres Entre Mundos/Espíritus), Anulación Arcana (Tabla 15), Comunión de Almas (POD 12+: +2×bono POD), Pilar Tecnomágico (llave de El Ojo de Dios)",
       "Ventajas/Desventajas: Don, Inutilidad somática, Naturaleza mágica",
       "Habilidades naturales: Proyección mágica como ataque, Proyección mágica como defensa"
     ],
-    "especial": "Hijo del emperador Taumiel y hermano gemelo de Sylvia; busca activar El Ojo de Dios en Bekent.",
+    "especial": "Nombre real: Nerelas Ul Del Sylvanus · Sylvania · 254 años · Sylvain · 1,82 m · 68 kg · Hobbies: leer · Aprecia: su hermana Sylvia · Detesta: la humanidad. Líder de Los Perdidos; busca activar El Ojo de Dios en Bekent junto a Kagami.",
     "tamanoTexto": "16",
     "regeneracionTexto": "5",
     "movimientoTexto": "11",

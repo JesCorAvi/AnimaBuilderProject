@@ -28,7 +28,7 @@
     "hd": 205,
     "hdTipo": "Esquiva",
     "hdTexto": "205 Esquiva",
-    "armasTexto": "Kusanagi no Tsurugi (Nodachi +20)",
+    "armasTexto": "Kusanagi no Tsurugi (Nodachi +20; Prometheus Exxet, p. 107)",
     "danoTexto": "140 Nodachi +20",
     "taTexto": "Ninguna (Llevar Armadura 5)",
     "magia": null,
@@ -37,13 +37,15 @@
       "kiTexto": "Ki Genérico: 76 (CM 215)",
       "acumulacionesTexto": "FUE 1, DES 3, AGI 3, CON 1, POD 3, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma, Inhumanidad.",
-      "tecnicasTexto": "Reigi no Ishizue, Kaze no Odoriko."
+      "tecnicasTexto": "Reigi no Ishizue, Kaze no Odoriko (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": ["Inhumanidad"],
     "poderes": [
-      "Ventajas/Desventajas: Sangre de Kami (Michinokami), Ver lo sobrenatural, Reflejos rápidos, Maestro Marcial, Fácil posesión"
+      "Kusanagi no Tsurugi (Prometheus Exxet, p. 107; Mandoble 1/2 manos, daño 120, T -15, Ent. -, Rot. 12, Pres. 240): Sangre de Orochi, Segadora, Irrompible, Kaze no Nagi, Agilidad de los Vientos, Canalizador",
+      "Ventajas/Desventajas: Sangre de Kami (Michinokami), Ver lo sobrenatural, Reflejos rápidos, Maestro Marcial, Fácil posesión",
+      "Habilidades naturales: Ninguna"
     ],
-    "especial": "Segunda hija de Katsumi Asakura; porta Kusanagi no Tsurugi y sufre la maldición venenosa del Aeon Oscuro Orochi.",
+    "especial": "Nombre real: Kujaku Asakura · Lannet · 23 años · Ryuan · 1,70 m · 51 kg · 82-58-91 · Hobbies: ver cerezos florecer · Aprecia: pasador de pelo regalo de una niña · Detesta: Aeon Oscuro Orochi. Sufre el veneno de Orochi en su sangre.",
     "tamanoTexto": "12",
     "regeneracionTexto": "1",
     "movimientoTexto": "13",

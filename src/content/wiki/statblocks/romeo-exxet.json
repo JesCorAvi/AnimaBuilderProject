@@ -28,7 +28,7 @@
     "hd": 255,
     "hdTipo": "Parada",
     "hdTexto": "255 Mundus, 275 Jared (Bastarda +20)",
-    "armasTexto": "Jared Apocrytus (Bastarda +20, uno de los once Legisladores)",
+    "armasTexto": "Jared Apocrytus (Bastarda +20, Legislador; Prometheus Exxet, p. 96)",
     "danoTexto": "110 Mundus, 160 Jared (Bastarda +20)",
     "taTexto": "Alas de Azrael (Semicompleta +15): FIL 7 CON 7 PEN 7 CAL 5 ELE 3 FRI 4 ENE 4 (Llevar Armadura 75)",
     "magia": {
@@ -45,18 +45,17 @@
       "kiTexto": "Ki Genérico: 70 (CM 250)",
       "acumulacionesTexto": "FUE 2, DES 2, AGI 2, CON 2, POD 2, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Eliminación de peso, Levitación, Movimiento de objetos, Movimiento de masas, Vuelo, Extensión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Inhumanidad.",
-      "tecnicasTexto": "Caedus Celestia."
+      "tecnicasTexto": "Caedus Celestia (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": ["Inhumanidad"],
     "poderes": [
-      "Elegido de la Luz (+3 nivel): Naturaleza Luminosa (autoridad sobre seres de luz bajos/intermedios, RM/RP 120; mitad daño luz salvo Gnosis 35+)",
-      "Exterminador de Dioses (+50 daño físico o mágico contra Natura > 10 o Gnosis > 20)",
-      "Alas de Serafín (Vuelo 12 durante 5 asaltos; recarga 1 minuto)",
-      "Elan: 80 Mikael, 80 Azrael",
-      "Ventajas: Don, Tocado por el destino, Uso de Armadura",
-      "Habilidades naturales: Mundus: Control del Entorno, Proyección mágica como ataque"
+      "Elegido de la Luz (+3 nivel): Naturaleza Luminosa (seres de luz bajos/intermedios le obedecen salvo RM/RP 120; mitad daño Luz salvo Gnosis 35+)",
+      "Exterminador de Dioses (+50 daño físico o mágico vs Natura > 10 o Gnosis > 20)",
+      "Alas de Serafín (Vuelo 12 durante 5 asaltos; recarga 1 min)",
+      "Jared Apocrytus (Prometheus Exxet, p. 96; Nivel 4+): +20 PM/PP, sagrada/Luz, Estigma y Calibrada, Control del Entorno envainada (50 m), +20 daño Mundus / 2 usos, +10 ACT, +2 Acum. POD/VOL, Exterminadora (+100 vs G25–30 / +250 vs G35+) y Anulador Divino (G25–40)",
+      "Elan: 80 Mikael, 80 Azrael · Ventajas: Don, Tocado por el destino, Uso de Armadura · Naturales: Mundus: Control del Entorno, Proyección mágica como ataque"
     ],
-    "especial": "Supremo Alto Inquisidor; blande el Legislador Jared Apocrytus flotando a su alrededor.",
+    "especial": "32 años · Etnia indeterminada · 1,93 m · 92 kg · Hobbies: meditar · Aprecia: el poder · Detesta: a los ignorantes. Criado en la Isla de Kaasi; responde solo ante el Sumo Arzobispo y el Decimotercer Cardenal; le juraron fidelidad varios Caballeros Dorados (Bestiario, p. 191).",
     "tamanoTexto": "20",
     "regeneracionTexto": "3",
     "movimientoTexto": "10",

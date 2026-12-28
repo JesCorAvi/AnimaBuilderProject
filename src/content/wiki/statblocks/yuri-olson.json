@@ -37,14 +37,14 @@
       "kiTexto": "Ki Genérico: 58 (CM 140, 50 libre)",
       "acumulacionesTexto": "FUE 1, DES 2, AGI 1, CON 1, POD 2, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma.",
-      "tecnicasTexto": "La Torre del Rey, Escudo de la Reina."
+      "tecnicasTexto": "La Torre del Rey, Escudo de la Reina (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas: Encanto, Reflejos rápidos, Ver lo sobrenatural",
       "Habilidades naturales: Tabla de Caballero"
     ],
-    "especial": "Oficialmente dado por muerto; comanda en secreto La Mano de la Emperatriz.",
+    "especial": "Nombre real: Yuri Garvus Olson · Dalaborn · 25 años · Aionense · 1,83 m · 70 kg · Hobbies: leer · Aprecia: sus compañeros · Detesta: perder. Oficialmente muerto en alta mar; comanda en secreto La Mano de la Emperatriz.",
     "tamanoTexto": "16",
     "regeneracionTexto": "2",
     "movimientoTexto": "8 / 7",

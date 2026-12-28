@@ -45,18 +45,17 @@
       "kiTexto": "Ki Genérico: 71 (CM 200, 100 libre)",
       "acumulacionesTexto": "FUE 1, DES 2, AGI 2, CON 1, POD 2, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria.",
-      "tecnicasTexto": "Fin de la Eternidad, Zeul, Un Mundo sin Dios."
+      "tecnicasTexto": "Fin de la Eternidad, Zeul, Un Mundo sin Dios (DP1 no desglosa costes/efectos individuales)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
-      "Hijo de las Sombras (+5 nivel): Dominio de las Sombras (Dominio Oscuro gratis grado Base / Intermedio concentrado)",
+      "Hijo de las Sombras (+5 nivel): Dominio de las Sombras (Dominio Oscuro Nv 30 gratis Base / Intermedio concentrado)",
       "Naturaleza Elemental (inmune oscuridad de Gnosis < 35; doble daño de Luz)",
-      "Umbra Superior (sin coste Ki; ataca y lanza conjuros oscuros sin penalizador múltiple ni reducción de ACT)",
-      "Ataque en Área (50 m por 5 Ki) · Armas de Sombra · Potenciación Oscura (2 Ki o 20 Zeón: calidad +10)",
-      "Ventajas: Sangre de Phandemonium (especial), Don",
-      "Habilidades naturales: Proyección mágica como ataque, Ars Magnus Umbra: Ataque de sombras"
+      "Umbra Superior (sin coste Ki; ataca con sombras y acumula/lanza conjuros oscuros sin pen. múltiple ni reducción de ACT)",
+      "Ataque en Área (50 m por 5 Ki) · Armas de Sombra (cualquier arma Calidad +0 sin pen.) · Potenciación Oscura (2 Ki o 20 Zeón/turno: Calidad +10)",
+      "Ventajas: Sangre de Phandemonium (especial), Don · Habilidades naturales: Proyección mágica como ataque, Ars Magnus Umbra: Ataque de sombras"
     ],
-    "especial": "Hijo de Adelisia Akerontes vinculado al Aeon Oscuro Phandemonium.",
+    "especial": "Nombre: Ophiel Akerontes Zeros («Esperanza») · Dafne · 294 años · Duk'zarist mestizo · 2,26 m · 89 kg · Detesta: la humanidad. 9.º Ángel Caído de Samael (sector radical); busca suplantar al Sumo Arzobispo de Abel.",
     "tamanoTexto": "17",
     "regeneracionTexto": "7",
     "movimientoTexto": "10",
