@@ -1,31 +1,36 @@
 ---
 slug: la-tecnocracia
-title: "La Tecnocracia"
-aliases: ["Tecnocracia", "La Tecnocracia", "Tecnócratas"]
+title: La Tecnocracia
+aliases: [Tecnocracia, La Tecnocracia, Tecnócratas, Poder en la Sombra Sylvain]
 namespace: lore
 category: organizaciones
 bookTheme: elan
-coverage: breve
+coverage: completo
 priority: 52
-tldr: "Uno de los tres Poderes en la Sombra, vinculado a la raza Sylvain y dotado de tecnomagia superior. Mantiene un pacto de no intervención abierta con Imperium y los Illuminati."
+tldr: "Segundo de los Poderes en la Sombra, el más diverso racialmente aunque controlado por los Sylvain desde Khalis. Especializada en mecánica y matrices psíquicas (metal y cristal), dirige sus bases mediante cristales que almacenan mentes humanas/élficas despojadas de emociones."
 infobox:
-  tipo: "Poder en la Sombra (Sylvain)"
-  subsistema: "Poderes en la Sombra"
+  tipo: Poder en la Sombra (Sylvain / multirracial)
+  subsistema: Poderes en la Sombra
+  origen: Khalis
   libroPrincipal:
-    book: "Core Exxet"
-    pages: "247, 268–269"
-    section: "Los Poderes en la Sombra"
-  terminosClave: ["Sylvain", "Pacto", "Tecnomagia", "Imperium", "Illuminati"]
+    book: Core Exxet
+    pages: "268–271"
+    section: "Los Poderes en la Sombra — La Tecnocracia"
+  terminosClave: [Sylvain, Khalis, Pacto, Castas raciales, Matrices psíquicas, Cristales de control, Metal y cristal]
 references:
-  - book: "Core Exxet"
-    pages: "247, 268–269"
+  - book: Core Exxet
+    pages: "247, 268–271"
     section: "Historia y Los Poderes en la Sombra"
 status: revisado
-lot: G3
+lot: E3A
 ---
 
-**La Tecnocracia** es el segundo de los tres **Poderes en la Sombra**, asociado en origen a la raza **Sylvain** (*Core Exxet*, pp. 247, 268).
+## Papel, jerarquía y alcance
+
+**La Tecnocracia** es el segundo de los tres **Poderes en la Sombra** (*Core Exxet*, pp. 247, 268–271) y el que acoge mayor diversidad de razas sobrenaturales, aunque sus altos dirigentes son **Sylvain** y vigila **Khalis**.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Existía ya antes de la Guerra de la Oscuridad y dispone de una combinación de tecnología y magia muy por encima de la comprensión mortal. Junto con **[[los-illuminati|Los Illuminati]]**, advirtió a **[[imperium|Imperium]]** tras los primeros experimentos sociales abiertos de este último; el conflicto se contuvo mediante el acuerdo tácito de no volver a intervenir directamente en el curso público de [[cosmologia-y-la-vigilia|Gaïa]] (*Core Exxet*, pp. 268–269).
+Se estructura en **castas raciales**, si bien las funciones se asignan por capacidad y no por especie. Tras la destrucción de Sólomon advirtió junto a [[los-illuminati|Los Illuminati]] a [[imperium|Imperium]] y pactó la no intervención mutua; en Gaïa solo infiltra agentes concretos para espionaje o capturar fugitivos (incluso un tratado con ella frenó temporalmente la acción directa de Imperium contra [[sylvania|Sylvania]]).
+
+Dado que sus pueblos ya dominan la magia, su tecnomagia prioriza **mecánica y matrices psíquicas** basadas en **metal y cristal**, dejando la biología en segundo plano. Sus sistemas centrales emplean grandes cristales donde **almacenan las mentes de varios individuos**, suprimiendo por completo sus emociones para maximizar lógica y eficacia.
 :::

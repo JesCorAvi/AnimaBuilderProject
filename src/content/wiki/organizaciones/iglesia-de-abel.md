@@ -1,36 +1,69 @@
 ---
 slug: iglesia-de-abel
-title: "Iglesia de Abel (Vaticana)"
-aliases: ["Iglesia de Abel", "Iglesia Vaticana", "La Iglesia", "Sede Apostólica"]
+title: Iglesia de Abel (Vaticana)
+aliases: [Iglesia de Abel, Iglesia Vaticana, La Iglesia, Sede Apostólica, Magnus]
 namespace: lore
 category: organizaciones
 bookTheme: core
 coverage: completo
 priority: 57
-tldr: "Principal institución religiosa de Gaïa, reconstruida por Zhorne Giovanni tras la Guerra de Dios. Promueve la fe cristiana y la caridad, a la vez que combate lo sobrenatural mediante la Inquisición."
+tldr: "Principal institución religiosa de Gaïa, fundada por Cristo antes de morir en Sólomon y reconstruida por Zhorne Giovanni tras la Guerra de Dios. Regida hoy desde Albídion por el Sumo Arzobispo Magnus sin aval de la Emperatriz, impulsa la fe cristiana, la caridad y la supresión de lo sobrenatural mediante la Inquisición."
 infobox:
-  tipo: "Institución religiosa"
-  subsistema: "El Sacro Santo Imperio de Abel"
-  lider: "Sumo Arzobispo Magnus (escisión frente a Elisabetta)"
+  tipo: Institución religiosa
+  subsistema: El Sacro Santo Imperio de Abel
+  origen: Ciudad Santa de Albídion
+  lider: "Sumo Arzobispo Magnus (elegido sin aprobación imperial)"
   libroPrincipal:
-    book: "Core Exxet"
+    book: Core Exxet
     pages: "259–260"
     section: "La Iglesia"
-  terminosClave: ["Vaticana", "Consejo de Cardenales", "Escisión", "Inquisición", "Kushistán"]
+  terminosClave: [Vaticana, Consejo de Cardenales, Albídion, Magnus, Escisión, Inquisición, Diezmos, Kushistán]
 references:
-  - book: "Core Exxet"
+  - book: Core Exxet
     pages: "259–260"
     section: "La Iglesia"
-  - book: "Gaïa Vol. I"
+  - book: Gaïa Vol. I
     pages: "251–255"
     section: "La Fe Cristiana"
 status: revisado
-lot: G3
+lot: E3A
 ---
 
-La **Iglesia de Abel** (o *Iglesia Vaticana*) es la organización pública más influyente del Viejo Continente (*Core Exxet*, pp. 259–260; *Gaïa Vol. I*, p. 251). Difunde la **[[la-fe-cristiana|fe cristiana]]**, sostiene obras de caridad y mantiene una postura hostil hacia todo fenómeno sobrenatural ajeno a sus dogmas.
+## Panorama y propósito
 
-## Origen y crisis actual
-Fue instaurada antes de la muerte de Cristo en Sólomon, pero estuvo al borde de extinguirse durante la Guerra de Dios hasta que el primer emperador, *Zhorne Giovanni*, la restauró como pilar de unidad del **[[el-imperio-de-abel-y-la-iglesia|Imperio de Abel]]**. El nombramiento de *Eljared* como Sumo Arzobispo desencadenó oposiciones internas y externas: algunas ramas radicales se escindieron y reinos como [[kushistan|Kushistán]] abolieron el cristianismo (*Core Exxet*, p. 260).
+La **Iglesia de Abel** (o *Iglesia Vaticana*) es probablemente la organización pública más importante de Gaïa (*Core Exxet*, pp. 259–260; *Gaïa Vol. I*, pp. 251–255). Presenta una doble vertiente:
 
-En la actualidad la institución atraviesa un cisma entre los partidarios de **[[anna-never|Elisabetta Barbados]]** y los del Sumo Arzobispo *Magnus* (*Gaïa Vol. I*, p. 253). Su brazo ejecutor autónomo es **[[la-inquisicion|La Inquisición]]**, y mantiene vínculos estrechos con la **[[orden-de-miguel|Orden de Miguel]]** y la **[[orden-del-conocimiento|Orden del Conocimiento]]**.
+* **Vertiente pastoral y caritativa:** difunde la [[la-fe-cristiana|fe cristiana]] entre millones de fieles, organiza obras de caridad y asiste a los necesitados.
+* **Vertiente represiva:** desde su origen persigue y destruye cuanto desafíe sus dogmas —incluyendo hechiceros y cualquier ser sobrenatural—, tarea ejecutada directamente por [[la-inquisicion|La Inquisición]].
+
+## Origen histórico y crisis del cisma
+
+Fue fundada por **Cristo** años antes de su muerte en las murallas de Sólomon, aunque solo cobró verdadera fuerza después. Al borde de la desaparición durante la Guerra de Dios, [[zhorne-giovanni|Zhorne Giovanni]] la reconstruyó para ofrecer esperanza y unificar a los hombres bajo una sola bandera en el [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio de Abel]].
+
+El nombramiento de *Eljared* como Sumo Arzobispo desencadenó una fuerte oposición interna y externa que mermó el prestigio de los altos cargos. Para recomponer su imagen, la Iglesia culpó íntegramente a *Eljared* alegando que solo acató órdenes del Emperador. Hoy sigue considerándose parte del Imperio (en la práctica ve a [[abel|Abel]] como parte de la Iglesia), pero mantiene relaciones abiertas con la Alianza Azur y los principados independientes fieles a sus dogmas. Ha elegido por su cuenta al sucesor arzobispal, transfiriéndole prerrogativas antes reservadas al Emperador como Sumo Pontífice.
+
+### Las escisiones
+
+Durante siglos existieron corrientes divergentes dentro de la sede apostólica. Sin embargo, tras el caos del nombramiento de *Eljared*, varias ramas radicales se separaron por completo de la Iglesia Vaticana (del mismo modo que muchos principados se desligaron de Abel), mientras reinos como [[kushistan|Kushistán]] abolieron directamente el cristianismo y países como [[espheria|Espheria]] legalizaron la libertad de culto y lo sobrenatural. Los esfuerzos actuales de la institución se concentran en someter o debilitar a estos territorios escindidos.
+
+## Jerarquía, economía y fuerza militar
+
+| Escalafón | Función y ámbito |
+| --- | --- |
+| **Emperador** | Máximo representante de Cristo en la Tierra y Sumo Pontífice nominal (prerrogativas hoy disputadas por el Arzobispo) |
+| **Sumo Arzobispo** | Verdadero señor práctico de la Iglesia por delegación pontificia |
+| **Cardenales (`12` + `1`)** | Los doce obispos más influyentes; se reúnen periódicamente en [[albidion|Albídion]] con el Arzobispo (el 13.º es el Sumo Inquisidor) |
+| **Obispos** | Controlan un principado completo cada uno |
+| **Diáconos** | Administran las distintas diócesis dentro de cada principado |
+| **Párrocos y sacerdotes** | Transmiten la palabra de Cristo directamente al pueblo |
+
+* **Economía y ejército:** se financia mediante **diezmos** y recaudaciones globales, logrando un enorme poder financiero. Aunque posee un pequeño ejército propio (como cualquier principado), cuando necesita fuerza bélica real recurre a regimientos aliados, especialmente los de [[argos|Argos]].
+* **Diversidad moral interna:** mientras la mayoría del clero bajo actúa con buena fe ayudando a sus semejantes, muchos altos cargos buscan solo acrecentar su influencia política y económica.
+
+## El Sumo Arzobispo Magnus
+
+Elegido por el Consejo de Cardenales **sin la aprobación de la Emperatriz**, **Magnus** proyecta la imagen de un fanático piadoso obsesionado con la ley de Dios y el castigo justo de los infractores. Apenas sale de [[albidion|Albídion]] y confía su seguridad a una guardia personal reclutada entre sus seguidores.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+En secreto, **Magnus** ambiciona devolver a la Iglesia su antigua supremacía política, colocándola por encima de todas las decisiones de los principados (*Core Exxet*, p. 259). Al mismo tiempo, la organización ignora que [[samael|Samael]] ha infiltrado agentes entre altos cargos eclesiásticos con la meta de reemplazar al Sumo Arzobispo por un títere para controlar la Inquisición y el dogma (*Core Exxet*, p. 262).
+:::

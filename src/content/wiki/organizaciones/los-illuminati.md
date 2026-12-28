@@ -1,31 +1,36 @@
 ---
 slug: los-illuminati
-title: "Los Illuminati"
-aliases: ["Illuminati", "Los Illuminati", "Poder en la Sombra Duk'zarist"]
+title: Los Illuminati
+aliases: [Illuminati, Los Illuminati, Poder en la Sombra Duk'zarist, Noah, Madera de Ghestal]
 namespace: lore
 category: organizaciones
 bookTheme: elan
-coverage: breve
+coverage: completo
 priority: 52
-tldr: "El tercero de los Poderes en la Sombra, ligado en origen a los Duk'zarist. Vigila el equilibrio encubierto frente a Imperium y La Tecnocracia bajo un pacto de no intervención."
+tldr: "El más enigmático de los tres Poderes en la Sombra, vinculado a los Duk'zarist de Lunaris. Su tecnomagia se basa en madera negra de Ghestal cubierta de runas y en árboles-computadora llamados Noah (equivalentes a las Damas de Imperium)."
 infobox:
-  tipo: "Poder en la Sombra (Duk'zarist)"
-  subsistema: "Poderes en la Sombra"
+  tipo: Poder en la Sombra (Duk'zarist)
+  subsistema: Poderes en la Sombra
+  origen: Lunaris
   libroPrincipal:
-    book: "Core Exxet"
-    pages: "247, 268–269"
-    section: "Los Poderes en la Sombra"
-  terminosClave: ["Duk'zarist", "Pacto", "Tecnomagia", "Imperium", "Tecnocracia"]
+    book: Core Exxet
+    pages: "268–271"
+    section: "Los Poderes en la Sombra — Illuminati"
+  terminosClave: [Duk'zarist, Lunaris, Pacto, Madera de Ghestal, Noah, Runas]
 references:
-  - book: "Core Exxet"
-    pages: "247, 268–269"
+  - book: Core Exxet
+    pages: "247, 268–271"
     section: "Historia y Los Poderes en la Sombra"
 status: revisado
-lot: G3
+lot: E3A
 ---
 
-**Los Illuminati** conforman el tercero de los **Poderes en la Sombra**, vinculado en origen a los **Duk'zarist** (*Core Exxet*, pp. 247, 268).
+## Papel en El Pacto y misterio
+
+**Los Illuminati** son el tercero y más hermético de los **Poderes en la Sombra** (*Core Exxet*, pp. 247, 268–271). Vinculados en origen a los **Duk'zarist**, casi nunca intervienen en los asuntos de su propio pueblo pese a mantener lazos con sus principales gobernantes.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Al igual que **[[imperium|Imperium]]** y **[[la-tecnocracia|La Tecnocracia]]**, su antigüedad se remonta más allá de la Guerra de la Oscuridad. Sus miembros poseen recursos tecnomágicos muy superiores a los de cualquier nación conocida y vigilan que ninguno de los otros dos poderes rompa el pacto de no intromisión directa en los asuntos de [[cosmologia-y-la-vigilia|Gaïa]] (*Core Exxet*, pp. 268–269).
+Como [[imperium|Imperium]] y [[la-tecnocracia|La Tecnocracia]], surgieron antes de la Guerra de la Oscuridad y vigilan en secreto **Lunaris**. Advirtieron a Imperium tras la caída de Sólomon y firmaron el Pacto de separación tras la Guerra de Dios. No actúan en Gaïa sin permiso de Imperium salvo infiltraciones puntuales (espionaje o caza de fugitivos).
+
+Su tecnomagia equivale en potencia a la de Imperium, pero sustituye la biotecnología clásica por **madera negra de Ghestal cubierta de runas** para fabricar implantes, marionetas y exoarmaduras. Sus bases están gobernadas por los **Noah**, gigantescos árboles-computadora análogos a las *Damas* humanas. Siguen ritos y costumbres distintos incluso a los de otros *Duk'zarist*.
 :::
