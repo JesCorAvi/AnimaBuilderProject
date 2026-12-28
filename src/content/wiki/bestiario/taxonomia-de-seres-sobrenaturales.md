@@ -66,11 +66,11 @@ lot: F
 
 ## Familias principales y ecología de reglas
 
-- **Elementales y Altos Señores:** desde *Luminarias*, *Salamandras* y *Silfos* hasta los cuatro *Altos Señores Elementales* (*Agni, Arias Vayu, Chthon, Varuna*). Recuerda revisar sus afinidades para aplicar `+20 / -20` y daño **`×2`** opuesto ([[creacion-de-seres-y-monstruos|Creación de Seres]]).
-- **No-Muertos:** el libro separa **cuerpos animados** (*Zombi, Esqueleto, Armadura animada*) de **espectros** (*Fantasma Menor/Mayor/Arcano, Banshee, Observador Espectral, Señor de los Muertos*). No pertenecen al [[cosmologia-y-la-vigilia|Flujo de Almas]].
-- **Demonios (5 Jerarquías):** estructurados en *LQC* (`pp. 38–48`) con ejemplos como *Ignis, Cerberus, Barroque, Stribog, Manfeitor* y *Duque Infernal*.
-- **Seres de la Vigilia y Hadas:** *Súcubos*, *Hamadrías*, *Dúllahan*, *Valkyrias*, *Asagiri* y entidades ligadas a bosques o sueños (ver [[sheele-y-espiritus|Sheele]] y [[familiares-y-vinculos|Familiares]]).
-- **Razas de la Oscuridad y creaciones:** *Balzak*, *Blatoddea*, *Caballeros del Vacío*, *Type-005 / Cazador (Type-012)*, *Hecatondies Sigma* y creadores singulares como [[nascal|Nascal, Maestro Marionetista]].
+- **Elementales y Altos Señores:** desde *Luminarias*, *Salamandras* y *Silfos* hasta los cuatro *Altos Señores Elementales* ([[agni|Agni]], [[arias-vayu|Arias Vayu]], [[chthon|Chthon]], [[varuna|Varuna]]) y altos elementales oscuros como [[arhiman|Arhiman]] o de vacío como [[etrien-gnosos|Etrien Gnosos]]. Recuerda revisar sus afinidades para aplicar `+20 / -20` y daño **`×2`** opuesto ([[creacion-de-seres-y-monstruos|Creación de Seres]]).
+- **No-Muertos:** el libro separa **cuerpos animados** (*Zombi, Esqueleto, Armadura animada*) de **espectros** (*Fantasma Menor/Mayor/Arcano, Banshee, Observador Espectral, Señor de los Muertos*) y armas nigrománticas de Sol Negro ([[raziel-archetypum|Raziel Type-100]], [[raziel-nk-x|Raziel NK-X Type-666]]). No pertenecen al [[cosmologia-y-la-vigilia|Flujo de Almas]].
+- **Demonios (5 Jerarquías):** estructurados en *LQC* (`pp. 38–48`) con ejemplos como *Ignis, Cerberus, Barroque, Stribog, Manfeitor*, *Duque Infernal* y entidades ligadas a [[avatar-de-baal|Baal]], [[hijo-de-baal|Hijo de Baal]], [[druaga-el-caido|Druaga]] o [[ginnungaus|Ginnungaus]].
+- **Seres de la Vigilia y Hadas:** *Súcubos*, *Hamadrías*, *Dúllahan*, *Valkyrias*, *Asagiri*, [[cath-flidais|Cath Flidais]], [[humbaba|Humbaba]], [[kappel|Jonathan Kappel]], [[dementia|Dementia]] y [[malekith|Malekith]] (ver [[sheele-y-espiritus|Sheele]] y [[familiares-y-vinculos|Familiares]]).
+- **Razas de la Oscuridad, entidades supremas y creaciones:** *Balzak*, *Blatoddea*, *Caballeros del Vacío*, *Type-005 / Cazador (Type-012)*, *Hecatondies Sigma*, [[behemoth|Behemoth]], [[dragon-de-gaira|Dragón de Gaira]], [[ergo-mundus|Ergo Mundus]], [[omega|Omega]] (y [[la-sombra-de-omega|La Sombra de Omega]]) y creadores singulares como [[nascal|Nascal, Maestro Marionetista]].
 
 :::author-faq{id="faq-tax-espectros-telepatia"}:::
 :::author-faq{id="faq-tax-demonios-jerarquia"}:::

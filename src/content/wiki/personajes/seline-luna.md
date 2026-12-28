@@ -37,7 +37,7 @@ lot: G1A
 
 Nacida de las emociones de miedo de una joven asesinada por *Eljared*, **Seline Luna** tejió durante siglos **La Red Oscura**: medio centenar de *Hilos* (lugares tenebrosos móviles capaces de superponerse sobre sitios reales de Gaïa, origen de incontables leyendas urbanas como *La Calle 33* o *El Circo*) (*Dramatis Personae Vol. II*, pp. 14–17).
 
-Tras una guerra de casi dos décadas, el Señor de las Pesadillas **Malekith** la derrotó; Seline fragmentó su reino antes de huir al mundo real, donde *Tol Rauko* la capturó. Un naufragio la dejó en la isla de *Corvinus*, donde *Galael* la usó como fuente de poder hasta que unos náufragos la liberaron.
+Tras una guerra de casi dos décadas, el Señor de las Pesadillas **[[malekith|Malekith]]** la derrotó; Seline fragmentó su reino antes de huir al mundo real, donde *Tol Rauko* la capturó. Un naufragio la dejó en la isla de *Corvinus*, donde *Galael* la usó como fuente de poder hasta que unos náufragos la liberaron.
 
 ## Capacidades (plenitud de poder)
 
