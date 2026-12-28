@@ -1,7 +1,7 @@
 {
   "slug": "killrayne",
   "statblockOrigin": "oficial",
-  "sourceNote": "Ficha oficial verificada de Dramatis Personae Vol. II, pp. 8–11 (Anima Project Studio © 2005–2020).",
+  "sourceNote": "Ficha oficial verificada página a página contra Dramatis Personae Vol. II, pp. 8–11. Ninguna habilidad secundaria figura en cursiva en el original; incluye reglas completas de Coelo Ruinam, las 7 armas legendarias y Ophiucos Sigma.",
   "entry": {
     "id": "dp2-killrayne",
     "nombre": "Killrayne",
@@ -22,30 +22,37 @@
     "stats": { "AGI": 11, "DES": 13, "CON": 11, "FUE": 11, "INT": 8, "PER": 9, "POD": 10, "VOL": 10 },
     "resistencias": { "RF": 105, "RM": 100, "RP": 100, "RV": 105, "RE": 105 },
     "turno": 145,
-    "turnoTexto": "145 Natural / 120 Kokindenju, Solaris, Hrotti, Cadena / 130 Vilen / 110 Drakengard / 55 Abdalmalek",
+    "turnoTexto": "145 Natural / 120 Kokindenju (Katana +15), Solaris (Lanza +10), Hrotti (Hacha de Mano +15), Cadena de Gaira (+15) / 130 Vilen (Daga de Parada +10) / 110 Drakengard (Martillo de Guerra +10) / 55 Abdalmalek (Mandoble +10)",
     "ha": 290,
-    "haTexto": "290 Kokindenju/Hrotti/Cadena; 285 Abdalmalek/Solaris/Vilen/Drakengard",
+    "haTexto": "290 Kokindenju/Hrotti/Cadena de Gaira; 285 Abdalmalek/Solaris/Vilen/Drakengard",
     "hd": 290,
     "hdTipo": "Parada",
-    "hdTexto": "290 Vilen; 285 Kokindenju/Hrotti/Cadena; 280 Abdalmalek/Solaris/Drakengard",
-    "armasTexto": "Kokindenju-Yukihira (+15), Hrotti (+15), Solaris (+10), Abdalmalek (+10), Vilen (+10), Cadena de Gaira (+15), Drakengard (+10)",
+    "hdTexto": "290 Vilen; 285 Kokindenju/Hrotti/Cadena de Gaira; 280 Abdalmalek/Solaris/Drakengard",
+    "armasTexto": "Kokindenju-Yukihira (Katana +15), Hrotti (Hacha de Mano +15), Solaris (Lanza +10), Abdalmalek (Mandoble +10), Vilen (Daga de Parada +10), Cadena de Gaira (+15), Drakengard (Martillo de Guerra +10)",
     "danoTexto": "110/130 Kokindenju, 140/160 Abdalmalek, 90/110 Solaris, 105 Hrotti, 80 Vilen, 85 Cadena de Gaira, 100 Drakengard",
-    "taTexto": "Piezas +10 y Gabardina +15: FIL 8 CON 6 PEN 7 CAL 7 ELE 7 FRI 7 ENE 0",
+    "taTexto": "Piezas +10 y Gabardina +15 (no mágicas): FIL 8 CON 6 PEN 7 CAL 7 ELE 7 FRI 7 ENE 0",
     "magia": null,
     "psiquicos": null,
     "ki": {
       "kiTexto": "Ki Genérico: 132 (FUE 12, DES 36, AGI 32, CON 12, POD 30, VOL 10)",
       "acumulacionesTexto": "FUE 3, DES 6, AGI 3, CON 2, POD 2, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Inhumanidad.",
-      "tecnicasTexto": "Coelo Ruinam: Primo Poenam (Nv 1, 35 CM), Custodius Caelum (Nv 1, 30 CM), Carnificare Magnus (Nv 2, 45 CM), Infinitus Telum (Nv 2, 65 CM), Pandemonium Rex Novae (Nv 3, 70 CM)."
+      "tecnicasTexto": "Coelo Ruinam: Primo Poenam (Nv 1, 35 CM, DES 6/AGI 3/FUE 3, Red. -1, Ataque: +50 HA, +40 Daño); Custodius Caelum (Nv 1, 30 CM, DES 6/AGI 3/FUE 3, Red. -1, Pasivo Defensa: +40 Parada, +40 Contraataque); Carnificare Magnus (Nv 2, 45 CM, DES 7/AGI 5/FUE 5/POD 1, Red. -1, Ataque: +50 HA, -75 Apuntar cabeza, +40 Crítico); Infinitus Telum (Nv 2, 65 CM, DES 9/AGI 5/CON 3, Red. -3, Ataque: +4 Ataques Adicionales Limitados, +4 Desenfundar sin pen.); Pandemonium Rex Novae (Nv 3, 70 CM, DES 12/AGI 7/FUE 7/POD 4/VOL 4/CON 4, Red. -1, Ataque: +125 HA, Marca Mayor)."
     },
     "habilidadesEsenciales": ["Inhumanidad"],
     "poderes": [
-      "Ars Magnus Mayor único: Ophiucos Sigma (vórtice existencial hasta 7 armas distintas, Liberación Absoluta a 50 m)",
+      "Ars Magnus Mayor único Ophiucos Sigma (Coste 80 PD -10/tipología mín. 10 PD, 70 CM, req. HA/HD 200+, Inhumanidad, 3+ tipologías; sangre + 50 Ki/arma): Vórtice (1 Ki tras ataque pleno, máx. 7 armas distintas, 20 asaltos) + Desenfundado Automático (1/asalto); Prep. previa acción completa (1 Ki + 1 Ki/asalto, máx. 5 min); Liberación Absoluta (3+ armas al turno sig., 50 m indirecto, daño a una mano, Lanzables=proyectiles, sin efectos especiales de arma ni bonos de técnicas convencionales)",
+      "Kokindenju-Yukihira (Katana +15, res. +20): Filo Sin Par (-4 TA total); Ashura (CdU 2: -10 HA / +30 Daño opcional); Despertar Espiritual (CdU 2: dañar presencia ≥ propia-20 → +1 Acum. y +10 toda acción 5 asaltos)",
+      "Hrotti (Hacha de Mano +15 ENE): El Camino hacia su Dueño (CdU 2: regresa 150 m, FUE 14); Filo de Hielo (crítico sec. Frío)",
+      "Solaris (Lanza +10 ENE, Lilium): Caac (CdU 2: lanzada +20 HA/+40 Daño compat. Ki); Mov. Bosques (CdU 1); Vara de Vida (CdU 2: +15 ACT Esencia); Venenosa (RV 120 o Debilidad en 5 asaltos, 1 h/pto fallado)",
+      "Abdalmalek (Mandoble +10 ENE, Djinn): Sino Impío (repite 1 ataque/defensa por combate, cicatriz); Semi-Espíritu (Ver lo sobrenatural para él y a quien toque)",
+      "Vilen (Daga de Parada +10 ENE, Yehudah): Defensora (+10 extra al parar)",
+      "Cadena de Gaira (Cadena +15 ENE Oscuridad): Presa Irrompible (CdU 1: FUE 14, intangibles); Destructora de Barreras (2x daño a escudos); Sellar (CdU 1: sella puertas/estancias contra intangibles o presa completa con candado RM 160)",
+      "Drakengard (Martillo de Guerra +10 ENE, Sylvain): Quiebra Armaduras (-6 TA total); Espasmo de Tierra (CdU 3: HA 240 suelo, 50 m derribo AGI 15/Acrobacias 240); Inconsciencia (+40 crítico no letal); Non Mortis (no puede matar)",
       "Ventajas/Desventajas: Maestro marcial 3, Ambidiestro, Lenta Curación",
-      "Habilidades naturales: Tabla de Guerrero Nórdico, Daga de Parada, Cadena"
+      "Habilidades naturales: Tabla de Guerrero Nórdico (Hacha de Mano, Martillo de Guerra, Lanza, Mandoble, Espada Larga), Daga de Parada, Cadena"
     ],
-    "especial": "Confinado en la Isla sin Nombre tras ser derrotado por Kisidan en la Ruptura de los Cielos.",
+    "especial": "Confinado en la Isla sin Nombre tras caer ante Kisidan en la Ruptura de los Cielos (Elisabetta impidió su ejecución). Tol Rauko custodia sus 7 armas juntas en una fortaleza costera fuera del Mar Interior (CB 19/05/2020).",
     "tamanoTexto": "20",
     "regeneracionTexto": "4",
     "movimientoTexto": "11",
@@ -75,7 +82,7 @@
       { "nombre": "Trucos de Manos", "nombreOriginal": "T. Manos", "valor": 105, "nota": "" },
       { "nombre": "Detección del Ki", "nombreOriginal": "Detección del ki", "valor": 345, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae Vol. II, pp. 8–11.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae Vol. II, pp. 8–11. Incluye las 5 técnicas de Coelo Ruinam, las 7 armas legendarias y las reglas completas de Ophiucos Sigma.",
     "formatoOrigen": "completo"
   }
 }

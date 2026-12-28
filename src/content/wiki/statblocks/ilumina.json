@@ -1,7 +1,7 @@
 {
   "slug": "ilumina",
   "statblockOrigin": "oficial",
-  "sourceNote": "Ficha oficial verificada de Dramatis Personae Vol. II, pp. 12–13 (Anima Project Studio © 2005–2020).",
+  "sourceNote": "Ficha oficial verificada página a página contra Dramatis Personae Vol. II, pp. 12–13. Ninguna habilidad secundaria figura en cursiva en el original; Advertir y Buscar muestran valor base y total con bonos.",
   "entry": {
     "id": "dp2-ilumina",
     "nombre": "Ilumina",
@@ -28,9 +28,9 @@
     "hd": 310,
     "hdTipo": "Parada",
     "hdTexto": "310 Ashiron +15",
-    "armasTexto": "Ashiron, Filo de Luz Oscura (+15, guadaña elemental dual Luz/Oscuridad)",
+    "armasTexto": "Ashiron, Filo de Luz Oscura (+15, guadaña elemental dual Luz/Oscuridad, daña energía, +15 a PM)",
     "danoTexto": "105 Ashiron FIL / CON",
-    "taTexto": "Ninguna (Trahëre otorga TA 5 total incl. ENE al activarse)",
+    "taTexto": "Ninguna (Trahëre otorga TA 5 contra todo incl. ENE al activarse)",
     "magia": {
       "act": 140,
       "actTexto": "140 Luz / 140 Oscuridad / 120 Otras",
@@ -53,15 +53,19 @@
       "Características físicas sobrehumanas (Especial)"
     ],
     "poderes": [
-      "Elemental dual (mitad daño de Luz y Oscuridad) · Forma elemental dual · Alas negras (Vuelo 12)",
-      "Vinculación Oscura con Araxiel (si muriese: +40 toda acción, +25 ACT, +1.500 Zeón por horas)",
-      "Elan: 20 Meseguis, 20 Gabriel",
-      "Objetos: Anillo de Vida (25 PV/turno, máx. 200/día), Trahëre (TA 5 total), Heliosym (+20 Turno 4 asaltos o +50 siguiente)"
+      "Ashiron, Filo de Luz Oscura: guadaña de guerra +15 (parte de su esencia, materializable), daña energía, elemental dual Luz/Oscuridad (usa el más dañino) y +15 a Proyección Mágica",
+      "Elemental dual: beneficios de Luz y Oscuridad sin debilidades; recibe mitad de daño de Luz u Oscuridad",
+      "Forma elemental dual: inmune a lo que no dañe energía, inmaterial a voluntad incluso sin luz directa (emite tenue luz oscura y entonces armas de Luz la dañan normalmente)",
+      "Alas negras luminosas (Tipo de vuelo 12; bonos de vuelo no reflejados en ficha)",
+      "RM incrementada (+20) · Forma física a voluntad · Ver lo sobrenatural",
+      "Vinculación Oscura con Araxiel: si él muere, durante unas horas obtiene +40 toda acción, +25 ACT y +1.500 Zeón (tras ello, probable muerte o conservación permanente)",
+      "Elan oscuro y luminoso: 20 Meseguis, 20 Gabriel",
+      "Arsenal: Anillo de Vida (sylvain: 25 PV/turno máx. 200/día; recarga 300 Zeón en 24 h), Trahëre (traje de gala → TA 5 total incl. ENE), Heliosym (vetala: +20 Turno 4 asaltos o +50 siguiente; recarga en sangre de muerto reciente varias horas)"
     ],
-    "especial": "Antigua Elhaym al servicio de Noah; fundó la ciudad de Deimos sobre la prisión de Araxiel.",
+    "especial": "Antigua Elhaym de Noah; cofundadora de Deimos sobre la prisión de Araxiel. Criada-espía: Y'dalia'nt (Yda, niña D'Anjayni < Nv 7).",
     "tamanoTexto": "14 Medio",
     "regeneracionTexto": "2",
-    "movimientoTexto": "11/12",
+    "movimientoTexto": "11 / 12",
     "cansancioTexto": "Incansable",
     "habilidadesSecundarias": [
       { "nombre": "Advertir", "nombreOriginal": "Advertir", "valor": 220, "nota": "170 base" },
@@ -70,14 +74,14 @@
       { "nombre": "Ciencia", "nombreOriginal": "Ciencia", "valor": 65, "nota": "" },
       { "nombre": "Ocultismo", "nombreOriginal": "Ocultismo", "valor": 230, "nota": "" },
       { "nombre": "Memorizar", "nombreOriginal": "Memorizar", "valor": 100, "nota": "" },
-      { "nombre": "Valoración mágica", "nombreOriginal": "Valoración mágica", "valor": 250, "nota": "" },
+      { "nombre": "Valoración Mágica", "nombreOriginal": "Valoración mágica", "valor": 250, "nota": "" },
       { "nombre": "Arte", "nombreOriginal": "Arte", "valor": 120, "nota": "" },
       { "nombre": "Música", "nombreOriginal": "Música", "valor": 120, "nota": "" },
       { "nombre": "Persuasión", "nombreOriginal": "Persuasión", "valor": 130, "nota": "" },
       { "nombre": "Estilo", "nombreOriginal": "Estilo", "valor": 150, "nota": "" },
       { "nombre": "Baile", "nombreOriginal": "Baile", "valor": 120, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae Vol. II, pp. 12–13.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae Vol. II, pp. 12–13. Los bonos tácticos de vuelo no están incluidos en sus estadísticas de combate.",
     "formatoOrigen": "completo"
   }
 }

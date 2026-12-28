@@ -1,7 +1,7 @@
 {
   "slug": "balthassar",
   "statblockOrigin": "oficial",
-  "sourceNote": "Ficha oficial verificada de Dramatis Personae Vol. II, pp. 4–7 (Anima Project Studio © 2005–2020).",
+  "sourceNote": "Ficha oficial verificada página a página contra Dramatis Personae Vol. II, pp. 4–7. Las 2 habilidades marcadas (*) figuran en cursiva en el original.",
   "entry": {
     "id": "dp2-balthassar",
     "nombre": "Balthassar",
@@ -28,7 +28,7 @@
     "hd": 265,
     "hdTipo": "Parada",
     "hdTexto": "265 Caliburn (Mandoble +15)",
-    "armasTexto": "Caliburn (copia existencial de Evermilion, Mandoble +15)",
+    "armasTexto": "Caliburn — copia existencial de Evermilion (Mandoble +15, daña energía, suma +15 a PM y Proy. Psíquica)",
     "danoTexto": "170 Caliburn (Mandoble +15)",
     "taTexto": "Armadura de Árbitro: El Monstruo (Semicompleta +15): FIL 7 CON 7 PEN 7 CAL 5 ELE 3 FRI 4 ENE 4 (Llevar Armadura 70)",
     "magia": {
@@ -37,7 +37,7 @@
       "zeon": 1010,
       "proyeccionMagica": null,
       "proyeccionMagicaTexto": "—",
-      "nivelMagiaTexto": "Invocaciones: Zvilpogghua, Hermod, Huginn y Muninn, Ethelthryth, El Vendedor",
+      "nivelMagiaTexto": "Invocaciones: Zvilpogghua (Monstruosidad Primigenia: Dif. 320, Coste 600 — Ossadagowah Dif. 300/Coste 450, HA 280, 5 tentáculos 50 m Daño 100 CON o Presa FUE 12 5 turnos, máx. 2/obj.), Hermod, Huginn y Muninn, Ethelthryth, El Vendedor",
       "convocatoria": { "Convocar": 265, "Controlar": 60, "Atar": 265, "Desconvocar": 75 }
     },
     "psiquicos": null,
@@ -49,13 +49,16 @@
     },
     "habilidadesEsenciales": ["Inhumanidad"],
     "poderes": [
-      "Sistema Cicada (1–2 veces/año sin adicción): -10 primer turno, luego Éxtasis Sanguíneo (+1 DES, +10 toda acción)",
-      "El Príncipe Azul (invocar su apoyo cuesta 1 año de vida a Balthassar)",
-      "Armadura Magus (pila 1.200 Zeón, +30 Reg. Zeónica), Fuerza Monstruosa (140 / +40), Máscara (+80 RM/RP identidad)",
-      "Poderes de Alto Árbitro (radio 1 km): Motum, Opugnis, Credo, Sagnis (berserker +20 cuerpo a cuerpo, inmune miedo/dolor 1 h)",
+      "Encanto (Desviado): solo afecta a seres sobrenaturales o razas inhumanas (no animales comunes)",
+      "Sistema Cicada (máx. 1–2 veces/año sin adicción): -10 primer turno, luego Éxtasis Sanguíneo (+1 DES, +10 toda acción; +15 efectivo en habilidades de DES y combate)",
+      "El Príncipe Azul (Nv 12 Guerrero Acróbata, cuento perdido de El Principito): lucha solo si Balthassar lo pide explícitamente; cuesta 1 año de vida por invocación",
+      "Criaturas atadas: Ginnungaus, Recolector de Huesos y Abominación primigenia (avatar del pacto con Zvilpogghua; ataca incluso aliados)",
+      "Caliburn (copia existencial de Evermilion, Mandoble +15 ENE, Irrompible): +1 POD, +40 Intimidar (Soberano), inmune desangramiento/fuego/congelación, +3 desarme (Aferrada), General (+10 combate/Res. aliados, -20 si huye), Resistencias Incrementadas (+10 apilable), Cambiar el Sino (CdU 2: repite 1 tirada/combate, +20 severidad si pifia), Avalon (CdU 4, 1/día: inmunidad POD asaltos salvo Gnosis 35+, luego -1 PP permanente y -50 toda acción a +10/día), Ligada (El Príncipe Azul puede reclamarla al instante)",
+      "Armadura de Árbitro: El Monstruo (Semicompleta +15): Armadura Magus (pila 1.200 Zeón, +30 Reg. Zeónica), Fuerza Monstruosa (CdU 1: 140 o +40 P. Fuerza), Máscara (yelmo cerrado sin pen. PER, +80 RM/RP identidad)",
+      "Poderes de Alto Árbitro (subordinados voluntarios ≤ nivel): Motum (radio 1 km, 3 puntos, 1 Ki o 5 Zeón/5 asaltos), Opugnis (+30 acción of., 5 Ki o 50 Zeón), Credo (pasivo sin acción activa, +10 combate 1 km), Sagnis (berserker +20 cuerpo a cuerpo, inmune miedo/terror/dolor hasta 1 h después)",
       "Ventajas/Desventajas: Aprendizaje Innato 2 (Ciencia), Aprendizaje Innato (Alquimia), Uso de Armadura, Encanto (Desviado), Sueño Profundo"
     ],
-    "especial": "Nombre real: Hans Upior (nacido en Tol Rauko). Porta una copia existencial de Caliburn y mantiene criaturas atadas (Ginnungaus, Recolector de Huesos, Abominación).",
+    "especial": "Nombre real: Hans Upior (Tol Rauko). Investigador de Rah en su vida pasada Vetala; diseñó las armas Nihilims (Prometheus Exxet, p. 44). Único Árbitro sin Liderazgo (deliberado, CB 12/05/2020).",
     "tamanoTexto": "18",
     "regeneracionTexto": "3",
     "movimientoTexto": "7",
@@ -65,7 +68,7 @@
       { "nombre": "Frialdad", "nombreOriginal": "Frialdad", "valor": 85, "nota": "" },
       { "nombre": "Advertir", "nombreOriginal": "Advertir", "valor": 100, "nota": "" },
       { "nombre": "Buscar", "nombreOriginal": "Buscar", "valor": 100, "nota": "" },
-      { "nombre": "Proezas de Fuerza", "nombreOriginal": "Proezas de Fuerza", "valor": 140, "nota": "" },
+      { "nombre": "Proezas de Fuerza", "nombreOriginal": "Proezas de Fuerza", "valor": 140, "nota": "*" },
       { "nombre": "Resistir el Dolor", "nombreOriginal": "Resistir el Dolor", "valor": 55, "nota": "" },
       { "nombre": "Alquimia", "nombreOriginal": "Alquimia", "valor": 205, "nota": "" },
       { "nombre": "Ciencia", "nombreOriginal": "Ciencia (Vetala)", "valor": 305, "nota": "Vetala" },
@@ -73,11 +76,11 @@
       { "nombre": "Medicina", "nombreOriginal": "Medicina", "valor": 105, "nota": "" },
       { "nombre": "Memorizar", "nombreOriginal": "Memorizar", "valor": 45, "nota": "" },
       { "nombre": "Ocultismo", "nombreOriginal": "Ocultismo", "valor": 135, "nota": "" },
-      { "nombre": "Intimidar", "nombreOriginal": "Intimidar", "valor": 75, "nota": "" },
+      { "nombre": "Intimidar", "nombreOriginal": "Intimidar", "valor": 75, "nota": "*" },
       { "nombre": "Táctica", "nombreOriginal": "Táctica", "valor": 85, "nota": "" },
       { "nombre": "Música", "nombreOriginal": "Música", "valor": 30, "nota": "" }
     ],
-    "notaMecanica": "Transcrito de Dramatis Personae Vol. II, pp. 4–7.",
+    "notaMecanica": "Transcrito íntegramente de Dramatis Personae Vol. II, pp. 4–7. (*): las 2 habilidades secundarias marcadas figuran en cursiva en el PDF original. Convocatoria: Dominación figura como 'Dominación: 60' (= Controlar), Atadura como 'Atadura: 265' (= Atar).",
     "formatoOrigen": "completo"
   }
 }
