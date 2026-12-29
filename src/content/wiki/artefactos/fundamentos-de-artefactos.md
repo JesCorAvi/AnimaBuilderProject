@@ -79,24 +79,19 @@ En Gaïa, nueve de cada diez artefactos tienen más de siete siglos (anteriores 
 Tol Rauko los divide en cinco niveles (**`+`** indica que roza el grado superior): **Nv 1** (menores o curiosidad), **Nv 2** (comunes en partida: armas encantadas, conjuros básicos), **Nv 3** (armas de leyenda muy peligrosas), **Nv 4** (escala casi divina) y **Nv 5** (teóricos, capaces de amenazar al mundo).
 
 - **Ventaja Artefacto (*Tabla 1*):** con `alto nivel sobrenatural`, el personaje cuenta como `+3` niveles. **Objeto vinculado** (no se pierde, acude al llamarlo): suma **`+1` ajuste de nivel** como un Legado (solo al comprarlo con PC, ver [[ventajas-desventajas-y-legados|Ventajas y PC]]).
-- **Límites generales:** máx. **`3` capas de armadura** activas (se descartan las peores; ver [[dano-y-armadura|Daño y Armadura]]); curación por objetos máx. **`⌈POD/4⌉` veces/día** (no limita regeneración continua); exceso de artefactos provoca *Infección Sobrenatural* (ver [[alta-magia-rituales-y-grimorios|Alta Magia, Rituales y Grimorios]]).
+- **Límites generales:** los topes de `Armas Elementales` (*Tabla 2*), curación diaria **`⌈POD/4⌉`** y máximo **`3` capas de armadura** se detallan en [[objetos-curativos-y-capas-de-armadura|Armas Elementales, Curativos y Capas de Armadura]]. El exceso de artefactos provoca *Infección Sobrenatural* (ver [[ambientes-sobrenaturales-e-infeccion|Ambientes Sobrenaturales e Infección]]).
 
 :::author-faq{id="faq-art-elem-portador"}:::
 :::author-faq{id="faq-art-no-apilar-calidad"}:::
 :::author-faq{id="faq-art-calidad-escudo-esq"}:::
 
-## Fábula, Análisis Sobrenatural y Noción de Uso
+## Mapa de reglas de artefactos
 
-Existen dos exámenes (cada uno permite **1 tirada rápida** y **1 segundo intento estudiado** con bonos por tiempo de `+10` un día a `+100` una década, y material apropiado `+20` / ideal `+40`):
-
-| Grado | Fábula (**Ocultismo**) | Análisis (**Valoración Mágica**) |
-| --- | --- | --- |
-| **Grado I** | Idea vaga; sin bonos de uso | Reconoce magia; **`+1` grado Afinidad** |
-| **Grado II** | Identifica historia/poderes; habilita *Ritual*; **`-1` Complejidad** | Afinidades elementales; **`+2` grados Afinidad** |
-| **Grado III** | Dominio total; habilita *Ritual Arcano*; **`-2` Complejidad, `+1` Afinidad** | Análisis completo; **`+4` grados Afinidad** |
-
-Los poderes **Innatos** actúan sin entrenamiento; los de **Ritual** solo requieren saber la fórmula; los de **Noción de Uso** (Complejidad `1–5`) exigen tiempo de estudio según **Afinidad base por `POD`** (`1.º`: `POD 5` hasta `8.º`: `POD 16+`, *Tabla 3* p. 009; de *Automático* a *Una década*). La ventaja **Afinidad de Uso (`1 PC`)** suma `+5 POD` a este cálculo. Sin dedicación exclusiva, `-1` grado de Afinidad.
+- **Identificación y uso:** [[fabula-analisis-y-nocion-de-uso|Fábula, Análisis Sobrenatural y Noción de Uso]] (*Tabla 3*, *Afinidad de Uso* y *Rituales*).
+- **Fabricación y fallos:** [[creacion-y-forja-de-artefactos|Creación y Forja de Artefactos]], [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]] (*Tablas 8–10*), [[runas-tatuajes-y-animismo|Runas, Tatuajes y Animismo]] y [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]].
+- **Catálogo de poderes (PP):** [[facetas-ofensivas-y-defensivas|Calidad, Ofensiva y Defensiva]], [[facetas-magicas-psiquicas-y-de-conjuracion|Protección, Magia, Psíquicos y Conjuración]], [[facetas-de-mejora-y-domine|Mejoras y Domine]], [[faceta-esoterica-ego-y-portales|Esotérica, Ego y Portales]] y [[protesis-sobrenaturales|Prótesis Sobrenaturales]] (*Tabla 11*).
+- **Mercado, maldiciones y especiales:** [[objetos-malditos-y-lazos-animicos|Objetos Malditos]], [[precios-de-sol-negro-y-costes-de-poderes|Precios de Sol Negro]], [[tecnomagia-logias-y-jurgand|Tecnomagia, Logias y Jürgand]], [[objetos-de-complemento-web-1|Objetos CW1]] y [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]].
 
 :::author-faq{id="faq-art-nivel5-actualidad"}:::
 
-Ver también [[creacion-y-forja-de-artefactos|Creación y Forja de Artefactos]], [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]] y [[combate-con-artefactos-y-tecnomagia|Combate con Artefactos y Tecnomagia]].
+Ver también [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]] y [[combate-con-artefactos-y-tecnomagia|Combate con Artefactos y Tecnomagia]].

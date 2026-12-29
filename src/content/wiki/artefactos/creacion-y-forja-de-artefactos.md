@@ -94,12 +94,12 @@ Se toma como dificultad base el **poder de nivel más alto** (*Tabla 6*) y se su
 - **Tiempo:** `1 min -120`, `1 h -80`, `varias h -60`, `1 día -40`, `1 sem. +0`, `1 mes +20`, `6 meses +40`, `1 año +80`, `1 década +120`.
 - **Poderes adicionales:** `-10 / -20 / -30 / -40 / -50` por cada poder extra de Nv `1 / 2 / 3 / 4 / 5`.
 - **Equipamiento y ayuda:** sin equipo `-80`, básico `0`, intermedio `+20`, avanzado `+40`, superior `+80`; asistencia `+20`, experta `+40`, consorcio `+80`.
-- **Habilidades alternativas a Ocultismo:** **Runas** (`DES`, siempre reconocibles), **Alquimia** (`INT`, única que alcanza Nv 5, exige Equipo Básico y divide a la mitad bonos de equipo; ver [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]]) y **Animismo** (`POD`, ignora tiempo —1 min/nivel—, no usa otros artefactos como materia prima, no alcanza Nv 5 y **dobla coste** de Nv 4).
-- **Fracaso (*Tablas 8–9*):** `-1 a -20` *Fallo Intrínseco* (maldito), `-21 a -50` *Fracaso Menor* (1d100: Cargas, mitad perdidos + Extinguible, o 2–3 maldiciones), `-50 a -100` *Fracaso Absoluto* (pierde todo), `-101 o menos` *Catástrofe* explosiva. Ver [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]].
+- **Habilidades alternativas a Ocultismo:** **Runas**, **Alquimia** y **Animismo** (ver detalle y *Tatuajes* en [[runas-tatuajes-y-animismo|Runas, Tatuajes y Animismo]] y [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]]).
+- **Fracaso (*Tablas 8–9*):** `-1 a -20` *Fallo Intrínseco*, `-21 a -50` *Fracaso Menor*, `-50 a -100` *Fracaso Absoluto*, `-101 o menos` *Catástrofe* explosiva. Ver [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]] y [[objetos-malditos-y-lazos-animicos|Objetos Malditos]].
 
 ## Facetas y Debilidades (pp. 017–033)
 
-Más de un poder de la misma **Faceta** (Calidad, Ofensiva, Defensiva, Protección, Potenciación Mágica/Psíquica/Conjuración, Conjuros Innatos, Mejoras, Domine, Esotérica) **encarece `+10 PP` todos los poderes** de esa Faceta por cada adicional. Las **Debilidades** descuentan PP (mínimo `½` del coste base). **Extinguible** divide el coste a la mitad (`-1 PP/día` uso continuo o `-5 PP/uso` activo); **Cargas de energía** descuenta **`-30 PP`** exigiendo Zeón/Ki/CV/PV para 5 asaltos (*Tabla 10*).
+Más de un poder de la misma **Faceta** encarece **`+10 PP` todos los poderes** de esa Faceta por cada adicional (ver [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]]). Los catálogos íntegros de PP se reparten en: [[facetas-ofensivas-y-defensivas|Calidad, Ofensiva y Defensiva]], [[facetas-magicas-psiquicas-y-de-conjuracion|Protección, Magia, Psíquicos y Conjuración]], [[facetas-de-mejora-y-domine|Mejoras y Domine]], [[faceta-esoterica-ego-y-portales|Esotérica, Ego y Portales]] y [[protesis-sobrenaturales|Prótesis Sobrenaturales]].
 
 :::author-faq{id="faq-cre-tecnica-prometheus-calidad"}:::
 

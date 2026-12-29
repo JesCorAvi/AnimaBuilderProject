@@ -70,15 +70,15 @@ lot: E
 
 ## Objetos malditos y fallos de creación (pp. 015 y 017)
 
-Salvo piezas pervertidas adrede por fuerzas oscuras, un objeto maldito es fruto de un **Fallo Intrínseco** (`-1 a -20` en el [[creacion-y-forja-de-artefactos|Ritual de Creación]]) o de sacar `61–100` en la *Tabla 9*. Entre las cinco maldiciones tipo destacan **Presencia infecciosa** (`5×–10×` para *Infección Sobrenatural*, ver [[alta-magia-rituales-y-grimorios|Alta Magia y Rituales]]), **Lazo anímico**, **Fallo cruel**, **Hermandad** y **Deseable** (`RP vs 140`). No confundir con la desventaja homónima de personaje (ver [[ventajas-desventajas-y-legados|Ventajas y PC]]).
+Salvo piezas pervertidas adrede por fuerzas oscuras, un objeto maldito es fruto de un **Fallo Intrínseco** (`-1 a -20` en el [[creacion-y-forja-de-artefactos|Ritual de Creación]]) o de sacar `61–100` en la *Tabla 9* (ver [[objetos-malditos-y-lazos-animicos|Objetos Malditos y Lazos Anímicos]] y [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]]).
 
 :::author-faq{id="faq-rel-desventaja-maldicion"}:::
 :::author-faq{id="faq-rel-gnosis-contradiccion"}:::
 
 ## Grandes familias de reliquias y precios de Sol Negro
 
-- **Familias (*Cap. III*, `pp. 089–113`):** *Maravillas de la Corte Feérica* (`p. 089`), *Los Legisladores* (`pp. 091–096`, espadas bastardas negras inquisitoriales `+10` con *Dote de la Sangre*), *Las 13 Armas de Leyenda* (`pp. 096–104`, como *Gram*, *Nothung*, *Mjolnir*, *Caliburn*, *Aegis*), *Bastones de Magus* (`p. 105`), *Tesoros Sagrados* (`p. 107`) y **Clase Omega** (`pp. 109–113`: *El Libro de los Muertos*, *La Llave de Yggdrasyll*, *Megas Therion*).
-- **Precios orientativos (*Apéndice I*, `pp. 118–119`):** valor de mercado en **MO** con variación **`±25 %`** (`sin marca` en almacén; **`B`** encargo de 1 semana a 3 meses; **`A`** misión para localizarlo; **`NA`** invendible). No refleja el coste real de fabricación (consulta [[raices-culturales-y-economia|Economía]]).
+- **Familias (*Cap. III*, `pp. 089–113`):** *Maravillas de la Corte Feérica* (`p. 089`), *Los Legisladores* (`pp. 091–096`), *Las 13 Armas de Leyenda* (`pp. 096–104`), *Bastones de Magus* (`p. 105`), *Tesoros Sagrados* (`p. 107`) y **Clase Omega** (`pp. 109–113`).
+- **Precios, tecnomagia y CW1:** consulta [[precios-de-sol-negro-y-costes-de-poderes|Precios de Sol Negro y Costes de Poderes]], [[tecnomagia-logias-y-jurgand|Tecnomagia, Logias y Jürgand]] y [[objetos-de-complemento-web-1|Objetos de Complemento Web Vol. 1]].
 
 ## Mapa de contenido restante de los Complementos Web Vol. 1–3
 
