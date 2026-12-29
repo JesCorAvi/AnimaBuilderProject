@@ -6,26 +6,27 @@ namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
-priority: 42
-tldr: "Krause (Lugares de interés). (Pueblo, 4.000+ habitantes). Krause constituye el perfecto ejemplo de paz y tranquilidad que se respira en los pueblos del principado."
+priority: 41
+tldr: "Pueblo rural y ganadero de Lucrecio (4.000+ hab.) que abastece a Du'Lucart por el río Turín. Lleva más de un siglo completamente ajeno a organizaciones ocultas o fuerzas sobrenaturales."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Pueblo rural (4.000+ hab.)"
+  subsistema: "Lucrecio"
+  origen: "Lucrecio (río Turín)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "203"
     section: "Krause"
-  terminosClave: ["Krause", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Krause", "Lucrecio", "Du'Lucart", "Río Turín"]
 references:
   - book: "Gaïa Vol. I"
     pages: "203"
-    section: "Krause"
+    section: "Lucrecio — Krause"
 status: revisado
-lot: G7D
+lot: E6A1
 ---
 
-**Krause** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 203).
+**Krause** (*Pueblo, `4.000+` habitantes*) encarna la paz cotidiana de las comunidades rurales de [[lucrecio|Lucrecio]] (*Gaïa Vol. I*, p. 203). Dedicado a la agricultura y la ganadería, abastece de productos naturales a *Du'Lucart* a través del *río Turín*.
 
-(Pueblo, 4.000+ habitantes). Krause constituye el perfecto ejemplo de paz y tranquilidad que se respira en los pueblos del principado.
+Su rasgo más insólito en todo Gaïa es haber permanecido durante **más de un siglo** completamente al margen de organizaciones ocultas, sucesos sobrenaturales o intrigas fuera de su rutina diaria.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[lucrecio|Lucrecio]].

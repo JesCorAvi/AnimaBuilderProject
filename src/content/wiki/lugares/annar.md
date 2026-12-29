@@ -1,31 +1,34 @@
 ---
 slug: annar
 title: "Annar"
-aliases: ["Annar"]
+aliases: ["Annar", "Frostkolier", "Quiebra Hielos"]
 namespace: lore
 category: lugares
-bookTheme: core
+bookTheme: dominus
 coverage: breve
 priority: 42
-tldr: "Annar (Lugares de interés). (Pueblo, 2.500+ habitantes). A pesar de que aparentemente no es más que un simple pueblo de montaña, Annar ha logrado una gran fama gracias al talento especial de sus guerreros."
+tldr: "Pueblo montañés de Hendell (2.500+ hab.), cuna de los Frostkolier («Quiebra Hielos»), guerreros que aprendieron Ki de un maestro oriental hace dos siglos y dominan técnicas de frío. Considerados los mejores luchadores del reino y campeones del Rey Hagen."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Pueblo de montaña (2.500+ hab.)"
+  subsistema: "Hendell"
+  origen: "Hendell"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "120"
     section: "Annar"
-  terminosClave: ["Annar", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Annar", "Hendell", "Frostkolier", "Ki", "Rey Hagen"]
 references:
   - book: "Gaïa Vol. I"
     pages: "120"
-    section: "Annar"
+    section: "Hendell — Annar"
 status: revisado
-lot: G7A
+lot: E6A1
 ---
 
-**Annar** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 120).
+**Annar** (*Pueblo, `2.500+` habitantes*) es una aldea de montaña en [[hendell|Hendell]] célebre en toda la región por la extraordinaria pericia marcial de sus guerreros (*Gaïa Vol. I*, p. 120).
 
-(Pueblo, 2.500+ habitantes). A pesar de que aparentemente no es más que un simple pueblo de montaña, Annar ha logrado una gran fama gracias al talento especial de sus guerreros.
+## Los Frostkolier
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Hace poco más de dos siglos, la llegada de un extravagante maestro oriental introdujo las **habilidades del Ki** aplicadas al combate. Muchos aldeanos superaron pronto a su tutor y desarrollaron técnicas ligadas al **frío**, recibiendo el nombre de **Frostkolier** (*«Quiebra Hielos»*). Se les reputa los mejores luchadores del reino y el *Rey Hagen* los considera sus campeones.
+
+Consulta [[hendell|Hendell]].

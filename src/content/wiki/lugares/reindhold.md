@@ -7,25 +7,26 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Reindhold (Lugares de interés). (Metrópolis, 123.000+ habitantes). Reindhold es una ciudad relativamente joven, pero en sus menos de cien años de historia ha pasado de ser una insignificante aldea a un…"
+tldr: "Joven metrópolis minera y económica de Togarini (123.000+ hab.) nacida junto a una garganta de la Meseta Oeste. En menos de un siglo pasó de insignificante aldea a gran centro financiero tras hallar una inmensa veta de oro."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis (123.000+ hab.)"
+  subsistema: "Togarini"
+  origen: "Meseta Oeste, Togarini"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "94"
     section: "Reindhold"
-  terminosClave: ["Reindhold", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Reindhold", "Togarini", "Meseta Oeste", "Minería de oro"]
 references:
   - book: "Gaïa Vol. I"
     pages: "94"
-    section: "Reindhold"
+    section: "Togarini — Reindhold"
 status: revisado
-lot: G7F
+lot: E6A1
 ---
 
-**Reindhold** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 94).
+**Reindhold** (*Metrópolis, `123.000+` habitantes*) es una ciudad relativamente joven de [[togarini|Togarini]] que, en menos de cien años, ha pasado de ser una aldea minera insignificante a uno de los mayores centros económicos de la región (*Gaïa Vol. I*, p. 94).
 
-(Metrópolis, 123.000+ habitantes). Reindhold es una ciudad relativamente joven, pero en sus menos de cien años de historia ha pasado de ser una insignificante aldea a un importantísimo centro económico.
+Fundada cerca de una amplia garganta de la *Meseta Oeste*, su crecimiento vertiginoso en menos de una década se desencadenó tras el descubrimiento de una **inmensa veta de oro** en sus inmediaciones.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[togarini|Togarini]].

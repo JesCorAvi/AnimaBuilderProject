@@ -1,31 +1,35 @@
 ---
 slug: castillo-de-odessa
 title: "Castillo de Odessa"
-aliases: ["Castillo de Odessa"]
+aliases: ["Castillo de Odessa", "Odessa"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
+bookTheme: dominus
+coverage: completo
 priority: 42
-tldr: "Castillo de Odessa (Lugares de Interés). (Fortaleza, 3.000+ habitantes). Hasta hace sólo unos meses, la fortaleza de Odessa había sido ocupada por los barones de Rasia, un matrimonio de poderosos nobles que…"
+tldr: "Gran fortaleza bien conservada de Kanon (3.000+ hab., seis torres y dos patios de armas). Antiguo bastión de los conspiradores barones de Rasia —fugados tras atentar contra el príncipe Mileck—, ahora lo ocupa el Señor de la Guerra, cuyos hombres hallan pasadizos secretos y objetos oscuros."
 infobox:
-  tipo: "Lugares de Interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Fortaleza (3.000+ hab.)"
+  subsistema: "Kanon"
+  origen: "Kanon"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "87"
     section: "Castillo de Odessa"
-  terminosClave: ["Castillo de Odessa", "Lugares de Interés", "Gaïa Vol. I"]
+  terminosClave: ["Castillo de Odessa", "Kanon", "Barones de Rasia", "Príncipe Mileck"]
 references:
   - book: "Gaïa Vol. I"
     pages: "87"
-    section: "Castillo de Odessa"
+    section: "Kanon — Castillo de Odessa"
 status: revisado
-lot: G7B
+lot: E6A1
 ---
 
-**Castillo de Odessa** (*Lugares de Interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 87).
+El **Castillo de Odessa** (*Fortaleza, `3.000+` habitantes*) es un enorme bastión muy bien conservado en [[kanon|Kanon]], dotado de **media docena de grandes torres** y **dos amplios patios de armas** (*Gaïa Vol. I*, p. 87).
 
-(Fortaleza, 3.000+ habitantes). Hasta hace sólo unos meses, la fortaleza de Odessa había sido ocupada por los barones de Rasia, un matrimonio de poderosos nobles que fueron investigados en el pasado por la…
+## Los barones de Rasia y situación actual
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Conspiración fallida:** hasta hace pocos meses perteneció a los **barones de Rasia**, un matrimonio investigado antaño por [[la-inquisicion|la Inquisición]] por presunta brujería. Partidarios de separar Kanon del Imperio, enviaron asesinos contra el príncipe *Mileck* para pactar luego con la Alianza Azur; al descubrirse la trama, huyeron a paradero desconocido.
+- **Ocupación imperial y pasadizos ocultos:** tras su huida, tropas del *Señor de la Guerra* ocuparon la fortaleza como baluarte defensivo. Sus investigadores han descubierto **centenares de pasadizos y cámaras secretas** que contienen objetos y escritos de oscura procedencia.
+
+Consulta [[kanon|Kanon]].

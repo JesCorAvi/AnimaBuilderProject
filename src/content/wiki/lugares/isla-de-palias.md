@@ -1,31 +1,41 @@
 ---
 slug: isla-de-palias
 title: "Isla de Pálias"
-aliases: ["Isla de Pálias"]
+aliases: ["Isla de Pálias", "Pálias", "Ferrant", "Faro de las Maravillas"]
 namespace: lore
 category: lugares
-bookTheme: elan
-coverage: breve
-priority: 42
-tldr: "Isla de Pálias (Islas del Mar Interior). (Isla media, 300+ habitantes en apariencia). Hace muchos años, un poderoso hechicero llamado Origal, antiguo Magus Rex de la Orden de Magus, decidió abandonar…"
+bookTheme: arcana
+coverage: completo
+priority: 44
+tldr: "Isla del Mar Interior (300+ hab. en apariencia) poblada enteramente por marionetas con almas transmigradas por el enloquecido ex-Magus Rex Origal tras el naufragio de su hija Alice. Su aldea portuaria (Ferrant) tiende trampas a viajeros y Origal habita el Faro de las Maravillas."
 infobox:
-  tipo: "Islas del Mar Interior"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Isla media (300+ hab. aparentes)"
+  subsistema: "Islas del Mar Interior"
+  origen: "Mar Interior"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "246"
     section: "Isla de Pálias"
-  terminosClave: ["Isla de Pálias", "Islas del Mar Interior", "Gaïa Vol. I"]
+  terminosClave: ["Isla de Pálias", "Origal", "Alice", "Momo", "Ferrant", "Faro de las Maravillas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "246"
-    section: "Isla de Pálias"
+    section: "Islas del Mar Interior — Isla de Pálias"
 status: revisado
-lot: G7D
+lot: E6A1
 ---
 
-**Isla de Pálias** (*Islas del Mar Interior*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 246).
+La **Isla de Pálias** (*Isla media, `300+` habitantes en apariencia*) es una inquietante isla boscosa del Mar Interior habitada únicamente por muñecos animados con almas humanas y animales (*Gaïa Vol. I*, p. 246).
 
-(Isla media, 300+ habitantes en apariencia). Hace muchos años, un poderoso hechicero llamado Origal, antiguo Magus Rex de la Orden de Magus, decidió abandonar Gabriel para dirigirse a las tierras del sur.
+## La tragedia de Origal y Alice
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **El naufragio:** años atrás, el antiguo *Magus Rex* **Origal** abandonó [[gabriel|Gabriel]] hacia el sur junto a su hija pequeña *Alice*, pero su goleta chocó contra unos arrecifes y despertó en la playa con la niña casi muerta.
+- **Transmigración incompleta:** cuando intentó salvarla con magia, la influencia residual de la Máquina de Rah interfirió en el conjuro. Desesperado, transmigró el alma de Alice a su marioneta de madera; el hechizo triunfó solo a medias y la niña quedó atada de forma inseparable al muñeco.
+- **Sociedad de marionetas:** enloquecido por la culpa, Origal fabricó compañeros cada vez más perfectos (indistinguibles de humanos reales) y transmigró en ellos las almas de toda la fauna y población de la isla. Luego creó un cuerpo idéntico a Alice alojando dentro el muñeco original, otra marioneta poderosa para **su propia alma**, y una segunda llamada **«Momo»** como protectora y compañera de su hija.
+
+## Lugares internos
+
+- **Ferrant (*Aldea, `250+` hab. aparentes*):** único puerto de la isla, donde los muñecos más humanos simulan vida cotidiana. Acogen amablemente a los viajeros para destruir sus barcos de noche y capturarlos como nuevas marionetas (salvo navíos importantes cuya desaparición resultaría sospechosa).
+- **Faro de las Maravillas:** torre central rodeada de un denso bosque patrullado por las marionetas más peligrosas y monstruosas de Origal, donde residen el hechicero y Alice.
+
+Consulta [[orden-de-magus|Orden de Magus]].
