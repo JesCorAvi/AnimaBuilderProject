@@ -7,7 +7,7 @@ category: organizaciones
 bookTheme: elan
 coverage: mencion
 priority: 47
-tldr: "Nombre colectivo dado a las religiones independientes Duk'zarist que situaban a los distintos Shajads como núcleo de culto."
+tldr: "Término colectivo que agrupa las religiones Duk'zarist independientes consagradas por separado a cada uno de los Shajads."
 infobox:
   tipo: "Conjunto de cultos Duk'zarist"
   subsistema: "Religiones minoritarias"
@@ -24,4 +24,4 @@ status: revisado
 lot: G3
 ---
 
-**Tenebrae Carmen** («Canción de las tinieblas») agrupa al conjunto de credos independientes de origen *Duk'zarist* dedicados a cada uno de los **[[elan-y-dones|Shajads]]** por separado, dada la rivalidad tradicional entre los Señores Oscuros (*Gaïa Vol. I*, p. 265).
+**Tenebrae Carmen** («Canción de las tinieblas») designa al conjunto de cultos de origen *Duk'zarist* centrados en los **[[elan-y-dones|Shajads]]** (*Gaïa Vol. I*, p. 265). A diferencia de [[luminus-lacrimae|Luminus Lacrimae]], jamás conformó una iglesia conjunta: como los Señores Oscuros mantenían lazos débiles y solían estar enfrentados entre sí, cada religión Duk'zarist dedicada a un Shajad fue completamente independiente de las demás.

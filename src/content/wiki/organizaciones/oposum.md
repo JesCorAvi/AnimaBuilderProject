@@ -1,7 +1,7 @@
 ---
 slug: oposum
 title: "Oposium"
-aliases: ["Oposium", "Ormuz y Ahrinan"]
+aliases: ["Oposium", "Oposum", "Ormuz y Ahrinan"]
 namespace: lore
 category: organizaciones
 bookTheme: elan
@@ -24,4 +24,4 @@ status: revisado
 lot: G3
 ---
 
-**Oposium** fue un credo minoritario practicado por una facción espiritualista de los *Devas* que rendía culto directo a *C'iel* y *Gaira* (denominados *Ormuz* y *Ahrinan*) como fuerzas supremas opuestas de la Creación (*Gaïa Vol. I*, p. 265).
+**Oposium** fue una extraña religión minoritaria que prescindía de Shajads y Beryls para rendir culto directo a *C'iel* y *Gaira* —bajo los nombres de *Ormuz* y *Ahrinan*— como fuerzas supremas opuestas de la Creación (*Gaïa Vol. I*, p. 265). La siguió principalmente una facción espiritualista de los *Devas* y nunca obtuvo gran aceptación entre otras razas.
