@@ -16,9 +16,45 @@ import {
 } from '@/db/charactersDb';
 import { WIKI_MAX_HISTORY, WIKI_MAX_PINS } from '@/wiki/schemas';
 import type { UnifiedSearchScope } from '@/wiki/search';
+import { registerWikiHistoryBridge } from '@/store/useCharacterStore';
 
 const LS_FALLBACK_PINS = 'anima_wiki_pins_v1';
 const LS_FALLBACK_FAVS = 'anima_wiki_favs_v1';
+const MAX_NAV_STACK = 40;
+
+export interface WikiNavEntry {
+  slug: string | null;
+  title: string;
+  scope: UnifiedSearchScope;
+  category: string;
+}
+
+function sameNavEntry(a: WikiNavEntry | undefined, b: WikiNavEntry): boolean {
+  if (!a) return false;
+  return a.slug === b.slug && a.scope === b.scope && a.category === b.category;
+}
+
+function pushNavEntry(
+  stack: WikiNavEntry[],
+  index: number,
+  entry: WikiNavEntry,
+): { navStack: WikiNavEntry[]; navIndex: number } {
+  const base = index >= 0 ? stack.slice(0, index + 1) : [];
+  if (sameNavEntry(base[base.length - 1], entry)) {
+    return {
+      navStack:
+        entry.title && base[base.length - 1]?.title !== entry.title
+          ? [...base.slice(0, -1), entry]
+          : base,
+      navIndex: base.length - 1,
+    };
+  }
+  const next = [...base, entry];
+  if (next.length > MAX_NAV_STACK) {
+    next.splice(0, next.length - MAX_NAV_STACK);
+  }
+  return { navStack: next, navIndex: next.length - 1 };
+}
 
 function readLsArray(key: string): string[] {
   try {
@@ -50,11 +86,18 @@ interface WikiStoreState {
   categoryFilter: string;
   pinBarExpanded: boolean;
   quickViewSlug: string | null;
+  navStack: WikiNavEntry[];
+  navIndex: number;
 
   hydrate: () => Promise<void>;
   openArticle: (slug: string, title?: string) => void;
+  goToIndex: (scope?: UnifiedSearchScope, category?: string, title?: string) => void;
+  updateNavTitle: (slug: string, title: string) => void;
+  seedNavEntry: (entry: WikiNavEntry) => void;
+  stepNav: (delta: -1 | 1) => WikiNavEntry | null;
+  applyNavSnapshot: (entry: WikiNavEntry, navIndex?: number) => void;
   closeTab: (slug: string) => void;
-  setActiveSlug: (slug: string | null) => void;
+  setActiveSlug: (slug: string | null, title?: string) => void;
   togglePin: (slug: string) => { pinned: boolean; limitReached: boolean };
   removePin: (slug: string) => void;
   toggleFavorite: (slug: string) => void;
@@ -77,6 +120,8 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
   categoryFilter: 'todas',
   pinBarExpanded: true,
   quickViewSlug: null,
+  navStack: [],
+  navIndex: -1,
 
   hydrate: async () => {
     if (get().hydrated) return;
@@ -109,7 +154,13 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
       const nextTabs = state.openSlugs.includes(slug)
         ? state.openSlugs
         : [...state.openSlugs.slice(-7), slug];
-      return { activeSlug: slug, openSlugs: nextTabs };
+      const nav = pushNavEntry(state.navStack, state.navIndex, {
+        slug,
+        title: title || slug,
+        scope: state.scopeFilter,
+        category: state.categoryFilter,
+      });
+      return { activeSlug: slug, openSlugs: nextTabs, ...nav };
     });
     const entry: Omit<WikiHistoryRecord, 'id' | 'visitedAt'> = {
       kind: 'article',
@@ -122,6 +173,111 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
       .catch(() => undefined);
   },
 
+  goToIndex: (scope, category, title) => {
+    set((state) => {
+      const nextScope = scope ?? state.scopeFilter;
+      const nextCategory = category ?? state.categoryFilter;
+      const nav = pushNavEntry(state.navStack, state.navIndex, {
+        slug: null,
+        title: title ?? 'Índice',
+        scope: nextScope,
+        category: nextCategory,
+      });
+      return {
+        activeSlug: null,
+        scopeFilter: nextScope,
+        categoryFilter: nextCategory,
+        ...nav,
+      };
+    });
+  },
+
+  updateNavTitle: (slug, title) => {
+    if (!title) return;
+    set((state) => {
+      let changed = false;
+      const nextStack = state.navStack.map((item) => {
+        if (item.slug === slug && item.title !== title) {
+          changed = true;
+          return { ...item, title };
+        }
+        return item;
+      });
+      return changed ? { navStack: nextStack } : state;
+    });
+  },
+
+  seedNavEntry: (entry) => {
+    set((state) => {
+      if (state.navStack.length > 0) return state;
+      return {
+        activeSlug: entry.slug,
+        scopeFilter: entry.scope,
+        categoryFilter: entry.category,
+        navStack: [entry],
+        navIndex: 0,
+      };
+    });
+  },
+
+  stepNav: (delta) => {
+    const { navStack, navIndex } = get();
+    const targetIdx = navIndex + delta;
+    if (targetIdx < 0 || targetIdx >= navStack.length) return null;
+    const target = navStack[targetIdx];
+    set((state) => ({
+      activeSlug: target.slug,
+      scopeFilter: target.scope,
+      categoryFilter: target.category,
+      navIndex: targetIdx,
+      openSlugs:
+        target.slug && !state.openSlugs.includes(target.slug)
+          ? [...state.openSlugs.slice(-7), target.slug]
+          : state.openSlugs,
+    }));
+    return target;
+  },
+
+  applyNavSnapshot: (entry, navIndex) => {
+    set((state) => {
+      let nextStack = state.navStack;
+      let nextIdx = state.navIndex;
+      if (typeof navIndex === 'number' && navIndex >= 0 && navIndex < state.navStack.length) {
+        const atIdx = state.navStack[navIndex];
+        if (atIdx?.slug === entry.slug) {
+          nextIdx = navIndex;
+        }
+      }
+      if (nextIdx < 0 || nextStack[nextIdx]?.slug !== entry.slug) {
+        let matchIdx = -1;
+        for (let i = state.navStack.length - 1; i >= 0; i--) {
+          if (state.navStack[i]?.slug === entry.slug) {
+            matchIdx = i;
+            break;
+          }
+        }
+        if (matchIdx >= 0) {
+          nextIdx = matchIdx;
+        } else {
+          const pushed = pushNavEntry(state.navStack, state.navIndex, entry);
+          nextStack = pushed.navStack;
+          nextIdx = pushed.navIndex;
+        }
+      }
+      return {
+        activeSlug: entry.slug,
+        scopeFilter: entry.scope,
+        categoryFilter: entry.category,
+        navStack: nextStack,
+        navIndex: nextIdx,
+        openSlugs:
+          entry.slug && !state.openSlugs.includes(entry.slug)
+            ? [...state.openSlugs.slice(-7), entry.slug]
+            : state.openSlugs,
+      };
+    });
+  },
+
   closeTab: (slug) => {
     set((state) => {
       const nextTabs = state.openSlugs.filter((s) => s !== slug);
@@ -130,11 +286,40 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
         const idx = state.openSlugs.indexOf(slug);
         nextActive = nextTabs[Math.max(0, idx - 1)] ?? null;
       }
-      return { openSlugs: nextTabs, activeSlug: nextActive };
+      if (nextActive === state.activeSlug) {
+        return { openSlugs: nextTabs };
+      }
+      const nav = pushNavEntry(state.navStack, state.navIndex, {
+        slug: nextActive,
+        title: nextActive ?? 'Índice',
+        scope: state.scopeFilter,
+        category: state.categoryFilter,
+      });
+      return { openSlugs: nextTabs, activeSlug: nextActive, ...nav };
     });
   },
 
-  setActiveSlug: (slug) => set({ activeSlug: slug }),
+  setActiveSlug: (slug, title) => {
+    if (slug === null) {
+      get().goToIndex(undefined, undefined, title ?? 'Índice');
+      return;
+    }
+    set((state) => {
+      const nav = pushNavEntry(state.navStack, state.navIndex, {
+        slug,
+        title: title || slug,
+        scope: state.scopeFilter,
+        category: state.categoryFilter,
+      });
+      return {
+        activeSlug: slug,
+        openSlugs: state.openSlugs.includes(slug)
+          ? state.openSlugs
+          : [...state.openSlugs.slice(-7), slug],
+        ...nav,
+      };
+    });
+  },
 
   togglePin: (slug) => {
     const current = get().pinnedSlugs;
@@ -190,3 +375,50 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
   setPinBarExpanded: (expanded) => set({ pinBarExpanded: expanded }),
   setQuickViewSlug: (slug) => set({ quickViewSlug: slug }),
 }));
+
+// Registrar puente de historial hacia useCharacterStore para mantener useWikiStore lazy fuera del bundle inicial
+registerWikiHistoryBridge(
+  {
+    getSnapshot: () => {
+      const s = useWikiStore.getState();
+      const match = s.activeSlug ? s.navStack.find((e) => e.slug === s.activeSlug) : null;
+      return {
+        slug: s.activeSlug,
+        title: match?.title ?? (s.activeSlug ?? 'Índice'),
+        scope: s.scopeFilter,
+        category: s.categoryFilter,
+        navIndex: s.navIndex,
+      };
+    },
+    seedEntry: (entry) => {
+      useWikiStore.getState().seedNavEntry({
+        slug: entry.slug,
+        title: entry.title,
+        scope: entry.scope as UnifiedSearchScope,
+        category: entry.category,
+      });
+    },
+    applySnapshot: (entry, navIndex) => {
+      useWikiStore.getState().applyNavSnapshot(
+        {
+          slug: entry.slug,
+          title: entry.title,
+          scope: entry.scope as UnifiedSearchScope,
+          category: entry.category,
+        },
+        navIndex,
+      );
+    },
+  },
+  (onChange) =>
+    useWikiStore.subscribe((wikiState, prevWikiState) => {
+      if (
+        wikiState.activeSlug !== prevWikiState.activeSlug ||
+        (wikiState.activeSlug === null &&
+          (wikiState.scopeFilter !== prevWikiState.scopeFilter ||
+            wikiState.categoryFilter !== prevWikiState.categoryFilter))
+      ) {
+        onChange();
+      }
+    }),
+);

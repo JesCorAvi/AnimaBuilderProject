@@ -1063,6 +1063,53 @@ input[type="number"] {
   outline-offset: 2px;
 }
 
+@layer components {
+  .anima-breadcrumb > ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.15rem 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .anima-breadcrumb > ol > li {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+  }
+
+  .anima-breadcrumb > ol > li + li::before {
+    content: "›" / "";
+    margin-inline: 0.35rem;
+    color: var(--border-strong-col);
+    font-weight: 400;
+    user-select: none;
+    flex-shrink: 0;
+  }
+
+  .anima-breadcrumb > ol > li > a {
+    position: relative;
+    border-radius: 2px;
+    padding: 0.1rem 0.15rem;
+    transition: color 120ms ease;
+  }
+
+  .anima-breadcrumb > ol > li > a:focus-visible {
+    z-index: 1;
+    outline: 2px solid var(--primary);
+    outline-offset: 1px;
+  }
+
+  @media (forced-colors: active) {
+    .anima-breadcrumb > ol > li > a[aria-current="page"] {
+      text-decoration: underline;
+      border: 1px solid CanvasText;
+    }
+  }
+}
+
 .tab-strip {
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;

@@ -41,6 +41,7 @@ import {
   type ActiveTab,
 } from '@/store/useCharacterStore';
 import type { AnimaBook } from '@/ui/primitives/AnimaOrnament';
+import { BreadcrumbBar, type BreadcrumbItem } from '@/ui/primitives/Breadcrumb';
 import { Button } from '@/ui/primitives/ui';
 import { AuthDialog } from '@/ui/components/AuthDialog';
 import { CampaignInviteDialog } from '@/ui/components/CampaignInviteDialog';
@@ -159,7 +160,14 @@ export function App() {
   const exitMasterReadOnlySheet = useCharacterStore((s) => s.exitMasterReadOnlySheet);
   const pendingInviteCode = useCharacterStore((s) => s.pendingInviteCode);
   const clearPendingInvite = useCharacterStore((s) => s.clearPendingInvite);
+  const activeCampaignId = useCharacterStore((s) => s.activeCampaignId);
   const setActiveCampaignId = useCharacterStore((s) => s.setActiveCampaignId);
+  const navDepth = useCharacterStore((s) => s.navDepth);
+  const navMaxDepth = useCharacterStore((s) => s.navMaxDepth);
+  const navBackLabel = useCharacterStore((s) => s.navBackLabel);
+  const navForwardLabel = useCharacterStore((s) => s.navForwardLabel);
+  const goBack = useCharacterStore((s) => s.goBack);
+  const goForward = useCharacterStore((s) => s.goForward);
   const goHome = useCharacterStore((s) => s.goHome);
   const exportActiveJson = useCharacterStore((s) => s.exportActiveJson);
   const activeSheet = useCharacterStore(selectActiveSheet);
@@ -268,6 +276,46 @@ export function App() {
     }
   };
 
+  const inSheetCalc =
+    initialized &&
+    (isReadOnlySheet ||
+      (activeTab !== 'dashboard' &&
+        activeTab !== 'campaigns' &&
+        activeTab !== 'bestiario' &&
+        activeTab !== 'wiki' &&
+        Boolean(activeSheet))) &&
+    Boolean(computed);
+
+  React.useEffect(() => {
+    if (!initialized || typeof document === 'undefined' || activeTab === 'wiki') return;
+    const labelMap: Record<ActiveTab, string> = {
+      dashboard: 'Inicio',
+      campaigns: 'Campañas',
+      bestiario: 'Bestiario',
+      wiki: 'Wiki',
+      principal: 'Principal',
+      pds: 'PDs',
+      combate: 'Combate',
+      ki: 'Ki',
+      misticos: 'Místicos',
+      psiquicos: 'Psíquicos',
+      elan: 'Elan',
+      personalizacion: 'Personalización',
+      resumen: 'Resumen',
+      partida: 'Modo Partida',
+      impresion: 'PDF / Impresión',
+    };
+    if (inSheetCalc && computed) {
+      document.title = `${labelMap[activeTab]} · ${computed.resumen.nombre} — Anima: Beyond Fantasy`;
+    } else if (activeTab === 'bestiario') {
+      document.title = 'Bestiario — Anima: Beyond Fantasy';
+    } else if (activeTab === 'campaigns') {
+      document.title = 'Campañas — Anima: Beyond Fantasy';
+    } else {
+      document.title = 'Anima: Beyond Fantasy — Hoja de Personaje';
+    }
+  }, [initialized, activeTab, inSheetCalc, computed]);
+
   if (!initialized) {
     return (
       <div className="min-h-dvh flex items-center justify-center bg-background text-muted text-sm font-display">
@@ -326,6 +374,73 @@ export function App() {
       : saveStatus === 'error'
         ? 'Error al sincronizar'
         : 'En la nube';
+
+  const activeTabLabel =
+    sheetTabs.find((t) => t.id === activeTab)?.label ??
+    (activeTab === 'partida'
+      ? 'Modo Partida'
+      : activeTab === 'impresion'
+        ? 'PDF / Impresión'
+        : activeTab === 'bestiario'
+          ? 'Bestiario'
+          : activeTab === 'campaigns'
+            ? 'Campañas'
+            : 'Inicio');
+
+  const appBreadcrumbItems: BreadcrumbItem[] = (() => {
+    if (activeTab === 'wiki' || activeTab === 'dashboard' || activeTab === 'impresion') return [];
+    if (activeTab === 'campaigns' && activeCampaignId) return [];
+    if (isMasterReadOnly && masterReadOnlyView && computed) {
+      return [
+        {
+          label: 'Campañas',
+          href: '/?view=campaigns',
+          onSelect: () => exitMasterReadOnlySheet(),
+        },
+        {
+          label: masterReadOnlyView.campaignName,
+          href: `/?view=campaigns&campaign=${masterReadOnlyView.campaignId}`,
+          onSelect: () => exitMasterReadOnlySheet(),
+        },
+        {
+          label: computed.resumen.nombre,
+          onSelect: () => setActiveTab('principal'),
+        },
+        { label: activeTabLabel },
+      ];
+    }
+    if (isSharedReady && computed) {
+      return [
+        { label: 'Ficha compartida', onSelect: () => void exitSharedView() },
+        { label: computed.resumen.nombre, onSelect: () => setActiveTab('principal') },
+        { label: activeTabLabel },
+      ];
+    }
+    if (activeTab === 'bestiario') {
+      return [
+        { label: 'Inicio', href: '/', onSelect: () => void goHome() },
+        { label: 'Bestiario', href: '/?view=bestiario' },
+      ];
+    }
+    if (activeTab === 'campaigns') {
+      return [
+        { label: 'Inicio', href: '/', onSelect: () => void goHome() },
+        { label: 'Campañas', href: '/?view=campaigns' },
+      ];
+    }
+    if (inSheet && activeSheet && computed) {
+      return [
+        { label: 'Inicio', href: '/', onSelect: () => setActiveTab('dashboard') },
+        {
+          label: computed.resumen.nombre,
+          href: `/?char=${activeSheet.id}&tab=principal`,
+          onSelect: () => setActiveTab('principal'),
+        },
+        { label: activeTabLabel },
+      ];
+    }
+    return [];
+  })();
 
   return (
     <div data-book={activeBook} className="min-h-dvh flex flex-col bg-background text-foreground">
@@ -752,6 +867,19 @@ export function App() {
       {/* Lienzo completo de hoja */}
       <main className={`flex-1 min-w-0 px-2.5 sm:px-4 lg:px-5 py-3 ${!isAnyReadOnlyMode ? 'mobile-safe-main' : ''}`}>
         <div className="max-w-[1600px] mx-auto">
+          {appBreadcrumbItems.length > 0 && (
+            <BreadcrumbBar
+              items={appBreadcrumbItems}
+              showHistoryControls={!isSharedReady}
+              canGoBack={navDepth > 0 || activeTab !== 'dashboard'}
+              backLabel={navBackLabel ? `Volver a ${navBackLabel}` : 'Volver a Mis Personajes'}
+              onBack={goBack}
+              canGoForward={navDepth < navMaxDepth}
+              forwardLabel={navForwardLabel ? `Ir adelante a ${navForwardLabel}` : 'Ir adelante'}
+              onForward={goForward}
+              className="mb-2"
+            />
+          )}
           {sharedView && sharedView.status === 'auth_required' ? (
             <div
               data-testid="shared-auth-required"

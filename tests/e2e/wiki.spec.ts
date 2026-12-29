@@ -293,4 +293,92 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     expect(consoleErrors).toEqual([]);
     expect(pageErrors).toEqual([]);
   });
+
+  test('breadcrumb, botón Atrás/Adelante, historial del navegador y seguridad en deep-link', async ({
+    page,
+  }) => {
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    page.on('console', (m) => {
+      if (m.type() === 'error') consoleErrors.push(m.text());
+    });
+    page.on('pageerror', (e) => pageErrors.push(e.message));
+
+    // 1. Deep-link directo: breadcrumb completo y Atrás lleva al índice (no sale de la app)
+    await page.setViewportSize({ width: 1280, height: 820 });
+    await page.goto('/?view=wiki&article=presa');
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+    const breadcrumb = page.getByRole('navigation', { name: 'Migas de pan' });
+    await expect(breadcrumb).toBeVisible();
+    await expect(breadcrumb.getByRole('link', { name: 'Inicio' })).toBeVisible();
+    await expect(breadcrumb.getByRole('link', { name: 'Wiki' })).toBeVisible();
+    await expect(breadcrumb.getByRole('link', { name: 'Reglas' })).toBeVisible();
+    await expect(breadcrumb.getByRole('link', { name: 'Combate' })).toBeVisible();
+    await expect(breadcrumb.getByRole('link', { name: 'Presa' })).toHaveAttribute('aria-current', 'page');
+
+    await page.getByRole('button', { name: /Volver al índice de la Wiki/i }).click();
+    await expect(page).toHaveURL(/view=wiki/);
+    await expect(page).not.toHaveURL(/article=/);
+
+    // 2. Navegar Presa -> Maniobras de Combate y probar Atrás / Adelante en app y navegador
+    await page.getByRole('button', { name: /Reglas\s*\d+/ }).click();
+    await page.getByRole('button', { name: /^Combate\s*\d+/ }).click();
+    await expect(breadcrumb.getByRole('link', { name: 'Combate' })).toHaveAttribute('aria-current', 'page');
+    await page.locator('button.anima-plate').filter({ has: page.getByRole('heading', { level: 2, name: 'Presa', exact: true }) }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+
+    await page.locator('article').getByRole('button', { name: 'Maniobras de Combate' }).first().click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Maniobras de Combate' })).toBeVisible({
+      timeout: 10000,
+    });
+    await expect(breadcrumb.getByRole('link', { name: 'Maniobras de Combate' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+
+    // Botón Atrás in-app -> Presa
+    await page.getByRole('button', { name: /Volver a Presa/i }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+
+    // Botón Adelante in-app -> Maniobras de Combate
+    await page.getByRole('button', { name: /Ir adelante a Maniobras de Combate/i }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Maniobras de Combate' })).toBeVisible({
+      timeout: 10000,
+    });
+
+    // Historial nativo del navegador (Back / Forward)
+    await page.goBack();
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+    await page.goForward();
+    await expect(page.getByRole('heading', { level: 1, name: 'Maniobras de Combate' })).toBeVisible({
+      timeout: 10000,
+    });
+
+    // Clic en ancestro del breadcrumb (Combate) vuelve al índice filtrado
+    await breadcrumb.getByRole('link', { name: 'Combate', exact: true }).click();
+    await expect(breadcrumb.getByRole('link', { name: 'Combate', exact: true })).toHaveAttribute('aria-current', 'page');
+    await expect(page.getByRole('button', { name: /Presa/i }).first()).toBeVisible();
+
+    // 3. Breadcrumb en ficha de personaje + volver con Atrás del navegador
+    await breadcrumb.getByRole('link', { name: 'Inicio' }).click();
+    await page.getByRole('button', { name: 'Ficha en blanco' }).click();
+    const sheetCrumb = page.getByRole('navigation', { name: 'Migas de pan' });
+    await expect(sheetCrumb).toBeVisible();
+    await expect(sheetCrumb.getByRole('link', { name: 'Principal' })).toHaveAttribute('aria-current', 'page');
+    await page.getByRole('navigation', { name: 'Navegación de hojas' }).getByRole('button', { name: 'Combate' }).click();
+    await expect(sheetCrumb.getByRole('link', { name: 'Combate' })).toHaveAttribute('aria-current', 'page');
+    await page.goBack();
+    await expect(sheetCrumb.getByRole('link', { name: 'Principal' })).toHaveAttribute('aria-current', 'page');
+
+    // 4. Sin desbordamiento horizontal en móvil 390x844 con breadcrumb + controles
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/?view=wiki&article=maniobras-de-combate');
+    await expect(page.getByRole('heading', { level: 1, name: 'Maniobras de Combate' })).toBeVisible({
+      timeout: 10000,
+    });
+    await checkNoHorizontalOverflow(page, 'wiki-breadcrumb-390');
+
+    expect(consoleErrors).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
 });

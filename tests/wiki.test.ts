@@ -30,6 +30,7 @@ import {
   type CatalogSearchItem,
 } from '@/wiki/search';
 import { computeBacklinks, parseInlineTokens, parseWikiMarkdownBody } from '@/wiki/wikilinks';
+import { useWikiStore } from '@/store/useWikiStore';
 
 const GENERATED_DIR = path.resolve(import.meta.dirname, '..', 'src', 'data', 'wiki', 'generated');
 
@@ -777,5 +778,59 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     expect(sylviaMd).not.toContain('Kaithel Real');
     // Volumen total de la enciclopedia expandida
     expect(manifest.totalArticles).toBeGreaterThanOrEqual(1150);
+  });
+});
+
+describe('Wiki · Pila de navegación (Atrás / Adelante / Breadcrumb)', () => {
+  it('gestiona openArticle, goToIndex, stepNav, updateNavTitle y applyNavSnapshot sin duplicados', () => {
+    useWikiStore.setState({
+      activeSlug: null,
+      openSlugs: [],
+      scopeFilter: 'todo',
+      categoryFilter: 'todas',
+      navStack: [],
+      navIndex: -1,
+    });
+
+    const store = useWikiStore.getState();
+    store.seedNavEntry({ slug: null, title: 'Índice', scope: 'todo', category: 'todas' });
+    expect(useWikiStore.getState().navStack).toHaveLength(1);
+    expect(useWikiStore.getState().navIndex).toBe(0);
+
+    // Abrir Presa y evitar duplicado consecutivo
+    store.openArticle('presa', 'presa');
+    store.openArticle('presa', 'Presa');
+    expect(useWikiStore.getState().navStack).toHaveLength(2);
+    expect(useWikiStore.getState().navStack[1]?.title).toBe('Presa');
+
+    // Navegar a Maniobras y actualizar título dinámicamente
+    store.openArticle('maniobras-de-combate', 'maniobras-de-combate');
+    store.updateNavTitle('maniobras-de-combate', 'Maniobras de Combate');
+    expect(useWikiStore.getState().navIndex).toBe(2);
+    expect(useWikiStore.getState().navStack[2]?.title).toBe('Maniobras de Combate');
+
+    // Retroceder a Presa y avanzar de nuevo
+    const back1 = store.stepNav(-1);
+    expect(back1?.slug).toBe('presa');
+    expect(useWikiStore.getState().activeSlug).toBe('presa');
+    expect(useWikiStore.getState().navIndex).toBe(1);
+
+    const fwd1 = store.stepNav(1);
+    expect(fwd1?.slug).toBe('maniobras-de-combate');
+    expect(useWikiStore.getState().activeSlug).toBe('maniobras-de-combate');
+
+    // Retroceder y abrir nueva rama trunca el historial forward
+    store.stepNav(-1);
+    store.goToIndex('reglas', 'combate', 'Combate');
+    expect(useWikiStore.getState().navStack).toHaveLength(3);
+    expect(useWikiStore.getState().activeSlug).toBeNull();
+    expect(useWikiStore.getState().scopeFilter).toBe('reglas');
+    expect(useWikiStore.getState().categoryFilter).toBe('combate');
+    expect(useWikiStore.getState().stepNav(1)).toBeNull();
+
+    // applyNavSnapshot restaura sin empujar duplicado
+    store.applyNavSnapshot({ slug: 'presa', title: 'Presa', scope: 'todo', category: 'todas' }, 1);
+    expect(useWikiStore.getState().navIndex).toBe(1);
+    expect(useWikiStore.getState().activeSlug).toBe('presa');
   });
 });

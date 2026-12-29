@@ -27,6 +27,7 @@ import {
 } from '@/wiki/schemas';
 import { normalizeWikiText } from '@/wiki/aliases';
 import { AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/AnimaOrnament';
+import { BreadcrumbBar, type BreadcrumbItem } from '@/ui/primitives/Breadcrumb';
 import { Button } from '@/ui/primitives/ui';
 import { WikiArticleRenderer } from './WikiArticleRenderer';
 import {
@@ -56,6 +57,11 @@ export function WikiView({
   onOpenSearch: () => void;
 }) {
   const setActiveTab = useCharacterStore((s) => s.setActiveTab);
+  const appNavDepth = useCharacterStore((s) => s.navDepth);
+  const appNavMaxDepth = useCharacterStore((s) => s.navMaxDepth);
+  const appNavBackLabel = useCharacterStore((s) => s.navBackLabel);
+  const appGoBack = useCharacterStore((s) => s.goBack);
+  const appGoForward = useCharacterStore((s) => s.goForward);
 
   const hydrated = useWikiStore((s) => s.hydrated);
   const hydrate = useWikiStore((s) => s.hydrate);
@@ -66,14 +72,17 @@ export function WikiView({
   const history = useWikiStore((s) => s.history);
   const scopeFilter = useWikiStore((s) => s.scopeFilter);
   const categoryFilter = useWikiStore((s) => s.categoryFilter);
+  const navStack = useWikiStore((s) => s.navStack);
+  const navIndex = useWikiStore((s) => s.navIndex);
 
   const openArticle = useWikiStore((s) => s.openArticle);
+  const goToIndex = useWikiStore((s) => s.goToIndex);
+  const updateNavTitle = useWikiStore((s) => s.updateNavTitle);
+  const seedNavEntry = useWikiStore((s) => s.seedNavEntry);
   const closeTab = useWikiStore((s) => s.closeTab);
   const setActiveSlug = useWikiStore((s) => s.setActiveSlug);
   const togglePin = useWikiStore((s) => s.togglePin);
   const toggleFavorite = useWikiStore((s) => s.toggleFavorite);
-  const setScopeFilter = useWikiStore((s) => s.setScopeFilter);
-  const setCategoryFilter = useWikiStore((s) => s.setCategoryFilter);
 
   const [manifest, setManifest] = React.useState<WikiManifest | null>(null);
   const [manifestError, setManifestError] = React.useState<string | null>(null);
@@ -89,40 +98,17 @@ export function WikiView({
     if (!hydrated) void hydrate();
   }, [hydrated, hydrate]);
 
-  // Restaurar deep-link ?view=wiki&article=<slug> al montar sin que la sincronización lo borre antes
-  const restoredUrlRef = React.useRef(false);
-  const pendingDeepLinkRef = React.useRef<string | null>(null);
+  // Sembrar deep-link si se montó Wiki directamente sin pasar por seedNavEntry del store principal
   React.useEffect(() => {
-    if (restoredUrlRef.current || typeof window === 'undefined') return;
-    restoredUrlRef.current = true;
+    if (typeof window === 'undefined' || navStack.length > 0) return;
     const params = new URLSearchParams(window.location.search);
     const articleParam = params.get('article')?.trim();
     if (articleParam && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(articleParam)) {
-      pendingDeepLinkRef.current = articleParam;
-      openArticle(articleParam);
+      seedNavEntry({ slug: articleParam, title: articleParam, scope: 'todo', category: 'todas' });
+    } else {
+      seedNavEntry({ slug: null, title: 'Índice', scope: scopeFilter, category: categoryFilter });
     }
-  }, [openArticle]);
-
-  // Sincronizar ?article=<slug> en URL sin tocar el store de personaje
-  React.useEffect(() => {
-    if (typeof window === 'undefined') return;
-    if (pendingDeepLinkRef.current) {
-      if (activeSlug === pendingDeepLinkRef.current) {
-        pendingDeepLinkRef.current = null;
-      } else {
-        return;
-      }
-    }
-    const url = new URL(window.location.href);
-    if (url.searchParams.get('view') !== 'wiki') return;
-    if (activeSlug) url.searchParams.set('article', activeSlug);
-    else url.searchParams.delete('article');
-    const next = `${url.pathname}${url.search}${url.hash}`;
-    const current = `${window.location.pathname}${window.location.search}${window.location.hash}`;
-    if (next !== current) {
-      window.history.replaceState({}, '', next);
-    }
-  }, [activeSlug]);
+  }, [navStack.length, seedNavEntry, scopeFilter, categoryFilter]);
 
   React.useEffect(() => {
     let alive = true;
@@ -152,7 +138,10 @@ export function WikiView({
     setArticleLoading(true);
     void loadWikiArticle(activeSlug)
       .then((art) => {
-        if (alive) setActiveArticle(art);
+        if (alive) {
+          setActiveArticle(art);
+          if (art) updateNavTitle(art.slug, art.title);
+        }
       })
       .catch(() => {
         if (alive) setActiveArticle(null);
@@ -163,7 +152,16 @@ export function WikiView({
     return () => {
       alive = false;
     };
-  }, [activeSlug]);
+  }, [activeSlug, updateNavTitle]);
+
+  React.useEffect(() => {
+    if (typeof document === 'undefined') return;
+    if (activeArticle && activeSlug === activeArticle.slug) {
+      document.title = `${activeArticle.title} · Wiki — Anima: Beyond Fantasy`;
+    } else if (!activeSlug) {
+      document.title = 'Wiki Enciclopédica — Anima: Beyond Fantasy';
+    }
+  }, [activeArticle, activeSlug]);
 
   const handleNavigate = (slug: string, title?: string) => {
     openArticle(slug, title);
@@ -261,6 +259,96 @@ export function WikiView({
       .sort((a, b) => b.count - a.count || a.id.localeCompare(b.id, 'es'));
   }, [manifest, categoryFilter]);
 
+  const activePreview = activeSlug && manifest ? manifest.previews[activeSlug] : null;
+
+  const breadcrumbItems = React.useMemo<BreadcrumbItem[]>(() => {
+    const items: BreadcrumbItem[] = [
+      { label: 'Inicio', href: '/', onSelect: () => setActiveTab('dashboard') },
+      {
+        label: 'Wiki',
+        href: '/?view=wiki',
+        onSelect: () => goToIndex('todo', 'todas', 'Índice'),
+      },
+    ];
+
+    if (activeSlug) {
+      const ns = activeArticle?.namespace ?? activePreview?.namespace;
+      const cat = activeArticle?.category ?? activePreview?.category;
+      const title = activeArticle?.title ?? activePreview?.title ?? activeSlug;
+      if (ns) {
+        items.push({
+          label: WIKI_NAMESPACE_LABELS[ns],
+          href: '/?view=wiki',
+          onSelect: () => goToIndex(ns, 'todas', WIKI_NAMESPACE_LABELS[ns]),
+        });
+      }
+      if (cat && cat !== 'campana') {
+        items.push({
+          label: WIKI_CATEGORY_LABELS[cat],
+          href: '/?view=wiki',
+          onSelect: () => goToIndex(ns ?? 'todo', cat, WIKI_CATEGORY_LABELS[cat]),
+        });
+      }
+      items.push({ label: title, href: `/?view=wiki&article=${activeSlug}` });
+    } else {
+      if (scopeFilter !== 'todo') {
+        const nsLabel =
+          scopeFilter === 'catalogos' ? 'Catálogos' : WIKI_NAMESPACE_LABELS[scopeFilter];
+        items.push({
+          label: nsLabel,
+          href: '/?view=wiki',
+          onSelect: () => goToIndex(scopeFilter, 'todas', nsLabel),
+        });
+      }
+      if (scopeFilter !== 'catalogos' && categoryFilter !== 'todas') {
+        const catLabel =
+          WIKI_CATEGORY_LABELS[categoryFilter as WikiCategory] ?? categoryFilter;
+        items.push({ label: catLabel, href: '/?view=wiki' });
+      }
+    }
+    return items;
+  }, [activeSlug, activeArticle, activePreview, scopeFilter, categoryFilter, setActiveTab, goToIndex]);
+
+  const prevWikiEntry = navIndex > 0 ? navStack[navIndex - 1] : null;
+  const nextWikiEntry = navIndex >= 0 && navIndex < navStack.length - 1 ? navStack[navIndex + 1] : null;
+  const canGoBackWiki = Boolean(prevWikiEntry || activeSlug || appNavDepth > 0);
+  const backLabelWiki = prevWikiEntry
+    ? `Volver a ${prevWikiEntry.slug ? (manifest?.previews[prevWikiEntry.slug]?.title ?? prevWikiEntry.title) : prevWikiEntry.title}`
+    : activeSlug
+      ? 'Volver al índice de la Wiki'
+      : appNavBackLabel
+        ? `Volver a ${appNavBackLabel}`
+        : 'Volver atrás';
+  const canGoForwardWiki = Boolean(nextWikiEntry || appNavDepth < appNavMaxDepth);
+  const forwardLabelWiki = nextWikiEntry
+    ? `Ir adelante a ${nextWikiEntry.slug ? (manifest?.previews[nextWikiEntry.slug]?.title ?? nextWikiEntry.title) : nextWikiEntry.title}`
+    : 'Ir adelante';
+
+  const handleBackClick = () => {
+    if (prevWikiEntry && appNavDepth > 0) {
+      appGoBack();
+      return;
+    }
+    if (prevWikiEntry) {
+      useWikiStore.getState().stepNav(-1);
+      return;
+    }
+    // Deep-link safety: desde un artículo aterrizado directamente, volver al índice sin salir de la app
+    if (activeSlug) {
+      goToIndex('todo', 'todas', 'Índice');
+      return;
+    }
+    appGoBack();
+  };
+
+  const handleForwardClick = () => {
+    if (appNavDepth < appNavMaxDepth) {
+      appGoForward();
+      return;
+    }
+    useWikiStore.getState().stepNav(1);
+  };
+
   return (
     <div className="space-y-3" data-book={activeArticle?.bookTheme ?? 'core'}>
       <AnimaSheetHeader
@@ -277,7 +365,7 @@ export function WikiView({
         }
       >
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-          <h1 className="font-title text-[1.08rem] font-semibold tracking-[0.04em] text-foreground inline-flex items-center gap-2">
+          <h1 className="font-title text-[1.08rem] font-semibold tracking-[0.04em] text-primary inline-flex items-center gap-2">
             <Library className="h-4 w-4 text-primary" aria-hidden="true" />
             Wiki Enciclopédica
           </h1>
@@ -288,6 +376,17 @@ export function WikiView({
           </span>
         </div>
       </AnimaSheetHeader>
+
+      <BreadcrumbBar
+        items={breadcrumbItems}
+        showHistoryControls
+        canGoBack={canGoBackWiki}
+        backLabel={backLabelWiki}
+        onBack={handleBackClick}
+        canGoForward={canGoForwardWiki}
+        forwardLabel={forwardLabelWiki}
+        onForward={handleForwardClick}
+      />
 
       {pinNotice && (
         <div
@@ -306,7 +405,13 @@ export function WikiView({
       {openSlugs.length > 0 && manifest && (
         <Tabs.Root
           value={activeSlug ?? '__index__'}
-          onValueChange={(val) => setActiveSlug(val === '__index__' ? null : val)}
+          onValueChange={(val) => {
+            if (val === '__index__') {
+              goToIndex(scopeFilter, categoryFilter, 'Índice');
+            } else {
+              setActiveSlug(val, manifest.previews[val]?.title);
+            }
+          }}
         >
           <Tabs.List
             aria-label="Artículos abiertos"
@@ -394,8 +499,7 @@ export function WikiView({
                     key={ns.id}
                     type="button"
                     onClick={() => {
-                      setScopeFilter(ns.id);
-                      setCategoryFilter('todas');
+                      goToIndex(ns.id, 'todas', ns.label);
                       setLetterFilter(null);
                       setOnlyWithStatblock(false);
                     }}
@@ -425,7 +529,7 @@ export function WikiView({
                     <button
                       type="button"
                       onClick={() => {
-                        setCategoryFilter('todas');
+                        goToIndex(scopeFilter, 'todas', scopeFilter === 'todo' ? 'Índice' : undefined);
                         setLetterFilter(null);
                       }}
                       className={`px-2 py-0.5 rounded-[2px] border text-[11px] cursor-pointer ${
@@ -441,7 +545,7 @@ export function WikiView({
                         key={cat.id}
                         type="button"
                         onClick={() => {
-                          setCategoryFilter(cat.id);
+                          goToIndex(scopeFilter, cat.id, WIKI_CATEGORY_LABELS[cat.id]);
                           setLetterFilter(null);
                         }}
                         className={`px-2 py-0.5 rounded-[2px] border text-[11px] cursor-pointer ${

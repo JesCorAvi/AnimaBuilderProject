@@ -40,6 +40,41 @@ import {
   type ThemePreference,
 } from '@/ui/lib/theme';
 
+export interface WikiHistorySnapshot {
+  slug: string | null;
+  title: string | null;
+  scope: string;
+  category: string;
+  navIndex: number;
+}
+
+export interface WikiHistoryBridge {
+  getSnapshot: () => WikiHistorySnapshot;
+  seedEntry: (entry: { slug: string | null; title: string; scope: string; category: string }) => void;
+  applySnapshot: (entry: { slug: string | null; title: string; scope: string; category: string }, navIndex?: number) => void;
+}
+
+let wikiHistoryBridge: WikiHistoryBridge | null = null;
+let wikiBridgeUnsubscribe: (() => void) | null = null;
+
+export function registerWikiHistoryBridge(
+  bridge: WikiHistoryBridge,
+  subscribe?: (onChange: () => void) => () => void,
+): void {
+  wikiHistoryBridge = bridge;
+  if (wikiBridgeUnsubscribe) {
+    wikiBridgeUnsubscribe();
+    wikiBridgeUnsubscribe = null;
+  }
+  if (subscribe) {
+    wikiBridgeUnsubscribe = subscribe(() => {
+      const charState = useCharacterStore.getState();
+      if (!charState.initialized || charState.activeTab !== 'wiki') return;
+      syncUrlFromState(charState, 'push');
+    });
+  }
+}
+
 export type ActiveTab =
   | 'dashboard'
   | 'campaigns'
@@ -113,9 +148,15 @@ interface CharacterStoreState {
   pendingInviteCode: string | null;
   activeCampaignId: string | null;
   masterReadOnlyView: MasterReadOnlyViewState | null;
+  navDepth: number;
+  navMaxDepth: number;
+  navBackLabel: string | null;
+  navForwardLabel: string | null;
 
   init: () => Promise<void>;
   goHome: () => Promise<void>;
+  goBack: () => void;
+  goForward: () => void;
   setActiveTab: (tab: ActiveTab) => void;
   setActiveCampaignId: (id: string | null) => void;
   clearPendingInvite: () => void;
@@ -341,15 +382,79 @@ function parseSheetTab(raw: string | null): ActiveTab | null {
   return VALID_SHEET_TABS.has(raw as ActiveTab) ? (raw as ActiveTab) : null;
 }
 
+const TAB_LABELS: Record<ActiveTab, string> = {
+  dashboard: 'Mis Personajes',
+  campaigns: 'Campañas',
+  bestiario: 'Bestiario',
+  wiki: 'Wiki',
+  principal: 'Principal',
+  pds: 'PDs',
+  combate: 'Combate',
+  ki: 'Ki',
+  misticos: 'Místicos',
+  psiquicos: 'Psíquicos',
+  elan: 'Elan',
+  personalizacion: 'Personalización',
+  resumen: 'Resumen',
+  partida: 'Modo Partida',
+  impresion: 'PDF / Impresión',
+};
+
+interface AnimaHistorySnapshot {
+  tab: ActiveTab;
+  charId: string | null;
+  campaignId: string | null;
+  article: string | null;
+  wikiScope: string;
+  wikiCategory: string;
+  wikiNavIndex: number;
+  appDepth: number;
+}
+
+const VALID_WIKI_SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+function sanitizeWikiSlug(raw: string | null | undefined): string | null {
+  const s = raw?.trim();
+  return s && VALID_WIKI_SLUG_RE.test(s) ? s : null;
+}
+
+function readCurrentWikiSnapshot(): WikiHistorySnapshot {
+  if (wikiHistoryBridge) return wikiHistoryBridge.getSnapshot();
+  const slug =
+    typeof window !== 'undefined'
+      ? sanitizeWikiSlug(new URLSearchParams(window.location.search).get('article'))
+      : null;
+  return { slug, title: slug ?? 'Índice', scope: 'todo', category: 'todas', navIndex: 0 };
+}
+
+function describeStateLabel(state: CharacterStoreState, wikiArticleSlug?: string | null): string {
+  if (state.activeTab === 'wiki') {
+    const snap = readCurrentWikiSnapshot();
+    const slug = wikiArticleSlug !== undefined ? wikiArticleSlug : snap.slug;
+    if (!slug) return 'Índice de la Wiki';
+    return snap.title || 'Wiki';
+  }
+  if (state.activeTab === 'campaigns') {
+    return state.activeCampaignId ? 'Campaña' : 'Campañas';
+  }
+  if (state.activeTab === 'dashboard' || state.activeTab === 'bestiario') {
+    return TAB_LABELS[state.activeTab];
+  }
+  const sheet = state.activeId ? state.characters.find((c) => c.id === state.activeId) : null;
+  const charName = sheet?.general.nombre?.trim();
+  return charName ? `${charName} · ${TAB_LABELS[state.activeTab]}` : TAB_LABELS[state.activeTab];
+}
+
 function getRouteParamsFromUrl(): {
   view: string | null;
   campaignId: string | null;
   charId: string | null;
   masterCharId: string | null;
+  article: string | null;
   tab: ActiveTab | null;
 } {
   if (typeof window === 'undefined') {
-    return { view: null, campaignId: null, charId: null, masterCharId: null, tab: null };
+    return { view: null, campaignId: null, charId: null, masterCharId: null, article: null, tab: null };
   }
   const params = new URLSearchParams(window.location.search);
   return {
@@ -357,11 +462,12 @@ function getRouteParamsFromUrl(): {
     campaignId: params.get('campaign'),
     charId: params.get('char'),
     masterCharId: params.get('masterChar'),
+    article: sanitizeWikiSlug(params.get('article')),
     tab: parseSheetTab(params.get('tab')),
   };
 }
 
-function buildUrlFromState(state: CharacterStoreState): string | null {
+function buildUrlFromState(state: CharacterStoreState, wikiSlugOverride?: string | null): string | null {
   if (typeof window === 'undefined' || !state.initialized) return null;
   if (state.pendingInviteCode) return null; // Mantener ?invite=... intacto hasta confirmar/cancelar
 
@@ -385,11 +491,12 @@ function buildUrlFromState(state: CharacterStoreState): string | null {
     params.set('view', 'bestiario');
   } else if (state.activeTab === 'wiki') {
     params.set('view', 'wiki');
-    const currentParams = new URLSearchParams(window.location.search);
-    const articleParam =
-      currentParams.get('view') === 'wiki' ? currentParams.get('article')?.trim() : null;
-    if (articleParam && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(articleParam)) {
-      params.set('article', articleParam);
+    const articleSlug =
+      wikiSlugOverride !== undefined
+        ? sanitizeWikiSlug(wikiSlugOverride)
+        : sanitizeWikiSlug(readCurrentWikiSnapshot().slug);
+    if (articleSlug) {
+      params.set('article', articleSlug);
     }
   } else if (state.activeTab !== 'dashboard' && state.activeId) {
     params.set('char', state.activeId);
@@ -401,14 +508,167 @@ function buildUrlFromState(state: CharacterStoreState): string | null {
 }
 
 let urlSyncEnabled = false;
+let isHandlingPopState = false;
+let popstateAttached = false;
+let currentAppDepth = 0;
+let maxAppDepth = 0;
+let appNavLabels: string[] = [];
 
-function syncUrlFromState(state: CharacterStoreState): void {
-  if (!urlSyncEnabled) return;
+function buildHistorySnapshot(state: CharacterStoreState, appDepth: number): AnimaHistorySnapshot {
+  const wiki = readCurrentWikiSnapshot();
+  return {
+    tab: state.activeTab,
+    charId: state.activeId,
+    campaignId: state.activeCampaignId,
+    article: state.activeTab === 'wiki' ? wiki.slug : null,
+    wikiScope: wiki.scope,
+    wikiCategory: wiki.category,
+    wikiNavIndex: wiki.navIndex,
+    appDepth,
+  };
+}
+
+function updateNavMetaState(state: CharacterStoreState): void {
+  const backLabel = currentAppDepth > 0 ? (appNavLabels[currentAppDepth - 1] ?? 'Atrás') : null;
+  const forwardLabel =
+    currentAppDepth < maxAppDepth ? (appNavLabels[currentAppDepth + 1] ?? 'Adelante') : null;
+  if (
+    state.navDepth !== currentAppDepth ||
+    state.navMaxDepth !== maxAppDepth ||
+    state.navBackLabel !== backLabel ||
+    state.navForwardLabel !== forwardLabel
+  ) {
+    useCharacterStore.setState({
+      navDepth: currentAppDepth,
+      navMaxDepth: maxAppDepth,
+      navBackLabel: backLabel,
+      navForwardLabel: forwardLabel,
+    });
+  }
+}
+
+function syncUrlFromState(state: CharacterStoreState, mode: 'push' | 'replace' = 'push'): void {
+  if (!urlSyncEnabled || isHandlingPopState || typeof window === 'undefined') return;
   const next = buildUrlFromState(state);
-  if (!next || typeof window === 'undefined') return;
+  if (!next) return;
   const current = `${window.location.pathname}${window.location.search}`;
-  if (next !== current) {
-    window.history.replaceState({}, '', next);
+  const wiki = readCurrentWikiSnapshot();
+  const prevSnap = (window.history.state as { anima?: AnimaHistorySnapshot } | null)?.anima;
+
+  const sameWikiFilter =
+    state.activeTab !== 'wiki' ||
+    (prevSnap?.wikiScope === wiki.scope &&
+      prevSnap?.wikiCategory === wiki.category &&
+      prevSnap?.article === wiki.slug);
+
+  if (next === current && sameWikiFilter && prevSnap) {
+    return;
+  }
+
+  const label = describeStateLabel(state);
+  if (mode === 'push' && !state.sharedView && !state.pendingInviteCode) {
+    currentAppDepth += 1;
+    maxAppDepth = currentAppDepth;
+    appNavLabels = appNavLabels.slice(0, currentAppDepth);
+    appNavLabels[currentAppDepth] = label;
+    const snap = buildHistorySnapshot(state, currentAppDepth);
+    window.history.pushState({ anima: snap }, '', next);
+  } else {
+    if (appNavLabels.length === 0) {
+      currentAppDepth = 0;
+      maxAppDepth = 0;
+      appNavLabels = [label];
+    } else {
+      appNavLabels[currentAppDepth] = label;
+    }
+    const snap = buildHistorySnapshot(state, currentAppDepth);
+    window.history.replaceState({ anima: snap }, '', next);
+  }
+  updateNavMetaState(state);
+}
+
+function handlePopState(event: PopStateEvent): void {
+  if (typeof window === 'undefined') return;
+  const rawState = event.state as { anima?: AnimaHistorySnapshot } | null;
+  const snap = rawState?.anima;
+  const route = getRouteParamsFromUrl();
+  const store = useCharacterStore.getState();
+  if (!store.initialized) return;
+
+  isHandlingPopState = true;
+  try {
+    if (snap) {
+      currentAppDepth = Math.max(0, snap.appDepth ?? 0);
+      maxAppDepth = Math.max(maxAppDepth, currentAppDepth);
+      if (snap.tab === 'wiki') {
+        wikiHistoryBridge?.applySnapshot(
+          {
+            slug: snap.article,
+            title: snap.article ?? 'Índice',
+            scope: snap.wikiScope ?? 'todo',
+            category: snap.wikiCategory ?? 'todas',
+          },
+          snap.wikiNavIndex,
+        );
+      }
+      if (snap.tab === 'campaigns') {
+        if (store.masterReadOnlyView && !route.masterCharId) {
+          useCharacterStore.setState({
+            masterReadOnlyView: null,
+            activeCampaignId: snap.campaignId,
+            activeTab: 'campaigns',
+          });
+        } else {
+          useCharacterStore.setState({
+            activeTab: 'campaigns',
+            activeCampaignId: snap.campaignId,
+          });
+        }
+      } else {
+        useCharacterStore.setState({
+          activeTab: snap.tab,
+          ...(snap.charId ? { activeId: snap.charId } : {}),
+          ...(store.masterReadOnlyView && !route.masterCharId
+            ? { masterReadOnlyView: null }
+            : {}),
+        });
+      }
+    } else {
+      // Fallback cuando el navegador vuelve a una entrada sin snapshot (ej. entrada externa)
+      currentAppDepth = Math.max(0, currentAppDepth - 1);
+      if (route.view === 'wiki') {
+        const cur = readCurrentWikiSnapshot();
+        wikiHistoryBridge?.applySnapshot({
+          slug: route.article,
+          title: route.article ?? 'Índice',
+          scope: cur.scope,
+          category: cur.category,
+        });
+        useCharacterStore.setState({ activeTab: 'wiki' });
+      } else if (route.view === 'bestiario') {
+        useCharacterStore.setState({ activeTab: 'bestiario' });
+      } else if (route.view === 'campaigns') {
+        useCharacterStore.setState({
+          activeTab: 'campaigns',
+          activeCampaignId: route.campaignId || null,
+          ...(route.masterCharId ? {} : { masterReadOnlyView: null }),
+        });
+      } else if (route.charId) {
+        useCharacterStore.setState({
+          activeId: route.charId,
+          activeTab: route.tab ?? 'principal',
+        });
+      } else {
+        useCharacterStore.setState({
+          activeTab: 'dashboard',
+          masterReadOnlyView: null,
+          activeCampaignId: null,
+        });
+      }
+    }
+    updateNavMetaState(useCharacterStore.getState());
+  } finally {
+    isHandlingPopState = false;
   }
 }
 
@@ -503,9 +763,17 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   pendingInviteCode: null,
   activeCampaignId: null,
   masterReadOnlyView: null,
+  navDepth: 0,
+  navMaxDepth: 0,
+  navBackLabel: null,
+  navForwardLabel: null,
 
   init: async () => {
     if (get().initialized) return;
+    if (typeof window !== 'undefined' && !popstateAttached) {
+      popstateAttached = true;
+      window.addEventListener('popstate', handlePopState);
+    }
     urlSyncEnabled = false;
     try {
 
@@ -643,6 +911,12 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       return;
     }
     if (route.view === 'wiki') {
+      wikiHistoryBridge?.seedEntry({
+        slug: route.article,
+        title: route.article ?? 'Índice',
+        scope: 'todo',
+        category: 'todas',
+      });
       set({ activeTab: 'wiki' });
       return;
     }
@@ -665,7 +939,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
     }
     } finally {
       urlSyncEnabled = true;
-      syncUrlFromState(get());
+      syncUrlFromState(get(), 'replace');
     }
   },
 
@@ -679,15 +953,42 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
       pendingInviteCode: null,
       activeTab: 'dashboard',
     });
-    if (typeof window !== 'undefined') {
-      window.history.replaceState({}, '', window.location.pathname);
-    }
-    if (hadShared) {
+    if (hadShared && typeof window !== 'undefined') {
+      currentAppDepth = 0;
+      maxAppDepth = 0;
+      appNavLabels = [TAB_LABELS.dashboard];
+      window.history.replaceState(
+        { anima: buildHistorySnapshot(get(), 0) },
+        '',
+        window.location.pathname,
+      );
+      updateNavMetaState(get());
       if (get().authUser) {
         await hydrateCloudLibrary(set).catch(() => undefined);
       } else {
         await hydrateLocalLibrary(set).catch(() => undefined);
       }
+    }
+  },
+
+  goBack: () => {
+    if (typeof window !== 'undefined' && currentAppDepth > 0) {
+      window.history.back();
+      return;
+    }
+    const state = get();
+    if (state.masterReadOnlyView) {
+      state.exitMasterReadOnlySheet();
+    } else if (state.activeTab === 'campaigns' && state.activeCampaignId) {
+      set({ activeCampaignId: null });
+    } else if (state.activeTab !== 'dashboard') {
+      set({ activeTab: 'dashboard' });
+    }
+  },
+
+  goForward: () => {
+    if (typeof window !== 'undefined' && currentAppDepth < maxAppDepth) {
+      window.history.forward();
     }
   },
 
@@ -1158,7 +1459,7 @@ export function computeCached(sheet: CharacterSheet): ComputedCharacter {
   return result;
 }
 
-// Mantener la URL sincronizada con la vista/ficha/campaña activa para conservar la ubicación al recargar
+// Mantener la URL y el historial del navegador sincronizados con la vista/ficha/campaña/wiki activa
 useCharacterStore.subscribe((state, prevState) => {
   if (
     state.initialized &&
@@ -1169,6 +1470,6 @@ useCharacterStore.subscribe((state, prevState) => {
       state.sharedView !== prevState.sharedView ||
       state.initialized !== prevState.initialized)
   ) {
-    syncUrlFromState(state);
+    syncUrlFromState(state, prevState.initialized ? 'push' : 'replace');
   }
 });

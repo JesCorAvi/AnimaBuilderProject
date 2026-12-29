@@ -1,6 +1,5 @@
 import * as React from 'react';
 import {
-  ArrowLeft,
   Check,
   Copy,
   ExternalLink,
@@ -43,6 +42,7 @@ import { RichTextEditor } from '@/ui/components/RichTextEditor';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { pluralEs } from '@/ui/lib/formatSource';
 import { AnimaPlate } from '@/ui/primitives/AnimaOrnament';
+import { BreadcrumbBar } from '@/ui/primitives/Breadcrumb';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 import { PortraitAvatar } from '@/ui/primitives/PortraitAvatar';
 import { Badge, Button, Card, CardContent, Field, Input, Select, Textarea, ToggleSwitch } from '@/ui/primitives/ui';
@@ -91,6 +91,7 @@ export function CampaignsView() {
   const setActiveCampaignId = useCharacterStore((s) => s.setActiveCampaignId);
   const selectCharacter = useCharacterStore((s) => s.selectCharacter);
   const openMasterReadOnlySheet = useCharacterStore((s) => s.openMasterReadOnlySheet);
+  const setActiveTab = useCharacterStore((s) => s.setActiveTab);
 
   const [loadingList, setLoadingList] = React.useState(false);
   const [asMaster, setAsMaster] = React.useState<CampaignSummary[]>([]);
@@ -356,14 +357,21 @@ export function CampaignsView() {
     return (
       <div className="max-w-6xl mx-auto space-y-5 py-2">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <Button
-            size="sm"
-            variant="ghost"
-            onClick={() => setActiveCampaignId(null)}
-          >
-            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-            Volver a Campañas
-          </Button>
+          <BreadcrumbBar
+            items={[
+              { label: 'Inicio', href: '/', onSelect: () => setActiveTab('dashboard') },
+              {
+                label: 'Campañas',
+                href: '/?view=campaigns',
+                onSelect: () => setActiveCampaignId(null),
+              },
+              { label: detail?.campaign.name ?? 'Campaña' },
+            ]}
+            showHistoryControls
+            canGoBack
+            backLabel="Volver a Campañas"
+            onBack={() => setActiveCampaignId(null)}
+          />
           {detail?.role === 'master' && (
             <div className="flex items-center gap-1.5">
               <Button
