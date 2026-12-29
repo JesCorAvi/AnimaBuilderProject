@@ -1,21 +1,23 @@
 ---
 slug: alfrothul
 title: "Alfrothul"
-aliases: ["Alfrothul"]
+aliases: ["Alfrothul", "Ciudad del Sol", "Piedra del Sol"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Alfrothul (Lugares de interés). (Ciudad, 8.000+ habitantes). Alfrothul, que significa «Sol», es un verdadero vergel entre el frío y la nieve que colman El Pico del Mundo."
+tldr: "Valle cálido sin murallas ni pasos de montaña en el corazón de El Pico del Mundo (8.000+ hab.), templado en secreto por el orbe llamado la piedra del Sol."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Corazón de El Pico del Mundo (Haufman)"
+  poblacion: "8.000+ habitantes"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "122"
     section: "Alfrothul"
-  terminosClave: ["Alfrothul", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Alfrothul", "El Pico del Mundo", "Piedra del Sol", "Hjörtur Trygvi", "Hrafn El Umbrío"]
 references:
   - book: "Gaïa Vol. I"
     pages: "122"
@@ -24,8 +26,16 @@ status: revisado
 lot: G7A
 ---
 
-**Alfrothul** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 122).
+**Alfrothul**, cuyo nombre significa **«Sol»**, es una ciudad sin murallas (**8.000+ habitantes**) situada en un valle templado en pleno corazón de [[el-pico-del-mundo|El Pico del Mundo]], en [[haufman|Haufman]]. A diferencia de sus ciudades hermanas, carece de fortificaciones y se compone de varios centenares de edificios de piedra y madera decorados según las tradiciones ancestrales de **Haufmarsormen**.
 
-(Ciudad, 8.000+ habitantes). Alfrothul, que significa «Sol», es un verdadero vergel entre el frío y la nieve que colman El Pico del Mundo.
+## Aislamiento y la piedra del Sol
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Llegar al valle constituye una hazaña extrema, pues no existen pasos de montaña que entren ni salgan de él. Sus habitantes viven en paz y prosperan gracias a ricas cosechas impropias de una región cubierta de nieve y hielo.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+El secreto del microclima es la **piedra del Sol**, un pequeño orbe de cristal que altera el tiempo atmosférico y permanece oculto en un lugar que únicamente conocen el gobernante de la ciudad y su gran sacerdote.
+:::
+
+## Personajes principales
+
+El señor de Alfrothul es **Hjörtur Trygvi** (*Maestro en armas Nv 3, ♂*), aunque su figura más célebre es el enigmático **Hrafn El Umbrío** (*Tecnicista Nv 7, ♂*), comandante de los guerreros locales.

@@ -1,21 +1,22 @@
 ---
 slug: desierto-del-destino
 title: "Desierto del Destino"
-aliases: ["Desierto del Destino"]
+aliases: ["Desierto del Destino", "Templo de Yaqaayes Al-Aroth"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Desierto del Destino (Accidentes geográficos relevantes). Este desierto puede no ser el más grande de los tres que hay en Kushistán, pero ciertamente es el más inhóspito de ellos."
+tldr: "El más inhóspito de los tres desiertos de Kushistán, prisión ancestral de varios Al-Djinn y sede del mítico Templo de Yaqaayes Al-Aroth."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "177"
     section: "Desierto del Destino"
-  terminosClave: ["Desierto del Destino", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Desierto del Destino", "Kushistán", "Al-Djinn", "Templo de Yaqaayes Al-Aroth"]
 references:
   - book: "Gaïa Vol. I"
     pages: "177"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7B
 ---
 
-**Desierto del Destino** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 177).
+El **Desierto del Destino** no es el más extenso de los tres desiertos de [[kushistan|Kushistán]], pero sí el más inhóspito. Durante cientos de kilómetros solo existen piedra, polvo y afiladas agujas rocosas sin el menor rastro de vida; hasta los nómadas evitan adentrarse en él.
 
-Este desierto puede no ser el más grande de los tres que hay en Kushistán, pero ciertamente es el más inhóspito de ellos.
+## Tradición y entidades selladas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su nombre nace de una antigua creencia según la cual quien haya perdido el rumbo y logre cruzarlo a pie encontrará un nuevo camino en su vida; pocos lo intentan y muchos menos sobreviven.
+
+El paraje oculta a varios **Al-Djinn** (genios, espíritus de civilizaciones perdidas) encerrados desde eras ancestrales. Atados a enclaves concretos y con radio de acción limitado, manipulan a los intrusos mediante sucesos extraños o invocando elementales. En algún lugar del desierto se alza el **Templo de Yaqaayes Al-Aroth**, donde según se cuenta es posible contactar con los señores de los Djinn y sellar un pacto con uno de ellos.

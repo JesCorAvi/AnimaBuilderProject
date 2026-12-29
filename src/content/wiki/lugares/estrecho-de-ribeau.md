@@ -1,21 +1,22 @@
 ---
 slug: estrecho-de-ribeau
 title: "Estrecho de Ribeau"
-aliases: ["Estrecho de Ribeau"]
+aliases: ["Estrecho de Ribeau", "Île des Mouettes", "Isla de las Gaviotas"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Estrecho de Ribeau (Accidentes geográficos relevantes). Entre el continente y la Isla de las gaviotas (Île des Mouettes) se encuentra el Estrecho de Ribeau, un paso marítimo a través de una escarpada…"
+tldr: "Garganta marítima entre Gabriel y la Isla de las Gaviotas con acantilados de casi 100 m, plagada de grutas interconectadas que sirven de refugio a piratas y contrabandistas."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Entre la costa de Gabriel y la Isla de las Gaviotas"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "148"
     section: "Estrecho de Ribeau"
-  terminosClave: ["Estrecho de Ribeau", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Estrecho de Ribeau", "Île des Mouettes", "Gabriel", "Máquina de Rah", "Contrabandistas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "148"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7C
 ---
 
-**Estrecho de Ribeau** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 148).
+El **Estrecho de Ribeau** es un paso marítimo situado entre el continente ([[gabriel|Gabriel]]) y la **Isla de las Gaviotas** (*Île des Mouettes*), encajado entre acantilados escarpados de casi **cien metros** de altura.
 
-Entre el continente y la Isla de las gaviotas (Île des Mouettes) se encuentra el Estrecho de Ribeau, un paso marítimo a través de una escarpada garganta con acantilados de casi cien metros de altura.
+## Origen y uso clandestino
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Antiguamente la isla formaba parte del continente, pero se separó —al igual que muchas otras del [[el-mar-interior|Mar Interior]]— cuando se activó la **máquina de Rah**. Hoy apenas lo transitan barcos mercantes ordinarios y es frecuente dominio de **piratas y contrabandistas**.
+
+El motivo es que ambas paredes conservan numerosas grutas antes conectadas entre sí, convertidas en escondites idóneos. Al amparo de la noche, los barcos se detienen junto a la roca mientras cómplices desde las cuevas lanzan cuerdas para izar el contrabando.

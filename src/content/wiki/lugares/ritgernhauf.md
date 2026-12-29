@@ -5,17 +5,19 @@ aliases: ["Ritgernhauf"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Ritgernhauf (Lugares de interés). (Aldea, 280+ habitantes). En lo más profundo de Las Charcas, escondido y alejado de todas las rutas conocidas, se encuentra el poblado fortificado de Ritgernhauf."
+tldr: "Fortín oculto en lo profundo de Las Charcas (280+ hab.) disfrazado de poblado Lochgjest, donde Belu Greingel Sterki reúne guerreros para reclamar el norte de Hendell."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Aldea fortificada"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Interior de Las Charcas (Hendell)"
+  poblacion: "280+ habitantes"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "130"
     section: "Ritgernhauf"
-  terminosClave: ["Ritgernhauf", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Ritgernhauf", "Las Charcas", "Hendell", "Lochgjest", "Belu Greingel Sterki", "Brui Sterki"]
 references:
   - book: "Gaïa Vol. I"
     pages: "130"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7F
 ---
 
-**Ritgernhauf** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 130).
+**Ritgernhauf** es un poblado fortificado (**280+ habitantes**) escondido en lo más profundo de [[las-charcas|Las Charcas]], en [[hendell|Hendell]], apartado de todas las rutas conocidas.
 
-(Aldea, 280+ habitantes). En lo más profundo de Las Charcas, escondido y alejado de todas las rutas conocidas, se encuentra el poblado fortificado de Ritgernhauf.
+## Fachada y guarnición
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Aunque sus habitantes procuran hacerlo pasar por un asentamiento temporal **Lochgjest**, en realidad constituye un pequeño fortín ocupado principalmente por guerreros bien equipados que entrenan a diario para la guerra.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Dirige el enclave [[belu-greingel-sterki|Belu Greingel Sterki]] (*Asesina Nv 4, ♀*), quien afirma descender del hijo menor de **Brui Sterki** y de una hechicera Lochgjest. Conforme al reparto histórico fijado por Brui en la antigüedad, reclama por derecho el trono de la región norte. Todavía carece de fuerzas o intención inmediata de atacar —no supera los **doscientos guerreros** fieles—, pero en el futuro no descarta aliarse con enemigos de [[hendell|Hendell]] o aceptar un reparto equitativo que incluya tierras ricas de los **Yermos Cálidos**. Evita muertes innecesarias, pero no dejará ir con vida a quien descubra la verdad sobre Ritgernhauf y rehúse unirse a su causa.
+:::

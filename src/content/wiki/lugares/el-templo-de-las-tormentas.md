@@ -1,21 +1,23 @@
 ---
 slug: el-templo-de-las-tormentas
 title: "El Templo de las Tormentas"
-aliases: ["El Templo de las Tormentas"]
+aliases: ["El Templo de las Tormentas", "Templo de Rudraksha"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "El Templo de las Tormentas (Lugares de interés). (Edificación, sin habitantes conocidos). Situado en lo más alto de la Cordillera Daitya se encuentra el Templo de las Tormentas, una de las pocas…"
+tldr: "Única estructura conocida de los Devas en pie, en la Cordillera Daitya: foco electromagnético que atrae rayos e inmoviliza metales y donde duerme el Aeon Rudraksha."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Edificación ancestral"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Cumbre de la Cordillera Daitya"
+  poblacion: "Sin habitantes conocidos"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "216"
     section: "El Templo de las Tormentas"
-  terminosClave: ["El Templo de las Tormentas", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["El Templo de las Tormentas", "Cordillera Daitya", "Devas", "Aeon Rudraksha", "Gran Bestia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "216"
@@ -24,8 +26,14 @@ status: revisado
 lot: G7C
 ---
 
-**El Templo de las Tormentas** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 216).
+**El Templo de las Tormentas** es una alta edificación de metal situada en la cima de la **Cordillera Daitya** y una de las escasas construcciones no humanas que sobrevivieron a la Gran Guerra. Lo rodean piedras que levitan lentamente impulsadas por corrientes electromagnéticas, mientras rayos continuos barren periódicamente su perímetro.
 
-(Edificación, sin habitantes conocidos). Situado en lo más alto de la Cordillera Daitya se encuentra el Templo de las Tormentas, una de las pocas construcciones no humanas que sobrevivió a la Gran Guerra.
+## Origen y efecto electromagnético
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Fue levantado en la antigüedad por los **Devas** para canalizar el poder necesario para invocar al **Aeon Rudraksha**. Probablemente existieron templos análogos para otros Aeones, pero este es el único cuya existencia consta hoy.
+
+La intensa carga electromagnética convierte cualquier equipo metálico llevado en las proximidades o el interior en un grave problema: además de atraer descargas eléctricas, queda adherido al suelo con tanta fuerza que resulta casi imposible transportarlo.
+
+## El Aeon durmiente
+
+En sus profundidades aguarda sumido en el sueño **Rudraksha**; quienes deseen sellar un pacto con él como **Gran Bestia** deben alcanzarlo y demostrar su valía (véase [[convocacion-y-pactos|Convocación y pactos]]). El edificio rebosa de poderosos elementales de electricidad generados o atraídos por su presencia, y su centro potencia notablemente las habilidades de convocación, en especial las elementales.

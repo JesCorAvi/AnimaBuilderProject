@@ -5,17 +5,18 @@ aliases: ["El portador de plagas"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "El portador de plagas (Lugares de interés). Mientras atravesaban el desierto de Meskhenet, los personajes son sorprendidos por una potente e imprevisible tormenta de arena."
+tldr: "Trama oficial en el desierto de Meskhenet: una tormenta descubre una ciudadela donde un Karridor original intenta usar los cuerpos de los refugiados para engendrar nueva progenie."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Trama oficial"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Desierto de Meskhenet (Estigia)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "188"
     section: "El portador de plagas"
-  terminosClave: ["El portador de plagas", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["El portador de plagas", "Desierto de Meskhenet", "Estigia", "Karridor"]
 references:
   - book: "Gaïa Vol. I"
     pages: "188"
@@ -24,8 +25,12 @@ status: revisado
 lot: G7C
 ---
 
-**El portador de plagas** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 188).
+*El portador de plagas* es una trama oficial ambientada en el [[desierto-de-meskhenet|desierto de Meskhenet]], en [[estigia|Estigia]].
 
-Mientras atravesaban el desierto de Meskhenet, los personajes son sorprendidos por una potente e imprevisible tormenta de arena.
+## Refugio en la tormenta
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Mientras atraviesan el desierto, los viajeros son sorprendidos por una tormenta de arena repentina e intensa que deja al descubierto las ruinas de una antigua ciudadela. Una vez dentro, llama la atención un olor pesado y nauseabundo que llega a marear. Poco después, cadáveres putrefactos atacan junto a criaturas compuestas por millares de moscas que intentan penetrar en los cuerpos de los intrusos.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Toda la infestación procede de uno de los **Karridor** originales (publicado en el *Complemento Web*), aletargado en las profundidades de la ciudadela, que pretende utilizar los cuerpos de quienes se refugian allí para engendrar una nueva progenie. Aislados por la tormenta, los supervivientes deben descifrar las antiguas instrucciones inscritas en las paredes para volver a sellar a la entidad antes de que sea demasiado tarde.
+:::

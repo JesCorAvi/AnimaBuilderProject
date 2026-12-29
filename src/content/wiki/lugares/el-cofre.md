@@ -1,21 +1,22 @@
 ---
 slug: el-cofre
 title: "El cofre"
-aliases: ["El cofre"]
+aliases: ["El cofre", "Cofre de Kristoff"]
 namespace: lore
 category: lugares
 bookTheme: elan
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "El cofre (Isla del Mar Interior). El mito de que el cofre del Rey Pirata Kristoff nunca ha sido robado no es más que una enorme mentira."
+tldr: "Trama oficial del Mar Interior: el legendario cofre del Rey Pirata Kristoff está vacío, pero los arañazos de su interior forman un mapa hacia su auténtica fortuna."
 infobox:
-  tipo: "Isla del Mar Interior"
+  tipo: "Trama oficial"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Mar Interior / Isla de Presta"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "247"
     section: "El cofre"
-  terminosClave: ["El cofre", "Isla del Mar Interior", "Gaïa Vol. I"]
+  terminosClave: ["El cofre", "Kristoff", "Skerlinton", "Jeremías Ezekiel", "Isla de Presta"]
 references:
   - book: "Gaïa Vol. I"
     pages: "247"
@@ -24,8 +25,18 @@ status: revisado
 lot: G7C
 ---
 
-**El cofre** (*Isla del Mar Interior*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 247).
+*El cofre* es una trama oficial ambientada en las islas del [[el-mar-interior|Mar Interior]].
 
-El mito de que el cofre del Rey Pirata Kristoff nunca ha sido robado no es más que una enorme mentira.
+## El secreto del cofre de Kristoff
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La leyenda de que el cofre del **Rey Pirata Kristoff** nunca ha sido saqueado es falsa: su contenido desapareció hace mucho —y tampoco era gran cosa—, aunque todo ladrón que lo descubre vacío vuelve a dejarlo en su sitio para no sufrir represalias por un simple pedazo de madera.
+
+El verdadero tesoro es el propio cofre, pues los arañazos sin sentido grabados en su interior forman un **mapa cifrado** hacia el escondite donde Kristoff enterró su gran fortuna.
+
+## La búsqueda y la persecución
+
+El viejo pirata retirado [[skerlinton|Skerlinton]] (*Ladrón Nv 2, ♂*) ha descubierto por casualidad unas anotaciones con el secreto y busca socios más «legales» que los piratas habituales para robar el cofre, llevarlo a un experto en códigos de [[presta-y-adlia-las-islas-gemelas|la Isla de Presta]] y partir tras el botín.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Apenas unas horas después de hacerse con el arca, el Rey Pirata [[jeremias-ezekiel|Jeremías Ezekiel]] descubrirá el misterio gracias a un «amigo» de Skerlinton —el anciano tiene la molesta costumbre de hablar en sueños— y lanzará una persecución implacable.
+:::
