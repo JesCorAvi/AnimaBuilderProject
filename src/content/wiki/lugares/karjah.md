@@ -1,31 +1,40 @@
 ---
 slug: karjah
 title: "Karjah"
-aliases: ["Karjah"]
+aliases: ["Karjah", "Azzaraia", "Mercado de los Tenderetes"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Karjah (Lugares de interés). (Metrópolis, 780.000+ habitantes). Karjah, el gran señorío del Gran Sultán Omar Ben Sharif, es la actual capital de Kushistán y también la ciudad más antigua de la nación que…"
+coverage: completo
+priority: 44
+tldr: "Capital de Kushistán y su ciudad más antigua en pie (Metrópolis, 780.000+ hab.), construida en un enorme oasis. Alberga el palacio de marfil y oro de Azzaraia (Gran Sultán Omar Ben Sharif), el Mercado de los Tenderetes (esclavos orientales) y la rivalidad entre Samael y Yehudah (Nouh ab Zaiah)."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis / Capital (780.000+ hab.)"
+  subsistema: "Kushistán"
+  origen: "Oasis mayor de Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "178"
     section: "Karjah"
-  terminosClave: ["Karjah", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Karjah", "Kushistán", "Omar Ben Sharif", "Azzaraia", "Mercado de los Tenderetes", "Nouh ab Zaiah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "178"
-    section: "Karjah"
+    section: "Kushistán — Karjah"
 status: revisado
-lot: G7D
+lot: E6A2
 ---
 
-**Karjah** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 178).
+**Karjah** (*Metrópolis, `780.000+` habitantes*) es la capital actual de [[kushistan|Kushistán]] y la urbe más antigua del país que aún sigue en pie (*Gaïa Vol. I*, p. 178). Edificada sobre un inmenso oasis que la convierte en un vergel verde, su arquitectura de palacios arqueados y jardines inspira al resto de ciudades kushistaníes.
 
-(Metrópolis, 780.000+ habitantes). Karjah, el gran señorío del Gran Sultán Omar Ben Sharif, es la actual capital de Kushistán y también la ciudad más antigua de la nación que aún sigue en pie.
+## Distritos y economía
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Palacio de Azzaraia:** fastuosa residencia de puro marfil y cúpulas de oro del **Gran Sultán [[sultan-omar-ben-sharif|Omar Ben Sharif]]** (*Novel Nv 4, ♂*), máxima autoridad política y religiosa.
+- **Barrios pobres:** contrastando con el esplendor central, el sector sur agrupa viviendas bajas de barro y caña; el crecimiento reciente desborda ya el oasis hacia la fría piedra del desierto.
+- **Mercado de los Tenderetes:** gigantesco distrito comercial de decenas de calles repletas de bazares de tela y puestos ambulantes. La **gran plaza** se reserva al comercio de **esclavos** llegados de toda Gaïa (las jóvenes orientales son el lujo más codiciado de la clase alta).
+
+## Lucha oculta
+
+Tanto **[[orden-de-yehudah|la Orden de Yehudah]]** como **[[samael|Samael]]** mantienen gran presencia en la capital y llevan tiempo enfrentándose movidas únicamente por odio mutuo. El sumo maestre de Yehudah en el país, **Nouh ab Zaiah** (*Guerrero conjurador Nv 7, ♂*), se presenta abiertamente como hechicero (ocultando su afiliación) y asesora al Gran Sultán, quien desconfía de él pero aprovecha la utilidad de sus saberes.
+
+Consulta [[kushistan|Kushistán]] y [[sultan-omar-ben-sharif|Sultán Omar Ben Sharif]].

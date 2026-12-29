@@ -4,28 +4,35 @@ title: "Hannelone"
 aliases: ["Hannelone"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Hannelone (Lugares de interés). (Aldea, 300+ habitantes). Aparentemente una simple aldea incomunicada de los valles, Hannelone es posiblemente la mayor comunidad Sylvain que queda en la actualidad en toda Gaïa."
+bookTheme: arcana
+coverage: completo
+priority: 43
+tldr: "Aldea aparentemente incomunicada de los valles de Galgados (300+ hab.), en realidad la mayor comunidad Sylvain de toda Gaïa oculta mediante ilusiones. La lidera la antigua reina Marionneh Ul Del Liannes (Ilusionista Nv 8), preocupada por jóvenes impulsivos como su hija Kaithel."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Aldea oculta Sylvain (300+ hab.)"
+  subsistema: "Galgados / Sylvain"
+  origen: "Valles de Galgados"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "75"
     section: "Hannelone"
-  terminosClave: ["Hannelone", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Hannelone", "Galgados", "Sylvain", "Marionneh Ul Del Liannes", "Kaithel Ul Del Liannes"]
 references:
   - book: "Gaïa Vol. I"
     pages: "75"
-    section: "Hannelone"
+    section: "Galgados — Hannelone"
 status: revisado
-lot: G7C
+lot: E6A2
 ---
 
-**Hannelone** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 75).
+**Hannelone** (*Aldea, `300+` habitantes*) aparenta ser una modesta comunidad incomunicada de los valles de [[galgados|Galgados]], pero en realidad constituye posiblemente la **mayor comunidad *Sylvain* existente hoy en toda Gaïa** (*Gaïa Vol. I*, p. 75).
 
-(Aldea, 300+ habitantes). Aparentemente una simple aldea incomunicada de los valles, Hannelone es posiblemente la mayor comunidad Sylvain que queda en la actualidad en toda Gaïa.
+## Ocultación y vida interna
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Ninguno de sus habitantes es humano. Valiéndose de extraordinarios poderes mágicos y maestría sobre la ilusión, llevan siglos pasando por un pacífico pueblo humano y manteniendo contactos ocasionales y reservados con aldeas vecinas. Su disfraz ha engañado incluso a agentes de **[[samael|Samael]]** y a los templarios de **[[tol-rauko|Tol Rauko]]** que visitaron la aldea en el pasado.
+:::
+
+- **Líderes y conflicto generacional:** la comunidad está guiada por una antigua reina *Sylvain*, **Marionneh Ul Del Liannes** (*Ilusionista Nv 8, ♀*), cuyo único deseo es vivir en paz. Sin embargo, algunos jóvenes impulsivos quieren conocer el mundo exterior y ya han empezado a escaparse; entre ellos figura la propia hija de Marionneh, **Kaithel Ul Del Liannes** (*Explorador Nv 3, ♀*).
+
+Consulta [[galgados|Galgados]] y [[cultura-sylvain|Cultura Sylvain]].

@@ -1,31 +1,37 @@
 ---
 slug: komerfest
 title: "Komerfest"
-aliases: ["Komerfest"]
+aliases: ["Komerfest", "Kristrem Ygnling"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Komerfest (Lugares de interés). (Ciudad, 160.000+ habitantes). A pesar de que ya no se puede decir que Komerfest sea la capital de Goldar, aún sigue siendo la mayor de todas las ciudades del reino."
+bookTheme: dominus
+coverage: completo
+priority: 43
+tldr: "Mayor ciudad de Goldar (160.000+ hab.), antigua urbe quizá remontable a Haufmarsormen, organizada por clanes con fuerte influencia arquitectónica imperial. Dirigida por Kristrem Ygnling, acaba de expulsar a los altos cargos de la Iglesia e Inquisición y fue escenario de la masacre de Yehudah por Duk'zarist de Samael."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad (160.000+ hab.)"
+  subsistema: "Goldar"
+  origen: "Goldar"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "116"
     section: "Komerfest"
-  terminosClave: ["Komerfest", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Komerfest", "Goldar", "Ygnling", "Kristrem Ygnling", "Samael", "Yehudah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "116"
-    section: "Komerfest"
+    section: "Goldar — Komerfest"
 status: revisado
-lot: G7D
+lot: E6A2
 ---
 
-**Komerfest** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 116).
+**Komerfest** (*Ciudad, `160.000+` habitantes*) ya no es la capital oficial de [[goldar|Goldar]], pero sigue siendo su mayor ciudad, habitada sobre todo por el clan *Ygnling*, varios clanes menores y mercaderes extranjeros (*Gaïa Vol. I*, p. 116). Algunos historiadores sitúan sus orígenes en tiempos de *Haufmarsormen*.
 
-(Ciudad, 160.000+ habitantes). A pesar de que ya no se puede decir que Komerfest sea la capital de Goldar, aún sigue siendo la mayor de todas las ciudades del reino.
+## Arquitectura, política y expulsión eclesiástica
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Urbanismo:** de estilo nórdico pero con marcada influencia imperial (calles centrales pavimentadas y un curioso sistema de acequias que desvía cuatro riachuelos), divide sus barrios por clanes, con zonas comunes para mercados y matrimonios mixtos.
+- **Kristrem Ygnling:** su joven líder aspira a ser el primer gran rey de Goldar desde el origen del Imperio. Reúne con dificultad a los demás jefes de clan —solo separarse de Abel evitó un levantamiento en su contra—.
+- **Ruptura con la Iglesia:** tras un intento de los altos cargos de [[iglesia-de-abel|la Iglesia]] y [[la-inquisicion|la Inquisición]] de apoderarse de la ciudad, estos fueron expulsados; solo quedan unos pocos sacerdotes menores bajo recelo vecinal.
+- **Choque oculto:** [[samael|Samael]] posee gran presencia, especialmente de *Duk'zarist*, quienes exterminaron recientemente por completo a los miembros locales de [[orden-de-yehudah|la Orden de Yehudah]].
+
+Consulta [[goldar|Goldar]] y [[samael|Samael]].

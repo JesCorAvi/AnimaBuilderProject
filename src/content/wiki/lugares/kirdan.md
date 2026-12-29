@@ -1,31 +1,36 @@
 ---
 slug: kirdan
 title: "Kirdan"
-aliases: ["Kirdan"]
+aliases: ["Kirdan", "Augustus Reig"]
 namespace: lore
 category: lugares
-bookTheme: elan
-coverage: breve
-priority: 42
-tldr: "Kirdan (Islas del Mar Interior). (Isla media, 1.800+ habitantes). La mayoría de habitantes del Mar Interior se olvidan de la existencia de Kirdan, una de las islas menos visitadas de estas aguas."
+bookTheme: arcana
+coverage: completo
+priority: 44
+tldr: "Isla olvidada y árida del Mar Interior (1.800+ hab., tres pueblos y un castillo). Hace año y medio el conde Augustus Reig descubrió bajo su castillo una Madre latente de La Máquina rodeada de larvas, infectándose como pretoriano y convirtiendo a toda la población en siervos con cristales."
 infobox:
-  tipo: "Islas del Mar Interior"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Isla media (1.800+ hab.)"
+  subsistema: "Islas del Mar Interior / La Máquina"
+  origen: "Mar Interior"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "247"
     section: "Kirdan"
-  terminosClave: ["Kirdan", "Islas del Mar Interior", "Gaïa Vol. I"]
+  terminosClave: ["Kirdan", "Augustus Reig", "La Máquina", "Madre de La Máquina", "Tecnócritas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "247"
-    section: "Kirdan"
+    section: "Islas del Mar Interior — Kirdan"
 status: revisado
-lot: G7D
+lot: E6A2
 ---
 
-**Kirdan** (*Islas del Mar Interior*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 247).
+**Kirdan** (*Isla media, `1.800+` habitantes*) es una isla seca y apartada del Mar Interior —con solo tres pueblos, un gran castillo y flora ajena a cualquier litoral cercano— que casi nadie recuerda (*Gaïa Vol. I*, p. 247).
 
-(Isla media, 1.800+ habitantes). La mayoría de habitantes del Mar Interior se olvidan de la existencia de Kirdan, una de las islas menos visitadas de estas aguas.
+## El despertar subterráneo de La Máquina
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Hace poco más de año y medio el conde **Augustus Reig**, antiguo estudiante de [[la-gran-universidad|la Gran Universidad de Lucrecio]], halló bajo su castillo los restos latentes de una **Madre de *La Máquina*** rodeada de centenares de larvas. Experimentando con los aldeanos —e impregnándose él mismo como *pretoriano*— engendró zánganos, drones y tecnócritas. Mientras la Madre permanece dormida, Augustus ejerce como señor temporal de la progenie: aunque menos de una décima parte está plenamente impregnada, obligó al resto a tragar cristales convirtiéndolos en **siervos sin voluntad**. Por el caos imperial nadie ha descubierto aún lo sucedido, y quienes desembarcan encuentran pueblos vacíos hasta que es demasiado tarde.
+:::
+
+Consulta [[dravenor|Dravenor]] y [[lucrecio|Lucrecio]].

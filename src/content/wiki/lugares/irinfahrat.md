@@ -1,31 +1,35 @@
 ---
 slug: irinfahrat
 title: "Irinfahrat"
-aliases: ["Irinfahrat"]
+aliases: ["Irinfahrat", "Fahratíes"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Irinfahrat (Lugares de interés). (Pueblo, 5.000+ habitantes). Al sur del país, entre las Montañas de Nil ab Burath y las junglas de Nanwe, se encuentra el sultanato de Irinfahrat."
+tldr: "Sultanato empobrecido al sur de Kushistán (Pueblo, 5.000+ hab.), hogar de los fahratíes (mestizos de Kushistán y Nanwe, antiguamente esclavizados). Mal comunicado por tierra, goza de fama internacional por su gastronomía. Gobernado temporalmente por Hissam mientras su padre Fadir al Dawla viaja por Gaïa."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Pueblo / Sultanato (5.000+ hab.)"
+  subsistema: "Kushistán"
+  origen: "Entre Nil ab Burath y Nanwe, Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "179"
     section: "Irinfahrat"
-  terminosClave: ["Irinfahrat", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Irinfahrat", "Kushistán", "Fahratíes", "Fadir al Dawla", "Hissam", "Gastronomía"]
 references:
   - book: "Gaïa Vol. I"
     pages: "179"
-    section: "Irinfahrat"
+    section: "Kushistán — Irinfahrat"
 status: revisado
-lot: G7D
+lot: E6A2
 ---
 
-**Irinfahrat** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 179).
+**Irinfahrat** (*Pueblo, `5.000+` habitantes*) es un aislado sultanato situado al sur de [[kushistan|Kushistán]], entre las montañas de *Nil ab Burath* y las junglas de [[nanwe|Nanwe]] (*Gaïa Vol. I*, p. 179). Antiguamente independiente dentro de Al-Enneth, estuvo habitado por los **fahratíes** (mezcla de gentes de Kushistán y Nanwe) antes de ser anexionado y sometido durante siglos a la esclavitud.
 
-(Pueblo, 5.000+ habitantes). Al sur del país, entre las Montañas de Nil ab Burath y las junglas de Nanwe, se encuentra el sultanato de Irinfahrat.
+## Sociedad, gastronomía y gobierno
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Vida y cocina:** compuesto por humildes casas de barro y madera (solo sobresale el sencillo palacio del sultán) y accesible casi exclusivamente por mar. A pesar de su pobreza y escasez de ingredientes, su **gastronomía** es celebrada incluso fuera de Kushistán y atrae visitantes desde largas distancias. Sus vecinos son cordiales una vez se gana su confianza.
+- **Sultán viajero:** su gobernante **Fadir al Dawla** (*Ilusionista Nv 3, ♂*), simpático y excéntrico apasionado de la cocina, delegó temporalmente el poder en su hijo **Hissam** (*Novel Nv 1, ♂*) para recorrer Gaïa probando sus ideas culinarias y buscando devolver el esplendor a su patria.
+
+Consulta [[kushistan|Kushistán]] y [[nanwe|Nanwe]].

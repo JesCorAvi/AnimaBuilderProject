@@ -5,27 +5,35 @@ aliases: ["Vasago"]
 namespace: lore
 category: lugares
 bookTheme: elan
-coverage: breve
-priority: 42
-tldr: "Vasago (Islas del Mar Interior). simples pueblos como Corvinus o núcleos urbanos tan avanzados como Paradis Paradis."
+coverage: completo
+priority: 43
+tldr: "Isla grande y árida del Mar Interior (9.000+ hab.), desgajada de la Cordillera de las Eras (Helenia), habitada por feroces tribus guerreras que sirven como mercenarios y usada como destino de castigo eclesiástico. Alberga una veta de oro, un enclave oculto de Grendels y ruinas selladas por Tol Rauko."
 infobox:
-  tipo: "Islas del Mar Interior"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Isla grande (9.000+ hab.)"
+  subsistema: "Islas del Mar Interior"
+  origen: "Mar Interior"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "241"
     section: "Vasago"
-  terminosClave: ["Vasago", "Islas del Mar Interior", "Gaïa Vol. I"]
+  terminosClave: ["Vasago", "Mar Interior", "Grendels", "Tol Rauko", "Mercenarios vasagianos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "241"
-    section: "Vasago"
+    section: "Islas del Mar Interior — Vasago"
 status: revisado
-lot: G7G
+lot: E6A2
 ---
 
-**Vasago** (*Islas del Mar Interior*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 241).
+**Vasago** (*Isla grande, `9.000+` habitantes*) es una isla árida y abrupta del Mar Interior desgajada artificialmente de la *Cordillera de las Eras* de [[helenia|Helenia]], considerada uno de los lugares culturalmente más atrasados del Viejo Continente (*Gaïa Vol. I*, p. 241). Su litoral escarpado impide el comercio y la Iglesia suele enviar allí como castigo a clérigos problemáticos.
 
-simples pueblos como Corvinus o núcleos urbanos tan avanzados como Paradis Paradis.
+## Guerreros mercenarios
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Cultura tribal:** habitada por tribus bárbaras en guerra perpetua; casi todos los vasagianos —hombres y mujeres— son guerreros temibles. Cuando salen al extranjero como mercenarios, resultan apreciados porque jamás retroceden tras aceptar un encargo, aunque implique morir.
+
+## La veta de oro y los secretos de la montaña
+
+- **Interés de [[gabriel|Gabriel]]:** el reciente hallazgo de una inmensa **veta de oro** ha atraído por fin la atención de una compañía gabrielense.
+- **El «pueblo invisible»:** los nativos evitan perturbar la montaña por temor a un mito que en realidad oculta una gran comunidad de **Grendels** establecida en sus cavernas desde hace siglos. Además, existen ruinas no humanas en la isla, todas selladas desde hace años por **[[tol-rauko|Tol Rauko]]**.
+
+Consulta [[helenia|Helenia]] y [[tol-rauko|Tol Rauko]].

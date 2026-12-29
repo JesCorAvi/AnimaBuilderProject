@@ -1,31 +1,40 @@
 ---
 slug: peng-wang
 title: "Peng Wang"
-aliases: ["Peng Wang"]
+aliases: ["Peng Wang", "Liu Pang", "Utpala"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Peng Wang (Lugares de interés). (Metrópolis, 237.000+ habitantes). Tercera mayor ciudad del país, en el pasado Peng Wang fue la principal línea defensiva de Shivat en la Eterna Guerra de la Sombra."
+bookTheme: arcana
+coverage: completo
+priority: 44
+tldr: "Tercera mayor ciudad de Shivat (Metrópolis, 237.000+ hab.), construida sobre islotes conectados por puentes y barcazas para comerciar con Dafne, Elcia y Espheria. La gobierna con crueldad eficaz Liu Pang (Hechicero Nv 6), en realidad poseído por el demonio del Naraku Utpala, mientras los Yogoreta de Sho Ravengale se infiltran."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis portuaria (237.000+ hab.)"
+  subsistema: "Shivat (Varja)"
+  origen: "Costa oriental, Shivat"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "238"
     section: "Peng Wang"
-  terminosClave: ["Peng Wang", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Peng Wang", "Shivat", "Liu Pang", "Utpala", "Tsukiyomi", "Sho Ravengale"]
 references:
   - book: "Gaïa Vol. I"
     pages: "238"
-    section: "Peng Wang"
+    section: "Shivat — Peng Wang"
 status: revisado
-lot: G7F
+lot: E6A2
 ---
 
-**Peng Wang** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 238).
+**Peng Wang** (*Metrópolis, `237.000+` habitantes*) es la tercera ciudad de [[shivat|Shivat]], antigua línea defensiva principal durante la *Eterna Guerra de la Sombra* contra la isla de Yagarema (*Gaïa Vol. I*, p. 238).
 
-(Metrópolis, 237.000+ habitantes). Tercera mayor ciudad del país, en el pasado Peng Wang fue la principal línea defensiva de Shivat en la Eterna Guerra de la Sombra.
+## Islas y comercio
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Para eludir la peligrosa y escarpada costa oriental de Shivat, la urbe se levantó sobre **numerosos islotes** unidos al núcleo urbano mediante puentes y barcazas. Comercia activamente con [[dafne|Dafne]], [[elcia|Elcia]] y [[espheria|Espheria]].
+
+## Liu Pang y el demonio Utpala
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Su enigmático gobernador, **Liu Pang** (*Hechicero Nv 6, ♂*), combina una eficacia implacable con una crueldad legendaria (capaz de hacer desaparecer a todas las mujeres de una aldea por un insulto o obligar a un padre a elegir el orden de ejecución de sus hijos). En verdad está **poseído por *Utpala***, un poderoso demonio del *Naraku* que se filtró durante un sortilegio y huyó para rebelarse contra *Tsukiyomi*, la Señora de las Pesadillas. Anticipando represalias, Utpala reúne guerreros poderosos a su lado. Al mismo tiempo, numerosos *Devotos de la Sombra* de **[[sho-ravengale|Sho Ravengale]]** se han infiltrado en la urbe preparando un futuro asalto.
+:::
+
+Consulta [[shivat|Shivat]] y [[sho-ravengale|Sho Ravengale]].
