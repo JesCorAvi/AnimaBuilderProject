@@ -508,6 +508,14 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'faq.json'), 'utf-8')),
     );
     expect(faqChunk.articles.length).toBeGreaterThanOrEqual(1);
+    const sistemaChunk = WikiChunkSchema.parse(
+      JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'sistema.json'), 'utf-8')),
+    );
+    expect(sistemaChunk.category).toBe('sistema');
+    const direccionChunk = WikiChunkSchema.parse(
+      JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'direccion.json'), 'utf-8')),
+    );
+    expect(direccionChunk.category).toBe('direccion');
 
     const searchIndexReglas = loadArticleSearchIndex(fs.readFileSync(searchIndexReglasPath, 'utf-8'));
     const searchIndexLore = loadArticleSearchIndex(fs.readFileSync(searchIndexLorePath, 'utf-8'));

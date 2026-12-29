@@ -99,6 +99,10 @@ export default defineConfig({
               test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]statblocks[\\/]n-z\.json$/,
             },
             {
+              name: 'wiki-chunk-sistema',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]sistema(-[a-z-]+)?\.json$/,
+            },
+            {
               name: 'wiki-chunk-combate',
               test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]combate(-[a-z-]+)?\.json$/,
             },
@@ -125,6 +129,10 @@ export default defineConfig({
             {
               name: 'wiki-chunk-bestiario',
               test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]bestiario(-[a-z-]+)?\.json$/,
+            },
+            {
+              name: 'wiki-chunk-direccion',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]chunks[\\/]direccion(-[a-z-]+)?\.json$/,
             },
             {
               name: 'wiki-chunk-gaia',

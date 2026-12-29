@@ -93,13 +93,15 @@ const SCOPE_TABS: Array<{ id: UnifiedSearchScope; label: string }> = [
 ];
 
 const REGLAS_FACETS: WikiCategory[] = [
+  'creacion',
+  'sistema',
   'combate',
   'magia',
   'ki',
   'psiquicos',
-  'creacion',
   'artefactos',
   'bestiario',
+  'direccion',
   'faq',
 ];
 

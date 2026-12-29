@@ -8,6 +8,7 @@ export const WikiNamespaceSchema = z.enum(['reglas', 'lore', 'catalogos', 'campa
 export type WikiNamespace = z.infer<typeof WikiNamespaceSchema>;
 
 export const WikiCategorySchema = z.enum([
+  'sistema',
   'combate',
   'magia',
   'ki',
@@ -15,6 +16,7 @@ export const WikiCategorySchema = z.enum([
   'creacion',
   'artefactos',
   'bestiario',
+  'direccion',
   'gaia',
   'personajes',
   'naciones',
@@ -374,6 +376,7 @@ export const WIKI_NAMESPACE_LABELS: Record<WikiNamespace, string> = {
 };
 
 export const WIKI_CATEGORY_LABELS: Record<WikiCategory, string> = {
+  sistema: 'Sistema',
   combate: 'Combate',
   magia: 'Magia',
   ki: 'Ki',
@@ -381,6 +384,7 @@ export const WIKI_CATEGORY_LABELS: Record<WikiCategory, string> = {
   creacion: 'Creación',
   artefactos: 'Artefactos',
   bestiario: 'Bestiario',
+  direccion: 'Dirección',
   gaia: 'Gaia',
   personajes: 'Personajes',
   naciones: 'Naciones',
