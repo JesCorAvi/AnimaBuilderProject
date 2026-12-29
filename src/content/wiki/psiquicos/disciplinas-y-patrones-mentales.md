@@ -84,7 +84,7 @@ Ocho disciplinas proceden de *Core Exxet* (**Telepatía, Telequinesis, Piroquine
 
 ## Patrones Mentales (Arcana Exxet, pp. 100–102)
 
-Los **Patrones Mentales** moldean la morfología de la mente del psíquico. Se pagan con **PD de Habilidades Primarias Psíquicas** y nunca pueden combinarse con su patrón opuesto (salvo *Locura*, que tira `1d10`: resultado par bloquea el nuevo patrón). Si una mecánica de apoyo/ataque/defensa sube un grado de dificultad, **no aplica** si caíste en un tramo de *Fatiga*.
+Los **Patrones Mentales** moldean la morfología de la mente del psíquico. Se pagan con **PD de Habilidades Primarias Psíquicas** y nunca pueden combinarse con su patrón opuesto (salvo *Locura*, que tira `1d10`: resultado par bloquea el nuevo patrón). Si una mecánica de apoyo/ataque/defensa sube un grado de dificultad, **no aplica** si caíste en un tramo de *Fatiga*. Consulta el desglose íntegro en [[patrones-mentales|Patrones Mentales]] y la *Tabla 15* en [[patron-mental-locura|Patrón Mental: Locura]].
 
 :::author-faq{id="faq-pat-valentia-errata"}:::
 
@@ -96,4 +96,4 @@ Los **Patrones Mentales** moldean la morfología de la mente del psíquico. Se p
 :::catalog{type="psychic-patterns" title="Los 7 Patrones Mentales oficiales (Arcana Exxet)" limit="10"}:::
 :::catalog{type="psychic-powers" filter="telequinesis" title="Ejemplo en vivo: poderes de Telequinesis" limit="15"}:::
 
-Consulta [[fundamentos-psiquicos|Fundamentos Psíquicos]], [[uso-y-proyeccion-psiquica|Uso y Proyección Psíquica]] y [[mantenimiento-y-poderes-innatos|Mantenimiento y Poderes Innatos]].
+Consulta [[fundamentos-psiquicos|Fundamentos Psíquicos]], [[uso-y-proyeccion-psiquica|Uso y Proyección Psíquica]], [[mantenimiento-y-poderes-innatos|Mantenimiento y Poderes Innatos]], [[patrones-mentales|Patrones Mentales]], [[patron-mental-locura|Patrón Mental: Locura]] y [[balistica-y-poderes-visibles|Balística y Poderes Visibles]].

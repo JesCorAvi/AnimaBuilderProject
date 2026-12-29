@@ -96,13 +96,13 @@ lot: E
 
 Cuando `1d100 + Potencial` cae en un tramo en cursiva (*Fatiga X*), el poder no surge y pagas **`X` CV libres**. Si no te quedan CV libres, la diferencia se descuenta de tu **[[cansancio-y-recuperacion|Cansancio]]** (afecta incluso a seres infatigables). Con **[[pifias-y-tiradas-abiertas|Pifia]]** (`1–3` o `1–2`), restas además el Nivel de Pifia al resultado final, agravando el tramo de fatiga.
 
-Si la fatiga psíquica lleva tu Cansancio a **`0` o menos**: todos los poderes innatos se apagan de golpe y tiras **[[caracteristicas-y-resistencias|RP]] contra `100` (`+10` por cada punto negativo)**. Fallar te deja en **coma** tantos días como el nivel de fracaso; fallar por **más de `80` puntos** destruye la mente y causa la **muerte instantánea**.
+Si la fatiga psíquica lleva tu Cansancio a **`0` o menos**: todos los poderes innatos se apagan de golpe y tiras **[[caracteristicas-y-resistencias|RP]] contra `100` (`+10` por cada punto negativo)**. Fallar te deja en **coma** tantos días como el nivel de fracaso; fallar por **más de `80` puntos** destruye la mente y causa la **muerte instantánea**. Ver el desglose completo en [[fracaso-fatiga-y-sobrecarga-psiquica|Fracaso, Fatiga y Sobrecarga Psíquica]].
 
 ## Alcances de Proyección Psíquica y excepciones (Recuadro XIV)
 
-Fuera de combate o contra blancos inanimados, la Proyección Psíquica fija el alcance (`20` contacto hasta `440` `10 km` sin visión; ver *quickTable*). En **Telepatía** y **Sentiente**, el fallo en alcanzar el `10 %` no anula el efecto: concede **`+60` a la RP rival**.
+Fuera de combate o contra blancos inanimados, la Proyección Psíquica fija el alcance (`20` contacto hasta `440` `10 km` sin visión; ver *quickTable*). En **Telepatía** y **Sentiente**, el fallo en alcanzar el `10 %` no anula el efecto: concede **`+60` a la RP rival** (ver [[balistica-y-poderes-visibles|Balística y Poderes Visibles]]).
 
 :::author-faq{id="faq-pp-telepatia-defensiva"}:::
 :::author-faq{id="faq-pp-visibles-balistica"}:::
 
-Consulta [[fundamentos-psiquicos|Fundamentos Psíquicos]], [[mantenimiento-y-poderes-innatos|Mantenimiento y Poderes Innatos]] y [[nemesis|Némesis y el Vacío]] (donde un fallo por *Anulación de Matrices* **no** genera Fatiga).
+Consulta [[fundamentos-psiquicos|Fundamentos Psíquicos]], [[mantenimiento-y-poderes-innatos|Mantenimiento y Poderes Innatos]], [[fracaso-fatiga-y-sobrecarga-psiquica|Fracaso, Fatiga y Sobrecarga]], [[balistica-y-poderes-visibles|Balística y Poderes Visibles]] y [[nemesis|Némesis y el Vacío]] (donde un fallo por *Anulación de Matrices* **no** genera Fatiga).
