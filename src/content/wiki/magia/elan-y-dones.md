@@ -77,6 +77,8 @@ lot: C
 - **Gasto sin pérdida:** los puntos invertidos en **Dones** siguen contando para tu total de Elan (`0–100`). Cada don exige un **Elan mínimo** y a veces otro don previo.
 - **Pérdida de Elan:** si tus actos reducen tu Elan y el total ya no cubre los Dones adquiridos, se disipan empezando por los de **mayor coste**.
 - **Múltiples deidades:** puedes acumular Elan de varias potencias (incluso Beryls y Shajads a la vez), pero superar `50` en una reduce el techo máximo permitido en las demás (*Tabla 83*).
+- **Ganancia, pérdida y oposición (*Core Exxet*, pp. 280–281):** cada potencia define qué acciones elevan o reducen su Elan (`+1` a `+5` habitual; infracciones graves restan el doble). Un individuo puede sincronizar simultáneamente con una Beryl y un Shajad siempre que no supere los techos de la *Tabla 83* (a partir de Elan `50`, cada escalón reduce en `-10` el máximo en cualquier otra deidad, hasta `0` en Elan `100`).
+- **Errata oficial de Jedah (*CW2*, p. 2):** el don *Señor de las Sombras* exige **Elan `65`**.
 - **Uso por el DJ:** *Core Exxet* (p. 281) recomienda reservar el Elan para conductas extraordinarias (sacerdotes, agentes o héroes excepcionales) y permitir llevar el recuento de puntos en secreto.
 
 :::author-faq{id="faq-elan-jedah-errata"}:::

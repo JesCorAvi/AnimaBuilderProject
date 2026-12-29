@@ -115,6 +115,8 @@ Requieren **mínimo base `5`**, son acciones **activas** (turno **`+20`**) y adm
 
 ## Rituales, círculos, masas y especializaciones
 
+Para el desglose completo de estos subsistemas consulta: **[[convocacion-en-masa|Convocación en Masa (Core vs. Arcana T2)]]**, **[[invocaciones-y-arcanos|Invocaciones, Arcanos y Pandora (T67 y T11)]]** y **[[encarnaciones|Encarnaciones (T12)]]**.
+
 - **Tiempo de ritual (*Tabla 65*):** Inmediato `-100` · 1 asalto `-50` · 3 asaltos `-20` · 5 asaltos `0` · 1 min `+10` · 1 h `+20` · 6 h `+30` · 1 día `+40` · 1 sem `+50` · 1 mes `+60` · 6 meses `+70` · 1 año `+80` · 5 años `+90` · 10 años `+100` · +50 años `+120`.
 - **Modificadores (*Tabla 66*):** Nombre verdadero **`+20`**, pertenencia **`+10`** (no apilable), parte del cuerpo **`+20`**, desconocer tipo **`-50`**.
 - **Círculos:** diferencia máx. de habilidad **`50`**; mismo tiempo de ritual; **`+10`** por asistente al líder y reparto libre de Zeón (mín. `10` c/u). No valen seres atados o controlados.

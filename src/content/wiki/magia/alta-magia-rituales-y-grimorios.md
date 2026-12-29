@@ -70,6 +70,16 @@ status: revisado
 lot: C
 ---
 
+## Índice de fichas dedicadas
+
+Cada subsistema de alta magia y entorno dispone de su propio artículo completo:
+
+- **[[rituales-misticos|Rituales Místicos de Gaïa]]** (16 rituales sin *El Don* e *In Momentum*)
+- **[[grimorios|Grimorios Mágicos de Gaïa]]** (18 grimorios oficiales y reglas `ACT / 2`)
+- **[[ambientes-sobrenaturales-e-infeccion|Ambientes Sobrenaturales e Infección Mística]]** (*Tablas 16–17*, Afín/Estanca/Encantada)
+- **[[nodos-de-poder|Nodos de Poder]]** (*Tablas 18–24* completas)
+- **[[sanctum-sanctorum|Sanctum Sanctorum]]** (*Tabla 25*, Grados 1–5)
+
 ## Alta Magia y Magia Divina (Core, p. 119)
 
 - **Alta Magia (niveles 82–90):** exige **Gnosis ≥ 25** (o la esfera [[metamagia-y-esferas|Alta Magia]] con coste y mantenimiento **×2**).
