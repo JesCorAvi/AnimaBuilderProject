@@ -133,7 +133,7 @@ Regeneración diaria = (ACT_final × Suma de multiplicadores) + Bonos planos
 Tener NM libre no otorga conjuros instantáneamente en partida: aprender una nueva vía o conjuro requiere estudio, salvo si el personaje empieza ya creado (orientación *Core*: hasta ½ de su NM para arquetipo *Místico*, ¼ para mixtos).
 
 - **Modificadores de aprendizaje (*Arcana*, p. 008):** Instructor (`+1 grado`), Maestro (`+2 grados`), textos místicos (`+1 grado`), entorno de poder muy alto (`+1 grado`), estudio parcial no dedicado (`-1 grado`).
-- **Aprender esferas metamágicas:** equivale a estudiar un conjuro de nivel `10 × Requisito de nivel` de la esfera (ver [[metamagia-y-esferas|Metamagia y Esferas]]).
+- **Aprender esferas metamágicas:** equivale a estudiar un conjuro de nivel `10 × Requisito de nivel` de la esfera (ver [[metamagia-y-esferas|Metamagia y Esferas]]). Para las tablas íntegras consulta [[aprendizaje-magico-y-maestros|Aprendizaje Mágico y Maestros]] y [[valoracion-deteccion-y-analisis-magico|Valoración, Detección y Análisis Mágico]].
 
 :::catalog{type="magic-table" filter="nivelMagia" title="Tabla 59 completa: Nivel de Magia máximo por INT (magic.json)" limit="25"}:::
 

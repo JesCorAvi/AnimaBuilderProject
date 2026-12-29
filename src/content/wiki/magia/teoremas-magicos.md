@@ -70,6 +70,15 @@ status: revisado
 lot: C
 ---
 
+## Índice de fichas dedicadas
+
+Cada teorema alternativo dispone de su propia ficha con tablas completas y erratas oficiales:
+
+- **[[teorema-onmyodo|Teorema Onmyodo]]** (*Tablas 3–4*, Ofuda y *Caligrafía Ritual*)
+- **[[teorema-vodoun|Teorema Vodoun]]** (*Tabla 5*, Vínculos Físicos y rituales a distancia)
+- **[[teorema-chamanismo|Teorema Chamánico]]** (Zonas Espirituales, *Llamar Espíritus* y nota *CW3* p. 5)
+- **[[teorema-magia-natural|Teorema de Magia Natural]]** (*Tablas 6–9*, *Un paso atrás* y 8 especialidades)
+
 ## Onmyodo (Arcana Exxet, pp. 012–013)
 
 Los *onmyoji* sellan magia en talismanes de papel (**Ofuda**) usando la habilidad secundaria **Caligrafía Ritual** (**Creativas, DES**).

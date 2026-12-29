@@ -117,6 +117,8 @@ Cada conjuro tiene **4 grados**: **Base, Intermedio, Avanzado y Arcano**, cada u
 
 ## Choque de descargas y pifia mágica
 
+Consulta el desglose completo y la aclaración sobre la ausencia de *counterspell* genérico en [[choque-de-descargas-y-contraconjuros|Choque de Descargas y Contraconjuros]].
+
 - **Choque de descargas (*Tabla 57*):** si dos lanzadores logran un disparo paralelo en [[iniciativa|Iniciativa]] e intentan interceptarse, la segunda PM debe acercarse al menos a **50 puntos** de la primera (o superarla). Después ambos tiran **`1d100 + Daño base + bono POD`** (solo los magos suman bono de POD; si se suman aliados, la 2.ª descarga aporta `½`, la 3.ª `⅓`, etc.). Diferencia `1–50`: se anulan; `51–100`: la mayor pasa a mitad de daño; `+100`: pasa íntegra.
 - **Pifia mágica:** pifiar la tirada de PM al lanzar hace fracasar el conjuro perdiendo el Zeón. Si el nivel de pifia es **`> 90`**, el hechizo se descontrola a criterio del DJ (ver [[pifias-y-tiradas-abiertas|Pifias y Tiradas Abiertas]]). En conjuros **ya activos** (escudos mantenidos), la pifia **no** anula el conjuro: solo resta el nivel de pifia a la PM defensiva.
 - **Conjuros de ataque con *Mezzo Forte*:** *Complemento Web Vol. 3* (p. 2) aclara que ataca en **Energía** y no tiene mantenimiento; *Compilación de los Foros* (p. 34) confirma que, al ser sónico, es invisible para quienes no ven magia.
