@@ -1,33 +1,45 @@
 ---
 slug: noelia
 title: "Noelia"
-aliases: ["Noelia"]
+aliases: ["Noelia", "La loca Noelia"]
 namespace: lore
 category: personajes
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 44
-tldr: "Noelia (Ladrón Nv 2, ♀). Noelia está construyendo un gran barco de madera. Lo más curioso es que lo está haciendo a varios kilómetros de la costa, sobre los pedregosos páramos de La Marca."
+tldr: "Ladrón Nv 2 (♀) que finge ser una elegida de Dios construyendo un barco en mitad del desierto de la Marca Gris (Argos). En realidad es una contrabandista perseguida que manipula a viajeros crédulos para que le traigan tablones rellenos de la droga alucinógena Savia de Ramalen."
 infobox:
   tipo: "PNJ oficial (Ladrón Nv 2)"
-  subsistema: "Gaïa Vol. I"
-  raza: "Humano"
+  subsistema: "Argos / Marca Gris"
+  afiliacion: "Contrabandistas locales"
+  origen: "Argos"
+  tituloCargo: "Contrabandista («la loca Noelia»)"
+  raza: "Humana"
   nivel: "2"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "172"
-    section: "Noelia"
-  terminosClave: ["Noelia", "Gaïa Vol. I", "Ladrón Nv 2"]
+    pages: "172–173"
+    section: "Argos — La loca Noelia"
+  terminosClave: ["Noelia", "Marca Gris", "Argos", "Savia de Ramalen", "Bastionblanco"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "172"
-    section: "Noelia"
+    pages: "172–173"
+    section: "Argos — Tramas"
 status: revisado
-lot: G6D
+lot: E6B2
 ---
 
-**Noelia** (*Ladrón Nv 2, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 172).
+**Noelia** (*Ladrón Nv 2, ♀*) es la protagonista de la trama *«La loca Noelia»* en la Marca Gris de [[argos|Argos]] (*Gaïa Vol. I*, pp. 172–173).
 
-Noelia está construyendo un gran barco de madera. Lo más curioso es que lo está haciendo a varios kilómetros de la costa, sobre los pedregosos páramos de La Marca.
+## Apariencia y engaño
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **El barco en el desierto:** joven enérgica y aparentemente desquiciada, construye sola un enorme barco de madera a kilómetros de la costa, en pleno páramo pétreo. Asegura haber visto en sueños una inundación divina y que *el mar llegará al barco*, no al revés.
+- **El encargo:** afirma haber soñado también con los viajeros y les pide recoger un cargamento de tablones en los bosques de *Llanoverde*, cerca de *Bastionblanco*. En el trayecto sufren ataques de saqueadores y alucinaciones monstruosas.
+
+## La verdad (Gaïa Vol. I, p. 173)
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Noelia **no está loca ni ha tenido visiones**: es una contrabandista muy buscada por las autoridades de Argos y con enemigos entre bandas locales. Finge ser una «elegida de Dios» para aprovecharse de fanáticos religiosos sin arriesgarse a viajar. Los tablones están **rellenos de Savia de Ramalen**, una potente droga alucinógena cuyas filtraciones provocan las visiones de los porteadores.
+:::
+
+Consulta [[argos|Argos]].

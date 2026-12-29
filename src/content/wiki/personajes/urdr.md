@@ -1,33 +1,44 @@
 ---
 slug: urdr
 title: "Urdr"
-aliases: ["Urdr"]
+aliases: ["Urdr", "Alcaldesa Urdr"]
 namespace: lore
 category: personajes
-bookTheme: core
-coverage: breve
-priority: 44
-tldr: "Urdr (Tao Nv 15, ♀ Protodeus). Urdr quien antiguamente era la tercera al mando de Rossencraft. Urdr es una mujer de apariencia fría y tremendamente seria que, incluso veinte años después de abandonar Jürgand, aún no…"
+bookTheme: dominus
+coverage: completo
+priority: 46
+tldr: "Alcaldesa de Arcie en Theresia (Tao Nv 15, ♀, Protodeus), antigua tercera al mando del escuadrón Rossencraft de Jürgand. Lideró el fin de las Guerras de Imperium pactando con Ebura, tuvo un hijo con el Dagoon original y oculta bajo su aldea los restos armados de una nave de descenso."
 infobox:
-  tipo: "PNJ oficial (Tao Nv 15)"
-  subsistema: "Gaïa Vol. II"
+  tipo: "Protodeus / Alcaldesa (Tao Nv 15)"
+  subsistema: "Theresia / ex-Jürgand (Rossencraft)"
+  afiliacion: "Arcie (ex-escuadrón Rossencraft)"
+  origen: "Jürgand"
+  tituloCargo: "Alcaldesa de Arcie"
   raza: "Protodeus"
   nivel: "15"
   libroPrincipal:
     book: "Gaïa Vol. II"
-    pages: "145"
-    section: "Urdr"
-  terminosClave: ["Urdr", "Gaïa Vol. II", "Tao Nv 15"]
+    pages: "138, 144–145"
+    section: "Theresia — Arcie y Guerras de Imperium"
+  terminosClave: ["Urdr", "Arcie", "Theresia", "Rossencraft", "Jürgand", "Dagoon", "Ebura"]
 references:
   - book: "Gaïa Vol. II"
-    pages: "145"
-    section: "Urdr"
+    pages: "138, 144–145"
+    section: "Theresia — Guerras de Imperium y Arcie"
 status: revisado
-lot: G6F
+lot: E6B2
 ---
 
-**Urdr** (*Tao Nv 15, ♀ Protodeus*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 145).
+**Urdr** (*Tao Nv 15, ♀, Protodeus*) es la alcaldesa de la aldea de *Arcie*, en el Interregno de [[theresia|Theresia]], y antigua tercera al mando del escuadrón *Rossencraft* de [[jurgand|Jürgand]] (*Gaïa Vol. II*, p. 145).
 
-Urdr quien antiguamente era la tercera al mando de Rossencraft. Urdr es una mujer de apariencia fría y tremendamente seria que, incluso veinte años después de abandonar Jürgand, aún no ha logrado quitarse de…
+## Fin de las Guerras de Imperium
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Pacto de paz:** cuando las fuerzas de Rossencraft quedaron sin motivo para seguir luchando y el Portal ya no podía cerrarse, *Ebura* (señora de Tresh y miembro del cónclave de creadores) expuso la verdad a Urdr y los supervivientes del escuadrón. Tras verificarlo, Urdr aceptó el compromiso de Ebura de custodiar el Portal y dio por concluida la guerra (*Gaïa Vol. II*, p. 138).
+- **Romance con Dagoon:** durante las Guerras de Imperium apoyó a Rossencraft el **Dagoon original** (el primer inmortal tocado por la sangre del Dragón). Urdr mantuvo una relación sentimental íntima con él y **tuvieron un hijo** antes de que Dagoon desapareciera en las últimas horas del conflicto (*Gaïa Vol. II*, pp. 144–145).
+
+## Vida en Arcie
+
+- **Carácter y retiro:** veinte años después de dejar Jürgand conserva un trato frío, serio y castrense al organizar la aldea, aunque ella y sus veteranos rara vez emplean su poder —capaz de conquistar o destruir el Interregno en horas— y viven centrados en cuestiones cotidianas.
+- **Armamento oculto:** Arcie se levanta sobre los restos de la **nave de descenso** del patriarcado; aunque inmovilizada y más dañada que *Rheintöchter*, sus cámaras secretas aún conservan armamento de potencial desproporcionado. Solo *Götterdämmerung* y el concilio de creadores conocen la verdad sobre el lugar.
+
+Consulta [[theresia|Theresia]] y [[jurgand|Jürgand]].

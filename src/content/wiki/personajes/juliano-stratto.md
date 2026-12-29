@@ -1,33 +1,44 @@
 ---
 slug: juliano-stratto
 title: "Juliano Stratto"
-aliases: ["Juliano Stratto"]
+aliases: ["Juliano Stratto", "Archiduque Juliano Stratto"]
 namespace: lore
 category: personajes
-bookTheme: core
-coverage: breve
-priority: 44
-tldr: "Juliano Stratto (Guerrero Nv 6, ♂). Juliano Stratto señor supremo de Bellafonte, reside habitualmente en la ciudad, aunque el gobernador oficial es su hermano menor y segundo a la sucesión al trono, Massio Stratto…"
+bookTheme: dominus
+coverage: completo
+priority: 46
+tldr: "Archiduque de Bellafonte (Guerrero Nv 6, ♂), cofundador de la Alianza Azur y líder de la Orden de la Cruz. Subió al poder en 969, se opuso al nombramiento de Eljared y reside en Ascani, donde su hermano menor Massio Stratto conspira para asesinarlo con apoyo de Gaul."
 infobox:
   tipo: "PNJ oficial (Guerrero Nv 6)"
-  subsistema: "Gaïa Vol. I"
+  subsistema: "Bellafonte / Alianza Azur"
+  afiliacion: "Alianza Azur / Orden de la Cruz"
+  origen: "Bellafonte"
+  tituloCargo: "Archiduque de Bellafonte"
   raza: "Humano"
   nivel: "6"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "108"
-    section: "Juliano Stratto"
-  terminosClave: ["Juliano Stratto", "Gaïa Vol. I", "Guerrero Nv 6"]
+    pages: "103–105, 108"
+    section: "Bellafonte y Ascani"
+  terminosClave: ["Juliano Stratto", "Bellafonte", "Ascani", "Massio Stratto", "Alianza Azur", "Dorjan Kartarbak"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "108"
-    section: "Juliano Stratto"
+    pages: "103–105, 108"
+    section: "Bellafonte — Historia y Ascani"
 status: revisado
-lot: G6C
+lot: E6B2
 ---
 
-**Juliano Stratto** (*Guerrero Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 108).
+El archiduque **Juliano Stratto** (*Guerrero Nv 6, ♂*) es el señor supremo de [[bellafonte|Bellafonte]], cabeza de una estirpe considerada sagrada (con antiguos Sumos Arzobispos y santos) y uno de los tres cofundadores de [[alianza-azur-y-naciones-del-viejo-continente|la Alianza Azur]] (*Gaïa Vol. I*, pp. 103, 105).
 
-Juliano Stratto señor supremo de Bellafonte, reside habitualmente en la ciudad, aunque el gobernador oficial es su hermano menor y segundo a la sucesión al trono, Massio Stratto (Guerrero Nv 3, ♂).
+## Gobierno, alianzas y la Orden de la Cruz
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Ascenso (`969`) y ruptura con Abel:** es el mayor de cinco hermanos y dos hermanas, respetado por su carácter amable y compasivo aunque firme cuando toca. Mantuvo buenas relaciones con [[elias-barbados|Elías Barbados]] hasta que alzó la voz contra el nombramiento de [[eljared-historia|Eljared]] como Sumo Arzobispo. Tras librarse de un ataque imperial gracias a que Gaul desobedeció las órdenes de Eljared y morir el Emperador, se reunió en la **Roca de Azur** con [[matthew-gaul|Matthew Gaul]] y [[fabian-hess|Fabian Hess]] para fundar la Alianza (*Gaïa Vol. I*, p. 105).
+- **Orden de la Cruz:** dirige personalmente la mayor orden militar y religiosa del principado —fiel a Bellafonte por encima de todo, bajo principios de igualdad y justicia similares a la [[orden-del-cielo|Orden del Cielo]]— y combate junto a ella cuando hace falta (*Gaïa Vol. I*, p. 104).
+- **Lazos familiares:** es íntimo amigo del príncipe [[dorjan-kartarbak|Dorjan Kartarbak]] de [[helenia|Helenia]] y está casado con **Melissa**, su única hija (*Gaïa Vol. I*, p. 103).
+
+## Amenaza en Ascani
+
+Reside habitualmente en [[ascani|Ascani]], aunque el gobernador oficial de la ciudad es su hermano menor y segundo en la línea sucesoria, **Massio Stratto** (*Guerrero Nv 3, ♂*). Massio considera que Juliano carece de la crueldad necesaria para gobernar y **planea en secreto asesinarlo**, buscando el respaldo de Gaul a cambio de apoyarlo como futuro Emperador (*Gaïa Vol. I*, p. 108).
+
+Consulta [[bellafonte|Bellafonte]], [[ascani|Ascani]] y [[dorjan-kartarbak|Dorjan Kartarbak]].

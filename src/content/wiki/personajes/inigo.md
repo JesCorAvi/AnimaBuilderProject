@@ -1,33 +1,40 @@
 ---
 slug: inigo
-title: "Íñigo"
-aliases: ["Íñigo"]
+title: "Duque Íñigo de Veracruz"
+aliases: ["Íñigo", "Inigo", "Duque Íñigo", "Íñigo de Veracruz"]
 namespace: lore
 category: personajes
 bookTheme: dominus
-coverage: breve
+coverage: completo
 priority: 44
-tldr: "Íñigo (Guerrero acróbata Nv 4, ♂). Íñigo tras la muerte de su padre y la misteriosa desaparición de su hermano mayor."
+tldr: "Duque desalmado del Paso de Veracruz en Argos (Guerrero acróbata Nv 4, ♂) que ascendió hace siete años tras morir su padre y desaparecer su hermano mayor. Sus abusos e impuestos —respaldados por Diego García de Yehudah— han disparado el bandolerismo de grupos como Carlos de Zalte."
 infobox:
   tipo: "PNJ oficial (Guerrero acróbata Nv 4)"
-  subsistema: "Gaïa Vol. I"
+  subsistema: "Argos / Paso de Veracruz"
+  afiliacion: "Casa Veracruz / aliado de Diego García (Yehudah)"
+  origen: "Argos"
+  tituloCargo: "Duque de Veracruz"
   raza: "Humano"
   nivel: "4"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "169"
-    section: "Íñigo"
-  terminosClave: ["Íñigo", "Gaïa Vol. I", "Guerrero acróbata Nv 4"]
+    section: "Argos — Veracruz"
+  terminosClave: ["Íñigo", "Veracruz", "Argos", "Diego García", "Orden de Yehudah", "Carlos de Zalte"]
 references:
   - book: "Gaïa Vol. I"
     pages: "169"
-    section: "Íñigo"
+    section: "Argos — Paso de Veracruz"
 status: revisado
-lot: G6D
+lot: E6B2
 ---
 
-**Íñigo** (*Guerrero acróbata Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 169).
+El duque **Íñigo** (*Guerrero acróbata Nv 4, ♂*) gobierna el gran ducado de **Veracruz**, principal ruta entre la capital y [[ilion|Ilion]] en [[argos|Argos]] (*Gaïa Vol. I*, p. 169).
 
-Íñigo tras la muerte de su padre y la misteriosa desaparición de su hermano mayor.
+## Gobierno y abusos
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Ascenso sospechoso:** la casa Veracruz gozó siempre del afecto popular hasta que Íñigo tomó el poder hace siete años, tras la muerte de su padre y la **misteriosa desaparición de su hermano mayor**.
+- **Alianza con [[orden-de-yehudah|Yehudah]]:** es un noble desalmado que somete a sus vasallos a impuestos brutales e injusticias sin remordimiento. Cuenta con el apoyo incondicional del sacerdote **Diego García** (*Hechicero Nv 5, ♂*), miembro de la *Orden de Yehudah* que busca ampliar la influencia de la orden en Argos a través de los Veracruz.
+- **Consecuencia:** sus atropellos empujaron a muchos hombres antes honrados al bandolerismo en el Paso de Veracruz; el grupo más célebre lo lidera *Carlos de Zalte* (*Guerrero acróbata Nv 5, ♂*).
+
+Consulta [[argos|Argos]] y [[orden-de-yehudah|Orden de Yehudah]].

@@ -4,30 +4,36 @@ title: "Gunju"
 aliases: ["Gunju"]
 namespace: lore
 category: personajes
-bookTheme: core
-coverage: breve
+bookTheme: dominus
+coverage: completo
 priority: 44
-tldr: "Gunju (Explorador Nv 6, ♂). Gunju es uno de los mejores cazadores de todo Kashmir. A lo largo de su vida ha perseguido todo tipo de animales sin dejar jamás que sus presas escapasen."
+tldr: "Explorador Nv 6 considerado uno de los mejores cazadores de Kashmir. Tras matar a tres leones en la cordillera de Sharanya, un espíritu de las bestias se introdujo en él y lo empujó a cazar seres humanos dignos de su habilidad mediante acoso prolongado en la sabana."
 infobox:
   tipo: "PNJ oficial (Explorador Nv 6)"
-  subsistema: "Gaïa Vol. I"
+  subsistema: "Kashmir"
+  afiliacion: "Independiente (influido por un espíritu de bestia)"
+  origen: "Kashmir"
+  tituloCargo: "Cazador de la sabana"
   raza: "Humano"
   nivel: "6"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "211"
-    section: "Gunju"
-  terminosClave: ["Gunju", "Gaïa Vol. I", "Explorador Nv 6"]
+    pages: "211–212"
+    section: "Kashmir — El cazador y la presa"
+  terminosClave: ["Gunju", "Kashmir", "Sharanya", "Espíritu de las bestias"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "211"
-    section: "Gunju"
+    pages: "211–212"
+    section: "Kashmir — Tramas"
 status: revisado
-lot: G6E
+lot: E6B2
 ---
 
-**Gunju** (*Explorador Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 211).
+**Gunju** (*Explorador Nv 6, ♂*) es uno de los mejores cazadores de todo [[kashmir|Kashmir]], célebre por no haber dejado escapar jamás una presa (*Gaïa Vol. I*, pp. 211–212).
 
-Gunju es uno de los mejores cazadores de todo Kashmir. A lo largo de su vida ha perseguido todo tipo de animales sin dejar jamás que sus presas escapasen.
+## La posesión en Sharanya
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Hastío y despertar:** su talento se convirtió en maldición al dejar de hallar rivales dignos entre la fauna. Durante una sanguinaria cacería en la *Cordillera de Sharanya*, tras abatir a tres leones, despertó accidentalmente a un **espíritu de las bestias** que vio en él un alma gemela.
+- **Cazador de hombres:** el espíritu se introdujo en su interior y lo sedujo hacia una nueva clase de presa. Ahora Gunju recorre la sabana detectando instintivamente a humanos excepcionales; nunca ataca de frente, sino que los acosa metódicamente hasta llevarlos al límite de la desesperación para saborear la cacería.
+
+Consulta [[kashmir|Kashmir]].
