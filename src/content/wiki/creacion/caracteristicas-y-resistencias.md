@@ -6,11 +6,11 @@ namespace: reglas
 category: creacion
 bookTheme: core
 priority: 98
-tldr: Las 8 características primarias (1–10 en humanos normales) generan un bono (-30 a +45) para habilidades y controles de 1d10 + característica (sin regla del 1 en Core Exxet; el 10 suma +12). La Presencia base (PD/20) más el bono de CON/POD/VOL determina las 5 Resistencias (RF, RE, RV, RM, RP).
+tldr: "Las 8 características primarias (1–10 en humanos normales) generan un bono (-30 a +45) para habilidades y controles de 1d10 + característica (sin regla del 1 en Core Exxet; el 10 suma +12). La Presencia base (PD/20) más el bono de CON/POD/VOL determina las 5 Resistencias (RF, RE, RV, RM, RP)."
 tldrSteps:
-  - Consultar el bono de característica (Tabla 2; 5 = 0, 6–7 = +5, 8–9 = +10, 10 = +15).
+  - "Consultar el bono de característica (Tabla 2; 5 = 0, 6–7 = +5, 8–9 = +10, 10 = +15)."
   - "Controles de característica: 1d10 + valor (dificultad por defecto 10+; un 10 suma +12)."
-  - En controles enfrentados con diferencia base > 4, cada punto extra cuenta doble.
+  - "En controles enfrentados con diferencia base > 4, cada punto extra cuenta doble."
   - "Controles de Resistencia: 1d100 sin Tirada Abierta + RF/RM/RP/RE/RV (100 natural siempre supera)."
 quickTable:
   caption: Bonos de características (Tabla 2) y base de Resistencias
@@ -66,46 +66,47 @@ references:
   - book: El Círculo de Bardos
     pages: "Los Bardos Que Caminaron Con Nosotros"
 status: revisado
-lot: B
+lot: R1
 ---
 
 ## Las ocho características primarias
 
-| Sigla | Nombre | Impacto principal en juego |
-| --- | --- | --- |
-| `FUE` | Fuerza | Daño cuerpo a cuerpo, carga/peso, rotura, controles de [[presa|Presa]]/Derribo. |
-| `DES` | Destreza | `HA`, `HP`, Proyección Mágica/Psíquica, [[iniciativa|Turno]], motricidad fina. |
-| `AGI` | Agilidad | `HE`, [[iniciativa|Turno]], Tipo de Movimiento, acrobacias y equilibrio. |
-| `CON` | Constitución | PV base, [[cansancio-y-recuperacion|Cansancio]], Regeneración, `RF`, `RE` y `RV`. |
-| `INT` | Inteligencia | Conocimiento, idiomas, aprendizaje de conjuros y ciencias. |
-| `POD` | Poder | Zeón, Convocar/Atar/Desconvocar, `RM` y fuerza espiritual. |
-| `VOL` | Voluntad | Poderes psíquicos, Dominar, `RP`, tenacidad mental. |
-| `PER` | Percepción | Advertir, Buscar, Rastrear y agudeza sensorial. |
+| Sigla | Nombre | Tipo | Impacto principal en juego |
+| --- | --- | --- | --- |
+| `FUE` | Fuerza | Física | Daño cuerpo a cuerpo, carga/peso, rotura, controles de [[presa|Presa]]/Derribo. |
+| `DES` | Destreza | Física | `HA`, `HP`, Proyección Mágica/Psíquica, [[iniciativa|Turno]], motricidad fina. |
+| `AGI` | Agilidad | Física | `HE`, [[iniciativa|Turno]], Tipo de Movimiento, acrobacias y equilibrio. |
+| `CON` | Constitución | Física | PV base, [[cansancio-y-recuperacion|Cansancio]], Regeneración, `RF`, `RE` y `RV`. |
+| `INT` | Inteligencia | Psíquica/mental | Conocimiento, idiomas, aprendizaje de conjuros y ciencias. |
+| `POD` | Poder | Psíquica/espiritual | Zeón, Convocar/Atar/Desconvocar, `RM` y fuerza espiritual. |
+| `VOL` | Voluntad | Psíquica/mental | Poderes psíquicos, Dominar, `RP`, tenacidad mental. |
+| `PER` | Percepción | Psíquica/sensorial | Advertir, Buscar, Rastrear y agudeza sensorial. |
 
-**Límites humanos (`> 10`):** los atributos mentales/espirituales (`INT`, `POD`, `VOL`, `PER`) otorgan todos sus beneficios sin bloqueo. En los físicos (`FUE`, `DES`, `AGI`, `CON`), sin **Inhumanidad** (`11–13`) o **Zen** (`14+`) solo obtienes su **bono a habilidades y daño**, no su capacidad física plena (peso, movimiento, etc.).
+Para los métodos de tirada (`Tipos I–IV`), la escala cualitativa (`1` a `11+`), Apariencia, Tamaño y los bloqueos por encima de `10`, consulta [[generacion-de-caracteristicas-y-limites-humanos|Generación de Características y Límites Humanos]].
 
 :::author-faq{id="faq-car-inhum-criaturas"}:::
 
-## Controles de característica (1d10) y secundarias
+## Controles de característica (1d10)
 
-- **Dificultades (*Tabla 1*):** Simple `6+`, Normal `10+` *(por defecto)*, Complejo `15+`, Extremo `20+`.
-- **Diferencia `> 4` en enfrentados:** cada punto por encima de `4` de diferencia entre las dos características se **dobla** (ej. `FUE 5` vs `FUE 11` → `11` actúa como `13`).
-- **Apariencia:** tope estricto `10` (atractivo universal).
-- **Tamaño:** `FUE + CON` (`-1` opcional para mujeres); determina altura y peso (*Tabla 3*).
+- **Dificultades (Tabla 1):** Simple `6+`, Normal `10+` *(por defecto)*, Complejo `15+`, Extremo `20+`.
+- **Regla del 10 (errata oficial):** al sacar un `10` en el dado se suma `+12` en lugar de `+10`. No existe regla del `1`.
+- **Controles enfrentados con diferencia mayor de 4:** cada punto de diferencia por encima de `4` entre los dos atributos se **dobla** (ej. `FUE 5` vs `FUE 11` → `11` actúa como `13`).
 
 :::author-faq{id="faq-car-regla10"}:::
 
 ## Presencia y las cinco Resistencias
 
-La **Presencia** mide el peso existencial de un ser u objeto: en personajes vale `PD totales / 20` (`30` a nivel 1, `+5` por nivel). A ella se suma el bono correspondiente:
+La **Presencia** mide el peso existencial de un ser u objeto: en personajes vale `PD totales / 20` (`20` en nivel 0, `30` en nivel 1, `+5` por cada nivel adicional). Sobre ella se suma el bono del atributo correspondiente:
 
-- **`RF` (Física):** `Presencia + CON` — [[criticos-y-localizaciones|críticos]], shocks eléctricos/frío, [[accidentes-venenos-y-enfermedades|asfixia]], estabilización.
-- **`RE` (Enfermedades):** `Presencia + CON` — contagio y curación de [[accidentes-venenos-y-enfermedades|enfermedades]].
-- **`RV` (Venenos):** `Presencia + CON` — toxinas y antídotos en [[accidentes-venenos-y-enfermedades|Accidentes y Venenos]].
-- **`RM` (Mágica):** `Presencia + POD` — conjuros y efectos místicos.
-- **`RP` (Psíquica):** `Presencia + VOL` — poderes mentales y efectos sobre la mente.
+| Resistencia | Fórmula | Uso principal |
+| --- | --- | --- |
+| **`RF` (Física)** | `Presencia + CON` | [[criticos-y-localizaciones|Críticos]], shocks eléctricos/frío, [[accidentes-venenos-y-enfermedades|asfixia]], estabilización. |
+| **`RE` (Enfermedades)** | `Presencia + CON` | Contagio y curación de enfermedades. |
+| **`RV` (Venenos)** | `Presencia + CON` | Toxinas y antídotos. |
+| **`RM` (Mágica)** | `Presencia + POD` | Conjuros y efectos místicos. |
+| **`RP` (Psíquica)** | `Presencia + VOL` | Poderes mentales y efectos sobre la mente. |
 
-**Tirada:** `1d100 + Resistencia` **sin Tirada Abierta**. Un `100` natural siempre resiste.
+**Tirada y éxito automático:** se tira `1d100 + Resistencia` **sin Tirada Abierta**. Un `100` natural siempre supera el control; si la Resistencia base ya supera la dificultad, se aprueba automáticamente (ver errata abajo).
 
 :::author-faq{id="faq-car-res-auto"}:::
 

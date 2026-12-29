@@ -1,16 +1,16 @@
 ---
 slug: raices-culturales-y-economia
 title: Raíces Culturales y Economía
-aliases: [Raíces culturales, Economía, Dinero, Monedas, MO, MP, MC, Oro, Plata, Cobre, Fondos iniciales, Disponibilidad, Clase social]
+aliases: [Raíces culturales, Economía, Dinero, Monedas, MO, MP, MC, Oro, Plata, Cobre, Fondos iniciales, Disponibilidad, Clase social, Impuesto sobre armas]
 namespace: reglas
 category: creacion
 bookTheme: elan
 priority: 86
-tldr: "Gaïa usa tres monedas decimales/centesimales: 1 MO = 100 MP y 1 MP = 10 MC. El dinero inicial depende de la clase social (Pobre 5 MC, Media 1 MO, Alta 20 MO, Baja nobleza 150 MO). Las raíces culturales aportan bonos de habilidad regional según procedencia y estatus."
+tldr: "Gaïa usa tres monedas decimales/centesimales: 1 MO = 100 MP y 1 MP = 10 MC. El dinero inicial depende de la clase social (Pobre 5 MC, Media 1 MO, Alta 20 MO, Baja nobleza 150 MO). El impuesto imperial encarece las armas un 70–90 % en gran parte del Viejo Continente (con excepciones regionales)."
 tldrSteps:
   - "Definir región y clase social (elección o 1d10: 1 Pobre, 2–5 Media, 6–9 Alta, 0 Baja nobleza)."
   - "Aplicar los bonos de la raíz cultural correspondiente (si el DJ usa esa regla opcional)."
-  - "Anotar fondos iniciales y disponibilidad de compra: Común (cualquier pueblo), B (capitales), A (muy raro)."
+  - "Comprobar fondos iniciales, disponibilidad (Común / B / A), impuesto sobre armas y tipo de cambio regional."
 quickTable:
   caption: Conversión monetaria y fondos iniciales (Core Exxet p. 68)
   headers: [Clase social, Tirada 1d10, Fondos iniciales, Cambio]
@@ -26,10 +26,12 @@ infobox:
     book: Core Exxet
     pages: "68"
     section: "Capítulo 8: El dinero y Fondos iniciales"
-  terminosClave: [MO, MP, MC, Disponibilidad, Raíces culturales, Clase social]
+  terminosClave: [MO, MP, MC, Disponibilidad, Raíces culturales, Clase social, Impuesto sobre armas]
   formulasRapidas:
     - etiqueta: Equivalencias de monedas
       formula: "1 MO = 100 MP = 1.000 MC"
+    - etiqueta: Impuesto imperial sobre armas
+      formula: "+70 % a +90 % (Viejo Continente; var. por nación)"
 authorFaqs:
   - id: faq-eco-precios-errata
     question: "¿Qué precios oficiales fueron corregidos en la fe de erratas del Core Exxet?"
@@ -47,6 +49,12 @@ references:
   - book: Core Exxet
     pages: "68"
     section: "El dinero, Fondos iniciales y Disponibilidad"
+  - book: Gaïa Vol. I
+    pages: "14"
+    section: "Impuesto sobre armas"
+  - book: Gaïa Vol. II
+    pages: "9"
+    section: "Países con valores monetarios alterados"
   - book: Complemento Web Vol. 2
     pages: "1"
   - book: Complemento Web Vol. 3
@@ -54,15 +62,16 @@ references:
 catalogRefs:
   - cultural-roots
 status: revisado
-lot: B
+lot: R1
 ---
 
 ## Monedas, disponibilidad y equipo inicial
 
-Las monedas de Gaïa (*Escudos*) se dividen en **cobre (`MC`)**, **plata (`MP`)** y **oro (`MO`)**, con conversión exacta **`1 MO = 100 MP = 1.000 MC`**. Para consultar precios completos de armas, armaduras, víveres y servicios, usa la pestaña **Tienda** de tu ficha o el buscador `Ctrl+K`.
+Las monedas de Gaïa (*Escudos*) se dividen en **cobre (`MC`)**, **plata (`MP`)** y **oro (`MO`)**, con conversión estándar **`1 MO = 100 MP = 1.000 MC`**. Para las excepciones de divisa en Eurakia e Islas Lejanas (*Ygdramar, Corinia, Itzi, Beckent*) y el desglose del impuesto sobre armas, consulta [[valores-monetarios-y-divisas-de-gaia|Valores Monetarios y Divisas de Gaïa]].
 
 - **Disponibilidad:** sin marca = común (aldeas/ciudades); **`B`** = raro (grandes capitales); **`A`** = muy raro (casi imposible de encontrar). El equipo regional (como armas orientales) suele subir de rareza fuera de su tierra de origen.
-- **Armas y armaduras iniciales:** quienes poseen habilidades de combate comienzan con su arma básica (y opcionalmente armadura ligera económica) además de sus fondos. Para calidad y rotura, ver [[armas-escudos-y-rotura|Armas, Escudos y Rotura]]; para materiales, gemas y precios de Sol Negro, consulta [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]], [[reliquias-maldiciones-y-complementos|Reliquias, Maldiciones y Complementos Web]] y [[culturas-religiones-y-vida-en-gaia|Culturas, Religiones y Vida en Gaïa]].
+- **Armas y armaduras iniciales:** quienes poseen habilidades de combate comienzan con su arma básica (y opcionalmente armadura ligera económica) además de sus fondos.
+- **Catálogo de precios:** usa la pestaña **Tienda** de tu ficha o el buscador `Ctrl+K`. Para calidad y rotura, ver [[armas-escudos-y-rotura|Armas, Escudos y Rotura]]; para materiales, gemas y precios de Sol Negro, consulta [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]] y [[reliquias-maldiciones-y-complementos|Reliquias, Maldiciones y Complementos Web]].
 
 :::author-faq{id="faq-eco-precios-errata"}:::
 :::author-faq{id="faq-eco-precios-equipo"}:::

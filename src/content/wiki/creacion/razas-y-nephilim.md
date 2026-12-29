@@ -1,15 +1,15 @@
 ---
 slug: razas-y-nephilim
 title: Razas y Nephilim
-aliases: [Raza, Nephilim, Almas perdidas, Sylvain, Jayán, D'Anjayni, Ebudan, Daimah, Duk'zarist, Tuan Dalyr, Turak, Ajuste de nivel]
+aliases: [Raza, Nephilim, Almas perdidas, Sylvain, Jayán, D'Anjayni, Ebudan, Daimah, Duk'zarist, Tuan Dalyr, Turak, Ajuste de nivel, Modificador de nivel]
 namespace: reglas
 category: creacion
 bookTheme: elan
 priority: 92
-tldr: Gaïa es mayoritariamente humana, pero los jugadores pueden interpretar Nephilim (almas de razas antiguas reencarnadas en cuerpos humanos) o razas completas. Sus rasgos especiales se compensan con un ajuste de nivel que penaliza la experiencia necesaria para subir.
+tldr: "Gaïa es mayoritariamente humana, pero los jugadores pueden interpretar Nephilim (almas de razas antiguas reencarnadas en cuerpos humanos) o razas completas. Sus rasgos especiales se compensan con un modificador de nivel que fija la PX inicial requerida para subir, sin otorgar PV, PD ni Presencia extra."
 tldrSteps:
   - "Mantener el cuerpo humano base si es Nephilim y aplicar sus ventajas, desventajas y bonos de Resistencias."
-  - "Anotar el ajuste de nivel (+0 a +3 habitual) para calcular correctamente los PX necesarios en subida de nivel."
+  - "Anotar el modificador de nivel (+0 a +3 habitual) para empezar con la PX de ese nivel virtual y escalar la experiencia."
   - "Verificar interacciones especiales con ventajas (ej. Sentidos Agudos en Tuan Dalyr o Descomunal en Turak)."
 quickTable:
   caption: Nephilim clásicos del Core Exxet
@@ -63,6 +63,9 @@ references:
   - book: Core Exxet
     pages: "28–34"
     section: "Capítulo 2: Las Almas Perdidas"
+  - book: Los que Caminaron con Nosotros
+    pages: "166–171"
+    section: "Capítulo II: Las Razas Perdidas"
   - book: Compilación de los Foros
     pages: "7, 36"
   - book: Complemento Web Vol. 3
@@ -72,14 +75,18 @@ references:
 catalogRefs:
   - races
 status: revisado
-lot: B
+lot: R1
 ---
 
-## Naturaleza de los Nephilim y ajuste de nivel
+## Naturaleza de los Nephilim y modificador de nivel
 
-Los **Nephilim** no recuerdan sus vidas pasadas ni forman sociedades propias: nacen en cuerpos humanos que iban a nacer sin alma, manifestando ecos de razas extintas. Debido al conflicto espiritual entre lo que aprenden y lo que ya sabían sus almas, sufren un **ajuste de nivel** que ralentiza su progresión de [[experiencia-y-subida-de-nivel|PX]].
+Los **Nephilim** no recuerdan sus vidas pasadas ni forman sociedades propias: nacen en cuerpos humanos que iban a nacer sin alma, manifestando ecos de razas extintas. Debido al conflicto espiritual entre lo que aprenden y lo que ya sabían sus almas, sufren un **modificador de nivel** (también llamado ajuste de nivel) que ralentiza su progresión de [[experiencia-y-subida-de-nivel|PX]]:
 
-Para reglas de *Sentidos Agudos* y compatibilidad con [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]], verifica siempre la suma de bonificadores en [[caracteristicas-y-resistencias|Características y Resistencias]].
+- **Cómo funciona el modificador:** esos niveles virtuales no otorgan PV, PD, Presencia ni bonos de categoría. Un personaje de nivel `1` con modificador **`+2`** arranca con **`225 PX`** (el umbral de nivel `3` en la Tabla 6), por lo que requiere **`375 PX`** para subir a nivel `2`, **`550 PX`** para nivel `3` y así sucesivamente (*Los que Caminaron con Nosotros*, p. 166).
+- **Legados de Sangre:** añadir uno o más [[legados-de-sangre|Legados de Sangre]] suma **`+1`** adicional al modificador de nivel (un solo `+1` total, independientemente de cuántos Legados se elijan).
+- **Razas perdidas ampliadas:** los detalles mecánicos completos de **Devah**, **Vetala** (incluyendo *Vrykolakas* y sus Nephilim) y **Tuan Dalyr** figuran en [[razas-perdidas-devah-vetala-tuan-dalyr|Razas Perdidas: Devah, Vetala y Tuan Dalyr]].
+
+Para reglas de *Sentidos Agudos* y compatibilidad con [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]], verifica siempre la suma de bonificadores en [[caracteristicas-y-resistencias|Características, Presencia y Resistencias]].
 
 :::author-faq{id="faq-raz-ebudan-orin"}:::
 :::author-faq{id="faq-raz-turak-tamano"}:::

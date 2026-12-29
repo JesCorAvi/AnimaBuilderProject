@@ -1,12 +1,12 @@
 ---
 slug: creacion-de-personajes
 title: Creación de Personajes
-aliases: [Crear personaje, PD, PDs, Puntos de Desarrollo, Nivel 0, Nivel 1, Límites de PD, Checklist ficha, Generación de características]
+aliases: [Crear personaje, PD, PDs, Puntos de Desarrollo, Nivel 0, Nivel 1, Límites de PD, Checklist ficha, Pasos de creación]
 namespace: reglas
 category: creacion
 bookTheme: core
 priority: 97
-tldr: "Un personaje de nivel 1 nace con 600 PD (400 PD en nivel 0), 3 PC base (hasta 3 desventajas) y Presencia 30. Sus primarias respetan el límite de categoría (50 % o 60 %), HA+HP/HE no superan el 50 % de los PD totales ni 50 puntos de diferencia base entre ataque y defensa, y la Proyección no supera la mitad del límite místico o psíquico."
+tldr: "Un personaje de nivel 1 nace con 600 PD (400 PD en nivel 0), 3 PC base (hasta 3 desventajas) y Presencia 30. Las primarias respetan el límite de categoría (50 % o 60 %), HA+HP/HE no superan el 50 % de los PD totales ni 50 pts de diferencia base entre ataque y defensa, y la Proyección no supera la mitad del límite místico o psíquico."
 tldrSteps:
   - "Generar las 8 características (Tipos I–IV), Apariencia y Tamaño (FUE + CON)."
   - "Elegir raza/Nephilim, categoría y gastar los PC en ventajas y desventajas (máx. 3 desventajas)."
@@ -61,40 +61,44 @@ references:
   - book: Complemento Web Vol. 3
     pages: "3"
 status: revisado
-lot: B
+lot: R1
 ---
-
-## Métodos de generación de características
-
-El DJ acuerda el método para las 8 [[caracteristicas-y-resistencias|características primarias]]:
-
-| Método | Procedimiento | Perfil resultante |
-| --- | --- | --- |
-| **Tipo I** *(recomendado)* | Tirar `8d10`, repetir `1–3` y cambiar la menor por un `9`; repartir libremente. | Héroes excepcionales equilibrados. |
-| **Tipo II** | Tirar `2d10` ocho veces, quedarse el dado mayor de cada par y repartir. | Media alta con posibles puntos débiles. |
-| **Tipo III** | Tirar `8d10` en orden estricto, aceptando todo resultado. | Personas comunes sin optimizar. |
-| **Tipo IV** | Tirar `7d10`, sumar (entre `7` y `70`) y repartir sin pasar de `10`. | Total control táctico de puntos. |
-
-Tras repartirlas, calcula **Apariencia** (`1d10` o elección, tope `10`), **Tamaño** (`FUE + CON`, `-1` opcional para mujeres), **Tipo de Movimiento** (`AGI`) y **[[cansancio-y-recuperacion|Cansancio]]** (`CON`).
 
 ## Orden oficial de creación (10 pasos)
 
-1. Generar y anotar las [[caracteristicas-y-resistencias|características primarias]], bonos y capacidades físicas.
-2. Elegir [[razas-y-nephilim|raza o Nephilim]] (ajuste de nivel si aplica).
-3. Elegir [[categorias-y-arquetipos|categoría y arquetipo]].
-4. Gastar los `3 PC` base (y hasta `3` desventajas) en [[ventajas-desventajas-y-legados|ventajas, desventajas y Legados]].
-5. Invertir `PD` en **habilidades primarias** (combate, místicas o psíquicas) respetando límites.
+El proceso completo de *Core Exxet* (p. 25) sirve como índice maestro hacia cada subsistema de creación:
+
+1. Generar y anotar las 8 características con sus bonos, Apariencia, Tamaño, Tipo de Movimiento y Cansancio (ver [[generacion-de-caracteristicas-y-limites-humanos|Generación de Características y Límites Humanos]] y [[caracteristicas-y-resistencias|Características, Presencia y Resistencias]]).
+2. Elegir [[razas-y-nephilim|raza o Nephilim]] (o alguna de las [[razas-perdidas-devah-vetala-tuan-dalyr|razas perdidas: Devah, Vetala y Tuan Dalyr]]) y anotar su ajuste de nivel.
+3. Elegir [[categorias-y-arquetipos|categoría y arquetipo]] (o personalizar con PC antes de considerar [[creacion-de-nuevas-categorias|nuevas categorías]]).
+4. Gastar los `3 PC` base (y hasta `3` desventajas) en [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]], [[ventajas-de-arcana-y-dominus|Ventajas de Arcana y Dominus]] y [[legados-de-sangre|Legados de Sangre]].
+5. Invertir `PD` en **habilidades primarias** (combate, místicas o psíquicas) respetando límites de categoría.
 6. Invertir `PD` en [[habilidades-secundarias-y-dificultades|habilidades secundarias]] (sin tope de porcentaje; coste `1–3 PD/pto`; mínimo base `5` al aprender una nueva) y múltiplos de PV.
-7. Asignar la **Mejora Natural** (`+10` a 5 secundarias distintas + 1 bono físico + 1 bono psíquico; tope combinado **`+100`**).
-8. Sumar los **bonos de categoría** (en combate tienen tope de **`+50`**; en el resto no tienen límite).
-9. Calcular **PV** (`Tabla 4 + bono cat. + múltiplos`), **[[iniciativa|Turno base]]** (`20 + bono DES + bono AGI + bono cat. + arma/armadura`) y **[[raices-culturales-y-economia|equipo inicial y raíces culturales]]**.
+7. Asignar la **Mejora Natural** (`+10` a 5 secundarias distintas + 1 bono físico + 1 bono psíquico; tope combinado **`+100`** en la casilla de BONO).
+8. Sumar los **bonos de categoría** (tope **`+50`** en combate; sin tope en el resto).
+9. Calcular **PV** (`Tabla 4 + bono cat. + múltiplos`), **[[iniciativa|Turno base]]** (`20 + bono DES + bono AGI + bono cat. + arma/armadura`) y equipo inicial (ver [[raices-culturales-y-economia|Raíces Culturales y Economía]] y [[valores-monetarios-y-divisas-de-gaia|Valores Monetarios y Divisas de Gaïa]]).
 10. Calcular **Presencia** (`PD / 20`, `30` en nivel 1) y las 5 **[[caracteristicas-y-resistencias|Resistencias]]**.
 
-## Nivel Cero y límites de PD
+## Límites obligatorios de inversión de PD
 
-- **Nivel 0:** usa **`400 PD`**, **no** suma bonos de categoría (solo Mejora Natural) y asciende a nivel 1 cuando el DJ lo considere apropiado narrativamente, sin coste fijo de [[experiencia-y-subida-de-nivel|PX]].
-- **Costes de subida en primarias:** `Zeón` sube de `5` en `5` por cada bloque de coste; `HA/HP/HE` y demás habilidades `1d100` suben `1` punto por coste (`1–3 PD`).
-- **Tope de `HA`/`HD`:** máximo `50 %` de `PD` totales y diferencia base `≤ 50` entre `HA` y `HD`. Quien invierte solo en ataque *o* solo en defensa se limita al `25 %` de `PD` totales pero ignora la brecha de `50`.
+| Concepto | Regla oficial | Nivel 1 (`600 PD`) | Nivel 2 (`700 PD`) |
+| --- | --- | --- | --- |
+| **Rama primaria (Límite cat.)** | `50 %` o `60 %` de los PD totales según categoría | `300` o `360 PD` | `350` o `420 PD` |
+| **HA + Defensa (HP o HE)** | Máximo `50 %` de los PD totales (combate) | `300 PD` | `350 PD` |
+| **Brecha base HA vs HD** | Diferencia de puntos comprados `≤ 50` | `80 HA` → máx. `130 HD` | `100 HA` → máx. `150 HD` |
+| **Solo Ataque o solo Defensa** | Máx. `25 %` de los PD totales; **ignora** brecha `50` | `150 PD` | `175 PD` |
+| **Proyección mágica o psíquica** | Mitad del límite místico o psíquico | `150` o `180 PD` | `175` o `210 PD` |
+| **Zeón comprado** | `+5 Zeón` por cada bloque de coste de categoría | Varía por cat. | Varía por cat. |
+| **Habilidades `1d100`** | `+1 pto` por cada bloque de coste (`1–3 PD`) | `10–300 pts` | Sigue acumulando |
+
+- **Múltiplos de PV:** no consumen el tope de habilidades primarias (se computan como habilidad especial); cada múltiplo suma tantos PV como la `CON`.
+- **Habilidades secundarias:** no tienen tope porcentual y pueden recibir todo el PD restante.
+- **Nivel 0:** las campañas de iniciación arrancan con `400 PD` sin bonos de categoría; ver [[personajes-de-nivel-cero|Personajes de Nivel Cero]].
+- **Progresión posterior:** el reparto de los `+100 PD` por nivel y la subida en niveles pares se detallan en [[experiencia-y-subida-de-nivel|Experiencia y Subida de Nivel]].
+
+## Regla de interpretación y trasfondo
+
+Antes de distribuir cifras, *Core Exxet* (pp. 10, 35) subraya que Anima no emplea alineamientos rígidos: el jugador define **personalidad**, **ética**, **modus operandi** y **origen** como punto de partida coherente antes de elegir categoría o ventajas.
 
 :::author-faq{id="faq-crea-gnosis-pd"}:::
 :::author-faq{id="faq-crea-cambios-core"}:::

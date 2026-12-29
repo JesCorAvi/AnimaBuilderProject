@@ -1,14 +1,14 @@
 ---
 slug: ventajas-desventajas-y-legados
 title: Ventajas, Desventajas y Legados de Sangre
-aliases: [PC, PCs, Puntos de Creación, Ventajas, Desventajas, Legado de Sangre, Legados, Sangre Antigua, Don, Don Incompleto, Sentidos Agudos, Aprendizaje Innato]
+aliases: [PC, PCs, Puntos de Creación, Ventajas, Desventajas, Don, Don Incompleto, Sentidos Agudos, Aprendizaje Innato, Apto en una materia]
 namespace: reglas
 category: creacion
 bookTheme: dominus
 priority: 96
 tldr: "Todo personaje parte con 3 PC para adquirir ventajas (comunes, con Don, psíquicas, de trasfondo o Legados de Sangre) y puede tomar hasta 3 desventajas para sumar PC adicionales. Salvo indicación expresa, cada ventaja o desventaja solo puede elegirse una vez."
 tldrSteps:
-  - "Partir con 3 PC base (los niveles pares posteriores al 15 también pueden seguir otorgando PC)."
+  - "Partir con 3 PC base (los niveles pares posteriores al 15 continúan otorgando PC si se usa la regla de Liberalización)."
   - "Elegir hasta un máximo de 3 desventajas compatibles para ganar PC adicionales."
   - "Revisar requisitos e incompatibilidades (p. ej. no repetir tirada con generación Tipo IV, tope FUE física en +1 característica)."
 quickTable:
@@ -63,8 +63,11 @@ references:
     pages: "17–24"
     section: "Puntos de Creación, Ventajas y Desventajas"
   - book: Dominus Exxet
-    pages: "74–81"
-    section: "Capítulo 6: Legados de Sangre"
+    pages: "16–17, 74–81"
+    section: "Nuevas Ventajas y Legados de Sangre"
+  - book: Arcana Exxet
+    pages: "11"
+    section: "Nuevas Ventajas místicas"
   - book: Complemento Web Vol. 3
     pages: "2–4"
   - book: Compilación de los Foros
@@ -75,7 +78,7 @@ catalogRefs:
   - advantages
   - blood-legacies
 status: revisado
-lot: B
+lot: R1
 ---
 
 ## Categorías de ventajas y desventajas
@@ -84,16 +87,16 @@ lot: B
 - **Con Don:** requieren *Don* (o *Don Incompleto*), modifican Zeón, `ACT`, regeneración mágica o vías (ver [[fundamentos-de-la-magia|Fundamentos de la Magia]] y [[vias-de-magia-y-subvias|Vías de Magia y Sub-vías]]).
 - **Psíquicas:** requieren acceso psíquico (`CV`, potencial, recuperación de `CV`, concentración pasiva, desequilibrio psíquico; ver [[fundamentos-psiquicos|Fundamentos Psíquicos]]).
 - **Trasfondo:** posición social, riquezas, contactos, [[fundamentos-de-artefactos|artefactos]] (y [[reliquias-maldiciones-y-complementos|maldiciones]]), organización y sincronía con [[elan-y-dones|Elan, Beryls y Shajads]].
-- **Legados de Sangre (*Dominus Exxet*, pp. 74–81):** linajes ancestrales como *Sangre de Aeon*, *Orochi*, *Uroboros*, *Sangre Eterna*, *Grandes Bestias*, *El Dragón* o *Sangre Antigua* (que desbloquean poderes y algunos Ars Magnus específicos).
+- **Ampliaciones de *Arcana Exxet* y *Dominus Exxet*:** las `7` ventajas místicas y `10` ventajas de Ki/Némesis (además de *Invocadores* y *Múltiplos de Regeneración Zeónica*) están desglosadas en [[ventajas-de-arcana-y-dominus|Ventajas de Arcana Exxet y Dominus Exxet]].
+- **Legados de Sangre y Sangre Antigua:** las mecánicas completas de los `27` registros de *Dominus Exxet* (pp. 74–81) más *Sangre Antigua* (*Gaïa Vol. I*, p. 284) y *Sangre de Lim Sidhe* (*Foros*, pp. 32–33) están desarrolladas en [[legados-de-sangre|Legados de Sangre]].
 
-Consulta los límites de subida de característica en [[caracteristicas-y-resistencias|Características y Resistencias]] y el flujo completo en [[creacion-de-personajes|Creación de Personajes]].
+Consulta los límites de subida de característica en [[generacion-de-caracteristicas-y-limites-humanos|Generación de Características y Límites Humanos]] y el flujo completo en [[creacion-de-personajes|Creación de Personajes]].
 
 :::author-faq{id="faq-vent-don-incompleto"}:::
 :::author-faq{id="faq-vent-vulnerable-dolor"}:::
 :::author-faq{id="faq-vent-erratas-core"}:::
 :::author-faq{id="faq-vent-pc-niveles-altos"}:::
 
-## Catálogos oficiales en vivo (advantages.json)
+## Catálogo oficial en vivo (advantages.json)
 
-:::catalog{type="blood-legacies" title="Los 27 Legados de Sangre oficiales" limit="30"}:::
 :::catalog{type="advantages" filter="comunes" title="Muestra de ventajas comunes (292 entradas en el selector de ficha)" limit="18"}:::
