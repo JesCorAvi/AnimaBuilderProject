@@ -7,27 +7,27 @@ category: personajes
 bookTheme: dominus
 coverage: mencion
 priority: 47
-tldr: "Personaje canónico mencionado en Dominus Exxet (p. 104)."
+tldr: "Combatiente oficial ilustrada en Dominus Exxet (p. 102) ejecutando el Ars Magnus Sagittarius (objetos arrojadizos); sin biografía extensa publicada."
 infobox:
   tipo: "Personaje oficial"
   subsistema: "Gaïa"
   afiliacion: "Gaïa"
   libroPrincipal:
     book: "Dominus Exxet"
-    pages: "104"
-    section: "Kristen"
-  terminosClave: ["Kristen", "Gaïa"]
+    pages: "102"
+    section: "Ars Magnus — Sagittarius"
+  terminosClave: ["Kristen", "Sagittarius", "Ars Magnus"]
   raza: "Humano"
 references:
   - book: "Dominus Exxet"
-    pages: "104"
-    section: "Kristen"
+    pages: "102"
+    section: "Sagittarius (ilustración)"
 hasStatblock: true
 statblockRef: kristen
 status: revisado
-lot: G6A
+lot: E4B
 ---
 
-**Kristen** aparece referenciada de forma oficial en *Dominus Exxet* (p. 104).
+**Kristen** aparece de forma oficial en *Dominus Exxet* (p. 102), ilustrando el [[ars-magnus|Ars Magnus]] **Sagittarius** (lanzamiento de objetos arrojadizos como proyectiles de daño base `50` y cadencia `100`). No cuenta con biografía extensa en los manuales de trasfondo indexados.
 
-*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.
+*Anexo estadístico:* la pestaña *Anexo: Ficha de Combate* recoge únicamente una **conversión fan-made no oficial** (no incluida en la revisión de *Compilación de los Foros*, pp. 12–14).

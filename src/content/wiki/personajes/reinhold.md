@@ -7,7 +7,7 @@ category: personajes
 bookTheme: dominus
 coverage: mencion
 priority: 47
-tldr: "Personaje canónico del universo de Anima valorado positivamente por el autor en Compilación de los Foros (p. 13)."
+tldr: "Personaje oficial de Anima cuya conversión fan-made fue calificada de «estupenda» por el autor en Compilación de los Foros (p. 13), con diferencias mínimas en secundarias."
 infobox:
   tipo: "Personaje oficial"
   subsistema: "Gaïa"
@@ -15,19 +15,28 @@ infobox:
   libroPrincipal:
     book: "Compilación de los Foros"
     pages: "13"
-    section: "Reinhold"
+    section: "Dramatis Personae Vol. II — Reinhold"
   terminosClave: ["Reinhold", "Gaïa"]
   raza: "Humano"
 references:
   - book: "Compilación de los Foros"
     pages: "13"
-    section: "Reinhold"
+    section: "Dramatis Personae Vol. II — Reinhold"
+authorFaqs:
+  - id: reinhold-canon-vs-fanmade
+    question: "¿Qué opina el autor sobre la conversión fan-made de Reinhold?"
+    summary: "La considera una «estupenda conversión» en general; solo sus habilidades secundarias difieren mínimamente respecto al concepto original."
+    sourceRef: "Compilación de los Foros, p. 13"
+    sourceType: foros
+    impact: matiza
 hasStatblock: true
 statblockRef: reinhold
 status: revisado
-lot: G6A
+lot: E4B
 ---
 
-**Reinhold** es un combatiente canónico de *Anima: Beyond Fantasy* cuya fidelidad conceptual en conversión fan-made fue avalada por el autor en *Compilación de los Foros* (p. 13).
+**Reinhold** es un personaje canónico de *Anima: Beyond Fantasy* evaluado en *Compilación de los Foros* (p. 13), sin entrada biográfica extensa en los manuales de trasfondo indexados (`Gaïa Vol. I–II`, *Core Exxet*).
 
-*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.
+:::author-faq{id="reinhold-canon-vs-fanmade"}:::
+
+*Anexo estadístico:* la pestaña *Anexo: Ficha de Combate* recoge únicamente una **conversión fan-made no oficial** avalada en términos generales por el autor.

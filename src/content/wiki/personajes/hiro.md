@@ -7,27 +7,39 @@ category: personajes
 bookTheme: dominus
 coverage: mencion
 priority: 46
-tldr: "Personaje canónico originado en Anima Tactics sin arcano asignado oficialmente, según declaraciones del autor."
+tldr: "Personaje oficial originario de Anima Tactics sin ficha oficial de rol ni arcano asignado; el autor valoró muy positivamente la conversión fan-made."
 infobox:
-  tipo: "Personaje oficial"
+  tipo: "Personaje oficial (Anima Tactics)"
   subsistema: "Gaïa"
   afiliacion: "Gaïa"
   libroPrincipal:
     book: "Compilación de los Foros"
     pages: "13"
-    section: "Hiro"
-  terminosClave: ["Hiro", "Gaïa"]
+    section: "Dramatis Personae Vol. II — Hiro"
+  terminosClave: ["Hiro", "Anima Tactics"]
   raza: "Humano"
 references:
   - book: "Compilación de los Foros"
     pages: "13"
-    section: "Hiro"
+    section: "Dramatis Personae Vol. II — Hiro"
+  - book: "El Círculo de Bardos"
+    pages: "L2348"
+    section: "Cuervos y Arcano del Mundo"
+authorFaqs:
+  - id: hiro-canon-vs-fanmade
+    question: "¿Tiene Hiro ficha oficial en Anima: Beyond Fantasy o arcano en los Cuervos?"
+    summary: "El autor admite que nunca redactó la ficha de Hiro para el juego de rol (solo para Anima Tactics) y confirma que no tiene arcano asignado. Elogió abiertamente la conversión fan-made."
+    sourceRef: "Compilación de los Foros, p. 13; El Círculo de Bardos, L2348"
+    sourceType: foros
+    impact: aclara
 hasStatblock: true
 statblockRef: hiro
 status: revisado
-lot: G6A
+lot: E4B
 ---
 
-**Hiro** procede de *Anima Tactics* y carece de ficha oficial de rol y de arcano designado (*Compilación de los Foros*, p. 13; *El Círculo de Bardos*).
+**Hiro** procede de *Anima Tactics* y carece tanto de ficha oficial para *Anima: Beyond Fantasy* como de arcano asignado (*Compilación de los Foros*, p. 13; *El Círculo de Bardos*, L2348).
 
-*Anexo estadístico:* este perfil incluye una **conversión fan-made no oficial** en la pestaña *Anexo: Ficha de Combate*, acompañada de la valoración oficial del autor.
+:::author-faq{id="hiro-canon-vs-fanmade"}:::
+
+*Anexo estadístico:* la pestaña *Anexo: Ficha de Combate* recoge únicamente una **conversión fan-made no oficial** celebrada por el autor.
