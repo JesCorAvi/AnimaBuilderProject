@@ -5,17 +5,18 @@ aliases: ["Los Grandes Lagos"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Los Grandes Lagos (Accidentes geográficos relevantes). Al oeste del principado se encuentra la gran extensión de terreno conocida como los Grandes Lagos."
+tldr: "Zona recreativa de lujo al oeste de Gabriel, escenario de una guerra secreta entre comercios rivales que irrita cada vez más a los espíritus de la Vigilia."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Oeste de Gabriel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "149"
     section: "Los Grandes Lagos"
-  terminosClave: ["Los Grandes Lagos", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Los Grandes Lagos", "Gabriel", "Balnearios", "Vigilia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "149"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7E
 ---
 
-**Los Grandes Lagos** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 149).
+**Los Grandes Lagos** designan una amplia zona de estanques azules, cascadas y paisajes naturales situada al oeste de [[gabriel|Gabriel]].
 
-Al oeste del principado se encuentra la gran extensión de terreno conocida como los Grandes Lagos.
+## Recreo aristocrático y pugna oculta
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El entorno se ha convertido en destino de descanso para la alta sociedad gabrielense, rodeado de hoteles lujosos, locales de ocio y un par de balnearios de renombre. Los tranquilos paseos en barca sobre estanques poblados de cisnes figuran entre sus principales atractivos.
+
+Bajo esa calma aparente, sin embargo, los comercios locales libran una **guerra secreta** por el dominio económico de la zona en la que valen incendios y asesinatos; muchos negocios contratan mercenarios a precios desorbitados como guardias o para sabotear a sus competidores. Esta violencia creciente irrita profundamente a los **espíritus de la Vigilia** de los lagos, que durante milenios conocieron el lugar como un refugio pacífico.

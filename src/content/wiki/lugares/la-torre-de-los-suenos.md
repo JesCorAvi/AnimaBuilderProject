@@ -5,17 +5,19 @@ aliases: ["La Torre de los Sueños"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "La Torre de los Sueños (Lugares de interés). (Torre, sin habitantes conocidos). Para los que desconozcan esta región, puede resultar muy extraño encontrar una pequeña torre en mitad del desierto; y no les…"
+tldr: "Torre de cuatro plantas casi sin ventanas en mitad del desierto de Salazar, ligada a un brujo devorado por un Djinn de pesadilla y a visiones recurrentes de personas atrapadas."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Torre abandonada"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Desierto de Salazar"
+  poblacion: "Sin habitantes conocidos"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "193"
     section: "La Torre de los Sueños"
-  terminosClave: ["La Torre de los Sueños", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["La Torre de los Sueños", "Salazar", "Djinn", "Pesadillas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "193"
@@ -24,8 +26,10 @@ status: revisado
 lot: G7E
 ---
 
-**La Torre de los Sueños** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 193).
+**La Torre de los Sueños** es una pequeña edificación aislada en pleno [[desierto-de-salazar|desierto de Salazar]], levantada en piedra y ladrillos de barro con unas **cuatro plantas**. Carece de ventanas salvo un minúsculo agujero del tamaño de un puño en el último piso.
 
-(Torre, sin habitantes conocidos). Para los que desconozcan esta región, puede resultar muy extraño encontrar una pequeña torre en mitad del desierto; y no les faltaría razón, pues la Torre de los Sueños es un lugar…
+## Interior y leyenda
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su interior alberga decenas de diminutas estancias —ni siquiera llegan a dos metros cuadrados— y, en la última planta, una amplia sala cuadrada con las paredes pintadas completamente de negro. Las tribus de [[salazar|Salazar]] evitan acercarse, tanto por desinterés como por temor.
+
+Según una vieja leyenda, hace siglos la erigió un brujo ansioso por contemplar los sueños ajenos; durante un experimento, un **Djinn** emergió de una pesadilla y lo devoró en cuerpo y alma. La mayoría de quienes pasan la noche en ella sufren sueños pesados y oscuros, con una pesadilla recurrente: ver decenas de personas encerradas en los pequeños cuartos destrozándose los dedos al intentar salir.

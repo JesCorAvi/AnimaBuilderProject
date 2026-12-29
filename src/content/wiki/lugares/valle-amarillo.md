@@ -1,21 +1,22 @@
 ---
 slug: valle-amarillo
 title: "Valle Amarillo"
-aliases: ["Valle Amarillo"]
+aliases: ["Valle Amarillo", "Flammergger"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Valle Amarillo (Accidentes geográficos relevantes). Este lugar, un pequeño valle de escasos kilómetros cuadrados, recibe su nombre por la gran cantidad de azufre que emana de varias fumarolas repartidas por…"
+tldr: "Pequeño valle sulfuroso de Galgados codiciado por la fabricación de pólvora, en cuyas profundidades yace encadenado el señor elemental del fuego Flammergger."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Galgados"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "73"
     section: "Valle Amarillo"
-  terminosClave: ["Valle Amarillo", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Valle Amarillo", "Galgados", "Azufre", "Pólvora", "Flammergger"]
 references:
   - book: "Gaïa Vol. I"
     pages: "73"
@@ -24,8 +25,12 @@ status: revisado
 lot: G7G
 ---
 
-**Valle Amarillo** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 73).
+El **Valle Amarillo** es una pequeña cuenca de pocos kilómetros cuadrados en [[galgados|Galgados]] que debe su nombre al intenso **azufre** expulsado por sus fumarolas. Ninguna fauna sobrevive en él y permanecer demasiado tiempo provoca intoxicación.
 
-Este lugar, un pequeño valle de escasos kilómetros cuadrados, recibe su nombre por la gran cantidad de azufre que emana de varias fumarolas repartidas por toda la zona.
+## Recurso estratégico
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Ignorado durante siglos por carecer de utilidad práctica, tras el descubrimiento de la **pólvora** ha empezado a atraer mercaderes deseosos de extraer grandes cantidades de azufre (también suministrado a armerías como la de [[nikoleva|Nikoleva]]).
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Bajo el valle permanece encadenado un poderoso señor elemental del fuego llamado **Flammergger**, atado a la tierra mediante un sistema de rocas cuyo núcleo es un **cristal de roca** de valor desorbitado. Retirarlo o destruirlo liberaría inevitablemente al elemental.
+:::

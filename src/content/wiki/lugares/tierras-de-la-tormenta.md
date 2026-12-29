@@ -5,17 +5,18 @@ aliases: ["Tierras de la Tormenta"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Tierras de la Tormenta (Accidentes geográficos relevantes). Los abelenses hablan con respeto y misterio de una amplia extensión de terreno situada en la parte sur de la Pradera Eterna, aquella a la que…"
+tldr: "Llanura seca al sur de la Pradera Eterna azotada perpetuamente por rayos sin lluvia, causada por un sistema de control climático averiado de Sólomon."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Sur de la Pradera Eterna (Abel)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "43"
     section: "Tierras de la Tormenta"
-  terminosClave: ["Tierras de la Tormenta", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Tierras de la Tormenta", "Pradera Eterna", "Kanon", "Togarini", "Sólomon", "Monolitos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "43"
@@ -24,8 +25,12 @@ status: revisado
 lot: G7G
 ---
 
-**Tierras de la Tormenta** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 43).
+Las **Tierras de la Tormenta** forman una vasta llanura salpicada de colinas en la parte meridional de la **Pradera Eterna**, en [[abel|Abel]], venerada con respeto y misterio por los abelenses. Una densa capa de nubes negras oculta perpetuamente el cielo, pero hace siglos que no cae ni una gota de lluvia: la tierra está seca y marchita mientras rayos constantes iluminan el firmamento, concentrándose sobre los mismos **monolitos metálicos** repartidos por toda la pradera.
 
-Los abelenses hablan con respeto y misterio de una amplia extensión de terreno situada en la parte sur de la Pradera Eterna, aquella a la que llaman las Tierras de la Tormenta.
+## Rutas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Aunque ofrecería una vía directa hacia [[kanon|Kanon]] y [[togarini|Togarini]], muchos viajeros y mercaderes la evitan por temor a los rayos perdidos, que ya se han cobrado varias víctimas.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+La tormenta seca no es natural: la provoca el fallo de uno de los **sistemas de control climático de Sólomon**, averiado desde hace más de mil años. Las descargas que golpean los monolitos recargan continuamente el mecanismo, por lo que podría seguir operando indefinidamente.
+:::

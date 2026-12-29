@@ -1,21 +1,22 @@
 ---
 slug: lagunas-de-merle
 title: "Lagunas de Merle"
-aliases: ["Lagunas de Merle"]
+aliases: ["Lagunas de Merle", "Bajío de Merle"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Lagunas de Merle (Accidentes geográficos relevantes). Al sur de Ascani y de los Llanos Santos hay una suave aunque extensa hondonada en el terreno, conocida como Bajío de Merle, donde se encuentran unas…"
+tldr: "Conjunto de lagunas limpias y poco profundas en el Bajío de Merle, al sur de Ascani (Bellafonte), cuyo caudal cambiante sirve de indicador natural de lluvias y sequías."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Sur de Ascani y los Llanos Santos (Bellafonte)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "106"
     section: "Lagunas de Merle"
-  terminosClave: ["Lagunas de Merle", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Lagunas de Merle", "Bajío de Merle", "Ascani", "Llanos Santos", "Bellafonte"]
 references:
   - book: "Gaïa Vol. I"
     pages: "106"
@@ -24,8 +25,12 @@ status: revisado
 lot: G7E
 ---
 
-**Lagunas de Merle** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 106).
+Las **Lagunas de Merle** ocupan una extensa depresión conocida como el **Bajío de Merle**, al sur de [[ascani|Ascani]] y de los Llanos Santos, en [[bellafonte|Bellafonte]].
 
-Al sur de Ascani y de los Llanos Santos hay una suave aunque extensa hondonada en el terreno, conocida como Bajío de Merle, donde se encuentran unas grandes lagunas.
+## Hidrología y pronóstico climático
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Resguardadas del viento por la propia depresión, son aguas limpias y calmadas de poca profundidad sobre un fondo poroso que facilita la filtración y la evaporación. En consecuencia, su nivel varía drásticamente a lo largo del año y actúa como indicador natural de las precipitaciones: si bajan demasiado, la región se prepara para sequía; con lluvias intensas, crecen hasta llegar a unirse entre sí.
+
+## Población
+
+Numerosos pescadores habitan las orillas en cabañas y granjas dispersas sin formar una verdadera ciudad. Al sur de la laguna mayor se levanta una aldea de apenas un centenar de casas que sirve de punto de reunión del condado y residencia de la familia noble local.

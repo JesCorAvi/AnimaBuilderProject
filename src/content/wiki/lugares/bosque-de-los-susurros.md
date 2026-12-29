@@ -5,17 +5,18 @@ aliases: ["Bosque de los susurros"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Bosque de los susurros (Accidentes geográficos relevantes). El Bosque de los Susurros fue el lugar en el que se desencadenó el mayor de los conflictos entre los espíritus y los clanes de Alberia."
+tldr: "Escenario de la gran batalla entre espíritus y clanes de Alberia; el viento parece arrastrar voces y los Lillium celebran un ritual cada veintisiete años para calmar la Vigilia."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Alberia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "67"
     section: "Bosque de los susurros"
-  terminosClave: ["Bosque de los susurros", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de los susurros", "Alberia", "Lillium", "Vigilia", "Muérdago"]
 references:
   - book: "Gaïa Vol. I"
     pages: "67"
@@ -24,8 +25,12 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque de los susurros** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 67).
+El **Bosque de los susurros** fue el escenario del mayor enfrentamiento entre los espíritus y los clanes de [[alberia|Alberia]]. Miles de combatientes murieron en su espesura, dejando una profunda cicatriz en la **Vigilia** (véase [[cosmologia-y-la-vigilia|Cosmología y la Vigilia]]). Su nombre procede de los sonidos del viento entre los árboles, a veces confundidos con palabras.
 
-El Bosque de los Susurros fue el lugar en el que se desencadenó el mayor de los conflictos entre los espíritus y los clanes de Alberia.
+## Costumbres y peligros
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Una antigua tradición de los [[lillium|Lillium]] ordena que quien ose cruzar el bosque lleve **hojas de muérdago en la solapa** como señal de respeto hacia los caídos, para que descansen y velen por el viajero. Al mismo tiempo, resulta vital evitar **derramar sangre o desprender su olor**, pues podría despertar a espectros voraces que aún se creen en guerra y buscan devorar carne.
+
+## El ritual de los Lillium
+
+Una vez cada **veintisiete años**, los [[lillium|Lillium]] celebran un ritual en el corazón del bosque en honor de los caídos. En realidad, esa ceremonia mantiene apaciguados a los espectros de la Vigilia e impide que interfieran en el mundo físico.
