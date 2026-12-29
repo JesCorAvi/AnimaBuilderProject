@@ -1,33 +1,37 @@
 ---
 slug: misha
-title: "Misha"
-aliases: ["Misha"]
+title: "Misha Mashen'ka"
+aliases: ["Misha", "Misha Mashen'ka", "Príncipe Misha"]
 namespace: lore
 category: personajes
 bookTheme: core
 coverage: breve
-priority: 44
-tldr: "Misha (Paladín Nv 5, ♂). Misha un hombre excepcionalmente patriótico y con gran ansia de poder."
+priority: 49
+tldr: "Príncipe gobernante de Manterra (Paladín Nv 5) y hermano de Mijhail Mashen'ka. Patriótico y ambicioso, aspira a independizar Manterra de Abel y forjar un nuevo imperio sobre Eurakia."
 infobox:
-  tipo: "PNJ oficial (Paladín Nv 5)"
-  subsistema: "Gaïa Vol. II"
-  raza: "Humano"
-  nivel: "5"
+  tipo: "Príncipe gobernante"
+  subsistema: "Manterra (Eurakia)"
+  afiliacion: "Manterra (Casa Mashen'ka)"
   libroPrincipal:
     book: "Gaïa Vol. II"
-    pages: "22"
-    section: "Misha"
-  terminosClave: ["Misha", "Gaïa Vol. II", "Paladín Nv 5"]
+    pages: "22, 25"
+    section: "Magda / Mijhail Mashen'ka"
+  terminosClave: ["Misha Mashen'ka", "Manterra", "Magda", "Mijhail", "Eurakia"]
+  origen: "Manterra"
+  tituloCargo: "Príncipe de Manterra"
+  raza: "Humano"
+  nivel: "5 (Paladín)"
 references:
   - book: "Gaïa Vol. II"
-    pages: "22"
-    section: "Misha"
+    pages: "22, 25"
+    section: "Magda / Mijhail Mashen'ka"
 status: revisado
-lot: G6E
+lot: E4B2
 ---
 
-**Misha** (*Paladín Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 22).
+**Misha Mashen'ka** (*Paladín Nv 5, ♂*) es el príncipe gobernante de **[[manterra|Manterra]]** desde la metrópolis de *Magda* y el hermano menor (criado en Manterra junto a su padre *Ibor*) del Señor de la Guerra [[mijhail|Mijhail Mashen'ka]] (*Gaïa Vol. II*, pp. 22, 25).
 
-Misha un hombre excepcionalmente patriótico y con gran ansia de poder.
+## Ambiciones y conflicto fraternal
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Sueño imperial:** excepcionalmente patriótico y ambicioso, no se conforma con independizar Manterra de [[abel|Abel]]: aspira a extender su influencia por todo *Eurakia* y erigir un nuevo imperio sobre el Nuevo Continente.
+- **Tensión con [[mijhail|Mijhail]]:** desea hacerse con el poder militar de su hermano, ya sea atrayéndolo a su causa o, de ser necesario, mediante métodos mucho más siniestros. Mijhail —uno de los poquísimos seres hacia quienes conserva un lazo emocional— observa sus ambiciones con seria preocupación (*Gaïa Vol. II*, pp. 22, 25).
