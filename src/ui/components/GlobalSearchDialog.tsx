@@ -30,7 +30,8 @@ import { loadShopCatalog } from '@/data/shop';
 import {
   loadWikiManifest,
   loadWikiQuickTables,
-  loadWikiSearchIndex,
+  loadWikiSearchIndexLore,
+  loadWikiSearchIndexReglas,
 } from '@/data/wiki/generated/loader';
 import { listHomebrewCreatures } from '@/db/charactersDb';
 import {
@@ -306,11 +307,13 @@ export function GlobalSearchDialog({
   const [cursor, setCursor] = React.useState(0);
   const [pinWarning, setPinWarning] = React.useState<string | null>(null);
 
-  // Estado lazy de Wiki (manifest + índice MiniSearch + quickTables bajo demanda)
+  // Estado lazy de Wiki (manifest + índice reglas prioritario + índice lore diferido + quickTables)
   const [wikiManifest, setWikiManifest] = React.useState<WikiManifest | null>(null);
   const [wikiIndex, setWikiIndex] = React.useState<MiniSearch<WikiArticleSearchDoc> | null>(null);
+  const [wikiLoreIndex, setWikiLoreIndex] = React.useState<MiniSearch<WikiArticleSearchDoc> | null>(null);
   const [wikiQuickTables, setWikiQuickTables] = React.useState<Record<string, WikiQuickTable>>({});
   const loadedWikiRef = React.useRef(false);
+  const loadedWikiLoreRef = React.useRef(false);
 
   // Estado lazy de catálogos dinámicos (bestiario + homebrew + tienda)
   const [allCatalogItems, setAllCatalogItems] = React.useState<CatalogSearchItem[]>(() => getStaticCatalogItems().items);
@@ -329,10 +332,10 @@ export function GlobalSearchDialog({
     setPinWarning(null);
     setTimeout(() => inputRef.current?.focus(), 20);
 
-    // 1) Cargar manifest + índice MiniSearch + quickTables de la Wiki (lazy)
+    // 1) Cargar manifest + índice reglas (rápido) + quickTables; índice lore en paralelo sin bloquear reglas
     if (!loadedWikiRef.current) {
       loadedWikiRef.current = true;
-      void Promise.all([loadWikiManifest(), loadWikiSearchIndex(), loadWikiQuickTables()])
+      void Promise.all([loadWikiManifest(), loadWikiSearchIndexReglas(), loadWikiQuickTables()])
         .then(([manifest, idx, quickTables]) => {
           setWikiManifest(manifest);
           setWikiIndex(idx);
@@ -340,6 +343,16 @@ export function GlobalSearchDialog({
         })
         .catch(() => {
           loadedWikiRef.current = false;
+        });
+    }
+    if (!loadedWikiLoreRef.current) {
+      loadedWikiLoreRef.current = true;
+      void loadWikiSearchIndexLore()
+        .then((loreIdx) => {
+          setWikiLoreIndex(loreIdx);
+        })
+        .catch(() => {
+          loadedWikiLoreRef.current = false;
         });
     }
 
@@ -450,6 +463,7 @@ export function GlobalSearchDialog({
         scope,
         facet,
         articleIndex: wikiIndex,
+        loreArticleIndex: wikiLoreIndex,
         articlePreviews: wikiManifest?.previews ?? {},
         quickTables: wikiQuickTables,
         catalogIndex,
@@ -457,7 +471,7 @@ export function GlobalSearchDialog({
         allCatalogItems,
         limit: 60,
       }),
-    [query, scope, facet, wikiIndex, wikiManifest, wikiQuickTables, catalogIndex, catalogById, allCatalogItems],
+    [query, scope, facet, wikiIndex, wikiLoreIndex, wikiManifest, wikiQuickTables, catalogIndex, catalogById, allCatalogItems],
   );
 
   const safeCursor = Math.min(cursor, Math.max(0, results.length - 1));

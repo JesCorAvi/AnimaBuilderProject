@@ -140,8 +140,11 @@ let quickTablesPromise: Promise<WikiQuickTablesMap> | null = null;
 let backlinksCache: WikiBacklinksMap | null = null;
 let backlinksPromise: Promise<WikiBacklinksMap> | null = null;
 
-let searchIndexCache: MiniSearch<WikiArticleSearchDoc> | null = null;
-let searchIndexPromise: Promise<MiniSearch<WikiArticleSearchDoc>> | null = null;
+let searchIndexReglasCache: MiniSearch<WikiArticleSearchDoc> | null = null;
+let searchIndexReglasPromise: Promise<MiniSearch<WikiArticleSearchDoc>> | null = null;
+
+let searchIndexLoreCache: MiniSearch<WikiArticleSearchDoc> | null = null;
+let searchIndexLorePromise: Promise<MiniSearch<WikiArticleSearchDoc>> | null = null;
 
 const chunkCache = new Map<string, WikiChunk>();
 const chunkPromises = new Map<string, Promise<WikiChunk>>();
@@ -200,23 +203,42 @@ export async function loadWikiBacklinks(): Promise<WikiBacklinksMap> {
   return backlinksPromise;
 }
 
-export async function loadWikiSearchIndex(): Promise<MiniSearch<WikiArticleSearchDoc>> {
-  if (searchIndexCache) return searchIndexCache;
-  if (!searchIndexPromise) {
-    searchIndexPromise = import('./search-index.json')
+export async function loadWikiSearchIndexReglas(): Promise<MiniSearch<WikiArticleSearchDoc>> {
+  if (searchIndexReglasCache) return searchIndexReglasCache;
+  if (!searchIndexReglasPromise) {
+    searchIndexReglasPromise = import('./search-index-reglas.json')
       .then((m) => {
         const raw: unknown = m.default;
         const serialized = typeof raw === 'string' ? raw : JSON.stringify(raw);
         const index = loadArticleSearchIndex(serialized);
-        searchIndexCache = index;
+        searchIndexReglasCache = index;
         return index;
       })
       .catch((err) => {
-        searchIndexPromise = null;
+        searchIndexReglasPromise = null;
         throw err;
       });
   }
-  return searchIndexPromise;
+  return searchIndexReglasPromise;
+}
+
+export async function loadWikiSearchIndexLore(): Promise<MiniSearch<WikiArticleSearchDoc>> {
+  if (searchIndexLoreCache) return searchIndexLoreCache;
+  if (!searchIndexLorePromise) {
+    searchIndexLorePromise = import('./search-index-lore.json')
+      .then((m) => {
+        const raw: unknown = m.default;
+        const serialized = typeof raw === 'string' ? raw : JSON.stringify(raw);
+        const index = loadArticleSearchIndex(serialized);
+        searchIndexLoreCache = index;
+        return index;
+      })
+      .catch((err) => {
+        searchIndexLorePromise = null;
+        throw err;
+      });
+  }
+  return searchIndexLorePromise;
 }
 
 async function importChunkRaw(chunkId: string): Promise<unknown> {
@@ -588,17 +610,24 @@ function main(): void {
   const quickTablesStr = JSON.stringify(quickTablesValidated);
   fs.writeFileSync(path.join(OUT_DIR, 'quick-tables.json'), quickTablesStr, 'utf-8');
 
-  // 7) Emitir search-index.json (MiniSearch serializado)
-  const serializedIndex = serializeArticleSearchIndex(searchDocs);
-  fs.writeFileSync(path.join(OUT_DIR, 'search-index.json'), serializedIndex, 'utf-8');
+  // 7) Emitir índices divididos: search-index-reglas.json (prioritario) + search-index-lore.json (diferido)
+  const reglasDocs = searchDocs.filter((d) => d.namespace === 'reglas');
+  const loreDocs = searchDocs.filter((d) => d.namespace !== 'reglas');
+  const serializedReglasIndex = serializeArticleSearchIndex(reglasDocs);
+  const serializedLoreIndex = serializeArticleSearchIndex(loreDocs);
+  fs.writeFileSync(path.join(OUT_DIR, 'search-index-reglas.json'), serializedReglasIndex, 'utf-8');
+  fs.writeFileSync(path.join(OUT_DIR, 'search-index-lore.json'), serializedLoreIndex, 'utf-8');
+  fs.rmSync(path.join(OUT_DIR, 'search-index.json'), { force: true });
 
   // 8) Emitir loader.ts
   fs.writeFileSync(path.join(OUT_DIR, 'loader.ts'), buildLoaderTs(chunkIds), 'utf-8');
 
   const elapsed = (performance.now() - t0).toFixed(0);
   const manifestKb = Buffer.byteLength(manifestStr) / 1024;
+  const reglasKb = Buffer.byteLength(serializedReglasIndex) / 1024;
+  const loreKb = Buffer.byteLength(serializedLoreIndex) / 1024;
   console.log(
-    `[build:wiki] OK · ${rawArticles.length} artículos, ${statblockFiles.length} fichas NPC, ${Object.keys(backlinksMap).length} destinos con backlinks, manifest ${manifestKb.toFixed(1)} KB, quick-tables ${(Buffer.byteLength(quickTablesStr) / 1024).toFixed(1)} KB, índice ${(Buffer.byteLength(serializedIndex) / 1024).toFixed(1)} KB (${elapsed} ms)`,
+    `[build:wiki] OK · ${rawArticles.length} artículos, ${statblockFiles.length} fichas NPC, ${Object.keys(backlinksMap).length} destinos con backlinks, manifest ${manifestKb.toFixed(1)} KB, quick-tables ${(Buffer.byteLength(quickTablesStr) / 1024).toFixed(1)} KB, índice reglas ${reglasKb.toFixed(1)} KB, índice lore ${loreKb.toFixed(1)} KB (${elapsed} ms)`,
   );
   if (manifestKb > 350) {
     console.warn(

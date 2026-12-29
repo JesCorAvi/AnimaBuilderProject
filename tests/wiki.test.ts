@@ -331,14 +331,19 @@ describe('Wiki · Buscador MiniSearch (alias, fuzzy, ranking y filtros)', () => 
 });
 
 describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
-  it('genera manifest.json, search-index.json y chunks válidos con backlinks cruzados', () => {
+  it('genera manifest.json, índices divididos reglas/lore y chunks válidos con backlinks cruzados', () => {
     const manifestPath = path.join(GENERATED_DIR, 'manifest.json');
-    const searchIndexPath = path.join(GENERATED_DIR, 'search-index.json');
+    const searchIndexReglasPath = path.join(GENERATED_DIR, 'search-index-reglas.json');
+    const searchIndexLorePath = path.join(GENERATED_DIR, 'search-index-lore.json');
+    const legacyIndexPath = path.join(GENERATED_DIR, 'search-index.json');
     const combateChunkPath = path.join(GENERATED_DIR, 'chunks', 'combate.json');
 
     expect(fs.existsSync(manifestPath)).toBe(true);
-    expect(fs.existsSync(searchIndexPath)).toBe(true);
+    expect(fs.existsSync(searchIndexReglasPath)).toBe(true);
+    expect(fs.existsSync(searchIndexLorePath)).toBe(true);
+    expect(fs.existsSync(legacyIndexPath)).toBe(false);
     expect(fs.existsSync(combateChunkPath)).toBe(true);
+    expect(fs.statSync(searchIndexReglasPath).size).toBeLessThan(700 * 1024);
 
     const manifest = WikiManifestSchema.parse(JSON.parse(fs.readFileSync(manifestPath, 'utf-8')));
     const backlinksPath = path.join(GENERATED_DIR, 'backlinks.json');
@@ -503,17 +508,22 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     );
     expect(faqChunk.articles.length).toBeGreaterThanOrEqual(1);
 
-    const searchIndex = loadArticleSearchIndex(fs.readFileSync(searchIndexPath, 'utf-8'));
-    const hits = searchIndex.search('agarre');
+    const searchIndexReglas = loadArticleSearchIndex(fs.readFileSync(searchIndexReglasPath, 'utf-8'));
+    const searchIndexLore = loadArticleSearchIndex(fs.readFileSync(searchIndexLorePath, 'utf-8'));
+    const hits = searchIndexReglas.search('agarre');
     expect(hits.some((h) => String(h.slug ?? h.id) === 'presa')).toBe(true);
+    expect(searchIndexLore.search('wissenschaft').some((h) => String(h.slug ?? h.id) === 'wissenschaft')).toBe(true);
   });
 
   it('resuelve consultas reales de combate "Modo Partida" en el top 3 con insignias de FAQ', () => {
     const manifest = WikiManifestSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'manifest.json'), 'utf-8')),
     );
-    const searchIndex = loadArticleSearchIndex(
-      fs.readFileSync(path.join(GENERATED_DIR, 'search-index.json'), 'utf-8'),
+    const searchIndexReglas = loadArticleSearchIndex(
+      fs.readFileSync(path.join(GENERATED_DIR, 'search-index-reglas.json'), 'utf-8'),
+    );
+    const searchIndexLore = loadArticleSearchIndex(
+      fs.readFileSync(path.join(GENERATED_DIR, 'search-index-lore.json'), 'utf-8'),
     );
     const emptyCatalog = createCatalogMiniSearch([]);
     const emptyById = new Map<string, CatalogSearchItem>();
@@ -617,7 +627,8 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
         query: c.query,
         scope: 'reglas',
         facet: 'todas',
-        articleIndex: searchIndex,
+        articleIndex: searchIndexReglas,
+        loreArticleIndex: null,
         articlePreviews: manifest.previews,
         catalogIndex: emptyCatalog,
         catalogById: emptyById,
@@ -651,7 +662,8 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
         query: c.query,
         scope: 'lore',
         facet: 'todas',
-        articleIndex: searchIndex,
+        articleIndex: searchIndexReglas,
+        loreArticleIndex: searchIndexLore,
         articlePreviews: manifest.previews,
         catalogIndex: emptyCatalog,
         catalogById: emptyById,
@@ -671,7 +683,8 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
         query: mixed,
         scope: 'todo',
         facet: 'todas',
-        articleIndex: searchIndex,
+        articleIndex: searchIndexReglas,
+        loreArticleIndex: searchIndexLore,
         articlePreviews: manifest.previews,
         catalogIndex: emptyCatalog,
         catalogById: emptyById,
@@ -689,7 +702,8 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
       query: '',
       scope: 'todo',
       facet: 'faq',
-      articleIndex: searchIndex,
+      articleIndex: searchIndexReglas,
+      loreArticleIndex: searchIndexLore,
       articlePreviews: manifest.previews,
       catalogIndex: emptyCatalog,
       catalogById: emptyById,

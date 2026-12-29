@@ -79,8 +79,12 @@ export default defineConfig({
               test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]backlinks\.json$/,
             },
             {
-              name: 'wiki-search-index',
-              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]search-index\.json$/,
+              name: 'wiki-search-index-reglas',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]search-index-reglas\.json$/,
+            },
+            {
+              name: 'wiki-search-index-lore',
+              test: /src[\\/]data[\\/]wiki[\\/]generated[\\/]search-index-lore\.json$/,
             },
             {
               name: 'wiki-statblocks-a-f',

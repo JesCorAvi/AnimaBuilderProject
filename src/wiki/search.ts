@@ -211,6 +211,8 @@ export interface UnifiedSearchParams {
   scope: UnifiedSearchScope;
   facet: string; // 'todas' | WikiCategory | CatalogSearchKind
   articleIndex: MiniSearch<WikiArticleSearchDoc> | null;
+  /** Índice separado de namespaces no-reglas (lore/campaña). Si se omite (`undefined`), cae al `articleIndex` unificado. */
+  loreArticleIndex?: MiniSearch<WikiArticleSearchDoc> | null;
   articlePreviews: Record<string, ArticlePreviewLookup>;
   quickTables?: Record<string, WikiQuickTable>;
   catalogIndex: MiniSearch<InternalCatalogDoc> | null;
@@ -228,6 +230,7 @@ export function searchUnified(params: UnifiedSearchParams): {
     scope,
     facet,
     articleIndex,
+    loreArticleIndex,
     articlePreviews,
     quickTables,
     catalogIndex,
@@ -316,82 +319,100 @@ export function searchUnified(params: UnifiedSearchParams): {
   const scoredWiki = new Map<string, UnifiedSearchResult>();
   const scoredCatalog = new Map<string, UnifiedSearchResult>();
 
-  // 1) Búsqueda en artículos Wiki (MiniSearch + expansión de alias + fuzzy)
-  if (scope !== 'catalogos' && articleIndex) {
+  // 1) Búsqueda en artículos Wiki (MiniSearch dividido reglas/lore + expansión de alias + fuzzy)
+  const targetArticleIndices: Array<MiniSearch<WikiArticleSearchDoc>> = [];
+  if (scope === 'reglas') {
+    if (articleIndex) targetArticleIndices.push(articleIndex);
+  } else if (scope === 'lore' || scope === 'campana') {
+    if (loreArticleIndex === undefined) {
+      if (articleIndex) targetArticleIndices.push(articleIndex);
+    } else if (loreArticleIndex) {
+      targetArticleIndices.push(loreArticleIndex);
+    }
+  } else if (scope !== 'catalogos') {
+    if (articleIndex) targetArticleIndices.push(articleIndex);
+    if (loreArticleIndex && loreArticleIndex !== articleIndex) {
+      targetArticleIndices.push(loreArticleIndex);
+    }
+  }
+
+  if (scope !== 'catalogos' && targetArticleIndices.length > 0) {
     const runArticlePass = (fuzzy: number) => {
-      for (let qi = 0; qi < expanded.expandedQueries.length; qi++) {
-        const qVariant = expanded.expandedQueries[qi];
-        const variantWeight = qi === 0 ? 1 : 0.72;
-        const hits = articleIndex.search(qVariant, {
-          fuzzy: qVariant.length >= 4 ? fuzzy : 0.1,
-          prefix: true,
-          combineWith: 'OR',
-        });
+      for (const activeIndex of targetArticleIndices) {
+        for (let qi = 0; qi < expanded.expandedQueries.length; qi++) {
+          const qVariant = expanded.expandedQueries[qi];
+          const variantWeight = qi === 0 ? 1 : 0.72;
+          const hits = activeIndex.search(qVariant, {
+            fuzzy: qVariant.length >= 4 ? fuzzy : 0.1,
+            prefix: true,
+            combineWith: 'OR',
+          });
 
-        for (const hit of hits) {
-          const slug = String(hit.slug ?? hit.id);
-          const preview = articlePreviews[slug];
-          if (!preview) continue;
-          if (scope !== 'todo' && preview.namespace !== scope) continue;
-          if (
-            facet !== 'todas' &&
-            (facet === 'faq'
-              ? !(preview.category === 'faq' || preview.hasAuthorFaq)
-              : preview.category !== facet)
-          ) {
-            continue;
-          }
+          for (const hit of hits) {
+            const slug = String(hit.slug ?? hit.id);
+            const preview = articlePreviews[slug];
+            if (!preview) continue;
+            if (scope !== 'todo' && preview.namespace !== scope) continue;
+            if (
+              facet !== 'todas' &&
+              (facet === 'faq'
+                ? !(preview.category === 'faq' || preview.hasAuthorFaq)
+                : preview.category !== facet)
+            ) {
+              continue;
+            }
 
-          const normTitle = normalizeWikiText(preview.title);
-          const normAliases = preview.aliases.map(normalizeWikiText);
-          let exactBonus = 1;
-          if (normTitle === expanded.normalized || normAliases.includes(expanded.normalized)) {
-            exactBonus = 2.4;
-          } else if (
-            normTitle.startsWith(expanded.normalized) ||
-            normAliases.some((al) => al.startsWith(expanded.normalized))
-          ) {
-            exactBonus = 1.65;
-          }
+            const normTitle = normalizeWikiText(preview.title);
+            const normAliases = preview.aliases.map(normalizeWikiText);
+            let exactBonus = 1;
+            if (normTitle === expanded.normalized || normAliases.includes(expanded.normalized)) {
+              exactBonus = 2.4;
+            } else if (
+              normTitle.startsWith(expanded.normalized) ||
+              normAliases.some((al) => al.startsWith(expanded.normalized))
+            ) {
+              exactBonus = 1.65;
+            }
 
-          const priorityBoost = 0.75 + preview.priority / 100;
-          const bookBoost = computePrimaryBookBoost(preview.primaryBook);
-          const coverageBoost =
-            preview.coverage === 'mencion'
-              ? 0.84
-              : preview.coverage === 'breve'
-                ? 0.92
-                : 1;
-          const finalScore =
-            hit.score *
-            variantWeight *
-            exactBonus *
-            NAMESPACE_RANK_BOOST[preview.namespace] *
-            priorityBoost *
-            bookBoost *
-            coverageBoost;
+            const priorityBoost = 0.75 + preview.priority / 100;
+            const bookBoost = computePrimaryBookBoost(preview.primaryBook);
+            const coverageBoost =
+              preview.coverage === 'mencion'
+                ? 0.84
+                : preview.coverage === 'breve'
+                  ? 0.92
+                  : 1;
+            const finalScore =
+              hit.score *
+              variantWeight *
+              exactBonus *
+              NAMESPACE_RANK_BOOST[preview.namespace] *
+              priorityBoost *
+              bookBoost *
+              coverageBoost;
 
-          const prev = scoredWiki.get(slug);
-          if (!prev || finalScore > prev.score) {
-            scoredWiki.set(slug, {
-              uid: `wiki::${slug}`,
-              source: 'wiki',
-              title: preview.title,
-              subtitle: `${preview.primaryBook} · p. ${preview.primaryPages}`,
-              meta: preview.category,
-              namespace: preview.namespace,
-              category: preview.category,
-              bookTheme: preview.bookTheme,
-              score: finalScore,
-              hasAuthorFaq: preview.hasAuthorFaq,
-              hasStatblock: Boolean(preview.hasStatblock),
-              ...(preview.statblockOrigin ? { statblockOrigin: preview.statblockOrigin } : {}),
-              coverage: preview.coverage,
-              tldr: preview.tldr,
-              tldrSteps: preview.tldrSteps,
-              quickTable: quickTables?.[slug] ?? preview.quickTable,
-              articleSlug: slug,
-            });
+            const prev = scoredWiki.get(slug);
+            if (!prev || finalScore > prev.score) {
+              scoredWiki.set(slug, {
+                uid: `wiki::${slug}`,
+                source: 'wiki',
+                title: preview.title,
+                subtitle: `${preview.primaryBook} · p. ${preview.primaryPages}`,
+                meta: preview.category,
+                namespace: preview.namespace,
+                category: preview.category,
+                bookTheme: preview.bookTheme,
+                score: finalScore,
+                hasAuthorFaq: preview.hasAuthorFaq,
+                hasStatblock: Boolean(preview.hasStatblock),
+                ...(preview.statblockOrigin ? { statblockOrigin: preview.statblockOrigin } : {}),
+                coverage: preview.coverage,
+                tldr: preview.tldr,
+                tldrSteps: preview.tldrSteps,
+                quickTable: quickTables?.[slug] ?? preview.quickTable,
+                articleSlug: slug,
+              });
+            }
           }
         }
       }
