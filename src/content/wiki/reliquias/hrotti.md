@@ -4,27 +4,31 @@ title: "Hrotti"
 aliases: ["Hrotti", "Hacha de Hrotti"]
 namespace: lore
 category: reliquias
-bookTheme: dominus
-coverage: breve
-priority: 50
-tldr: "Hacha de mano de origen nórdico (+15) perteneciente al Ejecutor Imperial Supremo Killrayne; según la leyenda fue forjada por enemigos de Holst."
+bookTheme: arcana
+coverage: completo
+priority: 52
+tldr: "Hacha de mano nórdica sobrenatural de calidad +15 portada por Konrad Von Rikker (Dramatis Personae Vol. II, p. 10): forjada por gigantes de hielo, daña energía, inflige Frío como crítico secundario y regresa volando a su dueño legítimo hasta a 150 m (FUE 14)."
 infobox:
-  tipo: "Arma única (Hacha de mano +15)"
-  subsistema: "Reliquias de Dramatis Personae Vol. II"
-  afiliacion: "Killrayne"
+  tipo: "Artefacto (hacha de mano nórdica)"
+  subsistema: "Artefactos de Dramatis Personae"
   libroPrincipal:
     book: "Dramatis Personae Vol. II"
     pages: "10"
-    section: "Killrayne — Hrotti"
-  terminosClave: ["Killrayne", "Hacha de mano", "Holst"]
+    section: "Konrad Von Rikker"
+  terminosClave: ["Calidad +15", "Frío", "Konrad Von Rikker", "150 m"]
 references:
   - book: "Dramatis Personae Vol. II"
     pages: "10"
-    section: "Killrayne"
+    section: "Hrotti"
 status: revisado
-lot: G4
+lot: E5D2
 ---
 
-**Hrotti** es un hacha de mano singular de calidad `+15` de origen nórdico empuñada por [[killrayne|Killrayne]], Ejecutor Imperial Supremo (*Dramatis Personae Vol. II*, p. 10). Según la tradición, perteneció antaño a uno de los enemigos de *Holst*.
+**Hrotti** es un hacha de mano nórdica que perteneció a uno de los enemigos del rey Holst (*Dramatis Personae Vol. II*, p. 10). Según la leyenda, fue forjada por los gigantes de hielo y bendecida con runas por los propios dioses. Actualmente integra el arsenal de [[konrad-von-rikker|Konrad Von Rikker]].
 
-Consulta también [[armas-escudos-y-rotura|Armas, Escudos y Rotura]] y [[fundamentos-de-artefactos|Fundamentos de Artefactos]].
+## Propiedades y reglas
+- **Calidad:** hacha de mano sobrenatural de **calidad `+15`**, capaz de **dañar energía**.
+- **El Camino hacia su Dueño** *(Noción de Uso 2)*: su legítimo y merecedor poseedor en cada generación puede invocarla para que regrese a sus manos al **turno siguiente** desde hasta **`150 metros`** de distancia, con fuerza equivalente a **`FUE 14`** si alguien intenta detenerla.
+- **Filo de Hielo:** arma elemental de hielo; su portador puede añadir a voluntad **Frío** como **crítico secundario**.
+
+Véase [[konrad-von-rikker|Konrad Von Rikker]].
