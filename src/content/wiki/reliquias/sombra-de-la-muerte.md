@@ -1,31 +1,33 @@
 ---
 slug: sombra-de-la-muerte
 title: "Sombra de la Muerte"
-aliases: ["Sombra de la Muerte"]
+aliases: ["Sombra de la Muerte", "Poción de falsa muerte"]
 namespace: lore
 category: reliquias
 bookTheme: arcana
 coverage: completo
-priority: 45
-tldr: "Sombra de la Muerte es una de las pociones más complejas de cuantas se conocen en la alquimia, pues congela el tiempo de las personas que la beben haciendo que caigan en un estado similar a la muerte."
+priority: 51
+tldr: "Poción alquímica de animación suspendida (Nivel de Poder 2+, Fábula 180/240/320): a los 10 min sume en un coma indistinguible de la muerte (Medicina Casi Imposible) sin envejecer ni necesitar nada hasta cumplir la condición fijada (máx. 1 siglo). Resistible con RV 140."
 infobox:
-  tipo: "Poción / Brebaje Místico"
-  subsistema: "Pociones y Brebajes Místicos"
+  tipo: "Brebaje místico (estasis / maldición)"
+  subsistema: "Artefactos / Alquimia"
   libroPrincipal:
     book: "Prometheus Exxet"
-    pages: "84"
+    pages: "84–85"
     section: "Pociones y Brebajes Místicos"
-  terminosClave: ["Poción / Brebaje Místico", "Pociones", "Prometheus"]
+  terminosClave: ["Nivel de Poder 2+", "Falsa muerte", "RV 140", "Máx. 1 siglo"]
 references:
   - book: "Prometheus Exxet"
-    pages: "84"
-    section: "Pociones y Brebajes Místicos"
+    pages: "84–85"
+    section: "Sombra de la Muerte"
 status: revisado
-lot: G4
+lot: E5C2
 ---
 
-**Sombra de la Muerte** es un objeto singular clasificado como **Poción / Brebaje Místico** en *Prometheus Exxet* (p. 84).
+**Sombra de la Muerte** es una de las pócimas más complejas de la alquimia (*Prometheus Exxet*, pp. 84–85). Nacida como maldición, se ha empleado repetidamente para preservar la vida de alguien durante décadas.
 
-Sombra de la Muerte es una de las pociones más complejas de cuantas se conocen en la alquimia, pues congela el tiempo de las personas que la beben haciendo que caigan en un estado similar a la muerte.
+## Propiedades y reglas
+- **Nivel de Poder:** `2+` · **Fábula:** `180 / 240 / 320` · **Uso:** ingerida.
+- **Falsa Muerte:** unos **10 minutos** después de beberla (salvo **`RV` contra `140`**), el sujeto entra en un coma idéntico a la muerte (detectar vida exige **Medicina contra Casi Imposible / `240`**). No envejece ni sufre necesidades físicas hasta que se cumple la **condición de despertar** elegida por el creador al elaborarla (plazo máximo: **un siglo**).
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]].
+Véase [[alquimia-pocimas-y-consumibles|Alquimia, Pócimas y Consumibles]].

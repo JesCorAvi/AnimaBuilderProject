@@ -1,31 +1,41 @@
 ---
 slug: livanne-pocion-de-vida
 title: "Livanne, Poción de Vida"
-aliases: ["Livanne, Poción de Vida", "Livanne"]
+aliases: ["Livanne", "Poción de Vida", "Livanne, Poción de Vida"]
 namespace: lore
 category: reliquias
 bookTheme: arcana
-coverage: breve
-priority: 45
-tldr: "Las Livanne, o pociones de vida, son uno de los brebajes más antiguos que se conocen."
+coverage: completo
+priority: 52
+tldr: "Elixir alquímico clásico de curación (Nivel 1+ / 2 / 2+, Fábula 80/180/240): otorga Regeneración 16 durante 5 asaltos (Intermedia: 10 asaltos; Mayor: Reg. 17, 10 asaltos). Superar 2 dosis/h o 3/día provoca intoxicación (RV 140 o Dolor)."
 infobox:
-  tipo: "Poción / Brebaje Místico"
-  subsistema: "Pociones y Brebajes Místicos"
+  tipo: "Brebaje místico (poción curativa)"
+  subsistema: "Artefactos / Alquimia"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "84"
     section: "Pociones y Brebajes Místicos"
-  terminosClave: ["Poción / Brebaje Místico", "Pociones", "Prometheus"]
+  terminosClave: ["Nivel de Poder 1+", "Regeneración 16–17", "Intoxicación", "Alquimia"]
 references:
   - book: "Prometheus Exxet"
     pages: "84"
-    section: "Pociones y Brebajes Místicos"
+    section: "Livanne, Poción de Vida"
 status: revisado
-lot: G4
+lot: E5C2
 ---
 
-**Livanne, Poción de Vida** es un objeto singular clasificado como **Poción / Brebaje Místico** en *Prometheus Exxet* (p. 84).
+Las **Livanne**, o pociones de vida, son el brebaje curativo más antiguo de la alquimia (*Prometheus Exxet*, p. 84). Aunque existen cientos de variantes culturales, todas comparten una misma base y siguen siendo elaboradas por encargo según el talento y materiales del alquimista.
 
-Las Livanne, o pociones de vida, son uno de los brebajes más antiguos que se conocen.
+## Grados, uso y reglas
+- **Fábula:** `80 / 180 / 240` · **Uso:** ingerida o vertida sobre las heridas.
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]].
+| Grado | Nivel de Poder | Efecto (dosis completa) |
+| --- | :---: | --- |
+| **Básica** | `1+` | **Regeneración `16`** durante **`5` asaltos**. |
+| **Intermedia** | `2` | **Regeneración `16`** durante **`10` asaltos**. |
+| **Mayor** | `2+` | **Regeneración `17`** durante **`10` asaltos**. |
+
+- **Dosis parcial:** reduce el efecto a **`2` asaltos**, pero sigue contando como dosis completa para *Intoxicación*.
+- **Intoxicación:** ingerir **más de `2` dosis en `1 hora`** o **más de `3` en `24 horas`** anula la curación y exige **`RV` contra `140`** o sufrir *Dolor* tantas **horas** como el fracaso.
+
+Véase [[alquimia-pocimas-y-consumibles|Alquimia, Pócimas y Consumibles]].

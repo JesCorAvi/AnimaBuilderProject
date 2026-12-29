@@ -1,31 +1,34 @@
 ---
 slug: incienso-espiritual
 title: "Incienso Espiritual"
-aliases: ["Incienso Espiritual"]
+aliases: ["Incienso Espiritual", "Incienso Jayán"]
 namespace: lore
 category: reliquias
-bookTheme: elan
-coverage: breve
-priority: 46
-tldr: "El incienso espiritual se crea a partir de una extraña mezcla de hierbas e insectos."
+bookTheme: arcana
+coverage: completo
+priority: 51
+tldr: "Mezcla de hierbas e insectos exclusivos del Nuevo Continente ideada por chamanes Jayán (Nivel de Poder 1, Fábula 80/240/320): inhalarlo 1 min separa alma y cuerpo en forma astral (sin Ki; magia/psíquicos a mitad de ACT/Potencial). No gasta Puntos de Poder al crearse."
 infobox:
-  tipo: "Artefacto Balzak / Primigenio"
-  subsistema: "Reliquias de los Primigenios"
+  tipo: "Consumible místico (incienso astral)"
+  subsistema: "Artefactos / Alquimia"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "86"
-    section: "Reliquias de los Primigenios"
-  terminosClave: ["Artefacto Balzak / Primigenio", "Reliquias", "Prometheus"]
+    section: "Pociones y Brebajes Místicos"
+  terminosClave: ["Nivel de Poder 1", "Jayán", "Proyección astral", "Ocultismo 180"]
 references:
   - book: "Prometheus Exxet"
     pages: "86"
-    section: "Reliquias de los Primigenios"
+    section: "Incienso Espiritual"
 status: revisado
-lot: G4
+lot: E5C2
 ---
 
-**Incienso Espiritual** es un objeto singular clasificado como **Artefacto Balzak / Primigenio** en *Prometheus Exxet* (p. 86).
+El **Incienso Espiritual** es una mezcla ritual de hierbas e insectos exclusivos del Nuevo Continente, desarrollada en tiempos remotos por chamanes de la [[cultura-jayan|cultura Jayán]] (*Prometheus Exxet*, p. 86).
 
-El incienso espiritual se crea a partir de una extraña mezcla de hierbas e insectos.
+## Propiedades y creación
+- **Nivel de Poder:** `1` · **Fábula:** `80 / 240 / 320`.
+- **Forma astral:** inhalarlo durante **1 minuto** separa alma y cuerpo hasta **1 minuto después** de dejar de inhalarlo. El personaje se vuelve un ser espiritual (inmaterial e invisible para quien no vea ánimas), **pierde todas sus habilidades de Ki** y solo puede interactuar mágica o psíquicamente con la realidad a **la mitad de su `ACT` y Potencial Psíquico**.
+- **Creación sin Puntos de Poder:** con los ingredientes adecuados, basta superar **`180` Ocultismo**, **`120` Herbolaria** y **`80` Animales**.
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[los-viejos-dioses-del-abismo|Los Viejos Dioses del Abismo]].
+Véase [[alquimia-pocimas-y-consumibles|Alquimia, Pócimas y Consumibles]].

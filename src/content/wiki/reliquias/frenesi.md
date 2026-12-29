@@ -1,31 +1,36 @@
 ---
 slug: frenesi
 title: "Frenesí"
-aliases: ["Frenesí"]
+aliases: ["Frenesí", "Droga Frenesí"]
 namespace: lore
 category: reliquias
 bookTheme: arcana
 coverage: completo
-priority: 45
-tldr: "Frenesí es una droga sobrenatural creada para potenciar las acciones de los soldados en el campo de batalla. La persona que ingiere el brebaje entra en un estado frenético y es propenso a la violencia."
+priority: 50
+tldr: "Droga de combate ingerida (Nivel de Poder 2, Fábula 140/180/240): durante 2–3 horas reduce a la mitad penalizadores de dolor/cansancio y da +10 ofensivo / -10 defensivo, pero impone -30 a acciones que exijan precisión o calma (evitable con RV 140)."
 infobox:
-  tipo: "Poción / Brebaje Místico"
-  subsistema: "Pociones y Brebajes Místicos"
+  tipo: "Brebaje místico (droga de combate)"
+  subsistema: "Artefactos / Alquimia"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "84"
     section: "Pociones y Brebajes Místicos"
-  terminosClave: ["Poción / Brebaje Místico", "Pociones", "Prometheus"]
+  terminosClave: ["Nivel de Poder 2", "Combate", "RV 140", "Alquimia"]
 references:
   - book: "Prometheus Exxet"
     pages: "84"
-    section: "Pociones y Brebajes Místicos"
+    section: "Frenesí"
 status: revisado
-lot: G4
+lot: E5C2
 ---
 
-**Frenesí** es un objeto singular clasificado como **Poción / Brebaje Místico** en *Prometheus Exxet* (p. 84).
+**Frenesí** es una droga sobrenatural diseñada para potenciar soldados en batalla (*Prometheus Exxet*, p. 84). Aunque conserva la consciencia, dispara el ritmo cardíaco e impulsa a la violencia.
 
-Frenesí es una droga sobrenatural creada para potenciar las acciones de los soldados en el campo de batalla. La persona que ingiere el brebaje entra en un estado frenético y es propenso a la violencia.
+## Propiedades y reglas
+- **Nivel de Poder:** `2` · **Fábula:** `140 / 180 / 240` · **Uso:** ingerida.
+- **Efectos** (duración **`2–3 horas`**, evitables con **`RV` contra `140`**):
+  - Reduce a la **mitad** todo penalizador por **dolor o cansancio**.
+  - **`+10`** a acciones ofensivas y **`-10`** a defensivas en combate.
+  - **`-30`** a cualquier acción que requiera **precisión, calma o paz mental**.
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]].
+Véase [[cansancio-y-recuperacion|Cansancio y Recuperación]].
