@@ -92,7 +92,7 @@ const SCOPE_TABS: Array<{ id: UnifiedSearchScope; label: string }> = [
   { id: 'campana', label: 'Campaña' },
 ];
 
-const WIKI_FACETS: WikiCategory[] = [
+const REGLAS_FACETS: WikiCategory[] = [
   'combate',
   'magia',
   'ki',
@@ -100,6 +100,10 @@ const WIKI_FACETS: WikiCategory[] = [
   'creacion',
   'artefactos',
   'bestiario',
+  'faq',
+];
+
+const LORE_FACETS: WikiCategory[] = [
   'gaia',
   'personajes',
   'naciones',
@@ -107,8 +111,6 @@ const WIKI_FACETS: WikiCategory[] = [
   'lugares',
   'historia',
   'reliquias',
-  'faq',
-  'campana',
 ];
 
 const CATALOG_FACETS: CatalogSearchKind[] = [
@@ -119,6 +121,12 @@ const CATALOG_FACETS: CatalogSearchKind[] = [
   'equipo',
   'bestiario',
 ];
+
+const THIN_SCROLLBAR =
+  '[scrollbar-width:thin] [scrollbar-color:var(--border-strong-col)_transparent] [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar]:h-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-border-strong/55 [&::-webkit-scrollbar-thumb:hover]:bg-border-strong [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-button]:hidden';
+
+const HIDDEN_SCROLLBAR =
+  '[scrollbar-width:none] [&::-webkit-scrollbar]:hidden';
 
 let staticCatalogCache: {
   items: CatalogSearchItem[];
@@ -302,6 +310,7 @@ export function GlobalSearchDialog({
   const [query, setQuery] = React.useState('');
   const [scope, setScope] = React.useState<UnifiedSearchScope>('todo');
   const [facet, setFacet] = React.useState<string>('todas');
+  const [facetSource, setFacetSource] = React.useState<'all' | 'wiki' | 'catalog'>('all');
   const [cursor, setCursor] = React.useState(0);
   const [pinWarning, setPinWarning] = React.useState<string | null>(null);
 
@@ -455,10 +464,52 @@ export function GlobalSearchDialog({
     }
   }, [open, hydrated, hydrateWiki]);
 
-  const { results, matchedAliases } = React.useMemo(
-    () =>
-      searchUnified({
-        query,
+  const hasQuery = Boolean(query.trim());
+
+  const {
+    results,
+    matchedAliases,
+    scopeCounts,
+    wikiFacetCounts,
+    catalogFacetCounts,
+    totalMatchesInScope,
+  } = React.useMemo(() => {
+    const sc: Record<UnifiedSearchScope, number> = {
+      todo: 0,
+      reglas: 0,
+      lore: 0,
+      catalogos: 0,
+      campana: 0,
+    };
+    const wfc: Record<string, number> = {};
+    const cfc: Record<string, number> = {};
+
+    const countWikiItem = (cat: string, hasAuthorFaq: boolean) => {
+      wfc[cat] = (wfc[cat] ?? 0) + 1;
+      if (hasAuthorFaq && cat !== 'faq') {
+        wfc.faq = (wfc.faq ?? 0) + 1;
+      }
+    };
+
+    if (!hasQuery) {
+      const previewsList = Object.values(wikiManifest?.previews ?? {});
+      for (const a of previewsList) {
+        sc.todo += 1;
+        sc[a.namespace] += 1;
+        if (scope === 'todo' || a.namespace === scope) {
+          countWikiItem(a.category, a.hasAuthorFaq);
+        }
+      }
+      for (const c of allCatalogItems) {
+        sc.todo += 1;
+        sc.catalogos += 1;
+        if (scope === 'todo' || scope === 'catalogos') {
+          cfc[c.kind] = (cfc[c.kind] ?? 0) + 1;
+        }
+      }
+
+      const empty = searchUnified({
+        query: '',
         scope,
         facet,
         articleIndex: wikiIndex,
@@ -468,10 +519,85 @@ export function GlobalSearchDialog({
         catalogIndex,
         catalogById,
         allCatalogItems,
-        limit: 60,
-      }),
-    [query, scope, facet, wikiIndex, wikiLoreIndex, wikiManifest, wikiQuickTables, catalogIndex, catalogById, allCatalogItems],
-  );
+        limit: 120,
+      });
+
+      const filteredEmpty =
+        facet === 'todas' || facetSource === 'all'
+          ? empty.results
+          : empty.results.filter((it) => it.source === facetSource);
+
+      return {
+        results: filteredEmpty.slice(0, 60),
+        matchedAliases: [] as string[],
+        scopeCounts: sc,
+        wikiFacetCounts: wfc,
+        catalogFacetCounts: cfc,
+        totalMatchesInScope: sc[scope],
+      };
+    }
+
+    const full = searchUnified({
+      query,
+      scope: 'todo',
+      facet: 'todas',
+      articleIndex: wikiIndex,
+      loreArticleIndex: wikiLoreIndex,
+      articlePreviews: wikiManifest?.previews ?? {},
+      quickTables: wikiQuickTables,
+      catalogIndex,
+      catalogById,
+      allCatalogItems,
+      limit: 5000,
+    });
+
+    const filtered: UnifiedSearchResult[] = [];
+    for (const item of full.results) {
+      sc.todo += 1;
+      sc[item.namespace] += 1;
+      const inScope = scope === 'todo' || item.namespace === scope;
+      if (inScope) {
+        if (item.source === 'wiki') {
+          countWikiItem(item.category, item.hasAuthorFaq);
+        } else if (item.catalogKind) {
+          cfc[item.catalogKind] = (cfc[item.catalogKind] ?? 0) + 1;
+        }
+
+        const matchesSource = facet === 'todas' || facetSource === 'all' || item.source === facetSource;
+        const matchesFacet =
+          facet === 'todas'
+            ? true
+            : item.source === 'wiki' && facet === 'faq'
+              ? item.category === 'faq' || item.hasAuthorFaq
+              : item.category === facet;
+        if (matchesSource && matchesFacet) {
+          filtered.push(item);
+        }
+      }
+    }
+
+    return {
+      results: filtered.slice(0, 60),
+      matchedAliases: full.matchedAliases,
+      scopeCounts: sc,
+      wikiFacetCounts: wfc,
+      catalogFacetCounts: cfc,
+      totalMatchesInScope: sc[scope],
+    };
+  }, [
+    query,
+    hasQuery,
+    scope,
+    facet,
+    facetSource,
+    wikiIndex,
+    wikiLoreIndex,
+    wikiManifest,
+    wikiQuickTables,
+    catalogIndex,
+    catalogById,
+    allCatalogItems,
+  ]);
 
   const safeCursor = Math.min(cursor, Math.max(0, results.length - 1));
   const selected: UnifiedSearchResult | null = results[safeCursor] ?? null;
@@ -532,20 +658,60 @@ export function GlobalSearchDialog({
     }
   };
 
-  const availableFacets = React.useMemo<Array<{ id: string; label: string }>>(() => {
-    if (scope === 'catalogos') {
-      return CATALOG_FACETS.map((k) => ({ id: k, label: CATALOG_KIND_META[k].label }));
-    }
-    if (scope === 'reglas' || scope === 'lore' || scope === 'campana') {
-      return WIKI_FACETS.map((c) => ({ id: c, label: WIKI_CATEGORY_LABELS[c] }));
-    }
-    return [
-      ...WIKI_FACETS.filter((c) => c !== 'campana').map((c) => ({ id: c, label: WIKI_CATEGORY_LABELS[c] })),
-      ...CATALOG_FACETS.map((k) => ({ id: k, label: CATALOG_KIND_META[k].label })),
-    ];
-  }, [scope]);
+  const selectFacet = (nextFacet: string, nextSource: 'all' | 'wiki' | 'catalog') => {
+    setFacet(nextFacet);
+    setFacetSource(nextSource);
+    setCursor(0);
+  };
 
-  const totalCount = (wikiManifest?.totalArticles ?? 0) + allCatalogItems.length;
+  type SidebarGroup = {
+    label: string;
+    source: 'wiki' | 'catalog';
+    items: Array<{ id: string; label: string; count: number }>;
+  };
+
+  const sidebarGroups = React.useMemo<SidebarGroup[]>(() => {
+    const buildWikiItems = (cats: WikiCategory[]) =>
+      cats
+        .map((c) => ({ id: c, label: WIKI_CATEGORY_LABELS[c], count: wikiFacetCounts[c] ?? 0 }))
+        .filter((it) => (hasQuery ? it.count > 0 : true));
+    const buildCatalogItems = () =>
+      CATALOG_FACETS
+        .map((k) => ({ id: k, label: CATALOG_KIND_META[k].label, count: catalogFacetCounts[k] ?? 0 }))
+        .filter((it) => (hasQuery ? it.count > 0 : true));
+
+    const groups: SidebarGroup[] = [];
+    if (scope === 'todo' || scope === 'reglas') {
+      const items = buildWikiItems(REGLAS_FACETS);
+      if (items.length > 0) groups.push({ label: 'Reglas', source: 'wiki', items });
+    }
+    if (scope === 'todo' || scope === 'lore') {
+      const loreList: WikiCategory[] =
+        scope === 'lore' ? [...LORE_FACETS, 'faq'] : LORE_FACETS;
+      const items = buildWikiItems(loreList).filter((it) =>
+        scope === 'lore' && it.id === 'faq' ? it.count > 0 : true,
+      );
+      if (items.length > 0) groups.push({ label: 'Lore', source: 'wiki', items });
+    }
+    if (scope === 'todo' || scope === 'catalogos') {
+      const items = buildCatalogItems();
+      if (items.length > 0) groups.push({ label: 'Catálogos', source: 'catalog', items });
+    }
+    if (scope === 'campana') {
+      const items = buildWikiItems(['campana']);
+      if (items.length > 0) groups.push({ label: 'Campaña', source: 'wiki', items });
+    }
+    return groups;
+  }, [scope, hasQuery, wikiFacetCounts, catalogFacetCounts]);
+
+  const mobileChips = React.useMemo(
+    () =>
+      sidebarGroups.flatMap((g) =>
+        g.items.map((it) => ({ ...it, source: g.source, key: `${g.source}::${it.id}` })),
+      ),
+    [sidebarGroups],
+  );
+
   const selectedBestiaryEntry = selected?.bestiaryRefId ? bestiaryMap.get(selected.bestiaryRefId) : undefined;
 
   return (
@@ -560,9 +726,9 @@ export function GlobalSearchDialog({
         <Dialog.Content
           onKeyDown={handleKeyDown}
           aria-describedby={undefined}
-          className="fixed left-1/2 top-[3dvh] lg:top-[5dvh] z-50 w-[96vw] lg:w-[94vw] max-w-6xl h-[92dvh] lg:h-[86vh] lg:max-h-[900px] -translate-x-1/2 flex flex-col min-h-0 rounded-[2px] border border-border-strong bg-surface shadow-2xl text-foreground focus:outline-none overflow-hidden"
+          className="fixed left-1/2 top-[3dvh] lg:top-[5dvh] z-50 w-[96vw] lg:w-[96vw] max-w-7xl h-[92dvh] lg:h-[86vh] lg:max-h-[900px] -translate-x-1/2 flex flex-col min-h-0 rounded-[2px] border border-border-strong bg-surface shadow-2xl text-foreground focus:outline-none overflow-hidden"
         >
-          {/* Cabecera unificada con el campo de búsqueda */}
+          {/* Fila 1: cabecera unificada con el campo de búsqueda */}
           <div className="shrink-0 flex items-center gap-2 px-3 py-2 border-b border-border bg-surface-elevated">
             <Dialog.Title className="sr-only">
               Buscador Modo Partida · Wiki y Compendio
@@ -597,81 +763,140 @@ export function GlobalSearchDialog({
             </Dialog.Close>
           </div>
 
-          {/* Barra compacta de ámbito + selector de categoría + contador */}
-          <div className="shrink-0 px-3 py-1.5 border-b border-border/80 bg-surface-elevated/45 flex flex-wrap lg:flex-nowrap items-center justify-between gap-1.5 sm:gap-2">
+          {/* Fila 2: ámbitos con contadores en vivo + Recientes/Alias alineados a la derecha en escritorio */}
+          <div className="shrink-0 px-3 py-1.5 border-b border-border/80 bg-surface-elevated/45 flex items-center justify-between gap-3">
             <Tabs.Root
               value={scope}
               onValueChange={(val) => {
                 setScope(val as UnifiedSearchScope);
                 setFacet('todas');
+                setFacetSource('all');
                 setCursor(0);
               }}
               className="min-w-0 max-w-full"
             >
               <Tabs.List
                 aria-label="Ámbito de búsqueda"
-                className="flex items-center gap-1 overflow-x-auto"
+                className={`flex items-center gap-1 overflow-x-auto ${HIDDEN_SCROLLBAR}`}
               >
-                {SCOPE_TABS.map((t) => (
-                  <Tabs.Trigger
-                    key={t.id}
-                    value={t.id}
-                    className="h-7 px-2.5 rounded-[2px] border border-border-strong/60 bg-surface text-[11px] font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer data-[state=active]:border-primary data-[state=active]:bg-primary-solid data-[state=active]:text-primary-foreground data-[state=active]:font-semibold"
-                  >
-                    {t.label}
-                  </Tabs.Trigger>
-                ))}
+                {SCOPE_TABS.map((t) => {
+                  const cnt = scopeCounts[t.id];
+                  const isActive = scope === t.id;
+                  return (
+                    <Tabs.Trigger
+                      key={t.id}
+                      value={t.id}
+                      className="h-7 px-2.5 rounded-[2px] border border-border-strong/60 bg-surface text-[11px] font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1.5 data-[state=active]:border-primary data-[state=active]:bg-primary-solid data-[state=active]:text-primary-foreground data-[state=active]:font-semibold"
+                    >
+                      <span>{t.label}</span>
+                      <span
+                        className={`text-[10px] font-mono tabular-nums px-1 py-px rounded-[2px] leading-tight ${
+                          isActive
+                            ? 'bg-black/20 text-primary-foreground/95'
+                            : 'bg-surface-elevated text-muted'
+                        }`}
+                      >
+                        {cnt}
+                      </span>
+                    </Tabs.Trigger>
+                  );
+                })}
               </Tabs.List>
             </Tabs.Root>
 
-            <div className="flex items-center gap-2 w-full sm:w-auto lg:shrink-0">
-              <select
-                aria-label="Filtrar por categoría"
-                value={facet}
-                onChange={(e) => {
-                  setFacet(e.target.value);
-                  setCursor(0);
-                }}
-                className="h-7 flex-1 sm:flex-none sm:min-w-[11.5rem] rounded-[2px] border border-border-strong/75 bg-surface px-2 text-[11.5px] font-medium text-foreground focus-visible:outline-2 focus-visible:outline-primary cursor-pointer"
-              >
-                <option value="todas">Todas las categorías</option>
-                {scope === 'todo' ? (
-                  <>
-                    <optgroup label="Wiki (Reglas y Lore)">
-                      {WIKI_FACETS.filter((c) => c !== 'campana').map((c) => (
-                        <option key={c} value={c}>
-                          {WIKI_CATEGORY_LABELS[c]}
-                        </option>
-                      ))}
-                    </optgroup>
-                    <optgroup label="Catálogos">
-                      {CATALOG_FACETS.map((k) => (
-                        <option key={k} value={k}>
-                          {CATALOG_KIND_META[k].label}
-                        </option>
-                      ))}
-                    </optgroup>
-                  </>
-                ) : (
-                  availableFacets.map((f) => (
-                    <option key={f.id} value={f.id}>
-                      {f.label}
-                    </option>
-                  ))
-                )}
-              </select>
-              <span className="text-[10.5px] text-muted whitespace-nowrap shrink-0 tabular-nums">
-                {loadingDynamic ? 'Indexando…' : `${totalCount} entradas`}
-              </span>
-            </div>
-          </div>
-
-          {/* Franja fina opcional: alias expandidos o recientes (solo con búsqueda vacía) */}
-          {(matchedAliases.length > 0 || (!query.trim() && recentQueries.length > 0)) && (
-            <div className="shrink-0 px-3 py-1 border-b border-border/70 bg-surface flex items-center gap-1.5 overflow-x-auto text-[10.5px] text-muted">
+            {/* Zona derecha de la fila 2 en escritorio: Alias, Recientes (solo vacío) o estado/coincidencias */}
+            <div className="hidden lg:flex items-center justify-end gap-1.5 min-w-0 shrink overflow-hidden text-[10.5px] text-muted">
               {matchedAliases.length > 0 ? (
                 <>
                   <span className="shrink-0">Alias expandidos:</span>
+                  {matchedAliases.slice(0, 4).map((al) => (
+                    <span
+                      key={al}
+                      className="rounded-[2px] border border-primary/35 bg-primary-soft/60 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-primary whitespace-nowrap shrink-0"
+                    >
+                      {al}
+                    </span>
+                  ))}
+                </>
+              ) : !hasQuery && recentQueries.length > 0 ? (
+                <>
+                  <Clock className="h-3 w-3 shrink-0" aria-hidden="true" />
+                  <span className="shrink-0">Recientes:</span>
+                  {recentQueries.map((rq) => (
+                    <button
+                      key={rq.id}
+                      type="button"
+                      onClick={() => {
+                        setQuery(rq.value);
+                        setCursor(0);
+                      }}
+                      className="rounded-[2px] border border-border bg-surface px-1.5 py-0.5 text-foreground hover:border-primary whitespace-nowrap shrink-0 cursor-pointer"
+                    >
+                      {rq.value}
+                    </button>
+                  ))}
+                </>
+              ) : loadingDynamic ? (
+                <span className="whitespace-nowrap">Indexando bestiario y tienda…</span>
+              ) : (
+                <span className="whitespace-nowrap tabular-nums">
+                  {hasQuery
+                    ? `${totalMatchesInScope} coincidencia${totalMatchesInScope === 1 ? '' : 's'}`
+                    : `${scopeCounts.todo} entradas`}
+                </span>
+              )}
+            </div>
+          </div>
+
+          {/* Móvil (< lg): tira horizontal de chips de categoría con contador (sin <select> nativo) */}
+          <div
+            aria-label="Filtrar por categoría"
+            className={`lg:hidden shrink-0 px-3 py-1.5 border-b border-border/70 bg-surface flex items-center gap-1 overflow-x-auto ${HIDDEN_SCROLLBAR}`}
+          >
+            <button
+              type="button"
+              onClick={() => selectFacet('todas', 'all')}
+              className={`h-6 px-2 rounded-[2px] border text-[10.5px] whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1 ${
+                facet === 'todas'
+                  ? 'border-primary/60 bg-primary-soft text-primary font-semibold'
+                  : 'border-border bg-surface-elevated/40 text-muted hover:text-foreground'
+              }`}
+            >
+              <span>Todas</span>
+              <span className="font-mono text-[9.5px] tabular-nums opacity-80">
+                {totalMatchesInScope}
+              </span>
+            </button>
+            {mobileChips.map((chip) => {
+              const isSelected = facet === chip.id && facetSource === chip.source;
+              return (
+                <button
+                  key={chip.key}
+                  type="button"
+                  onClick={() => selectFacet(chip.id, chip.source)}
+                  className={`h-6 px-2 rounded-[2px] border text-[10.5px] whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1 ${
+                    isSelected
+                      ? 'border-primary/60 bg-primary-soft text-primary font-semibold'
+                      : 'border-border bg-surface-elevated/40 text-muted hover:text-foreground'
+                  }`}
+                >
+                  <span>{chip.label}</span>
+                  <span className="font-mono text-[9.5px] tabular-nums opacity-80">
+                    {chip.count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Móvil (< lg): alias o recientes en franja fina opcional */}
+          {(matchedAliases.length > 0 || (!hasQuery && recentQueries.length > 0)) && (
+            <div
+              className={`lg:hidden shrink-0 px-3 py-1 border-b border-border/70 bg-surface flex items-center gap-1.5 overflow-x-auto text-[10.5px] text-muted ${HIDDEN_SCROLLBAR}`}
+            >
+              {matchedAliases.length > 0 ? (
+                <>
+                  <span className="shrink-0">Alias:</span>
                   {matchedAliases.map((al) => (
                     <span
                       key={al}
@@ -710,14 +935,74 @@ export function GlobalSearchDialog({
             </div>
           )}
 
-          {/* Panel principal: móvil = lista a pantalla completa; escritorio (lg+) = lista 39% + preview 61% */}
-          <div className="grid grid-cols-1 lg:grid-cols-[minmax(320px,39%)_1fr] flex-1 min-h-0 overflow-hidden lg:divide-x lg:divide-border/80">
-            {/* Lista de resultados */}
+          {/* Panel principal: móvil = lista a pantalla completa; escritorio (lg+) = 3 columnas (Sub-apartados | Resultados | Vista previa) */}
+          <div className="grid grid-cols-1 lg:grid-cols-[202px_minmax(300px,33%)_1fr] flex-1 min-h-0 overflow-hidden lg:divide-x lg:divide-border/80">
+            {/* Columna 1 (solo escritorio lg+): Sub-apartados con contadores */}
+            <aside
+              data-testid="search-sidebar"
+              aria-label="Sub-apartados"
+              className="hidden lg:flex flex-col min-h-0 overflow-hidden bg-surface-elevated/35"
+            >
+              <div className={`flex-1 min-h-0 overflow-y-auto overscroll-contain p-2 space-y-0.5 ${THIN_SCROLLBAR}`}>
+                <button
+                  type="button"
+                  onClick={() => selectFacet('todas', 'all')}
+                  className={`w-full px-2.5 py-1.5 rounded-[2px] text-[11.5px] flex items-center justify-between gap-2 cursor-pointer ${
+                    facet === 'todas'
+                      ? 'bg-primary-soft text-primary font-semibold border border-primary/35'
+                      : 'text-foreground/90 hover:bg-surface-muted/70 border border-transparent'
+                  }`}
+                >
+                  <span className="truncate">Todas</span>
+                  <span className="font-mono text-[10.5px] tabular-nums opacity-80 shrink-0">
+                    {totalMatchesInScope}
+                  </span>
+                </button>
+
+                {sidebarGroups.map((group) => (
+                  <div key={group.label} className="pt-2 space-y-0.5">
+                    <div className="px-2.5 pb-0.5 font-title text-[9.5px] font-semibold uppercase tracking-[0.06em] text-muted">
+                      {group.label}
+                    </div>
+                    {group.items.map((item) => {
+                      const isSelected = facet === item.id && facetSource === group.source;
+                      return (
+                        <button
+                          key={`${group.source}::${item.id}`}
+                          type="button"
+                          onClick={() => selectFacet(item.id, group.source)}
+                          className={`w-full px-2.5 py-1 rounded-[2px] text-[11.5px] flex items-center justify-between gap-2 cursor-pointer ${
+                            isSelected
+                              ? 'bg-primary-soft text-primary font-semibold border border-primary/35'
+                              : item.count === 0
+                                ? 'text-muted/60 hover:bg-surface-muted/50 border border-transparent'
+                                : 'text-foreground/90 hover:bg-surface-muted/70 border border-transparent'
+                          }`}
+                        >
+                          <span className="truncate">{item.label}</span>
+                          <span className="font-mono text-[10px] tabular-nums opacity-75 shrink-0">
+                            {item.count}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                ))}
+
+                {hasQuery && sidebarGroups.length === 0 && (
+                  <p className="px-2.5 py-4 text-[11px] text-muted">
+                    Sin sub-apartados con coincidencias.
+                  </p>
+                )}
+              </div>
+            </aside>
+
+            {/* Columna 2: Lista de resultados */}
             <div className="flex flex-col min-h-0 overflow-hidden">
-              <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain">
+              <div className={`flex-1 min-h-0 overflow-y-auto overscroll-contain ${THIN_SCROLLBAR}`}>
                 {results.length === 0 ? (
                   <p className="p-6 text-center text-xs text-muted">
-                    {scope === 'campana' && !query.trim()
+                    {scope === 'campana' && !hasQuery
                       ? 'El espacio Campaña está vacío por ahora. Añade tus artículos en src/content/wiki/campana/.'
                       : `Sin coincidencias para «${query}». Prueba con abreviaturas (TA, HA, HD, PV, RF, CM, ACT, TDA) o cambia el filtro.`}
                   </p>
@@ -809,7 +1094,7 @@ export function GlobalSearchDialog({
               </div>
             </div>
 
-            {/* Vista previa derecha (solo escritorio lg+) */}
+            {/* Columna 3 (solo escritorio lg+): Vista previa */}
             <div
               data-testid="search-preview-pane"
               className="hidden lg:flex flex-col min-h-0 overflow-hidden bg-surface-elevated/30"
@@ -915,8 +1200,8 @@ export function GlobalSearchDialog({
                     )}
                   </div>
 
-                  {/* Cuerpo scrollable con scroll nativo */}
-                  <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain p-4 space-y-3">
+                  {/* Cuerpo scrollable con scrollbar fino */}
+                  <div className={`flex-1 min-h-0 overflow-y-auto overscroll-contain p-4 space-y-3 ${THIN_SCROLLBAR}`}>
                     {selected.source === 'wiki' ? (
                       <>
                         <div className="rounded-[2px] border border-border-strong/60 bg-surface px-3 py-2.5 space-y-1.5">
@@ -936,7 +1221,7 @@ export function GlobalSearchDialog({
                         </div>
 
                         {selected.quickTable && (
-                          <div className="w-full overflow-x-auto border border-border rounded-[2px] bg-surface">
+                          <div className={`w-full overflow-x-auto border border-border rounded-[2px] bg-surface ${THIN_SCROLLBAR}`}>
                             <table className="anima-table w-full text-[11.5px] table-auto">
                               <thead>
                                 <tr>
