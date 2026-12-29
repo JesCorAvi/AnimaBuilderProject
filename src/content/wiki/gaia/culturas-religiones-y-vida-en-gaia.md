@@ -50,7 +50,7 @@ lot: F
 ## Tiempo, etnias, lenguas y religiones
 
 - **Calendario de Aveh (`p. 007`):** recuperado de Sólomon (`12` meses de `28–31` días, `365` en total). Marca los años **`989–990`** en la actualidad de `Gaïa I/II`.
-- **Etnias humanas (`pp. 008–009`):** más de `200` catalogadas por la Universidad de Lucrecio en diez grandes troncos: **Asher, Aion, Tayahar, Zínner, Ryuan, Norne, Vildian, Daevar, Kwa** y **Celsus**. *(Para razas no humanas y *Nephilim* ocultos en la sociedad, ver [[razas-y-nephilim|Razas y Nephilim]].)*
+- **Etnias humanas (`pp. 008–009`):** más de `200` catalogadas por la Universidad de Lucrecio en diez grandes troncos: **Asher, Aion, Tayahar, Zínner, Ryuan, Norne, Vildian, Daevar, Kwa** y **Celsus**. *(Para razas no humanas y Nephilim ocultos en la sociedad, ver [[razas-y-nephilim|Razas y Nephilim]].)*
 - **Lenguas y leyes (`pp. 014–016`):** el **Latín** predomina con más de `200` dialectos, seguido por lenguas regionales como *Arkes*. La ley sigue la tradición imperial y aplica un **impuesto histórico del `70 %` sobre armas** instaurado por *Lázaro Giovanni* (rebajado o ignorado tras `988` en países libres, *Goldar* o *Dwänholf*; ver [[raices-culturales-y-economia|Economía y Fondos]]).
 - **Religiones (`pp. 250–265`):** **Cristianismo** (fe de Abel, predominante), **Lillium** (Alberia y tradiciones élficas), **Shukyokami** (Varja), **Aityr** (norte) y **Enneath** (*zafir* en Kushistán, *mular* en Estigia/Salazar).
 

@@ -1,27 +1,34 @@
 ---
 slug: los-once-reinos-santos
 title: "Los Once Reinos Santos"
-aliases: ["Once Reinos Santos", "Reinos Santos"]
+aliases: ["Los Once Reinos Santos", "Reinos Santos", "Primer Concilio Santo"]
 namespace: lore
 category: historia
-bookTheme: core
-coverage: breve
-priority: 50
-tldr: "Periodo posterior al año 3 de Aveh en el que los once Apóstoles supervivientes alzaron Arkángel sobre las ruinas de Sólomon y repartieron la humanidad en once reinos cristianos."
+bookTheme: elan
+coverage: completo
+priority: 57
+tldr: "Tras arrasar Sólomon (año 3), los once Apóstoles restantes alzaron Arkángel sobre sus ruinas, prohibieron lo sobrenatural y dividieron la humanidad en once Reinos Santos. La marcha de Thanos Shetep tensó Kushistán y, muertos los Apóstoles, las disputas fracturaron la unidad."
 infobox:
-  tipo: "Era histórica / confederación"
+  tipo: "Era histórica (años 3–223)"
   subsistema: "Historia de Gaïa"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "22"
-    section: "Los Once Reinos Santos"
-  terminosClave: ["Arkángel", "Apóstoles", "Pietro Giovanni", "Año 3"]
+    section: "Cap. 2: Los Once Reinos Santos"
+  terminosClave: ["Año 3", "Arkángel", "11 Apóstoles", "Thanos Shetep"]
 references:
   - book: "Gaïa Vol. I"
     pages: "22"
     section: "Los Once Reinos Santos"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-Tres años después de la muerte de Cristo, sus once Apóstoles derrocaron a *Rómulo*, comenzaron la construcción de *Arkángel* (en [[abel|Abel]]) sobre las ruinas de *Sólomon* y fundaron **Los Once Reinos Santos** (*Gaïa Vol. I*, p. 22). Aunque trajeron un largo periodo de auge bajo la **[[la-fe-cristiana|fe cristiana]]**, las rivalidades entre sus descendientes abrieron la puerta a **[[la-guerra-de-dios|La Guerra de Dios]]**.
+En respuesta a la crucifixión de Cristo, los once Apóstoles restantes demolieron Sólomon y celebraron el **primer Concilio Santo** (*Gaïa Vol. I*, p. 22). Tras soñar esa noche con el Mesías, dividieron las tierras humanas en **once reinos**.
+
+## Esplendor y decadencia (`3–223`)
+- **Fundación de [[arkangel|Arkángel]] (año `3`):** la ciudad vaticana se erigió sobre las ruinas de Sólomon como capital de la humanidad. Se proscribió la magia y se mantuvieron cerradas las fronteras frente a las demás razas.
+- **Grieta en el sur:** el Apóstol **Thanos Shetep** abandonó su reino en el año `11` obsesionado por vengarse de Iscariote, dejando a [[kushistan|Kushistán]] volver a sus tradiciones *Enneath* y generando una fricción permanente.
+- **Fragmentación:** tras la muerte de los Apóstoles originales, los once reinos se agruparon en **cuatro bloques rivales**, debilitados precisamente cuando nacía en secreto el duodécimo reino: el Imperio de **Judas**.
+
+Véase [[la-guerra-de-dios|La Guerra de Dios]].

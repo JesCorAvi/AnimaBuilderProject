@@ -1,33 +1,38 @@
 ---
 slug: las-guerras-secretas
 title: "Las Guerras Secretas"
-aliases: ["Guerras Secretas", "Guerras en la Sombra"]
+aliases: ["Las Guerras Secretas", "Guerras en la Sombra"]
 namespace: lore
 category: historia
 bookTheme: elan
 coverage: completo
-priority: 54
-tldr: "Cinco conflictos ocultos de escala apocalíptica librados a espaldas de la población de Gaïa: los Primigenios, el Consorcio de las Sombras, Baal, Ergo Mundus y la Ruptura de los Cielos."
+priority: 59
+tldr: "Crisis apocalípticas ocurridas a espaldas de la humanidad en los siete siglos imperiales, encubiertas por el Imperio o la Iglesia: Primigenios (110.000 bajas), Consorcio de las Sombras (48.000), Baal (550.000), Ergo Mundus (400) y la Ruptura de los Cielos."
 infobox:
-  tipo: "Ciclo de conflictos ocultos"
-  subsistema: "Historia secreta de Gaïa"
+  tipo: "Índice histórico"
+  subsistema: "Historia de Gaïa"
   libroPrincipal:
     book: "Gaïa Vol. II"
     pages: "168–174"
-    section: "Las Guerras Secretas"
-  terminosClave: ["Primigenios", "Consorcio de las Sombras", "Baal", "Ergo Mundus", "Ruptura de los Cielos"]
+    section: "Cap. 5: Otros Cuentos de Gaïa"
+  terminosClave: ["5 Guerras Secretas", "Encubrimiento", "Inquisición", "Elienai Grimoire"]
 references:
   - book: "Gaïa Vol. II"
     pages: "168–174"
-    section: "Capítulo 5: Guerras Secretas"
+    section: "Las Guerras Secretas"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-Bajo la historia pública del Imperio se libraron cinco **Guerras Secretas** (*Guerras en la Sombra*), registradas solo por órdenes como **[[tol-rauko|Tol Rauko]]** o **[[imperium|Imperium]]** (*Gaïa Vol. II*, pp. 168–174):
+Creer que [[la-ruptura-de-los-cielos|la Ruptura de los Cielos]] fue la única crisis existencial desde la fundación del Imperio es un error (*Gaïa Vol. II*, pp. 168–174). Durante los Siete Siglos, **Gaïa bordeó el abismo** varias veces en conflictos ocultos y encubiertos ante la población mediante la influencia del Imperio y [[iglesia-de-abel|la Iglesia]].
 
-1. **[[primera-guerra-secreta-primigenios|Primera Guerra: El Alzamiento de los Primigenios]]** (`pp. 168–169`).
-2. **[[segunda-guerra-secreta-consorcio-de-las-sombras|Segunda Guerra: El Consorcio de las Sombras]]** (`p. 170`).
-3. **[[tercera-guerra-secreta-baal|Tercera Guerra: Baal, La Puerta del Infierno]]** (`pp. 171–172`).
-4. **[[cuarta-guerra-secreta-ergo-mundus|Cuarta Guerra: Ergo Mundus]]** (`pp. 172–174`).
-5. **[[la-ruptura-de-los-cielos|Última Guerra: La Ruptura de los Cielos]]** (`p. 174`).
+## Resumen de las cinco Guerras Secretas
+| Conflicto | Periodo / Año | Amenaza principal | Bajas estimadas |
+| --- | --- | --- | ---: |
+| **[[primera-guerra-secreta-primigenios\|1.ª: Alzamiento de los Primigenios]]** | `356–357` | Balzak de *Yha-Teli-Yuan*, *Nyogtha*, *Vorvadoss* y *Zuchequon* | **`110.000`** |
+| **[[segunda-guerra-secreta-consorcio-de-las-sombras\|2.ª: Consorcio de las Sombras]]** | Siglo IV–V | *Absolom, Avaricia, Hitsuko no Ebi* y la *Aeon Kali* | **`48.000`** |
+| **[[tercera-guerra-secreta-baal\|3.ª: Baal, La Puerta del Infierno]]** | `479–481` | El Mensajero *Baal* y *Druaga* (*Khemi*) | **`550.000`** |
+| **[[cuarta-guerra-secreta-ergo-mundus\|4.ª: Ergo Mundus]]** | `~552` | El Mensajero *Ergo Mundus* (*Le Grimuah*) | **`400`** |
+| **[[la-ruptura-de-los-cielos\|Última: La Ruptura de los Cielos]]** | `988` | *Eljared* y la *Nueva Cofradía* | *Guerra abierta / global* |
+
+Véase [[el-preludio-del-fin|El Preludio del Fin]] y [[los-mensajeros|Los Mensajeros]].

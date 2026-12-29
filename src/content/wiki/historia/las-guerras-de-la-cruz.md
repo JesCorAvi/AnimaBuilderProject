@@ -1,27 +1,35 @@
 ---
 slug: las-guerras-de-la-cruz
 title: "Las Guerras de la Cruz"
-aliases: ["Guerras de la Cruz", "Cruzada de Abel"]
+aliases: ["Las Guerras de la Cruz", "Abel", "Cristo", "Fenrisulf"]
 namespace: lore
 category: historia
-bookTheme: core
-coverage: breve
-priority: 50
-tldr: "Campaña unificadora emprendida por Abel (Cristo) y sus Doce Apóstoles para reunir a la humanidad bajo una única fe y acabar con la hegemonía de Sólomon."
+bookTheme: elan
+coverage: completo
+priority: 58
+tldr: "Cruzada unificadora de Abel (-10 a 0) tras el atentado de Yehudah en Ilion: sometió a la humanidad salvo Sólomon, abatió al dios Fenrisulf (recibiendo el título Cristo de Saulo), cerró fronteras a otras razas y pactó la no intervención con Phometeum Noah en Khronos."
 infobox:
-  tipo: "Conflicto histórico"
+  tipo: "Conflicto fundador"
   subsistema: "Historia de Gaïa"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "21"
-    section: "Las Guerras de la Cruz"
-  terminosClave: ["Abel", "Doce Apóstoles", "Sólomon", "Rómulo"]
+    pages: "20–21, 30"
+    section: "Cap. 2: La Llegada / Las Guerras de la Cruz"
+  terminosClave: ["Abel", "Pietro Giovanni", "Ilion", "Fenrisulf", "Khronos"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "21, 30"
+    pages: "20–21, 30"
     section: "Las Guerras de la Cruz"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-Las **Guerras de la Cruz** fueron la cruzada mediante la cual *Abel* (*Cristo*) y sus *Doce Apóstoles* abandonaron su actitud pasiva y aseguraron las fronteras norte, sur y este del Viejo Continente antes de marchar sobre el decadente imperio de *Sólomon*, gobernado por *Rómulo* (*Gaïa Vol. I*, p. 21). Su culminación desembocó en **[[el-reino-de-los-cielos|El Reino de los Cielos]]**.
+**Las Guerras de la Cruz** (`-10` a `0`) transformaron la predicación pacífica de **Abel** en una cruzada unificadora bajo el símbolo de la cruz (*Gaïa Vol. I*, pp. 20–21, 30).
+
+## Antecedentes y desarrollo
+- **La Llegada (`-16`):** con apenas diez años, Abel apareció en *Netzath* (El Dominio) y reclutó al capitán **Pietro Giovanni**, primero de sus doce Apóstoles, predicando la renuncia a la magia y lo sobrenatural.
+- **Atentado en Ilion:** cuando tenía dieciséis años, archimagos de la **Orden de Yehudah** intentaron ejecutarlo públicamente en *Ilion*; Abel empuñó la espada de un soldado caído, los abatió y abandonó su pasividad.
+- **Unificación y *Cristo*:** reinos enteros se unieron por fe o rebelión interna (solo **Sólomon** resistió). A las puertas del Pico del Mundo, Abel dio muerte al dios viviente **Fenrisulf** (*La Gran Bestia*); el sacerdote **Saulo** marcó su frente con una cruz de sangre y lo nombró **Cristo** (*El Ungido*).
+- **Ruptura racial y Khronos:** la humanidad cerró sus fronteras (Sylvanus aceptó; los Jayán fueron expulsados). Para evitar una guerra contra los [[cultura-dukzarist|Duk'zarist]], Cristo entró solo en su capital flotante **Khronos** y persuadió a la emperatriz **Phometeum Noah** de no intervenir. Tenía **28 años**.
+
+Véase [[el-reino-de-los-cielos|El Reino de los Cielos]].

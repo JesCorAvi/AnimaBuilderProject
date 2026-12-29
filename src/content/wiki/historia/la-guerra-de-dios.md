@@ -1,29 +1,35 @@
 ---
 slug: la-guerra-de-dios
 title: "La Guerra de Dios"
-aliases: ["Guerra de Dios", "Reino de Judas", "Rah Sith"]
+aliases: ["La Guerra de Dios", "Batalla de las Cenizas", "Imperio de Judas"]
 namespace: lore
 category: historia
-bookTheme: core
+bookTheme: elan
 coverage: completo
-priority: 55
-tldr: "Cataclísmico conflicto (223–226 Aveh) en el que Rah Sith y La Cofradía desafiaron a los Once Reinos Santos y a Zhorne Giovanni, culminando en la activación de la Máquina en Tol Rauko."
+priority: 62
+tldr: "Conflicto apocalíptico (223–226) iniciado por Rah Sith y su Imperio de Judas desde Tol Rauko usando tecnología de Sólomon, monstruos y la captura de Ark Noah. Solo la alianza de Zhorne Giovanni y Taumiel Ul Del Sylvanus logró frenarlo antes de Términus."
 infobox:
-  tipo: "Guerra continental cataclísmica"
+  tipo: "Guerra mundial (223–226)"
   subsistema: "Historia de Gaïa"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "22–25"
-    section: "La Guerra de Dios"
-  terminosClave: ["Rah Sith", "La Cofradía", "Zhorne Giovanni", "Batalla de las Cenizas", "223–226"]
+    pages: "22–24, 30"
+    section: "Cap. 2: La Guerra de Dios"
+  terminosClave: ["223–226", "Rah Sith", "La Cofradía", "Zhorne Giovanni", "Taumiel"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "22–25, 30–31"
-    section: "La Guerra de Dios y Cronología"
+    pages: "22–24, 30"
+    section: "La Guerra de Dios"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-La **Guerra de Dios** (`223–226`) enfrentó a los **[[los-once-reinos-santos|Once Reinos Santos]]** contra el duodécimo reino de *Judas*, alzado por *Rah Sith* y los ocho campeones de **[[la-cofradia|La Cofradía]]** (*Gaïa Vol. I*, pp. 22–24).
+El **13 de septiembre de `223`**, **[[rah-sith|Rah Sith]]** —último descendiente de Iscariote— reveló el secreto **Imperio de Judas**, dando inicio a los tres años más devastadores de la historia (*Gaïa Vol. I*, pp. 22–24, 30).
 
-Su punto de inflexión llegó en la *Batalla de las Cenizas* y más tarde en la campaña de **[[terminus-y-el-oscuro-dia-despues|Términus]]**, donde *Zhorne Giovanni* —heredero de *Pietro Giovanni*— recuperó el Viejo Continente antes de que Rah activase su Máquina desde [[tol-rauko|Tol Rauko]], sepultando lo sobrenatural bajo [[cosmologia-y-la-vigilia|La Barrera]].
+## Desarrollo clave
+- **Superioridad de Judas:** con tecnología de las [[logias-perdidas|Logias Perdidas]], hechiceros proscritos, mutaciones sobrenaturales y horrores primigenios, Rah atrajo con engaños a la joven emperatriz [[cultura-dukzarist|duk'zarist]] **Ark Noah** a [[tol-rauko|Tol Rauko]] y la tomó rehén para forzar el apoyo de sus ciudadelas flotantes. *Acheon* cayó en un día.
+- **Alianza desesperada:** rechazados inicialmente por los Reinos Santos, los [[cultura-sylvain|Sylvain]] de **Taumiel Ul Del Sylvanus** intervinieron igualmente. Seis meses después, el joven **[[zhorne-giovanni|Zhorne Giovanni]]** alzó la resistencia y selló la alianza con Taumiel, logrando derribar la ciudadela *Ordos Xenos*.
+- **La Batalla de las Cenizas:** ante más de cinco millones de soldados aliados, Rah descendió junto a los ocho miembros de **[[la-cofradia|La Cofradía]]** (*[[keith-khaiel-sith|Keith]], [[karla-edil-sith|Karla]], [[yukari-nozuel|Yukari]], [[demeter-stratos|Demeter]], [[millenium|Millenium]], [[lemunia|Lemunia]], [[remiel|Remiel]] y [[markus-eruth-sith|Markus]]*), aniquilando un tercio del ejército en minutos y obligando a la retirada.
+- **El duelo en Yggdrasyll:** tras chocar con [[karla-edil-sith|Karla]], Zhorne y ella quedaron atrapados en *Yggdrasyll* tras un ataque conjunto de Keith; el bando aliado volvió a ceder el Viejo Continente, Varja, Khalis y Lunaris hasta el regreso inesperado de Zhorne.
+
+Véase [[terminus-y-el-oscuro-dia-despues|Términus y el Oscuro Día Después]].

@@ -1,31 +1,36 @@
 ---
 slug: terminus-y-el-oscuro-dia-despues
 title: "Términus y el Oscuro Día Después"
-aliases: ["Términus", "El Oscuro Día Después", "Máquina de Rah"]
+aliases: ["Términus", "El Oscuro Día Después", "Activación de Upnapistim"]
 namespace: lore
 category: historia
-bookTheme: core
-coverage: breve
-priority: 51
-tldr: "Contraofensiva final de Zhorne Giovanni en las llanuras de Términus (226) seguida del colapso provocado por la Máquina de Rah que transformó la geografía y apagó la magia visible."
+bookTheme: elan
+coverage: completo
+priority: 61
+tldr: "Clímax y cataclismo final de la Guerra de Dios (226): más de 20 millones chocaron en Términus hasta que Larvae liberó a Ark Noah en Tol Rauko. Rah activó su máquina, borró dos continentes y debilitó la magia; diez años después Zhorne fundó el Imperio de Abel (233)."
 infobox:
-  tipo: "Batalla y cataclismo histórico"
-  subsistema: "Guerra de Dios"
+  tipo: "Batalla y cataclismo (226–233)"
+  subsistema: "Historia de Gaïa"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "25"
-    section: "Términus y el fin del mundo"
-  terminosClave: ["Zhorne Giovanni", "Términus", "Máquina de Rah", "226"]
+    pages: "25, 30"
+    section: "Cap. 2: Términus y el Oscuro Día Después"
+  terminosClave: ["Año 226", "Larvae", "Ark Noah", "20 millones", "Fundación 233"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "25, 31"
-    section: "Términus y Cronología"
+    pages: "25, 30"
+    section: "Términus y el Oscuro Día Después"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-Tras darse por muerto durante meses, *Zhorne Giovanni* regresó para reconquistar el centro del Viejo Continente y derrotar a varios miembros de **[[la-cofradia|La Cofradía]]** hasta llegar a las llanuras de *Términus* (*Gaïa Vol. I*, p. 25).
+En **`226`**, más de **veinte millones de combatientes** se enfrentaron en las llanuras de **Términus** (*Gaïa Vol. I*, pp. 25, 30): la mayor batalla jamás librada en Gaïa.
 
-:::callout{variant="aviso" title="Solo Director de Juego"}
-Lo que la historia humana llama el *Oscuro Día Después* encubre tanto los estragos de la Máquina de Rah como la instauración de **[[cosmologia-y-la-vigilia|La Barrera]]** por los **[[imperium|Poderes en la Sombra]]**, aislando la mayoría de razas sobrenaturales del mundo cotidiano (*Core Exxet*, pp. 268–273).
-:::
+## La liberación de Ark Noah y el cataclismo
+- **Giro en Tol Rauko:** el Duk'zarist **Larvae** penetró en [[tol-rauko|Tol Rauko]], descubrió la gigantesca máquina de Rah alimentada por las almas de la guerra y liberó a **Ark Noah**. Al saber la verdad el segundo día, los Duk'zarist cambiaron de bando y arrasaron las tropas de Judas.
+- **Fin de la magia antigua:** Rah regresó de inmediato (sin llegar a cruzarse nunca con [[zhorne-giovanni|Zhorne]]) y **activó su máquina**, fundiéndose con ella y desapareciendo. **Dos continentes enteros se esfumaron**, centenares de millones murieron, dragones y titanes se retiraron y razas como Sylvain o Daimah sintieron ahogarse por la pérdida de esencia mágica.
+
+## El Oscuro Día Después y el año `233`
+Rechazado por Taumiel (que regresó a salvar lo que quedaba tras desaparecer *Khalis*), Zhorne reconstruyó **Arkángel** y trató inicialmente de mantener una sociedad abierta a otras razas y magos. Los ataques de herederos de Yehudah y de Devas interiores confirmaron que la coexistencia era inviable: expulsó a lo sobrenatural bajo pena de exterminio, iniciando el velo de olvido humano. El **16 de septiembre de `233`**, día de su boda, Zhorne fundó el **Sacro Santo Imperio de Abel**.
+
+Véase [[los-siete-siglos|Los Siete Siglos del Imperio]].

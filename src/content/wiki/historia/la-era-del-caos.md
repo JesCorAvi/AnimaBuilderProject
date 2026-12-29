@@ -1,29 +1,43 @@
 ---
 slug: la-era-del-caos
 title: "La Era del Caos"
-aliases: ["Era del Caos", "Guerra de la Oscuridad"]
+aliases: ["La Era del Caos", "Guerra de la Oscuridad"]
 namespace: lore
 category: historia
-bookTheme: core
+bookTheme: elan
 coverage: completo
-priority: 52
-tldr: "Larga edad anterior al año 0 de Aveh iniciada tras la olvidada Guerra de la Oscuridad; vio el auge y caída de grandes imperios humanos y no humanos como Sólomon, Sylvain y Duk'zarist."
+priority: 57
+tldr: "Largo periodo anterior al advenimiento de Abel (iniciado tras la Guerra de la Oscuridad hace más de 10.000 años): nacieron las grandes culturas humanas y no humanas, convivían dioses y mortales, y surgieron Sólomon, Kushistán, Kuon Teikoku y Haufmarsormen."
 infobox:
   tipo: "Era histórica"
-  subsistema: "Historia de Gaïa"
+  subsistema: "Cronología de Gaïa"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "20"
-    section: "La Era del Caos"
-  terminosClave: ["Guerra de la Oscuridad", "Sólomon", "Imperios antiguos"]
+    pages: "20, 30"
+    section: "Cap. 2: Historia y Cronología"
+  terminosClave: ["Guerra de la Oscuridad", "Pre-Abel", "Cronología -10.000 a -16"]
 references:
   - book: "Gaïa Vol. I"
     pages: "20, 30"
-    section: "La Era del Caos y Cronología"
+    section: "La Era del Caos / Cronología"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-La **Era del Caos** engloba más de diez milenios de historia fragmentada anteriores a la aparición de Cristo (*Gaïa Vol. I*, p. 20). Su comienzo suele situarse tras la catastrófica *Guerra de la Oscuridad*, en una época en la que humanos y razas sobrenaturales convivían abiertamente.
+**La Era del Caos** abarca la historia anterior al nacimiento de Abel —del que Iglesia y [[tol-rauko|Tol Rauko]] borraron o velaron gran parte— (*Gaïa Vol. I*, pp. 20, 30). Se inició tras la apocalíptica **Guerra de la Oscuridad** (hace más de diez mil años) y vio coexistir abiertamente a la humanidad con razas sobrenaturales, dioses y horrores.
 
-En su transcurso surgieron y cayeron imperios legendarios como *Sólomon*, *Kushistán*, *Lannet*, *Shivat*, las naciones **[[cultura-sylvain|Sylvain]]** y el imperio **[[cultura-dukzarist|Duk'zarist]]**. Ver [[historia-y-cronologia-de-gaia|Historia y Cronología de Gaïa]].
+## Hitos cronológicos principales (`Gaïa Vol. I`, p. 30)
+| Fecha aprox. | Acontecimiento |
+| --- | --- |
+| **`-10.000`** | Los Kami descienden al mundo. |
+| **`-4.000`** | Desaparece la Ciudad Olvidada. |
+| **`-3.000 / -2.700`** | Fundación de *Al Kairr* en el río Iometh; *El Eyad* recibe las revelaciones de Jihamath. |
+| **`-2.500 / -2.400`** | Fundación y caída de **Sólomon** (*las Siete Horas de Fuego*). |
+| **`-1.900 / -1.400`** | *Elura'amman* desciende sobre Al-Enneth; choque aéreo con *Nogos Roxxas* y destrucción de *Al Abyan*. |
+| **`-1.500`** | Las naciones élficas sellan a la mayoría de los **Dioses Primigenios** en la Cordillera de los Vientos. |
+| **`-1.200 / -1.185`** | *Kuon Teikoku* funda *Eien Seimon*; rebelión de *Hideyuki*; surgen [[lannet|Lannet]] y [[shivat|Shivat]]. |
+| **`-750 / -700`** | Gran Guerra de los Devas; Ciclo de Gloria de [[estigia|Estigia]]. |
+| **`-540 / -500`** | Guerras de Pelegrí y caída de *Mnemósite*; **Holst** unifica *Haufmarsormen*. |
+| **`-400 / -300 / -200`** | Ofensiva fallida de Shivat en [[baho|Baho]] (*Parvati*); reunificación de [[kushistan|Kushistán]]; conquista de [[hendell|Hendell]] por *Alfarinn*. |
+
+Véase [[las-guerras-de-la-cruz|Las Guerras de la Cruz]] y [[historia-y-cronologia-de-gaia|Historia y Cronología de Gaïa]].

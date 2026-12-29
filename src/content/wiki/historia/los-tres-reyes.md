@@ -1,27 +1,33 @@
 ---
 slug: los-tres-reyes
 title: "La Leyenda de los Tres Reyes"
-aliases: ["Los Tres Reyes", "Rey de los Espíritus", "Rey del Sol", "Rey de la Sangre"]
+aliases: ["La Leyenda de los Tres Reyes", "Los Tres Reyes", "Rey del Sol"]
 namespace: lore
 category: historia
 bookTheme: elan
-coverage: breve
-priority: 49
-tldr: "El mito más difundido de Eurakia: narra la profecía de las Videntes de Sangre según la cual tres monarcas —Espíritus, Sol y Sangre (Kaleb Zarathos)— derribarían Nyhakryenzarath."
+coverage: completo
+priority: 54
+tldr: "El mito más extendido de Eurakia: las Videntes de Sangre profetizaron que tres monarcas derrocarían a Nyhakryenzarath. Los Antiguos temieron una alianza Sylvanus–Amaterasu–Orbatos, pero los verdaderos tres reyes fueron el Rey de los Espíritus, el esclavo Rey del Sol y el propio Kaleb Zarathos."
 infobox:
-  tipo: "Mito fundador (Eurakia)"
+  tipo: "Mito / profecía"
   subsistema: "Historia de Eurakia"
   libroPrincipal:
     book: "Gaïa Vol. II"
     pages: "174–175"
-    section: "Los Tres Reyes"
-  terminosClave: ["Kaleb Zarathos", "Lim Sidhe", "Nyhakryenzarath", "Videntes de Sangre"]
+    section: "Cap. 5: Los Tres Reyes"
+  terminosClave: ["Nyhakryenzarath", "Rey de los Espíritus", "Rey del Sol", "Kaleb Zarathos"]
 references:
   - book: "Gaïa Vol. II"
     pages: "174–175"
     section: "Los Tres Reyes"
 status: revisado
-lot: G5
+lot: E5E
 ---
 
-La profecía de **Los Tres Reyes** sostiene que el *Rey de los Espíritus* preparó a un esclavo *Lim Sidhe* (el *Rey del Sol*) para derribar el cielo nocturno de **[[el-cielo-de-sangre|Nyhakryenzarath]]**, mientras *Kaleb Zarathos* (el *Rey de la Sangre*) debilitó desde dentro al régimen Vetala (*Gaïa Vol. II*, pp. 174–175).
+**La Leyenda de los Tres Reyes** es el mito más difundido de Eurakia, vinculado directamente a la caída de [[el-cielo-de-sangre|Nyhakryenzarath]] (*Gaïa Vol. II*, pp. 174–175).
+
+## La profecía y su cumplimiento real
+- **Predicción malinterpretada:** las Videntes de Sangre advirtieron que solo la unión de **tres monarcas** pondría en jaque al imperio vetala. Los Antiguos creyeron referirse a **Sylvanus** (Naciones Feéricas), **Amaterasu no Mikoto** (Varja) y **Orbatos** (Imperio Oscuro).
+- **Los verdaderos tres reyes:** el enigmático **Rey de los Espíritus** adiestró en secreto a un niño esclavo hasta convertirlo en el mayor de los Lim Sidhe —el **Rey del Sol**, líder de la rebelión que quebró el velo nocturno—. Irónicamente, el tercer rey de la profecía fue **Kaleb Zarathos**, cuya ambición desencadenó la guerra civil que permitió la derrota vetala.
+
+Véase [[cultura-vetala|Cultura Vetala]].
