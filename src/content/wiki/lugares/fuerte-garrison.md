@@ -1,21 +1,23 @@
 ---
 slug: fuerte-garrison
 title: "Fuerte Garrison"
-aliases: ["Fuerte Garrison"]
+aliases: ["Fuerte Garrison", "Lobos Unicornio"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Fuerte Garrison (Lugares de interés). (Fortaleza, 5.000+ habitantes). El fuerte Garrison es el lugar de instrucción de los Lobos Unicornio, la caballería pesada de elite de Dalaborn, llamada así por el…"
+tldr: "Bastión cerrado de Dalaborn (5.000+ hab.) donde entrenan los Lobos Unicornio; en secreto, el Imperio prueba allí armas experimentales basadas en las Logias Perdidas."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Fortaleza"
   subsistema: "Gaïa Vol. I"
+  bloque: "Dalaborn"
+  afiliacion: "Dalaborn / Imperio de Abel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "63"
     section: "Fuerte Garrison"
-  terminosClave: ["Fuerte Garrison", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Fuerte Garrison", "Dalaborn", "Lobos Unicornio", "Orden del Cielo", "Logias Perdidas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "63"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7C
 ---
 
-**Fuerte Garrison** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 63).
+**Fuerte Garrison** es una fortaleza militar (**5.000+ habitantes**) apartada de cualquier población, cerca de la intersección de [[alberia|Alberia]] y [[galgados|Galgados]], en [[dalaborn|Dalaborn]]. Es el campo de instrucción de los **Lobos Unicornio**, la caballería pesada de élite del principado —llamada así por el cuerno afilado que remata la barda de sus caballos—. El ingreso se gana exclusivamente por mérito propio y su fama afirma que sus armaduras desvían flechas y sus espadas atraviesan líneas enemigas con facilidad.
 
-(Fortaleza, 5.000+ habitantes). El fuerte Garrison es el lugar de instrucción de los Lobos Unicornio, la caballería pesada de elite de Dalaborn, llamada así por el aspecto de la barda portada por los caballos de…
+## Seguridad y experimentos imperiales
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El acceso está estrictamente prohibido: quienes rondan sin autorización corren el riesgo de ser acusados de espionaje y encerrados en la prisión del fuerte a la espera de un juicio predecible.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Desde la llegada de Elisabetta al trono se ha avistado allí a miembros de la [[orden-del-cielo|Orden del Cielo]]: en secreto, [[abel|el Imperio]] emplea el fuerte para desarrollar y probar armas experimentales basadas en las **Logias Perdidas**.
+:::

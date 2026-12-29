@@ -5,17 +5,19 @@ aliases: ["Eytan"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Eytan (Lugares de interés). (Pueblo, 8.500+ habitantes). Eytan es la más grande de las poblaciones que se encuentran en el interior del Bosque de Avalbane."
+tldr: "Mayor población del Bosque de Avalbane en Abel (8.500+ hab.), refugio de artistas y nobles rebeldes integrado entre árboles; lo rige el conde poeta Decaer Braum."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo"
   subsistema: "Gaïa Vol. I"
+  bloque: "Abel"
+  lider: "Conde Decaer Braum"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "43"
     section: "Eytan"
-  terminosClave: ["Eytan", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Eytan", "Bosque de Avalbane", "Abel", "Decaer Braum", "Ruinas de Sólomon"]
 references:
   - book: "Gaïa Vol. I"
     pages: "43"
@@ -24,8 +26,10 @@ status: revisado
 lot: G7C
 ---
 
-**Eytan** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 43).
+**Eytan** es la mayor población situada dentro del **Bosque de Avalbane**, en [[abel|Abel]] (**8.500+ habitantes**). Destaca por su artesanía y su integración con la naturaleza: la mitad se alza en un gran claro y la otra se interna entre los árboles, con viviendas que aprovechan troncos gigantescos como muros adicionales.
 
-(Pueblo, 8.500+ habitantes). Eytan es la más grande de las poblaciones que se encuentran en el interior del Bosque de Avalbane.
+## Ambiente, gobierno y ruinas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La luz matinal filtrada entre las copas le da fama de pueblo para **artistas y soñadores**, reuniendo a numerosos hijos de nobles y burgueses adinerados en etapa rebelde. Su señor es el anciano conde [[decaer-braum|Decaer Braum]] (*Novel Nv 2, ♂*), quien dedica casi todo su tiempo a componer poesía.
+
+Ocasionalmente llegan también «buscadores de tesoros» con la esperanza de saquear las **ruinas de Sólomon** del bosque, aunque rara vez encuentran algo de verdadero valor.

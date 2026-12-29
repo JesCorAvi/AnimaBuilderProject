@@ -5,17 +5,19 @@ aliases: ["Iborr"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Iborr (Lugares de Interés). (Fortaleza, 5.000+ habitantes). Iborr es una gran fortaleza, recientemente restaurada, en la frontera meridional del principado, cerca de la intersección de Togarini y Remo."
+tldr: "Fortaleza fronteriza de Arlan (5.000+ hab.) restaurada por el Consejo Comercial frente a la Alianza Azur; alberga tropas de Tadeus Van Horsman al mando del temible Fritz Baldwin."
 infobox:
-  tipo: "Lugares de Interés"
+  tipo: "Fortaleza"
   subsistema: "Gaïa Vol. I"
+  bloque: "Arlan"
+  lider: "Fritz Baldwin"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "80"
     section: "Iborr"
-  terminosClave: ["Iborr", "Lugares de Interés", "Gaïa Vol. I"]
+  terminosClave: ["Iborr", "Arlan", "Togarini", "Remo", "Tadeus Van Horsman", "Fritz Baldwin"]
 references:
   - book: "Gaïa Vol. I"
     pages: "80"
@@ -24,8 +26,14 @@ status: revisado
 lot: G7D
 ---
 
-**Iborr** (*Lugares de Interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 80).
+**Iborr** es una gran fortaleza (**5.000+ habitantes**) situada en la frontera meridional de [[arlan|Arlan]], junto a la confluencia de [[togarini|Togarini]] y [[remo|Remo]].
 
-(Fortaleza, 5.000+ habitantes). Iborr es una gran fortaleza, recientemente restaurada, en la frontera meridional del principado, cerca de la intersección de Togarini y Remo.
+## Restauración y guarnición
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Abandonada siglos atrás tras la última guerra con [[remo|Remo]], fue modernizada en tiempo récord con fondos del Consejo Comercial para convertirse en la primera —y por ahora única— línea defensiva de [[arlan|Arlan]] frente a un eventual ataque de la **Alianza Azur** (véase [[arbitros-de-azur|Árbitros de Azur]]).
+
+Aloja actualmente a unos **5.000 soldados** del Señor de la Guerra **Tadeus Van Horsman**, con nuevas remodelaciones en marcha ante la llegada prevista de otra división.
+
+## Mando
+
+Comanda la plaza el gigantesco [[fritz-baldwin|Fritz Baldwin]] (*Maestro en Armas Nv 5, ♂*), un coloso de casi **dos metros y medio** con coraza pesada y hacha a dos manos. Su brutal papel en el asalto a [[remo|Remo]] un año atrás da a su presencia en Iborr un claro valor disuasorio.

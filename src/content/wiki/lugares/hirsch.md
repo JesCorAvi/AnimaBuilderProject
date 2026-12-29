@@ -1,21 +1,22 @@
 ---
 slug: hirsch
 title: "Hirsch"
-aliases: ["Hirsch"]
+aliases: ["Hirsch", "Llanuras de Fuchs"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Hirsch (Lugares de interés). (Pueblo, 2.200+ habitantes). Hirsch es un pequeño pueblo de las Llanuras de Fuchs, ubicado en la falda de una gran colina."
+tldr: "Pueblo en ladera de las Llanuras de Fuchs (Lucrecio, 2.200+ hab.), en reconstrucción tras un choque entre Altos Inquisidores y el Cónclave y coronado por una mansión con una brecha a la Vigilia."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lucrecio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "205"
     section: "Hirsch"
-  terminosClave: ["Hirsch", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Hirsch", "Lucrecio", "Llanuras de Fuchs", "Lucanor Giovanni", "Vigilia", "Altos Inquisidores", "Cónclave"]
 references:
   - book: "Gaïa Vol. I"
     pages: "205"
@@ -24,8 +25,12 @@ status: revisado
 lot: G7D
 ---
 
-**Hirsch** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 205).
+**Hirsch** es un pequeño pueblo de [[lucrecio|Lucrecio]] (**2.200+ habitantes**) levantado sobre la ladera de una gran colina en las **Llanuras de Fuchs**, con pronunciados desniveles entre sus viviendas. Actualmente se encuentra en reconstrucción tras resultar gravemente incendiado por un choque reciente entre un grupo de **Altos Inquisidores** y el **Cónclave**.
 
-(Pueblo, 2.200+ habitantes). Hirsch es un pequeño pueblo de las Llanuras de Fuchs, ubicado en la falda de una gran colina.
+## La mansión de la colina
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+En la cima se alza una gran mansión oficialmente vacía desde hace más de **dos décadas**, cuando su dueño noble desapareció tras conspirar para asesinar a [[lucanor-giovanni|Lucanor]].
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Algo desconocido se ha instalado recientemente en el edificio. Aunque los vecinos hablan de un fantasma, su poder existencial supera ampliamente al de un mero espectro y ha abierto una grave disrupción entre el mundo físico y la **Vigilia**. Probablemente la mansión constituya la única puerta hacia el reflejo de Hirsch, aunque nadie ha llegado aún a cruzarla.
+:::

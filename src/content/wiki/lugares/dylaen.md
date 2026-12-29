@@ -5,17 +5,19 @@ aliases: ["Dylaen"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Dylaen (Lugares de Interés). (Ciudad, 17.000+ habitantes). Siguiendo la costa al noreste de Karh se encuentra Dylaen, una pequeña ciudad cuya principal actividad es la fabricación de embarcaciones."
+tldr: "Ciudad astillera de Arlan al noreste de Karh (17.000+ hab.), competitiva en precios, comprometida con la reforestación y dirigida por el ambicioso alcalde Harold Weis."
 infobox:
-  tipo: "Lugares de Interés"
+  tipo: "Ciudad"
   subsistema: "Gaïa Vol. I"
+  bloque: "Arlan"
+  lider: "Harold Weis"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "82"
     section: "Dylaen"
-  terminosClave: ["Dylaen", "Lugares de Interés", "Gaïa Vol. I"]
+  terminosClave: ["Dylaen", "Arlan", "Karh", "Astilleros", "Harold Weis"]
 references:
   - book: "Gaïa Vol. I"
     pages: "82"
@@ -24,8 +26,14 @@ status: revisado
 lot: G7C
 ---
 
-**Dylaen** (*Lugares de Interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 82).
+**Dylaen** es una ciudad costera situada al noreste de [[karh|Karh]], en [[arlan|Arlan]] (**17.000+ habitantes**), cuya economía gira en torno a la **construcción naval**.
 
-(Ciudad, 17.000+ habitantes). Siguiendo la costa al noreste de Karh se encuentra Dylaen, una pequeña ciudad cuya principal actividad es la fabricación de embarcaciones.
+## Astilleros y sostenibilidad
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Aunque sus embarcaciones no igualan la calidad excepcional de las de [[kanon|Kanon]] o [[arabal|Arabal]], los astilleros de Dylaen se han ganado un sólido prestigio gracias al buen oficio local, la materia prima y unos precios sumamente competitivos dentro del espíritu mercantil arlanés.
+
+Un frondoso bosque rodea la localidad y suministra toda la madera necesaria; conscientes de su importancia futura, los responsables de los astilleros destinan parte de su personal a **replantar árboles** para las generaciones venideras.
+
+## Gobierno
+
+El alcalde es [[harold-weis|Harold Weis]] (*Novel Nv 2, ♂*), hombre de negocios empeñado en impulsar la ciudad sobornando a altos cargos imperiales para conseguir un gran contrato destinado a ampliar la armada de [[abel|Abel]] ante un posible conflicto.

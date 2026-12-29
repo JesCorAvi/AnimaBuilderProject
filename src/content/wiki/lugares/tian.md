@@ -1,21 +1,23 @@
 ---
 slug: tian
 title: "Tían"
-aliases: ["Tían"]
+aliases: ["Tían", "Cabo de Aryen"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Tían (Lugares de interés). (Ciudad, 13.000+ habitantes). Tían es una ciudad portuaria fundada por colonos de Shivat hace poco más de tres décadas."
+tldr: "Puerto colonial de Shivat en el cabo de Aryen (13.000+ hab.), crecido con rapidez hasta desencadenar ataques a caravanas de Baho y temores de invasión en Sherena y Thirghú."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad portuaria colonial"
   subsistema: "Gaïa Vol. I"
+  bloque: "Baho / Shivat"
+  afiliacion: "Shivat"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "216"
     section: "Tían"
-  terminosClave: ["Tían", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Tían", "Shivat", "Cabo de Aryen", "Baho", "Sherena", "Thirghú"]
 references:
   - book: "Gaïa Vol. I"
     pages: "216"
@@ -24,8 +26,10 @@ status: revisado
 lot: G7G
 ---
 
-**Tían** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 216).
+**Tían** es una ciudad portuaria (**13.000+ habitantes**) fundada por colonos de [[shivat|Shivat]] hace poco más de **tres décadas**, cuando unos náufragos desembarcaron en el **cabo de Aryen** y se asentaron como pescadores. Cuando **Sherena** reparó en su existencia ya superaba el centenar de vecinos y decidió ignorarla.
 
-(Ciudad, 13.000+ habitantes). Tían es una ciudad portuaria fundada por colonos de Shivat hace poco más de tres décadas.
+## Expansión e inquietud en Baho
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+En la última década, una gran oleada de colonos shivatenses aceleró su crecimiento, alzando viviendas, templos, un gran puerto y un palacete para el supervisor noble enviado por el Emperador de [[shivat|Shivat]]. Los señores de [[baho|Baho]] no han obtenido respuestas claras sobre sus intenciones.
+
+Recientemente, partidas armadas salidas de Tían han asaltado caravanas de [[baho|Baho]] y tomado aldeas vecinas. Ante el intenso tráfico de barcos shivatenses, los gobernantes de **Sherena** y [[thirghu|Thirghú]] temen el comienzo de una invasión procedente de Varja.

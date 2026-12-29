@@ -1,21 +1,22 @@
 ---
 slug: puerto-leena
 title: "Puerto Leena"
-aliases: ["Puerto Leena"]
+aliases: ["Puerto Leena", "Leena"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Puerto Leena (Lugares de interés). (Ciudad, 36.000+ habitantes). Leena es la ciudad portuaria más importante de Dalaborn, pues aprovecha la zona que abre el Anluin en la Meseta de Argadas para comunicar…"
+tldr: "Principal puerto de Dalaborn (36.000+ hab.), puerta imperial de los Yermos Gélidos famosa por sus pieles de foca, carne de ballena, astilleros y peso burgués."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad portuaria"
   subsistema: "Gaïa Vol. I"
+  bloque: "Dalaborn"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "63"
     section: "Puerto Leena"
-  terminosClave: ["Puerto Leena", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Puerto Leena", "Dalaborn", "Meseta de Argadas", "Anluin", "Yermos Gélidos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "63"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7F
 ---
 
-**Puerto Leena** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 63).
+**Puerto Leena** es la principal ciudad portuaria de [[dalaborn|Dalaborn]] (**36.000+ habitantes**). Aprovecha el paso abierto por el **Anluin** en la **Meseta de Argadas** para enlazar cómodamente la costa con el interior, consolidando un próspero mercado de ultramar.
 
-(Ciudad, 36.000+ habitantes). Leena es la ciudad portuaria más importante de Dalaborn, pues aprovecha la zona que abre el Anluin en la Meseta de Argadas para comunicar cómodamente la costa con el interior.
+## Comercio con el norte y burguesía
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Al ser el puerto más cercano a los **Yermos Gélidos**, pescadores y mercaderes septentrionales lo usan como puerta de entrada al [[abel|Imperio]], destacando productos muy cotizados como **pieles de foca** y **carne de ballena**, tenida por un manjar exquisito.
+
+Probablemente sea la única ciudad de [[dalaborn|Dalaborn]] donde la **burguesía** posee una influencia comparable a la nobleza. En los últimos años han surgido compañías astilleras que crecen con rapidez, aunque por debajo del ritmo de [[kanon|Kanon]]. Tras la fragmentación imperial abundan tanto marinos del norte de paso como compañías mercenarias en busca de contrato.
