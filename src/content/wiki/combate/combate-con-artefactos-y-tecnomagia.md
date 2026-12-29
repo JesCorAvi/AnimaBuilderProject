@@ -1,15 +1,15 @@
 ---
 slug: combate-con-artefactos-y-tecnomagia
 title: Combate Sobrenatural y Notas de Tecnomagia
-aliases: [Combate sobrenatural, Tablas de combate sobrenatural, Técnica característica, Técnica mayor, Tecnomagia, Logias, Logias perdidas, Ciencia, Cristales psíquicos, Armas de fuego, Atrapar, Controlar a distancia, Ataque a distancia, Movimiento acelerado, Refuerzo físico, Escudo protector]
+aliases: [Combate sobrenatural, Tablas de combate sobrenatural, Técnica característica, Técnica mayor, Tecnomagia, Logias, Logias perdidas, Ciencia, Cristales psíquicos, Atrapar, Controlar a distancia, Ataque a distancia, Movimiento acelerado, Refuerzo físico, Escudo protector, Prometheus Tabla 16, Prometheus Tabla 17, Prometheus Tabla 18, Prometheus Tabla 19]
 namespace: reglas
-category: artefactos
+category: combate
 bookTheme: arcana
-priority: 95
-tldr: "El Capítulo IV de Prometheus Exxet (pp. 114–116) introduce 9 Tablas de Combate Sobrenatural (pagadas con PD y CM) para luchar usando artefactos: desde Controlar a Distancia y Escudo Protector hasta Técnica Característica/Mayor. Prometheus NO contiene un capítulo de reglas de Tecnomagia o Logias: estas existen en el canon mediante Ciencia/Ocultismo y notas de El Círculo de Bardos."
+priority: 85
+tldr: "El Capítulo IV de Prometheus Exxet (pp. 114–116) introduce 9 Tablas de Combate Sobrenatural (pagadas con PD y CM) con sus Tablas 16–19 íntegras para luchar usando artefactos: desde Controlar a Distancia y Escudo Protector hasta Técnica Característica y Mayor. Prometheus NO contiene reglas de Tecnomagia o Logias; su estado real en el canon procede de El Círculo de Bardos."
 tldrSteps:
-  - "Comprobar que tu artefacto genera el tipo de efecto requerido (energía, intensidades, telequinesis, etc.) y cumplir las habilidades mínimas."
-  - "Invertir PD y CM en la tabla deseada (los Maestros en Armas reducen el coste de estas tablas de Prometheus, no el de PM/PP)."
+  - "Comprobar que tu artefacto genera el efecto requerido y cumplir las habilidades mínimas."
+  - "Invertir PD y CM en la tabla deseada (Maestro en Armas reduce el coste en PD de estas tablas, no de PM/PP)."
   - "En Técnica Característica / Mayor: declarar con 1 asalto de antelación, pagar 1 Ki / 10 Zeón (o 2 Ki / 20 Zeón en Mayor) y respetar la espera (5 o 2 asaltos)."
   - "Para artefactos tecnológicos o Logias (sin manual publicado), combinar Ciencia/Ocultismo/Logias a criterio del DJ."
 quickTable:
@@ -27,15 +27,15 @@ quickTable:
     - ["Técnica Mayor", "180+ HA/HD + T.C.", "20 PD / 20 CM", "Mejora una Técnica Característica"]
 infobox:
   tipo: Tablas de combate y canon
-  subsistema: Artefactos (Prometheus Exxet)
+  subsistema: Combate Sobrenatural (Prometheus Exxet)
   libroPrincipal:
     book: Prometheus Exxet
     pages: "114–116"
     section: "Capítulo IV: Combate Sobrenatural (Tablas 16–19)"
-  terminosClave: [Combate Sobrenatural, Técnica Característica, Técnica Mayor, Logias, Tecnomagia]
+  terminosClave: [Combate Sobrenatural, Técnica Característica, Técnica Mayor, Logias, Tecnomagia, Tablas 16–19]
   formulasRapidas:
     - etiqueta: Consumo Técnica Característica
-      formula: "1 Ki o 10 Zeón  |  Espera 5 asaltos (2 con Técnica Mayor)"
+      formula: "1 Ki o 10 Zeón | Espera 5 asaltos (2 con Técnica Mayor)"
     - etiqueta: Ataque a Distancia (Tabla 16)
       formula: "1–4: 20 | 5–8: 40 | 9–12: 60 | 13–20: 100 | 20+: 140"
 authorFaqs:
@@ -64,23 +64,42 @@ references:
   - book: El Círculo de Bardos
     pages: "14/06/2020; Parte II (2020); 19/09/2025"
 status: revisado
-lot: E
+lot: R5
 ---
 
-## Tablas de Combate Sobrenatural (Prometheus, pp. 114–116)
+## Tablas 16 a 19 de Prometheus Exxet (pp. 115–116)
 
-Estas 9 tablas permiten exprimir un artefacto en combate como si fuera un estilo marcial (ver [[modulos-y-tablas-de-combate|Módulos y Tablas de Combate]]). Destacan **Ataque a Distancia** (`Tabla 16`, 1 Ki / 10 Zeón, 5 asaltos de espera o `1` punto de [[cansancio-y-recuperacion|Cansancio]]), **Incremento de Daño** (`Tabla 18`, `+10` a `+50` según intensidades), **Movimiento Acelerado / Refuerzo Físico** (`Tablas 17 y 19`, de `+1` hasta `25 kg` a `+6` e *Inhumanidad* hasta `1 tonelada`) y **Escudo Protector** (`+30` a proyectiles sin penalizador de turno, pero **`-50`** en cuerpo a cuerpo y sí sufre penalizadores por ataques adicionales).
+Además del resumen de las 9 tablas en la ficha superior (ver también [[modulos-y-tablas-de-combate|Módulos y Tablas de Combate]]), estos son los valores completos de las Tablas 16 a 19:
 
-- **Técnica Característica (`40 PD / 30 CM`):** exige declarar con **1 asalto de antelación** y no se combina con Técnicas de Ki, conjuros ni poderes psíquicos (sí con [[maniobras-de-combate|maniobras]]). Permite elegir entre `+40 HA` (`+10` ante quien ya la vio), `+20 HA/+20 daño`, `1` ataque extra sin penalizador, `+50` Turno, área `1 m`, anular `2` defensas adicionales, `+20 HD` contra un ataque, `+50` contraataque o concentrar hasta `5` asaltos (`+20 daño/asalto`).
-- **Técnica Mayor (`20 PD / 20 CM`):** eleva el coste a **`2 Ki / 20 Zeón`** y mejora una Técnica Característica concreta (ej. `+20` ante advertidos, área `3 m`, espera `2` asaltos, `½` pen. apuntar, `+25` Turno, `+10 HA/HD`, o `+5 HA/asalto` concentrando).
+| Tabla 16: Ataque a Distancia | Daño Base | Tabla 18: Incremento de Daño | Bono |
+| --- | ---: | --- | ---: |
+| `1 a 4` intensidades | `20` | `1 a 4` intensidades | `+10` |
+| `5 a 8` intensidades | `40` | `5 a 8` intensidades | `+20` |
+| `9 a 12` intensidades | `60` | `9 a 12` intensidades | `+30` |
+| `13 a 20` intensidades | `100` | `13 a 20` intensidades | `+40` |
+| `20+` intensidades | `140` | `20+` intensidades | `+50` |
+
+| Peso telequinético | Mov. Acelerado (T17) / Refuerzo Físico (T19) | Máximo | Especial |
+| --- | :---: | ---: | --- |
+| Hasta `25 kg` | `+1` | `10` | — |
+| Hasta `50 kg` | `+2` | `10` | — |
+| Hasta `100 kg` | `+3` | `11` | *Inhumanidad* |
+| Hasta `250 kg` | `+4` | `12` | *Inhumanidad* |
+| Hasta `500 kg` | `+5` | `12` | *Inhumanidad* |
+| Hasta `1 tonelada` | `+6` | `13` | *Inhumanidad* |
+
+- **Ataque a Distancia:** `1` asalto de preparación, acción completa, consume `1 Ki` o `10 Zeón` y requiere **`5` asaltos** de espera (o `1` punto de [[cansancio-y-recuperacion|Cansancio]]).
+- **Escudo Protector:** `+30` contra proyectiles sin penalizador de turno; en cuerpo a cuerpo **no** suma el bono defensivo y aplica **`-50`**.
+- **Técnica Característica (`40 PD / 30 CM`):** exige declarar con **1 asalto de antelación** y no se combina con Técnicas de Ki, conjuros ni poderes psíquicos (sí con [[maniobras-de-combate|maniobras]]). Opciones: `+40 HA` (`+10` ante advertidos), `+20 HA / +20 daño`, `1` ataque extra sin penalizador, `+50` Turno, área `1 m`, anular `2` defensas adicionales, `+20 HD` contra un ataque, `+50` contraataque o concentrar hasta `5` asaltos (`+20 daño/asalto`).
+- **Técnica Mayor (`20 PD / 20 CM`):** sube el coste a **`2 Ki / 20 Zeón`** y mejora una Técnica Característica concreta (espera `2` asaltos, área `3 m`, `+20` ante advertidos, etc.).
 
 :::author-faq{id="faq-tec-mea-prometheus"}:::
 
 ## Estado real de la Tecnomagia y la Ciencia en reglas
 
-> **Transparencia editorial:** *Prometheus Exxet* **no** incluye un capítulo ni tablas de reglas de *Tecnomagia*, *Logias* ni armas de fuego avanzadas (las armas básicas y pólvora residen en `Core Exxet` y `Complemento Web Vol. 2 p. 1`).
-
-Lo que establece el canon oficial sobre **Logias Perdidas**, **tecnomagia de Sólomon** y **cristales psíquicos** proviene de *Gaïa* y de las aclaraciones del autor:
+:::callout{variant="nota" title="Transparencia editorial"}
+Prometheus Exxet NO incluye un capítulo ni tablas de reglas de Tecnomagia, Logias ni armas de fuego avanzadas (las armas básicas y pólvora residen en Core Exxet y Complemento Web Vol. 2 p. 1 / Vol. 3 p. 5).
+:::
 
 :::author-faq{id="faq-tec-logias-no-prom"}:::
 :::author-faq{id="faq-tec-cristales-psi"}:::

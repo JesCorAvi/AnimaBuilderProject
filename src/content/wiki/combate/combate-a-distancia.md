@@ -95,6 +95,8 @@ lot: A
 
 ## Recarga, cadencia de fuego y lluvia de proyectiles
 
+Para las tablas completas de armas de disparo, armas de pólvora, *Arco de balas*, *Daikyu*, *Uchi-ne* y *Kunai* (*CW3* p. 5), consulta [[recarga-cadencia-y-armas-de-fuego|Recarga, Cadencia de Fuego y Armas de Fuego]] y las maniobras avanzadas de [[maniobras-avanzadas-y-maestras|Maniobras Avanzadas, Maestras y Sacrificios]]. Para el bono de `+30` contra blancos grandes (`> 2,5 m`), ver [[diferencia-de-tamano-en-combate|Diferencia de Tamaño en Combate]].
+
 - **Disparo (Índice de recarga):** `1` = cada asalto (arco); `2` = un asalto sí y otro no (ballesta). Cada **`100` puntos** en la mayor entre `HA` y *Trucos de manos* reduce `1` asalto la recarga con **`-30` acumulable** a todos los disparos del asalto (si baja de `1`, permite disparar más de una vez por asalto).
 - **Lanzamiento (CF):** divide tu mayor valor entre `HA` y *Trucos de manos* por la `CF` del arma (mín. 1 lanzamiento/asalto). Cada proyectil adicional impone **`-10`** a todos los lanzamientos del asalto. Objetos no listados usan `CF 80` (P/M) o `CF 120` (G).
 - **Lluvia de proyectiles:** más de `10` tiradores (diferencia `HA ≤ 60`) pueden agruparse en una sola tirada: `HA del mejor + 150` fijo y **daño base ×4**.

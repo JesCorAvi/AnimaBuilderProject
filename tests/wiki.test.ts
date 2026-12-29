@@ -489,7 +489,7 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     const artefactosChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'artefactos.json'), 'utf-8')),
     );
-    expect(artefactosChunk.articles.length).toBeGreaterThanOrEqual(6);
+    expect(artefactosChunk.articles.length).toBeGreaterThanOrEqual(5);
     expect(artefactosChunk.articles.every((a) => a.bookTheme === 'core' || a.bookTheme === 'arcana')).toBe(true);
 
     const bestiarioChunk = WikiChunkSchema.parse(

@@ -92,7 +92,7 @@ lot: A
 | **Adversario pequeño** | `-10` | — | — | — | — | ≤ ½ del tamaño (no aplica en área) |
 | **Adversario diminuto** | `-20` | `-10` | — | — | — | ≤ 1/10 del tamaño (no aplica en área) |
 
-*(Los penalizadores de [[estados-alterados|Estados Alterados]] en vivo —Miedo, Terror, Dolor, Sangrado— se consultan también en esa entrada.)*
+*(Los penalizadores de [[estados-alterados|Estados Alterados]] en vivo —Miedo, Terror, Dolor, Sangrado— se consultan también en esa entrada. Para reglas ampliadas y casos avanzados consulta: [[subterfugio-en-combate|Subterfugio en Combate]], [[combate-montado-aereo-y-submarino|Combate Montado, Aéreo y Submarino]], [[combate-en-oscuridad-y-detecciones|Combate en Oscuridad, Invisibilidad y Detecciones]], [[diferencia-de-tamano-en-combate|Diferencia de Tamaño en Combate]], [[desequilibrio-y-entorno-de-alto-nivel|Desequilibrio, Impactos y Entorno de Alto Nivel]], [[aprendizaje-marcial-y-de-tecnicas|Aprendizaje de Técnicas, Ki y Artes Marciales]] y [[regla-del-cero-y-tabla-de-combate|Regla del Cero y Tabla de Combate]].)*
 
 :::author-faq{id="faq-mod-no-cap"}:::
 :::author-faq{id="faq-mod-vuelo-errata"}:::
