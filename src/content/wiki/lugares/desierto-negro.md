@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Desierto Negro (Accidentes geográficos relevantes). De toda Narses, esta zona desértica fue la que quedó más devastada por el ataque de los ejércitos de Rah durante la Guerra de Dios."
+tldr: "Yermo sin vida de la Isla de Narses devastado en la Guerra de Dios, restringido por la Iglesia porque sirve en secreto como campo de examen final de la Inquisición."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "El Dominio"
+  afiliacion: "Iglesia de Abel / Inquisición"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "163"
     section: "Desierto Negro"
-  terminosClave: ["Desierto Negro", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Desierto Negro", "Narses", "Guerra de Dios", "Rah", "Inquisición"]
 references:
   - book: "Gaïa Vol. I"
     pages: "163"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7B
 ---
 
-**Desierto Negro** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 163).
+El **Desierto Negro** es el sector de [[isla-de-narses|Narses]] más devastado por los ejércitos de **Rah** durante la [[la-guerra-de-dios|Guerra de Dios]]. Los mapas antiguos y las rocas fragmentadas esparcidas sugieren que allí se alzaba antaño una pequeña cadena montañosa. Pese a su aspecto sombrío e inquietante, carece por completo de fauna y flora.
 
-De toda Narses, esta zona desértica fue la que quedó más devastada por el ataque de los ejércitos de Rah durante la Guerra de Dios.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+La [[iglesia-de-abel|Iglesia]] desalienta acercarse alegando peligros indeterminados para encubrir su función real: [[la-inquisicion|la Inquisición]] utiliza el Desierto Negro como **campo de entrenamiento** y **examen final** para sus aprendices, liberando criaturas sobrenaturales para que las cacen y obtengan así el rango de inquisidor.
+:::

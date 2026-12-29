@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Ghaggar (Lugares de interés). (Fortaleza, 4.000+ habitantes). Ghaggar es una ciudad-fortaleza de los Valles de Ashvins, cerca de la frontera con Kashmir."
+tldr: "Mayor ciudad-fortaleza de Baho (4.000+ hab.), en la frontera con Kashmir; dirigida por la beligerante guerrera de Ki Naresh Kerala para frenar a Dandalion."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad-fortaleza"
   subsistema: "Gaïa Vol. I"
+  bloque: "Baho"
+  lider: "Naresh Kerala"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "215"
     section: "Ghaggar"
-  terminosClave: ["Ghaggar", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Ghaggar", "Baho", "Valles de Ashvins", "Kashmir", "Dandalion", "Naresh Kerala", "Thirghú"]
 references:
   - book: "Gaïa Vol. I"
     pages: "215"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7C
 ---
 
-**Ghaggar** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 215).
+**Ghaggar** es la mayor fortificación de [[baho|Baho]] (**4.000+ habitantes**), emplazada en los **Valles de Ashvins** cerca de la frontera con [[kashmir|Kashmir]]. Concebida para proteger las aldeas locales, ha resultado clave en el conflicto actual al contener las avanzadillas del Árbitro **Dandalion** (véase [[cordillera-de-sharanya|Cordillera de Sharanya]]).
 
-(Fortaleza, 4.000+ habitantes). Ghaggar es una ciudad-fortaleza de los Valles de Ashvins, cerca de la frontera con Kashmir.
+## Mando
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Encabeza la fortaleza [[naresh-kerala|Naresh Kerala]] (*Tecnicista Nv 6, ♀*), una de las pocas mujeres de [[thirghu|Thirghú]] reconocidas como guerreras gracias a su dominio del [[fundamentos-del-ki|Ki]]. De carácter muy beligerante, encabeza ocasionalmente incursiones de represalia contra las patrullas de Dandalion en la sabana.

@@ -1,21 +1,22 @@
 ---
 slug: el-bosque-sellado
 title: "El Bosque Sellado"
-aliases: ["El Bosque Sellado"]
+aliases: ["El Bosque Sellado", "Bosque Sellado"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "El Bosque Sellado (Accidentes geográficos relevantes). Situado sobre una zona de grandes colinas en la costa oriental del país, este resplandeciente bosque es poco frecuentado por viajeros, ya que para la…"
+tldr: "Bosque sagrado de colinas orientales en Lannet, supuesto último lugar visitado por los Kami y refugio oculto de un poblado daimah tras una ilusión."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lannet"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "226"
     section: "El Bosque Sellado"
-  terminosClave: ["El Bosque Sellado", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["El Bosque Sellado", "Lannet", "Kami", "Daimah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "226"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7C
 ---
 
-**El Bosque Sellado** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 226).
+**El Bosque Sellado** es una resplandeciente foresta situada sobre grandes colinas en la costa oriental de [[lannet|Lannet]], poco visitada por considerarse un lugar sagrado habitado por espíritus. Corre el rumor de que fue el **último lugar pisado por los Kami** antes de marcharse del mundo mediante algún portal en sus templos abandonados. Algunas aldeas independientes ocupan el interior, aunque incluso sus moradores evitan adentrarse demasiado por temor a las fuerzas peligrosas que vagan entre los árboles.
 
-Situado sobre una zona de grandes colinas en la costa oriental del país, este resplandeciente bosque es poco frecuentado por viajeros, ya que para la gente constituye un lugar sagrado poblado por espíritus.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Un rincón recóndito oculta tras una poderosa ilusión un pequeño **poblado daimah** cuyos habitantes llevan siglos apartados del mundo y siguen evitando darse a conocer tras la independencia de [[lannet|Lannet]].
+:::

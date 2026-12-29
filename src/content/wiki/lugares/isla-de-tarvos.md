@@ -1,21 +1,23 @@
 ---
 slug: isla-de-tarvos
 title: "Isla de Tarvos"
-aliases: ["Isla de Tarvos"]
+aliases: ["Isla de Tarvos", "Tarvos"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Isla de Tarvos (Accidentes geográficos relevantes). Muy inferior a Narses en tamaño, Tarvos es una isla cercana al litoral de Argos."
+tldr: "Fértil isla boscosa frente al litoral de Argos, mucho menor que Narses pero indispensable para abastecer de cultivos a El Dominio."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "El Dominio"
+  afiliacion: "El Dominio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "163"
     section: "Isla de Tarvos"
-  terminosClave: ["Isla de Tarvos", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Isla de Tarvos", "Narses", "Argos", "El Dominio"]
 references:
   - book: "Gaïa Vol. I"
     pages: "163"
@@ -24,8 +26,6 @@ status: revisado
 lot: G7D
 ---
 
-**Isla de Tarvos** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 163).
+La **Isla de Tarvos** es una isla cercana a la costa de [[argos|Argos]], mucho menor que [[isla-de-narses|Narses]] pero completamente distinta en paisaje: una pared montañosa en su litoral oeste bloquea los fuertes vientos marinos, propiciando una vegetación abundante y frondosos bosques.
 
-Muy inferior a Narses en tamaño, Tarvos es una isla cercana al litoral de Argos.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Sus aldeas producen los cultivos esenciales para la supervivencia de [[el-dominio|El Dominio]], motivo por el cual el principado la considera indispensable.

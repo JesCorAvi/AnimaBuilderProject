@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Costa de Pelegrí (Accidentes geográficos relevantes). Debido a las dificultades que representaba mantener un orden único en toda la zona, el Emperador nombró a varios nobles como comendadores imperiales que…"
+tldr: "Litoral meridional de Dwänholf abierto al Mar Oriental, rico en caladeros y puertos aunque golpeado cada dos o tres años por fuertes huracanes."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Dwänholf"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "142"
     section: "Costa de Pelegrí"
-  terminosClave: ["Costa de Pelegrí", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Costa de Pelegrí", "Dwänholf", "Mar Oriental", "Huracanes"]
 references:
   - book: "Gaïa Vol. I"
     pages: "142"
@@ -24,8 +25,4 @@ status: revisado
 lot: G7B
 ---
 
-**Costa de Pelegrí** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 142).
-
-Debido a las dificultades que representaba mantener un orden único en toda la zona, el Emperador nombró a varios nobles como comendadores imperiales que se ocupasen de supervisar los puertos, quienes con el paso de…
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La **Costa de Pelegrí** conforma el litoral meridional de [[dwanholf|Dwänholf]], abierto al **Mar Oriental**. Abunda en caladeros y ofrece buenas facilidades para recalar en sus numerosos puertos, aunque también es célebre por los violentos **huracanes** que arrasan la costa cada dos o tres años.

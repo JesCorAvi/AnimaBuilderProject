@@ -1,21 +1,22 @@
 ---
 slug: kumoyama
 title: "Kumoyama"
-aliases: ["Kumoyama"]
+aliases: ["Kumoyama", "Montañas de Kumo"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Kumoyama (Accidentes geográficos relevantes). Las montañas de Kumo poseen algunos de los picos más altos y escarpados de todo Lannet; tanto que, a veces, sus cúspides están rodeadas de nubes."
+tldr: "Escarpadas montañas cubiertas de nubes y cataratas en Lannet, refugio de shugenja ermitaños y sede legendaria de cinco maestros Tengús."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lannet"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "226"
     section: "Kumoyama"
-  terminosClave: ["Kumoyama", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Kumoyama", "Montañas de Kumo", "Lannet", "Shugenja", "Tengús"]
 references:
   - book: "Gaïa Vol. I"
     pages: "226"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7D
 ---
 
-**Kumoyama** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 226).
+Las montañas de **Kumoyama** presentan algunos de los picos más altos y escarpados de [[lannet|Lannet]], envueltos a menudo entre nubes. Aunque la altitud limita el número de poblados, sus paisajes plagados de cataratas resultan extraordinariamente bellos. Su altura hace casi imposible atravesar el macizo salvo por **dos únicos pasos de montaña** muy transitados y célebres por la calidad de sus hostales.
 
-Las montañas de Kumo poseen algunos de los picos más altos y escarpados de todo Lannet; tanto que, a veces, sus cúspides están rodeadas de nubes.
+## Ermitaños y leyenda
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Se dice que numerosos *shugenja* ermitaños viven en sus parajes solitarios y la gente suele acudir a ellos en busca de consejo. Una antigua leyenda sitúa además en las cinco cumbres más altas a **cinco maestros Tengús** insuperables en combate; aunque muchos samuráis han peregrinado para encontrarlos, nadie ha dado con ellos todavía.

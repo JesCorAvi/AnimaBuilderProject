@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Vishe (Lugares de interés). (Aldea, 350+ habitantes). La pequeña aldea de Vishe se encuentra ubicada en las luminosas Montañas de Vishvakarman, semioculta tras una gran catarata cerca del nacimiento del río…"
+tldr: "Pacífica aldea oculta tras una catarata en las Montañas de Vishvakarman (350+ hab.), cuna de los mejores sanadores y curanderos de Gaïa."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Aldea"
   subsistema: "Gaïa Vol. I"
+  bloque: "Baho"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "216"
     section: "Vishe"
-  terminosClave: ["Vishe", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Vishe", "Baho", "Montañas de Vishvakarman", "Río Sariel", "Sanadores"]
 references:
   - book: "Gaïa Vol. I"
     pages: "216"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7G
 ---
 
-**Vishe** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 216).
+**Vishe** es una pequeña y tranquila aldea (**350+ habitantes**) en las luminosas **Montañas de Vishvakarman** ([[baho|Baho]]), semioculta tras una gran catarata cerca del nacimiento del **río Sariel**.
 
-(Aldea, 350+ habitantes). La pequeña aldea de Vishe se encuentra ubicada en las luminosas Montañas de Vishvakarman, semioculta tras una gran catarata cerca del nacimiento del río Sariel.
+## Medicina y hospitalidad
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Resguardada por las montañas, pasa por ser la cuna de los **mejores sanadores y curanderos de Gaïa**: todos sus habitantes combinan medicina tradicional y rituales místicos, reuniendo probablemente remedios para cualquier dolencia natural o mágica. Pese a la extrema dificultad del camino, quienes logran alcanzar la aldea buscando curación nunca han sido rechazados.

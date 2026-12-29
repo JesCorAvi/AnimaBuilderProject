@@ -1,21 +1,22 @@
 ---
 slug: los-surcos-de-ibb
 title: "Los Surcos de Ibb"
-aliases: ["Los Surcos de Ibb"]
+aliases: ["Los Surcos de Ibb", "Surcos de Ibb"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Los Surcos de Ibb (Accidentes geográficos relevantes). Cerca del inmenso altiplano que ocupa parte de la zona central de Kushistán, se encuentra una interminable amalgama de desfiladeros y grietas."
+tldr: "Laberinto de desfiladeros y grietas escarpadas cerca del altiplano central de Kushistán, parcialmente transitado y con puentes y ruinas de sultanatos perdidos."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "178"
     section: "Los Surcos de Ibb"
-  terminosClave: ["Los Surcos de Ibb", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Los Surcos de Ibb", "Kushistán", "Desfiladeros", "Ruinas antiguas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "178"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Los Surcos de Ibb** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 178).
+**Los Surcos de Ibb** conforman un laberinto de desfiladeros y grietas junto al gran altiplano central de [[kushistan|Kushistán]]. Aunque dos pasos concretos se emplean habitualmente para transportar mercancías entre el norte y el sur del principado, incontables ramales permanecen inexplorados.
 
-Cerca del inmenso altiplano que ocupa parte de la zona central de Kushistán, se encuentra una interminable amalgama de desfiladeros y grietas.
+## Puentes y ruinas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Sus estrechos pasadizos están flanqueados por altos muros rocosos casi imposibles de escalar. Casi con seguridad estuvieron habitados en el pasado, como atestiguan extraños **puentes pétreos** que enlazan las paredes y se internan hacia las profundidades; se asegura que en grandes cavidades comunicadas solo por grutas y cuevas subsisten ruinas de sultanatos y poblaciones perdidas de eras pasadas.
