@@ -93,7 +93,7 @@ Consulta los límites de subida de característica en [[caracteristicas-y-resist
 :::author-faq{id="faq-vent-erratas-core"}:::
 :::author-faq{id="faq-vent-pc-niveles-altos"}:::
 
-## Catálogos oficiales en vivo (`advantages.json`)
+## Catálogos oficiales en vivo (advantages.json)
 
 :::catalog{type="blood-legacies" title="Los 27 Legados de Sangre oficiales" limit="30"}:::
 :::catalog{type="advantages" filter="comunes" title="Muestra de ventajas comunes (292 entradas en el selector de ficha)" limit="18"}:::

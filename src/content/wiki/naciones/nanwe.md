@@ -67,8 +67,9 @@ Grabados antiguos sugieren una guerra remota liderada por los *Rakushian* contra
 * **Zarb Kiná *(`150+` hab.)*:** aldea de los *Kinai* construida sobre un antiguo asentamiento de *Devas*; sus *iznaya* (elementales oscuros atados) obedecen a los aldeanos. Su jefe **Zaadun («Fred»)** (`Sombra Nv 2`) habla latín. *Otras poblaciones:* Sirakoro.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Nanwe"}
-* **El historiador y la nada:** el joven erudito de [[ilmora|Ilmora]] *Santos Shupronia* (`Novel Nv 3`) ignora portar sangre ligada a *Edamiel*; guiado por sueños hacia *Sauda* (y traicionado por su guía), **podría despertar a Yaldabaoth Veda**.
-* **La Bestia:** nobles de [[gabriel|Gabriel]] organizan `3` expediciones rivales en Mabanu para capturar vivo a un **tiranosaurio negro** (adorado como deidad por una tribu) y soltarlo como presa definitiva en el *Bosque l'Ark*.
+• **El historiador y la nada:** el joven erudito de [[ilmora|Ilmora]] *Santos Shupronia* (`Novel Nv 3`) ignora portar sangre ligada a *Edamiel*; guiado por sueños hacia *Sauda* (y traicionado por su guía), **podría despertar a Yaldabaoth Veda**.
+
+• **La Bestia:** nobles de [[gabriel|Gabriel]] organizan `3` expediciones rivales en Mabanu para capturar vivo a un **tiranosaurio negro** (adorado como deidad por una tribu) y soltarlo como presa definitiva en el *Bosque l'Ark*.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 200):* **Indígena** (`Explorador Nv 1`, `PV 95`, `Trepar 60`, *Tabla Aborigen*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Pobre `1–20`, Indígena medio `21–60`, Ciudadano medio `61–85`, Burgués `86–100`*).

@@ -112,7 +112,7 @@ En combates normales utiliza su habilidad plena por educación, pero **lucha sin
   * **Plata y Madera:** atravesar su corazón en forma humana impide la transformación a *Nosophoros* y suma **`+5` al Gnosis efectivo** del golpe para *La Maldición de la Vida Eterna*.
   * **Luz del Sol:** **`5 PV/turno`** en humano (`50 PV/turno` en *Nosophoros*), sin mitigación, anula regeneración e impide transformarse; la mitad es daño *Sacrificio* (solo curado con sangre: `5–25 PV`/día). No lo mata (para en `0 PV` con *Debilidad* y `-40` a toda acción).
 
-## Hringham Nosophoros (`+3` nivel)
+## Hringham Nosophoros (+3 nivel)
 
 Una monstruosidad de casi cinco metros de altura con torso descomunal, pelaje negro cenizo, costillas expuestas, cráneo animal de hueso gris con cornamenta de ciervo negra y corona de espinas (*DP2*, pp. 29, 32). La transformación dura `1` asalto (solo dañable por `Gnosis 40+`) y mantiene reservas de PV separadas (`735 PV`, `FUE/DES/CON 16`, `AGI 11`, `TA Natural 8 / ENE 4`). Conserva sus secundarias de conocimiento humanas y pierde *Ars Magnus*, *Tablas de Armas/Estilo* y *Artes Marciales*, manteniendo **Némesis**.
 

@@ -75,7 +75,7 @@ lot: A
 :::author-faq{id="faq-arm-daga-rodela"}:::
 :::author-faq{id="faq-arm-imposibles-dobles"}:::
 
-## Calidad de armas y armaduras (`+5` a `+25`, mediocre `-5`)
+## Calidad de armas y armaduras (+5 a +25, mediocre -5)
 
 | Por cada `+5` | Arma | Armadura |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ Cuando chocan armas con gran diferencia de calidad/tamaño o una armadura frena 
 
 :::author-faq{id="faq-arm-erratas-enormes"}:::
 
-## Catálogo oficial en vivo (`equipment.json`)
+## Catálogo oficial en vivo (equipment.json)
 
 :::catalog{type="weapons" filter="escudo" title="Escudos oficiales" limit="10"}:::
 :::catalog{type="weapons" filter="espada" title="Muestra de espadas (Entereza y Rotura)" limit="12"}:::

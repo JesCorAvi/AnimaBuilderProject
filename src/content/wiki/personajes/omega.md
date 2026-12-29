@@ -43,7 +43,7 @@ Lejos de ser un demonio o un *Aeon* de la destrucción, nació de un **capitán 
 
 Al caer las murallas de *Sólomon*, el *Gnosis* residual de *Abel* resonó con *Longinus* y las nanomáquinas de *Andromalius*, transformándolo en el **Último Ser** (su grito silencioso mató a miles de niños no natos). Para no revelar su existencia ni el proyecto *Pilar de Almas* a *Shajads* y *Beryls*, los Poderes en la Sombra lo arrastraron mediante un vórtice a **La Torre del Fin** (un reflejo en bucle eterno de *Yggdrasyl*), donde aguarda encadenado mientras proyecta su **[[la-sombra-de-omega|Sombra]]**.
 
-## *La Lanza de Longinus* y *Los Pilares de Almas*
+## La Lanza de Longinus y Los Pilares de Almas
 
 - **Longinus (`Calidad +20`):** cambia de forma (mandoble como *Señor del Infinito*, alabarda gigante como *Lucifer*). Al impregnarse del *Gnosis* de *Abel* brotaron carne y venas de su acero rojo. Daña a cualquier ser ignorando protecciones/inmunidades y obliga a superar *Presencia Base 120* o **perder permanentemente una capacidad especial** (`+1` adicional cada `10` de fallo) mientras Omega viva.
 - **Proyecto *Pilares de Almas* (`11 + 1`):** once armas indestructibles que evolucionan absorbiendo la presencia de sus víctimas e impulsan a sus portadores a enfrentarse entre sí para fusionarse en una sola; entonces *Imperium* planea reclamarla con el **duodécimo Pilar**, el «origen» (*LQC*, p. 122).

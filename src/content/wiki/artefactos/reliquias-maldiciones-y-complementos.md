@@ -68,7 +68,7 @@ status: revisado
 lot: E
 ---
 
-## Objetos malditos y fallos de creación (`pp. 015 y 017`)
+## Objetos malditos y fallos de creación (pp. 015 y 017)
 
 Salvo piezas pervertidas adrede por fuerzas oscuras, un objeto maldito es fruto de un **Fallo Intrínseco** (`-1 a -20` en el [[creacion-y-forja-de-artefactos|Ritual de Creación]]) o de sacar `61–100` en la *Tabla 9*. Entre las cinco maldiciones tipo destacan **Presencia infecciosa** (`5×–10×` para *Infección Sobrenatural*, ver [[alta-magia-rituales-y-grimorios|Alta Magia y Rituales]]), **Lazo anímico**, **Fallo cruel**, **Hermandad** y **Deseable** (`RP vs 140`). No confundir con la desventaja homónima de personaje (ver [[ventajas-desventajas-y-legados|Ventajas y PC]]).
 

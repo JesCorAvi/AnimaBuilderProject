@@ -66,9 +66,11 @@ Antiguas ciudades-estado enfrentadas que se unificaron en paz antes de ser anexi
 * **Sophia Ilmora:** última descendiente de *Calandra Ilmora*.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Ilmora"}
-* **El despertar de Ygoronath:** el mercenario **Caimus Legna** (`Explorador Nv 6`, *Nephilim Ebudan* sin saberlo) busca artefactos sobrenaturales para despertar al dragón ancestral, ya asistido por su cría *Zarachzafir*.
-* **La sombra del Palacio:** el psicótico *Duk'zarist* **Asklepios** (`Sombra Nv 6`) asesina artistas en el Palacio de la Música por encargo de un burgués humillado; la leyenda *Umbra* (posible *Phaetor Tummler* o fuerza de La Vigilia) intenta proteger a la debutante *Melissa Langrey*.
-* **El homúnculo de Hausser:** un filósofo alquimista contrata mercenarios para robar manuscritos de Sólomon al noble **Stephan Xenos**, ignorando —como [[wissenschaft|Wissenschaft]]— que Xenos es él mismo un homúnculo vivo desde la caída de Sólomon.
+• **El despertar de Ygoronath:** el mercenario **Caimus Legna** (`Explorador Nv 6`, *Nephilim Ebudan* sin saberlo) busca artefactos sobrenaturales para despertar al dragón ancestral, ya asistido por su cría *Zarachzafir*.
+
+• **La sombra del Palacio:** el psicótico *Duk'zarist* **Asklepios** (`Sombra Nv 6`) asesina artistas en el Palacio de la Música por encargo de un burgués humillado; la leyenda *Umbra* (posible *Phaetor Tummler* o fuerza de La Vigilia) intenta proteger a la debutante *Melissa Langrey*.
+
+• **El homúnculo de Hausser:** un filósofo alquimista contrata mercenarios para robar manuscritos de Sólomon al noble **Stephan Xenos**, ignorando —como [[wissenschaft|Wissenschaft]]— que Xenos es él mismo un homúnculo vivo desde la caída de Sólomon.
 :::
 
 *Arquetipos y cultura (`Gaïa Vol. I`, p. 53):* **Gran erudito ilmorense** (`Novel Nv 3`, `PV 85`, `INT/VOL 8`, `Historia/Medicina 120`, `Memorizar 130`) y **Artista ilmorense** (`Novel Nv 2`, `PV 80`, `DES/PER 8`, `Arte 120`, `Música 100`, `T. Manos 110`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (`Liderazgo/Persuasión/Ciencia/Historia/Arte +20`, sin clase burguesa diferenciada en la tabla).

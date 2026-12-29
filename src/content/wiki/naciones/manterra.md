@@ -42,7 +42,7 @@ lot: E2C
 * **Selva de Jade (sur):** aldeas modernas que visten como tribus antiguas para turistas occidentales, pero su interior oculta bestias sobrenaturales.
 * **Garras del Puma (`3` islas):** *Dedo Norte*, *Dedo Central* y *Dedo Sur* (corazón exportador deforestado; *Dedo Sur* oculta bajo tierra una nave tecnomágica de *Sólomon* de las *Siete Horas de Fuego*).
 
-## Gobierno, los hermanos *Mashen'ka* e historia
+## Gobierno, los hermanos Mashen'ka e historia
 
 El príncipe **Misha Mashen'ka** (`Paladín Nv 5`, ambicioso y separatista) desea fundar un nuevo imperio en Eurakia, chocando con su hermano menor, el **Señor de la Guerra Mijhail Mashen'ka** (`Maestro de Armas Nv 10`, *«Caballero de la Balanza»*, partidario de [[abel|Abel]]), aunque el cariño mutuo frena la guerra abierta. La sociedad es multicultural, festiva y corroída por sobornos cotidianos; la Iglesia es independiente tanto de *Elisabetta* como de *Magnus*. Ante lo sobrenatural predomina recelo urbano (`<10` inquisidores en el país).
 
@@ -61,8 +61,9 @@ El príncipe **Misha Mashen'ka** (`Paladín Nv 5`, ambicioso y separatista) dese
 * **Ikitka *(ruinas *Jayán*)* y Khemi *(cráter volcánico de `>1.000.000` de muertos)*.** *Ikitka* sigue intacta en [[cosmologia-y-la-vigilia|La Vigilia]] como sede del *Rey de los Espíritus* y *La Vieja Ley*. *Otras poblaciones:* Benia, Collera, Pucella, Vallaver, Cuerba, Jatoba, Organe, Kafresna, Andacielo, Udal, Detora.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Manterra"}
-* **Miguelino:** el conde *Hernández* pactó con el espíritu oscuro **Ambosr** para desencadenar sangre y elevarlo a *Señor de las Pesadillas*.
-* **Los turistas perdidos:** un destacamento de *Sol Negro* ejecutó a turistas de [[gabriel|Gabriel]] en la *Selva de Jade*; uno era hijo de un ejecutivo gabrielense de la propia organización, quien contrata asesinos para vengarse de la división manterra.
+• **Miguelino:** el conde *Hernández* pactó con el espíritu oscuro **Ambosr** para desencadenar sangre y elevarlo a *Señor de las Pesadillas*.
+
+• **Los turistas perdidos:** un destacamento de *Sol Negro* ejecutó a turistas de [[gabriel|Gabriel]] en la *Selva de Jade*; uno era hijo de un ejecutivo gabrielense de la propia organización, quien contrata asesinos para vengarse de la división manterra.
 :::
 
 *Arquetipos (`Gaïa Vol. II`, p. 29):* **Indígena** (`Explorador Nv 1`, `PV 95`), **Guardia** (`Novel Nv 1`), **Soldado** (`Guerrero Nv 1`, `PV 110`), **Caballero de Libra** (`Maestro en armas Nv 3`, `PV 220`, *Semicompleta*), **Agente de Equilibrium** (`Sombra Nv 5`, `PV 120`, `HA/HE 140`, `Ki 55`), **Noble local** (`Novel Nv 1`), **Avestruz Roja** (`PV 300`, `AGI 10`, `FUE 10`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–20`, Nativo `21–30`, Media `31–60`, Burgués `61–90`, Nobleza asentada `91–100`, independiente `Priv.`*).

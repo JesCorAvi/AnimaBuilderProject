@@ -26,7 +26,7 @@ lot: E5E
 
 **La Era del Caos** abarca la historia anterior al nacimiento de Abel —del que Iglesia y [[tol-rauko|Tol Rauko]] borraron o velaron gran parte— (*Gaïa Vol. I*, pp. 20, 30). Se inició tras la apocalíptica **Guerra de la Oscuridad** (hace más de diez mil años) y vio coexistir abiertamente a la humanidad con razas sobrenaturales, dioses y horrores.
 
-## Hitos cronológicos principales (`Gaïa Vol. I`, p. 30)
+## Hitos cronológicos principales (Gaïa Vol. I, p. 30)
 | Fecha aprox. | Acontecimiento |
 | --- | --- |
 | **`-10.000`** | Los Kami descienden al mundo. |

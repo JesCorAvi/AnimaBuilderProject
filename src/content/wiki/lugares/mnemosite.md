@@ -30,7 +30,7 @@ lot: E5F1
 ## Estado actual y estructura
 La metrópolis reposa dentro de una **colosal gruta sellada** por las fuerzas sobrenaturales liberadas durante su caída. Las calles permanecen relativamente bien conservadas, aunque quebradas por las gigantescas raíces del **Árbol Madre**, cuyas copas cubren la bóveda subterránea como un cielo verde alrededor del **Templo de la Eternidad**.
 
-## La tragedia de *Pistis Sophia* (resumen)
+## La tragedia de Pistis Sophia (resumen)
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Erigida en torno al primer **árbol de Ghestal** (un inmenso nodo mágico), la alta sacerdotisa **Fortimbras Adelheid** impulsó el proyecto **Pistis Sophia** —un alma artificial destinada a vincular a toda la población con el nodo— frente a la oposición de su hermano **Raine Adelheid**. Los Ebudan **Sandalphon** y **Mineth**, guiados por un *Sue'Aman*, intentaron detenerlo, pero una cadena de malentendidos acabó con la muerte de Fortimbras, Mineth y Raine. Al mezclarse la sangre de Fortimbras con las raíces, **Pistis Sophia** despertó, **absorbió las almas de los tres millones de ciudadanos** y obligó a los once aliados restantes de Raine a enterrar la ciudad entera para dormirla (véase el relato completo en [[el-arbol-de-almas|El Árbol de Almas]]).
 - **Las trece almas:** solo Raine, Mineth y los once conjurados escaparon, atrapados entre mundos durante más de `700` años hasta renacer como **Nephilim** (seis Duk'zarist y cinco de otras razas) que vuelven a reencarnarse una y otra vez mientras *Pistis Sophia* los atrae en sueños.

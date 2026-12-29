@@ -43,7 +43,7 @@ lot: E6B1
 - **Complejo de segundón:** demasiado humano para ser Patriarca pero con potencial impredecible, cargó con el estigma de «desecho». Entrenó hasta sangrar como nadie en Jürgand y llegó a **Dominus**, pero chocó con dos humillaciones públicas devastadoras: la primera al retar a su hermano mayor, y la segunda cuando su propio Patriarca —que lo repudiaba abiertamente— fingió darle una oportunidad de ascenso solo para aplastarlo delante de todos.
 - **Carácter:** no era mala persona ni maltrataba a sus subordinados; al contrario, era un comandante excepcionalmente competente que cuidaba de sus hombres mucho mejor que su antiguo Patriarca.
 
-## Alianza con Eljared y caída (`988`)
+## Alianza con Eljared y caída (988)
 
 - **Traición consciente:** a diferencia de otros agentes del escuadrón, Voyager supo desde el primer instante que su señor había sido sustituido. Cuando Eljared ejecutó al Patriarca delante de él, estuvo dispuesto a morir cumpliendo su deber hasta que ella le dijo: *«No le necesitaba a él. Te buscaba a ti... Algún día serás mi patriarca»*. Desde entonces sintió por ella una mezcla de miedo absoluto y fascinación casi militar, aportando disciplina castrense a La Nueva Cofradía (*Gaïa Vol. II*, p. 4; *El Círculo de Bardos*, L7956–L7962).
 - **Equipamiento:** Eljared apenas alteró su esencia, pero le otorgó un **Jurgeneth negro y reflectante de rango Patriarca** (*Gaïa Vol. II*, p. 4; *El Círculo de Bardos*, L7962, L8914).

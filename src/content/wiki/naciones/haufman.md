@@ -67,10 +67,13 @@ En el **`373`** estalló la **Llegada de la Noche Blanca**: una hueste de no mue
 * **Castillo de la Medianoche *(mítico)*:** residencia del rey de los no muertos **[[hringham|Hringham]]**, que solo se manifiesta de `23:00` a `00:00` en las noches de luna nueva (permite explorar y llevarse tesoros mientras no se falte al respeto). *Otras poblaciones:* Schild.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Leyenda de Hringham y tramas"}
-* **La Leyenda de Hringham:** antiguo guerrero que se arrancó el corazón para desafiar y derrotar a la parca *Aishia* por la muerte de su esposa; esta reconoció su derrota condenándolo a la no-muerte eterna. Derrotado por *Thuriz* y maldecido por *Kenaz* (quemado por la luz), desprecia la nigromancia tecnomágica de [[sol-negro|Sol Negro]] y del *Libro de los Muertos*. Su lugarteniente *Alkaiser* fue quien desató la Noche Blanca durante el letargo del rey y acabó ejecutado por él.
-* **La niña de hielo:** *Álbini*, niña mestiza de humano *Saerinmir* y una *Arnleif* (elemental mayor de hielo), busca a su padre con un medallón mientras su madre está cautiva en una esfera de contención de Tol Rauko en Mullenheinn.
-* **Por unos simples huesos:** los *Delacroix* buscan los restos de *Alkaiser* en la *Garganta de la Niebla* (ocultándoselo a los *Steiner*); están custodiados por el espectro *Asdis Kyrbreger*.
-* **El hielo más frío:** el excéntrico sabio kushistaní *Fadir al Dawla* paga por hielo de la cima del *Steinkel* creyendo que así no se derretirá rumbo a [[kushistan|Kushistán]]; cuando se funde en camino, pone precio a la cabeza de los aventureros por «estafa».
+• **La Leyenda de Hringham:** antiguo guerrero que se arrancó el corazón para desafiar y derrotar a la parca *Aishia* por la muerte de su esposa; esta reconoció su derrota condenándolo a la no-muerte eterna. Derrotado por *Thuriz* y maldecido por *Kenaz* (quemado por la luz), desprecia la nigromancia tecnomágica de [[sol-negro|Sol Negro]] y del *Libro de los Muertos*. Su lugarteniente *Alkaiser* fue quien desató la Noche Blanca durante el letargo del rey y acabó ejecutado por él.
+
+• **La niña de hielo:** *Álbini*, niña mestiza de humano *Saerinmir* y una *Arnleif* (elemental mayor de hielo), busca a su padre con un medallón mientras su madre está cautiva en una esfera de contención de Tol Rauko en Mullenheinn.
+
+• **Por unos simples huesos:** los *Delacroix* buscan los restos de *Alkaiser* en la *Garganta de la Niebla* (ocultándoselo a los *Steiner*); están custodiados por el espectro *Asdis Kyrbreger*.
+
+• **El hielo más frío:** el excéntrico sabio kushistaní *Fadir al Dawla* paga por hielo de la cima del *Steinkel* creyendo que así no se derretirá rumbo a [[kushistan|Kushistán]]; cuando se funde en camino, pone precio a la cabeza de los aventureros por «estafa».
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 125):* **Guerrero Frostkolier común** (`Tecnicista Nv 3`, `PV 110`, `HA 110`, `CM 150`, *Espada bastarda*, Ki gélido), **Saerinmir** (`Guerrero Nv 1`, `PV 110`, *Hacha de mano*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Pobre `1–20`, Norteño `21–60`, Saerinmir `61–85`, Noble `86–100`*).

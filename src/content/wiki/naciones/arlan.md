@@ -75,9 +75,11 @@ Separada de Abel en el **`284`** bajo *Ernest Bruningham*, la estirpe murió en 
 * **Arboleda de Gwenlynn *(`100+` hab.)*:** valle oculto de seguidores de *Rafael* (liderados por *Gaius*) que proveen hierbas curativas únicas al Consejo. *Otras poblaciones:* Kalmar, Ennis, Renvyl, Navan.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Arlan"}
-* **La joven esclava:** **Gaika Mzilaki** (`Novel Nv 1`), princesa tribal de [[itzi|Itzi]] huida de los *Rotermaiyer*, lleva la marca anímica del demonio de podredumbre **Kuazkelmonde**, que cruza el océano por La Vigilia tras ella.
-* **Las muertes de la luna llena:** en *Londure*, el alcalde **Sorah Baxter** (`Novel Nv 1`) oculta a su esposa *Eleonore* (poseída por una *Asagiri*) creyéndola licántropa, contratando a la banda *Los Cantores* —ahora guardias— para secuestrar víctimas.
-* **Vino peligroso:** el vecino vinícola **Paul Wedger** (`Asesino Nv 4`, espía de [[les-jaeger|Les Jaeger]]) chantajea a *Christina*, prometida de *Simón Gudmunson*, amenazando con delatar sus envíos clandestinos de vino hacia Togarini.
+• **La joven esclava:** **Gaika Mzilaki** (`Novel Nv 1`), princesa tribal de [[itzi|Itzi]] huida de los *Rotermaiyer*, lleva la marca anímica del demonio de podredumbre **Kuazkelmonde**, que cruza el océano por La Vigilia tras ella.
+
+• **Las muertes de la luna llena:** en *Londure*, el alcalde **Sorah Baxter** (`Novel Nv 1`) oculta a su esposa *Eleonore* (poseída por una *Asagiri*) creyéndola licántropa, contratando a la banda *Los Cantores* —ahora guardias— para secuestrar víctimas.
+
+• **Vino peligroso:** el vecino vinícola **Paul Wedger** (`Asesino Nv 4`, espía de [[les-jaeger|Les Jaeger]]) chantajea a *Christina*, prometida de *Simón Gudmunson*, amenazando con delatar sus envíos clandestinos de vino hacia Togarini.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 83):* *Burgués arlarense* (`Novel Nv 3`), *Comerciante arlarense* (`Novel Nv 1`), *Guardia de Arlan* (`Guerrero Acróbata Nv 3`, `HA 115 / HE 120`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (`1–5` baja, `6–70` media, `71–100` burgués, `Priv.` alta burguesía).

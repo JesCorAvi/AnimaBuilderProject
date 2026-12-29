@@ -32,13 +32,13 @@ status: revisado
 lot: E2C
 ---
 
-## Panorama general, sociedad y el *Feng Shui*
+## Panorama general, sociedad y el Feng Shui
 
 Tres veces mayor que [[lannet|Lannet]], el **Imperio de la Luna** ocupa la mayor parte de Varja (`27` provincias limitadas a `1.000` soldados cada una bajo la dinastía **Wu**) (*Gaïa Vol. I*, pp. 233–242). Bandera: una luna elaborada. A diferencia de Lannet, abolió hace siglos los privilegios hereditarios samuráis (libertad de tránsito, burguesía influyente, estatus basado en honor y talento) y usa burocracia compleja. Cuna de las artes marciales (academias rivales en cada ciudad). Desprecia el cristianismo, admira el Ki pero **teme la magia** como fuente de desgarros del *Samsara*.
 
 * **Orden *Feng Shui*:** cuerpo de elite dividido en **Ying Feng Shui** (cazan brujos y espíritus peligrosos) y **Yang Feng Shui** (monjes que sellan brechas mediante los **`21` Templos de los Cinco Elementos** existentes).
 
-## Reglas sobrenaturales en Shivat (*pp. 234–235*)
+## Reglas sobrenaturales en Shivat (pp. 234–235)
 
 Sin las *Magatamas*, toda magia o convocatoria amenaza abrir portales permanentes al *Samsara*:
 

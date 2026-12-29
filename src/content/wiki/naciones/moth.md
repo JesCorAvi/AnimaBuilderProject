@@ -77,10 +77,13 @@ La monarquía es puramente nominal: gobierna el joven e invisible príncipe **Lu
 * **La Hermandad del Crepúsculo:** inquisidores radicales y solitarios (*Cazadores Oscuros*) creados hace dos siglos por el Decimotercer Cardenal; usan las mismas fuerzas oscuras que cazan y desde hace `20` años admiten en secreto a no creyentes dotados.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Moth"}
-* **El reencuentro:** *Berkel Rosdale* (`Novel Nv 1`) reconoce en *Lía* (`Hechicera Nv 5`, secretaria de *Rasgrizt Fostell*, `Sombra Nv 6`) a su esposa desaparecida en Gehena hace `20` años; en realidad **es su hija**, nacida en Graven y capaz de cruzar voluntariamente a La Vigilia.
-* **La rebelión de la sal:** *Fadir al Dawla* intenta explotar el *Mar de Sal* con un permiso falso de Lucer Grey, arriesgando una revuelta armada.
-* **El cartógrafo:** el escéptico *Cesarion Atreo* (`Novel Nv 2`, de [[ilmora|Ilmora]]) busca escoltas para cartografiar Gehena y el noroeste.
-* **Los «Goblins»:** en *Gorl* (cerca de Somer), criminales de [[dwanholf|Dwänholf]] secuestran jóvenes fingiendo ataques demoníacos para cobrar luego rescate como falsos cazadores mercenarios.
+• **El reencuentro:** *Berkel Rosdale* (`Novel Nv 1`) reconoce en *Lía* (`Hechicera Nv 5`, secretaria de *Rasgrizt Fostell*, `Sombra Nv 6`) a su esposa desaparecida en Gehena hace `20` años; en realidad **es su hija**, nacida en Graven y capaz de cruzar voluntariamente a La Vigilia.
+
+• **La rebelión de la sal:** *Fadir al Dawla* intenta explotar el *Mar de Sal* con un permiso falso de Lucer Grey, arriesgando una revuelta armada.
+
+• **El cartógrafo:** el escéptico *Cesarion Atreo* (`Novel Nv 2`, de [[ilmora|Ilmora]]) busca escoltas para cartografiar Gehena y el noroeste.
+
+• **Los «Goblins»:** en *Gorl* (cerca de Somer), criminales de [[dwanholf|Dwänholf]] secuestran jóvenes fingiendo ataques demoníacos para cobrar luego rescate como falsos cazadores mercenarios.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 142):* **Viajero Les Zigeuner** (`Novel Nv 1`, `PV 90`, `HE 65`, *Daga*, `Persuasión 40`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–25`, Media `26–70`, Zigeuner `71–90`, Nobleza `91–100`*).

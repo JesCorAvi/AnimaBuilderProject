@@ -103,7 +103,7 @@ lot: D
 :::author-faq{id="faq-nem-proteccion-vacio"}:::
 :::author-faq{id="faq-nem-el-loco"}:::
 
-## Catálogo en vivo (`ki_techniques.json`)
+## Catálogo en vivo (ki_techniques.json)
 
 *(El árbol conectado completo de Némesis se gestiona en la pestaña **Ki** de la ficha web.)*
 

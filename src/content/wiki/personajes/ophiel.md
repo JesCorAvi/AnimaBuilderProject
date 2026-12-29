@@ -73,7 +73,7 @@ lot: E1B
 
 ## Biografía por etapas
 
-### Concepción bajo *Phandemonium* y tragedia infantil
+### Concepción bajo Phandemonium y tragedia infantil
 
 Su madre, **Adelisia Akerontes**, una de las invocadoras más poderosas de su época, atrajo por error durante un ritual al *Aeon Oscuro* **Phandemonium**. Tras permanecer horas atrapada en su interior, emergió ciega y dio a luz prematuramente meses después (ignorándose si ya estaba encinta o fue impregnada por el propio Aeon). Debilitada para siempre, crio con devoción a Ophiel y a su hermano **Kairos** (*DP*, p. 24).
 
@@ -97,7 +97,7 @@ Todo afecto murió con su madre: considera a compañeros y amantes simples herra
 
 ## Poderes, magia y equipamiento
 
-### *Hijo de las Sombras* (modificador de nivel `+5`)
+### Hijo de las Sombras (modificador de nivel +5)
 
 * **Dominio de las Sombras:** equivale gratis al conjuro *Dominio Oscuro* (`Oscuridad Nv 30`) en grado **Base**, o **Intermedio** si se concentra sin realizar otra acción (*DP*, p. 23).
 * **Naturaleza Elemental:** ignora todo daño de **Oscuridad** de criaturas con `Gnosis < 35`, pero sufre **doble daño de Luz**.

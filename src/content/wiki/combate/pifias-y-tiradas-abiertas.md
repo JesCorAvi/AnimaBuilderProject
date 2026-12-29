@@ -55,7 +55,7 @@ status: revisado
 lot: A
 ---
 
-## Tirada Abierta (`90+`)
+## Tirada Abierta (90+)
 
 En cualquier control de `1d100` (salvo **Resistencias**, cálculo del **Nivel de Pifia** y cálculo del **Nivel de Crítico**), sacar `90` o más permite volver a lanzar y sumar el nuevo resultado. Cada abierta consecutiva exige **un punto más**:
 
@@ -66,7 +66,7 @@ En cualquier control de `1d100` (salvo **Resistencias**, cálculo del **Nivel de
 
 En los controles de **Resistencia** (`RF`, `RM`, `RP`, `RE`, `RV`) **no** hay Tirada Abierta, pero un `100` natural supera el control automáticamente y tener `+20` sobre la dificultad evita tirar.
 
-## Maestría (`> 200`)
+## Maestría (> 200)
 
 Al alcanzar una habilidad final superior a `200`, el personaje obtiene **Maestría** en esa pericia: su rango de pifia se reduce en un grado (un **`3` deja de ser pifia**; solo `1` y `2` pifian). También reduce penalizadores en [[combate-a-distancia|defensa contra proyectiles]] y evita el control de rotura en parada desarmada.
 
@@ -80,7 +80,7 @@ Al obtener `1`, `2` o `3` (`1–2` con Maestría), se produce un fallo automáti
 
 :::author-faq{id="faq-pifia-errata-rangos"}:::
 
-## Controles de característica (`1d10`)
+## Controles de característica (1d10)
 
 Para maniobras como [[presa|Presa]], **Derribo** o **Desarmar** se utiliza `1d10 + característica` (dificultad por defecto `10+`; *Tabla 1*: Simple `6+`, Normal `10+`, Complejo `15+`, Extremo `20+`). Ver también [[habilidades-secundarias-y-dificultades|Habilidades Secundarias y Dificultades]] y [[caracteristicas-y-resistencias|Características y Resistencias]].
 

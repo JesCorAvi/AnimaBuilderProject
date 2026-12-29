@@ -47,7 +47,7 @@ Fue fundada en los albores del Imperio por las casas nobles **Delacroix** y **St
 * **[[empresas-providence|Empresas Providence]]:** principal competidor comercial legal y encubierto (*Gaïa Vol. I*, p. 271).
 * **[[orden-de-magus|Orden de Magus]], [[samael|Samael]] y [[selene|Selene]]:** relaciones comerciales frecuentes.
 
-## El Libro de los Muertos (*Et Versiculum Mortem*)
+## El Libro de los Muertos (Et Versiculum Mortem)
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Hace **`43` años**, la mejor división de Recuperadores de los **Delacroix** halló en unas ruinas de [[moth|Moth]] un tomo metálico llamado ***Et Versiculum Mortem*** (*[[el-libro-de-los-muertos|El Libro de los Muertos]]*), con rituales nigrománticos perdidos desde la Guerra de la Oscuridad. Todos los miembros de aquel equipo se transformaron en no muertos por exposición prolongada y sirven aún como agentes de élite de la familia.

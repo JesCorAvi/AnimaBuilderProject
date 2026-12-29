@@ -37,7 +37,7 @@ lot: E4B2
 * **Viajes y toma del poder:** durante su adolescencia recorrió Ygdramar, Eurakia y el Viejo Continente —rechazando incluso un puesto como futuro Árbitro— y acumuló desprecio hacia la «patética sociedad» estancada tras la paz imperial. Regresó cerca de los veinte años, acusó a sus dos hermanos mayores de intentar matarlo y los abatió a ambos en duelo justo.
 * **Guerra civil (`988–989`):** aprovechó el derrumbe del Imperio para proclamarse único monarca de [[ygdramar|Ygdramar]] y declarar la guerra a las demás casas —incluidos [[tyr-amsberg|Tyr Amsberg]] y *La Trinidad*— con una exigencia simple: someterse o morir.
 
-## Filosofía, aliados y vínculo oculto con [[noah|Noah]]
+## Filosofía, aliados y vínculo oculto con Noah
 
 - **Carácter:** cruel y maquiavélico, pero también honorable y justo. Concibe la guerra como el motor necesario para superar el estancamiento de los siglos de paz.
 - **Corte y pacto con *Schreckliche*:** le sirven numerosos generales fascinados por su carisma y una docena de hijos de distintas concubinas. Mediante un pacto con Schreckliche (refugiado junto a sus siete crías bajo *Thorfinn*) obtuvo **inmortalidad** y poder adicional, ignorando qué tuvo que sacrificar a cambio (*Gaïa Vol. II*, pp. 63–64).

@@ -46,6 +46,6 @@ Aunque prefieren subterfugio y seducción (muchas desprecian a los hombres y pre
 * **Origen trágico:** fundada mucho antes de Cristo por ~100 mujeres *Duk'zarist* devotas de la filosofía de la señora de la luna para perfeccionar cuerpo y espíritu; se abrieron a todas las razas en una isla del Mar Interior. Durante la Guerra de Dios, *Rah* las juzgó demasiado cercanas a la religión y ordenó exterminar la isla. Las únicas supervivientes fueron unas jóvenes ausentes en una misión —entre ellas la niña **Alaxa**—, quienes invirtieron su filosofía pacífica para sobrevivir vendiendo su arte letal al mejor postor.
 * **La isla de Selene y *Templo de la Luna*:** enclave paradisíaco prácticamente inaccesible en [[el-mar-interior|el Mar Interior]]. Alberga a las adeptas, instructoras veteranas y a Alaxa (custodiada por cuatro de las mejores hermanas). En siete siglos solo se ha convocado reunión general **cinco veces**.
 
-## [[kali|Kali]], la ejecutora
+## Kali, la ejecutora
 
 Hija mestiza (elfo/humano, ~20 años, padre desconocido) de Alaxa, solo superada en combate por su madre. Actúa exclusivamente contra **traidoras** que revelan secretos o rompen principios centrales —no por simples impagos— y contra cualquier **hombre** que aprenda sus artes y haya abatido a la hermana que se las enseñó (*ver ficha en [[kali|Kali]]*).

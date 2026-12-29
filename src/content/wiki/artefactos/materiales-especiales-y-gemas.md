@@ -66,7 +66,7 @@ status: revisado
 lot: E
 ---
 
-## Materiales y límites de calidad (*Core*, p. 057)
+## Materiales y límites de calidad (Core, p. 057)
 
 Por alta que sea la tirada de **Forja**, ningún arma o armadura supera la **calidad máxima** de su material (ver bonos por `+5` en [[armas-escudos-y-rotura|Armas, Escudos y Rotura]]). *Madera de Ghestal* exige especialización Duk'zarist (`-40` → `+40` a costa de no poder trabajar otros materiales). Para contenedores no marciales (*Prometheus*, p. 012), la **calidad** suma **`-10`** (pésima), **`+0`** (normal), **`+50`** (magistral `+5`) o **`+100`** (obra única `+10`).
 
@@ -74,7 +74,7 @@ Por alta que sea la tirada de **Forja**, ningún arma o armadura supera la **cal
 :::author-faq{id="faq-mat-no-metales"}:::
 :::author-faq{id="faq-mat-aquarius-guardarropa"}:::
 
-## Componentes Únicos en Gaïa (*Prometheus*, p. 014)
+## Componentes Únicos en Gaïa (Prometheus, p. 014)
 
 | Componente | Aporte en PP | Restricción / nota |
 | --- | --- | --- |

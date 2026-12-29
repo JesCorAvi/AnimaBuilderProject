@@ -35,7 +35,7 @@ lot: E4B2
 - **Tensión con [[mikael|Mikael]]:** juzga débiles e imperfectas a sus hermanas y ha mantenido conflictos abiertos con Mikael para arrebatarle la primacía ante C'iel (*Core Exxet*, p. 292).
 - **Exigencia y culto:** vanidosa, disfruta siendo adorada como deidad del orden, la ley o la ciencia. Rara vez concede una segunda oportunidad a un elegido que fracase.
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** científicos, narcisistas disciplinados, mentes metódicas y devotos suyos.
 * **Ganancia de Elan:** recibir alabanzas (`+1`), rendirle culto (`+2`), promover ley/orden (`+2`), deshacer caos (`+3`), grandes avances científicos (`+5`), exhibir hazañas (`+2`); sobre Elan `50`, ser considerado un dios (`+2`), ordenar sociedades (`+3`). **Penalizadores:** mostrar debilidad (`-2`), actuar caóticamente (`-2`), romper leyes (`-5`), fracasar objetivamente en algo importante (`-10`).

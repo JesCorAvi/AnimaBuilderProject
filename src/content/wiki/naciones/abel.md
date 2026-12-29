@@ -78,9 +78,11 @@ Abel conserva tres de los **Cuatro Ángeles Protectores** (el cuarto, [[ogara|Og
 * **[[la-torre-de-babel|La Torre de Babel]] *(`30+` hab., secreta)*:** cilindro de metal negro de `200 m` incrustado en un valle oculto de Balthus con autómatas con forma de Parca. Protegida por el Quinto Cielo; el **Dr. Dmitri Duhavel** (`Novel Nv 4`) teme que sea el prototipo de una arma orbital superior: *Gravestone*. *Otras poblaciones:* Bethar, Ecanus, Urim, Tharsis, Lonel, Hod, Neria, Darel, Sura.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Abel"}
-* **El Clan Negro:** cazadores sin escrúpulos torturan lobeznos junto al *Bosque de la Luna* para inflar las recompensas imperiales (`1–5 MO`), despertando a dos *Cazadores Ancestrales* del espíritu guardián (uno encargado de exterminarlos).
-* **El Templo del Olvido:** un paso en Tol Jaegren afectado por el templo sylvain de *Edamiel (Kyomu Seikuu Beryl)* atrae a viajeros desesperados para transformarlos en *Etrien Nosos*; una joven huida aún dispone de una semana antes de perderse.
-* **El destino de Elisabetta:** la emperatriz viaja de incógnito como *Anna Never* (y ama en secreto a *Némesis*, quien la salvó de un secuestro de Wissenschaft). Tanto *C'iel* como *Gaira* vigilan su altísima Gnosis sin intervenir (*Gaïa Vol. I*, p. 45).
+• **El Clan Negro:** cazadores sin escrúpulos torturan lobeznos junto al *Bosque de la Luna* para inflar las recompensas imperiales (`1–5 MO`), despertando a dos *Cazadores Ancestrales* del espíritu guardián (uno encargado de exterminarlos).
+
+• **El Templo del Olvido:** un paso en Tol Jaegren afectado por el templo sylvain de *Edamiel (Kyomu Seikuu Beryl)* atrae a viajeros desesperados para transformarlos en *Etrien Nosos*; una joven huida aún dispone de una semana antes de perderse.
+
+• **El destino de Elisabetta:** la emperatriz viaja de incógnito como *Anna Never* (y ama en secreto a *Némesis*, quien la salvó de un secuestro de Wissenschaft). Tanto *C'iel* como *Gaira* vigilan su altísima Gnosis sin intervenir (*Gaïa Vol. I*, p. 45).
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 48):* **Noble de la Corte** (`Novel Nv 3`, `PV 100`, `Liderazgo 90`, `Estilo 80`), **Guardia de Abel** (`Guerrero Nv 1`, `PV 110`, `HA/HP 80`, *Cuero tachonado*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Clase baja `1–10`, Media `11–60`, Burgués `61–90`, Nobleza `91–100`, Alta nobleza `Priv. (2)`*).

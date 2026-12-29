@@ -34,7 +34,7 @@ lot: E5F1
 ## Gobierno
 Administra la reconstrucción el duque **Donato Encino** (*Novel Nv 4, ♂*), quien cedió su castillo como residencia oficial al joven príncipe **[[fabian-hess|Fabian Hess]]** (*Paladín oscuro Nv 5, ♂*). Donato trabaja eficientemente por temor a los Árbitros de Azur —aunque planea desviar fondos en cuanto pueda—, mientras Hess apenas reside en la ciudad por dedicarse a rearmar sus ejércitos.
 
-## *La Linterna Oscura*
+## La Linterna Oscura
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Al fondo de un callejón aparece una pequeña mansión oriental invisible para la gente común: solo la perciben personas **desesperadas, presas de emociones extremas o con Gnosis elevado** (quizá situada entre Gaïa y la Vigilia, o presente en múltiples ciudades a la vez). Funciona como **tienda de deseos**:
 - **Nozomi Kurayami** (*¿Convocador? ¿Hechicero? ¿Nv 10?, ♀ ¿Humana?*): escucha el deseo del visitante y entrega un objeto estrafalario capaz de cumplirlo a cambio de un precio equivalente —desde un anillo hasta *«el sueño que tendrás dentro de tres noches»* o *«la mitad de tu vida»*—. Quienes albergan oscuridad suelen acabar consumidos por sus propios deseos; con personas buenas suele ser menos sombría.

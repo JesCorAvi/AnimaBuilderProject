@@ -35,7 +35,7 @@ lot: E4B2
 - **Odio hacia los no-muertos:** repudia la nigromancia por pervertir la vida, aunque durante siglos ha vacilado en lanzar una guerra total contra ella por temor a perder una parte de su propia conciencia (*Core Exxet*, p. 288).
 - **Cultos:** venerada por druidas y culturas forestales como origen de toda vida.
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** protectores de la naturaleza, los bosques y la vida.
 * **Ganancia de Elan:** salvar personas o animales (`+1`/`+5`), proteger la naturaleza (`+3`), destruir no-muertos (`+1`), plantar/extender bosques (`+5`); sobre Elan `50`, velar por flora/fauna (`+2`), salvar multitudes (`+1`), extender grandes forestas (`+2`). **Penalizadores:** matar injustificadamente (`-5`), dañar la naturaleza (`-3`), alterarla sobrenaturalmente (`-10`).

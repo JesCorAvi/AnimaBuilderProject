@@ -34,7 +34,7 @@ lot: E4B2
 - **La venganza como paz:** reúne el odio, el dolor y la tristeza, pero paradójicamente **aborrece** esas emociones. Considera que el perdón y el olvido solo las posponen sin borrarlas jamás; por ello está obsesionada con la **venganza** como única vía real de descanso espiritual.
 - **Carácter melancólico y volátil:** guiada por sus emociones para bien o para mal, a veces protege a los débiles y otras despliega una crueldad inimaginable incluso para los dioses (*Core Exxet*, p. 295).
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** quienes están consumidos por la pena/odio (sincronía leve) y, sobre todo, quienes creen en la venganza y ayudan a otros a consumarla.
 * **Ganancia de Elan:** pena/dolor (`+8` bajo 50), consagrarse a la venganza (`+8` bajo 50); sobre Elan `50`, ayudar a un débil a vengarse (`+2`), fomentar venganza (`+1`), consumar la propia (`+4`). **Penalizadores:** perdonar (`-3`), infligir dolor sin motivo (`-4`).

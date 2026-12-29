@@ -87,10 +87,10 @@ Resultado     = Ataque Final - Defensa Final
 
 ## Interpretación del resultado
 
-### Impacto (`Resultado > 0`)
+### Impacto (Resultado > 0)
 El atacante supera la guardia: se resta la **Absorción** en [[dano-y-armadura|Daño y Armadura]]. **Cause o no pérdida de PV**, el defensor queda **puesto a la defensiva** y pierde su capacidad de realizar acciones activas durante el resto del asalto (incluso si más tarde logra contraatacar a otro enemigo).
 
-### Contraataque y Acción Respuesta (`Resultado < 0`)
+### Contraataque y Acción Respuesta (Resultado < 0)
 Si la Defensa Final supera al Ataque Final, el defensor no pierde su acción y puede elegir entre:
 1. Actuar normalmente cuando le llegue su turno por [[iniciativa|Iniciativa]].
 2. Ejecutar una **Acción Respuesta** inmediata contra **ese agresor directo** (no sirve para atacar a terceros ni realizar ataques en área), interrumpiendo el orden de iniciativa.

@@ -80,19 +80,19 @@ A diferencia de la [[fundamentos-de-la-magia|magia]] o el [[fundamentos-del-ki|K
 
 :::author-faq{id="faq-psi-ver-matriz-despertar"}:::
 
-## Usos permanentes vs. libres de los CV (*Recuadro XII*)
+## Usos permanentes vs. libres de los CV (Recuadro XII)
 
 - **Permanentes (no se recuperan):** *Afinidad a una disciplina* (`1 CV`), *Dominar un poder* (`1 CV`), *Incrementar Potencial Psíquico* (coste escalonado en *Tabla 70*: `1, 3, 6, 10... 55 CV` totales para `+10` a `+100`), *Fortalecer un poder concreto* (`+10/CV`, máx. `10 CV = +100`) y *Adquirir un innato* (`2 CV`; ver [[mantenimiento-y-poderes-innatos|Mantenimiento y Poderes Innatos]]).
 - **Libres (temporales, `1 CV / hora`):** *Mejorar [[uso-y-proyeccion-psiquica|Proyección Psíquica]]* (`+10/CV`, máx. `5 CV = +50`), *Mejorar Potencial* (`+20/CV`, máx. `5 CV = +100`), *Eliminar fatiga* (`1 CV` declarado antes de tirar anula la pérdida de [[cansancio-y-recuperacion|Cansancio]] de ese uso), *Acceso temporal* (`1 CV` permite usar un poder no dominado de una disciplina afín, sin poder mantenerlo innato) e *Incrementar un innato* (`+20/CV` retenido mientras dure).
 
-## Concentración y ventajas psíquicas (*Core*, pp. 21–22 y 211)
+## Concentración y ventajas psíquicas (Core, pp. 21–22 y 211)
 
 **Concentrarse** exige una **acción activa completa**: si realizas otra acción o recibes daño, pierdes todo el bono acumulado (*Tabla 69*: `1 asalto +10`, `3 asaltos +20`, `5 asaltos +30`, `1 minuto +40`, `1 hora +50`). Las ventajas psíquicas refinan estas bases: **Calibre** (`1 PC`, `+20/CV` en PP), **Concentración extrema** (`2 PC`, dobla bono), **Concentración pasiva** (`2 PC`, permite concentrarse actuando), **Mantenimiento añadido** (`2 PC`, `+1` grado en innatos), **Resistencia a la fatiga psíquica** (`2 PC`, sin pérdida de Cansancio hasta Nv 2), **Recuperación de CVs** (`1/2/3 PC`: `1 CV` cada `10/5/1 min`) y **Desequilibrio psíquico** (`2 PC`, `+1` grado en una disciplina).
 
 :::author-faq{id="faq-psi-elim-cansancio-natural"}:::
 :::author-faq{id="faq-psi-prometheus-potencial"}:::
 
-## Tablas numéricas en vivo (`psychic.json`)
+## Tablas numéricas en vivo (psychic.json)
 
 :::catalog{type="psychic-table" filter="vol" title="Tabla 68 — Potencial Psíquico base por Voluntad" limit="20"}:::
 :::catalog{type="psychic-table" filter="cv" title="Tabla 70 — CV totales para incrementar Potencial Psíquico" limit="12"}:::

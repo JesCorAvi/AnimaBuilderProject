@@ -64,8 +64,10 @@ Históricamente ha sido poblada de forma intermitente desde hace >7.000 años. H
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Tramas de Bekent**
-* ***La llamada de auxilio*:** hace ~50 años *Eljared* reactivó a **Elimaon** en **Rémulo** con una de las 30 piezas de metal negro. Carente de sujetos idóneos (tras secuestrar nómadas), la IA emite una señal falsa captada por [[imperium|Imperium]], la Alianza Azur y [[wissenschaft|Wissenschaft]] para atraer cobayas de alto nivel.
-* ***La otra Noche Blanca*:** en Amarok, *Valse Weber* (Explorador Nv 5, ♂, Orden de Belasarius) llevó una llave de *La Vigilia* cuyo calor atrae a los espectros de Akku; los habitantes deberán sobrevivir un mes entero atrapados por la tormenta invernal.
+
+• ***La llamada de auxilio*:** hace ~50 años *Eljared* reactivó a **Elimaon** en **Rémulo** con una de las 30 piezas de metal negro. Carente de sujetos idóneos (tras secuestrar nómadas), la IA emite una señal falsa captada por [[imperium|Imperium]], la Alianza Azur y [[wissenschaft|Wissenschaft]] para atraer cobayas de alto nivel.
+
+• ***La otra Noche Blanca*:** en Amarok, *Valse Weber* (Explorador Nv 5, ♂, Orden de Belasarius) llevó una llave de *La Vigilia* cuyo calor atrae a los espectros de Akku; los habitantes deberán sobrevivir un mes entero atrapados por la tormenta invernal.
 :::
 
 ## Datos de creación (Tabla X y arquetipos)

@@ -49,7 +49,7 @@ lot: E4B
 
 **Rah Sith** (*«Señor de los Rechazados»* o *Señor de Judas*) fue el último descendiente del apóstol *Judas Iscariote*, arquitecto del duodécimo reino del hombre (**Imperio de Judas**) y líder absoluto de **[[la-cofradia|La Cofradía]]** original durante **[[la-guerra-de-dios|La Guerra de Dios]]** (`223–226`) (*Gaïa Vol. I*, pp. 22–25).
 
-## Biografía y *La Guerra de Dios*
+## Biografía y La Guerra de Dios
 
 * **Creación secreta del Imperio de Judas:** hijo natural de *Amon Sith* (que adoptó a su hermanastro [[markus-eruth-sith|Markus Eruth Sith]] cuando Rah ya tenía nueve años). Aprovechando tecnología perdida de *Sólomon* en [[tol-rauko|Tol Rauko]], levantó un duodécimo reino oculto compuesto por marginados, hechiceros, seres sobrenaturales, bestias genéticamente creadas y horrores primigenios. También investigó sin éxito la ubicación exacta de [[el-ojo-de-dios|El Ojo de Dios]], logrando solo pistas vagas sobre [[bekent|Bekent]] (*Gaïa Vol. I*, pp. 22, 24; *Gaïa Vol. II*, p. 178).
 * **El chantaje a los *Duk'zarist*:** atrajo a la emperatriz *Ark Noah* hasta Tol Rauko prometiendo curar la vulnerabilidad racial *Duk'zarist* al metal, la capturó y forzó así la alianza militar de las ciudadelas oscuras (*Gaïa Vol. I*, p. 22).

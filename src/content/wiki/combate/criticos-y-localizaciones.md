@@ -80,7 +80,7 @@ Fracaso        = Nivel final - (RF + 1d100 sin abierta)
 
 :::author-faq{id="faq-crit-hemorragia"}:::
 
-## Tabla de localizaciones (`1d100`, Tabla 51)
+## Tabla de localizaciones (1d100, Tabla 51)
 
 No se tira localización si el ataque fue apuntado o si el fracaso de `RF` es `≤ 50`.
 

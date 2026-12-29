@@ -59,7 +59,7 @@ status: revisado
 lot: E
 ---
 
-## La habilidad Alquimia (`Prometheus`, p. 016)
+## La habilidad Alquimia (Prometheus, p. 016)
 
 **Alquimia** (*Creativa, `INT`*) transforma la materia en tres fases (**Nigredo, Albedo y Rubedo**) y es el método más científico de [[creacion-y-forja-de-artefactos|Creación de Artefactos]]:
 
@@ -69,7 +69,7 @@ lot: E
 :::author-faq{id="faq-alq-no-fma"}:::
 :::author-faq{id="faq-alq-cuerpo-sal"}:::
 
-## Pócimas y brebajes místicos (`pp. 084–086`)
+## Pócimas y brebajes místicos (pp. 084–086)
 
 A diferencia de los artefactos permanentes, las pócimas se consumen al usarse y suelen activar controles de **[[caracteristicas-y-resistencias|RV]]**:
 

@@ -137,7 +137,7 @@ Las invocaciones (*Arcanos*, *Grandes Bestias/Aeones* de *Arcana* pp. 058–071 
 :::author-faq{id="faq-conv-juicio-y-malus"}:::
 :::author-faq{id="faq-conv-kirin-y-kagutsuchi"}:::
 
-## Resumen en vivo (`magic.json`)
+## Resumen en vivo (magic.json)
 
 :::catalog{type="magic-invocations" title="Grupos de invocaciones oficiales catalogadas" limit="20"}:::
 

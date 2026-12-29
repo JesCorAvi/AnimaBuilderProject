@@ -93,7 +93,7 @@ Además de *Naaga (Madre de los Venenos)*, Valis domina el pacto hereditario con
 
 Armadura creada con muda, escamas y sangre de la Madre de los Venenos (**Gabardina Armada `+15`**: `FIL 4, CON 3, PEN 5, CAL 4, ELE 5, FRI 5, ENE 3`): **pila de `300 Zeón`**, **`+10 ACT`** (y `+10` Reg. Zeónica en ficha), **`+20` invocar a Naaga** (`CdU 3`), **Ignífuga**, **Nobleza (`CdU 2`: `Estilo 80` o `+20`)** y *Afinidad Reptiliana* (*DP2*, p. 37).
 
-### Kadru *(naginata ancestral)*
+### Kadru (naginata ancestral)
 
 Forjada por *Karasu No Yoru* como instrumento musical para el rey sylvain y transformada en arma al estallar la guerra con la Corte Oscura; el hijo de *Karasu* la regaló a los Vilfain por hospitalidad (y como desaire al monarca ausente; *DP2*, p. 38): **Naginata `+15` (`ENE`)**, **Sagrada** (doble daño a impíos/malignos) y **Pacto del Cuervo** (ningún *Tengu*, ni siquiera dominado, puede atacar al portador primero).
 

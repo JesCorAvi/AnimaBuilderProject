@@ -27,10 +27,10 @@ lot: E5F2
 
 **Terrasanta** (*Metrópolis, `121.000+` habitantes*) es la capital y ciudad más opulenta de [[dwanholf|Dwänholf]], alzada sobre unas antiguas ruinas de origen desconocido (*Gaïa Vol. I*, p. 144). Aunque marcada por la corrupción, sus ricos burgueses mantienen el crimen callejero más controlado que en los puertos vecinos.
 
-## Dominio de *Sol Negro* e infraestructuras
+## Dominio de Sol Negro e infraestructuras
 En la práctica, **[[sol-negro|Sol Negro]]** controla y financia la ciudad entera, dotándola de calles pavimentadas, farolas de *lampyridae* y arquitectura lujosa. Conviven también pequeñas presencias de **[[samael|Samael]]** y la **[[orden-de-magus|Orden de Magus]]**, mientras los **laboratorios secretos de experimentación nigromántica** de Sol Negro se concentran bajo el núcleo de las ruinas originales.
 
-## *El fin de Terrasanta* (crisis inminente)
+## El fin de Terrasanta (crisis inminente)
 :::callout{variant="aviso" title="Solo Director de Juego"}
 La ciudad está **a horas de su destrucción** (*Gaïa Vol. I*, p. 144):
 - **Causa:** un equipo de élite de la **familia Steiner** (buscando pruebas de las atrocidades de su propia organización) desactivó por error la seguridad de los laboratorios de Sol Negro, liberando hordas de no muertos y aberraciones.

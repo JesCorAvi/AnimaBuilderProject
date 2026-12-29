@@ -93,7 +93,7 @@ lot: C
 :::author-faq{id="faq-via-esencia-errata"}:::
 :::author-faq{id="faq-via-conjuros-erratas"}:::
 
-## Sub-vías de Magia (*Arcana Exxet*, pp. 030–057)
+## Sub-vías de Magia (Arcana Exxet, pp. 030–057)
 
 Una **sub-vía** reúne **10 conjuros temáticos** en posiciones terminadas en **`4`** (`4, 14, 24, ..., 94`). Al elegir una sub-vía al desarrollar una vía compatible:
 - En una **vía Mayor**, ocupa **los 10 espacios de Libre Acceso** de esa vía.
@@ -103,7 +103,7 @@ Una **sub-vía** reúne **10 conjuros temáticos** en posiciones terminadas en *
 :::author-faq{id="faq-via-anadidos-inc"}:::
 :::author-faq{id="faq-via-elementales"}:::
 
-## Catálogo en vivo de vías, sub-vías y selección (`magic.json`)
+## Catálogo en vivo de vías, sub-vías y selección (magic.json)
 
 *(Los 640 conjuros completos se consultan directamente en la pestaña **Magia / Grimorio** de la ficha o con `Ctrl+K` — aquí no se duplican.)*
 

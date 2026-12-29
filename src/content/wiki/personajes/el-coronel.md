@@ -70,7 +70,7 @@ Pocas personas —apenas los dedos de una mano— conocen su nombre real: **Wilh
 * **Estratega supremo:** su mente militar (*Táctica 240*, *Aprendizaje Innato*) solo admite comparación con algunos Árbitros y con Gaul. Trata cada operación como una partida calculada al milímetro y no duda en sacrificar a sus agentes si ello garantiza el éxito (*DP*, p. 9).
 * **Combate:** su mera presencia (*Extrusión de presencia*, *Intimidar 160*, *Inquietante*) puede paralizar a los rivales «como un sapo ante una serpiente». Combina el **estilo de comandos asesinos de Azur**, *Boxeo (Supremo)* y *God Hand (Base)* con el brazalete *Hephastios*, siendo respetado incluso por los Árbitros (*DP*, p. 9).
 
-## Equipamiento: *Hephastios* y ficha oficial
+## Equipamiento: Hephastios y ficha oficial
 
 Además de su **Gabardina de Mando (`G. Armada +10`)** (`FIL 3, CON 2, PEN 4, CAL 3, ELE 4, FRI 4, ENE 2`; *Llevar Armadura 50*), es el actual portador de **[[hephastios|Hephastios, El Brazo del Dios del Fuego]]** (*Prometheus Exxet*, p. 70): guantelete hasta el hombro de *Malebolgia*, hueso de dragón ancestral y oro, atribuido por algunos historiadores al *Clan del Norte* (una de las *Trece Armas de Leyenda*; *Nivel de Poder 3+*, Fábula `180/240/280`, valor `580.000`).
 

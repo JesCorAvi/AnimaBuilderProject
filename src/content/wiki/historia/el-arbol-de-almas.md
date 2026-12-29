@@ -26,7 +26,7 @@ lot: E5E
 
 **El Árbol de Almas** narra la desaparición súbita de **[[mnemosite|Mnemósite]]**, la mayor metrópolis [[cultura-dukzarist|duk'zarist]] del Viejo Continente, hace **`1.600` años** durante las Guerras de Pelegrí (*Gaïa Vol. I*, pp. 279–281).
 
-## El proyecto *Pistis Sophia* y la tragedia
+## El proyecto Pistis Sophia y la tragedia
 - **El plan:** la alta sacerdotisa **Fortimbras Adelheid** propuso enlazar a los tres millones de ciudadanos con el **Árbol Madre** (el mayor Ghestal existente) mediante un alma artificial llamada **Pistis Sophia**. Su hermano **Raine** y once opositores intentaron frenarlo, alertados por el *Sue'Aman* de los [[cultura-ebudan|Ebudan]] **Sandalphon** y **Mineth**.
 - **Cadena fatal:** en el Templo de la Eternidad, Fortimbras atacó a Mineth confundiéndola con una espía sylvain; Mineth la mató accidentalmente, Raine hirió de muerte a Mineth creyendo que robaba el sistema y Sandalphon mató a Raine por venganza.
 - **Hibernación forzosa:** la sangre de Fortimbras despertó a Pistis Sophia, que absorbió los tres millones de almas. Los once insurrectos sacrificaron sus vidas para enterrar la ciudad entera bajo [[dwanholf|Dwänholf]] (cerca de *La Llaga del Mártir*) tras entregar las **cuatro llaves de contención** a Sandalphon.

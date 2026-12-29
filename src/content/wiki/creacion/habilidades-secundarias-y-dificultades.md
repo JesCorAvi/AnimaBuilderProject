@@ -86,6 +86,6 @@ lot: B
 :::author-faq{id="faq-dif-caligrafia"}:::
 :::author-faq{id="faq-dif-sigilo-ciego"}:::
 
-## Catálogo oficial en vivo (`secondary_skills.json`)
+## Catálogo oficial en vivo (secondary_skills.json)
 
 :::catalog{type="secondary-skills" title="Todas las habilidades secundarias (56 registros)" limit="60"}:::

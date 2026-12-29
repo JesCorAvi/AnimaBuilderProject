@@ -37,7 +37,7 @@ lot: E4B2
 - **Encadenado por *Gaira*:** se le atribuye haber exterminado razas enteras tras la Guerra de los Cielos o haberse rebelado contra los suyos; sea como fuere, el propio *Gaira* lo encerró en las tinieblas, encadenándolo en el vacío para impedir su libre actuación (*Core Exxet*, p. 283).
 - **Destrucción sin sentido:** representa la aniquilación total, la desesperación y la muerte gratuita; no distingue entre luz y oscuridad porque para él **todo cuanto existe debe ser destruido**. La [[la-fe-cristiana|Iglesia]] lo equipara habitualmente a una faceta satánica (*Gaïa Vol. I*, p. 254).
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** aunque carece de cultos abiertos, individuos psicóticos sin nada que ganar ni perder sincronizan levemente con él.
 * **Ganancia de Elan:** matar sin razón (`+1`), grandes matanzas (`+5`), incitar a matar (`+2`), perder la cordura tras Elan 10 (`+5`), enloquecer a otros (`+1`), autodestrucción (`+2`); sobre Elan `50`, exterminar razas (`+5`), destruir naciones (`+3`). **Penalizadores:** salvar vidas (`-3`), detener masacres (`-6`), velar por el propio bienestar (`-2`).

@@ -86,7 +86,7 @@ status: revisado
 lot: D
 ---
 
-## Ramas principales (*Core* vs. *Dominus*)
+## Ramas principales (Core vs. Dominus)
 
 *(El grafo interactivo completo con los 52 nodos y conexiones está disponible en la pestaña **Ki** de la ficha web.)*
 
@@ -102,7 +102,7 @@ lot: D
 :::author-faq{id="faq-hk-forma-astral"}:::
 :::author-faq{id="faq-hk-armadura-vacio-errata"}:::
 
-## Catálogo en vivo (`ki_techniques.json`)
+## Catálogo en vivo (ki_techniques.json)
 
 :::catalog{type="ki-abilities" title="Las 52 habilidades oficiales del árbol del Ki" limit="60"}:::
 

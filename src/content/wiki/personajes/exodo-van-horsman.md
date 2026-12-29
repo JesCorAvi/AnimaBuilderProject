@@ -53,7 +53,7 @@ lot: E4B
 - **La sombra de Donoban:** la adopción posterior de su hermanastro *Donoban* —casi adulto al llegar— quebró el equilibrio mental de Éxodo. Se sintió aterrado ante aquella mirada indiferente y melancólica que le hacía sentirse insignificante, cayendo en una profunda obsesión de inferioridad (*Gaïa Vol. I*, p. 269).
 - **Ascenso y sustitución de Tadeus:** al convertirse Eljared en Sumo Arzobispo, percibió sus emociones intensas y su poder innato y lo trasladó a su guardia personal. Cuando Tadeus se negó a arrasar [[remo|Remo]] (`988`), la Arzobispo lo encarceló y colocó temporalmente a Éxodo al mando de sus tropas hasta el final de la crisis (*Gaïa Vol. I*, pp. 62, 269). Al borde de la locura, Eljared le ofreció un poder casi divino para destruir a su hermanastro; Éxodo aceptó y entró en La Nueva Cofradía.
 
-### *La Ruptura de los Cielos* y secuelas
+### La Ruptura de los Cielos y secuelas
 * **Derrota frente a Donoban:** durante [[la-ruptura-de-los-cielos|La Ruptura de los Cielos]] (`988`) fue liberado para su ansiado duelo contra Donoban, pero incomprensiblemente **fue incapaz de derrotarlo** (*Gaïa Vol. I*, p. 269; *Gaïa Vol. II*, p. 162, donde *Lilith* ironiza con su paradero antes de que su cuerpo ensangrentado sea arrojado al coliseo).
 * **Rescate por Youko:** destrozado física y espiritualmente, sobrevivió gracias a [[youko-kyubi|Youko Kyubi]], que llegó a tiempo de recogerlo tras la batalla y viaja cuidándolo desde entonces. Más adelante, Youko llegó a pedir ayuda a [[lilith|Lilith]] por un asunto relativo a Éxodo a cambio de entregarle una de sus nueve colas (*El Círculo de Bardos*, L7725).
 

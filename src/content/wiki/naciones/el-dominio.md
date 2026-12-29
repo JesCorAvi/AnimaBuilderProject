@@ -61,9 +61,11 @@ El **Sumo Arzobispo** ejerce poder absoluto junto a cardenales y sacerdotes (la 
 * **La Fe *(`1.300+` hab.)*:** lujoso puerto de entrada a Narses flanqueado por estatuas de mármol de `80 m` de *Mikael* y *Gabriel*, siempre con `≥2` inquisidores de guardia. *Otras poblaciones:* Ancona, Lazio, Arzano.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Infiltración y tramas"}
-* **La sombra de los Ángeles Caídos:** [[samael|Samael]] sustituyó al cardenal *Maurice di Almao* por **Ozz** (`Sombra Nv 8`, *D'Anjayni*) y planea suplantar al propio Sumo Arzobispo bajo supervisión directa de *Ophiel*. En respuesta, el **Decimotercer Cardenal** ejecuta una criba secreta en la que mueren también clérigos inocentes como «mártires necesarios».
-* **El cardenal negro:** hace `16` años el cardenal de Baldemar *Malfleur Bourne* fue ejecutado por *Pascal Reinhauer* tras sacrificar niños invocando a *Zeamon* (espíritu mayor al servicio de *Orgullo*). Ahora ha regresado en semivida en los barrios bajos para completar los rituales; que unos testigos le vean el rostro impide su resurrección definitiva.
-* **Ave migratoria:** el jinete de cabalgavientos de [[galgados|Galgados]] *Ryke Cliffrider* (`Guerrero acróbata Nv 2`) intenta coronar los picos vírgenes de *Reiz* mientras misteriosos atacantes disfrazados de mendigos intentan detenerlo.
+• **La sombra de los Ángeles Caídos:** [[samael|Samael]] sustituyó al cardenal *Maurice di Almao* por **Ozz** (`Sombra Nv 8`, *D'Anjayni*) y planea suplantar al propio Sumo Arzobispo bajo supervisión directa de *Ophiel*. En respuesta, el **Decimotercer Cardenal** ejecuta una criba secreta en la que mueren también clérigos inocentes como «mártires necesarios».
+
+• **El cardenal negro:** hace `16` años el cardenal de Baldemar *Malfleur Bourne* fue ejecutado por *Pascal Reinhauer* tras sacrificar niños invocando a *Zeamon* (espíritu mayor al servicio de *Orgullo*). Ahora ha regresado en semivida en los barrios bajos para completar los rituales; que unos testigos le vean el rostro impide su resurrección definitiva.
+
+• **Ave migratoria:** el jinete de cabalgavientos de [[galgados|Galgados]] *Ryke Cliffrider* (`Guerrero acróbata Nv 2`) intenta coronar los picos vírgenes de *Reiz* mientras misteriosos atacantes disfrazados de mendigos intentan detenerlo.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 169):* **Guardia Eclesiástica / Templarios del Santuario** (`Guerrero Nv 2`, `PV 125`, `Peto`, `HA 85 / HP 90`, *Alabarda/Espada larga*), **Sacerdote** (`Novel Nv 1`, `PV 75`, `Persuasión 95`), **Alto cargo eclesiástico** (`Novel Nv 2`, `PV 80`, `Persuasión 105`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–20`, Media `21–75`, Nobleza/Sacerdote `76–100`, Alta nobleza/Cardenal `Priv.`*).

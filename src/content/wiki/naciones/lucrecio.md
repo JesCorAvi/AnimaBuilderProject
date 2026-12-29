@@ -50,7 +50,7 @@ Ningún país ha cambiado tan rápido como **Lucrecio**: en `<30` años pasó de
 * **Pacto con [[samael|Samael]] (*p. 202*):** Lucanor convocó a los Arcontes y les ofreció inmunidad como ciudadanos «oficiales» mientras permanecieran ocultos sin dañar a nadie, advirtiendo que **«retribuiría diez veces cada acción»**. Cuando un miembro devoró un alma humana, él y otros `9` desaparecieron sin rastro; algunos cooperan hoy anónimamente con *Réquiem*.
 * **Historia:** fundado por el Apóstol *Joshua de Zed*, cayó en caos noble y bajo *Judas*. En el **`231`**, la familia *Abendroth* alió a *Yehudah* con nobles locales hasta la anexión imperial (`235`, duque *Arlo Hadley*). Medio siglo atrás, el corrupto príncipe *Bruno Frey* murió en el golpe de *Elías Barbados*; Lucanor (excluido del trono por ensartar a su padre *Lascar* con el *Legislador* a los `10` años) heredó Lucrecio a los `15` años y la transformó.
 
-### Cuatro líneas comerciales de zepelines (*p. 203*)
+### Cuatro líneas comerciales de zepelines (p. 203)
 
 Tras la desaparición de *La Dama*, todos los zepelines llevan guardia de elite y un *cuervo* infiltrado (descuento `20 %` ciudadanos de Lucrecio, mitad `<13` años, bebés gratis; tarifa *normal / lujo*):
 
@@ -73,10 +73,13 @@ Tras la desaparición de *La Dama*, todos los zepelines llevan guardia de elite 
 * **Holzburg *(pueblo fantasma)*:** arrasado hace semanas por el procesado fugitivo **13** (capaz de crear parásitos necróticos en cadáveres), aún oculto a *Wissenschaft*. *Otras poblaciones:* Lenard, Korin, Creixburg.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Lucanor, Daaku y tramas"}
-* **Lucanor y *El Proceso*:** encerrado de los `5` a los `9` años por su padre *Lascar*, escapó en silencio, mató al Emperador a los `10` y estudió luego con **Loctus Khan Schwarzwald** en [[ilmora|Ilmora]]. Obtuvo de *Eljared* una de las **`30` piezas de metal negro de Sólomon** para completar *El Proceso*. Su guardián inseparable es **Daaku**, pantera negra recogida en [[nanwe|Nanwe]] y el procesado más poderoso tras Schwarzwald (arrasó `10` *Hecatondies* en segundos; evoluciona cada vez que «muere»).
-* **Desaparecido:** *Hanna Syl* (`Novel Nv 1`) busca a su padre médico; fue secuestrado por *Wissenschaft* para investigar circulación sanguínea para *El Proceso* (coopera para protegerla).
-* **Sombras en el callejón:** *Talia Ul Del Valiel* (`Ilusionista Nv 4`, *Sylvain*, *Réquiem* y *Samael*) es perseguida en una trama de *Samael* para romper su pacto con *Réquiem*.
-* **Cualquier tiempo pasado:** *Los Tradicionalistas de Reeja* (`>200` seguidores de *Larco Reeja*) rechazan la ciencia; unos asesinatos recientes de científicos los implican injustamente en una investigación secreta de *Réquiem*.
+• **Lucanor y *El Proceso*:** encerrado de los `5` a los `9` años por su padre *Lascar*, escapó en silencio, mató al Emperador a los `10` y estudió luego con **Loctus Khan Schwarzwald** en [[ilmora|Ilmora]]. Obtuvo de *Eljared* una de las **`30` piezas de metal negro de Sólomon** para completar *El Proceso*. Su guardián inseparable es **Daaku**, pantera negra recogida en [[nanwe|Nanwe]] y el procesado más poderoso tras Schwarzwald (arrasó `10` *Hecatondies* en segundos; evoluciona cada vez que «muere»).
+
+• **Desaparecido:** *Hanna Syl* (`Novel Nv 1`) busca a su padre médico; fue secuestrado por *Wissenschaft* para investigar circulación sanguínea para *El Proceso* (coopera para protegerla).
+
+• **Sombras en el callejón:** *Talia Ul Del Valiel* (`Ilusionista Nv 4`, *Sylvain*, *Réquiem* y *Samael*) es perseguida en una trama de *Samael* para romper su pacto con *Réquiem*.
+
+• **Cualquier tiempo pasado:** *Los Tradicionalistas de Reeja* (`>200` seguidores de *Larco Reeja*) rechazan la ciencia; unos asesinatos recientes de científicos los implican injustamente en una investigación secreta de *Réquiem*.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 209):* **Diplomado universitario** (`Novel Nv 2`, `PV 80`, `Ciencia 100`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–15`, Media `16–80`, Alta `81–100`, Alta burguesía `Priv.`*).

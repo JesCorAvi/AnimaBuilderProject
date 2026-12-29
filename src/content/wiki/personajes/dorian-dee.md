@@ -42,7 +42,7 @@ lot: E4B
 
 **Dorian Dee** (*«El último nigromante»*) es un humano artificial de base nigromántica creado por [[eljared-historia|Eljared]] y miembro —actual líder de facto— de **[[la-nueva-cofradia|La Nueva Cofradía]]** (*Gaïa Vol. I*, pp. 269–270; *Gaïa Vol. II*, pp. 162–163).
 
-## Origen, biografía y *La Ruptura*
+## Origen, biografía y La Ruptura
 
 * **Creación:** autoproclamado hijo adoptivo de Eljared, fue concebido como un arma viviente mediante una versión refinada del proceso nigromántico con el que la Arzobispo había engendrado anteriormente a **[[los-despertados|Los Despertados]]**, utilizando esencias vinculadas a la Muerte y la Nigromancia en lugar de Primigenios (*Gaïa Vol. I*, p. 269; *El Círculo de Bardos*, L8907).
 * **El combate contra *Lazarus* (`988`):** en la plaza del coliseo de [[arkangel|Arkángel]], durante [[la-ruptura-de-los-cielos|La Ruptura de los Cielos]], esperó a [[anne-fatima|Anne Fátima]] (a quien trata como «medio hermana») junto a [[lilith|Lilith]] y [[zhoul-orgus|Zhoul Orgus]] mientras jugaba con el cadáver y el alma aún resistente de un asaltante. Atacó primero a *Lazarus* desatando oleadas de espíritus, que el ángel dispersó de un aletazo; luego cargó con su guadaña de vacío, vio bloqueados sus ataques por filos manifestados en el aire y acabó atravesado por cuatro espadas que lo obligaron a hincar la rodilla «por segunda vez en su vida». Más tarde reapareció tras una brecha dimensional para empalar el hombro de *Lazarus* y sujetarlo frente al aliento de *Zoul*, antes de caer devastado por la lluvia de destrucción y el estallido final del ángel (*Gaïa Vol. II*, pp. 162–163).

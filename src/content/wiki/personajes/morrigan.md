@@ -44,7 +44,7 @@ lot: E4B
 
 **Morrigan** es una *reina demonio* mencionada en *Gaïa Vol. II* (p. 170) entre los aliados excepcionales reunidos junto a figuras como *Kurayami* o un *Azathoth de Yehudah* en una cruzada secreta observada por **[[el-consorcio|El Consorcio]]**.
 
-## Papel en [[samael|Samael]] y capacidades
+## Papel en Samael y capacidades
 
 - **Vertiente de la Coexistencia:** colabora con *Dinah*, *Medeus*, *Mo'ôhtavo'nehe* (Ángel Caído *Jayán*), *Remy Miyuki* (arconte de *Bastionblanco*, [[argos|Argos]]) y *Nausica* (arconte de [[arkangel|Arkángel]]). No cree que los planes de coexistencia de Dinah vayan a triunfar y, de hecho, quiere verla fracasar —pero precisamente por divertimento la ayuda al `100 %` para que llegue lo más lejos posible (*El Círculo de Bardos*, L4195–4197)—.
 - **Combate y poder temporal:** posee una `HA` oficial exacta de **`260`** y manipula el tiempo mediante capacidades existenciales muy distintas de la hechicería común (*Compilación de los Foros*, p. 13).

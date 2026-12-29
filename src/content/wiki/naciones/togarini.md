@@ -67,8 +67,9 @@ Antiguo dominio de *Sólomon* sumido en mil años de guerras (humanos, *Jayán*,
 * **El Monasterio de la Sagrada Iluminación *(`200+` hab.)*:** **cuartel principal de la Orden de Yehudah** (sustituyeron a los monjes hace `50+` años). Abad público *Nevin Roxis* (`Ilusionista Nv 4`), director real **Maestro Margulis** (`Convocador Nv 7`) y cámaras selladas para los *Azathoth*. *Otras poblaciones:* Schank, Hausburz, Reine.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Togarini"}
-* **La librería robada:** **Sirius Derenme** (`Convocador Nv 5`, Yehudah) asaltó la cámara de artefactos de Sol Negro en *Reindhold* incriminando a *Akalaxis* (hermano de Athalux). *Albert Schulz* oculta el robo antes de que llegue un auditor en dos semanas.
-* **La guerra del vino:** pugna envenenada entre los *condes de Lecler* y los *barones Daserot*.
+• **La librería robada:** **Sirius Derenme** (`Convocador Nv 5`, Yehudah) asaltó la cámara de artefactos de Sol Negro en *Reindhold* incriminando a *Akalaxis* (hermano de Athalux). *Albert Schulz* oculta el robo antes de que llegue un auditor en dos semanas.
+
+• **La guerra del vino:** pugna envenenada entre los *condes de Lecler* y los *barones Daserot*.
 :::
 
 *Arquetipos de la Alianza Azur (`Gaïa Vol. I`, p. 89):* *Soldado de Azur* (`Guerrero Nv 1`), *Soldado profesional de Azur* (`Guerrero Nv 3`), *Oficial de Azur* (`Paladín Nv 4`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (`1–10` baja, `11–80` media, `81–100` nobleza).

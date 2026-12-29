@@ -26,7 +26,7 @@ lot: E5E
 
 Siglos atrás, la santa inquisidora **Harael Grimoire** profetizó veintiuna entidades —paralelas a los Arcanos Mayores del Tarot, aunque sin vínculo con Invocaciones— cuya presencia anunciaría el Apocalipsis (*Gaïa Vol. I*, pp. 286–287). [[la-inquisicion|La Inquisición]] las caza sin descanso y rellena cualquier vacante (ya ha sustituido a tres bajas).
 
-## Catálogo oficial (`0–XXI`)
+## Catálogo oficial (0–XXI)
 | N.º | Nombre | Perfil resumido |
 | :---: | --- | --- |
 | `I` | **Deymos, El que no muere** | Primer mago inmortal humano; sellado 5.000 años, liberado por Rah; obsesionado por no morir. |

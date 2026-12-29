@@ -26,7 +26,7 @@ lot: E5E
 
 Al carecer de civilización propia aislada, los **Nephilim** suelen asimilarse en sociedades humanas o en redes clandestinas como [[samael|Samael]] (véase [[razas-y-nephilim|Razas y Nephilim]] para las mecánicas generales de creación y costes en PC).
 
-## Nephilim Turak (*Gaïa Vol. II*, p. 190)
+## Nephilim Turak (Gaïa Vol. II, p. 190)
 - **Distribución:** aunque no son los más numerosos, abundan especialmente en [[dafne|Dafne]] y en territorios ligados históricamente a los dragones.
 - **Apariencia:** sus almas dracónicas les confieren rostros llamativos de ojos ligeramente grandes, pómulos muy marcados y mandíbulas angulosas.
 - **Memoria racial y psicología:** en momentos de peligro pueden **endurecer temporalmente su piel o manifestar armas naturales**. Suelen vivir confusos y sintiéndose ajenos al mundo humano; muchos sueñan haber sido dragones u otros seres reptilianos en vidas pasadas.

@@ -32,12 +32,12 @@ lot: E4B2
 
 **Eriol** (*Ángel del Caos*) es uno de los Shajads más peculiares: rechaza el equilibrio habitual entre Shajads y Beryls y, aunque es fiel a *Gaira*, irónicamente comparte más afinidades filosóficas con [[uriel|Uriel]] de lo que nadie querría admitir (*Core Exxet*, p. 293).
 
-## Naturaleza y *La Ley de la Casualidad*
+## Naturaleza y La Ley de la Casualidad
 
 - **Azar y caos:** voluble y anárquico, personifica tanto la buena como la mala fortuna. Concibe la existencia como una red infinita de posibilidades cuyo juego llama *«La Ley de la Casualidad»*.
 - **Relación con *El Primer Caos*:** el autor aclaró que no es un sincronizado ni equivalente de *El Primer Caos*; ambos comparten relación conceptual con los fragmentos residuales y la fuerza existencial que hace funcionar la Vigilia (*El Círculo de Bardos*, L1282).
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** quienes solo obedecen sus propias reglas y confían su vida al azar.
 * **Ganancia de Elan:** ignorar ley/orden (`+2`), promover caos (`+2`), dejar un evento grave al azar (`+5`), mostrar el valor de la suerte (`+1`), anarquía (`+2`); sobre Elan `50`, manipular la casualidad (`+2`), desatar caos (`+2`), guiarse solo por azar (`+1`). **Penalizadores:** actuar ordenadamente (`-2`), seguir leyes/órdenes (`-3`), despreciar la suerte (`-2`).

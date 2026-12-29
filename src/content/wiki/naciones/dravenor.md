@@ -59,8 +59,10 @@ Tras hallar hace tres décadas una **nave de combate de *Sólomon***, *Mazikeen*
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — La verdad tras la guerra y Donis Krieger**
-* **Mazikeen** pudo aniquilar Dravenor en menos de un año. Alarga el conflicto adrede para estudiar patrones, desesperación y tácticas antes de reunirse con las otras **cinco Madres** al cruzar La Barrera; planea cerrar la guerra en 3–4 años.
-* **Dr. Donis Krieger (*Mensajero de La Máquina*):** discípulo de *Loctus Khan Schwarzwald* (condiscípulo de [[lucanor-giovanni|Lucanor Giovanni]]), transportado a Dravenor hace 20 años por una *Logia Perdida*. Asimilado como pretoriano único (conserva aspecto humano y gran telequinesis), viajó a Gaïa hace **un año** con larvas para construir una Logia gemela que abra un portal entre ambos mundos. Sin embargo, su **segunda personalidad humana aislada** sigue saboteándolo sutilmente.
+
+• **Mazikeen** pudo aniquilar Dravenor en menos de un año. Alarga el conflicto adrede para estudiar patrones, desesperación y tácticas antes de reunirse con las otras **cinco Madres** al cruzar La Barrera; planea cerrar la guerra en 3–4 años.
+
+• **Dr. Donis Krieger (*Mensajero de La Máquina*):** discípulo de *Loctus Khan Schwarzwald* (condiscípulo de [[lucanor-giovanni|Lucanor Giovanni]]), transportado a Dravenor hace 20 años por una *Logia Perdida*. Asimilado como pretoriano único (conserva aspecto humano y gran telequinesis), viajó a Gaïa hace **un año** con larvas para construir una Logia gemela que abra un portal entre ambos mundos. Sin embargo, su **segunda personalidad humana aislada** sigue saboteándolo sutilmente.
 :::
 
 ## Geografía y lugares destacados

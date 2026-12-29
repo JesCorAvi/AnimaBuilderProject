@@ -29,7 +29,7 @@ lot: G3
 
 **Los Renegados** son **doce de los dieciséis supervivientes** del escuadrón de **[[jurgand|Jürgand]]** perteneciente al patriarcado de *Götterdämmerung* (*Gaïa Vol. II*, p. 145). Tras las *Guerras de Imperium* en [[theresia|Theresia]] se dispersaron sin apego ni por su antiguo señor ni por el bando de *Rossencraft*, viviendo quince años como mercenarios o viajeros errantes.
 
-## Reunión y pacto con *Dagoon*
+## Reunión y pacto con Dagoon
 
 Cuando *Götterdämmerung* asesinó al anterior señor de Theresia e intentó quemar a sus hijos, **Shipon** —apartado de los ideales de su patriarca— rescató y crió al joven heredero **Dagoon** (*«el que lo perdió todo»*, segundo portador del título y peón del *Escritor*). Quince años después *Shipon* convocó a sus antiguos compañeros para formar el ejército de *Dagoon* contra el imperio de *Vatiel* (donde se había asentado la antigua compañera *Eclessia*), ofreciéndoles a la vez acceso a **Chronopía** y una posible salida del interregno (*Gaïa Vol. II*, pp. 144–145).
 

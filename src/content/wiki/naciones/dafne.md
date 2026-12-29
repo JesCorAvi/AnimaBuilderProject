@@ -99,11 +99,16 @@ Bajo Dafne duerme una consciencia ancestral masculina (*El Guardián*, *La Serpi
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Conspiraciones y secretos**
-* **Lady Regina y la Orden Sombría:** convencida de ser la verdadera primogénita apartada por superar a su madre, Regina conspira hace dos décadas con los *Hijos del Dragón* y la *Orden Sombría* para matar a Celianes. En **Annwn**, la Rosa Gris *Alieal Ul Del Fasyel* (Warlock Nv 6, ♀ *Sylvain*) trabaja para Regina.
-* **Hijos del Dragón:** tienen agentes en las alcantarillas de Luciel, en Blightlands, en Eve (con permiso de Regina) y su base principal en **Prut**, custodiada por la dragona adulta *Phitios* (incapaz de salir sin derrumbar la cueva sobre las crías *Turak*).
-* **Sheelemoor / Skarrafall / La Espina:** la *Corte Oscura* habita castillos de Skarrafall y el *Castillo de las Sombras* en *La Vigilia* de Sheelemoor; el espectro de *Rottenmeier* (*la Reina Negra*) combate a parte de esa Corte buscando la muerte definitiva.
-* **Bloomport:** única ciudad con delegación de [[sol-negro|Sol Negro]] (la de Luciel fue destruida hace un año por traficar con nigromancia).
-* **Tramas:** ***Las piedras del fin del mundo*** (desastres por el robo de una pieza de Kaohikia; investiga la ocultista *Victoria Eslanka*) y ***Los machotes*** (el millonario gabrielita *Jean Pierrit* apuesta `500.000` Escudos de Oro en un torneo de campeones contra las mejores dafnis; ambos planean hacer trampas sobrenaturales).
+
+• **Lady Regina y la Orden Sombría:** convencida de ser la verdadera primogénita apartada por superar a su madre, Regina conspira hace dos décadas con los *Hijos del Dragón* y la *Orden Sombría* para matar a Celianes. En **Annwn**, la Rosa Gris *Alieal Ul Del Fasyel* (Warlock Nv 6, ♀ *Sylvain*) trabaja para Regina.
+
+• **Hijos del Dragón:** tienen agentes en las alcantarillas de Luciel, en Blightlands, en Eve (con permiso de Regina) y su base principal en **Prut**, custodiada por la dragona adulta *Phitios* (incapaz de salir sin derrumbar la cueva sobre las crías *Turak*).
+
+• **Sheelemoor / Skarrafall / La Espina:** la *Corte Oscura* habita castillos de Skarrafall y el *Castillo de las Sombras* en *La Vigilia* de Sheelemoor; el espectro de *Rottenmeier* (*la Reina Negra*) combate a parte de esa Corte buscando la muerte definitiva.
+
+• **Bloomport:** única ciudad con delegación de [[sol-negro|Sol Negro]] (la de Luciel fue destruida hace un año por traficar con nigromancia).
+
+• **Tramas:** ***Las piedras del fin del mundo*** (desastres por el robo de una pieza de Kaohikia; investiga la ocultista *Victoria Eslanka*) y ***Los machotes*** (el millonario gabrielita *Jean Pierrit* apuesta `500.000` Escudos de Oro en un torneo de campeones contra las mejores dafnis; ambos planean hacer trampas sobrenaturales).
 :::
 
 ## Datos de creación (Tabla IX y arquetipos)

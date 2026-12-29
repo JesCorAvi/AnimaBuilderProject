@@ -31,7 +31,7 @@ lot: G6A
 
 Este directorio centraliza los **personajes oficiales con nombre y entidades nombradas** de *Anima: Beyond Fantasy*. Todos los perfiles y descripciones se sustentan en el canon oficial; cuando existe anexo estadístico en *Dramatis Personae* o el *Bestiario* se indica en la propia ficha.
 
-## Beryls y Shajads (*Core Exxet*, pp. 282–295)
+## Beryls y Shajads (Core Exxet, pp. 282–295)
 - **Beryls:** [[mikael|Mikael]], [[uriel|Uriel]], [[gabriel-beryl|Gabriel]], [[rafael|Rafael]], [[azrael|Azrael]], [[barakiel|Barakiel]] y [[edamiel|Edamiel]].
 - **Shajads:** [[zemial|Zemial]], [[jedah|Jedah]], [[noah|Noah]], [[erebus|Erebus]], [[abbadon|Abbadon]], [[eriol|Eriol]] y [[meseguis|Meseguis]].
 

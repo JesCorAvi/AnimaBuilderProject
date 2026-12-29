@@ -70,7 +70,7 @@ status: revisado
 lot: C
 ---
 
-## Alta Magia y Magia Divina (*Core*, p. 119)
+## Alta Magia y Magia Divina (Core, p. 119)
 
 - **Alta Magia (niveles 82–90):** exige **Gnosis ≥ 25** (o la esfera [[metamagia-y-esferas|Alta Magia]] con coste y mantenimiento **×2**).
 - **Magia Divina (niveles 92–100):** exige **Gnosis > 40**.
@@ -83,13 +83,13 @@ lot: C
 - **Rituales mágicos (*Core*, p. 122, *Tabla 61*):** sirven para lanzar conjuros conocidos superando tu INT normal (`+1` a `+5 INT`) a cambio de multiplicar el Zeón (`+50 %` hasta `×5`), componentes místicos y posibles controles de **Ocultismo**.
 - **Rituales místicos (*Arcana*, pp. 110–116):** fórmulas predefinidas (ej. *Antim Sanskar*, *Maldición de Quezail*, *Rito de Ephesus*, *Piedra de Enlace*) ejecutables **sin El Don** siempre que cumplas los requisitos de habilidades secundarias, número de integrantes, tiempo y **coste total en Zeón** (repartible entre participantes). Suelen incluir variaciones **In Momentum**.
 
-## Grimorios (*Core*, p. 122)
+## Grimorios (Core, p. 122)
 
 A diferencia de simples libros de teoría, un **grimorio** contiene conjuros listos para recitar:
 - Requieren **El Don**, pero permiten lanzar el conjuro aunque no conozcas su vía ni el hechizo.
 - Siempre se recitan a **`ACT / 2`**, en el **grado exacto** y con la finalidad concreta escrita en el libro (sin poder ampliarlos ni modificarlos). Si tu INT no alcanza la Int. R. de ese grado, no puedes interpretarlo.
 
-## Ambientes, Nodos, Infección y Sanctum (*Arcana*, pp. 118–126)
+## Ambientes, Nodos, Infección y Sanctum (Arcana, pp. 118–126)
 
 - **Zonas Encantadas:** bloquean conjuros anímicos lanzados desde fuera salvo brechas estructurales grandes.
 - **Zonas Afines / Estancas:** *Afín* da `+1 a +3` añadidos (y `+10/+20 ACT`) a su vía (`-1 a -3` a otras); *Estanca* resta `-1` añadido, **duplica mantenimientos** y **reduce regen. zeónica a la mitad**.

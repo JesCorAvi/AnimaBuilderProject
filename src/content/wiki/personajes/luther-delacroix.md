@@ -50,7 +50,7 @@ lot: E4B
 
 **Luther Delacroix** es el hijo del patriarca ausente *Victor Delacroix* y quien ejerce activamente el mando de la casa *Delacroix* en la cúpula de **[[sol-negro|Sol Negro]]** (*Compilación de los Foros*, pp. 15–16).
 
-## La familia Delacroix y [[sol-negro|Sol Negro]]
+## La familia Delacroix y Sol Negro
 
 - **Origen y el *Libro de los Muertos* (`946`):** los *Delacroix* cofundaron Sol Negro junto a los *Steiner*. En `946`, una división de Recuperadores de *Jean Pierre Delacroix* halló **[[el-libro-de-los-muertos|El Libro de los Muertos]]** (*Et Versiculum Mortem*) en ruinas de Moth (*Core Exxet*, p. 263). En `970` se adquirió la **[[isla-de-alessa|Isla de Alessa]]** para levantar un complejo secreto de investigación nigromántica (*Gaïa Vol. I*, p. 129).
 - **Gestión en funciones:** como *Victor* permanece incomunicado en Alessa (aunque oficialmente siga vivo y al mando), Luther lidera las operaciones diarias presentándose como «el enviado de su padre». La familia mantiene fricciones contenidas con la casa *Steiner* y rivalidad histórica con [[alaxa|Alaxa]] (*Selene*), quien solo acepta encargos de miembros sueltos pero nunca de Sol Negro como corporación (*El Círculo de Bardos*, L4113).

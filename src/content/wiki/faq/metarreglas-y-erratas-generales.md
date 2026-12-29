@@ -89,7 +89,7 @@ A diferencia de un anexo separado, todas las respuestas relevantes de **`Compila
 :::author-faq{id="faq-meta-regla-10"}:::
 :::author-faq{id="faq-meta-incapaz-errar"}:::
 
-## Sistemas alternativos de *Los que Caminaron* (`pp. 180–183`)
+## Sistemas alternativos de Los que Caminaron (pp. 180–183)
 
 Cuando el ritmo narrativo o la escala del encuentro superan el asalto estándar de [[flujo-del-asalto|Flujo del Asalto]], *LQC* propone dos variantes opcionales:
 - **Combate Dramático (`p. 180`):** abstrae duelos cinematográficos o persecuciones largas en asaltos narrativos simplificados.

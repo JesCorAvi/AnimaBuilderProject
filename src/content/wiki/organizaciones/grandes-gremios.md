@@ -37,6 +37,6 @@ En [[elcia|Elcia]], cerca de un tercio de la población pertenece a una cofradí
 | **Lionise** | *Cesare Balis* (*Explorador Nv 4, ♂*) | Crecido en tres siglos desde cazadores y adiestradores hasta potencia nacional; emplea animales para combate, mensajería y control de plagas. |
 | **Mano de Hierro** (*«manos»*) | *Karios Feleone* (*Novel Nv 4, ♂*) | Mayor gremio de herreros y arquitectos, apoyado por mercaderes y escoltas propios; controla cerca de la mitad del mercado de armas y construye la mayoría de edificios y carteles luminosos urbanos. |
 
-## Gremios portuarios de *Hakkari* y contención armada
+## Gremios portuarios de Hakkari y contención armada
 
 En el puerto de *Hakkari* operan además dos cofradías locales exclusivas con gran poder marítimo (*Gaïa Vol. II*, p. 74): los **Señores del Mar** (que agrupan a la mayoría de marinos) y el **Conglomerado de Comercio** (que cierra los tratos extranjeros). El equilibrio militar entre cofradías lo vigila el **[[ejercito-gremial|Ejército Gremial]]**.

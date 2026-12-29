@@ -106,11 +106,16 @@ Aunque crecen rodeados de tradiciones ceremoniales que hablan de fuerzas ocultas
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Tramas y secretos urbanos**
-* **Xem Cortana:** no recuerda nada anterior al día en que apareció rodeado de cadáveres calcinados en el salón del trono de Barrabás; es virtualmente inmortal (resiste destrucción del corazón o cabeza) y tampoco conoce el origen real de *Gigi* y *Nana*. En *La Vigilia* de Aydin vaga la biblioteca móvil **Galería del Conocimiento** (requiere llave y localizador). [[sol-negro|Sol Negro]] tiene delegación comercial en Aydin.
-* **Catedral del Pecado / Mycela:** la Catedral es morada de súcubos lideradas por la madre demoníaca *Abrael*; en Mycela reside *Ambrosía* (Reina Oscura del Triunvirato) rodeada de sirvientes tenebrosos.
-* **Kannati:** bajo el cristal duermen componentes y larvas de *La Máquina*; los psíquicos de *La Orden* gobiernan la ciudad telepáticamente, acosados por una célula juvenil rebelde.
-* **Hakkari y *Masacre en Hakkari*:** el líder del gremio *Ala de Tormenta*, *Winther Karl* (Hechicero Nv 7, ♂), sirve a cultistas primigenios ligados a los *Balzak*. En la trama homónima, el templo *Kami* *Takashi* ardió y el monje superviviente *Kosake* se fusionó con una cabeza del Aeon Oscuro *Orochi* (busca duelos letales nocturnos contra su voluntad).
-* **La marioneta que fue «humana» (Kargan):** hace dos décadas *Teon Rosbury* abrió una academia sobre *Sólomon*; tras fracasar e intentar suicidarse, *Loctus Khan Schwarzwald* lo transformó en marioneta tecnomágica contagiosa de doble personalidad decidida a convertir toda Kargan en piezas de Logias.
+
+• **Xem Cortana:** no recuerda nada anterior al día en que apareció rodeado de cadáveres calcinados en el salón del trono de Barrabás; es virtualmente inmortal (resiste destrucción del corazón o cabeza) y tampoco conoce el origen real de *Gigi* y *Nana*. En *La Vigilia* de Aydin vaga la biblioteca móvil **Galería del Conocimiento** (requiere llave y localizador). [[sol-negro|Sol Negro]] tiene delegación comercial en Aydin.
+
+• **Catedral del Pecado / Mycela:** la Catedral es morada de súcubos lideradas por la madre demoníaca *Abrael*; en Mycela reside *Ambrosía* (Reina Oscura del Triunvirato) rodeada de sirvientes tenebrosos.
+
+• **Kannati:** bajo el cristal duermen componentes y larvas de *La Máquina*; los psíquicos de *La Orden* gobiernan la ciudad telepáticamente, acosados por una célula juvenil rebelde.
+
+• **Hakkari y *Masacre en Hakkari*:** el líder del gremio *Ala de Tormenta*, *Winther Karl* (Hechicero Nv 7, ♂), sirve a cultistas primigenios ligados a los *Balzak*. En la trama homónima, el templo *Kami* *Takashi* ardió y el monje superviviente *Kosake* se fusionó con una cabeza del Aeon Oscuro *Orochi* (busca duelos letales nocturnos contra su voluntad).
+
+• **La marioneta que fue «humana» (Kargan):** hace dos décadas *Teon Rosbury* abrió una academia sobre *Sólomon*; tras fracasar e intentar suicidarse, *Loctus Khan Schwarzwald* lo transformó en marioneta tecnomágica contagiosa de doble personalidad decidida a convertir toda Kargan en piezas de Logias.
 :::
 
 ## Datos de creación (Tabla VI y arquetipos genéricos)

@@ -34,7 +34,7 @@ lot: E4B2
 - **Superación mediante el conflicto:** encarna la competitividad, el combate y la victoria —además de la guerra y la violencia—. Considera que el único ser realmente débil es el que carece de voluntad de mejorar; apoya las crisis y guerras porque empujan a los seres vivos a dar lo mejor de sí mismos.
 - **Códigos y oposiciones:** desprecia a quienes abusan neciamente del poder o no saben controlarlo. Mantiene múltiples frentes contra las **Beryls**, a quienes considera una debilidad para el mundo. (*Nota:* no confundir con *Ghestalt Noah Orbatos* ni con *Ark Noah*, nombres *Duk'zarist* vinculados históricamente a su culto.)
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** guerreros, generales y también artistas o pensadores ferozmente competitivos.
 * **Ganancia de Elan:** competitividad (`+2`), superar retos complejos (`+3`), consagrar la vida al combate (`+3`), mejorar a uno mismo (`+2`) o a otros (`+3`); sobre Elan `50`, vencer combates complejos (`+1`), incitar guerras (`+2`), obras maestras/récords (`+4`). **Penalizadores:** rehuir retos (`-2`), caer ante un igual o inferior (`-5`), perder voluntad de superación (`-10`), abusar neciamente del poder (`-2`).

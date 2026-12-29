@@ -73,7 +73,7 @@ status: revisado
 lot: E
 ---
 
-## Las 13 disciplinas oficiales (*Core* + *Arcana Exxet*)
+## Las 13 disciplinas oficiales (Core + Arcana Exxet)
 
 Ocho disciplinas proceden de *Core Exxet* (**Telepatía, Telequinesis, Piroquinesis, Crioquinesis, Incremento Físico, Energía, Sentiente** y **Telemetría**) y cinco fueron ampliadas en *Arcana Exxet* (**Causalidad** p. 103, **Electromagnetismo** p. 104, **Teletransporte** p. 106, **Luz** p. 108 e **Hipersensibilidad** p. 109), además de los `4` poderes matriciales generales.
 
@@ -82,13 +82,13 @@ Ocho disciplinas proceden de *Core Exxet* (**Telepatía, Telequinesis, Piroquine
 :::author-faq{id="faq-pat-impulsos-elec"}:::
 :::author-faq{id="faq-pat-telepatia-espiritus"}:::
 
-## Patrones Mentales (*Arcana Exxet*, pp. 100–102)
+## Patrones Mentales (Arcana Exxet, pp. 100–102)
 
 Los **Patrones Mentales** moldean la morfología de la mente del psíquico. Se pagan con **PD de Habilidades Primarias Psíquicas** y nunca pueden combinarse con su patrón opuesto (salvo *Locura*, que tira `1d10`: resultado par bloquea el nuevo patrón). Si una mecánica de apoyo/ataque/defensa sube un grado de dificultad, **no aplica** si caíste en un tramo de *Fatiga*.
 
 :::author-faq{id="faq-pat-valentia-errata"}:::
 
-## Catálogos oficiales en vivo (`psychic.json`)
+## Catálogos oficiales en vivo (psychic.json)
 
 *(Los 125 poderes psíquicos con sus tramos `RUT..ZEN` completos viven en la pestaña **Psíquicos** de tu ficha y en `Ctrl+K` — aquí se enlaza el resumen sin duplicar fichas.)*
 

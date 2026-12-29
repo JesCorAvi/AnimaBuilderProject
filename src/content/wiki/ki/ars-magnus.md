@@ -73,7 +73,7 @@ status: revisado
 lot: D
 ---
 
-## Grupos de *Ars Magnus* y requisitos especiales
+## Grupos de Ars Magnus y requisitos especiales
 
 - **Menores (*Dominus*, pp. 082–084):** accesibles desde nivel 1 (*Berserker*, *Yuuse Batojutsu*, *Kiai*, *Guardián*, *Ataque Final*, *Maniobra Especial*).
 - **Mayores (*Dominus*, pp. 084–094):** incluyen técnicas de altísimo nivel y transformaciones ligadas a [[ventajas-desventajas-y-legados|Legados de Sangre]] (*Haima* → *Sangre Eterna*, *Eliodón* → *Grandes Bestias*, *Sellos del Dragón* → *Sangre de El Dragón*).
@@ -86,7 +86,7 @@ lot: D
 :::author-faq{id="faq-mag-ophiucos-lanzable"}:::
 :::author-faq{id="faq-mag-cambio-superior"}:::
 
-## Catálogo en vivo (`combat_arts.json`)
+## Catálogo en vivo (combat_arts.json)
 
 :::catalog{type="ars-magnus" filter="menores" title="Ars Magnus Menores" limit="10"}:::
 :::catalog{type="ars-magnus" filter="mayores" title="Ars Magnus Mayores" limit="25"}:::

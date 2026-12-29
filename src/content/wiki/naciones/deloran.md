@@ -41,7 +41,7 @@ lot: E2D
 
 La economía es mínima (trueque frecuente), las religiones están **prohibidas** (salvo en secreto) y en pueblos pequeños impera el racismo por miedo a lo nuevo. Al margen de los tres señores opera una presencia oscura ancestral análoga a la de [[moth|Moth]] que genera terrores espontáneos.
 
-### La Magia en Deloran (*Gaïa Vol. II*, p. 152)
+### La Magia en Deloran (Gaïa Vol. II, p. 152)
 
 | Vía / criatura | Modificador |
 | --- | --- |

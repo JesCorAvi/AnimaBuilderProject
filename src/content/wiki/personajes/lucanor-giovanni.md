@@ -46,7 +46,7 @@ lot: E4B
 
 ## Biografía por etapas
 
-### Infancia en cautiverio y caída de la dinastía (`947–957`)
+### Infancia en cautiverio y caída de la dinastía (947–957)
 - **Nacimiento:** hijo del Sacro Santo Emperador [[lascar-giovanni|Lascar Giovanni]] y de la princesa *Lucrecia Frey* de Lucrecio. Lascar estranguló a su esposa intentando evitar el nacimiento del primogénito (muerte declarada oficialmente suicidio), pero el bebé sobrevivió (*Gaïa Vol. I*, pp. 28, 204).
 - **El laberinto (5–9 años):** como ni el propio emperador podía derramar la sangre de su descendencia, Lascar construyó un complejo laberíntico y lo encerró allí en absoluta soledad a los cinco años. A los nueve, Lucanor resolvió los acertijos diseñados por las mejores mentes imperiales, escapó sin haber visto ni oído a nadie en cuatro años y recorrió el castillo medio desnudo en silencio. Lascar lo recibió con desprecio: *«La sangre mejora con el tiempo. Has tardado mucho menos de lo que esperaba»* (*Gaïa Vol. I*, p. 204).
 - **Amistad en la corte:** al vivir en el palacio imperial, trabó una amistad fraternal con el joven *Mijhail Mashen'ka* ([[mijhail|Mijhail]]), criado también por Lascar por haber nacido el mismo día (*Gaïa Vol. II*, p. 24).
@@ -78,10 +78,13 @@ lot: E4B
 :::author-faq{id="lucanor-procesados-daaku-schwarzwald"}:::
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-* **Consciencia de los Poderes en la Sombra:** Lucanor es una de las poquísimas personas de Gaïa que sospecha/sabe de la existencia de los Poderes en la Sombra y los considera una molestia. Sabe que aún no es rival para ellos y contempla absorber sociedades como [[sol-negro|Sol Negro]] o [[samael|Samael]] antes de dar un paso sin retorno (*Core Exxet*, p. 264; *Gaïa Vol. I*, p. 205).
-* **El *prisionero* de Santa Mariannes:** el autor dejó caer sin confirmarlo que ciertas cartas o anotaciones ligadas al misterioso antiguo *prisionero* de *Santa Mariannes* aparecen firmadas a veces como **Lucanor Giovanni Frey** (*El Círculo de Bardos*, L1006).
-* **Relación con la *flora* de Gaïa y el desastre futuro:** el autor insiste en que Lucanor *«es probablemente la persona más consciente del lío en el que se está metiendo»* (*El Círculo de Bardos*, L1133).
-* **Separación con Schwarzwald y el fugitivo *13*:** tras la autoexperimentación y desaparición del profesor *Loctus Khan Schwarzwald*, Lucanor heredó solo restos de la fase final del proyecto. Otro incidente activo en Lucrecio es el del procesado fugitivo *13*, refugiado en el pueblo fantasma de *Holzburg* (*Gaïa Vol. I*, p. 205).
+• **Consciencia de los Poderes en la Sombra:** Lucanor es una de las poquísimas personas de Gaïa que sospecha/sabe de la existencia de los Poderes en la Sombra y los considera una molestia. Sabe que aún no es rival para ellos y contempla absorber sociedades como [[sol-negro|Sol Negro]] o [[samael|Samael]] antes de dar un paso sin retorno (*Core Exxet*, p. 264; *Gaïa Vol. I*, p. 205).
+
+• **El *prisionero* de Santa Mariannes:** el autor dejó caer sin confirmarlo que ciertas cartas o anotaciones ligadas al misterioso antiguo *prisionero* de *Santa Mariannes* aparecen firmadas a veces como **Lucanor Giovanni Frey** (*El Círculo de Bardos*, L1006).
+
+• **Relación con la *flora* de Gaïa y el desastre futuro:** el autor insiste en que Lucanor *«es probablemente la persona más consciente del lío en el que se está metiendo»* (*El Círculo de Bardos*, L1133).
+
+• **Separación con Schwarzwald y el fugitivo *13*:** tras la autoexperimentación y desaparición del profesor *Loctus Khan Schwarzwald*, Lucanor heredó solo restos de la fase final del proyecto. Otro incidente activo en Lucrecio es el del procesado fugitivo *13*, refugiado en el pueblo fantasma de *Holzburg* (*Gaïa Vol. I*, p. 205).
 :::
 
 ## Notas curiosas

@@ -34,7 +34,7 @@ lot: E4B2
 - **Del placer a la nada:** se apartó voluntariamente del mundo. Al principio intentó imitar a sus hermanas encarnando el **placer**, pero comprobó que ni siquiera eso llenaba su vacío interior. Al alejarse de la realidad acabó recogiendo conceptos que ni la Luz ni las Tinieblas querían: **la ignorancia y la nada**.
 - **Amenaza velada:** sostiene que la felicidad siempre se desvanece y que el único descanso real es fundirse con el vacío sin dolor ni pena. Sus hermanas, horrorizadas, intentan ayudarla sin atreverse a admitir el peligro que representa para la existencia (*Core Exxet*, p. 294). Ocasionalmente aún recurre al placer como medio para nublar sentidos y vaciar voluntades.
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** hedonistas sumidos en el deseo y seres solitarios desconectados del mundo (en número sorprendentemente alto).
 * **Ganancia de Elan:** apatía (`+3`), placeres carnales (`+3`), arrastrar a otros al deseo (`+2`) o anular emociones por placer (`+4`), borrar algo de la existencia (`+5`); sobre Elan `50`, llevar culturas a la apatía (`+4`) o al deseo (`+3`). **Penalizadores:** fomentar la actividad ajena (`-2`), reprimir deseos carnales (`-2`).

@@ -83,7 +83,7 @@ Puesto al frente del grueso de los Cuervos hace menos de un año, aparece sin av
 * **Solitario y espectral:** muchos agentes ni siquiera lo han visto y lo creen un mito o un título rotativo. Habla poquísimo, pero cuando lo hace todos escuchan; su presencia imprevista inquieta incluso a investigadores y Cuervos. Fuera de misión rehúye el bullicio urbano (*DP*, p. 5).
 * **Velocidad y combate combinado:** tan veloz que desaparece de la vista humana normal (solo un borrón oscuro ante seres sobrehumanos). Corre tras sus propias balas alternando espadazos y disparos sin dejar escape posible.
 
-## Poderes de *Procesado* (modificador de nivel `+3`)
+## Poderes de Procesado (modificador de nivel +3)
 
 | Capacidad | Regla / Efecto exacto (*DP*, pp. 4–5) |
 | --- | --- |

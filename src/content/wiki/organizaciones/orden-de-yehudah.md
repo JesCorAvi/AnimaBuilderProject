@@ -33,7 +33,7 @@ lot: E3B
 * **Resurgimiento y clandestinidad:** destruida por la llegada del Mesías, renació en la sombra y muchos de sus brujos lucharon junto a *Rah*. Poco después de la Guerra de Dios se alzó brevemente en [[togarini|Togarini]], pero la merma mágica causada por la Máquina de Rah permitió a [[zhorne-giovanni|Zhorne Giovanni]] derrotarla. Desde hace dos siglos crece sutilmente aguardando el momento de revelarse de nuevo; para el público es ya solo una leyenda, aunque [[la-inquisicion|la Inquisición]] la persigue implacablemente (ejecutando incluso a inocentes acusados de pertenecer a ella).
 * **Meta y métodos:** instaurar el dominio absoluto de los dotados. Profesan abierto desprecio hacia los no dotados y suelen actuar a través de **espíritus y criaturas atadas** para reducir riesgos propios. Buscan nodos mágicos, artefactos antiguos, saber místico perdido y nobleza menor dependiente de su ayuda, repartidos en múltiples bases ocultas de experimentación.
 
-## Estructura: los cinco círculos y *Azathoth*
+## Estructura: los cinco círculos y Azathoth
 
 El estatus se rige estrictamente por el **poder personal**. Los dotados con el Don forman la verdadera élite, aunque también se respeta a invocadores no dotados excepcionalmente poderosos.
 

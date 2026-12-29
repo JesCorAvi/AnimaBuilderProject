@@ -89,7 +89,7 @@ Las nanomáquinas de la sangre **Primus Imperator** (coste `2 PC`, `+3` ajuste d
 
 Prefiere la intriga y viaja siempre escoltado por al menos uno o dos *Altos Árbitros*. Si combate personalmente, despliega poses grandilocuentes sin perder ni un ápice de letalidad, combinando conjuros matemáticos (*Destrucción 80 / Oscuridad 70*) con [[primum|Primum]] (*DP2*, p. 20).
 
-### Armadura de Árbitro: Gainum *(El Juez)*
+### Armadura de Árbitro: Gainum (El Juez)
 
 Armadura semicompleta `+15` (`FIL 7, CON 7, PEN 7, CAL 5, ELE 3, FRI 4, ENE 5`; ya no usa la máscara desde ser Señor de la Guerra). Incluye **Armadura Magus** (pila `1.200 Zeón`, `+30` Reg. Zeónica), **Equilibrio (`CdU 3`)** (reduce a la mitad —redondeo arriba de 5 en 5— penalizadores por situación/ataques adicionales salvo sorpresa), **Soporte (`CdU 1`)** (`+5` contra derribo) y **Máscara** (`+80 RM/RP` identidad).
 

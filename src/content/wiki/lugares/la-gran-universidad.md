@@ -32,7 +32,7 @@ lot: E5F2
 - **Biblioteca mayor de Gaïa:** guarda alrededor de **`500.000` volúmenes**, entre ellos innumerables textos declarados **heréticos o perniciosos por [[la-inquisicion|la Inquisición]]**. Solo se accede con permiso especial del rectorado.
 - **Alumnado y profesorado:** admite tanto a hijos de nobles/burgueses que pagan sumas cuantiosas como a **becados oficiales**, todos tras una rigurosa preselección de talento. Contratan exclusivamente a los mejores maestros, y las visitas (incluso familiares) son muy infrecuentes.
 
-## Cuartel principal de *Wissenschaft*
+## Cuartel principal de Wissenschaft
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Bajo el edificio se extiende un enorme **complejo subterráneo secreto** que sirve como **principal base operativa y experimental de [[wissenschaft|Wissenschaft]]** (*Gaïa Vol. I*, p. 203). Varios profesores son miembros que vigilan a los alumnos brillantes para reclutar nuevos talentos. La seguridad superficial corre a cargo de guardias (**cuervos** en su mayoría), reforzada drásticamente en el subsuelo cuando visita el príncipe Lucanor (quien incluso ha impartido alguna clase excepcional).
 - **Rectora:** **Meridian Kappel** (*Novel Nv 7, ♀*), una **Nephilim Sylvain** que ha recuperado recuerdos y saberes de su vida anterior como erudita. Idolatra a Lucanor y está enamorada de él tanto como de la ciencia *(en ese orden)*.

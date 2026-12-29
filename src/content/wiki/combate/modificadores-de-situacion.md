@@ -68,7 +68,7 @@ status: revisado
 lot: A
 ---
 
-## Tabla completa de situaciones especiales (*Tabla 43*)
+## Tabla completa de situaciones especiales (Tabla 43)
 
 | Situación | Ataque | Parada | Esquiva | Turno | Acc. Física | Notas clave |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |

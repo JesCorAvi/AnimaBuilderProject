@@ -35,7 +35,7 @@ Los **Dragones de Gaira** (*«Siete Wyrms Oscuros»*) son siete dragones primord
 
 No son seres puramente malignos: actúan con motivaciones profundas afines a la filosofía de su *Shajad* (equivalen a `Elan 80` oscuro). Como otros dragones ancestrales, la *máquina de Rah* los sumió en letargo, aunque suelen contactar en sueños con mentes receptivas.
 
-## Los cinco Wyrms presentes en *Gaïa*
+## Los cinco Wyrms presentes en Gaïa
 
 De los siete existentes, **dos** permanecen perdidos en *Interregnos*, *Khalis* o *Lunaris*. Los cinco ligados a *Gaïa* son (*LQC*, pp. 60–61):
 

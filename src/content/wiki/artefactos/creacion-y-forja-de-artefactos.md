@@ -73,7 +73,7 @@ status: revisado
 lot: E
 ---
 
-## Contenedor, Presencia y Puntos de Poder (`pp. 010–012`)
+## Contenedor, Presencia y Puntos de Poder (pp. 010–012)
 
 - **Contenedor:** determina cuánta **Presencia base** está disponible (`Tabla 4`). Un objeto creado expresamente para contener magia gana **`+40` Presencia virtual**, y usar un contenedor afín (*p. 012*, p. ej. anillo para conjuros innatos o báculo para PM) suma **`+20`**. La **Presencia final** suma los costes de Presencia de todos los poderes (en calidad, queda la más alta), pero para [[convocacion-y-pactos|atar criaturas]] sigue contando la Presencia **base**.
 - **Tatuajes mágicos (`p. 012`):** Presencia base `20` (simple), `40` (complejo), `60` (obra maestra), `+20` (gran tamaño). Máximo poderes **Nv 3**, y todo poder **cuesta el doble de PP**.
@@ -88,7 +88,7 @@ lot: E
 :::author-faq{id="faq-cre-orden-magus"}:::
 :::author-faq{id="faq-cre-armas-imp-forja"}:::
 
-## Ritual de Creación y especialidades (`pp. 015–016`)
+## Ritual de Creación y especialidades (pp. 015–016)
 
 Se toma como dificultad base el **poder de nivel más alto** (*Tabla 6*) y se suman los modificadores de *Tabla 7*:
 - **Tiempo:** `1 min -120`, `1 h -80`, `varias h -60`, `1 día -40`, `1 sem. +0`, `1 mes +20`, `6 meses +40`, `1 año +80`, `1 década +120`.
@@ -97,7 +97,7 @@ Se toma como dificultad base el **poder de nivel más alto** (*Tabla 6*) y se su
 - **Habilidades alternativas a Ocultismo:** **Runas** (`DES`, siempre reconocibles), **Alquimia** (`INT`, única que alcanza Nv 5, exige Equipo Básico y divide a la mitad bonos de equipo; ver [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]]) y **Animismo** (`POD`, ignora tiempo —1 min/nivel—, no usa otros artefactos como materia prima, no alcanza Nv 5 y **dobla coste** de Nv 4).
 - **Fracaso (*Tablas 8–9*):** `-1 a -20` *Fallo Intrínseco* (maldito), `-21 a -50` *Fracaso Menor* (1d100: Cargas, mitad perdidos + Extinguible, o 2–3 maldiciones), `-50 a -100` *Fracaso Absoluto* (pierde todo), `-101 o menos` *Catástrofe* explosiva. Ver [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]].
 
-## Facetas y Debilidades (`pp. 017–033`)
+## Facetas y Debilidades (pp. 017–033)
 
 Más de un poder de la misma **Faceta** (Calidad, Ofensiva, Defensiva, Protección, Potenciación Mágica/Psíquica/Conjuración, Conjuros Innatos, Mejoras, Domine, Esotérica) **encarece `+10 PP` todos los poderes** de esa Faceta por cada adicional. Las **Debilidades** descuentan PP (mínimo `½` del coste base). **Extinguible** divide el coste a la mitad (`-1 PP/día` uso continuo o `-5 PP/uso` activo); **Cargas de energía** descuenta **`-30 PP`** exigiendo Zeón/Ki/CV/PV para 5 asaltos (*Tabla 10*).
 

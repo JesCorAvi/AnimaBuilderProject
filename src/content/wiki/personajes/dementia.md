@@ -38,7 +38,7 @@ lot: G1B
 - **Apariencia:** ángel macilento de alas de hueso atado con vendas y cadenas como una camisa de fuerza, siempre suspendido **boca abajo del techo**.
 - **Sin territorio fijo:** no compite por dominio en *La Vigilia* ni se comunica con seres cuerdos. Vaga buscando extremos —manicomios saturados de locura o parajes sumamente pacíficos— hasta reunir energía para abrir una brecha hacia *Gaïa*, donde se manifiesta con mucha más asiduidad que otros Señores (como [[malekith|Malekith]] o [[seline-luna|Seline Luna]]).
 
-## Modus Operandi: *la noche del delirio*
+## Modus Operandi: la noche del delirio
 
 Se instala en el sótano o desván de un gran edificio (hospital, aldea amurallada, complejo subterráneo) y extiende su *Aura de Demencia* durante días o minutos. Cuando estalla la locura colectiva, empuja a los afectados a matarse entre sí y a exterminar primero a los cuerdos; los escasos supervivientes suelen vagar trastornados de por vida. Si alguien investiga su presencia, utiliza a locos armados con sus *Hoces de la Locura*.
 

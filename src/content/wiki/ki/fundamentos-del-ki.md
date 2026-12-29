@@ -102,7 +102,7 @@ lot: D
 :::author-faq{id="faq-ki-restante"}:::
 :::author-faq{id="faq-ki-bucle-existencial"}:::
 
-## Colores de aura (guía estética, *Dominus*, p. 007)
+## Colores de aura (guía estética, Dominus, p. 007)
 
 No es vinculante en reglas: **Blanco** (pureza/luz/calma), **Rojo** (pasión/ira/fuego), **Azul** (equilibrio/fuerza/frío), **Verde** (serenidad/naturaleza), **Amarillo** (energía/arrojo), **Violeta** (crueldad/arrogancia), **Negro** (oscuridad/vacío), **Rosa** (delicadeza).
 

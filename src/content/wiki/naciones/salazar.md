@@ -39,7 +39,7 @@ Más que un país, **Salazar** es el mayor desierto de Gaïa, independiente por 
 * **Desierto de Salazar:** dividido en la zona **Occidental** (tormentas de arena de semanas) y **El Manto** (resguardada por la *Cordillera de Sharanya*). Temperaturas extremas (calor asfixiante de día, bajo cero de noche). Algunos **espejismos son portales efímeros a [[cosmologia-y-la-vigilia|La Vigilia]]** (que en el desierto adopta la forma de un páramo cristalino inmóvil).
 * **El Mar de Arena:** gigantesco océano de arena brillante y líquida imposible de cruzar a pie o nadando. Contiene la **única construcción abierta de las Logias Perdidas** (recompuesta por *Sólomon* sobre obra más antigua): columnas de metal fresco interconectadas por pasarelas laberínticas sobre las dunas.
 
-### Moradores y peligros del desierto (*Gaïa Vol. I*, pp. 192–193)
+### Moradores y peligros del desierto (Gaïa Vol. I, pp. 192–193)
 
 * **Harumai («el decimotercer clan»):** subhombres caníbales encorvados de brazos largos que se cosen cuero directamente en la piel y hablan solo por gestos. Cazan de noche (o en partidas de hasta `50` de día) y torturan a sus presas.
 * **Los Inkal:** insectos humanoides carmesíes que vagan en tríos (dos soldados y una reina alada); extremadamente territoriales.
@@ -62,8 +62,9 @@ Más que un país, **Salazar** es el mayor desierto de Gaïa, independiente por 
 * **La Torre de los Sueños *(deshabitada)*:** torre de barro de `4` pisos llena de celdas de `<2 m²` y una sala negra; alzóla un brujo devorado por un *Djinn* de pesadilla y provoca terribles sueños de cautiverio a quien pernocta en ella.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Salazar"}
-* **Descubrimiento:** el mercader kushistaní *Yabir Fahliya* (`Explorador Nv 2`) halló bajo la arena la **tumba perdida del faraón Atmanhoteph** (milenaria ciudadela subterránea con parte del tesoro de los *Salones de los Reyes*) y contrata escoltas para explorarla.
-* **Caprichoso destino:** el marqués gabrielense *Jacques Clairac* (`Explorador Nv 3`) envía sirvientes a recoger barriles de arena donde conoció a su esposa *Fathi*. Un **huevo de Gusano de la Profundidad** acaba en un barril y meses después devora a Fathi en su jardín, desatando la venganza del marqués contra toda la expedición.
+• **Descubrimiento:** el mercader kushistaní *Yabir Fahliya* (`Explorador Nv 2`) halló bajo la arena la **tumba perdida del faraón Atmanhoteph** (milenaria ciudadela subterránea con parte del tesoro de los *Salones de los Reyes*) y contrata escoltas para explorarla.
+
+• **Caprichoso destino:** el marqués gabrielense *Jacques Clairac* (`Explorador Nv 3`) envía sirvientes a recoger barriles de arena donde conoció a su esposa *Fathi*. Un **huevo de Gusano de la Profundidad** acaba en un barril y meses después devora a Fathi en su jardín, desatando la venganza del marqués contra toda la expedición.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 195):* **Harumai** (`Sombra Nv 2`, `PV 105`, `HA 115`, `Ocultarse/Sigilo 90`, *Cimitarra*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Nómada pobre `1–25`, medio `26–80`, rico `81–100`*).

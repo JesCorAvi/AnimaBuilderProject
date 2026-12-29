@@ -67,7 +67,7 @@ Sus éxitos llamaron la atención del Señor de la Guerra **[[tadeus-van-horsman
 
 Durante **[[la-ruptura-de-los-cielos|la Ruptura de los Cielos]]** se consagró como héroe imperial al liderar una división de la **[[orden-del-cielo|Orden del Cielo]]** en el asalto a **[[arkangel|Arkángel]]** para rescatar a Tadeus (llegando a chocar con **[[griever|Griever]]** y *Tiamat*, según *DP*, p. 19).
 
-### Muerte fingida y *La Mano de la Emperatriz*
+### Muerte fingida y La Mano de la Emperatriz
 
 Tras la coronación de **[[anna-never|Elisabetta Barbados]]**, Tadeus le ofreció comandar un cuerpo secreto que solo respondiera ante la Emperatriz: **La Mano de la Emperatriz**. Para asumir el cargo tuvo que «morir» en un accidente fingido en alta mar. Desde entonces supervisa operaciones encubiertas y suele capitanear personalmente los equipos de incursión (*DP*, p. 21).
 
@@ -79,7 +79,7 @@ Tras la coronación de **[[anna-never|Elisabetta Barbados]]**, Tadeus le ofreci�
 
 ## Capacidades y equipamiento
 
-* **Armas y armadura:** ***Exelion* (Espada Larga `+10`**, `HA 225`, `HD 220 Parada`, daño `90`, `T 100` / `110` natural) y ***Medeus* (Armadura Completa `+15`**, `FIL–PEN 8, CAL/FRI 7, ELE 3, ENE 5`; *Llevar Armadura 120*, `Mov. 8/7`).
+* **Armas y armadura:** **Exelion** (Espada Larga `+10`, `HA 225`, `HD 220 Parada`, daño `90`, `T 100` / `110` natural) y **Medeus** (Armadura Completa `+15`, `FIL–PEN 8, CAL/FRI 7, ELE 3, ENE 5`; *Llevar Armadura 120*, `Mov. 8/7`).
 * **Ventajas y habilidades naturales:** *Encanto*, *Reflejos rápidos*, *Ver lo sobrenatural* y *Tabla de Caballero*.
 * **Ki (`CM 140`, `50 libre`, `Ki Genérico 58`):** Acumulaciones `FUE 1, DES 2, AGI 1, CON 1, POD 2, VOL 1`; *Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma*. Técnicas: ***La Torre del Rey*** y ***Escudo de la Reina*** (*DP1* no desglosa costes/efectos individuales).
 * **Habilidades secundarias oficiales (`16` listadas):** *Liderazgo 225*, *Táctica 210*, *Estilo 130*, *Persuasión 130*, *Frialdad 110*, *Resistir el dolor 105*, *Nadar 70 (`35` con armadura)*, *Intimidar 70*, *Montar 60*, *Advertir/Historia/Proezas de fuerza 50*, *Buscar 40*, *Sigilo 40 (`5` con armadura)*, *Memorizar 30*, *Rastrear 20*.

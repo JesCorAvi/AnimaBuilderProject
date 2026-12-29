@@ -128,7 +128,7 @@ Regeneración diaria = (ACT_final × Suma de multiplicadores) + Bonos planos
 :::author-faq{id="faq-mag-arcana-nm-ref"}:::
 :::author-faq{id="faq-mag-mea-tablas"}:::
 
-## Aprendizaje mágico y Nivel de Magia (*Arcana Exxet*, pp. 008–009)
+## Aprendizaje mágico y Nivel de Magia (Arcana Exxet, pp. 008–009)
 
 Tener NM libre no otorga conjuros instantáneamente en partida: aprender una nueva vía o conjuro requiere estudio, salvo si el personaje empieza ya creado (orientación *Core*: hasta ½ de su NM para arquetipo *Místico*, ¼ para mixtos).
 

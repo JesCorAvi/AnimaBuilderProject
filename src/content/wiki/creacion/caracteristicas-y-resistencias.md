@@ -86,7 +86,7 @@ lot: B
 
 :::author-faq{id="faq-car-inhum-criaturas"}:::
 
-## Controles de característica (`1d10`) y secundarias
+## Controles de característica (1d10) y secundarias
 
 - **Dificultades (*Tabla 1*):** Simple `6+`, Normal `10+` *(por defecto)*, Complejo `15+`, Extremo `20+`.
 - **Diferencia `> 4` en enfrentados:** cada punto por encima de `4` de diferencia entre las dos características se **dobla** (ej. `FUE 5` vs `FUE 11` → `11` actúa como `13`).
@@ -109,7 +109,7 @@ La **Presencia** mide el peso existencial de un ser u objeto: en personajes vale
 
 :::author-faq{id="faq-car-res-auto"}:::
 
-## Tablas en vivo del motor (`core_tables.json`)
+## Tablas en vivo del motor (core_tables.json)
 
 :::catalog{type="core-table" filter="bonoStats" title="Tabla completa de bonos de característica (1–20)" limit="20"}:::
 :::catalog{type="core-table" filter="fuerza" title="Bono de rotura, peso natural y carga máxima por FUE" limit="15"}:::

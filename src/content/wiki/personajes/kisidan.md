@@ -179,7 +179,7 @@ Kisidan no suele poner nombre a sus técnicas y las numera simplemente como **El
 | **La Cuarta Arte** | Nv 2 · `65 CM` | `DES 15, AGI 16, POD 12` | **Acción (Ataque).** Proyecta una copia energética crepitante (`Ataque a Distancia 100 m`, **`+50` al Ataque, daño `225`**) y luego puede manifestarse junto al blanco para encadenar **`+5` Ataques adicionales limitados** (permite alcanzar blancos aéreos o subir `100 m`). |
 | **Niabat Ean Lucia** | Nv 3 · `100 CM` | `DES 18, AGI 18, POD 14` | **Acción (Ataque).** Su técnica definitiva y la única con nombre: quiebra la realidad abriendo tres marcas de vacío que borran todo rastro. **`+150` al Ataque, `+2` Ataques adicionales (Ataques Continuos)** —sin contraataque hasta terminar el 3.º— y ventaja *Reducción de Ki 1*. Muy pocos en su vida inmortal han sobrevivido a ella (entre ellos, *Oneiros*). |
 
-### Liberación de Alma: *Hayat Mukhasasat Lilqital*
+### Liberación de Alma: Hayat Mukhasasat Lilqital
 
 Permite a Kisidan adoptar temporalmente la condición de un *Ascendido*; el entorno se transforma en un páramo infinito surcado por vientos y espíritus oscuros. Según *El Círculo de Bardos*, es una Liberación de **rango S**, entre las más poderosas de *Imperium* y *Jürgand*.
 
@@ -190,7 +190,7 @@ Permite a Kisidan adoptar temporalmente la condición de un *Ascendido*; el ento
 
 ## Equipamiento y Equipo de Jürgand
 
-### *Juuchi Yosamu* y equipo personal
+### Juuchi Yosamu y equipo personal
 
 Además de una **Gabardina Armada `+15`** (`FIL 4, CON 3, PEN 5, CAL 4, ELE 5, FRI 5, ENE 3`), porta una de las siete espadas legendarias de Oriente (*DP Vol. II*, p. 42):
 
@@ -201,7 +201,7 @@ Además de una **Gabardina Armada `+15`** (`FIL 4, CON 3, PEN 5, CAL 4, ELE 5, F
 
 Como todo *Godkiller*, dispone además de **equipo genérico de** *Imperium* (detectores, **teletransportador** bloqueado por barreras selladas, equipos de escucha, drogas de la verdad, etc.; *El Círculo de Bardos*, 24/07/2020).
 
-### Invocación dimensional de *Jürgand* y los 7 sistemas del *Jurgeneth Sigma Mk-III*
+### Invocación dimensional de Jürgand y los 7 sistemas del Jurgeneth Sigma Mk-III
 
 Su armadura y espada tecnomágicas residen en una **dimensión de bolsillo exclusiva**: al invocarlas aparecen sobre su cuerpo y en su mano en **`1 asalto`**, aunque **requieren permiso previo de** *Imperium* para desbloquear su uso (forzar su manifestación sin permiso tarda varios asaltos) (*DP Vol. II*, p. 43).
 

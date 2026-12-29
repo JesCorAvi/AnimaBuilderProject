@@ -35,7 +35,7 @@ lot: E4B2
 - **Relaciones:** muy apreciado por [[mikael|Mikael]] y [[azrael|Azrael]], aunque su carácter impredecible y ansia de libertad absoluta a veces chocan con sus hermanas.
 - **Cultos:** inspiró numerosas religiones sin iglesias rígidas y **fue adorado también como dios de los ladrones**, título que se ha disputado varias veces con el Shajad [[eriol|Eriol]] (*Core Exxet*, p. 284).
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** rebeldes contra la opresión y espíritus libres sin ataduras.
 * **Ganancia de Elan:** liberar a una persona (`+2`) o grupo (`+5`), vivir sin ataduras (`+2`), derogar leyes tiranas (`+2`), rebelarse (`+1`); sobre Elan `50`, liberar pueblos (`+3`), incitar rebeliones (`+2`), libertad absoluta (`+1`). **Penalizadores:** obedecer órdenes injustas (`-1`) o leyes tiranas (`-2`), atarse eternamente (`-1`), ser esclavizado (`-2`), esclavizar a otros (`-10`).

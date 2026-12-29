@@ -63,7 +63,7 @@ lot: B
 - **Caídas (*Tabla 71*):** control de `Acrobacias` (o `Saltar` con `+1` grado de dificultad) frente a la altura. Si falla, trata `(dificultad - resultado)` como un ataque del que se resta la **Absorción `CON`** (ver [[dano-y-armadura|Daño y Armadura]]). Los pinchos/superficies hostiles suman `+10` a `+40` al daño base o cambian el crítico.
 - **Asfixia / falta de aire:** cada **`10` asaltos (`30 s`)** haz un control de `CON` (`-1` acumulable tras cada éxito; `-3` inicial si no cogiste aire). Al fallar, tira **`RF` contra `80` cada `3` asaltos** (`-5` acumulable; recupera `10/asalto` al respirar): el 1.er fallo deja inconsciente y el 2.º mata.
 
-## Venenos (`RV`) y enfermedades (`RE`)
+## Venenos (RV) y enfermedades (RE)
 
 Ambos usan escala de **Nivel `10` a `100`**, donde la Resistencia base es **`Nivel × 2`** (`20` a `200`, ver [[caracteristicas-y-resistencias|Características y Resistencias]]).
 

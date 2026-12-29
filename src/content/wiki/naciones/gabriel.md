@@ -69,10 +69,13 @@ Núcleo del Reino Santo de *Joachim*, se rindió sin luchar ante los agentes de 
 * **Chateau de Justine *(`100+` hab.)*:** sede de la corrupta **Orden de Justine** (fundada por el idealista *Dominic de Lys* y hoy dirigida por *Louis de Calabrielle*, `Guerrero acróbata Nv 5`). Sus miembros honorables más populares («*le pair du Justine*») son el *conde de la Fethe* (`Nv 5`) y *Fortune d'Avernne* (`Nv 7`). *Otras poblaciones:* Heverville, Voillemont, Saulxerotte, Ourges, Le Drac.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Gabriel"}
-* **El torneo Noir:** *René Noir* (semivivo con apariencia juvenil que sustituyó su mano por el artefacto nigromántico **Mano de Lenas**) organiza un torneo clandestino trienal en La Roche para atraer y devorar almas poderosas.
-* **El baile:** salvar a *Eloise Du Ferdeine* en Dupois desencadena una invitación forzada por *Madame du Le Sardon* y emboscadas de pretendientes celosos.
-* **Un duelo peligroso:** el *Marqués du Malache* intenta impedir por todos los medios que el duelista rival llegue al amanecer contra su hijo.
-* **El noble y la criada:** *Armand Leconte* contrata mercenarios para alejar a la criada *Cheryl Bobins* (sin matarla) de su hijo *Lionel*, quien prepara su búsqueda.
+• **El torneo Noir:** *René Noir* (semivivo con apariencia juvenil que sustituyó su mano por el artefacto nigromántico **Mano de Lenas**) organiza un torneo clandestino trienal en La Roche para atraer y devorar almas poderosas.
+
+• **El baile:** salvar a *Eloise Du Ferdeine* en Dupois desencadena una invitación forzada por *Madame du Le Sardon* y emboscadas de pretendientes celosos.
+
+• **Un duelo peligroso:** el *Marqués du Malache* intenta impedir por todos los medios que el duelista rival llegue al amanecer contra su hijo.
+
+• **El noble y la criada:** *Armand Leconte* contrata mercenarios para alejar a la criada *Cheryl Bobins* (sin matarla) de su hijo *Lionel*, quien prepara su búsqueda.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 156):* **Orden de Justine** (`Guerrero acróbata Nv 3`, `PV 125`, *Estoque/Daga parada*), **Diva** (`Novel Nv 2`, `PV 80`, `Persuasión 90`), **Guardia** (`Guerrero acróbata Nv 1`, `PV 95`), **Noble** (`Novel Nv 4`, `PV 105`), **Maestro burgués** (`Novel Nv 3`, `PV 100`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Indigente `1–25`, Media `26–65`, Burgués `66–90`, Nobleza `91–100`, Alta nobleza `Priv.`*).

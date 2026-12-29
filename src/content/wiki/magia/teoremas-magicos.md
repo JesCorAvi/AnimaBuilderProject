@@ -70,7 +70,7 @@ status: revisado
 lot: C
 ---
 
-## Onmyodo (*Arcana Exxet*, pp. 012–013)
+## Onmyodo (Arcana Exxet, pp. 012–013)
 
 Los *onmyoji* sellan magia en talismanes de papel (**Ofuda**) usando la habilidad secundaria **Caligrafía Ritual** (**Creativas, DES**).
 
@@ -84,7 +84,7 @@ Los *onmyoji* sellan magia en talismanes de papel (**Ofuda**) usando la habilida
 - **Regla de Ofuda:** sellar un conjuro cuesta exactamente **la mitad de su Zeón Base** y **reduce temporalmente tu Zeón máximo** esa misma cifra hasta que se gaste o destruya. Al lanzar con el Ofuda apropiado recibes ese Zeón ya acumulado (sacarlo no divide tu ACT) y el **mantenimiento se reduce a la mitad** (destruirlo rompe el conjuro).
 - **Sin Ofuda / Ofuda impropio:** sin talismán, solo puedes lanzar en **Grado Base al doble de Zeón**. Con un Ofuda de la misma vía y nivel igual o superior, puedes lanzar en cualquier grado, pero sin su Zeón precargado y pagando **×2 Zeón**.
 
-## Vodoun (*Arcana Exxet*, pp. 014–015)
+## Vodoun (Arcana Exxet, pp. 014–015)
 
 Especialistas en lazos espirituales (**Vínculos físicos**). Permiten lanzar un conjuro **Anímico** como **Automático** (sin PM) gastando un vínculo del objetivo; el blanco obtiene un bono a su **RM** según *Tabla 5*:
 - **`+10` RM:** pelo, objeto personal, retrato o restos de un familiar directo.
@@ -96,7 +96,7 @@ Especialistas en lazos espirituales (**Vínculos físicos**). Permiten lanzar un
 
 :::author-faq{id="faq-teo-vodoun-momento"}:::
 
-## Magia Chamánica (*Arcana Exxet*, pp. 015–016)
+## Magia Chamánica (Arcana Exxet, pp. 015–016)
 
 Canaliza espíritus del entorno; no permite aprender ni usar **Nigromancia**.
 
@@ -110,7 +110,7 @@ Canaliza espíritus del entorno; no permite aprender ni usar **Nigromancia**.
 
 - **Afinidad espiritual:** *Afines* suben **+1 grado** (saltándose el límite de zona); *Neutrales* igual; *Opuestos* bajan **-1 grado** (si era Base, falla). *Llamar Espíritus* solo mejora **1 grado sobre la condición original** del lugar.
 
-## Magia Natural (*Arcana Exxet*, pp. 017–019)
+## Magia Natural (Arcana Exxet, pp. 017–019)
 
 Lanza efectos improvisados (**Niveles 1–5**) mediante un **Control de POD** contra `Dif_nivel + Distancia + Duración`. (Un mago estándar puede usar la regla opcional *Un paso atrás* con **`-4` a POD**).
 

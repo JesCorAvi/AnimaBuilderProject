@@ -34,7 +34,7 @@ lot: E4B2
 - **De pacífica a beligerante:** en su origen era tan pacífica como [[mikael|Mikael]] o [[rafael|Rafael]], pero ver cómo los inocentes eran masacrados a diario endureció su filosofía hasta defender el exterminio directo del mal, aun si ello contraría en ocasiones las ideas de C'iel (a quien adora con devoción).
 - **Guerra abierta contra los Shajads:** de todas las Beryls es la que combate de forma más frontal contra los Shajads y sus agentes. Encarna el arquetipo del héroe que entrega su vida por proteger a los indefensos (*Core Exxet*, p. 290).
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** héroes, paladines y combatientes consagrados a la justicia y la defensa de inocentes.
 * **Ganancia de Elan:** proteger inocentes (`+3`), abatir seres malignos (`+2`/`+5`), detener maldades (`+2`) o planes de los Shajads (`+3`), defender la justicia (`+2`), convertirse en héroe (`+5`). **Penalizadores:** cometer actos malignos (`-2`), matar a un inocente (`-8`), colaborar con la oscuridad (`-2`).

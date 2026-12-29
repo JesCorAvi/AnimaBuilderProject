@@ -46,18 +46,18 @@ lot: E4B
 
 ## Biografía por etapas
 
-### La Guerra de Dios (`223–226`)
+### La Guerra de Dios (223–226)
 - **Insurrección y alianza élfica:** tras la caída de *Acheon* y la muerte de su padre, Zhorne levantó a los supervivientes de los [[los-once-reinos-santos|Once Reinos Santos]] y tejió una alianza estratégica con el emperador élfico *Taumiel Ul Del Sylvanus* (*Gaïa Vol. I*, pp. 22–23).
 - **El torneo *Tao Zan*:** durante la guerra participó en el legendario torneo *Duk'zarist* del *Tao Zan* (organizado por *Larvae*) con la intención de pedir como deseo que los *Duk'zarist* se retiraran del conflicto. Llegó a la final frente a *Shin* (hijo adoptivo de Rah) y perdió; Shin solicitó el deseo de Zhorne en lugar del suyo propio, pero por primera vez en la historia el organizador lo rechazó (*El Círculo de Bardos*, L4837, L8902).
 - **Atrapado en *Yggdrasil* y la muerte de Karla:** interceptado en una reunión secreta por [[karla-edil-sith|Karla Edil Sith]], ambos fueron atrapados por la intervención de [[keith-khaiel-sith|Keith Khaiel Sith]] en el interior del reloj/prisión *Yggdrasil*, donde vieron [[la-llave-de-ygg-drasyll|La Llave de Yggdrasyll]] (*Prometheus Exxet*, p. 110). Aunque su misión era matarlo, Karla se enamoró de él (sentimiento casi mutuo); escaparon juntos, pero Karla regresó con su padre al saber que Zhorne amaba a su amiga de la infancia *Lucía Avalbane*. Meses después ambos cooperaron para frustrar a Keith, momento en que Karla murió declarando su amor (*Gaïa Vol. I*, p. 24).
 - **[[terminus-y-el-oscuro-dia-despues|Términus]] (`226`):** regresó cuando todos lo daban por muerto y reunió a los ejércitos aliados (más de 20 millones de combatientes entre ambos bandos). Gracias a la liberación de *Ark Noah* por *Larvae* y la retirada *Duk'zarist*, venció al tercer día y avanzó hacia [[tol-rauko|Tol Rauko]], sin llegar jamás a cruzarse cara a cara con Rah, que activó *Utnapistim* antes de su llegada (*Gaïa Vol. I*, p. 25).
 
-### El Oscuro Día Después y la expulsión de lo sobrenatural (`226–233`)
+### El Oscuro Día Después y la expulsión de lo sobrenatural (226–233)
 - **Paz tras el holocausto:** *Taumiel* declinó ayudarle a construir un nuevo orden para salvar los restos élficos tras la desaparición de *Khalis*. Zhorne reconstruyó Arkángel y empezó a anexionar territorios bajo el nombre de *Abel* (Dalaborn `227`, Asphasia y Helenia `228`, Togarini y Bellafonte `230`).
 - **Ruptura de la coexistencia:** al principio intentó dar cabida a hechiceros y pueblos no humanos, pero el ataque de brujos herederos de [[orden-de-yehudah|Yehudah]] al sur y el asalto masivo de ejércitos *Devas* contra Arkángel le convencieron de que la convivencia era imposible. Expulsó a las entidades sobrenaturales bajo amenaza de exterminio, dando origen al olvido progresivo de la magia (*Gaïa Vol. I*, p. 25; *El Círculo de Bardos*, L5692).
 - **Excepción de [[sylvania|Sylvania]]:** al hallar la capital élfica *Sylvania Nuruel Cartagos*, se negó a arrasarla —por su amistad de trinchera con *Taumiel* y por el coste humano de asaltar aquel bastión civil— y la dejó en paz rezando por una futura reconciliación (*Gaïa Vol. I*, p. 272).
 
-### Fundación y expansión del Imperio (`233–355`)
+### Fundación y expansión del Imperio (233–355)
 * **16 de septiembre de `233`:** contrajo matrimonio con *Lucía Avalbane* y fundó el **Sacro Santo Imperio de Abel**, reuniendo poder imperial y eclesiástico, instaurando los **[[los-senores-de-la-guerra|Señores de la Guerra]]** (sus cuatro generales) y reconstruyendo la [[iglesia-de-abel|Iglesia]] (*Gaïa Vol. I*, pp. 25–26).
 * **Instituciones clave:** creó **[[la-inquisicion|La Inquisición]]** (`257`), **[[tol-rauko|Tol Rauko]]** (`272`), la *Batalla de las Memorias* (`255`) y derrotó a *Nazhael* (antiguo mariscal de Rah) en la Costa de Comercio (*Gaïa Vol. I*, pp. 26, 31).
 * **Grandes campañas:** sometió *Lannet* (`260`), *Shivat* (`262`), *Alberia* (`265`), *Moth* (`267`), *Baho* (`276`), *Salazar* (`295`) y *Galgados* (`301`), completó la unificación del Viejo Continente (`320`) e inició la de Eurakia (`323`). En `289`, a los **83 años**, entró en el *Combate de los Jefes* de [[goldar|Goldar]] y derrotó sucesivamente a los veintinueve líderes de los clanes —su último combate público— (*Gaïa Vol. I*, pp. 31, 113).

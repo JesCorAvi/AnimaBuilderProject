@@ -26,13 +26,13 @@ lot: E5D2
 
 **Megas Therion**, *la ciudad original*, es el mayor artefacto jamás creado: una metrópolis entera de kilómetros cuyas calles y muros contienen inscritos **todos los conjuros existentes**, construida en los albores de Gaïa por mortales, dioses, Shajads y Beryls (*Prometheus Exxet*, pp. 111–113). Sellada cinco mil años tras guerras internas por su control único, fue transportada en secreto a **mitad del océano** y redescubierta hace siglo y medio en un naufragio.
 
-## Poderes del *Meister* (`173` años — *Hálito de Renovación*)
+## Poderes del Meister (173 años — Hálito de Renovación)
 - **Nivel de Poder:** `5` · **Fábula:** `180 / 440 / 560`.
 - **Don** (si no lo poseía) y **Un Millón de Conjuros** (conoce todos los conjuros existentes, esté donde esté).
 - **Nodo Supremo** *(Noción 5)*: conectado en todo lugar a un Nodo estable (**`-3`** a controles de `POD`).
 - **Magna Sacra Sanctum Sanctorum** *(Noción 3)*: *Poder Incrementado, Resistencia Excepcional, Mantenimiento Enlazado, Presencia, Enlace Sobrenatural, Sellado, Incansable, Inmortal, Nexo de Recuperación, Área Mayor y Perfección Física*.
 
-## Vínculo (`0–10`; 10 = *Meister*, 5 y 8 dan poderes intermedios)
+## Vínculo (0–10; 10 = Meister, 5 y 8 dan poderes intermedios)
 | Elemento | Puntos | Condición / renovación |
 | --- | :---: | --- |
 | **Vínculo Innato** | `0–5` | Determinado por el DJ (mágicos / Gnosis alta suelen `2–3`). |

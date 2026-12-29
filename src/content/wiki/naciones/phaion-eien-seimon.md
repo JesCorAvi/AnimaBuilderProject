@@ -75,9 +75,11 @@ Hacia el **`1200` a. C.**, el imperio *Kuon Teikoku* de *Amaterasu* tomó la cos
 * **[[compania-akaryu|Compañía Akaryu]] y El Octavo Gremio:** *Akaryu* (fundada en el **`911`** por *Hoshitaka Meizo*, emblema de dragón-serpiente rojo, `>500` mercenarios en `5` batallones) enseña a sus altos mandos *La Vía de Meizo* (Ki) bajo estricto código de honor. El **Octavo Gremio** es una mafia ladrona oriental que cobra diezmos invocando a su temido líder inmortal *Kirie* —quien en realidad **no existe**. *Otras poblaciones:* Busselton, Borris, Moriya.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Phaion"}
-* **La liberación:** *Seren Lockley* (`Asesina Nv 5`, poseída por un espíritu antiguo que ansía un artefacto para encarnar) contrata mercenarios para liberar de Markushias al Rey Pirata *Hans Crandelt* (`Guerrero Nv 5`), capturado hace `5` años.
-* **Un cobarde afortunado:** *Goro Walter* (`Ladrón Nv 2`) ganó el bote de la lotería en Hong Kua usando siempre sus mismos números; pide escolta hasta Markushias ocultando que el *Octavo Gremio* juró matarlo.
-* **Boda peligrosa:** *Nekane Watanabe* (`Conjuradora Nv 2`, [[orden-de-magus|Orden de Magus]]) vuelve embarazada de [[ilmora|Ilmora]] para descubrir que sus padres cuentan con su matrimonio concertado rico para salvar los astilleros en ruina.
+• **La liberación:** *Seren Lockley* (`Asesina Nv 5`, poseída por un espíritu antiguo que ansía un artefacto para encarnar) contrata mercenarios para liberar de Markushias al Rey Pirata *Hans Crandelt* (`Guerrero Nv 5`), capturado hace `5` años.
+
+• **Un cobarde afortunado:** *Goro Walter* (`Ladrón Nv 2`) ganó el bote de la lotería en Hong Kua usando siempre sus mismos números; pide escolta hasta Markushias ocultando que el *Octavo Gremio* juró matarlo.
+
+• **Boda peligrosa:** *Nekane Watanabe* (`Conjuradora Nv 2`, [[orden-de-magus|Orden de Magus]]) vuelve embarazada de [[ilmora|Ilmora]] para descubrir que sus padres cuentan con su matrimonio concertado rico para salvar los astilleros en ruina.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 163 / cf. p. 169).* *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (Phaion combina rasgos orientales y de la Costa de Comercio).

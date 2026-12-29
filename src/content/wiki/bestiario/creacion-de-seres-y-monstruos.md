@@ -71,7 +71,7 @@ status: revisado
 lot: F
 ---
 
-## Reglas para seres creados por magia (*Tabla 84*)
+## Reglas para seres creados por magia (Tabla 84)
 
 Un hechicero que engendre una criatura mediante conjuros **no** elige características gratis: las compra con PD (`1–8` = `1–8 PD`, `9` = `10`, `10` = `15`, `11` = `20`, `12` = `30`, `13` = `40` [`GN 5`], `14` = `50` [`GN 15`], `15` = `60` [`GN 25`]). La criatura nunca supera al creador en habilidades intelectuales/conocimiento ni en *Convocatoria*, ni conoce conjuros ajenos a su señor; además, el **DJ** distribuye libremente **`100–200 PD`** de sus poderes o desventajas.
 

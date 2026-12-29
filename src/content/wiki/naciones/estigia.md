@@ -64,9 +64,11 @@ El **Rey-Faraón** es considerado descendiente divino de *Amenhotep* y dueño ab
 * **[[enuma-jannah|Enuma Jannah]] *(`5.000+` hab.)*:** oasis secreto sin esclavitud centrado en la pirámide de cristal **Jannah**, donde duerme en coma **Lapis Lázuli** desde el fin de la Era del Caos (despertada antaño por el faraón *Atem* en una ciudadela azul, y protegida en el *Jardín Eterno* por *Shetos*; incluso el faraón solo puede entrar `3` veces en su vida). **Propiedades del agua (*p. 190*):** **`+2` Regeneración** (máx. `12`), repetir control de enfermedad con **`+20` a `RE`**, antídoto genérico de **Nv `70`** (natural o místico) y longevidad hasta `~150` años. *Otras poblaciones:* Ikwah.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Estigia"}
-* **El portador de plagas:** una tormenta descubre una ciudadela en Meskhenet donde duerme un **Karridor** original rodeado de cadáveres y moscas vivas.
-* **¿Dios, demonio o impostor?:** un supuesto avatar de *Kalih Ampune* (**Isonatón**, `Guerrero acróbata Nv 4`, `~50` seguidores) es en realidad un **Tuan Dalyr** de [[alberia|Alberia]] que se transforma en gato; si se descubre, ordenarán ejecutarlo por sacrilegio.
-* **El agua de la vida:** *Ingel Youmarhy* (`Guerrero Nv 4`) finge buscar agua pura de *Jannah* para su hija enferma; en realidad es un agente de *Sol Negro* caído en desgracia que busca aplicarla a la nigromancia.
+• **El portador de plagas:** una tormenta descubre una ciudadela en Meskhenet donde duerme un **Karridor** original rodeado de cadáveres y moscas vivas.
+
+• **¿Dios, demonio o impostor?:** un supuesto avatar de *Kalih Ampune* (**Isonatón**, `Guerrero acróbata Nv 4`, `~50` seguidores) es en realidad un **Tuan Dalyr** de [[alberia|Alberia]] que se transforma en gato; si se descubre, ordenarán ejecutarlo por sacrilegio.
+
+• **El agua de la vida:** *Ingel Youmarhy* (`Guerrero Nv 4`) finge buscar agua pura de *Jannah* para su hija enferma; en realidad es un agente de *Sol Negro* caído en desgracia que busca aplicarla a la nigromancia.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 191):* **Soldado del Faraón** (`Guerrero acróbata Nv 2`, `PV 130`, *Tabla Nómada*), **Asim Bomani** (`Sombra Nv 4`, `PV 115`, `Ocultarse 120`, *Katar/Cimitarra/Arco*), **Guardia Negra** (`Maestro en armas Nv 5`, `PV 250`, `FUE 9`, *Krav Magá*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–30`, Media `31–60`, Burgués `61–75`, Burócrata `76–90`, Nobleza `91–100`*).

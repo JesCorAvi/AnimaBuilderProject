@@ -26,7 +26,7 @@ lot: E5E
 
 En respuesta a la crucifixión de Cristo, los once Apóstoles restantes demolieron Sólomon y celebraron el **primer Concilio Santo** (*Gaïa Vol. I*, p. 22). Tras soñar esa noche con el Mesías, dividieron las tierras humanas en **once reinos**.
 
-## Esplendor y decadencia (`3–223`)
+## Esplendor y decadencia (3–223)
 - **Fundación de [[arkangel|Arkángel]] (año `3`):** la ciudad vaticana se erigió sobre las ruinas de Sólomon como capital de la humanidad. Se proscribió la magia y se mantuvieron cerradas las fronteras frente a las demás razas.
 - **Grieta en el sur:** el Apóstol **Thanos Shetep** abandonó su reino en el año `11` obsesionado por vengarse de Iscariote, dejando a [[kushistan|Kushistán]] volver a sus tradiciones *Enneath* y generando una fricción permanente.
 - **Fragmentación:** tras la muerte de los Apóstoles originales, los once reinos se agruparon en **cuatro bloques rivales**, debilitados precisamente cuando nacía en secreto el duodécimo reino: el Imperio de **Judas**.

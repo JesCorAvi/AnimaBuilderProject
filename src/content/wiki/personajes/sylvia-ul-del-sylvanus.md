@@ -48,16 +48,16 @@ lot: E4B
 
 ## Biografía por etapas
 
-### Infancia en *Sylvania*
+### Infancia en Sylvania
 - **Nacimiento trágico:** nació apenas unos minutos después de su hermano Nérelas, hijos del emperador *Taumiel Ul Del Sylvanus* y *Syljanas Ul Del Sylvanus*, quien murió inexplicablemente tras el parto sin que ninguna curación pudiera salvarla. Los mellizos nacieron con un don extraordinario que turbaba a toda la corte (*Gaïa Vol. I*, p. 272).
 - **Vínculo opuesto con Nérelas:** mientras Taumiel instruía a Nérelas para gobernar, Sylvia —alocada, divertida, soñadora y rebelde— despreciaba el protocolo y la corona. Siempre arrastraba a su hermano a travesuras, y él asumía el castigo para protegerla (*Gaïa Vol. I*, pp. 272–273).
 
-### *Los Días del Despertar* y *El Final de los Cuentos de Hadas* (`c. 899`)
+### Los Días del Despertar y El Final de los Cuentos de Hadas (c. 899)
 - **El amigo humano:** cuando *Eljared* y su acompañante irrumpieron en Sylvania y envolvieron a Taumiel en experimentos con metal negro de Sólomon y sujetos humanos secuestrados, Sylvia entabló amistad en secreto con uno de esos sujetos amnésicos. Se le permitió visitarlo por la respuesta positiva que mostraba, pese a la firme oposición de Nérelas (*Gaïa Vol. I*, p. 273).
 - **La apertura de las barreras:** la noche de la caída, con [[imperium|Imperium]] inyectando un virus en el *Nexus Depranon* para emponzoñar a los *Sylvain*, Sylvia halló a su amigo ensangrentado y en shock. Creyendo su susurro de que las barreras estancaban la ponzoña dentro de la ciudad, **abrió los muros sobrenaturales**, permitiendo el asalto inmediato de los ejércitos imperiales y eclesiásticos preparados fuera por Imperium (*Gaïa Vol. I*, p. 274).
 - **Supervivencia inexplicada:** sobrevivió junto a Nérelas y unos cientos de *Sylvain*, aunque ninguno recuerda con claridad qué ocurrió exactamente en las horas finales.
 
-### Exilio actual (`989`)
+### Exilio actual (989)
 * **Errante por Gaïa:** viaja ocultando su identidad, considerada una paria y traidora por la mayoría de seres sobrenaturales que conocen su historia, mientras la [[la-inquisicion|Inquisición]] y [[tol-rauko|Tol Rauko]] siguen su pista tras varias apariciones (*Gaïa Vol. I*, p. 275).
 * **Búsqueda de su hermano:** cansada de ver sangre, busca a Nérelas para detener su plan de venganza contra la humanidad (vinculado a [[el-ojo-de-dios|El Ojo de Dios]]), aunque ello implique enfrentarse a él.
 * **Amistad con *Anna Never*:** meses antes de `989` trabó una estrecha amistad con la emperatriz Elisabetta Barbados bajo la identidad de **[[anna-never|Anna Never]]**, sin que ninguna de las dos conozca la verdadera identidad de la otra (*Gaïa Vol. I*, pp. 45, 275).

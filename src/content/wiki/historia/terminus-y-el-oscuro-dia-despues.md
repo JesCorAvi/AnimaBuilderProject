@@ -30,7 +30,7 @@ En **`226`**, más de **veinte millones de combatientes** se enfrentaron en las 
 - **Giro en Tol Rauko:** el Duk'zarist **Larvae** penetró en [[tol-rauko|Tol Rauko]], descubrió la gigantesca máquina de Rah alimentada por las almas de la guerra y liberó a **Ark Noah**. Al saber la verdad el segundo día, los Duk'zarist cambiaron de bando y arrasaron las tropas de Judas.
 - **Fin de la magia antigua:** Rah regresó de inmediato (sin llegar a cruzarse nunca con [[zhorne-giovanni|Zhorne]]) y **activó su máquina**, fundiéndose con ella y desapareciendo. **Dos continentes enteros se esfumaron**, centenares de millones murieron, dragones y titanes se retiraron y razas como Sylvain o Daimah sintieron ahogarse por la pérdida de esencia mágica.
 
-## El Oscuro Día Después y el año `233`
+## El Oscuro Día Después y el año 233
 Rechazado por Taumiel (que regresó a salvar lo que quedaba tras desaparecer *Khalis*), Zhorne reconstruyó **Arkángel** y trató inicialmente de mantener una sociedad abierta a otras razas y magos. Los ataques de herederos de Yehudah y de Devas interiores confirmaron que la coexistencia era inviable: expulsó a lo sobrenatural bajo pena de exterminio, iniciando el velo de olvido humano. El **16 de septiembre de `233`**, día de su boda, Zhorne fundó el **Sacro Santo Imperio de Abel**.
 
 Véase [[los-siete-siglos|Los Siete Siglos del Imperio]].

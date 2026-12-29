@@ -91,7 +91,7 @@ La fatídica noche en que **[[imperium|Imperium]]** intervino y Sylvia desconect
 
 Además, junto a *Los Perdidos*, Nérelas trasladó el cadáver de *Taumiel* y la armadura **[[zabiel|Zabiel]]** a un mausoleo secreto (*Prometheus Exxet*, p. 89).
 
-### Búsqueda de *El Ojo de Dios* y pacto con Kagami
+### Búsqueda de El Ojo de Dios y pacto con Kagami
 
 Armado con los saberes de los *Días del Despertar*, localizó **El Ojo de Dios** en las profundidades de **[[bekent|Bekent]]**. Al carecer de acceso y de fuente energética suficiente sin alertar a los poderes en la sombra, se alió con el agente renegado de *Jürgand* **[[kagami|Kagami]]**, sabiendo perfectamente que ambos planean traicionarse en cuanto obtengan lo que buscan (*DP*, p. 17; *Gaïa Vol. II*, pp. 177–178). Su meta es emplear *El Ojo* para reducir a cenizas la civilización humana aunque *Imperium* acabe deteniéndolo horas después.
 

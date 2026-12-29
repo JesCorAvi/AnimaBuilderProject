@@ -88,11 +88,16 @@ El gobierno recae en el **Congreso de Espheria** (`128` congresistas electos cad
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Secretos y tramas**
-* **Osborne:** viven 12 miembros ocultos de [[samael|Samael]] y [[sol-negro|Sol Negro]] abrió una tienda pública de artefactos sin rastro corporativo.
-* **Otatown:** el templo luminoso oculta una de las armas de *Zemial*; agentes de [[los-cinco|Los Cinco]] empiezan a investigar el lugar.
-* **Balter / Shavertown / Drakkan:** en Balter reside temporalmente el Mensajero *Yami No Tsubasa* (afín a su filosofía de huir siempre). El reflejo de Shavertown en *La Vigilia* es gris y repleto de sombras mendigas (atacarlas maldice con infortunio) y del Señor de las Pesadillas *Scarrow*. En **Drakkan** se ocultan *Hijos del Dragón* custodiando una docena de huevos bajo sus cimientos.
-* ***El incidente*:** el ex obispo extremista *Guideon Execer* planea una masacre sobrenatural seguida de una bomba-artefacto en *Belter* (el texto alterna *Belter* y *Balter*): tres asesinos de [[orden-de-yehudah|Yehudah]] engañados (ignoran que su *Azathoth* está preso por la Inquisición), dos gemelos piró/crioquinéticos con Collares de Señorío, un miembro chantajeado de la Orden de Magus (su hija es rehén) y tres mercenarios. *Etheldrea* ya sospecha algo.
-* ***La dama y la bestia*:** el elemental de oscuridad *Dokil* busca ayuda tras asustar a *Jannis* (hija de su patrón *Rothx*), que huyó al templo de Gabriel en Abaleste con un artefacto peligroso cuyos sellos oscuros se debilitan dentro del santuario.
+
+• **Osborne:** viven 12 miembros ocultos de [[samael|Samael]] y [[sol-negro|Sol Negro]] abrió una tienda pública de artefactos sin rastro corporativo.
+
+• **Otatown:** el templo luminoso oculta una de las armas de *Zemial*; agentes de [[los-cinco|Los Cinco]] empiezan a investigar el lugar.
+
+• **Balter / Shavertown / Drakkan:** en Balter reside temporalmente el Mensajero *Yami No Tsubasa* (afín a su filosofía de huir siempre). El reflejo de Shavertown en *La Vigilia* es gris y repleto de sombras mendigas (atacarlas maldice con infortunio) y del Señor de las Pesadillas *Scarrow*. En **Drakkan** se ocultan *Hijos del Dragón* custodiando una docena de huevos bajo sus cimientos.
+
+• ***El incidente*:** el ex obispo extremista *Guideon Execer* planea una masacre sobrenatural seguida de una bomba-artefacto en *Belter* (el texto alterna *Belter* y *Balter*): tres asesinos de [[orden-de-yehudah|Yehudah]] engañados (ignoran que su *Azathoth* está preso por la Inquisición), dos gemelos piró/crioquinéticos con Collares de Señorío, un miembro chantajeado de la Orden de Magus (su hija es rehén) y tres mercenarios. *Etheldrea* ya sospecha algo.
+
+• ***La dama y la bestia*:** el elemental de oscuridad *Dokil* busca ayuda tras asustar a *Jannis* (hija de su patrón *Rothx*), que huyó al templo de Gabriel en Abaleste con un artefacto peligroso cuyos sellos oscuros se debilitan dentro del santuario.
 :::
 
 ## Datos de creación (Tabla VII y arquetipo)

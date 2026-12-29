@@ -46,7 +46,9 @@ lot: E3A
 * **Armamento anti-Noth:** sorprendentemente, Jürgand ya disponía de equipo específico para exterminar [[los-noth|Los Noth]] apenas comenzaron sus apariciones (*Gaïa Vol. II*, p. 179).
 
 :::callout{variant="aviso" title="Solo Director de Juego — Escuadrones rebeldes y fugitivos"}
-* **Eljared (*Ruptura de los Cielos*):** un escuadrón completo encabezado por el *Dominus* **Voyager** sirvió a *Eljared* a sabiendas y fue destruido por el Patriarca *Vandercraün* (*Gaïa Vol. I*, p. 270).
-* **Kagami (*El Renegado*):** antiguo responsable de seguridad y desarrollo de Jürgand huido hace ~15 años tras descubrir secretos restringidos (*ver [[kagami|Kagami]]*, *Gaïa Vol. II*, pp. 176–177).
-* **Theresia:** los patriarcados de *Götterdämmerung* y *Rossencraft* quedaron aislados hace 20 años (*ver [[theresia|Theresia]]* y [[los-renegados|Los Renegados]]).
+• **Eljared (*Ruptura de los Cielos*):** un escuadrón completo encabezado por el *Dominus* **Voyager** sirvió a *Eljared* a sabiendas y fue destruido por el Patriarca *Vandercraün* (*Gaïa Vol. I*, p. 270).
+
+• **Kagami (*El Renegado*):** antiguo responsable de seguridad y desarrollo de Jürgand huido hace ~15 años tras descubrir secretos restringidos (*ver [[kagami|Kagami]]*, *Gaïa Vol. II*, pp. 176–177).
+
+• **Theresia:** los patriarcados de *Götterdämmerung* y *Rossencraft* quedaron aislados hace 20 años (*ver [[theresia|Theresia]]* y [[los-renegados|Los Renegados]]).
 :::

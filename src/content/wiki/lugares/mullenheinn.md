@@ -34,7 +34,7 @@ lot: E5F1
 - **Coliseo de Stymir:** arena donde cada semana compiten los guerreros locales en juegos marciales.
 - **Presencia de [[tol-rauko|Tol Rauko]]:** de forma inusual en Haufman, los templarios mantienen un pequeño caserón de piedra cedido como pago por su ayuda en el pasado.
 
-## Historia: la *Noche Blanca*
+## Historia: la Noche Blanca
 Mullenheinn fue el escenario de la **batalla final de la Llegada de la Noche Blanca** (año `373`, cuando *Lázaro Giovanni* envió al cuarto Señor de la Guerra en auxilio del rey *Askell Grimsson* contra hordas de no muertos, p. 119). El combate duró **cuatro días enteros** sobre el *puente de Balgmund*; se dice que aún se oyen los lamentos de los miles de cadáveres arrojados al abismo (*Gaïa Vol. I*, p. 121).
 
 Véase también el cercano y mítico [[castillo-de-la-medianoche|Castillo de la Medianoche]] y el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

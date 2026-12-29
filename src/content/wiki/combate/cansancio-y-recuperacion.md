@@ -75,6 +75,6 @@ También puede **gastarse voluntariamente** (máximo **`2` puntos por asalto**, 
 - **Muerte definitiva:** al alcanzar menos de **`-(CON × 5)` PV** (ej. `CON 5 → -25`, `CON 8 → -40`) o por crítico de amputación en cabeza o corazón. El espíritu permanece `POD` horas antes de partir.
 - **Nivel de Regeneración:** depende de `CON` (sin requerir Inhumanidad hasta `CON 20` → Reg. `12`; Reg. `19–20` requieren Gnosis `40/45`). Los seres con [[acumulacion-de-dano|Acumulación de Daño]] multiplican por `5` los PV recuperados.
 
-## Tabla viva de Regeneración (`core_tables.json`)
+## Tabla viva de Regeneración (core_tables.json)
 
 :::catalog{type="core-table" filter="regeneracion" title="Índices de curación y Regeneración (Tabla 24)" limit="20"}:::

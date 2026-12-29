@@ -38,7 +38,7 @@ Levantada en el corazón del extinto imperio *Vetala* de *Nyhakryenzarath*, **Yg
 
 * **Historia:** tras la caída del *Cielo de Sangre*, los nobles crearon **La Trinidad** (`3` reyes árbitros) y detuvieron a los *Jayán* de [[corinia|Corinia]]. Arrasada por *Duk'zarist* en retirada tras la Guerra de Dios, **Lázaro Giovanni** la incorporó diplomáticamente en el **`339`** (tras maniobra de `325`). En el siglo VI expulsó a las casas traidoras *Soma*, *Astrolomenia* y *Remilia* (refugiadas en *Valruk*). Rechazaron a *Elisabetta* por ser mujer y hoy arden en guerra civil tras alzarse **[[stravos-veritas|Stravos Veritas]]**.
 
-## Las Veintitrés Casas Nobles (*pp. 60–61*)
+## Las Veintitrés Casas Nobles (pp. 60–61)
 
 | Casa | Rango / Bando | Símbolo y rasgo distintivo |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Levantada en el corazón del extinto imperio *Vetala* de *Nyhakryenzarath*, **Yg
 * **Deinemolfe *(`17.000+` hab., *la Boca del Infierno*)*:** único paso a *El Hueco*, antigua mansión *Vetala* regida por el genial y sádico **conde Manfred Muller** (`Novel Nv 7`).
 * **Acanum *(`5.000+` hab.)*:** biblioteca-fortaleza de `8` torres de *Arenberg*, custodiada por los *Señores del Conocimiento*.
 * **Tuonela *(`100+` hab.)*:** aldea oculta que sirve de corazón del **[[clan-barakah|Clan Barakah]]**.
-* **Tatara *(`1.300+` hab., escultores de *lampydirae* y puente del caballero custodio)*, Puente de los Tres Reyes *(duelos de expiación)*.**
+* **Tatara** (`1.300+` hab., escultores de *lampydirae* y puente del caballero custodio), **Puente de los Tres Reyes** (duelos de expiación).
 * **Sheol Anakathoumenos *(ruinas)*:** antigua capital *Vetala*; genera **el reflejo más temido de [[cosmologia-y-la-vigilia|La Vigilia]]** (basalto negro sangrante que hasta los Señores de las Pesadillas evitan) y túneles con «esclavos» inmortales.
 * **La Isla de la Niebla *(Ygdragd)* y Regalia *(leyenda)*:** la primera encierra al misterioso «*Rey sin Reino*» en el *Lago de la Dama*; **Regalia** («la Ciudad de Fantasía») es en realidad un **Aeon** sin consciencia que se manifiesta esporádicamente en Ygdramar y habita en la corteza del Flujo de Almas (posible vínculo con *Zouzo*). *Otras poblaciones:* Prana, Robur, Zamerot, Avadios, Blunn, Ludwig, Thor, Marhaus, Mercia, Sigan, Nimueh.
 

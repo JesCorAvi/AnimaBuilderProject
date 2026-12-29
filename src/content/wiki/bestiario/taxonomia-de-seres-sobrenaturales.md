@@ -75,7 +75,7 @@ lot: F
 :::author-faq{id="faq-tax-espectros-telepatia"}:::
 :::author-faq{id="faq-tax-demonios-jerarquia"}:::
 
-## Índice en vivo del Bestiario oficial (`src/data/bestiary/`)
+## Índice en vivo del Bestiario oficial (src/data/bestiary/)
 
 *(Carga diferida sin arrastre de `seres_lore.json`. Para consultar descripciones completas o exportar `.xlsm`, abre la pestaña **Bestiario** o usa `Ctrl+K` → **Catálogos**.)*
 

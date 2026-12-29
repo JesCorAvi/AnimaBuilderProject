@@ -87,7 +87,7 @@ lot: D
 :::author-faq{id="faq-ctk-matrix-final"}:::
 :::author-faq{id="faq-ctk-forzar-hab-pred"}:::
 
-## Resumen en vivo (`ki_techniques.json`)
+## Resumen en vivo (ki_techniques.json)
 
 *(El creador interactivo con validación automática de las 11 reglas `AM33:AM43` está en la pestaña **Ki** de la ficha web.)*
 

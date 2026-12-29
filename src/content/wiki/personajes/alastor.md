@@ -99,7 +99,7 @@ Su cargo en Bellafonte es solo una fachada. En secreto, **[[matthew-gaul|Matthew
 
 ## Poderes, habilidades y equipamiento
 
-### Canal al Infierno (modificador de nivel `+2`)
+### Canal al Infierno (modificador de nivel +2)
 
 * **Canal de Poder Ilimitado:** recupera **`10 Zeón` y `1 Ki` por asalto** siempre que no se halle en un lugar sagrado o cargado de energías positivas (*DP*, p. 29).
 * **Ojos Infernales:** permite percibir fuerzas mágicas y seres espirituales.

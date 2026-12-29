@@ -34,7 +34,7 @@ lot: E4B2
 - **El papel del Diablo:** sintiéndose inferior, eligió personificar el principio mismo del **mal** y adoptó como burla hacia las Beryls la figura del ángel caído de la tradición cristiana, que ha acabado convirtiéndose en la faceta primordial de su ser.
 - **Rivalidad interna:** completamente consumido por ese rol, disfruta esparciendo tragedias y conspira continuamente para arrebatar la primacía a [[jedah|Jedah]] y [[meseguis|Meseguis]]. Sus cultos suelen agrupar satanistas y devotos de deidades malignas.
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** individuos inicuos o dementes que viven por y para el mal.
 * **Ganancia de Elan:** sentimientos oscuros (`+1`), actos realmente malignos (`+4`), extender el mal (`+3`), crear cultos malignos (`+2`), inducir a pecar (`+2`); sobre Elan `50`, corromper puros (`+2`), causar un mal mayor (`+3`). **Penalizadores:** ayudar sin beneficio (`-1`), realizar actos benignos (`-6`).

@@ -46,7 +46,7 @@ Superada en extensión solo por [[abel|Abel]], **Kushistán** lidera las *Tierra
 * **Los Surcos de Ibb:** laberinto de desfiladeros con puentes pétreos y supuestas ruinas de sultanatos perdidos.
 * **Yermo de Natara (*desierto de los secretos*):** cuencas secas con nómadas hostiles y al menos una metrópolis de espíritus conocida por [[tol-rauko|Tol Rauko]]. Allí se alza **El Nido** (montaña-caracola llena de insectos gigantes gobernados por la semialetargada reina mitad humana-insecto **T'arazza**, con `>10.000` guerreros potenciales).
 
-### Los Djinn (*Gaïa Vol. I*, p. 179)
+### Los Djinn (Gaïa Vol. I, p. 179)
 
 Espíritus ancestrales vistos como demonios por los *Enneath* porque desvían de la senda de *Inara*. Se dividen en: **Yinnun** (espíritus menores traviesos), **Al-Djinn** (grandes genios atados por los *Kalih* a objetos o lugares) y los cuatro **Yaqaayes Al-Aroth** (casi dioses del Flujo de Almas: *Jinn* —viento—, *Ifrit* —fuego—, *Marid* —agua— y *Faun* —tierra—).
 

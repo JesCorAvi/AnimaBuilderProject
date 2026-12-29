@@ -36,7 +36,7 @@ lot: E4B2
 
 **Anne Fátima** fue la joven líder aparente de **[[la-nueva-cofradia|La Nueva Cofradía]]**, considerada la hija (tal vez adoptiva) de [[eljared-historia|Eljared]] (*Gaïa Vol. I*, p. 270).
 
-## Trayectoria y caída en [[arkangel|Arkángel]] (`988`)
+## Trayectoria y caída en Arkángel (988)
 
 * **Poder inexplicable:** eliminó varios agentes de **[[jurgand|Jürgand]]** durante [[la-ruptura-de-los-cielos|La Ruptura de los Cielos]] antes de acudir al coliseo de Arkángel, donde se reunió con [[lilith|Lilith]], [[zhoul-orgus|Zhoul Orgus]] y su «medio hermano» [[dorian-dee|Dorian Dee]]. Ni siquiera el autor ha revelado el origen de sus facultades (*El Círculo de Bardos*, L8911).
 * **El duelo con *Lazarus*:** sintiendo un extraño vínculo mental con el ángel ensangrentado, cerró el coliseo con una cúpula de energía para impedir su fuga y abrió una brecha existencial que agrietó su barrera. *Lazarus* la alzó por el cuello hasta casi ver la curvatura del planeta y la estrelló rompiéndole costillas y órganos internos.

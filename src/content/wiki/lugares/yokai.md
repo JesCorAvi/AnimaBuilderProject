@@ -31,7 +31,7 @@ lot: E5F2
 - **Mezcla y dos niveles:** combina estilos lannetense y shivatense sin predominio claro, dividida en **ciudad baja** (costa) y **ciudad alta** (meseta a unos `100 m` sobre el mar), enlazadas por grandes escaleras excavadas en la roca.
 - **Habitantes:** refugio de samuráis fugitivos, criminales, mercaderes sin escrúpulos y espíritus libres desvinculados de cualquier nación.
 
-## *La mitad oscura* y el tratado espiritual
+## La mitad oscura y el tratado espiritual
 Apodada **«la ciudad de los fantasmas»**, Yokai reposa sobre una enorme fisura de la realidad. Sin embargo, su trazado forma un **sello místico** reforzado por la proximidad de las *Magatamas*: no abre el *Samsara*, sino un **espacio cerrado de [[cosmologia-y-la-vigilia|la Vigilia]]** (una realidad de bolsillo exclusiva de la ciudad). Por ello **Kitsune, Oni** y otros espíritus caminan ocasionalmente por sus calles. La convivencia se sostiene gracias a un **tratado** firmado siglos atrás entre un consejo de **doce *shugenja*** y los señores locales de la Vigilia que prohíbe hostilidades abiertas (*Gaïa Vol. I*, p. 238).
 
 ## El Consejo de Gobierno

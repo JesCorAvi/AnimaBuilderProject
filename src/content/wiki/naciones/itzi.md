@@ -51,9 +51,12 @@ La población es escasa (dos ciudades notables y ~800 tribus muy fragmentadas co
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Secretos territoriales**
-* **Pantanos de Karaz:** hogar infernal del príncipe demonio *Abigar* (señor de la podredumbre), ligado a un árbol de *ramalen* podrido y aliado al Círculo Demoníaco *Tartarus*; lleva >2.000 años repeliendo a *Balzak* y semillas primigenias.
-* **Yucatec (*Complejo Sylmas*):** [[sol-negro|Sol Negro]] ocupa media isla tras muros con un arsenal nigromántico y un campo de pruebas (usa a la tribu local como sujetos/mano de obra). En la trama ***Las dos empresas***, Providence descubre Sylmas cerca de Malakual y contrata mercenarios para espiarlo o destruirlo.
-* **La Progenie de *Citlalcóatl*:** uno de los primeros dragones devoró a un primigenio sellado y engendró sin pareja a *La Progenie* (mutantes que evolucionan según lo que devoran). Según la versión, murió corrompido o devorado dormido por *Tlanextli* (o tres hijos). Aún podrían quedar huevos ocultos en la selva.
+
+• **Pantanos de Karaz:** hogar infernal del príncipe demonio *Abigar* (señor de la podredumbre), ligado a un árbol de *ramalen* podrido y aliado al Círculo Demoníaco *Tartarus*; lleva >2.000 años repeliendo a *Balzak* y semillas primigenias.
+
+• **Yucatec (*Complejo Sylmas*):** [[sol-negro|Sol Negro]] ocupa media isla tras muros con un arsenal nigromántico y un campo de pruebas (usa a la tribu local como sujetos/mano de obra). En la trama ***Las dos empresas***, Providence descubre Sylmas cerca de Malakual y contrata mercenarios para espiarlo o destruirlo.
+
+• **La Progenie de *Citlalcóatl*:** uno de los primeros dragones devoró a un primigenio sellado y engendró sin pareja a *La Progenie* (mutantes que evolucionan según lo que devoran). Según la versión, murió corrompido o devorado dormido por *Tlanextli* (o tres hijos). Aún podrían quedar huevos ocultos en la selva.
 :::
 
 ## Cultura, religión y el Ciclo de la Perdición
@@ -81,8 +84,10 @@ Las ~800 tribus (la mitad aisladas del resto) viven de caza, cacao, maíz y past
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Los Ojos del Sol y *La melodía de los niños***
-* **Los Ojos del Sol:** fachada filantrópica vinculada a [[ilmora|Ilmora]] que postula una civilización prehumana de nivel *Sólomon*. En verdad estudian a los **Dioses Primigenios** para apropiarse de su ciencia sobrenatural despertando semillas primigenias; poseen numerosos artefactos y recientemente adquirieron un **Triterpazerton**.
-* ***La melodía de los niños*:** desapariciones infantiles culpadas entre tribus rivales son obra de *Gretela*, vieja hechicera casi inmortal ex sierva del Mensajero *Deimos*, que drena energía vital infantil mientras recrea el secreto contra la muerte (protegida por tres réplicas de sí misma en distintas edades).
+
+• **Los Ojos del Sol:** fachada filantrópica vinculada a [[ilmora|Ilmora]] que postula una civilización prehumana de nivel *Sólomon*. En verdad estudian a los **Dioses Primigenios** para apropiarse de su ciencia sobrenatural despertando semillas primigenias; poseen numerosos artefactos y recientemente adquirieron un **Triterpazerton**.
+
+• ***La melodía de los niños*:** desapariciones infantiles culpadas entre tribus rivales son obra de *Gretela*, vieja hechicera casi inmortal ex sierva del Mensajero *Deimos*, que drena energía vital infantil mientras recrea el secreto contra la muerte (protegida por tres réplicas de sí misma en distintas edades).
 :::
 
 ## Datos de creación (Tabla VIII y arquetipos)

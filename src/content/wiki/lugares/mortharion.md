@@ -32,7 +32,7 @@ lot: E5F2
 - **Trece salas de cristal:** el laberinto permanece oculto salvo **trece grandes salas** situadas bajo las principales plazas de Alaxia; normalmente selladas con planchas metálicas de seguridad, se descubren durante los **dos días** del evento mostrando las masacres tras gruesas paredes de cristal reforzado.
 - **Los *Destructores de Mortharion*:** en más de tres siglos solo **cinco personas** han logrado superarlo. Cada vez que ocurre, los Trece Duques cierran el complejo **cinco años** para reconstruirlo más letal aún y subir su numeración. La versión actual, **«Mortharion VI»**, se considera insalvable incluso para los cinco Destructores reunidos.
 
-## *Elia Malphas, Señora de las Trampas*
+## Elia Malphas, Señora de las Trampas
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Hace cinco años un **Alto Inquisidor** superó en secreto *Mortharion V* para exterminar a las criaturas sobrenaturales internas, deshonrando a la familia **Malphas** (gestora del complejo durante `150+` años) y empujando al suicidio a su abuelo **Sergei Malphas**. Desesperada, su nieta **Elia** (cuyos padres murieron devorados allí de niña) se cruzó con **Loctus Khan Schwarzwald**, quien modificó su **brazo derecho y parte de su cerebro** con tecnología de [[logias-perdidas|Logias Perdidas]] y **carne de dragón**. Ahora puede reorganizar materia para crear estructuras imposibles y **manifestar trampas sobrenaturales instantáneas** al tocar cualquier superficie (*Gaïa Vol. II*, p. 113). Tras encerrar a todo el personal del laberinto en un diseño propio para probar su valía ante los Trece Duques, dirige *Mortharion VI* y envió invitaciones burlescas incluso al Alto Inquisidor responsable de su tragedia (*«Mortharion VI: ¡La Venganza!»*).
 :::

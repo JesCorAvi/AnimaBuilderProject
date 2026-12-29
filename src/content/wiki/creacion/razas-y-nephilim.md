@@ -86,7 +86,7 @@ Para reglas de *Sentidos Agudos* y compatibilidad con [[ventajas-desventajas-y-l
 :::author-faq{id="faq-raz-tuan-sentidos"}:::
 :::author-faq{id="faq-raz-nephilim-no-humano"}:::
 
-## Catálogo oficial en vivo (`races.json`)
+## Catálogo oficial en vivo (races.json)
 
 :::catalog{type="races" title="Las 21 razas y Nephilim oficiales" limit="25"}:::
 

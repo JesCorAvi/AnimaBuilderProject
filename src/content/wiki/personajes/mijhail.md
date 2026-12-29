@@ -48,12 +48,12 @@ lot: E4B
 
 ## Biografía por etapas
 
-### Infancia en Arkángel bajo *Lascar Giovanni*
+### Infancia en Arkángel bajo Lascar Giovanni
 - **Rehén del emperador:** apenas nació, [[lascar-giovanni|Lascar Giovanni]] ordenó llevarlo desde [[manterra|Manterra]] hasta [[arkangel|Arkángel]] como garantía de que su padre, el rebelde príncipe *Ibor Mashen'ka*, no se sublevara (*Gaïa Vol. II*, p. 24).
 - **Heredero predilecto:** por la mera coincidencia de haber nacido el mismo día que [[lucanor-giovanni|Lucanor Giovanni]], Lascar decidió criarlo como su ejecutor personal y futuro heredero. A los cinco años ya asombraba al emperador; antes de los siete hablaba varios idiomas y vencía a un soldado. Paradójicamente, Lascar le inculcó un **rígido código de conducta opuesto al suyo propio**, preparándolo para ser un emperador perfecto.
 - **Amistad con Lucanor:** cuando Lucanor escapó de su laberinto, Mijhail trabó con él una amistad fraternal por ser el único niño de su edad en la corte (*Gaïa Vol. II*, p. 24).
 
-### Retorno, *Árbitro de la Balanza* y Señor de la Guerra
+### Retorno, Árbitro de la Balanza y Señor de la Guerra
 - **Descartado del trono (`957`):** tras morir Lascar a manos de Lucanor, [[elias-barbados|Elías Barbados]] barajó coronar al pequeño Mijhail, pero temió la semilla que el demente emperador hubiera sembrado en él. Lo devolvió a Manterra junto a su padre Ibor y su hermano [[misha|Misha]].
 - **Ilmora y mediación:** completó sus estudios en [[ilmora|Ilmora]] junto a Lucanor (marchándose antes de los 15). En secreto ofreció sus servicios a Elías como mediador, calibrando con precisión exacta la fuerza necesaria en cada conflicto; Elías lo nombró *Árbitro de la Balanza*, puesto en el que solo lo eclipsaba [[matthew-gaul|Matthew Gaul]] (*Gaïa Vol. II*, p. 25).
 - **Señor de la Guerra de Eurakia (`c. 982`):** al retirarse el titular anterior, Elías eligió a Mijhail sin importarle su origen eurakiano. En siete años pacificó las zonas más caóticas y acercó espiritualmente varios principados a Abel.

@@ -80,6 +80,8 @@ Metrópolis cumbre de hace >10.000 años que ejecutó el *Proyecto Eternidad* us
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Tramas**
-* ***Arrasaré el infierno... por ti*:** el excéntrico millonario *Pierce Goldfinger* (en realidad el demonio de 3.ª jerarquía **Aphoras**, ex señor de Ánforas drenado y expulsado hace siete siglos por su amada reina súcubo) contrata escolta para volver a la isla entre venganza y amor.
-* ***El poder del olvido*:** un *elemental de olvido* aparece en **Palpadrus** prometiendo devolver recuerdos perdidos —incertidumbre sobre si es real o parte del experimento de Imperium.
+
+• ***Arrasaré el infierno... por ti*:** el excéntrico millonario *Pierce Goldfinger* (en realidad el demonio de 3.ª jerarquía **Aphoras**, ex señor de Ánforas drenado y expulsado hace siete siglos por su amada reina súcubo) contrata escolta para volver a la isla entre venganza y amor.
+
+• ***El poder del olvido*:** un *elemental de olvido* aparece en **Palpadrus** prometiendo devolver recuerdos perdidos —incertidumbre sobre si es real o parte del experimento de Imperium.
 :::

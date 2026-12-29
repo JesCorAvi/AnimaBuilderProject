@@ -72,14 +72,14 @@ status: revisado
 lot: F
 ---
 
-## Habilidades Esenciales y Desventajas (*Core*, pp. 304–305)
+## Habilidades Esenciales y Desventajas (Core, pp. 304–305)
 
 - **Límites de atributos:** *Sobrehumanas* (hasta `13`, `20 PD`), *Sobrenaturales* (hasta `15`, `40 PD`), *Divinas* (sin tope, `80 PD`; físicas `GN 30`, anímicas `GN 35`).
 - **Exención física (`50 PD`, `GN 20`):** agrupa *Sin inconsciencia, Incansable, No respira, No se alimenta, No duerme, Inmune a venenos/enfermedades naturales* e *Inmune a climas*. Recuerda que *Incansable* impide gastar Cansancio para potenciar tiradas físicas.
 - **Desventajas esenciales:** no hay límite de elecciones (*Vicio racial +10*, *Miembros atrofiados +20*, *Ciego +20*, *Necesidad física/extrema +10/+20*, *Vulnerabilidad elemental +50 % / ×2* = `+10 / +20 PD`, *Vulnerable a tipo de ataque +20 PD*, y en *LQC* p. 173 *Vulnerable al daño* `-30`/bono — muere con cualquier crítico — y *Punto vulnerable adicional*).
 - **Novedades *LQC* (`p. 173`):** *Inmune al dolor* (`20 PD`), *Poder innato* (calcula Ki solo por `POD`, `20 PD`), *Sentido del peligro* (`40 PD`, `GN 20`) y equivalentes de ventajas mágicas/psíquicas.
 
-## Poderes tácticos y divinos (*LQC*, pp. 173–179)
+## Poderes tácticos y divinos (LQC, pp. 173–179)
 
 Además de los poderes físicos/elementales/sobrenaturales base de *Core* (`pp. 306–316`), *Los que Caminaron con Nosotros* incorpora herramientas para jefes finales y seres de alto nivel:
 - **Combate:** *Ataque adicional independiente, Ataque retardado, Ataque camuflado, Ataque mantenido, Imparable, Reflejar ataques, Arma natural a distancia, Impactos de fuerza, Ataque automático condicionado, Bonos a la rotura, Crítico automático, Acumular ataque, Ataques adicionales aleatorios (D5/D10), Carga natural, Reducción de daño, Estilo defensivo* y *Escudo (físico o místico hasta irrompible)*.

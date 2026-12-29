@@ -36,7 +36,7 @@ lot: G3
 - **Gemas de fuego:** su táctica característica consiste en provocar detonaciones sobrenaturales con **gemas de fuego**, de las que poseen las mayores reservas de toda *Gaïa* (*Gaïa Vol. II*, p. 176).
 - **Estructura celular:** se organizan en células autónomas clasificadas por función (*información, asesinatos, suministros, exterminio*), incapaces de independizarse de forma prolongada y herméticas entre sí para absorber bajas sin exponer la red.
 
-## Mando: *Los Viejos* y relaciones
+## Mando: Los Viejos y relaciones
 
 - **Los Viejos (~9 miembros):** cúpula formada por los *Turak* más ancianos —veteranos de siglos de guerra clandestina—, respaldada por **cinco dragones** de distintas edades que ejercen de consejeros y fuerza de choque (*Gaïa Vol. II*, p. 176). El más singular es **Darak**, único integrante no puro: un *nephilim* con el alma del fundador de la sociedad, renacido tres siglos después de morir con todos sus recuerdos intactos y ligado por un **Pacto con un dragón** (algo muy raro entre los Hijos).
 - **Misión protectora:** su prioridad paralela de custodia de dragones y huevos se desarrolla en **[[guardianes-de-dragones|Guardianes de Dragones]]**.

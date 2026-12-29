@@ -32,7 +32,7 @@ status: revisado
 lot: E2C
 ---
 
-## Leyenda de *Kuon Teikoku*, *Kami* y el *Samsara*
+## Leyenda de Kuon Teikoku, Kami y el Samsara
 
 Hace `>10.000` años llegaron a Varja `1.087` **Kami** (*Gaïa Vol. I*, pp. 220–223). **Varja**, el mayor, partió su alma en las **cinco Magatamas** (fuego, tierra, agua, madera y metal en templos *Wuxíng*) para estabilizar la realidad rota, engendró con *Umetsuki* la isla de **Yagarema** y renació en una sacerdotisa como **Amaterasu no Mikoto**, unificando *Kuon Teikoku*. Tras siglos de *Eterna Guerra de la Sombra* contra su envidioso hermano *Yagarema* (guerra *Urayamashii*), el Shogun **Hideyuki** —enamorado de la emperatriz *Nadeshiko*— traicionó a Amaterasu: Nadeshiko se atravesó con la espada *Tenshin no Ryu* (el grito del dios abrió las *Grietas de Len Peng*), Hideyuki cayó y años después Amaterasu desapareció dejando el imperio a sus mellizos **Lannet** (*Sol*) y **Shivat** (*Luna*).
 
@@ -72,9 +72,11 @@ Dos siglos tras la división, el emperador *Hisao no Mikoto* robó a *Shivat* la
 * **Puerta de Occidente *(`1.100+` hab.)*:** columnas rojas de `>100 m` encaradas a *Phaion*, célebre escenario de duelos. *Otras poblaciones:* Urashiro.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Yogoreta y tramas"}
-* **Yogoreta (*Devotos de la Sombra*):** liderados por **[[sho-ravengale|Sho Ravengale]]** (`Warlock Nv 11`, autoproclamado *Shogun de las Sombras*), preparan infiltrados en Kurai Hanko, Lannet y Shivat para reanudar la *Eterna Guerra de la Sombra*.
-* **El secreto:** la geisha *Mariko* oyó hablar de un secuestro para robar una espada ancestral; tras morir los ronin implicados, el anciano *shugenja* **Arata Kamyu** (`Hechicero Nv 7`) manipula a la casa *Tamotsu* para recuperarla.
-* **Enemigo invisible:** un duelo frustrado descubre un mosquito sin alas de los pantanos de *Qing* ([[shivat|Shivat]]) en el kimono del samurái muerto —y más aparecen en los cuartos de los implicados.
+• **Yogoreta (*Devotos de la Sombra*):** liderados por **[[sho-ravengale|Sho Ravengale]]** (`Warlock Nv 11`, autoproclamado *Shogun de las Sombras*), preparan infiltrados en Kurai Hanko, Lannet y Shivat para reanudar la *Eterna Guerra de la Sombra*.
+
+• **El secreto:** la geisha *Mariko* oyó hablar de un secuestro para robar una espada ancestral; tras morir los ronin implicados, el anciano *shugenja* **Arata Kamyu** (`Hechicero Nv 7`) manipula a la casa *Tamotsu* para recuperarla.
+
+• **Enemigo invisible:** un duelo frustrado descubre un mosquito sin alas de los pantanos de *Qing* ([[shivat|Shivat]]) en el kimono del samurái muerto —y más aparecen en los cuartos de los implicados.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 232):* **Soldado samurái** (`Guerrero acróbata Nv 2`, `PV 115`), **Guerrero-demonio Kurokami** (`Tecnicista Nv 3`, `PV 110`, `CM 150`, *Las Garras*), **Onmyoji imperial** (`Hechicero Nv 3`, `ACT 40`, `Zeon 1070`), **Doncella guerrera Asakura** (`Guerrero acróbata Nv 3`, `PV 115`, *Aikido*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–60`, Burgués `60–80`, Samurái cortesano `81–90`, guerrero `91–100`*).

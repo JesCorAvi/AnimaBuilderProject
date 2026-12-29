@@ -65,9 +65,11 @@ Solo su extremo oeste perteneció a *Sólomon*; el resto fue arrasado en [[la-gu
 * **[[fathia|Fathia]] *(`800+` hab.)*:** *Valle del Arco Iris*, mayor vivero floral del Imperio (perfumes, miel y ramos secos). *Otras poblaciones:* Lacan, Arklo.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Helenia"}
-* **Un corazón de agua:** la ondina *Kari* robó el *Corazón del Mar* a *Lorelei* para hacerse humana y estar con el pescador *Ervin*; la vieja *Naga* **Jezabé** secuestra al joven con piratas mientras otra ondina envía *Kelpies* para recuperar la gema.
-* **Falsos ídolos:** una impostora trastornada llamada «Helena» recorre pueblos seguida por fieles; carece de poder propio pero alguien oculto en su séquito obra prodigios reales (la Inquisición ya investiga).
-* **Enemigo interior:** restos de un naufragio de la Alianza Azur y mercenarios en *Lenci* comparten un tatuaje de tres espadas en triángulo alrededor de una gema azul marino —indicio de infiltración en Helenia.
+• **Un corazón de agua:** la ondina *Kari* robó el *Corazón del Mar* a *Lorelei* para hacerse humana y estar con el pescador *Ervin*; la vieja *Naga* **Jezabé** secuestra al joven con piratas mientras otra ondina envía *Kelpies* para recuperar la gema.
+
+• **Falsos ídolos:** una impostora trastornada llamada «Helena» recorre pueblos seguida por fieles; carece de poder propio pero alguien oculto en su séquito obra prodigios reales (la Inquisición ya investiga).
+
+• **Enemigo interior:** restos de un naufragio de la Alianza Azur y mercenarios en *Lenci* comparten un tatuaje de tres espadas en triángulo alrededor de una gema azul marino —indicio de infiltración en Helenia.
 :::
 
 *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Clase baja `1–15`, Media `16–60`, Nómada `61–80`, Nobleza `81–100`*).

@@ -82,7 +82,7 @@ lot: A
 - **Disparos paralelos:** si dos contendientes difieren en `< 25` de [[iniciativa|iniciativa]], el atacado a distancia puede disparar simultáneamente antes de defenderse (no aplica a bocajarro ni contra cuerpo a cuerpo).
 - **Preparado para disparar:** esperar con el arco tenso o arma lista cambia el turno del arma a **`+20`**.
 
-## Modificadores a la puntería (*Tabla 47*)
+## Modificadores a la puntería (Tabla 47)
 
 | Situación | Mod. HA | Situación | Mod. HA |
 | --- | ---: | --- | ---: |

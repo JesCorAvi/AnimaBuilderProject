@@ -43,8 +43,11 @@ No existe compañerismo real ni unidad racial: conviven elfos, *Duk'zarist*, *Da
 ## Cismas y planes secretos
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-* **División estratégica en la cúpula:** conscientes de que no podrán esconderse eternamente, en el último siglo una facción busca preparar a la humanidad para revelarse pacíficamente, mientras otra desea desatar una crisis catastrófica para reclamar un lugar en el mundo entre las ruinas.
-* **Infiltración en la Iglesia:** aprovechando el declive imperial, han situado agentes en altos cargos eclesiásticos para sustituir a *Magnus* por un títere que controle la [[la-inquisicion|Inquisición]] y el dogma.
-* **Conspiración extremista (`3` miembros):** sin conocimiento de sus otros nueve hermanos, los tres Ángeles Caídos más radicales utilizan Samael para reunir las llaves que despertarán a **Filisnogos**, criatura capaz de causar estragos masivos a la humanidad.
-* **Reagrupamiento racial («La división»):** en las últimas décadas seres afines se concentran fuera del núcleo imperial —*Sylvain*, *Daimah* y seres luminosos en [[gabriel|Gabriel]] y [[helenia|Helenia]]; *Duk'zarist* y seres oscuros en [[alberia|Alberia]]—, elevando tensiones internas mientras los no alineados los ignoran.
+• **División estratégica en la cúpula:** conscientes de que no podrán esconderse eternamente, en el último siglo una facción busca preparar a la humanidad para revelarse pacíficamente, mientras otra desea desatar una crisis catastrófica para reclamar un lugar en el mundo entre las ruinas.
+
+• **Infiltración en la Iglesia:** aprovechando el declive imperial, han situado agentes en altos cargos eclesiásticos para sustituir a *Magnus* por un títere que controle la [[la-inquisicion|Inquisición]] y el dogma.
+
+• **Conspiración extremista (`3` miembros):** sin conocimiento de sus otros nueve hermanos, los tres Ángeles Caídos más radicales utilizan Samael para reunir las llaves que despertarán a **Filisnogos**, criatura capaz de causar estragos masivos a la humanidad.
+
+• **Reagrupamiento racial («La división»):** en las últimas décadas seres afines se concentran fuera del núcleo imperial —*Sylvain*, *Daimah* y seres luminosos en [[gabriel|Gabriel]] y [[helenia|Helenia]]; *Duk'zarist* y seres oscuros en [[alberia|Alberia]]—, elevando tensiones internas mientras los no alineados los ignoran.
 :::

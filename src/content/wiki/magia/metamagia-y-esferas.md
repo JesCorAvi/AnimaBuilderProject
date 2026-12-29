@@ -68,7 +68,7 @@ status: revisado
 lot: C
 ---
 
-## Reglas del árbol *Arcana Shephirah*
+## Reglas del árbol Arcana Shephirah
 
 *(El árbol interactivo de 68 esferas se usa directamente en la pestaña **Metamagia** de la ficha web.)*
 
@@ -87,7 +87,7 @@ lot: C
 :::author-faq{id="faq-meta-proy-predet"}:::
 :::author-faq{id="faq-meta-magia-vital-retro"}:::
 
-## Resumen en vivo (`metamagic.json`)
+## Resumen en vivo (metamagic.json)
 
 :::catalog{type="metamagic-nodes" title="Esferas del Arcana Shephirah agrupadas desde metamagic.json" limit="40"}:::
 

@@ -42,7 +42,7 @@ Fue creado originalmente como división de [[imperium|Imperium]] y desligado al 
 | Traficar con artefactos ya existentes (caso de **[[sol-negro|Sol Negro]]**) | **No** |
 | **Fabricar** dinero, oro o gemas (llegaron a frenar a la **Alianza Azur** y **[[samael|Samael]]**) o alterar un mercado a gran escala con ánimo de lucro (p. ej. crear mansiones para vender) | **Sí** |
 
-## Los «hombres de las gabardinas» y *Los Arregladores*
+## Los «hombres de las gabardinas» y Los Arregladores
 
 * **Células:** grupos de `4–5` especialistas que responden a un coordinador regional cuya identidad desconocen. Visten gabardinas negras cubiertas (origen del mito urbano de los hombres que se desvanecen en las sombras).
 * **Protocolo:** compensan el desequilibrio **robando, destruyendo o haciendo desaparecer bienes de igual valor** al generado mágicamente. Si son descubiertos, borran los recuerdos de los testigos; ante reincidentes o gran escala, **sellan o alteran mientras duerme la habilidad sobrenatural** del infractor (la fuerza letal es el último recurso).

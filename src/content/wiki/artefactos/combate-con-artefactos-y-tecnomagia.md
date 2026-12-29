@@ -67,7 +67,7 @@ status: revisado
 lot: E
 ---
 
-## Tablas de Combate Sobrenatural (*Prometheus*, pp. 114–116)
+## Tablas de Combate Sobrenatural (Prometheus, pp. 114–116)
 
 Estas 9 tablas permiten exprimir un artefacto en combate como si fuera un estilo marcial (ver [[modulos-y-tablas-de-combate|Módulos y Tablas de Combate]]). Destacan **Ataque a Distancia** (`Tabla 16`, 1 Ki / 10 Zeón, 5 asaltos de espera o `1` punto de [[cansancio-y-recuperacion|Cansancio]]), **Incremento de Daño** (`Tabla 18`, `+10` a `+50` según intensidades), **Movimiento Acelerado / Refuerzo Físico** (`Tablas 17 y 19`, de `+1` hasta `25 kg` a `+6` e *Inhumanidad* hasta `1 tonelada`) y **Escudo Protector** (`+30` a proyectiles sin penalizador de turno, pero **`-50`** en cuerpo a cuerpo y sí sufre penalizadores por ataques adicionales).
 

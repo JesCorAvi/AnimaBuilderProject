@@ -34,7 +34,7 @@ lot: E4B2
 - **Cercanía con los mortales:** siente devoción por todos los seres vivos y ha vivido durante años entre mortales bajo distintas identidades para comprenderlos. Se dice incluso que **llegó a amar a un humano**, aunque se desconoce quién fue (*Core Exxet*, p. 286).
 - **Ideal pacífico:** cree que el sueño de C'iel se alcanza mostrando el valor de los afectos y el impulso creativo de artistas y poetas. Posee una capacidad infinita para perdonar y evita siempre la violencia salvo última necesidad. (*Nota:* no confundir con el principado homónimo de Gabriel en el Viejo Continente.)
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** artistas, poetas, enamorados y quienes guían su vida por sentimientos positivos.
 * **Ganancia de Elan:** amar y cuidar (`+3`), detener un conflicto (`+1`), salvar vidas (`+2`), promover sentimientos positivos (`+3`), crear arte (`+1`); sobre Elan `50`, detener una guerra (`+3`), crear una obra maestra (`+2`), amar a alguien especial (`+1`) o proteger toda vida (`+2`). **Penalizadores:** iniciar conflictos (`-2`), odiar (`-3`), dejarse llevar por emociones oscuras (`-2`), destruir belleza (`-1`), matar innecesariamente (`-5`).

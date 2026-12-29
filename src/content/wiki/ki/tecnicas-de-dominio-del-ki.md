@@ -95,7 +95,7 @@ lot: D
 :::author-faq{id="faq-tec-proy-contra"}:::
 :::author-faq{id="faq-tec-ataque-especial"}:::
 
-## Técnicas Improvisadas (5 reglas clave, *Dominus*, p. 047)
+## Técnicas Improvisadas (5 reglas clave, Dominus, p. 047)
 
 Requieren únicamente la habilidad *Técnicas Improvisadas* (`50 CM`, *Dominus* p. 019):
 1. Solo **1 efecto de Nv 1**, pagando su coste **Secundario** en su característica **primaria** (sin redistribuir).
@@ -104,14 +104,14 @@ Requieren únicamente la habilidad *Técnicas Improvisadas* (`50 CM`, *Dominus* 
 4. **Rango de pifia `+2`** (`1–5`; `1–4` con Maestría).
 5. Inmediata: **no** puede mantenerse ni sostenerse.
 
-## Aprendizaje e Insuficiente CM (*Dominus*, p. 014)
+## Aprendizaje e Insuficiente CM (Dominus, p. 014)
 
 - **Modificadores a *Tabla 6*:** Instructor (`+1 Grado`), Maestro (`+2 Grados`), *Aprendizaje Marcial* (`+2 Grados`, `1 PC`), partida sobrenatural muy alta (`+1 Grado`), entrenamiento parcial (`-1 Grado`).
 - **Insuficiente CM (máx. `+50 CM`):** control de **POD** con `-1` cada `10 CM` extra antes de usarla; fallar cuesta `×2 Ki` (o `1` Cansancio si no usa Ki). Tus siguientes CM libres pagan obligatoriamente esa deuda.
 
 :::author-faq{id="faq-tec-el-colmillo"}:::
 
-## Escuelas oficiales en vivo (`preset_ki_techniques.json`)
+## Escuelas oficiales en vivo (preset_ki_techniques.json)
 
 *(Las 127 técnicas oficiales en 22 escuelas se exploran completas en la pestaña **Ki → Escuelas y Técnicas** de la ficha web.)*
 

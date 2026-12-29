@@ -28,7 +28,7 @@ lot: G3
 
 En la antigüedad, **Citlalcóatl** —uno de los primeros dragones nacidos— se instaló en las selvas de [[itzi|Itzi]] y se proclamó dios absoluto, siendo adorado por numerosas tribus como uno de los *Antiguos Dioses del Vacío* (*Gaïa Vol. II*, pp. 88 y 90).
 
-## Corrupción y creación de *La Progenie*
+## Corrupción y creación de La Progenie
 
 Para elevar aún más su **[[gnosis-y-natura|Gnosis]]** y alcanzar la divinidad verdadera, Citlalcóatl **devoró el cuerpo de un Dios Primigenio** sellado en la espesura, volviéndose una monstruosidad corrupta y enfermiza. Desde entonces pudo engendrar crías sin pareja: así nació **La Progenie**, una estirpe mutante capaz de evolucionar según aquello de lo que se alimentaba, frente a la cual nada en la jungla podía resistir (*Gaïa Vol. II*, p. 90).
 

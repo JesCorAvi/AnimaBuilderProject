@@ -69,8 +69,9 @@ Antiguo bastión occidental de las naciones *Sylvain* que sellaron a los Primige
 * **[[valle-de-adalia|Valle de Adalia]] *(ciudad fantasma)*:** prohibida por Tol Rauko tras la masacre del `678`; los pocos intrusos acaban suicidándose o enloqueciendo. *Otras poblaciones:* Falsten, Hemingen, Rievem, Sölliken, Renroth, Benken.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Galgados"}
-* **Complot sucesorio:** Frederic planea asesinar a Marina incriminando a Karlson (a quien no quiere muerto) con asesinos de Gaul; además propuso resolver la corona en el próximo **Torneo del Viento**.
-* **Lluvia de huevos sobre Hécate:** una banda disfrazada de pollos bombardea la capital desde cabalgavientos junto a robos menores; son alborotadores pagados por Frederic para desprestigiar el gobierno de Marina y presentarse luego como restaurador del orden.
+• **Complot sucesorio:** Frederic planea asesinar a Marina incriminando a Karlson (a quien no quiere muerto) con asesinos de Gaul; además propuso resolver la corona en el próximo **Torneo del Viento**.
+
+• **Lluvia de huevos sobre Hécate:** una banda disfrazada de pollos bombardea la capital desde cabalgavientos junto a robos menores; son alborotadores pagados por Frederic para desprestigiar el gobierno de Marina y presentarse luego como restaurador del orden.
 :::
 
 *Arquetipo (`Gaïa Vol. I`, p. 76):* *Cabalgavientos* (`Explorador Nv 2`, `Pilotar 110`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (`1–10` baja, `11–80` media, `81–100` nobleza).

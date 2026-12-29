@@ -87,7 +87,7 @@ lot: F
 
 :::author-faq{id="faq-gno-no-absoluto"}:::
 
-## Poderes acumulativos por escalón (*Core*, p. 297)
+## Poderes acumulativos por escalón (Core, p. 297)
 
 Cada tramo incluye los poderes de los anteriores, **excepto** los *Bonos de Creación* (`+1` a `+15 PC` / `+50` a `+750 PD`):
 - **Gnosis 35 (*Influir en la realidad / Inmortal / Presencia*):** altera objetos inanimados con Presencia `< 2 × GN` (no en contacto con seres vivos, `GN` veces/día). Al bajar de *Entre la Vida y la Muerte*, queda inconsciente en lugar de morir salvo frente a un ser con al menos **`GN − 25`**.
@@ -99,7 +99,7 @@ Cada tramo incluye los poderes de los anteriores, **excepto** los *Bonos de Crea
 :::author-faq{id="faq-gno-jared-anulador"}:::
 :::author-faq{id="faq-gno-convocar-alto"}:::
 
-## Natura racial en vivo (`races.json`)
+## Natura racial en vivo (races.json)
 
 :::catalog{type="races" title="Razas jugables y Nephilim oficiales (21 entradas)" limit="25"}:::
 

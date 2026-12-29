@@ -39,10 +39,10 @@ lot: E2C
 * **El Bosque de Arah (*Bosque Gigante*):** árboles `6–8×` mayores (copas de `~500 m`). En [[cosmologia-y-la-vigilia|La Vigilia]] vagan **gigantes blancos** de silencio y Gnosis divina perdidos allí; hasta los Señores de las Pesadillas temen su salida.
 * **Cordillera de Umbranos (este, *Enkidah Thoth*):** «pared de la noche» repleta de **ejes de las sombras** *Vetala* que aún emiten oleadas de oscuridad.
 * **Río Feralgan** *(frontera con [[ygdramar|Ygdramar]])* y **Río Rogan** *(espina del **Laberinto de Ríos** de `~50` ríos conectados; refuerza la magia de agua)*.
-* **Mar Interior de Arabalaste** *(profundidad irregular, depredadores «reyes del mar»)*, **Cataratas de Patricio** *(`>700 m`, formadas por *Rah*, ocultan una ciudad **D'Anjayni** abandonada)* y **Lago Vetan** *(castillo cristalino del antiguo miembro de La Cofradía *Nozuel* en La Vigilia)*.
+* **Mar Interior de Arabalaste** (profundidad irregular, depredadores «reyes del mar»), **Cataratas de Patricio** (`>700 m`, formadas por *Rah*, ocultan una ciudad **D'Anjayni** abandonada) y **Lago Vetan** (castillo cristalino del antiguo miembro de La Cofradía *Nozuel* en La Vigilia).
 * **Hondonada Oscura:** oscurecida por un inmenso **árbol de Ghestal** subterráneo cuidado por gólems de madera *Duk'zarist*.
 
-## *La Voz de las Aguas* (*Gaïa Vol. II*, p. 44)
+## La Voz de las Aguas (Gaïa Vol. II, p. 44)
 
 Sociedad secreta de `6` líderes (`~50` agentes) forjada en tiempos de *Nyhakryenzarath* para proteger Arabal y a las criaturas aliadas de la Inquisición: **Ponthos** (alto elemental hijo de *Marid*, líder de facto), **archiduque Neil Reistain** (`Paladín oscuro Nv 6`, elige reyes y espías), **lady Yiselt Eliana** (`Novel Nv 3`, manipuladora e inestable), **Phrovion** (`Varuna` milenario representado por la niña médium *Amelia*), **general Romario Yescal** (`Maestro en armas Nv 7`, jefe militar) y **Patroclos Pertegaz** (`Novel Nv 4`, mayor flota mercante privada).
 
@@ -59,9 +59,11 @@ Sociedad secreta de `6` líderes (`~50` agentes) forjada en tiempos de *Nyhakrye
 * **Valefan *(`2.000+` hab., falso pozo curativo que ahora vuelve a despertar magia)* y Kuburan *(`5.000+` hab., aldea-cementerio protegida por espíritus familiares en La Vigilia)*.** *Otras poblaciones:* Mircea, Raduh, Sergiu, Violel, Dragomir, Fane, Lenuta, Tatiana, Sorina, Rusandra, Viorica, Crina, Nicoleta, Ankah, Illye, Aicaterin, Kamel.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Revuelta y tramas"}
-* **Revuelta en el oeste:** el caudillo **Edan Scifo** (`Paladín Nv 8`) lidera en secreto **Les Jaeger**, enviados por el Triunvirato de Azur para forzar al Rey de las Aguas a aliarse con [[matthew-gaul|Matthew Gaul]].
-* **La nueva isla:** una isla volcánica con ruinas pre-*Rah* emergió cerca de la costa; su primera expedición desapareció sin rastro.
-* **El jugador de Edén:** *Milen* fue incriminado en un incendio mortal por criminales ligados a *los Hijos del Dragón* tras aceptar un soborno.
+• **Revuelta en el oeste:** el caudillo **Edan Scifo** (`Paladín Nv 8`) lidera en secreto **Les Jaeger**, enviados por el Triunvirato de Azur para forzar al Rey de las Aguas a aliarse con [[matthew-gaul|Matthew Gaul]].
+
+• **La nueva isla:** una isla volcánica con ruinas pre-*Rah* emergió cerca de la costa; su primera expedición desapareció sin rastro.
+
+• **El jugador de Edén:** *Milen* fue incriminado en un incendio mortal por criminales ligados a *los Hijos del Dragón* tras aceptar un soborno.
 :::
 
 *Arquetipos (`Gaïa Vol. II`, pp. 46–47):* **Ciudadano medio** (`Novel Nv 0`), **Marinero** (`Novel Nv 1`, `Navegación 95`), **Capitán** (`Novel Nv 3`, `Navegación 120`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja `1–20`, Media `31–60`, Burgués `61–90`, Nobleza `91–100`, Alta nobleza `Priv.(1)`*).

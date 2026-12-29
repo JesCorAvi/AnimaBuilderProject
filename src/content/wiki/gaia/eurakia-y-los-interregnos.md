@@ -49,13 +49,13 @@ status: revisado
 lot: F
 ---
 
-## Eurakia — El Nuevo Continente (`pp. 014–115`)
+## Eurakia — El Nuevo Continente (pp. 014–115)
 
 Segundo continente de Gaïa (junto a las islas septentrionales de [[dafne|Dafne]] y [[bekent|Bekent]]). Reúne diez grandes territorios: [[manterra|Manterra]], [[corinia|Corinia]], [[arabal|Arabal]] (vinculada a *La Voz de las Aguas*), [[pristina|Pristina]] (Daimah procedentes de Varja, alterada por el vórtice de Arces), [[ygdramar|Ygdramar]] (23 Casas Nobles), [[elcia|Elcia]] (heredera del imperio sometido por los Duk'zarist), [[espheria|Espheria]] (fundada en `707`), [[itzi|Itzi]] (descendientes de Ilhuitemoc y contacto con los Primigenios), [[dafne|Dafne]], [[bekent|Bekent]] y las [[zonas-independientes-de-eurakia|Zonas Independientes de Eurakia]].
 
 *(Si buscas **Varja, Lannet, Shivat, Baho** o **Kushistán**, consulta [[alianza-azur-y-naciones-del-viejo-continente|Naciones del Viejo Continente]], procedentes de `Gaïa Vol. I`.)*
 
-## Los Interregnos dentro de La Barrera (`pp. 116–158`)
+## Los Interregnos dentro de La Barrera (pp. 116–158)
 
 Al crearse [[cosmologia-y-la-vigilia|La Barrera]] en el año `226`, menos del `2 %` del territorio mundial quedó atrapado en **burbujas estancas** independientes: los **Interregnos** (más de mil micro-espacios, una veintena conocidos y menos de diez relevantes).
 

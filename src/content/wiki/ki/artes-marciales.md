@@ -83,7 +83,7 @@ status: revisado
 lot: D
 ---
 
-## *Core Exxet* vs. *Dominus Exxet*: grados y combinación
+## Core Exxet vs. Dominus Exxet: grados y combinación
 
 - **Compatibilidad:** si no usas los grados de *Dominus*, el **Grado Avanzado** de cada Arte Marcial Básica equivale al estilo único de *Core Exxet* (p. 64).
 - **Qué SÍ se apila:** todas las ventajas especiales de distintos estilos (y de grados inferiores del mismo), **CM otorgado** (una única vez al comprar el grado, nunca por nivel) y bonos a **HA/HP/HE** (sometidos al **tope de `+50` innato** junto a tu categoría).
@@ -97,7 +97,7 @@ lot: D
 :::author-faq{id="faq-am-godhand-tkd"}:::
 :::author-faq{id="faq-am-cambio-clase"}:::
 
-## Catálogo en vivo (`combat_arts.json`)
+## Catálogo en vivo (combat_arts.json)
 
 *(Las 88 entradas completas por grado y sus prerrequisitos exactos se gestionan en la pestaña **Combate** de la ficha web.)*
 

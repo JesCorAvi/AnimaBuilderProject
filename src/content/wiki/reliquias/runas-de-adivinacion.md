@@ -30,7 +30,7 @@ Las **Runas de Adivinación** son un conjunto de pequeñas piedras grabadas desa
 - **Nivel de Poder:** `2` · **Fábula:** `120 / 180 / 240`.
 - **Lanzamiento de Runas** *(Ritual)*: exige un control de **Ocultismo contra `80`** y el **consentimiento expreso** del destinatario (el propio lanzador o un presente). Los efectos duran **una semana completa** y son inalterables hasta su fin: volver a lanzarlas no cambia el resultado.
 
-## Tabla de resultados (`1d10`)
+## Tabla de resultados (1d10)
 | `1d10` | Runa | Efecto durante una semana |
 | :---: | --- | --- |
 | `1` | **Salud** | `+2` a Regeneración, `+20` a `RE` y **`-10` al daño final** recibido de cualquier ataque. |

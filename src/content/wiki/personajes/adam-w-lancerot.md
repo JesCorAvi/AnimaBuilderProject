@@ -40,7 +40,7 @@ lot: E4B2
 - **Cinco años desaparecido:** se esfumó durante cinco años (etapa que él considera decisiva) y reapareció en Espheria como joven promesa política de la facción conservadora, enfrentándose públicamente a *Reah Eliot* para frenar —sin prohibir— la propagación sobrenatural (*Gaïa Vol. II*, p. 83; *El Círculo de Bardos*, L8110).
 - **Intermediario y «sumo sacerdote» de [[los-cinco|Los Cinco]]:** durante tres años movió en la sombra tratos para entidades desde Señores de las Pesadillas hasta deidades. Actualmente centraliza las operaciones de Los Cinco y **conoce la identidad de cuatro de sus cinco señores**, consciente de que lo destruirían si los abandonara (*Gaïa Vol. II*, pp. 83, 179).
 
-## Apariencia, personalidad y *Modus Operandi*
+## Apariencia, personalidad y Modus Operandi
 
 * **Aspecto:** atractivo, muy arreglado, con gafas por miopía congénita y característicos **guantes blancos** con los que juguetea al hablar.
 * **Carisma camaleónico:** político serio y afable en público; genio frío, encantador o aterrador en la sombra. Su magnetismo suele compararse con el de [[lucanor-giovanni|Lucanor Giovanni]] y [[matthew-gaul|Matthew Gaul]]. Afirma carecer de convicciones, honor, orgullo o lealtad y atribuye su supervivencia a *«la cobardía»*. Su único interés real es el conocimiento oculto —en particular qué separa realmente a un mortal de un dios— (*Gaïa Vol. II*, p. 83).

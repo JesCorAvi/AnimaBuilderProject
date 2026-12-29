@@ -98,7 +98,7 @@ Cuando `1d100 + Potencial` cae en un tramo en cursiva (*Fatiga X*), el poder no 
 
 Si la fatiga psíquica lleva tu Cansancio a **`0` o menos**: todos los poderes innatos se apagan de golpe y tiras **[[caracteristicas-y-resistencias|RP]] contra `100` (`+10` por cada punto negativo)**. Fallar te deja en **coma** tantos días como el nivel de fracaso; fallar por **más de `80` puntos** destruye la mente y causa la **muerte instantánea**.
 
-## Alcances de Proyección Psíquica y excepciones (*Recuadro XIV*)
+## Alcances de Proyección Psíquica y excepciones (Recuadro XIV)
 
 Fuera de combate o contra blancos inanimados, la Proyección Psíquica fija el alcance (`20` contacto hasta `440` `10 km` sin visión; ver *quickTable*). En **Telepatía** y **Sentiente**, el fallo en alcanzar el `10 %` no anula el efecto: concede **`+60` a la RP rival**.
 

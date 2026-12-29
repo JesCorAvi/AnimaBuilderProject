@@ -32,7 +32,7 @@ status: revisado
 lot: E2C
 ---
 
-## Panorama general y secuelas de *Upnapistim*
+## Panorama general y secuelas de Upnapistim
 
 En el centro del Viejo Continente se dispersan centenares de islas (`24` principales) formadas casi todas por el cataclismo de **Upnapistim** (la máquina de *Rah*), que hundió costas y desató tormentas por más de una década (*Gaïa Vol. I*, pp. 242–249). Oficialmente forman la *Coalición del Mar Interior* con [[tol-rauko|Tol Rauko]] como portavoz, aunque sin unidad real y con creciente piratería desde *Ojo del Huracán*.
 

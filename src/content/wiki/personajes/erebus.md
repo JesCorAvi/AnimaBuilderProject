@@ -37,7 +37,7 @@ lot: E4B2
 - **El miedo como motor:** caprichoso e impredecible —aunque fiel a extrañas reglas propias que jamás viola—, cree que el **miedo** es la emoción más primordial y el origen mismo de la existencia: quien no comprende el miedo no tiene futuro; quien lo domina tiene la creación a sus pies.
 - **Magia, sueños y la Vigilia:** venerado por diversas culturas como dios de la magia, las maravillas o los sueños; influye tanto en sueños como en pesadillas (con marcada predilección por las segundas).
 
-## Sincronización y dones emblemáticos de [[elan-y-dones|Elan]]
+## Sincronización y dones emblemáticos de Elan
 
 * **Quién sincroniza:** ocultistas, hechiceros, soñadores, poetas y quienes aprenden a dominar el miedo.
 * **Ganancia de Elan:** adentrarse en lo oculto (`+2`), maestría sobrenatural (`+3`), superar o fascinarse por el terror (`+2`/`+3`), vivir entre realidad y fantasía (`+2`), dominar sueños (`+2`). **Penalizadores:** carecer de sueños/deseos (`-3`), despreciar el progreso oculto (`-2`).

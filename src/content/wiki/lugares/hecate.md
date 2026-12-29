@@ -33,7 +33,7 @@ lot: E5F1
 - **Fortificación natural:** concentra la principal guarnición militar de Galgados (*Gaïa Vol. I*, p. 71) y sella cada extremo del paso con una **enorme puerta de metal**, resultando prácticamente impenetrable.
 - **Economía:** su sustento principal proviene de las centenares de minas excavadas en la roca, aunque en los últimos años ha florecido el comercio con todo viajero obligado a cruzarla.
 
-## Gobierno y la torre *Tarth Lömen*
+## Gobierno y la torre Tarth Lömen
 La señora actual es **Marina Daorland**, primogénita del difunto virrey Víctor Daorland; su hermano **Karlson** también reside en la ciudad en plena disputa sucesoria junto a *Frederic* (*Gaïa Vol. I*, pp. 71, 74). Marina habita en **Tarth Lömen**, una gran torre **Sylvain** de mármol blanco decorada con gárgolas en forma de paloma y coronada por una cúpula con la estatua de una mujer alzando los brazos al cielo (de parecido notable con la *Torre de los Vientos*).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}

@@ -70,8 +70,9 @@ Próspero Reino Santo arrasado por *Rah* y reorganizado por *Zhorne* en el **`23
 * **Puerto de Ripia *(`46.000+` hab.)*:** principal puerto, bullicioso y lleno de carteristas y almacenes de [[sol-negro|Sol Negro]]. Gobernado por **Gido Másimo** (`Guerrero Acróbata Nv 6`, estrella mundial de *Edén*). *Otras poblaciones:* Enna, Ciavolo, Musevera.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas activas en Bellafonte"}
-* **La inundación:** la Inquisición (`Dino Macrio`, `Guerrero Acróbata Nv 5`) tortura en Ascani a *Cicada*, hermana *D'Anjayni* de **Humberto «Sinrostro» Prino**. Él compró pólvora en *Americh* para **volar la presa del río Bellio** e inundar la ciudad dejando pruebas falsas que incriminen al Imperio.
-* **Mercader de Fe:** los estafadores **Dunaz** (`Novel Nv 2`) y **Culer** (`Ladrón Nv 1`) venden falsas reliquias sagradas (*dedo de Iscariote*, *cráneo de Judiel*) por los *Llanos Santos*.
+• **La inundación:** la Inquisición (`Dino Macrio`, `Guerrero Acróbata Nv 5`) tortura en Ascani a *Cicada*, hermana *D'Anjayni* de **Humberto «Sinrostro» Prino**. Él compró pólvora en *Americh* para **volar la presa del río Bellio** e inundar la ciudad dejando pruebas falsas que incriminen al Imperio.
+
+• **Mercader de Fe:** los estafadores **Dunaz** (`Novel Nv 2`) y **Culer** (`Ladrón Nv 1`) venden falsas reliquias sagradas (*dedo de Iscariote*, *cráneo de Judiel*) por los *Llanos Santos*.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, pp. 108–109):* *Templario de la Fuente / Orden Sagrada* (`Maestro en Armas Nv 2`), *Templario del Corazón de Cristo* (`Tao Nv 3`, *Moai Thai / Sambo / Tae Kwon Do*), *Orden de la Cruz* (`Maestro en Armas Nv 2`), *Hermanos de la Alianza* (`Guerrero Nv 2`). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (`1–20` baja, `21–80` media, `81–100` nobleza, `Priv.` alta nobleza).

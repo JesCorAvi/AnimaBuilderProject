@@ -88,15 +88,15 @@ En solo **cinco años** en el cargo se ha consolidado como el Alto Inquisidor m�
 * **«La voz de Dios»:** cree firmemente ser el instrumento destinado a salvar Gaïa; para él, *Dios, Beryls* o *C'iel* son solo nombres distintos de la fuerza que representa. Aunque posee un considerable número de **[[logias-perdidas|Logias Perdidas]]**, las desprecia por considerarlas trastos terrenales frente a los poderes superiores (*DP*, p. 14).
 * **Prioridad inmediata:** la debilidad temporal de la Iglesia y los informes del *Decimotercer Cardenal* sobre fuerzas ocultas conspirando contra el Círculo de Cardenales lo han llevado a entrar en actividad para restaurar el orden antes de acometer sus verdaderos planes.
 
-## Poderes, *Jared Apocrytus* y equipamiento
+## Poderes, Jared Apocrytus y equipamiento
 
-### *Elegido de la Luz* (modificador de nivel `+3`)
+### Elegido de la Luz (modificador de nivel +3)
 
 * **Naturaleza Luminosa:** afinidad absoluta a la Luz como elemental superior. Todo ser luminoso bajo o intermedio lo reconoce como superior jerárquico (requiere `RM` o `RP 120` para negarse a una orden directa). Reduce a la **mitad** todo daño basado en Luz salvo ataques de `Gnosis 35+` (*DP*, p. 13).
 * **Exterminador de Dioses:** **`+50` al daño** físico o mágico contra criaturas con `Natura > 10` o `Gnosis > 20`.
 * **Alas de Serafín:** despliega alas de luz con **`Vuelo 12`** durante **`5 asaltos`** (tiempo de recarga: **`1 minuto`**).
 
-### *Jared Apocrytus* y *Alas de Azrael*
+### Jared Apocrytus y Alas de Azrael
 
 * **[[jared-apocrytus|Jared Apocrytus]]** (*Espada Bastarda `+20`*, mandoble cruciforme forjado con sangre del Mesías para el Apóstol Jared; *Prometheus Exxet*, p. 96): Romeo ni siquiera la desenfunda habitualmente, haciéndola flotar mediante *Mundus* (`HA/HD 275`, daño `160`, `T 95`, `PM 230`, `ACT 100`). Solo ha sido desenvainada dos veces en toda la historia. Suma `+20` a `PM/PP`, posee naturaleza sagrada/Luz, dotes *Estigma* y *Calibrada*, *Control del Entorno* envainada (`50 m`: Telekinesis `25 kg`, Desviar proyectiles, Luminosidad, Inmunidad Ambiental, Impacto invisible `FUE 8 / daño 20`), *Uso con Mundus* (`+20` daño y `2` usos/asalto), `+10 ACT`, `+2` Acumulaciones *POD/VOL*, *Exterminadora de Dioses* (`+100` daño vs `Gnosis 25–30`, **`+250` vs `Gnosis 35+`**) y *Anulador Divino* (inmune a capacidades divinas de `Gnosis 25–40`).
 * **Alas de Azrael (Semicompleta `+15`):** `FIL–PEN 7, CAL 5, ELE 3, FRI/ENE 4` (*Llevar Armadura 75*).

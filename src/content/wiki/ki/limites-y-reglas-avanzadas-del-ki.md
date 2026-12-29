@@ -68,7 +68,7 @@ status: revisado
 lot: D
 ---
 
-## Ventajas exclusivas de *Dominus Exxet* (p. 016)
+## Ventajas exclusivas de Dominus Exxet (p. 016)
 
 - **Acumulación Plena (`2 PC`):** nunca divides tus acumulaciones por actuar o defenderte.
 - **Acumulación de Ki Incrementada (`1 / 2 PC`):** `+1` / `+2` a todas las acumulaciones si **solo** acumulas ese asalto (no combina con *Acumulación Plena*).
@@ -79,7 +79,7 @@ lot: D
 
 Ver [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]].
 
-## Sellos de Invocación por Ki (*Dominus*, pp. 106–107)
+## Sellos de Invocación por Ki (Dominus, pp. 106–107)
 
 Alternativa oriental a la [[convocacion-y-pactos|Convocatoria mística]] sin necesidad de *Convocar/Controlar/Atar/Desconvocar*. Existen **5 elementos**: *Aire* (primavera/este), *Agua* (invierno/norte), *Fuego* (verano/sur), *Metal* (otoño/oeste) y *Tierra/Madera* (cambio de estaciones/centro).
 
@@ -87,7 +87,7 @@ Alternativa oriental a la [[convocacion-y-pactos|Convocatoria mística]] sin nec
 - **Ejecución:** acción **activa** (turno `+20`). Debes declarar la criatura al iniciar la acumulación; cada turno que retrases activarla pierdes `1 Ki` por sello.
 - **Tabla 25 (Fracasos al invocar):** `0 a -20` pierde Ki de sellos; `-21 a -50` además rompe el pacto de sangre con la criatura; `-50 a -100` pierde `×2 Ki` y `½` Cansancio; `≤ -101` inconsciente y pierde todo el Ki.
 
-## Reglas avanzadas de combate (*Dominus*, Cap. 2)
+## Reglas avanzadas de combate (Dominus, Cap. 2)
 
 El Capítulo 2 de *Dominus Exxet* amplía el combate básico con **Percepción expandida**, **Acumulación de proyectiles** (ver *Tabla de Acumulación de Proyectiles* en [[modulos-y-tablas-de-combate|Módulos y Tablas de Combate]]), **Pantalla de proyectiles**, **Prever sorpresa**, **Maniobras maestras** e impactos sobre el entorno/terremotos. Ver también [[combate-a-distancia|Combate a Distancia]], [[modificadores-de-situacion|Modificadores de Situación]] y [[iniciativa|Iniciativa]].
 

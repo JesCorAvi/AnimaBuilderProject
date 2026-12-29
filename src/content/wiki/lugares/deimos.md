@@ -30,10 +30,10 @@ lot: E5F2
 ## Gobierno
 La dirige un consejo de **veintidós Señores Comerciales**, presidido por **[[ilumina|Ilumina]]**. Gran parte de sus miembros pertenecen a **[[sol-negro|Sol Negro]]**, **[[samael|Samael]]** o las Órdenes de **[[orden-de-yehudah|Yehudah]]** y **[[orden-de-magus|Magus]]**.
 
-## El *Torneo de los Señores de la Lucha*
+## El Torneo de los Señores de la Lucha
 Competición anual celebrada en un inmenso estadio (usado el resto del año para combates menores). A diferencia del *Tao Zan* o el *Maisen*, permite usar **abiertamente cualquier poder sobrenatural**. Inscribirse cuesta **`1.000` Escudos de Oro** u ofrecerse en prenda: los perdedores insolventes deben servir a los señores de la ciudad durante **un año entero** como guardias, mercenarios o sirvientes (*Gaïa Vol. I*, p. 277).
 
-## La prisión de Noah y los *Caballeros de Ilumina*
+## La prisión de Noah y los Caballeros de Ilumina
 :::callout{variant="aviso" title="Solo Director de Juego"}
 **Origen real:** tras la prohibición de [[cosmologia-y-la-vigilia|C'iel y Gaira]], la doncella elemental **Ilumina** (*Elhaym* de Noah) y **Araxiel** (agente de Azrael) se enamoraron combatiendo a *Zemial* y mezclaron sus esencias. Noah condenó a Araxiel a una **prisión plana invertida de `99` pisos** sellada contra entes divinos y sobrenaturales (**solo mortales pueden entrar**), dejando a Ilumina maldita a oír eternamente sus gritos (*Gaïa Vol. I*, p. 276).
 - **Entrada:** se halla bajo el **Castillo de Kalifax** (acceso exclusivo de Ilumina). Ninguna expedición ha superado el **piso `42`**.

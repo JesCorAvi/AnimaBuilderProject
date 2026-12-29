@@ -27,7 +27,7 @@ lot: E5F2
 
 **Albídion** (*Metrópolis, `185.000+` habitantes*) es la capital sagrada de [[el-dominio|El Dominio]] y el corazón espiritual y político de la **[[iglesia-de-abel|Iglesia cristiana]]** (*Gaïa Vol. I*, pp. 163, 165). Erigida sobre las ruinas de **Netzah** —el primer pueblo donde apareció el Mesías— y destruida por completo en [[la-guerra-de-dios|la Guerra de Dios]], fue reconstruida hacia el año **`235`** por sacerdotes y peregrinos hasta convertirse en sede oficial en el **`250`** bajo el Sumo Arzobispo *Jud*.
 
-## Planta en cruz y *El Santuario*
+## Planta en cruz y El Santuario
 - **Cuatro distritos:** la urbe tiene planta de **cruz**, dividida en los barrios de **Gabriel, Mikael, Uriel y Rafael** (por los cuatro arcángeles que custodian los puntos cardinales), combinando mansiones ornamentadas con ángeles y humildes casas de barro. La Inquisición borró siglos atrás todo vestigio de otras culturas y etnias.
 - **El Santuario:** núcleo central amurallado formado por una enrevesada red de catedrales unidas por pasajes elevados. Solo acceden miembros de la Iglesia o personas con permiso especial; dos veces al año abre sus puertas para la **Ceremonia del Nacimiento** y la **Ascensión de Cristo**. Aloja:
   - **Catedral de la Liturgia:** la mayor edificación cristiana de Gaïa.

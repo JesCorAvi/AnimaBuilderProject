@@ -98,7 +98,7 @@ Una Sheele **no usa PD** ni tiene fichas convencionales (comparte **Resistencias
 :::author-faq{id="faq-shl-defensa-contra"}:::
 :::author-faq{id="faq-shl-multiples-y-esencia"}:::
 
-## Catálogo en vivo (`sheele.json`)
+## Catálogo en vivo (sheele.json)
 
 :::catalog{type="sheele-types" title="Los 8 tipos oficiales de Sheele y sus atributos base" limit="10"}:::
 :::catalog{type="sheele-types" filter="escala" title="Tabla 14: Potenciación Mística por habilidad Controlar" limit="12"}:::

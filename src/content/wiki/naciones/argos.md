@@ -63,8 +63,9 @@ Monarquía feudal supervisada por canónigos bajo el rey **Guillermo Andreas II 
 * **Cerezomuerto *(`500+` hab.)*:** principal foco hereje de Argos. Gobernado por **Ágata** (`Convocadora Nv 6`, seguidora eterna de [[abbadon|Abbadon Shajad]]), quien logró cosechas prodigiosas, llevó a los vecinos a quemar al párroco y exige sacrificios humanos mensuales en luna nueva (entrenando a sus sucesores *Bernardo*, *Amador* e *Ignacio*). *Otras poblaciones:* Las Torres, Valentia, San Lorenzo, Ribera.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Argos"}
-* **El fin de un símbolo:** el convocador de Yehudah **Asad Ad Arauk** (`Nv 6`) invocará un *Djinn* menor para robar la espada del Mesías en Ilion y precipitar la guerra; quienes intervengan con poderes serán acusados del robo salvo que persigan a Asad y la recuperen.
-* **La loca Noelia:** la «iluminada» *Noelia* (`Ladrona Nv 2`) construye un barco en el desierto de la Marca Gris y pide traer tablones desde *Llanoverde*. En realidad es contrabandista y la madera va rellena de la droga alucinógena **Savia de Ramalen**.
+• **El fin de un símbolo:** el convocador de Yehudah **Asad Ad Arauk** (`Nv 6`) invocará un *Djinn* menor para robar la espada del Mesías en Ilion y precipitar la guerra; quienes intervengan con poderes serán acusados del robo salvo que persigan a Asad y la recuperen.
+
+• **La loca Noelia:** la «iluminada» *Noelia* (`Ladrona Nv 2`) construye un barco en el desierto de la Marca Gris y pide traer tablones desde *Llanoverde*. En realidad es contrabandista y la madera va rellena de la droga alucinógena **Savia de Ramalen**.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 175):* **Cruzado / Cruzado de la Cruz Blanca** (`Maestro en armas Nv 3`, `PV 155`, `Semicompleta/Completo abierto`, `HA/HP 120`, *Espada larga/bastarda*, *Tabla Caballero*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Baja/Media*, *Nobleza*).
