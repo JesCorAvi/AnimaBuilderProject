@@ -1,21 +1,23 @@
 ---
 slug: el-bosque-blanco
 title: "El Bosque Blanco"
-aliases: ["El Bosque Blanco"]
+aliases: ["El Bosque Blanco", "Bosque Blanco", "Qualdem"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "El Bosque Blanco (Accidentes geográficos relevantes). Este pequeño bosque de árboles albinos, llamados qualdem, es un viejo reducto de los escasos pobladores Sylvain que en el pasado habitaron en la región."
+tldr: "Pequeño bosque sylvain de árboles albinos qualdem en Kanon, consagrado a Rafael y custodiado por la Orden del Cielo como fuente controlada para los Sy'luen."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kanon"
+  afiliacion: "Imperio de Abel / Orden del Cielo"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "86"
     section: "El Bosque Blanco"
-  terminosClave: ["El Bosque Blanco", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["El Bosque Blanco", "Qualdem", "Kanon", "Sylvain", "Rafael", "Sy'luen", "Orden del Cielo"]
 references:
   - book: "Gaïa Vol. I"
     pages: "86"
@@ -24,8 +26,6 @@ status: revisado
 lot: G7C
 ---
 
-**El Bosque Blanco** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 86).
+**El Bosque Blanco** es un antiguo reducto sylvain en [[kanon|Kanon]] compuesto por árboles albinos llamados **qualdem** y consagrado a la Beryl [[rafael|Rafael]], imbuido de intensa presencia luminosa.
 
-Este pequeño bosque de árboles albinos, llamados qualdem, es un viejo reducto de los escasos pobladores Sylvain que en el pasado habitaron en la región.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+De sus troncos milenarios procede la madera empleada para construir los **Sy'luen**, cuya tala anual está estrictamente limitada. Considerado tesoro imperial, lo protege un pequeño destacamento de la [[orden-del-cielo|Orden del Cielo]].

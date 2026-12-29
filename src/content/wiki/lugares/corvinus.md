@@ -1,21 +1,23 @@
 ---
 slug: corvinus
 title: "Corvinus"
-aliases: ["Corvinus"]
+aliases: ["Corvinus", "Isla de Corvinus", "Marqués de Cavalcanti"]
 namespace: lore
 category: lugares
 bookTheme: elan
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Corvinus (Islas del Mar Interior). o núcleos urbanos tan avanzados como Paradis Paradis. Buscando una mayor influencia en las islas, desde hace años la Iglesia ha enviado a sacerdotes para asegurar la fe de…"
+tldr: "Pequeña isla gabrielense del Mar Interior (200+ hab.), antigua prisión de Seline Luna bajo el renegado Galael; hoy prospera bajo su tutela secreta y la ayuda de Catherine Absolon."
 infobox:
-  tipo: "Islas del Mar Interior"
+  tipo: "Isla"
   subsistema: "Gaïa Vol. I"
+  bloque: "Mar Interior / Gabriel"
+  afiliacion: "Gabriel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "241"
     section: "Corvinus"
-  terminosClave: ["Corvinus", "Islas del Mar Interior", "Gaïa Vol. I"]
+  terminosClave: ["Corvinus", "Gabriel", "Seline Luna", "Galael", "Malekith", "La Dama", "Catherine Absolon"]
 references:
   - book: "Gaïa Vol. I"
     pages: "241"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7B
 ---
 
-**Corvinus** (*Islas del Mar Interior*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 241).
+**Corvinus** es una pequeña isla del [[el-mar-interior|Mar Interior]] dependiente de [[gabriel|Gabriel]] (**200+ habitantes**), formada por el pueblo homónimo (**150+ hab.**) y unas cuantas granjas dispersas. Pese a su calma actual, vivió recientemente una época turbulenta.
 
-o núcleos urbanos tan avanzados como Paradis Paradis. Buscando una mayor influencia en las islas, desde hace años la Iglesia ha enviado a sacerdotes para asegurar la fe de sus habitantes, por lo que la religión…
+## La prisión de Seline Luna
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Durante una década, la isla sirvió de cárcel para la Señora de las Pesadillas [[seline-luna|Seline Luna]], atrapada en una catedral duk'zarist abandonada por **Galael**, un siervo renegado de [[malekith|Malekith]], Príncipe de los Cuervos. Adoptando apariencia humana como el **Marqués de Cavalcanti**, Galael gobernó Corvinus mientras drenaba el poder de su prisionera para arrastrar sus dominios a la Vigilia oscura. Hace algo más de **dos meses**, supervivientes del zepelín gabrielense desaparecido *La Dama* destruyeron a Galael y liberaron la isla.
+
+## Guardiana tenebrosa
+
+Libre ya para moverse por el mundo, [[seline-luna|Seline Luna]] ha convertido la catedral en su residencia temporal y regresa allí tras cada viaje por la Vigilia. Encariñada con los vecinos —y en especial con la joven bruja [[catherine-absolon|Catherine Absolon]] (*Hechicera Nv 3, ♀*), que ayudó a liberarla—, actúa como guardiana secreta de Corvinus, cuya prosperidad crece desde entonces a pasos agigantados.

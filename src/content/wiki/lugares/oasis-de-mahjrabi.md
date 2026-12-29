@@ -1,21 +1,23 @@
 ---
 slug: oasis-de-mahjrabi
 title: "Oasis de Mahjrabi"
-aliases: ["Oasis de Mahjrabi"]
+aliases: ["Oasis de Mahjrabi", "Mahjrabi"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Oasis de Mahjrabi (Lugares de interés). (Lugar, sin habitantes conocidos). Este pequeño pero fértil oasis apenas goza de una estrecha laguna, rodeada por varias decenas de árboles."
+tldr: "Pequeño y fértil oasis deshabitado de Salazar rodeado de dos colinas rocosas: coto de emboscadas del clan Harumai, que suele envenenar sus aguas."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Oasis"
   subsistema: "Gaïa Vol. I"
+  bloque: "Salazar"
+  estado: "Sin habitantes conocidos (trampa habitual)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "192"
     section: "Oasis de Mahjrabi"
-  terminosClave: ["Oasis de Mahjrabi", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Oasis de Mahjrabi", "Salazar", "Harumai"]
 references:
   - book: "Gaïa Vol. I"
     pages: "192"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7F
 ---
 
-**Oasis de Mahjrabi** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 192).
+A pesar de su estrecha laguna, sombra fresca y abundantes frutales, el **Oasis de Mahjrabi** ([[salazar|Salazar]]) permanece casi siempre vacío y sin rastros de campamentos.
 
-(Lugar, sin habitantes conocidos). Este pequeño pero fértil oasis apenas goza de una estrecha laguna, rodeada por varias decenas de árboles.
+## Emboscada Harumai
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Encajado entre dos elevaciones rocosas idóneas para emboscadas, es uno de los cotos de caza favoritos del temible decimotercer clan, los **Harumai**, quienes suelen **envenenar el agua** para debilitar a sus presas antes del ataque. Los clanes locales solo se detienen unas horas bajo estrecha vigilancia; los viajeros extranjeros que desconocen el peligro a menudo lo pagan con la vida.

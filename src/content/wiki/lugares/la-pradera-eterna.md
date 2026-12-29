@@ -1,21 +1,22 @@
 ---
 slug: la-pradera-eterna
 title: "La Pradera Eterna"
-aliases: ["La Pradera Eterna"]
+aliases: ["La Pradera Eterna", "Pradera Eterna"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "La Pradera Eterna (Accidentes geográficos relevantes). Toda la zona central de Abel se encuentra compuesta por una inmensa llanura verde que se extiende hasta donde alcanza la vista."
+tldr: "Vasta llanura verde central de Abel salpicada de pilares metálicos y de mármol de Sólomon, con Arkángel alzándose en su corazón."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Abel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "42"
     section: "La Pradera Eterna"
-  terminosClave: ["La Pradera Eterna", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["La Pradera Eterna", "Abel", "Arkángel", "Sólomon"]
 references:
   - book: "Gaïa Vol. I"
     pages: "42"
@@ -24,8 +25,4 @@ status: revisado
 lot: G7D
 ---
 
-**La Pradera Eterna** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 42).
-
-Toda la zona central de Abel se encuentra compuesta por una inmensa llanura verde que se extiende hasta donde alcanza la vista.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+**La Pradera Eterna** abarca toda la región central de [[abel|Abel]]: una inmensa llanura fértil con decenas de aldeas, pequeñas ciudades, lagos y bosquecillos poco densos. A lo largo de su extensión se reparten —separados varios kilómetros entre sí— enormes pilares de metal y mármol heredados del imperio de **Sólomon**. En su centro se levanta [[arkangel|Arkángel]].

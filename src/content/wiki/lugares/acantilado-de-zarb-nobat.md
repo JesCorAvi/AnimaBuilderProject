@@ -1,21 +1,22 @@
 ---
 slug: acantilado-de-zarb-nobat
 title: "Acantilado de Zarb Nobat"
-aliases: ["Acantilado de Zarb Nobat"]
+aliases: ["Acantilado de Zarb Nobat", "Zarb Nobat"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Acantilado de Zarb Nobat (Accidentes geográficos relevantes). La región oriental de las Montañas de Dahabu es un acantilado cortado directamente sobre el mar, de casi sesenta metros de altura."
+tldr: "Acantilado serpenteante de casi 60 m sobre arrecifes batidos por el oleaje al este de las Montañas de Dahabu (Nanwe), considerado por las tribus locales el fin del mundo."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Nanwe"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "197"
     section: "Acantilado de Zarb Nobat"
-  terminosClave: ["Acantilado de Zarb Nobat", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Acantilado de Zarb Nobat", "Montañas de Dahabu", "Nanwe"]
 references:
   - book: "Gaïa Vol. I"
     pages: "197"
@@ -24,8 +25,4 @@ status: revisado
 lot: G7A
 ---
 
-**Acantilado de Zarb Nobat** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 197).
-
-La región oriental de las Montañas de Dahabu es un acantilado cortado directamente sobre el mar, de casi sesenta metros de altura.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El **Acantilado de Zarb Nobat** forma la vertiente oriental de las [[montanas-de-dahabu|Montañas de Dahabu]] ([[nanwe|Nanwe]]): un paredón de casi **sesenta metros** cortado a pico sobre arrecifes azotados por el oleaje que serpentea kilómetros antes de descender suavemente. La mayoría de las tribus cercanas cree que marca el fin del mundo, más allá del cual solo existe un vacío eterno.

@@ -1,21 +1,23 @@
 ---
 slug: el-nido
 title: "El Nido"
-aliases: ["El Nido"]
+aliases: ["El Nido", "T'arazza"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "El Nido (Lugares de interés). (Paraje natural, sin habitantes conocidos). Uno de los sitios más peligrosos del Yermo de Natara es lo que los nómadas llaman «El Nido», una gran montaña con forma de caracola,…"
+tldr: "Montaña hueca en forma de caracola en el Yermo de Natara plagada de insectos gigantes; según la leyenda, obedece a la semi-humana reina T'arazza dormida en su corazón."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Paraje natural"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kushistán"
+  estado: "Sin habitantes humanos conocidos"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "180"
     section: "El Nido"
-  terminosClave: ["El Nido", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["El Nido", "Yermo de Natara", "Kushistán", "Insectos gigantes", "T'arazza"]
 references:
   - book: "Gaïa Vol. I"
     pages: "180"
@@ -24,8 +26,10 @@ status: revisado
 lot: G7C
 ---
 
-**El Nido** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 180).
+**El Nido** figura entre los enclaves más peligrosos del [[yermo-de-natara|Yermo de Natara]] ([[kushistan|Kushistán]]): una gran montaña en forma de caracola perforada por grutas interconectadas.
 
-(Paraje natural, sin habitantes conocidos). Uno de los sitios más peligrosos del Yermo de Natara es lo que los nómadas llaman «El Nido», una gran montaña con forma de caracola, horadada por grutas interconectadas.
+## Enjambre y la Reina
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Alberga un incalculable enjambre de **insectos gigantes**, semejantes a hormigas rojas de distintas castas y tamaños —algunos tan grandes como un caballo—, que salen a cazar de noche. Su comportamiento oscila de forma desconcertante entre el caos y la coordinación perfecta.
+
+Una antigua leyenda poco creída sostiene que en las profundidades duerme una Reina mitad humana y mitad insecto llamada **T'arazza**, capaz de controlar a toda la colonia y custodiada por sus pretorianos dentro de una cámara secreta en el corazón del complejo.

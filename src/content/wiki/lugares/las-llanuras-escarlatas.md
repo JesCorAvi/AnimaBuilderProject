@@ -1,21 +1,22 @@
 ---
 slug: las-llanuras-escarlatas
 title: "Las llanuras escarlatas"
-aliases: ["Las llanuras escarlatas"]
+aliases: ["Las llanuras escarlatas", "Llanuras escarlatas"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Las llanuras escarlatas (Accidentes geográficos relevantes). La zona occidental del principado es una gran llanura de rica vegetación."
+tldr: "Fértil llanura occidental de Togarini llena de vida y caminos pavimentados; su nombre proviene del tono rojizo que toma su flora al atardecer, no de antiguas matanzas."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Togarini"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "93"
     section: "Las llanuras escarlatas"
-  terminosClave: ["Las llanuras escarlatas", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Las llanuras escarlatas", "Togarini"]
 references:
   - book: "Gaïa Vol. I"
     pages: "93"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7E
 ---
 
-**Las llanuras escarlatas** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 93).
+**Las llanuras escarlatas** ocupan el occidente de [[togarini|Togarini]] con una vasta extensión fértil y próspera, salpicada de pueblos grandes, alguna ciudad y varios caminos pavimentados.
 
-La zona occidental del principado es una gran llanura de rica vegetación.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Aunque la leyenda atribuye su nombre a la sangre derramada allí en el pasado, el verdadero origen es la hermosa tonalidad rojiza que adquiere toda la flora durante la puesta de sol.

@@ -1,21 +1,23 @@
 ---
 slug: valle-de-adalia
 title: "Valle de Adalia"
-aliases: ["Valle de Adalia"]
+aliases: ["Valle de Adalia", "Adalia"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Valle de Adalia (Lugares de interés). (Ciudad fantasma, sin habitantes). Otrora un floreciente y tranquilo valle densamente poblado, tras el levantamiento militar de sus habitantes que tuvo lugar tres…"
+tldr: "Antiguo valle floreciente de Galgados abandonado hace tres siglos tras un alzamiento militar; vedado por Tol Rauko y ligado a suicidios y episodios de locura homicida."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad fantasma"
   subsistema: "Gaïa Vol. I"
+  bloque: "Galgados"
+  estado: "Clausurado por Tol Rauko / sin habitantes"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "76"
     section: "Valle de Adalia"
-  terminosClave: ["Valle de Adalia", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Valle de Adalia", "Galgados", "Tol Rauko"]
 references:
   - book: "Gaïa Vol. I"
     pages: "76"
@@ -24,8 +26,6 @@ status: revisado
 lot: G7G
 ---
 
-**Valle de Adalia** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 76).
+Antaño próspero y densamente poblado, el **Valle de Adalia** ([[galgados|Galgados]]) quedó desierto hace tres siglos tras un levantamiento militar de sus habitantes, dejando sus edificios derrumbándose en ruinas fantasmales.
 
-(Ciudad fantasma, sin habitantes). Otrora un floreciente y tranquilo valle densamente poblado, tras el levantamiento militar de sus habitantes que tuvo lugar tres siglos antes, la ciudad y sus alrededores han quedado…
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Cuando un grupo de nómadas intentó repoblarlo décadas atrás, los templarios de [[tol-rauko|Tol Rauko]] intervinieron por la fuerza y prohibieron el acceso. Desde entonces, la mayoría de los pocos que han osado entrar acabaron **suicidándose** o convertidos en peligrosos psicópatas asesinos.

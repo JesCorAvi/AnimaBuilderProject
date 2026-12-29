@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque Alegre (Accidentes geográficos relevantes). De manera muy distinta a lo que su nombre sugiere, Bosque Alegre es una oscura masa de árboles que muchos contrabandistas y ladrones emplean como almacén…"
+tldr: "Oscura foresta de Dwänholf usada por contrabandistas para ocultar mercancías robadas en Phaion; oculta ruinas no humanas selladas y vigiladas por Tol Rauko."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Dwänholf"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "142"
     section: "Bosque Alegre"
-  terminosClave: ["Bosque Alegre", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque Alegre", "Dwänholf", "Phaion", "Costa de Pelegrí", "Tol Rauko"]
 references:
   - book: "Gaïa Vol. I"
     pages: "142"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque Alegre** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 142).
+Contrariamente a su nombre, **Bosque Alegre** es una oscura arboleda de [[dwanholf|Dwänholf]] empleada por ladrones y contrabandistas como depósito temporal para bienes sustraídos en [[phaion-eien-seimon|Phaion]], haciendo arriesgado internarse sin precaución.
 
-De manera muy distinta a lo que su nombre sugiere, Bosque Alegre es una oscura masa de árboles que muchos contrabandistas y ladrones emplean como almacén temporal para las mercancías que se sustraen de Phaion.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+En sus zonas más profundas existirían ruinas no humanas de la era de esplendor de la [[costa-de-pelegri|Costa de Pelegrí]]; el enclave permanece sellado por [[tol-rauko|Tol Rauko]], que mantiene una pequeña guarnición para impedir saqueos.

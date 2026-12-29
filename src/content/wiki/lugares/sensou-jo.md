@@ -1,21 +1,23 @@
 ---
 slug: sensou-jo
 title: "Sensou-jo"
-aliases: ["Sensou-jo"]
+aliases: ["Sensou-jo", "Castillo de la Guerra"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Sensou-jo (Lugares de interés). (Fortificación, 16.000+ habitantes). El Castillo de la Guerra es una fortificación que sirve de residencia al Shogun de Lannet, la máxima autoridad militar del país, y…"
+tldr: "Castillo de la Guerra en Lannet (16.000+ hab.), residencia del shogun Shin Kagutsuchi, enfrentado en secreto al emperador Akira y envuelto en un romance prohibido con Kikyo Takahime."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Fortaleza"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lannet"
+  lider: "Shogun Shin Kagutsuchi"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "228"
     section: "Sensou-jo"
-  terminosClave: ["Sensou-jo", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Sensou-jo", "Castillo de la Guerra", "Lannet", "Shin Kagutsuchi", "Emperador Akira", "Kikyo Takahime", "Sacerdotisas del Espejo"]
 references:
   - book: "Gaïa Vol. I"
     pages: "228"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7G
 ---
 
-**Sensou-jo** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 228).
+**Sensou-jo**, el **Castillo de la Guerra** (**16.000+ habitantes**), es la fortaleza que sirve de residencia al **Shogun de [[lannet|Lannet]]**, máxima autoridad militar y gobernador efectivo de amplias regiones. Entre sus muros se congregan y entrenan incontables guerreros listos para partir allá donde los envíe su señor.
 
-(Fortificación, 16.000+ habitantes). El Castillo de la Guerra es una fortificación que sirve de residencia al Shogun de Lannet, la máxima autoridad militar del país, y gobernador en la práctica de muchas regiones.
+## Tensión política y romance prohibido
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El actual shogun, [[shin-kagutsuchi|Shin Kagutsuchi]] (*Tecnicista Nv 9, ♂*), está próximo a cumplir treinta años y ha demostrado su talento en decenas de ocasiones. Enemistado por razones desconocidas con el [[akira-tachibana-no-mikoto|Emperador Akira]] —antes estrecho amigo suyo—, busca relegarlo a un papel secundario mediante campañas mutuas de descrédito por el favor de las grandes casas.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Shin mantiene un romance secreto completamente prohibido con [[kikyo-takahime|Kikyo Takahime]], una de las principales **Sacerdotisas del Espejo**; de hacerse público, podría significar su ruina definitiva.
+:::

@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Oasis de las Aves (Lugares de interés). (Lugar, número de habitantes variable). Este oasis es el mayor de todos cuantos se encuentran en el desierto de Salazar, capaz incluso de saciar a más de una tribu a…"
+tldr: "Mayor oasis de Salazar, gobernado por turnos entre tribus tras años de disputas; célebre por las plumas de sus pájaros blancos, muy cotizadas entre la nobleza de Gabriel."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Oasis"
   subsistema: "Gaïa Vol. I"
+  bloque: "Salazar"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "192"
     section: "Oasis de las Aves"
-  terminosClave: ["Oasis de las Aves", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Oasis de las Aves", "Salazar", "Tribus nómadas", "Gabriel"]
 references:
   - book: "Gaïa Vol. I"
     pages: "192"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7F
 ---
 
-**Oasis de las Aves** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 192).
+El **Oasis de las Aves** es el mayor de los oasis del desierto de [[salazar|Salazar]], capaz de abastecer a más de una tribu simultáneamente. Siempre concurrido por los nómadas, tras incontables luchas por dominarlo las tribus acordaron décadas atrás **turnarse su control** durante periodos establecidos.
 
-(Lugar, número de habitantes variable). Este oasis es el mayor de todos cuantos se encuentran en el desierto de Salazar, capaz incluso de saciar a más de una tribu a la vez.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Un gran lago rodeado de árboles da cobijo a los **pájaros blancos** que bautizan el lugar; sus plumas alcanzan precios altísimos entre la nobleza occidental, especialmente para adornar los sombreros de las damas de [[gabriel|Gabriel]].
