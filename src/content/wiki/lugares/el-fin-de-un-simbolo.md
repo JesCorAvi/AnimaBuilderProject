@@ -1,31 +1,32 @@
 ---
 slug: el-fin-de-un-simbolo
-title: "El fin de un símbolo"
-aliases: ["El fin de un símbolo"]
+title: "El fin de un símbolo (Asad Ad Arauk)"
+aliases: ["El fin de un símbolo", "Asad Ad Arauk"]
 namespace: lore
 category: lugares
-bookTheme: core
+bookTheme: arcana
 coverage: breve
-priority: 42
-tldr: "El fin de un símbolo (Lugares de interés). La obsesión de la Orden de Yehudah por la ciudad de Ilion ha hecho que Asad Ad Arauk (Convocador Nv 6, ♂), uno de sus miembros más relevantes en Argos, haya…"
+priority: 41
+tldr: "Trama oficial de Ilion (Argos): el anciano brujo de Yehudah Asad Ad Arauk (Convocador Nv 6) planea invocar un Djinn menor para robar la espada del Mesías de la Capilla de la Guerra y llevarla a Kushistán para precipitar la guerra."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Trama oficial"
+  subsistema: "Argos / Ilion"
+  origen: "Capilla de la Guerra, Ilion"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "172"
-    section: "El fin de un símbolo"
-  terminosClave: ["El fin de un símbolo", "Lugares de interés", "Gaïa Vol. I"]
+    section: "Tramas — El fin de un símbolo"
+  terminosClave: ["El fin de un símbolo", "Asad Ad Arauk", "Ilion", "Capilla de la Guerra", "Orden de Yehudah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "172"
-    section: "El fin de un símbolo"
+    section: "Argos — Tramas"
 status: revisado
-lot: G7C
+lot: E6A5
 ---
 
-**El fin de un símbolo** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 172).
+**El fin de un símbolo** es una trama oficial situada en [[ilion|Ilion]], capital de [[argos|Argos]] (*Gaïa Vol. I*, p. 172). *(Nota editorial: se conserva en `lugares/` por compatibilidad de enlaces.)*
 
-La obsesión de la Orden de Yehudah por la ciudad de Ilion ha hecho que Asad Ad Arauk (Convocador Nv 6, ♂), uno de sus miembros más relevantes en Argos, haya concebido un siniestro plan.
+El anciano **Asad Ad Arauk** (*Convocador Nv 6, ♂*), figura destacada de [[orden-de-yehudah|la Orden de Yehudah]] en Argos, pretende ascender dentro de su orden invocando un *Djinn* menor para **robar la espada del Mesías** de la *Capilla de la Guerra* y llevarla a [[kushistan|Kushistán]], buscando minar la moral de Ilion y precipitar la guerra. Si los testigos emplean poderes sobrenaturales en el choque, corren el riesgo de ser acusados como chivos expiatorios ante Argos y [[la-inquisicion|la Inquisición]], viéndose obligados a perseguir a Asad para recuperar la reliquia y limpiar su nombre.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[ilion|Ilion]] y [[argos|Argos]].

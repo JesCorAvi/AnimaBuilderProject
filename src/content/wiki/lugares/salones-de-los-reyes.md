@@ -1,31 +1,35 @@
 ---
 slug: salones-de-los-reyes
 title: "Salones de los Reyes"
-aliases: ["Salones de los Reyes"]
+aliases: ["Salones de los Reyes", "Asim Bomani", "Ahiyoreph"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Salones de los Reyes (Lugares de interés). (Edificación, 200+ habitantes). Los Salones de los Reyes son un conjunto de colosales edificios que se extienden a varios kilómetros al sureste de Al Kairr."
+bookTheme: dominus
+coverage: completo
+priority: 43
+tldr: "Complejo del tesoro de los faraones de Estigia (200+ hab., al sureste de Al Kairr), secreto hasta hace menos de tres décadas. Repleto de laberintos y trampas sobrenaturales, lo custodian exclusivamente los Asim Bomani (marcados en la frente para no salir jamás) para el Rey-Faraón Ahiyoreph."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Complejo fortificado / Tesorería (200+ hab.)"
+  subsistema: "Estigia"
+  origen: "Sureste de Al Kairr, Estigia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "186"
     section: "Salones de los Reyes"
-  terminosClave: ["Salones de los Reyes", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Salones de los Reyes", "Estigia", "Al Kairr", "Asim Bomani", "Ahiyoreph"]
 references:
   - book: "Gaïa Vol. I"
     pages: "186"
-    section: "Salones de los Reyes"
+    section: "Estigia — Salones de los Reyes"
 status: revisado
-lot: G7G
+lot: E6A5
 ---
 
-**Salones de los Reyes** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 186).
+Los **Salones de los Reyes** (*Edificación, `200+` habitantes*) son un conjunto colosal de cámaras del tesoro situado al sureste de [[al-kairr|Al Kairr]], en [[estigia|Estigia]], mantenido en secreto por los faraones hasta que unos exploradores lo revelaron hace menos de tres décadas (*Gaïa Vol. I*, p. 186).
 
-(Edificación, 200+ habitantes). Los Salones de los Reyes son un conjunto de colosales edificios que se extienden a varios kilómetros al sureste de Al Kairr.
+## Laberintos, Asim Bomani y tesoro
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Protecciones:** intrincados pasillos colmados de trampas mecánicas y sobrenaturales guardan las riquezas acumuladas por generaciones —se dice que contienen más oro que todas las minas de Estigia juntas—, convirtiendo al actual Rey-Faraón *Ahiyoreph* en uno de los monarcas más ricos del mundo.
+- **Guardia *Asim Bomani*:** sus únicos habitantes son guerreros entregados desde niños cuya frente se marca para impedirles salir del valle; cualquiera hallado fuera con esa marca es ejecutado en el acto.
+
+Consulta [[estigia|Estigia]] y [[al-kairr|Al Kairr]].

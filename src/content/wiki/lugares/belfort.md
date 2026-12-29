@@ -1,31 +1,35 @@
 ---
 slug: belfort
 title: "Belfort"
-aliases: ["Belfort"]
+aliases: ["Belfort", "Catedral de San Iain", "Castillo de Connely", "Aidem Roy"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Belfort (Lugares de interés). (Ciudad, 104.000+ habitantes). Belfort empezó a ser construida pocos años después de que acabara la guerra de los espíritus."
+coverage: completo
+priority: 43
+tldr: "Mayor ciudad de Alberia (104.000+ hab.), levantada en piedra gris sobre calles casi sin pavimentar tras la guerra de los espíritus. Destacan la Catedral de San Iain (con prisión secreta de la Inquisición) y el Castillo de Connely, sede del príncipe Aidem Roy y la Orden del Crisol."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad / Capital (104.000+ hab.)"
+  subsistema: "Alberia"
+  origen: "Alberia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "68"
     section: "Belfort"
-  terminosClave: ["Belfort", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Belfort", "Alberia", "San Iain", "Castillo de Connely", "Aidem Roy", "Orden del Crisol"]
 references:
   - book: "Gaïa Vol. I"
     pages: "68"
-    section: "Belfort"
+    section: "Alberia — Belfort"
 status: revisado
-lot: G7A
+lot: E6A5
 ---
 
-**Belfort** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 68).
+**Belfort** (*Ciudad, `104.000+` habitantes*) es la urbe más grande de [[alberia|Alberia]] (aunque menos acaudalada que [[grafthon|Grafthon]]), nacida en torno a una fortaleza real pocos años después de la *guerra de los espíritus* (*Gaïa Vol. I*, p. 68). Sus humildes casas de piedra gris se apiñan a lo largo de calles embarradas y sin pavimentar.
 
-(Ciudad, 104.000+ habitantes). Belfort empezó a ser construida pocos años después de que acabara la guerra de los espíritus.
+## Catedral de San Iain y Castillo de Connely
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Catedral de San Iain:** su mayor monumento, sufragado por la Iglesia en honor al sacerdote que apartó a los [[lillium|Lillium]] de las ciudades. Sus subterráneos esconden una **prisión secreta de [[la-inquisicion|la Inquisición]]** empleada para interrogatorios.
+- **Castillo de Connely:** corona el monte central como residencia del príncipe **Aidem Roy** (*Paladín Nv 6, ♂*) y de sus caballeros, la *Orden del Crisol*.
+
+Consulta [[alberia|Alberia]] y [[grafthon|Grafthon]].

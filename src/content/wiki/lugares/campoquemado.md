@@ -4,28 +4,29 @@ title: "Campoquemado"
 aliases: ["Campoquemado"]
 namespace: lore
 category: lugares
-bookTheme: core
+bookTheme: arcana
 coverage: breve
 priority: 42
-tldr: "Campoquemado (Accidentes geográficos relevantes). La región que actualmente se conoce como Campoquemado fue hasta hace poco un bosque verde y frondoso."
+tldr: "Antiguo bosque frondoso de Kanon arrasado con fuego por el ejército hace menos de cinco años para contener una misteriosa podredumbre que amenazaba el Bosque de Cozal. Samael y la Orden de Magus investigan independientemente el posible origen místico de la plaga."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Accidente geográfico / Zona quemada"
+  subsistema: "Kanon"
+  origen: "Junto al bosque de Cozal, Kanon"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "86"
     section: "Campoquemado"
-  terminosClave: ["Campoquemado", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Campoquemado", "Kanon", "Bosque de Cozal", "Samael", "Orden de Magus"]
 references:
   - book: "Gaïa Vol. I"
     pages: "86"
-    section: "Campoquemado"
+    section: "Kanon — Campoquemado"
 status: revisado
-lot: G7B
+lot: E6A5
 ---
 
-**Campoquemado** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 86).
+**Campoquemado** es una extensión yerma de tierra negra y troncos carbonizados en [[kanon|Kanon]] (*Gaïa Vol. I*, p. 86). Hasta hace menos de cinco años fue un bosque pequeño pero extraordinariamente fértil, fuente de excelente madera, hasta que una podredumbre inexplicable secó sus árboles. Fracasados botánicos y herboristas, el ejército lo incendió por completo para impedir que se extendiera al [[bosque-de-cozal|Bosque de Cozal]].
 
-La región que actualmente se conoce como Campoquemado fue hasta hace poco un bosque verde y frondoso.
+Aunque el fuego detuvo la plaga, **[[samael|Samael]]** y **[[orden-de-magus|la Orden de Magus]]** investigan por separado el intenso aura sobrenatural previo a la putrefacción, temiendo que el agente causante siga oculto entre las cenizas.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[kanon|Kanon]] y [[bosque-de-cozal|Bosque de Cozal]].

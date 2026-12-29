@@ -1,31 +1,32 @@
 ---
 slug: nurern
 title: "Nürern"
-aliases: ["Nürern"]
+aliases: ["Nürern", "Feria de Nürern", "Krealarg"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Nürern (Lugares de interés). (Pueblo, 2.000+ habitantes). El caso de Nürern es bastante curioso, pues en determinadas épocas del año, este pueblo mediano de unos dos mil habitantes multiplica por diez su…"
+tldr: "Pueblo de Goldar junto al Lago Dormido (2.000+ hab.) que multiplica por diez su población durante las dos semanas de la gran feria comercial del octavo mes. Gobernado con mano flexible por Krealarg del clan Fehung para contener roces entre clanes rivales."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Pueblo (2.000+ hab.; 20.000+ en feria)"
+  subsistema: "Goldar"
+  origen: "Lago Dormido, Llanos de Komerlëigh (Goldar)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "115"
     section: "Nürern"
-  terminosClave: ["Nürern", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Nürern", "Goldar", "Lago Dormido", "Krealarg", "Clan Fehung"]
 references:
   - book: "Gaïa Vol. I"
     pages: "115"
-    section: "Nürern"
+    section: "Goldar — Nürern"
 status: revisado
-lot: G7F
+lot: E6A5
 ---
 
-**Nürern** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 115).
+**Nürern** (*Pueblo, `2.000+` habitantes*) se extiende sobre una amplia explanada de madera junto al *Lago Dormido* y la única ruta comercial de los [[llanos-de-komerleigh|Llanos de Komerlëigh]] en [[goldar|Goldar]] (*Gaïa Vol. I*, p. 115).
 
-(Pueblo, 2.000+ habitantes). El caso de Nürern es bastante curioso, pues en determinadas épocas del año, este pueblo mediano de unos dos mil habitantes multiplica por diez su población.
+Durante las **dos semanas del octavo mes**, su célebre **feria comercial** —la mayor del norte— multiplica por diez la población con clanes y mercaderes extranjeros. Su alcalde en funciones, **Krealarg** del clan *Fehung* (*Maestro en Armas Nv 3, ♂*), gobierna con manga ancha para preservar la paz entre las viviendas de clanes rivales, aunque no siempre evita altercados durante el festejo.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[goldar|Goldar]] y [[llanos-de-komerleigh|Llanos de Komerlëigh]].

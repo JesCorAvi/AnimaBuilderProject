@@ -1,31 +1,32 @@
 ---
 slug: bosque-de-lacan
 title: "Bosque de Lacán"
-aliases: ["Bosque de Lacán"]
+aliases: ["Bosque de Lacán", "Lacán"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
-priority: 42
-tldr: "Bosque de Lacán (Accidentes geográficos relevantes). La extensión verde de Lacán es sin duda el mayor bosque de todo el principado."
+priority: 41
+tldr: "Mayor bosque de Arlan, denso y de tala moderada con pocos depredadores peligrosos. Fuera de la jurisdicción de la guardia urbana, la familia Rotermaiyer mantiene allí almacenes secretos de contrabando y esclavos."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Accidente geográfico / Bosque"
+  subsistema: "Arlan"
+  origen: "Arlan"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "79"
     section: "Bosque de Lacán"
-  terminosClave: ["Bosque de Lacán", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de Lacán", "Arlan", "Rotermaiyer", "Contrabando"]
 references:
   - book: "Gaïa Vol. I"
     pages: "79"
-    section: "Bosque de Lacán"
+    section: "Arlan — Bosque de Lacán"
 status: revisado
-lot: G7A
+lot: E6A5
 ---
 
-**Bosque de Lacán** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 79).
+El **Bosque de Lacán** es la mayor masa forestal de [[arlan|Arlan]]: frondoso, rico en fauna pero con escasos depredadores peligrosos, y explotado de forma moderada por los leñadores locales (*Gaïa Vol. I*, p. 79).
 
-La extensión verde de Lacán es sin duda el mayor bosque de todo el principado.
+Al quedar fuera de la jurisdicción de la guardia ciudadana, la familia *Rotermaiyer* oculta entre sus árboles multitud de **almacenes secretos** de mercancía robada, contrabando e incluso cargamentos temporales de **esclavos** (como ocurre en [[la-joven-esclava|La joven esclava]]).
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[arlan|Arlan]] y [[la-joven-esclava|La joven esclava]].
