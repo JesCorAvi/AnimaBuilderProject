@@ -75,6 +75,8 @@ lot: D
 
 ## Grupos de Ars Magnus y requisitos especiales
 
+Consulta el desglose dedicado de cada rama: **[[ars-magnus-menores|Ars Magnus Menores]]**, **[[ars-magnus-mayores-de-combate|Ars Magnus Mayores de Combate (T22–23)]]**, **[[ars-magnus-transformaciones|Transformaciones Ars Magnus]]**, **[[sellos-del-dragon|Los Sellos del Dragón]]** y **[[armas-imposibles|Armas Imposibles (T24 + CW3)]]**.
+
 - **Menores (*Dominus*, pp. 082–084):** accesibles desde nivel 1 (*Berserker*, *Yuuse Batojutsu*, *Kiai*, *Guardián*, *Ataque Final*, *Maniobra Especial*).
 - **Mayores (*Dominus*, pp. 084–094):** incluyen técnicas de altísimo nivel y transformaciones ligadas a [[ventajas-desventajas-y-legados|Legados de Sangre]] (*Haima* → *Sangre Eterna*, *Eliodón* → *Grandes Bestias*, *Sellos del Dragón* → *Sangre de El Dragón*).
 - **Sellos del Dragón (*pp. 093–094*):** abres hasta **2 sellos por asalto**, ganas **`+5` Toda Acción y Turno por sello** (coste: `1 Ki/asalto` por sello). Las **5 Puertas** se desbloquean automáticamente en los sellos pares (la 4.ª exige `≤ ½ PV`; la 5.ª fija `PV = 0` y tira *Entre la Vida y la Muerte* al desactivarse).

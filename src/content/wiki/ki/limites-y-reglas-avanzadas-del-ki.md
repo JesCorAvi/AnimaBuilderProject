@@ -81,6 +81,8 @@ Ver [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]].
 
 ## Sellos de Invocación por Ki (Dominus, pp. 106–107)
 
+Consulta las Tablas 25–27 completas y la referencia a *LQC* Apéndice II en **[[sellos-de-invocacion-por-ki|Sellos de Invocación por Ki]]**.
+
 Alternativa oriental a la [[convocacion-y-pactos|Convocatoria mística]] sin necesidad de *Convocar/Controlar/Atar/Desconvocar*. Existen **5 elementos**: *Aire* (primavera/este), *Agua* (invierno/norte), *Fuego* (verano/sur), *Metal* (otoño/oeste) y *Tierra/Madera* (cambio de estaciones/centro).
 
 - **Sello Menor:** `30 CM`, cuesta `5 Ki` genéricos activar. **Sello Mayor:** `60 CM` (exige Menor previo), cuesta `15 Ki` genéricos y equivale a **5 Menores**. Sin manos libres, tus acumulaciones se reducen a la mitad.

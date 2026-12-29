@@ -88,6 +88,8 @@ lot: D
 
 ## Interacciones clave en partida (Magia, Ki, Psíquicos, Elan)
 
+Consulta las Tablas 10–14 íntegras en **[[anulacion-de-nemesis|Anulación de Némesis (T10–14)]]** y el régimen espiritual en **[[reglas-de-ki-en-seres-sin-alma|Reglas de Ki en Seres sin Alma]]**.
+
 - **Anulaciones no apilables:** si dos usuarios anulan el mismo blanco, solo aplica el negativo mayor. Sí puedes combinar **distintas** anulaciones a la vez (ej. Ki + Magia + Matrices).
 - **Uso propio:** anular Ki reduce tus propias acumulaciones a la **mitad** (la versión *Mayor* impide usar Técnicas); anular Magia resta ese Zeón a tu **ACT**.
 - **Anulación de Magia y Escudos:** si un conjuro se estaba **lanzando** y cae bajo su coste Base, no existe; si ya estaba **mantenido** (ej. un escudo sobrenatural), solo se apaga temporalmente y recupera potencia a ritmo de `1 grado/efecto por asalto` al cesar el aura. Objetos mágicos menores pueden fallar a criterio del DJ.
