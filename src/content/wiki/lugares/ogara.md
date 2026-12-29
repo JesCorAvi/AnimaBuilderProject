@@ -1,31 +1,36 @@
 ---
 slug: ogara
 title: "Ogara"
-aliases: ["Ogara"]
+aliases: ["Ogara", "Fuerte Escarlata", "Ángel de Hierro"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Ogara (Lugares de interés). (Metrópolis, 232.000+ habitantes). La última de los cuatro «Ángeles Guardianes de Abel» es la ciudad- fortaleza de Ogara, conocida generalmente como el Fuerte Escarlata o el…"
+bookTheme: dominus
+coverage: completo
+priority: 44
+tldr: "La más inexpugnable de los cuatro «Ángeles Guardianes de Abel» (Metrópolis, 232.000+ hab., «Fuerte Escarlata»), construida en metales granates por Sólomon con murallas tecnomágicas de 8 m. Base principal de Tadeus Van Horsman (comandada por Yuri Olson), oculta Logias Perdidas en sus alcantarillas."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis / Fortaleza (232.000+ hab.)"
+  subsistema: "Dalaborn / Abel"
+  origen: "Dalaborn"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "62"
     section: "Ogara"
-  terminosClave: ["Ogara", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Ogara", "Fuerte Escarlata", "Dalaborn", "Tadeus Van Horsman", "Yuri Olson", "Logias Perdidas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "62"
-    section: "Ogara"
+    section: "Dalaborn — Ogara"
 status: revisado
-lot: G7F
+lot: E6A4
 ---
 
-**Ogara** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 62).
+**Ogara** (*Metrópolis, `232.000+` habitantes*), el último de los cuatro **«Ángeles Guardianes de Abel»**, se conoce como **el Fuerte Escarlata** o **el Ángel de Hierro** por sus edificios góticos y sus estructuras en metales granates y bermellones (*Gaïa Vol. I*, p. 62).
 
-(Metrópolis, 232.000+ habitantes). La última de los cuatro «Ángeles Guardianes de Abel» es la ciudad- fortaleza de Ogara, conocida generalmente como el Fuerte Escarlata o el Ángel de Hierro.
+## Fortaleza invicta
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Tecnomagia de *Sólomon*:** antiguo bastión militar jamás conquistado —única plaza de [[dalaborn|Dalaborn]] que resistió a los ejércitos de Rah y punto de partida del contraataque de Zhorne—. Sus murallas metálicas de más de **`8` metros**, forjadas con tecnomagia de Sólomon, resultan prácticamente infranqueables incluso por medios sobrenaturales.
+- **Mando y tropas:** principal cuartel de [[tadeus-van-horsman|Tadeus Van Horsman]]; casi la mitad de sus habitantes son soldados. La gobierna su mano derecha, el joven e impetuoso general **[[yuri-olson|Yuri Olson]]** (*Maestro en Armas Nv 6, ♂*), en una sociedad dominada por la nobleza militar frente a una burguesía casi sin peso.
+- **Alcantarillado y *Logias Perdidas*:** su red subterránea rivaliza con la de [[arkangel|Arkángel]] (ambas heredadas de Sólomon) y esconde restos de **Logias Perdidas** investigados en secreto por agentes de la Emperatriz.
+
+Consulta [[dalaborn|Dalaborn]] y [[yuri-olson|Yuri Olson]].

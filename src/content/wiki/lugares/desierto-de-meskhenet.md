@@ -1,31 +1,34 @@
 ---
 slug: desierto-de-meskhenet
 title: "Desierto de Meskhenet"
-aliases: ["Desierto de Meskhenet"]
+aliases: ["Desierto de Meskhenet", "Meskhenet", "Sombras del Meskhenet", "Ciclo de Gloria"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Desierto de Meskhenet (Accidentes geográficos relevantes). Meskhenet, el principal elemento natural de Estigia, es uno de los mayores desiertos arenosos de Gaïa."
+tldr: "Inmenso desierto oriental de Estigia (al este del río Iometh), partido en tres depresiones por una meseta central. Durante el antiguo Ciclo de Gloria (~300 años) fue habitable y generó ciudades hoy fantasma («Sombras del Meskhenet»), y quizá oculte civilizaciones cíclicas aún más antiguas."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Accidente geográfico / Desierto"
+  subsistema: "Estigia"
+  origen: "Este del río Iometh, Estigia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "185"
     section: "Desierto de Meskhenet"
-  terminosClave: ["Desierto de Meskhenet", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Meskhenet", "Estigia", "Ciclo de Gloria", "Sombras del Meskhenet", "Iometh"]
 references:
   - book: "Gaïa Vol. I"
     pages: "185"
-    section: "Desierto de Meskhenet"
+    section: "Estigia — Desierto de Meskhenet"
 status: revisado
-lot: G7B
+lot: E6A4
 ---
 
-**Desierto de Meskhenet** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 185).
+El **Desierto de Meskhenet** cubre todo el oriente de [[estigia|Estigia]], al este del *río Iometh*, dividido en tres grandes depresiones por una meseta central (*Gaïa Vol. I*, p. 185). De clima bochornoso todo el año y fauna peligrosa (serpientes, escorpiones y bandadas nocturnas de murciélagos), hoy solo alberga nómadas en dromedario y pequeñas aldeas de oasis.
 
-Meskhenet, el principal elemento natural de Estigia, es uno de los mayores desiertos arenosos de Gaïa.
+## Ciclo de Gloria y ruinas cíclicas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Un cambio climático inexplicable de unos **`300` años** (*Ciclo de Gloria*) permitió fundar multitud de pequeñas ciudades que, al regresar el calor extremo, quedaron como las ciudades fantasma llamadas **Sombras del Meskhenet**. Eruditos de [[lucrecio|Lucrecio]] sospechan además que este ciclo se ha repetido durante milenios y sepulta civilizaciones mucho más antiguas que Estigia.
+
+Consulta [[estigia|Estigia]] y [[enuma-jannah|Enuma Jannah]].

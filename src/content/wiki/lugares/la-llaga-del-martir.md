@@ -5,27 +5,32 @@ aliases: ["La Llaga del Mártir"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "La Llaga del Mártir (Accidentes geográficos relevantes). En lo más profundo de las tierras interiores de Dwänholf se encuentra una inmensa grieta, conocida como La Llaga del Mártir."
+tldr: "Colosal grieta de ~300 km de largo y ~100 m de ancho que parte Dwänholf en dos. Su fondo oculta una selva tropical anómala rica en plantas alquímicas (con rumores de vegetación devoradora); antaño se arrojaban doncellas como sacrificio y quizá se relacione con la caída de Mnemósite."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Accidente geográfico / Grieta"
+  subsistema: "Dwänholf"
+  origen: "Interior de Dwänholf"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "142"
     section: "La Llaga del Mártir"
-  terminosClave: ["La Llaga del Mártir", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["La Llaga del Mártir", "Dwänholf", "Guerras de Pelegrí", "Mnemósite", "Alquimia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "142"
-    section: "La Llaga del Mártir"
+    section: "Dwänholf — La Llaga del Mártir"
 status: revisado
-lot: G7D
+lot: E6A4
 ---
 
-**La Llaga del Mártir** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 142).
+**La Llaga del Mártir** es una descomunal grieta de cerca de **`300` kilómetros** de longitud y casi **`100` metros** de anchura que divide en dos el interior de [[dwanholf|Dwänholf]], obligando a grandes rodeos (*Gaïa Vol. I*, p. 142).
 
-En lo más profundo de las tierras interiores de Dwänholf se encuentra una inmensa grieta, conocida como La Llaga del Mártir.
+## La selva abisal y su origen
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Jungla anómala:** tan profunda que en muchos tramos no se aprecia el fondo, alberga una espesa vegetación casi tropical (opuesta a los bosques fríos del norte) repleta de **plantas exóticas de inmenso valor** para herbolarios y alquimistas. Solo es accesible descendiendo por sus paredes con equipo de escalada entre constantes desprendimientos.
+- **Sacrificios y rumores:** toma su nombre de la antigua costumbre de arrojar doncellas para aplacar a los espíritus del abismo; hoy circula el rumor de que la propia selva está viva y devora a los intrusos.
+- **Posible vínculo con [[mnemosite|Mnemósite]]:** los historiadores fechan su aparición al final de las *Guerras de Pelegrí*, muy cerca de donde se alzaba Mnemósite antes de desaparecer.
+
+Consulta [[dwanholf|Dwänholf]] y [[mnemosite|Mnemósite]].

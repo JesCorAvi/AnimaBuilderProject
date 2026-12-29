@@ -1,31 +1,35 @@
 ---
 slug: cedonia
 title: "Cedonia"
-aliases: ["Cedonia"]
+aliases: ["Cedonia", "Mercantes cedonios"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Cedonia (Lugares de interés). (Ciudad, 16.000+ habitantes). La ciudad portuaria de Cedonia es el segundo muelle más importante de Bellafonte."
+tldr: "Segundo puerto de Bellafonte (Ciudad, 16.000+ hab.), ciudad industrial y funcional dedicada a exportar el mármol blanco de Lavín desde las canteras de las Sierras Blancas. Sus astilleros construyen los «mercantes cedonios», lentos pero capaces de cargar bloques colosales y hasta edificios enteros."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad portuaria industrial (16.000+ hab.)"
+  subsistema: "Bellafonte"
+  origen: "Bellafonte (junto a las Sierras Blancas)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "107"
     section: "Cedonia"
-  terminosClave: ["Cedonia", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Cedonia", "Bellafonte", "Mármol de Lavín", "Mercantes cedonios", "Sierras Blancas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "107"
-    section: "Cedonia"
+    section: "Bellafonte — Cedonia"
 status: revisado
-lot: G7B
+lot: E6A4
 ---
 
-**Cedonia** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 107).
+**Cedonia** (*Ciudad, `16.000+` habitantes*) es el segundo muelle de [[bellafonte|Bellafonte]], con una capacidad de amarre comparable a [[puerto-de-ripia|Ripia]] pero especializada en la construcción gracias a las cercanas canteras de *mármol blanco de Lavín* en las *Sierras Blancas* (*Gaïa Vol. I*, p. 107).
 
-(Ciudad, 16.000+ habitantes). La ciudad portuaria de Cedonia es el segundo muelle más importante de Bellafonte.
+## Urbanismo funcional y mercantes cedonios
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Sin ornamentación:** sus calles anchas y talleres de escultores carecen de monumentos o jardines; ni sus propias casas usan mármol porque toda la producción se exporta (llegando a ensamblar partes de edificios para enviarlas por mar).
+- **Mercantes cedonios:** navíos de carga exclusivos de sus astilleros, lentos y poco maniobrables pero sumamente estables y espaciosos, ideales para transportar grandes bloques pétreos e incluso edificios completos.
+
+Consulta [[bellafonte|Bellafonte]] y [[elisio|Elisio]].

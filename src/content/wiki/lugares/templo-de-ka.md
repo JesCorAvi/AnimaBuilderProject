@@ -1,31 +1,36 @@
 ---
 slug: templo-de-ka
 title: "Templo de Ka"
-aliases: ["Templo de Ka"]
+aliases: ["Templo de Ka", "Basílica del Destino"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Templo de Ka (Lugares de interés). (Edificación, 30+ habitantes). A los pies de las montañas de Nasser se encuentra una de las construcciones más representativas de las Tierras Al-Enneth, el enorme Templo…"
+bookTheme: arcana
+coverage: completo
+priority: 43
+tldr: "Monumental santuario de Kushistán (30+ hab., «Basílica del Destino») al pie de las montañas de Nasser, inscrito con jeroglíficos atribuidos a Jihamath y regido por sacerdotes ciegos. Apoyado por Tol Rauko como sello de un peligroso Durmiente; la Orden de Yehudah planea atacarlo."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Edificación religiosa (30+ hab.)"
+  subsistema: "Kushistán / Tol Rauko"
+  origen: "Montañas de Nasser, Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "181"
     section: "Templo de Ka"
-  terminosClave: ["Templo de Ka", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Templo de Ka", "Basílica del Destino", "Kushistán", "Tol Rauko", "Durmiente", "Yehudah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "181"
-    section: "Templo de Ka"
+    section: "Kushistán — Templo de Ka"
 status: revisado
-lot: G7G
+lot: E6A4
 ---
 
-**Templo de Ka** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 181).
+El **Templo de Ka** (*Edificación, `30+` habitantes*), o **Basílica del Destino**, es el único gran santuario religioso de Al-Enneth que [[kushistan|Kushistán]] preservó pese a las protestas cristianas, levantado al pie de las *montañas de Nasser* (*Gaïa Vol. I*, p. 181).
 
-(Edificación, 30+ habitantes). A los pies de las montañas de Nasser se encuentra una de las construcciones más representativas de las Tierras Al-Enneth, el enorme Templo de Ka, o Basílica del Destino.
+## Sacerdotes ciegos y el sello del Durmiente
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Jeroglíficos de *Jihamath*:** sus muros cubiertos de columnas exhiben miles de jeroglíficos incomprensibles, supuestas fórmulas entregadas por *Jihamath* mediante *El Eyad* para descifrar el destino humano. Solo los **grandes sultanes** pueden acceder a las cámaras centrales.
+- **Custodia:** lo rigen sacerdotes fanáticos que **se arrancaron los ojos** para no ver aquello que *«la humanidad no debe presenciar aún»*.
+- **Intereses opuestos:** **[[tol-rauko|Tol Rauko]]** respalda su conservación sospechando que sella a **uno de los Durmientes más peligrosos**, mientras **[[orden-de-yehudah|la Orden de Yehudah]]** prepara un ataque futuro para intentar controlar esa fuerza.
+
+Consulta [[kushistan|Kushistán]] y [[tol-rauko|Tol Rauko]].

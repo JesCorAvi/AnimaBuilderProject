@@ -1,31 +1,39 @@
 ---
 slug: un-corazon-de-agua
-title: "Un corazón de agua"
-aliases: ["Un corazón de agua"]
+title: "Un corazón de agua (Kari y el Corazón del Mar)"
+aliases: ["Un corazón de agua", "Kari", "Corazón del Mar", "Jezabé"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Un corazón de agua (Lugares de interés). Hace unos meses, la infantil y risueña ondina Kari despertó de su letargo en el Lago Profundo."
+bookTheme: arcana
+coverage: completo
+priority: 41
+tldr: "Trama oficial de Helenia: la ondina Kari, enamorada del pescador Ervin, robó el artefacto Corazón del Mar a Lorelei para intentar volverse humana. La naga Jezabé secuestró a Ervin con piratas para exigírselo, mientras una ondina antigua la persigue con Kelpies."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Trama oficial"
+  subsistema: "Helenia / Lago Profundo"
+  origen: "Lago Profundo, Helenia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "57"
-    section: "Un corazón de agua"
-  terminosClave: ["Un corazón de agua", "Lugares de interés", "Gaïa Vol. I"]
+    section: "Tramas — Un corazón de agua"
+  terminosClave: ["Un corazón de agua", "Kari", "Ervin", "Corazón del Mar", "Lorelei", "Jezabé"]
 references:
   - book: "Gaïa Vol. I"
     pages: "57"
-    section: "Un corazón de agua"
+    section: "Helenia — Tramas"
 status: revisado
-lot: G7G
+lot: E6A4
 ---
 
-**Un corazón de agua** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 57).
+**Un corazón de agua** es una trama oficial ambientada en el *Lago Profundo* de [[helenia|Helenia]] (*Gaïa Vol. I*, p. 57). *(Nota editorial: se conserva en `lugares/` por compatibilidad de enlaces.)*
 
-Hace unos meses, la infantil y risueña ondina Kari despertó de su letargo en el Lago Profundo.
+## El robo del Corazón del Mar
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La joven ondina **Kari** despertó hace meses y, tras enamorarse del pescador **Ervin** bajo ilusión humana, robó de la aletargada *Lorelei* el artefacto **Corazón del Mar** soñando con volverse humana.
+
+## Tres bandos en conflicto
+
+- **La naga *Jezabé*:** espió el robo desde su cueva costera y ordenó a piratas sometidos secuestrar a Ervin para chantajear a Kari (planea matarlos a ambos en cuanto obtenga la gema).
+- **La ondina guardiana:** una ondina mucho más antigua y servidora de la *Señora del Lago* envió **Kelpies** disfrazados de mastines blancos para recuperar la reliquia de Lorelei a cualquier precio.
+
+Consulta [[helenia|Helenia]].

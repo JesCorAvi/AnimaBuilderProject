@@ -1,31 +1,35 @@
 ---
 slug: la-necropolis
 title: "La Necrópolis"
-aliases: ["La Necrópolis"]
+aliases: ["La Necrópolis", "Necrópolis de Estigia"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "La Necrópolis (Lugares de interés). (Metrópolis fantasma, 300+ habitantes). La Necrópolis es, sin duda, el lugar más representativo del mito según el cual «aquello que llevas contigo a la tumba, serán tus…"
+bookTheme: arcana
+coverage: completo
+priority: 43
+tldr: "Colosal metrópolis funeraria de Estigia (300+ hab., casi tan extensa como la capital), nacida de la interconexión de panteones de Reyes-Faraones, sacerdotes, nobles y barrios de esclavos enterrados vivos. Vigilada solo por los Cuidadores, sus cámaras profundas guardan artefactos protegidos por no muertos."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis fantasma (300+ hab.)"
+  subsistema: "Estigia"
+  origen: "Estigia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "185"
     section: "La Necrópolis"
-  terminosClave: ["La Necrópolis", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["La Necrópolis", "Estigia", "Reyes-Faraones", "Cuidadores", "No muertos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "185"
-    section: "La Necrópolis"
+    section: "Estigia — La Necrópolis"
 status: revisado
-lot: G7D
+lot: E6A4
 ---
 
-**La Necrópolis** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 185).
+**La Necrópolis** (*Metrópolis fantasma, `300+` habitantes*) materializa el antiguo mito de [[estigia|Estigia]] según el cual lo enterrado contigo te acompaña en la otra vida (*Gaïa Vol. I*, p. 185). Los fastuosos panteones de los Reyes-Faraones crecieron hasta interconectarse y formar una ciudad de silencio **casi tan grande como la propia capital**.
 
-(Metrópolis fantasma, 300+ habitantes). La Necrópolis es, sin duda, el lugar más representativo del mito según el cual «aquello que llevas contigo a la tumba, serán tus posesiones en la vida que aguarda después de la…
+## Barrios funerarios y peligros
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Tumbas sin nombre:** junto a los monumentales mausoleos reales existen distritos de nobles, sacerdotes y hasta **barrios de esclavos** enterrados vivos con sus amos. Como no se ponían nombres en las tumbas, sus identidades se han perdido.
+- **Los Cuidadores y los tesoros:** únicamente los *Cuidadores* recorren sus calles vacías para mantenerla y vigilarla. Los saqueadores se adentran atraídos por rumores de riquezas y trampas; las cámaras más hondas custodian **artefactos de poder** defendidos por **no muertos** condenados eternamente por sus pecados.
+
+Consulta [[estigia|Estigia]].

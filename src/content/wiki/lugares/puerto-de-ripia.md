@@ -1,31 +1,36 @@
 ---
 slug: puerto-de-ripia
 title: "Puerto de Ripia"
-aliases: ["Puerto de Ripia"]
+aliases: ["Puerto de Ripia", "Ripia", "Gido Másimo"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Puerto de Ripia (Lugares de interés). (Ciudad, 46.000+ habitantes). Ripia es el principal puerto de Bellafonte, una gran ciudad de casas altas y calles estrechas que siempre está llena de viajeros y…"
+coverage: completo
+priority: 43
+tldr: "Principal puerto de Bellafonte (Ciudad, 46.000+ hab.), famoso por sus tres grandes avenidas animadas, pequeños hurtos y tahúres tolerados. Tiene un embarcadero auxiliar en el río Bellio con almacenes de Sol Negro y lo gobierna Gido Másimo, astro del Edén."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad portuaria (46.000+ hab.)"
+  subsistema: "Bellafonte"
+  origen: "Costa de Bellafonte"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "108"
     section: "Puerto de Ripia"
-  terminosClave: ["Puerto de Ripia", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Puerto de Ripia", "Bellafonte", "Río Bellio", "Sol Negro", "Gido Másimo", "Edén"]
 references:
   - book: "Gaïa Vol. I"
     pages: "108"
-    section: "Puerto de Ripia"
+    section: "Bellafonte — Puerto de Ripia"
 status: revisado
-lot: G7F
+lot: E6A4
 ---
 
-**Puerto de Ripia** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 108).
+**Puerto de Ripia** (*Ciudad, `46.000+` habitantes*) es el principal puerto de [[bellafonte|Bellafonte]], caracterizado por casas altas, calles estrechas y una población flotante que añade en todo momento al menos un **tercio más** de visitantes y mercaderes (*Gaïa Vol. I*, p. 108).
 
-(Ciudad, 46.000+ habitantes). Ripia es el principal puerto de Bellafonte, una gran ciudad de casas altas y calles estrechas que siempre está llena de viajeros y comerciantes caminando apresurados de aquí para allá.
+## Comercio, picaresca y gobierno
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Avenidas vibrantes:** rara vez hay crímenes graves, pero abundan pequeños robos, timos, tahúres, vendedores y bardos en sus tres grandes avenidas y muelles; las autoridades toleran a los estafadores como parte del encanto turístico.
+- **Embarcadero del río Bellio:** al quedar pequeños los muelles, se habilitó un puerto auxiliar occidental en el *río Bellio*, repleto de almacenes baratos controlados en su mayoría por comerciantes ligados a **[[sol-negro|Sol Negro]]**.
+- **Gido Másimo (*Guerrero acróbata Nv 6, ♂*):** estrafalario señor de Ripia y uno de los mejores jugadores de **Edén** de Gaïa; capitanea al equipo local con la meta de ganar el mundial si llega a disputarse.
+
+Consulta [[bellafonte|Bellafonte]] y [[sol-negro|Sol Negro]].

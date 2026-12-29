@@ -1,31 +1,36 @@
 ---
 slug: cordillera-de-tol-jaegren
 title: "Cordillera de Tol Jaegren"
-aliases: ["Cordillera de Tol Jaegren"]
+aliases: ["Cordillera de Tol Jaegren", "Tol Jaegren"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Cordillera de Tol Jaegren (Accidentes geográficos relevantes). Esta escarpada cordillera montañosa limita la zona occidental de Abel con Ilmora y parte de Helenia."
+bookTheme: elan
+coverage: completo
+priority: 43
+tldr: "Escarpada cordillera entre Abel, Ilmora y Helenia («lugar sagrado» en sylvaico), rica en gemas y cristales. Albergó siete templos Sylvain para las Beryls y uno para C'iel (destruidos los de Mikael y Uriel); los seis restantes siguen sellados por Tol Rauko, aunque dos acaban de ser ocupados por seres de La Vigilia."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Accidente geográfico / Cordillera"
+  subsistema: "Abel / Beryls / Tol Rauko"
+  origen: "Frontera Abel–Ilmora–Helenia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "42"
     section: "Cordillera de Tol Jaegren"
-  terminosClave: ["Cordillera de Tol Jaegren", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Tol Jaegren", "Abel", "Beryls", "C'iel", "Tol Rauko", "La Vigilia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "42"
-    section: "Cordillera de Tol Jaegren"
+    section: "Abel — Cordillera de Tol Jaegren"
 status: revisado
-lot: G7B
+lot: E6A4
 ---
 
-**Cordillera de Tol Jaegren** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 42).
+La **Cordillera de Tol Jaegren** —nombre sylvaico que significa *«lugar sagrado»*— marca la frontera occidental de [[abel|Abel]] con [[ilmora|Ilmora]] y parte de [[helenia|Helenia]], rica en minas de piedras preciosas y cristales (*Gaïa Vol. I*, p. 42).
 
-Esta escarpada cordillera montañosa limita la zona occidental de Abel con Ilmora y parte de Helenia.
+## Los ocho templos Sylvain
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Antes de [[la-guerra-de-dios|la Guerra de Dios]], los *Sylvain* erigieron en estas cumbres **siete templos para las Beryls** y un **octavo para *C'iel***. Aunque las tropas de Judas arrasaron hace más de seis siglos los de *Mikael* (*Khitna Misariel Beryl*) y *Uriel* (*Aerevah Nul Beryl*), los **seis restantes siguen en pie** en las cimas más inaccesibles, protegidos tanto por antiguas salvaguardas *Sylvain* como por el sello de **[[tol-rauko|Tol Rauko]]**.
+
+- **Intrusión reciente:** hace pocos años, **dos de los templos volvieron a ser habitados** por enigmáticos pobladores de [[cosmologia-y-la-vigilia|La Vigilia]] cuyas intenciones se desconocen.
+
+Consulta [[abel|Abel]] y [[tol-rauko|Tol Rauko]].
