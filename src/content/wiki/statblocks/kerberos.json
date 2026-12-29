@@ -57,12 +57,14 @@
       "kiTexto": "Ki Genérico: 77 (CM 250)",
       "acumulacionesTexto": "FUE 2 (3), DES 2, AGI 1, CON 1, POD 1 (2), VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Presencia, Extensión de Aura al Arma, Inhumanidad.",
-      "tecnicasTexto": "Bendición de Medianoche, Derecho de Sangre, Sanguinis Vitae."
+      "tecnicasTexto": "DP Vol. II Rev. Final (p. 12) — Bendición de la Medianoche (Nv 1, CM 20 · DES 3, FUE 2, POD 2): +50 HA, Reducción de Ki 2; Desventaja: Atada a un Elemento (Oscuridad). Derecho de Sangre (Nv 1, CM 20 · DES 3, POD 2, VOL 3): Marca Menor, +25 HA, Reducción de Ki 2; Desventaja: Atada a un Elemento (Oscuridad). Sanguinis Vitae (Nv 2, CM 50 · DES 5, FUE 6, POD 4, VOL 5): Efectos Sobrenaturales (RF 140, Drenaje de Vida); Desventajas: Atada a un Elemento (Oscuridad), Predeterminada; activa Éxtasis Sanguíneo si el rival sangra. [Ref. Les Jaeger p. 14: Midnight Blessing (Nv 1, CM 25 · FUE 3, DES 3, POD 4, Área 10 m, +40 HA, Red. Ki 1, Nocturno) y Crimson Moon (Nv 1, CM 35 · FUE 3, DES 3, POD 5, +40 Parada, Escudo 400, Red. Ki 2, Nocturno).]"
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas: Sentido del combate (parada), Sangre de las Grandes Bestias",
-      "Habilidades naturales: Uso de Armas naturales"
+      "Habilidades naturales: Uso de Armas naturales",
+      "Equipo (DP2 p. 12) — El Ataúd de Sangre: Cápsula de Reposo (Regen → 16, inmune venenos/enfermedades Nv < 70), Depósito de Vitae (INT 4+ o sobrenatural Presencia 20+), El poder de la Sangre (+1 todos los atributos 8 h tras descansar 8 h; escalable con Gnosis > 25). [Les Jaeger p. 15: Trismegistus — Calidad +10, Presencia 135, Entereza 38, reserva 800 Zeón / 100 PV, Vampirismo (+20 dif. drenaje), Vitae Sanguinus (10 PV/litro, lanza conjuros de Sangre un grado arriba).]",
+      "Poderes Vetala / Sangre (DP2 p. 13): Éxtasis Sanguíneo (FUE); Garras de Sangre (ignora 1 TA); Transformación — Garras Mayores (+20 daño, ignora 3 TA), Alas de Sangre (Vuelo 8), Hijo del Dragón (+50 HA a +10/turno, sin técnicas Ki); El Cazador (visión térmica, mitad pen. oscuridad); Esencia de Sangre (poción RV 120: Adictiva [-30 tras 1 mes / 2 meses si falla 40+], Sire [RP 140 / +40 si suicida], Éxtasis en 50 m, Vínculo de Sangre [RF 140; muerte si muere Kerberos])."
     ],
     "especial": "FUE 11/12/13, POD 9/10, RM 75/80, Reg 2/6 según estado en la conversión original.",
     "tamanoTexto": "19",
@@ -116,7 +118,7 @@
         "nombre": "Liderazgo",
         "nombreOriginal": "Liderazgo",
         "valor": 185,
-        "nota": ""
+        "nota": "185/190 en cursiva en el original"
       },
       {
         "nombre": "Persuasión",
@@ -128,7 +130,7 @@
         "nombre": "Historia",
         "nombreOriginal": "Historia",
         "valor": 105,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Ocultismo",
@@ -158,7 +160,7 @@
         "nombre": "Alquimia",
         "nombreOriginal": "Alquimia",
         "valor": 100,
-        "nota": ""
+        "nota": "Pociones 180; en cursiva en el original"
       }
     ],
     "notaMecanica": "Conversión fan-made unificada (DP Vol. II [Revisado FINAL] p. 11 y Les Jaeger p. 12). Alquimia 100 (Pociones 180), Liderazgo 185/190, Proezas 100/120.",

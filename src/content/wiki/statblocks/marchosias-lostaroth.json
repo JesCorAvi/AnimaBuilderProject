@@ -57,7 +57,7 @@
       "kiTexto": "Ki Genérico: 104 (CM 510)",
       "acumulacionesTexto": "FUE 4 (5), DES 5, AGI 5, CON 1, POD 5, VOL 1",
       "habilidadesTexto": "Uso del ki, Control del ki, Extrusión de presencia, Extensión del aura al arma, Aura de combate, Inhumanidad.",
-      "tecnicasTexto": "Neokinesis, Señor de la Masacre, Neo Genocidio, Aura de Muerte, Aniquilación Final."
+      "tecnicasTexto": "Neokinesis (Nv 1, CM 30 · AGI 5 (2), DES 5 (1)): +100 Turno, Mantenida. Señor de la Masacre (Nv 1, CM 20 · CON 1, FUE 5 (1), POD 5 (1)): TA 4, Mantenida; Desventaja: En Berserker. Neo Genocidio (Nv 2, CM 55 · AGI 7, DES 7, POD 4): +90 HA, Ataque en Área 5 m, Reducción de Ki 2. Aura de Muerte (Nv 2, CM 95 · DES 8, POD 7, VOL 2): Estados Sobrenaturales RF 140, Penalizador a la Acción Menor, Reducción de RF, Ataque en Área 25 m, Reducción de Ki 5; Desventajas: Sin Daño, Señor de la Masacre Mantenida. Aniquilación Final (Nv 3, CM 120 · AGI 10, DES 10, FUE 9, POD 10): +2 Ataques Adicionales, +90 HA, Ataque en Área 10 m, Reducción de Ki 5; Desventaja: Señor de la Masacre Mantenida."
     },
     "habilidadesEsenciales": [],
     "poderes": [
@@ -110,7 +110,7 @@
         "nombre": "Intimidar",
         "nombreOriginal": "Intimidar",
         "valor": 200,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Liderazgo",

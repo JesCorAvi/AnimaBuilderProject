@@ -65,7 +65,7 @@
       "kiTexto": "Ki Genérico: 106 (CM 240)",
       "acumulacionesTexto": "FUE 3, DES 2, AGI 3, CON 3, POD 4, VOL 3",
       "habilidadesTexto": "Uso del Ki, Control del Ki.",
-      "tecnicasTexto": "Thanatos, Hypnos, Hades."
+      "tecnicasTexto": "Nyx (DP2 p. 20) — Thanatos (Nv 1, CM 20 · POD 3 (1), VOL 3 (1)): Intangibilidad (Mantenida). Hypnos (Nv 1, CM 45 · AGI 8, CON 8, POD 11, VOL 8): Estado Sobrenatural (RM 120, Fascinación, Contacto Visual Mutuo). Hades (Nv 1, CM 65 · AGI 7, CON 7, DES 6, POD 8): +2 Ataques Adicionales (Ataque Continuo), Daño Incrementado +40; Desventaja: Compleja."
     },
     "habilidadesEsenciales": [
       "Características Físicas Sobrehumanas",
@@ -79,9 +79,9 @@
     ],
     "poderes": [
       "Ars Magnus: Infinium",
-      "Apéndices Demoníacos (Armas Naturales: -3 TA, +15 Rotura, Área 1 m)",
-      "Reacción Incrementada +30, Dañar Energía, +20 RM, Metamorfismo Completo (Condicionado)",
-      "Control del Espacio (Aura 5 m, RM 100, Paralización Parcial), Ver lo Sobrenatural",
+      "Apéndices Demoníacos (Armas Naturales: -3 TA, +15 Rotura [total 27], Área 1 m; efectos de envejecimiento/deterioro temporal)",
+      "Reacción Incrementada +30, Dañar Energía, +20 RM, Metamorfismo Completo (Condicionado: cambia tamaño/aspecto, solo hembra de la especie)",
+      "Control del Espacio (Aura 5 m, RM 100 o Paralización Parcial; puede excluir aliados u objetivos), Ver lo Sobrenatural",
       "Existencia Compacta (Colosal), Barrera Existencial (3000 PV)"
     ],
     "especial": "Entidad demoníaca con Gnosis 40 y Barrera Existencial de 3000 PV en esta conversión fan-made.",
@@ -151,7 +151,7 @@
         "nota": ""
       }
     ],
-    "notaMecanica": "Conversión fan-made (Aophis & Blues). Veredicto oficial parcial: HA 260 exacta, pero sus poderes temporales son distintos en canon.",
+    "notaMecanica": "Conversión fan-made (Aophis & Blues). Veredicto oficial parcial: HA 260 exacta, pero sus poderes temporales son distintos en canon. Las 10 habilidades secundarias aparecen en cursiva en el original p. 19.",
     "formatoOrigen": "completo"
   }
 }

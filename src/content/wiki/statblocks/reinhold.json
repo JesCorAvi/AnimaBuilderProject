@@ -111,13 +111,13 @@
         "nombre": "Estilo",
         "nombreOriginal": "Estilo",
         "valor": 80,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Etiqueta",
         "nombreOriginal": "Etiqueta",
         "valor": 60,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Liderazgo",
@@ -192,7 +192,7 @@
         "nota": ""
       }
     ],
-    "notaMecanica": "Conversión fan-made unificada (DP Vol. II [Revisado FINAL] p. 21 y Les Jaeger p. 10).",
+    "notaMecanica": "Conversión fan-made unificada (DP Vol. II [Revisado FINAL] p. 21: Estoque +10, HA 200, HE 190, Daño 60, PP 155, CV 2, CM 155, Ki 50, Vejez; variantes en Les Jaeger p. 10: Sable +10, HA/HP 210, Daño 80, PP 165/175, CV 5, CM 140, Ki 57, Uso del Ki/Control/Extrusión/Extensión/Energía Necesaria).",
     "formatoOrigen": "completo"
   }
 }

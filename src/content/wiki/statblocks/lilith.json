@@ -65,13 +65,14 @@
       "kiTexto": "Ki Genérico: 54 (CM 170)",
       "acumulacionesTexto": "FUE 1, DES 1, AGI 1, CON 1, POD 2, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Presencia, Extensión de Aura al Arma, Ataque Elemental (Luz), Velocidad Incrementada, Inhumanidad.",
-      "tecnicasTexto": "Dream of Lust"
+      "tecnicasTexto": "Dream of Lust (Nv 1, CM 20 · CON 2, DES 2, FUE 2, POD 3, VOL 3): +1 Ataque Adicional (Desventaja Opcional: Combo), Incremento de Daño +40."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas/Desventajas: Don, Naturaleza Mágica, Inutilidad Somática",
       "Habilidades naturales: Uso de Látigo, Uso de Espada larga, Ars Magnus Scorpio (Espada-Látigo)",
-      "Metamagia: Sentir la Magia, Forzar Velocidad (Básico), Erudición Defensiva (Básico), Escudos Potenciados (Básico), Eliminar Protección (Básico)"
+      "Metamagia: Sentir la Magia, Forzar Velocidad (Básico), Erudición Defensiva (Básico), Escudos Potenciados (Básico), Eliminar Protección (Básico)",
+      "Equipo (fan-made, DP2 p. 16) — Alraune (Scorpio Calidad +10, daña Energía, +10 Proyección Mágica): Potenciador Sobrenatural (+15 ACT), Esencia de Mandrágora (RV 100 / 140 si crítico o Fascinación hacia el portador), Defensora Mística (Noción de Uso II: +20 Proyección en Escudo Místico a distancia con Torbellino Envolvente), Canalizadora de Magia (Noción de Uso III: acción de asalto completo, 5 Ki o 50 Zeón acumulados, almacena conjuro hasta Zeón 100 y lo descarga al impactar)."
     ],
     "especial": "ACT 120 a través de Alraune; HD impreso como 20 en el PDF original.",
     "tamanoTexto": "12",
@@ -113,13 +114,13 @@
         "nombre": "Persuasión",
         "nombreOriginal": "Persuasión",
         "valor": 150,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Estilo",
         "nombreOriginal": "Estilo",
         "valor": 130,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Historia",
@@ -137,13 +138,13 @@
         "nombre": "Ocultismo",
         "nombreOriginal": "Ocultismo",
         "valor": 230,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Valoración Mágica",
         "nombreOriginal": "Valoración Mágica",
         "valor": 280,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Frialdad",

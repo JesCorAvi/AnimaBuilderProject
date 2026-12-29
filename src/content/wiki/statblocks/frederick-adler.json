@@ -57,7 +57,7 @@
       "kiTexto": "Ki Genérico: 66 (CM 135)",
       "acumulacionesTexto": "FUE 2, DES 2, AGI 1, CON 1, POD 2, VOL 2",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Aura, Extensión de Aura al Arma.",
-      "tecnicasTexto": "Kortana (Nv 1, CM 45)."
+      "tecnicasTexto": "Kortana (Nv 1, CM 45 · DES 4, FUE 3, POD 3, VOL 4): Potencia Crítico +40, Aumento de Daño +25, Maniobras de Combate y Apuntar -50, Reducción de Ki 1."
     },
     "habilidadesEsenciales": [],
     "poderes": [
@@ -140,13 +140,13 @@
         "nombre": "Historia",
         "nombreOriginal": "Historia",
         "valor": 80,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Ley",
         "nombreOriginal": "Ley",
         "valor": 90,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Ocultismo",

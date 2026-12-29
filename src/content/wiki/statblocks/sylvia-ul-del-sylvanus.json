@@ -65,12 +65,13 @@
       "kiTexto": "Ki Genérico: 70 (CM 220)",
       "acumulacionesTexto": "FUE 1, DES 3, AGI 3, CON 1, POD 3, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Extrusión de Aura, Extensión del Aura al Arma, Uso de la Energía Necesaria, Ocultación del Ki, Técnicas Improvisadas.",
-      "tecnicasTexto": "Fantaisie Impromptu"
+      "tecnicasTexto": "Fantaisie Impromptu (Nv 1, CM 30 · AGI 5, DES 5, POD 5, VOL 3): Recuperar Acción, +2 Ataques Adicionales Limitados, Reducción de Ki 1; Desventaja: Atado a un Elemento (Aire)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas/Desventajas: Don, Inutilidad somática, Encanto",
-      "Habilidades naturales: Uso de Espada larga, Uso de Arco largo [no canon según el autor]"
+      "Habilidades naturales: Uso de Espada larga, Uso de Arco largo [no canon según el autor]",
+      "Equipo (fan-made): Espada Ceremonial Sylvanus (Espada Larga Calidad +10, capaz de dañar Energía); Kaithel Real [NO canon según el autor] (Arco Largo Calidad +10, Alcance 180 m, Cuerdas Resonantes [Noción de Uso I]: suma bono de DES en lugar de FUE al daño; Flechas de descarga = Calidad +5, dañan Energía)."
     ],
     "especial": "En canon oficial Sylvia posee POD 15, más magia, más técnicas de Ki y NO usa arco ni flechas.",
     "tamanoTexto": "13",
@@ -172,7 +173,7 @@
         "nombre": "Valoración Mágica",
         "nombreOriginal": "Valoración Mágica",
         "valor": 150,
-        "nota": ""
+        "nota": "En cursiva en el original (nota/especialidad)"
       },
       {
         "nombre": "Estilo",
@@ -208,13 +209,13 @@
         "nombre": "Ocultarse",
         "nombreOriginal": "Ocultarse",
         "valor": 120,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Sigilo",
         "nombreOriginal": "Sigilo",
         "valor": 120,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Trampería",

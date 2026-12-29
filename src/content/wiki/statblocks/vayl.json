@@ -57,12 +57,13 @@
       "kiTexto": "Ki Genérico: 57 (CM 200)",
       "acumulacionesTexto": "FUE 1, DES 3, AGI 2, CON 1, POD 3, VOL 3",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Eliminación de Peso, Extrusión de Presencia, Extensión de Aura al Arma, Uso de la Energía Necesaria, Ocultación del Ki, Dominio Físico.",
-      "tecnicasTexto": "Destructor del Tiempo"
+      "tecnicasTexto": "Destructor del Tiempo (Nv 1, CM 40 · DES 5, POD 5, VOL 5): Estados Sobrenaturales (RM 120, Paralización Parcial, Ataque), Reducción de Ki 2; Desventaja: Atada a un Arma (Filos de Chronos)."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas: Reflejos Rápidos, Ambidestría, Maestro Marcial",
-      "Habilidades naturales: Uso de Espada Corta, Tabla de Crítico Incrementado"
+      "Habilidades naturales: Uso de Espada Corta, Tabla de Crítico Incrementado",
+      "Equipo (fan-made, DP2 p. 32) — Los Filos de Chronos (Espadas Cortas emparejadas Calidad +10, dañan Energía): Robar el Tiempo (RM 140 al dañar o penalizador al Turno = nivel de fracaso), Activación (Noción de Uso II: 5 Ki → +150 Turno, recarga 5 turnos, envejece 1 día por activación)."
     ],
     "especial": "Arte 0 (80 Literatura). En canon sus armas operan de forma muy distinta.",
     "tamanoTexto": "14",
@@ -146,7 +147,7 @@
         "nombre": "Arte",
         "nombreOriginal": "Arte",
         "valor": 0,
-        "nota": ""
+        "nota": "80 Literatura"
       },
       {
         "nombre": "Detección del Ki",

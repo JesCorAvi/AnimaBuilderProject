@@ -57,12 +57,13 @@
       "kiTexto": "Ki Genérico: 130 (CM 610)",
       "acumulacionesTexto": "FUE 1, DES 4, AGI 1, CON 2, POD 4, VOL 4",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Detección del Ki, Erudición, Extrusión de Presencia, Extensión del Aura al Arma, Velocidad Incrementada, Transmisión del Ki, Sacrificio Vital, Uso de la Energía Necesaria, Eliminación de penalizadores, Recuperación, Inhumanidad, Zen.",
-      "tecnicasTexto": "El Sicario de Cristo, El Primer Apóstata, El Beso del Traidor, El Precio de un Dios, El Primero en el Infierno. Límites: Caelum, Límite del Peligro."
+      "tecnicasTexto": "El Apóstol Caído (DP2 p. 41) — El Sicario de Cristo (Nv 1, CM 30 · DES 4, POD 4, VOL 4): Maniobra Ataque Apuntado -50, +40 HA, Reducción de Ki 1. El Primer Apóstata (Nv 1, CM 30 · DES 5, POD 5, VOL 5): +25 Parada Completa, +2 Defensas Adicionales, Reducción de Ki 1. El Beso del Traidor (Nv 2, CM 100 · CON 4, DES 8, POD 8, VOL 8): +3 Ataques Adicionales Limitados Continuos, +50 HA (último golpe). El Precio de un Dios (Nv 2, CM 45 · DES 6, POD 6, VOL 6): daño base 275 (2×Presencia + bono POD), Área 50 m, +40 HA, +40 Daño. El Primero en el Infierno (Nv 3, CM 120 · AGI 4, CON 6, DES 10, POD 10, VOL 10): Daño ×2, +75 HA, +100 Turno, +75 Crítico, Reducción de Ki 5; Desventaja: Cuarta parte de los PV. Límites: Caelum, Límite del Peligro."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas: Aprendizaje innato en un campo (Intelectuales), Ver lo sobrenatural",
-      "Habilidades naturales: Uso de Espada Bastarda, Tabla de defensa contra proyectiles"
+      "Habilidades naturales: Uso de Espada Bastarda, Tabla de defensa contra proyectiles",
+      "Equipo (fan-made, DP2 p. 41) — Cocytus (Espada Bastarda Calidad +20, daña Energía, bono aplica a Proyección Mágica y Psíquica): Naturaleza Humana (sagrada o impía a voluntad), Dote de la Sangre (Calibrada y Canalizadora de Constitución), Maestro de lo Oculto (Noción de Uso IV: en contraataque puede devolver conjuro, invocación, poder psíquico o técnica de Ki con su HA final + bono contraataque, sin efecto de área), Buscador de la Verdad (Noción de Uso III: al herir, mitad penalizador a Ataque Apuntado y +20 Crítico durante 5 asaltos contra ese blanco)."
     ],
     "especial": "Ficha sorpresa fan-made marcada «ESP» en p. 40; excluida expresamente de revisión oficial por el autor.",
     "tamanoTexto": "18",
@@ -116,13 +117,13 @@
         "nombre": "Persuasión",
         "nombreOriginal": "Persuasión",
         "valor": 200,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Liderazgo",
         "nombreOriginal": "Liderazgo",
         "valor": 240,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Ciencia",
@@ -134,7 +135,7 @@
         "nombre": "Historia",
         "nombreOriginal": "Historia",
         "valor": 200,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Medicina",
@@ -164,7 +165,7 @@
         "nombre": "Táctica",
         "nombreOriginal": "Táctica",
         "valor": 230,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Frialdad",

@@ -57,12 +57,14 @@
       "kiTexto": "Ki Genérico: 66 (CM 190)",
       "acumulacionesTexto": "FUE 2, DES 3, AGI 1, CON 2, POD 2, VOL 1",
       "habilidadesTexto": "Uso del Ki, Control del Ki, Extrusión de Presencia, Extensión de Aura al Arma, Transmisión de Ki, Curación por Ki, Inhumanidad.",
-      "tecnicasTexto": "Balanza del Mundo, Equilibrio"
+      "tecnicasTexto": "Balanza del Mundo (Nv 1, CM 20 · DES 5, FUE 2, POD 3): Destruir Armadura -4 TA, +40 HA, Reducción de Ki 1; Desventaja: Daño Reducido (Mitad de Daño). Equilibrio (Nv 1, CM 20 · DES 4, FUE 2, POD 3, VOL 2): Impacto de Fuerza 12, +25 Contraataque."
     },
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas: Aprendizaje Innato (Intelectuales), Uso de Armadura",
-      "Habilidades naturales: Uso de Lanza (Arma Inicial), Uso de Escudo Corporal (Arma Distinta), Tabla de Área, Tabla de Ataque Encadenado, Ars Magnus: Guardián, Tabla de Sujeción"
+      "Habilidades naturales: Uso de Lanza (Arma Inicial), Uso de Escudo Corporal (Arma Distinta), Tabla de Área, Tabla de Ataque Encadenado, Ars Magnus: Guardián, Tabla de Sujeción",
+      "Órdenes de Árbitro [NO canon según el autor] (DP2 p. 25, acción pasiva, solo subordinados voluntarios de menor rango): Motum (recoloca en radio 2 km, 1 Ki/5 asaltos), Opugnis (+30 acción ofensiva a ≤100 m, 5 Ki), Credo (+10 combate en 2 km mientras no actúe), Ensis (+dif. Presencia hasta +30 a defensa + contraataque, 5 Ki).",
+      "Montura (DP2 p. 25) — Boco, La Gran Roja (Avestruz Roja): Nv 4, Turno 65, PV 880 (Acumulación), TA 6 (Barda Pesada +5), HA 105, Daño 45 (Pico y Garras [FIL] Limitada), AGI 11 DES 4 CON 8 FUE 11 INT 3 PER 5 POD 5 VOL 3, LA 60, RF/RV/RE 55 RM 45 RP 35, Inhumanidad; Sec: Atletismo 145, Nadar 65, Saltar 75, Trepar 65, Advertir 60, Frialdad 50, Proezas 75, Resistir 55."
     ],
     "especial": "En el canon oficial su armadura no emplea Órdenes y resulta aún más singular que sus armas.",
     "tamanoTexto": "20",
@@ -134,7 +136,7 @@
         "nombre": "Persuasión",
         "nombreOriginal": "Persuasión",
         "valor": 90,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Ciencia",
@@ -170,7 +172,7 @@
         "nombre": "Táctica",
         "nombreOriginal": "Táctica",
         "valor": 200,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Frialdad",

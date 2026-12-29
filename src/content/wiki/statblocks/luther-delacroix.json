@@ -70,7 +70,8 @@
     "habilidadesEsenciales": [],
     "poderes": [
       "Ventajas/Desventajas: Don Limitado, Poder Natural, Dicción Mágica, Desequilibrio Elemental (Nigromancia), Lenta Recuperación de Magia",
-      "Habilidades naturales: Uso de Pistola de mecha"
+      "Habilidades naturales: Uso de Pistola de mecha",
+      "Equipo (fan-made, DP2 p. 8) — Faux Et Versiculum Mortem (grimorio con conjuros 10–70 de Nigromancia en todos los Grados): Esencia No Muerta (cuenta como No Muerto Superior a elección), Potencia Nigromántica (+20 al Zeón máx. de conjuros innatos de Nigromancia), Potencial No Muerto (+10 Toda Acción y +1 INT a No Muertos en 1 km), Energía Nigromántica (Noción de Uso II: mantiene 1 conjuro diario de Nigromancia de hasta 40 pts). Condena de Plata: Falso No Muerto (No Muertos INT ≤ 4 superan RM 140 o no atacan), Control Nigromántico (Noción de Uso II: 20 Zeón o 2 Ki dirige un No Muerto INT ≤ 4 durante 5 asaltos, RM 120 para desobedecer, máx. = VOL), Sello de Señor (+20 RM a Controlar a los Muertos)."
     ],
     "especial": "RM 105 frente a Nigromancia / 65 Otras.",
     "tamanoTexto": "12",
@@ -166,7 +167,7 @@
         "nombre": "Valoración Mágica",
         "nombreOriginal": "Valoración Mágica",
         "valor": 140,
-        "nota": ""
+        "nota": "En cursiva en el original"
       },
       {
         "nombre": "Táctica",
