@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque de Caitleen (Accidentes geográficos relevantes). Se trata de un diminuto bosque de árboles albinos que se alza en la zona nororiental del Alberia."
+tldr: "Pequeño bosque sylvain de árboles albinos en el noreste de Alberia, consagrado a Rafael y vigilado por un espíritu natural; su madera se usa con moderación para construir Sy'luen."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Alberia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "67"
     section: "Bosque de Caitleen"
-  terminosClave: ["Bosque de Caitleen", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de Caitleen", "Alberia", "Rafael", "Sy'luen", "Bosque Blanco", "Kanon"]
 references:
   - book: "Gaïa Vol. I"
     pages: "67"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque de Caitleen** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 67).
+El **Bosque de Caitleen** es un pequeño bosque de árboles albinos en el noreste de [[alberia|Alberia]], antiguo enclave sylvain consagrado a la Beryl [[rafael|Rafael]] y similar al [[el-bosque-blanco|Bosque Blanco]] de [[kanon|Kanon]].
 
-Se trata de un diminuto bosque de árboles albinos que se alza en la zona nororiental del Alberia.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Lo protege un poderoso espíritu de la naturaleza; ocasionalmente se talan algunos ejemplares para venderlos al principado vecino y construir embarcaciones **Sy'luen**, pero mientras sea con moderación el guardián no interviene.

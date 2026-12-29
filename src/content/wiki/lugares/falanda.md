@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Falanda (Lugares de interés). (Ciudad, 32.000+ habitantes). Falanda es la mayor ciudad portuaria de Goldar."
+tldr: "Mayor ciudad portuaria de Goldar (32.000+ hab.), antiguo muelle militar de Haufmarsormen hoy próspero centro pesquero y sucursal de Sol Negro para los Yermos Gélidos."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad portuaria"
   subsistema: "Gaïa Vol. I"
+  bloque: "Goldar"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "115"
     section: "Falanda"
-  terminosClave: ["Falanda", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Falanda", "Goldar", "Haufmarsormen", "Sol Negro", "Yermos Gélidos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "115"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7C
 ---
 
-**Falanda** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 115).
+**Falanda** es la mayor ciudad portuaria de [[goldar|Goldar]] (**32.000+ habitantes**). Siglos atrás fue un importante muelle militar desde donde partían las incursiones de **Haufmarsormen** por la costa norte; aunque aún conserva algunos buques de guerra, hoy prospera sobre todo como **puerto pesquero** y mercado en auge que atrae a numerosos nómadas sin clan.
 
-(Ciudad, 32.000+ habitantes). Falanda es la mayor ciudad portuaria de Goldar.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+[[sol-negro|Sol Negro]] mantiene allí una pequeña sucursal encargada de coordinar las operaciones de sus Buscadores en los **Yermos Gélidos**.

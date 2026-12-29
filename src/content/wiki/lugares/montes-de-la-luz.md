@@ -1,21 +1,22 @@
 ---
 slug: montes-de-la-luz
 title: "Montes de la Luz"
-aliases: ["Montes de la Luz"]
+aliases: ["Montes de la Luz", "Tres Grandes Pasos", "Sylvania"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Montes de la Luz (Accidentes geográficos relevantes). Una de las pocas elevaciones que se puede encontrar en el principado, los Montes de la Luz es un conjunto de montañas que rodean completamente el…"
+tldr: "Anillo montañoso de Alberia en torno al lago del río Shea donde se oculta la legendaria Sylvania, vigilado por pequeñas fortalezas de Tol Rauko."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Alberia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "68"
     section: "Montes de la Luz"
-  terminosClave: ["Montes de la Luz", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Montes de la Luz", "Alberia", "Río Shea", "Tol Rauko", "Tres Grandes Pasos", "Sylvania"]
 references:
   - book: "Gaïa Vol. I"
     pages: "68"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7F
 ---
 
-**Montes de la Luz** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 68).
+Los **Montes de la Luz** forman un anillo montañoso en [[alberia|Alberia]] que rodea el gran lago donde nace el **río Shea**, guarnecido por pequeñas fortificaciones de [[tol-rauko|Tol Rauko]] y sus huestes.
 
-Una de las pocas elevaciones que se puede encontrar en el principado, los Montes de la Luz es un conjunto de montañas que rodean completamente el inmenso lago del que nace el río Shea.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+En el pasado permitían entrar los **Tres Grandes Pasos**, túneles excavados mágicamente que fueron derrumbados siglos atrás. Aun así, diversas grutas y pasadizos permiten alcanzar el lago —incluso pasando inadvertido ante los templarios—. En mitad de esas aguas se levanta la legendaria ciudad de **Sylvania**.

@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Llanura de los Mil Truenos (Accidentes geográficos relevantes). Esta inmensa llanura que se halla situada a pocos kilómetros al oeste de Eron, es el lugar en el que tuvo lugar la batalla final entre los…"
+tldr: "Llanura al oeste de Eron donde Arkandy Vale aplastó a los insurrectos con caballería pesada; hoy con ermitas y rumores sobre los espectros de diez nobles ejecutados."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Dalaborn"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "61"
     section: "Llanura de los Mil Truenos"
-  terminosClave: ["Llanura de los Mil Truenos", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Llanura de los Mil Truenos", "Eron", "Dalaborn", "Arkandy Vale"]
 references:
   - book: "Gaïa Vol. I"
     pages: "61"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7E
 ---
 
-**Llanura de los Mil Truenos** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 61).
+La **Llanura de los Mil Truenos**, situada a pocos kilómetros al oeste de [[eron|Eron]] ([[dalaborn|Dalaborn]]), fue escenario de la batalla final entre los insurrectos y las tropas del príncipe **Arkandy Vale**. Según las crónicas, debe su nombre al estruendo de la carga de caballería pesada, que hizo temblar la tierra como si cayesen mil truenos.
 
-Esta inmensa llanura que se halla situada a pocos kilómetros al oeste de Eron, es el lugar en el que tuvo lugar la batalla final entre los insurrectos y los ejércitos del príncipe Arkandy Vale.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Conserva varias ermitas conmemorativas frecuentadas por caballeros; entre el campesinado corre el rumor de que en noches sin luna los espectros de **diez nobles ejecutados** cabalgan por la llanura buscando venganza contra los descendientes de quienes causaron su caída.

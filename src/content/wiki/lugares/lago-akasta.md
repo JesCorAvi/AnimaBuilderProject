@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Lago Akasta (Accidentes geográficos relevantes). El lago Akasta se sitúa en la zona norte del principado, rodeado por la zona inferior de la Meseta de Somer y las Llanuras de Roh."
+tldr: "Gran lago ramificado al norte de Phaion con aldeas pesqueras, complejos recreativos e islotes boscosos peligrosos; uno esconde un nodo mágico inactivo desde hace siglos."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Phaion"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "157"
     section: "Lago Akasta"
-  terminosClave: ["Lago Akasta", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Lago Akasta", "Phaion", "Meseta de Somer", "Llanuras de Roh", "Nodo de magia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "157"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7E
 ---
 
-**Lago Akasta** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 157).
+El **Lago Akasta** se halla en el norte de [[phaion-eien-seimon|Phaion]], entre el sector sur de la Meseta de Somer y las [[llanuras-de-roh|Llanuras de Roh]]. De forma muy irregular, su masa central se ramifica en decenas de afluentes y lagos menores. Sus orillas acogen poblados pesqueros turísticos y, en el sur, un gran complejo recreativo de juegos y paseos en barca.
 
-El lago Akasta se sitúa en la zona norte del principado, rodeado por la zona inferior de la Meseta de Somer y las Llanuras de Roh.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Sus pequeños islotes boscosos resultan peligrosos debido a la fauna salvaje; uno de ellos oculta además un **poderoso nodo de magia** inactivo desde hace siglos.

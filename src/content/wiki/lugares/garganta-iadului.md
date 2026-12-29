@@ -1,21 +1,22 @@
 ---
 slug: garganta-iadului
 title: "Garganta Iadului"
-aliases: ["Garganta Iadului"]
+aliases: ["Garganta Iadului", "Camino del Demonio"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Garganta Iadului (Accidentes geográficos relevantes). Conocido también como el Camino del Demonio, es el único paso natural que da acceso a los Valles Interiores sin la necesidad de atravesar las montañas."
+tldr: "Único paso natural hacia los Valles Interiores de Moth, flanqueado por centenares de estatuas encapuchadas anteriores a Les Zigeuner y sorprendentemente seguro."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Moth"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "136"
     section: "Garganta Iadului"
-  terminosClave: ["Garganta Iadului", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Garganta Iadului", "Camino del Demonio", "Moth", "Valles Interiores", "Les Zigeuner"]
 references:
   - book: "Gaïa Vol. I"
     pages: "136"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7C
 ---
 
-**Garganta Iadului** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 136).
+La **Garganta Iadului** (*Camino del Demonio*) es el único paso natural que accede a los **Valles Interiores** de [[moth|Moth]] sin cruzar las montañas. Se extiende a lo largo de varios kilómetros sinuosos cuyas paredes muestran **centenares de descomunales estatuas** talladas en la propia roca que representan hombres encapuchados vigilando el tránsito.
 
-Conocido también como el Camino del Demonio, es el único paso natural que da acceso a los Valles Interiores sin la necesidad de atravesar las montañas.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Se ignora quién las esculpió, aunque datan probablemente de antes de la llegada de **Les Zigeuner**. Pese a su aspecto sobrecogedor, jamás se han registrado incidentes allí, convirtiéndolo paradójicamente en uno de los enclaves más tranquilos del principado.

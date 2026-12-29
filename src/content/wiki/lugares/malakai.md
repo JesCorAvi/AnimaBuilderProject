@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Malakai (Lugares de interés). (Metrópolis, 67.000+ habitantes). La segunda mayor ciudad del principado, Malakai, es considerada como una versión reducida de la capital."
+tldr: "Segunda ciudad de Lucrecio (67.000+ hab.), nudo mercantil entre la Alianza Azur y el Imperio en las Llanuras de Fuchs y única fortaleza de Tol Rauko en el principado."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Metrópolis"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lucrecio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "205"
     section: "Malakai"
-  terminosClave: ["Malakai", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Malakai", "Lucrecio", "Llanuras de Fuchs", "Alianza Azur", "Tol Rauko", "Lucanor Giovanni"]
 references:
   - book: "Gaïa Vol. I"
     pages: "205"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7E
 ---
 
-**Malakai** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 205).
+**Malakai** es la segunda mayor ciudad de [[lucrecio|Lucrecio]] (**67.000+ habitantes**), vista como una versión reducida de la capital: un núcleo de grandes bloques de edificios sobre el casco viejo rodeado de miles de casas bajas tradicionales.
 
-(Metrópolis, 67.000+ habitantes). La segunda mayor ciudad del principado, Malakai, es considerada como una versión reducida de la capital.
+## Comercio y presencia templaria
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Emplazada en el centro de las **Llanuras de Fuchs**, controla la mayoría de transacciones y envíos hacia la **Alianza Azur** y [[abel|el Imperio]], cuya coexistencia en sus calles ha desencadenado más de un enfrentamiento grave.
+
+Alberga además una pequeña fortaleza de [[tol-rauko|Tol Rauko]] —la única en [[lucrecio|Lucrecio]]—, gesto con el que [[lucanor-giovanni|Lucanor]] busca mantener buenas relaciones con los templarios.

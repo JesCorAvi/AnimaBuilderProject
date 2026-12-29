@@ -1,21 +1,22 @@
 ---
 slug: bosque-mazgo
 title: "Bosque Mazgo"
-aliases: ["Bosque Mazgo"]
+aliases: ["Bosque Mazgo", "Mazgo"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque Mazgo (Accidentes geográficos relevantes). Mazgo es un amplio bosque de robles y abedules situado en la zona meridional de Remo."
+tldr: "Bosque de robles y abedules del sur de Remo rico en plantas medicinales raras, refugio actual de numerosos refugiados acosados por fieras locales."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Remo"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "99"
     section: "Bosque Mazgo"
-  terminosClave: ["Bosque Mazgo", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque Mazgo", "Remo", "Plantas medicinales", "Refugiados"]
 references:
   - book: "Gaïa Vol. I"
     pages: "99"
@@ -24,8 +25,4 @@ status: revisado
 lot: G7B
 ---
 
-**Bosque Mazgo** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 99).
-
-Mazgo es un amplio bosque de robles y abedules situado en la zona meridional de Remo.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+**Bosque Mazgo** es un extenso bosque de robles y abedules en el sur de [[remo|Remo]], famoso entre herbolarios y médicos de otras naciones por sus **plantas medicinales raras**. Al haber escapado al ataque imperial, numerosos refugiados se han instalado en él para sobrevivir cazando y recolectando; su principal peligro son las fieras del bosque, que han encontrado en ellos una nueva presa habitual.

@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque Gris (Accidentes geográficos relevantes). Este silencioso bosque de sauces y tejos se encuentra situado cerca de Belfort, separando varias comunidades."
+tldr: "Silencioso bosque de sauces y tejos junto a Belfort (Alberia) marcado por desapariciones causadas por un enorme nido de Lagor psíquicos."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Alberia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "67"
     section: "Bosque Gris"
-  terminosClave: ["Bosque Gris", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque Gris", "Belfort", "Alberia", "Lagor"]
 references:
   - book: "Gaïa Vol. I"
     pages: "67"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque Gris** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 67).
+El **Bosque Gris** es una silenciosa foresta de sauces y tejos próxima a [[belfort|Belfort]], en [[alberia|Alberia]], evitada por los lugareños fuera de los caminos debido a repetidas desapariciones sin rastro.
 
-Este silencioso bosque de sauces y tejos se encuentra situado cerca de Belfort, separando varias comunidades.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+El peligro real es un enorme nido de **Lagor** (descritos en el compendio de criaturas del libro básico), depredadores dotados de habilidades psíquicas que cazan tanto fauna local como humanos incautos.
+:::

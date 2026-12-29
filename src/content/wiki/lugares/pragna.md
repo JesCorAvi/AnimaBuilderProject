@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Pragna (Lugares de interés). (Ciudad, 27.000+ habitantes). Ubicada en la ladera de una montaña, cerca de La Llaga del Mártir, Pragna es una pequeña urbe con muchos siglos de historia, pues es la única urbe…"
+tldr: "Única urbe de Dwänholf superviviente a la Guerra de Dios (27.000+ hab.), laberinto montañoso de contrabando y mercenarios gobernado por el exmercenario Karlen «un ojo» Braxtus."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad"
   subsistema: "Gaïa Vol. I"
+  bloque: "Dwänholf"
+  lider: "Karlen «un ojo» Braxtus"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "143"
     section: "Pragna"
-  terminosClave: ["Pragna", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Pragna", "Dwänholf", "La Llaga del Mártir", "Guerra de Dios", "Karlen Braxtus"]
 references:
   - book: "Gaïa Vol. I"
     pages: "143"
@@ -24,8 +26,6 @@ status: revisado
 lot: G7F
 ---
 
-**Pragna** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 143).
+**Pragna** es una ciudad de ladera (**27.000+ habitantes**) próxima a [[la-llaga-del-martir|La Llaga del Mártir]], en [[dwanholf|Dwänholf]]. Única urbe del principado que sobrevivió a la [[la-guerra-de-dios|Guerra de Dios]], su trazado en pendiente forma un verdadero laberinto de escaleras y callejones.
 
-(Ciudad, 27.000+ habitantes). Ubicada en la ladera de una montaña, cerca de La Llaga del Mártir, Pragna es una pequeña urbe con muchos siglos de historia, pues es la única urbe del principado que sobrevivió a la…
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Especializada en el **contrabando de mercancías de la Costa de Comercio** y punto frecuente de reunión mercenaria, obedece actualmente a **Karlen «un ojo» Braxtus** (*Guerrero Nv 5, ♂*), célebre exmercenario convertido en señor del crimen tras eliminar al consejo nobiliario y a sus propios señores.

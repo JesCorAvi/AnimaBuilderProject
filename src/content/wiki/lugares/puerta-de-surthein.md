@@ -1,21 +1,22 @@
 ---
 slug: puerta-de-surthein
 title: "Puerta de Surthein"
-aliases: ["Puerta de Surthein"]
+aliases: ["Puerta de Surthein", "Surthein"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Puerta de Surthein (Lugares de interés). (Edificación, 50+ habitantes). Este lugar es una enorme edificación de piedra negra llena de vidrieras, similar a una gran catedral, en cuyo interior se levanta un…"
+tldr: "Catedral de piedra negra con un portón metálico en Goldar (50+ hab.), supuesto umbral de partida de los Aityr y protegida por Tol Rauko frente a la Inquisición."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Edificación ancestral"
   subsistema: "Gaïa Vol. I"
+  bloque: "Goldar"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "116"
     section: "Puerta de Surthein"
-  terminosClave: ["Puerta de Surthein", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Puerta de Surthein", "Goldar", "Aityr", "Inquisición", "Tol Rauko"]
 references:
   - book: "Gaïa Vol. I"
     pages: "116"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7F
 ---
 
-**Puerta de Surthein** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 116).
+La **Puerta de Surthein** es una enorme edificación de piedra negra llena de vidrieras (**50+ habitantes**), semejante a una catedral, que aloja un monumental portón metálico aparentemente sin destino en [[goldar|Goldar]].
 
-(Edificación, 50+ habitantes). Este lugar es una enorme edificación de piedra negra llena de vidrieras, similar a una gran catedral, en cuyo interior se levanta un monumental portón de metal que, aparentemente, no…
+## Protección y origen
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+En el pasado [[la-inquisicion|la Inquisición]] exigió reiteradamente su demolición, generando graves tensiones entre la [[iglesia-de-abel|Iglesia]] y los clanes; solo la intervención de [[tol-rauko|Tol Rauko]] garantizó su protección oficial. Los mitos norteños afirman que es la puerta empleada por los [[credo-aityr|Aityr]] al retirarse del mundo; su arquitectura no se asemeja a ninguna otra conocida y difícilmente pudo ser levantada por manos humanas.

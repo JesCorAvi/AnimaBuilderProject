@@ -1,21 +1,22 @@
 ---
 slug: bosque-de-wulfgar
 title: "Bosque de Wulfgar"
-aliases: ["Bosque de Wulfgar"]
+aliases: ["Bosque de Wulfgar", "Wulfgar", "Bilkanda"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque de Wulfgar (Accidentes geográficos relevantes). Esta vasta extensión de abetos y pinos que se encuentra situada en la parte central del reino es uno de los bosques que encierra una mayor cantidad de…"
+tldr: "Uno de los bosques más densos del norte (Goldar), rodeado de mitos espirituales, poblado por lobos albinos gigantes y supuesto descanso de Bilkanda."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Goldar"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "115"
     section: "Bosque de Wulfgar"
-  terminosClave: ["Bosque de Wulfgar", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de Wulfgar", "Goldar", "Lobos albinos", "Bilkanda"]
 references:
   - book: "Gaïa Vol. I"
     pages: "115"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque de Wulfgar** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 115).
+El **Bosque de Wulfgar** es una vasta y densísima extensión de abetos y pinos en el centro de [[goldar|Goldar]], considerada entre las forestas más difíciles de cruzar del norte continental.
 
-Esta vasta extensión de abetos y pinos que se encuentra situada en la parte central del reino es uno de los bosques que encierra una mayor cantidad de mitos y leyendas.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Abundan los mitos que lo describen encantado por espíritus y con árboles que abren paso hacia lugares desconocidos. En él viven gigantescos **lobos albinos** que solo atacan si se sienten amenazados; según la leyenda, en algún punto interior reposa **Bilkanda**, la gran madre de todos los lobos.

@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Grieta de la Espada (Accidentes geográficos relevantes). Una enorme fisura que nace en la parte más elevada de los acantilados de la Costa Brechada y se extiende a lo largo de varios kilómetros por el…"
+tldr: "Enorme fisura recta de paredes lisas que penetra desde la Costa Brechada (Arlan) tierra adentro, navegable en embarcaciones ligeras e investigada por Tol Rauko y Sol Negro."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Arlan"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "80"
     section: "Grieta de la Espada"
-  terminosClave: ["Grieta de la Espada", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Grieta de la Espada", "Costa Brechada", "Arlan", "Tol Rauko", "Sol Negro"]
 references:
   - book: "Gaïa Vol. I"
     pages: "80"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7C
 ---
 
-**Grieta de la Espada** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 80).
+La **Grieta de la Espada** es una enorme fisura que parte de lo alto de los acantilados de la **Costa Brechada** y se interna varios kilómetros en [[arlan|Arlan]]. Llena de agua salada al conectar directamente con el mar, resulta navegable para barcos de bajo calado.
 
-Una enorme fisura que nace en la parte más elevada de los acantilados de la Costa Brechada y se extiende a lo largo de varios kilómetros por el interior del principado.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su trazado completamente recto y sus paredes lisas llevan a muchos ocultistas a sospechar un origen sobrenatural de poder descomunal. El reciente interés de [[tol-rauko|Tol Rauko]] por la zona ha despertado también la codicia de [[sol-negro|Sol Negro]], ansiosa por apoderarse de lo que causó semejante cicatriz si aún yace allí.

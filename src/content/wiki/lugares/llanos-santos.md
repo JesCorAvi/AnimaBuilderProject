@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Llanos Santos (Accidentes geográficos relevantes). Las llanuras centrales del territorio reciben el nombre de Llanos Santos por la enorme cantidad de iglesias que hay en ellas."
+tldr: "Vastas praderas centrales de Bellafonte salpicadas de iglesias que sustituyen a las posadas; el viento arrastra el repicar de sus campanas a kilómetros de distancia."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Bellafonte"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "105"
     section: "Llanos Santos"
-  terminosClave: ["Llanos Santos", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Llanos Santos", "Bellafonte", "Iglesias"]
 references:
   - book: "Gaïa Vol. I"
     pages: "105"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7E
 ---
 
-**Llanos Santos** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 105).
+Los **Llanos Santos** ocupan las planicies centrales de [[bellafonte|Bellafonte]] y deben su nombre al gran número de **iglesias** repartidas entre sus verdes praderas. Como estos templos ofrecen refugio a los caminantes a cambio de un donativo, en la comarca escasean las posadas convencionales.
 
-Las llanuras centrales del territorio reciben el nombre de Llanos Santos por la enorme cantidad de iglesias que hay en ellas.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Ante la ausencia de barreras naturales, el viento arrastra el tañido de las campanas a grandes distancias; oír su repique sin ver ningún campanario suele sobrecoger a peregrinos y creyentes, como si proviniera del propio cielo.

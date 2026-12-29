@@ -1,21 +1,22 @@
 ---
 slug: desierto-de-senna
 title: "Desierto de Senna"
-aliases: ["Desierto de Senna"]
+aliases: ["Desierto de Senna", "Senna"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Desierto de Senna (Accidentes geográficos relevantes). Senna, el mayor de los tres desiertos pétreos de Kushistán, se extiende en el oeste sirviendo de frontera con Lucrecio y Argos."
+tldr: "El mayor de los tres desiertos pétreos de Kushistán, frontera con Lucrecio y Argos; hogar de tribus nómadas y reforzado militarmente por el Gran Sultán."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "177"
     section: "Desierto de Senna"
-  terminosClave: ["Desierto de Senna", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Desierto de Senna", "Kushistán", "Lucrecio", "Argos", "Tribus nómadas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "177"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7B
 ---
 
-**Desierto de Senna** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 177).
+El **Desierto de Senna** es el mayor de los tres desiertos pétreos de [[kushistan|Kushistán]] y forma su frontera occidental con [[lucrecio|Lucrecio]] y [[argos|Argos]]. Lleno de desniveles, grietas, montes y desfiladeros ricos en escondites naturales, sostiene a numerosas **tribus nómadas** gracias a la caza escasa y a oasis secretos que solo ellas conocen.
 
-Senna, el mayor de los tres desiertos pétreos de Kushistán, se extiende en el oeste sirviendo de frontera con Lucrecio y Argos.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Durante siglos sus guerreros han frenado cualquier incursión procedente del oeste; aunque solían bastar unas pocas partidas de vigilancia, en los últimos meses el Gran Sultán ha multiplicado la presencia militar en previsión de guerra.

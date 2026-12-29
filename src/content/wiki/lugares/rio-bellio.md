@@ -1,21 +1,22 @@
 ---
 slug: rio-bellio
 title: "Río Bellio"
-aliases: ["Río Bellio"]
+aliases: ["Río Bellio", "Bellio"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Río Bellio (Accidentes geográficos relevantes). Bellio es el río de mayor longitud y calado de todo Bellafonte, el cual cruza casi la totalidad de la nación hasta desembocar en el Océano Calistis."
+tldr: "El río más largo y caudaloso de Bellafonte, cruzado por cuatro grandes puentes y regulado por una gran presa tras las riadas que afectaron incluso a la capital."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Bellafonte"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "106"
     section: "Río Bellio"
-  terminosClave: ["Río Bellio", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Río Bellio", "Bellafonte", "Océano Calistis", "Presa"]
 references:
   - book: "Gaïa Vol. I"
     pages: "106"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7F
 ---
 
-**Río Bellio** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 106).
+El **Río Bellio** es el curso fluvial más largo y caudaloso de [[bellafonte|Bellafonte]], atravesando casi toda la nación hasta desembocar en el **Océano Calistis**.
 
-Bellio es el río de mayor longitud y calado de todo Bellafonte, el cual cruza casi la totalidad de la nación hasta desembocar en el Océano Calistis.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su corriente sumamente intensa impide navegarlo a la mayoría de pequeñas barcas, por lo que **cuatro grandes puentes de metal y piedra** facilitan el cruce en distintos tramos. Ante las históricas riadas que llegaron a golpear a la propia capital, el anterior archiduque mandó levantar una **gran presa** que hasta hoy ha contenido las inundaciones.
