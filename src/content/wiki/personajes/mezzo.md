@@ -1,33 +1,39 @@
 ---
 slug: mezzo
-title: "Mezzo"
-aliases: ["Mezzo"]
+title: "Duque Mateo di Mezzo"
+aliases: ["Mezzo", "Mateo di Mezzo", "Duque Mateo di Mezzo"]
 namespace: lore
 category: personajes
-bookTheme: core
-coverage: breve
+bookTheme: dominus
+coverage: completo
 priority: 44
-tldr: "Mezzo (Paladín Nv 4, ♂). Mezzo quien tiene una relación muy cercana al archiduque Stratto. Elisio engloba un gran número de órdenes militares, que compiten anualmente en las cercanías de la ciudad en unos juegos de…"
+tldr: "Gobernante real de Elisio (Bellafonte, Paladín Nv 4, ♂) con sede en el castillo santo del Amanecer. Muy próximo al archiduque Juliano Stratto, supervisa una ciudad que acoge numerosas órdenes militares y juegos de guerra anuales."
 infobox:
   tipo: "PNJ oficial (Paladín Nv 4)"
-  subsistema: "Gaïa Vol. I"
+  subsistema: "Bellafonte / Elisio"
+  afiliacion: "Bellafonte (aliado de Juliano Stratto)"
+  origen: "Elisio, Bellafonte"
+  tituloCargo: "Duque y gobernante de Elisio"
   raza: "Humano"
   nivel: "4"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "107"
-    section: "Mezzo"
-  terminosClave: ["Mezzo", "Gaïa Vol. I", "Paladín Nv 4"]
+    section: "Bellafonte — Elisio"
+  terminosClave: ["Mateo di Mezzo", "Elisio", "Bellafonte", "Juliano Stratto", "Samael"]
 references:
   - book: "Gaïa Vol. I"
     pages: "107"
-    section: "Mezzo"
+    section: "Bellafonte — Elisio"
 status: revisado
-lot: G6C
+lot: E6B3
 ---
 
-**Mezzo** (*Paladín Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 107).
+El duque **Mateo di Mezzo** (*Paladín Nv 4, ♂*) es el auténtico gobernante de [[elisio|Elisio]], en [[bellafonte|Bellafonte]], y reside en el **castillo santo del Amanecer** en el distrito céntrico (*El Corazón*) (*Gaïa Vol. I*, p. 107). *(Nota: las menciones a «Mezzo Forte» en Arcana Exxet, Compilación de los Foros y Complemento Web Vol. 3 corresponden a un conjuro homónimo sin relación con este personaje.)*
 
-Mezzo quien tiene una relación muy cercana al archiduque Stratto. Elisio engloba un gran número de órdenes militares, que compiten anualmente en las cercanías de la ciudad en unos juegos de guerra muy conocidos.
+## Posición en Elisio
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Vínculo con [[juliano-stratto|Juliano Stratto]]:** mantiene una relación muy estrecha con el archiduque de Bellafonte mientras equilibra la sana competitividad entre las casas de los barrios (*Merello*, *Grimaldi* y los señores del sur).
+- **Entorno militar y oculto:** Elisio concentra numerosas órdenes militares que compiten anualmente en juegos de guerra; además, [[samael|Samael]] mantiene una fuerte presencia oculta en la ciudad (sobre todo de *Sylvain* y otras entidades).
+
+Consulta [[elisio|Elisio]], [[bellafonte|Bellafonte]] y [[juliano-stratto|Juliano Stratto]].

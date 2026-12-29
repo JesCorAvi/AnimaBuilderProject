@@ -1,33 +1,38 @@
 ---
 slug: naresh-kerala
 title: "Naresh Kerala"
-aliases: ["Naresh Kerala"]
+aliases: ["Naresh Kerala", "Kerala"]
 namespace: lore
 category: personajes
 bookTheme: dominus
-coverage: breve
+coverage: completo
 priority: 44
-tldr: "Naresh Kerala (Tecnicista Nv 6, ♀). Naresh Kerala es la cabecilla de la fortaleza, una de las pocas mujeres de Thirghú que ha obtenido reconocimiento como guerrera gracias a su dominio de las habilidades del Ki."
+tldr: "Tecnicista Nv 6 (♀) que lidera una fortaleza de Thirghú; una de las escasas mujeres guerreras reconocidas allí gracias a su dominio del Ki. Beligerante, encabeza incursiones de represalia contra las avanzadillas de Dandalion en la sabana de Kashmir."
 infobox:
   tipo: "PNJ oficial (Tecnicista Nv 6)"
-  subsistema: "Gaïa Vol. I"
-  raza: "Humano"
+  subsistema: "Baho / Thirghú"
+  afiliacion: "Fortaleza de Thirghú"
+  origen: "Baho"
+  tituloCargo: "Comandante de fortaleza en Thirghú"
+  raza: "Humana"
   nivel: "6"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "216"
-    section: "Naresh Kerala"
-  terminosClave: ["Naresh Kerala", "Gaïa Vol. I", "Tecnicista Nv 6"]
+    pages: "216–217"
+    section: "Baho — Thirghú (Naresh Kerala)"
+  terminosClave: ["Naresh Kerala", "Thirghú", "Baho", "Ki", "Dandalion"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "216"
-    section: "Naresh Kerala"
+    pages: "216–217"
+    section: "Baho — Thirghú e ilustración"
 status: revisado
-lot: G6E
+lot: E6B3
 ---
 
-**Naresh Kerala** (*Tecnicista Nv 6, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 216).
+**Naresh Kerala** (*Tecnicista Nv 6, ♀*) dirige una fortaleza de [[thirghu|Thirghú]], en [[baho|Baho]] (*Gaïa Vol. I*, pp. 216–217). Es una de las pocas mujeres del entorno que ha alcanzado reconocimiento como guerrera gracias a su notable dominio de las **habilidades del Ki**.
 
-Naresh Kerala es la cabecilla de la fortaleza, una de las pocas mujeres de Thirghú que ha obtenido reconocimiento como guerrera gracias a su dominio de las habilidades del Ki.
+## Papel fronterizo
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+De carácter muy beligerante, Kerala encabeza periódicamente partidas de venganza contra las avanzadillas desplegadas por el Árbitro de Azur *Dandalion* en la sabana de [[kashmir|Kashmir]] (*Gaïa Vol. I*, p. 216).
+
+Consulta [[thirghu|Thirghú]], [[baho|Baho]] y [[kashmir|Kashmir]].

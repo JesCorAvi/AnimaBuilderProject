@@ -1,33 +1,42 @@
 ---
 slug: cardenal-vicente-aparicio
 title: "Cardenal Vicente Aparicio"
-aliases: ["Cardenal Vicente Aparicio"]
+aliases: ["Cardenal Vicente Aparicio", "Vicente Aparicio"]
 namespace: lore
 category: personajes
-bookTheme: core
-coverage: breve
+bookTheme: elan
+coverage: completo
 priority: 44
-tldr: "Cardenal Vicente Aparicio (Novel Nv 3, ♂). Representante de la Iglesia en el principado, el Cardenal Vicente es un voluminoso hombre de gran corazón."
+tldr: "Representante de la Iglesia en Phaion (Novel Nv 3, ♂), hombre corpulento y progresista muy querido por el pueblo por financiar escuelas, hospitales y ayuda a los necesitados, hasta el punto de pedirse su beatificación."
 infobox:
   tipo: "PNJ oficial (Novel Nv 3)"
-  subsistema: "Gaïa Vol. I"
+  subsistema: "Phaion Eien Seimon / Iglesia de Abel"
+  afiliacion: "Iglesia de Abel (Phaion)"
+  origen: "Phaion Eien Seimon"
+  tituloCargo: "Cardenal de Phaion"
   raza: "Humano"
   nivel: "3"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "155"
-    section: "Cardenal Vicente Aparicio"
-  terminosClave: ["Cardenal Vicente Aparicio", "Gaïa Vol. I", "Novel Nv 3"]
+    section: "Phaion — Cardenal Vicente Aparicio"
+  terminosClave: ["Vicente Aparicio", "Phaion", "Iglesia de Abel"]
 references:
   - book: "Gaïa Vol. I"
     pages: "155"
-    section: "Cardenal Vicente Aparicio"
+    section: "Phaion"
+  - book: "El Círculo de Bardos"
+    pages: "L782"
+    section: "Inspiración del personaje"
 status: revisado
-lot: G6D
+lot: E6B3
 ---
 
-**Cardenal Vicente Aparicio** (*Novel Nv 3, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 155).
+El **Cardenal Vicente Aparicio** (*Novel Nv 3, ♂*) es el representante de [[iglesia-de-abel|la Iglesia de Abel]] en [[phaion-eien-seimon|Phaion]] (*Gaïa Vol. I*, p. 155).
 
-Representante de la Iglesia en el principado, el Cardenal Vicente es un voluminoso hombre de gran corazón.
+## Labor e inspiración
 
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+- **Cardenal progresista:** es un hombre voluminoso de gran corazón cuya postura progresista le ha causado problemas más de una vez. Administra los fondos destinados a escuelas, hospitales y centros de asistencia para los más necesitados; el pueblo lo adora hasta el punto de haber pedido su **beatificación** en varias ocasiones.
+- **Origen creativo (*El Círculo de Bardos*, L782):** Carlos B. García explicó que se inspiró en las anécdotas de su tío sacerdote, también llamado Vicente, sobre un cura regordete de los años veinte que gastó toda su fortuna personal en escuelas y ayuda vecinal.
+
+Consulta [[phaion-eien-seimon|Phaion]] e [[iglesia-de-abel|Iglesia de Abel]].
