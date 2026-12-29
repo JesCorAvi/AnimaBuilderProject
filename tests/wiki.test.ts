@@ -460,42 +460,42 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     const combateChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(combateChunkPath, 'utf-8')),
     );
-    expect(combateChunk.articles.length).toBeGreaterThanOrEqual(12);
+    expect(combateChunk.articles.length).toBeGreaterThanOrEqual(26);
     expect(combateChunk.articles.some((a) => a.slug === 'presa')).toBe(true);
 
     const creacionChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'creacion.json'), 'utf-8')),
     );
-    expect(creacionChunk.articles.length).toBeGreaterThanOrEqual(9);
+    expect(creacionChunk.articles.length).toBeGreaterThanOrEqual(14);
 
     const magiaChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'magia.json'), 'utf-8')),
     );
-    expect(magiaChunk.articles.length).toBeGreaterThanOrEqual(12);
+    expect(magiaChunk.articles.length).toBeGreaterThanOrEqual(28);
     expect(magiaChunk.articles.find((a) => a.slug === 'elan-y-dones')?.bookTheme).toBe('elan');
 
     const kiChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'ki.json'), 'utf-8')),
     );
-    expect(kiChunk.articles.length).toBeGreaterThanOrEqual(9);
+    expect(kiChunk.articles.length).toBeGreaterThanOrEqual(23);
     expect(kiChunk.articles.every((a) => a.bookTheme === 'dominus')).toBe(true);
 
     const psiquicosChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'psiquicos.json'), 'utf-8')),
     );
-    expect(psiquicosChunk.articles.length).toBeGreaterThanOrEqual(4);
+    expect(psiquicosChunk.articles.length).toBeGreaterThanOrEqual(8);
     expect(psiquicosChunk.articles.every((a) => a.bookTheme === 'psychic')).toBe(true);
 
     const artefactosChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'artefactos.json'), 'utf-8')),
     );
-    expect(artefactosChunk.articles.length).toBeGreaterThanOrEqual(5);
+    expect(artefactosChunk.articles.length).toBeGreaterThanOrEqual(18);
     expect(artefactosChunk.articles.every((a) => a.bookTheme === 'core' || a.bookTheme === 'arcana')).toBe(true);
 
     const bestiarioChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'bestiario.json'), 'utf-8')),
     );
-    expect(bestiarioChunk.articles.length).toBeGreaterThanOrEqual(5);
+    expect(bestiarioChunk.articles.length).toBeGreaterThanOrEqual(16);
     expect(bestiarioChunk.articles.every((a) => a.namespace === 'reglas')).toBe(true);
 
     const gaiaChunk = WikiChunkSchema.parse(
@@ -507,15 +507,17 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     const faqChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'faq.json'), 'utf-8')),
     );
-    expect(faqChunk.articles.length).toBeGreaterThanOrEqual(1);
+    expect(faqChunk.articles.length).toBeGreaterThanOrEqual(6);
     const sistemaChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'sistema.json'), 'utf-8')),
     );
     expect(sistemaChunk.category).toBe('sistema');
+    expect(sistemaChunk.articles.length).toBeGreaterThanOrEqual(32);
     const direccionChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'chunks', 'direccion.json'), 'utf-8')),
     );
     expect(direccionChunk.category).toBe('direccion');
+    expect(direccionChunk.articles.length).toBeGreaterThanOrEqual(21);
 
     const searchIndexReglas = loadArticleSearchIndex(fs.readFileSync(searchIndexReglasPath, 'utf-8'));
     const searchIndexLore = loadArticleSearchIndex(fs.readFileSync(searchIndexLorePath, 'utf-8'));

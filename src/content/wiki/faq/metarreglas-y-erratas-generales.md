@@ -89,12 +89,12 @@ A diferencia de un anexo separado, todas las respuestas relevantes de **`Compila
 :::author-faq{id="faq-meta-regla-10"}:::
 :::author-faq{id="faq-meta-incapaz-errar"}:::
 
-## Sistemas alternativos de Los que Caminaron (pp. 180–183)
+## Sistemas alternativos y sub-índices de erratas
 
-Cuando el ritmo narrativo o la escala del encuentro superan el asalto estándar de [[flujo-del-asalto|Flujo del Asalto]], *LQC* propone dos variantes opcionales:
-- **Combate Dramático (`p. 180`):** abstrae duelos cinematográficos o persecuciones largas en asaltos narrativos simplificados.
-- **Combate de Masas (`pp. 181–183`):** agrupa ejércitos o manadas en una sola ficha agregada (*PV totales, HA, Daño, HD/TA e Iniciativa* colectiva), con reglas específicas para ataques en área, conjuros de masas y *Desorganización*.
+- **Fe de erratas por libro:** [[fe-de-erratas-core-exxet|Core Exxet y Edición Revisada]], [[fe-de-erratas-dominus-exxet|Dominus Exxet]] y [[fe-de-erratas-arcana-y-prometheus|Arcana, Prometheus y LQC]].
+- **Índices de Q&As del autor:** [[compilacion-de-los-foros-reglas|Compilación de los Foros]] (incluye la contradicción de la p. 37) e [[indice-de-reglas-en-el-circulo-de-bardos|Índice de El Círculo de Bardos]].
+- **Sistemas alternativos (*LQC*, pp. 180–183):** [[combate-dramatico|Combate Dramático]] y [[combate-de-masas|Combate de Masas]].
 
 ## Accesos rápidos por subsistema
 
-[[ataque-y-defensa|Combate]] · [[creacion-de-personajes|Creación]] · [[fundamentos-de-la-magia|Magia]] · [[fundamentos-del-ki|Ki y Némesis]] · [[fundamentos-psiquicos|Psíquicos]] · [[fundamentos-de-artefactos|Artefactos]] · [[gnosis-y-natura|Gnosis y Bestiario]] · [[cosmologia-y-la-vigilia|Cosmología y Gaïa]].
+[[creacion-de-personajes|Creación]] · [[labor-del-director-y-reglas-especiales|Dirección]] · [[ataque-y-defensa|Combate]] · [[fundamentos-de-la-magia|Magia]] · [[fundamentos-del-ki|Ki y Némesis]] · [[fundamentos-psiquicos|Psíquicos]] · [[fundamentos-de-artefactos|Artefactos]] · [[gnosis-y-natura|Gnosis y Bestiario]] · [[cosmologia-y-la-vigilia|Cosmología y Gaïa]].
