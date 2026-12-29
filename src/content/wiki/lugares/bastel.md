@@ -5,17 +5,19 @@ aliases: ["Bastel"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Bastel (Lugares de interés). (Ruinas, sin habitantes conocidos). En cuanto a extensión, Bastel es el conjunto de las mayores ruinas no humanas de Remo."
+tldr: "Las mayores ruinas no humanas de Remo: en realidad una prisión subterránea sellada desde hace más de mil años y custodiada por descomunales serpientes negras."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ruinas ancestrales"
   subsistema: "Gaïa Vol. I"
+  bloque: "Remo"
+  estado: "Sin habitantes conocidos (parcialmente sellada)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "99"
     section: "Bastel"
-  terminosClave: ["Bastel", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Bastel", "Remo", "Tol Rauko", "Beryls", "Shajads", "Serpientes negras"]
 references:
   - book: "Gaïa Vol. I"
     pages: "99"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7A
 ---
 
-**Bastel** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 99).
+**Bastel** constituye el conjunto más extenso de ruinas no humanas de [[remo|Remo]]: muros y columnas dispersos a lo largo de varios kilómetros que evocan una gran metrópoli antigua. Entre los escombros aparecen vestigios de templos consagrados tanto a las **Beryls** como a los **Shajads**, además de entidades desconocidas. Aunque parece improbable hallar tesoros, [[tol-rauko|Tol Rauko]] selló varios sectores y vigila periódicamente que la zona permanezca tranquila.
 
-(Ruinas, sin habitantes conocidos). En cuanto a extensión, Bastel es el conjunto de las mayores ruinas no humanas de Remo.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Ni siquiera los templarios saben que Bastel es en realidad una enorme **prisión subterránea** para criaturas sobrenaturales condenadas por diversos crímenes. Sus celdas permanecen intactas bajo tierra con los reclusos sellados desde hace más de **mil años**. Custodian el lugar descomunales **serpientes negras** que se desplazan por el subsuelo y emergen cíclicamente cada varios años para alimentarse.
+:::

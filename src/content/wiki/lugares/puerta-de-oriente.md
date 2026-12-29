@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Puerta de Oriente (Lugares de interés). (Edificación, sin habitantes). La Puerta de Oriente es una de las construcciones más antiguas del principado."
+tldr: "Antiguo arco megalítico de cien metros en Phaion erigido hace casi 2.000 años para enlazar con la Puerta de Occidente de Lannet; hoy célebre entre viajeros y enamorados."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Edificación ancestral"
   subsistema: "Gaïa Vol. I"
+  bloque: "Phaion"
+  estado: "Sin habitantes"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "157"
     section: "Puerta de Oriente"
-  terminosClave: ["Puerta de Oriente", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Puerta de Oriente", "Phaion", "Lannet", "Puerta de Occidente", "Amaterasu", "Emperador Eterno"]
 references:
   - book: "Gaïa Vol. I"
     pages: "157"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7F
 ---
 
-**Puerta de Oriente** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 157).
+La **Puerta de Oriente** es una de las construcciones más antiguas de [[phaion-eien-seimon|Phaion]], fechada hace casi **dos mil años** durante la invasión costera del Emperador Eterno. Según la tradición, fue obra de dos poderosos kami siguiendo órdenes de **Amaterasu** para enlazar las islas orientales con el continente como portal sobrenatural hacia su gemela, la [[puerta-de-occidente|Puerta de Occidente]] en [[lannet|Lannet]].
 
-(Edificación, sin habitantes). La Puerta de Oriente es una de las construcciones más antiguas del principado.
+## Estado actual y leyenda
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Hoy la conforman dos gigantescas columnas de **cien metros** unidas por una gran losa metálica y decenas de cadenas con sellos. Aunque no muestra función mágica activa, atrae a muchos viajeros; una leyenda asegura que si dos enamorados destinados a separarse declaran su amor bajo el arco, volverán a reunirse sin falta.

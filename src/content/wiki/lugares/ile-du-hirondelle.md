@@ -1,21 +1,23 @@
 ---
 slug: ile-du-hirondelle
 title: "Île du Hirondelle"
-aliases: ["Île du Hirondelle"]
+aliases: ["Île du Hirondelle", "Isla de las Golondrinas"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Île du Hirondelle (Lugares de interés). (Edificación, 500+ habitantes). La Isla de las Golondrinas es un islote inexpugnable en la zona oriental de la costa de Gabriel."
+tldr: "Prisión insular inexpugnable en la costa oriental de Gabriel (500+ hab.) dirigida por el sádico Jean Louis Mercroix, con una membrana muy endeble hacia la Vigilia."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Prisión insular"
   subsistema: "Gaïa Vol. I"
+  bloque: "Gabriel"
+  lider: "Jean Louis Mercroix"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "152"
     section: "Île du Hirondelle"
-  terminosClave: ["Île du Hirondelle", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Île du Hirondelle", "Isla de las Golondrinas", "Gabriel", "Jean Louis Mercroix", "Vigilia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "152"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7G
 ---
 
-**Île du Hirondelle** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 152).
+**Île du Hirondelle** (la **Isla de las Golondrinas**) es un islote fortificado inexpugnable a menos de un kilómetro de la costa oriental de [[gabriel|Gabriel]] (**500+ habitantes**). Sirve de prisión para todo aquel cuyas ideas o actos incomodan a la estricta moral de la alta sociedad gabrielense.
 
-(Edificación, 500+ habitantes). La Isla de las Golondrinas es un islote inexpugnable en la zona oriental de la costa de Gabriel.
+## Régimen carcelario
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El alcaide [[jean-louis-mercroix|Jean Louis Mercroix]] (*Paladín oscuro Nv 4, ♂*) es un sádico orgulloso de que nadie haya escapado jamás. Mantiene desnutridos a los reclusos y ordena palizas continuas ante cualquier gesto que no sea sumisión absoluta.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+La desesperación y los asesinatos acumulados entre sus muros han generado un aterrador reflejo en la **Vigilia**. La membrana entre planos es muy frágil y solo la influencia del [[el-mar-interior|Mar Interior]] impide que los espectros de los muertos actúen abiertamente en la isla.
+:::

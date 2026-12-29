@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Lenci (Lugares de interés). (Aldea, 900+ habitantes). Lenci es la aldea de mayor tamaño del norte del principado."
+tldr: "Mayor aldea del norte de Helenia (900+ hab.), alterada por la llegada de un destacamento imperial que recluta mercenarios frente a Goldar y multiplica sus ingresos."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Aldea"
   subsistema: "Gaïa Vol. I"
+  bloque: "Helenia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "56"
     section: "Lenci"
-  terminosClave: ["Lenci", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Lenci", "Helenia", "Goldar", "Mercenarios"]
 references:
   - book: "Gaïa Vol. I"
     pages: "56"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Lenci** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 56).
+**Lenci** es la aldea más grande del norte de [[helenia|Helenia]] (**900+ habitantes**). De aspecto común, en los últimos meses ha experimentado una fuerte presencia militar tras la llegada de un capitán imperial y un pequeño destacamento encargado de organizar grupos mercenarios para frenar las incursiones procedentes de [[goldar|Goldar]].
 
-(Aldea, 900+ habitantes). Lenci es la aldea de mayor tamaño del norte del principado.
+## Afluencia mercenaria
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Numerosas compañías se dirigen a Lenci para superar pruebas de habilidad y obtener contrato con [[abel|el Imperio]]. Aunque las disputas y peleas constantes incomodan al vecindario, los ingresos locales se han **quintuplicado** en pocos meses.

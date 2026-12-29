@@ -1,21 +1,23 @@
 ---
 slug: kabalaika
 title: "Kabalaika"
-aliases: ["Kabalaika"]
+aliases: ["Kabalaika", "Ciudad del Oro"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Kabalaika (Lugares de interés). (Metrópolis, 117.000+ habitantes). Kabalaika, la Ciudad del Oro, es conocida por el gran talento de sus artesanos en el moldeado de joyas y orfebrería."
+tldr: "Metrópolis estigia célebre por su orfebrería (117.000+ hab.), donde se quintuplicó la esclavitud tras su legalización; la rige Akenatten, casado sin saberlo con la exagente de Selene Ramila."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Metrópolis"
   subsistema: "Gaïa Vol. I"
+  bloque: "Estigia"
+  lider: "Gran Comendador Akenatten"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "186"
     section: "Kabalaika"
-  terminosClave: ["Kabalaika", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Kabalaika", "Ciudad del Oro", "Estigia", "Día de los Cielos Infinitos", "Akenatten", "Ramila", "Selene"]
 references:
   - book: "Gaïa Vol. I"
     pages: "186"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7D
 ---
 
-**Kabalaika** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 186).
+**Kabalaika**, la **Ciudad del Oro**, es una metrópolis de [[estigia|Estigia]] (**117.000+ habitantes**) famosa por albergar a los mejores joyeros y orfebres del país. Cada año, durante el **Día de los Cielos Infinitos**, celebra un certamen para crear la pieza de oro más impresionante y ofrecerla al Faraón. La urbe abunda en estatuas dedicadas a héroes antiguos; desde la legalización de la esclavitud, el número de cautivos se ha **quintuplicado**, empleados mayoritariamente como porteadores o en las **canteras de Oba**.
 
-(Metrópolis, 117.000+ habitantes). Kabalaika, la Ciudad del Oro, es conocida por el gran talento de sus artesanos en el moldeado de joyas y orfebrería.
+## Gobierno y secreto
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Rige Kabalaika el [[gran-comendador-akenatten|Gran Comendador Akenatten]] (*Novel Nv 2, ♂*), casado con [[ramila|Ramila]] (*Sombra Nv 7, ♀*), una agente retirada de [[selene|Selene]].
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Akenatten ignora el pasado de su esposa, secreto que amenaza con estallar ahora que algunos antiguos clientes de Ramila han descubierto su actual posición social.
+:::

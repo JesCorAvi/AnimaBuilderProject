@@ -1,21 +1,23 @@
 ---
 slug: puerto-tahar
 title: "Puerto Tahar"
-aliases: ["Puerto Tahar"]
+aliases: ["Puerto Tahar", "Tahar"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Puerto Tahar (Lugares de interés). (Ciudad, 26.000+ habitantes). Las últimas décadas han hecho de Tahar el puerto más importante de Kushistán gracias a la fluida entrada de mercancías."
+tldr: "Principal puerto de Kushistán (26.000+ hab.), centro legalizado del mercado de esclavos, laberinto de callejones peligrosos y gobernado por la enigmática sultana Haff bajo identidad masculina."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad portuaria"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kushistán"
+  lider: "Sultán Haff"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "181"
     section: "Puerto Tahar"
-  terminosClave: ["Puerto Tahar", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Puerto Tahar", "Kushistán", "Haff", "Esclavitud", "Reyes Piratas", "Dwänholf"]
 references:
   - book: "Gaïa Vol. I"
     pages: "181"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7F
 ---
 
-**Puerto Tahar** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 181).
+**Puerto Tahar** se ha convertido en las últimas décadas en el puerto más importante de [[kushistan|Kushistán]] (**26.000+ habitantes**). Antaño se empleaba para introducir esclavos de contrabando eludiendo controles imperiales; hoy, tras legalizarse esa práctica, rebosa de cautivos vendidos por los Reyes Piratas del [[el-mar-interior|Mar Interior]] y por traficantes de [[dwanholf|Dwänholf]].
 
-(Ciudad, 26.000+ habitantes). Las últimas décadas han hecho de Tahar el puerto más importante de Kushistán gracias a la fluida entrada de mercancías.
+## Estructura y peligro
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Formada por pequeñas casas de barro dispuestas en un laberinto de callejones, recibe con los brazos abiertos a los extranjeros, pero su elevadísima criminalidad conlleva un riesgo constante de acabar inconsciente y capturado por tratantes de esclavos.
+
+## Gobierno
+
+El gobernador es el «sultán» [[haff|Haff]] (*Ladrón Nv 3, ♀*), cuya belleza legendaria en todo Kushistán oculta un secreto: en realidad es una **mujer disfrazada** que lleva más de **diez años** suplantando la identidad de su difunto hermano.

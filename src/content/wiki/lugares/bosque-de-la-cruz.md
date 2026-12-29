@@ -1,21 +1,22 @@
 ---
 slug: bosque-de-la-cruz
 title: "Bosque de la Cruz"
-aliases: ["Bosque de la Cruz"]
+aliases: ["Bosque de la Cruz", "Ermita de la Sagrada Liberación"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Bosque de la Cruz (Accidentes geográficos relevantes). Esta foresta está en la zona interior de El Dominio, cerca de las fronteras de Argos."
+tldr: "Foresta de clima ligeramente tropical en El Dominio poblada de ermitas y leñadores; Ophiel controla en secreto la ermita de la Sagrada Liberación para el sector radical de Samael."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "El Dominio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "163"
     section: "Bosque de la Cruz"
-  terminosClave: ["Bosque de la Cruz", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de la Cruz", "El Dominio", "Argos", "Ermita de la Sagrada Liberación", "Ophiel", "Samael"]
 references:
   - book: "Gaïa Vol. I"
     pages: "163"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque de la Cruz** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 163).
+El **Bosque de la Cruz** ocupa el interior de [[el-dominio|El Dominio]], cerca de las fronteras con [[argos|Argos]]. Posee un clima ligeramente tropical —siempre con contraste entre invierno y verano— y alberga numerosas ermitas y santuarios de monjes retirados, además de pequeños pueblos dedicados a la tala.
 
-Esta foresta está en la zona interior de El Dominio, cerca de las fronteras de Argos.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Hace algo menos de dos años, [[ophiel|Ophiel]] (*Warlock Nv 10, ♂ duk'zarist*), uno de los doce Ángeles Caídos de [[samael|Samael]], tomó en secreto la **ermita de la Sagrada Liberación** y mantiene mediante sus poderes la ilusión de que sigue regida por sacerdotes. Desde allí coordina a sus agentes locales y mueve los hilos del sector más radical de la organización.
+:::

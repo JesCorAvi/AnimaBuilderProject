@@ -1,21 +1,24 @@
 ---
 slug: el-monasterio-de-la-sagrada-iluminacion
 title: "El Monasterio de la Sagrada Iluminación"
-aliases: ["El Monasterio de la Sagrada Iluminación"]
+aliases: ["El Monasterio de la Sagrada Iluminación", "Sagrada Iluminación"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "El Monasterio de la Sagrada Iluminación (Lugares de interés). (Edificación, 200+ habitantes). Bajo la aparente fachada de un común monasterio, esta abadía situada en la loma de la Cordillera de la cicatriz…"
+tldr: "Abadía de la Cordillera de la cicatriz (200+ hab.) usurpada hace más de 50 años como sede central de la Orden de Yehudah y lugar de reunión subterráneo de Azathoth."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Edificación / sede oculta"
   subsistema: "Gaïa Vol. I"
+  bloque: "Togarini"
+  afiliacion: "Orden de Yehudah / Azathoth"
+  lider: "Abad Nevin Roxis (público) / Maestro Margulis"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "96"
     section: "El Monasterio de la Sagrada Iluminación"
-  terminosClave: ["El Monasterio de la Sagrada Iluminación", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Monasterio de la Sagrada Iluminación", "Orden de Yehudah", "Azathoth", "Nevin Roxis", "Margulis"]
 references:
   - book: "Gaïa Vol. I"
     pages: "96"
@@ -24,8 +27,10 @@ status: revisado
 lot: G7C
 ---
 
-**El Monasterio de la Sagrada Iluminación** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 96).
+Aparentemente una abadía corriente en una loma de la [[cordillera-de-la-cicatriz|Cordillera de la cicatriz]] (**200+ habitantes**), **El Monasterio de la Sagrada Iluminación** constituye en realidad la sede principal de la [[orden-de-yehudah|Orden de Yehudah]]. Más de la mitad de sus residentes son estudiantes y aprendices de distintos grados; el resto, maestros o investigadores independientes.
 
-(Edificación, 200+ habitantes). Bajo la aparente fachada de un común monasterio, esta abadía situada en la loma de la Cordillera de la cicatriz es el principal núcleo de la Orden de Yehudah.
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Hace más de **cincuenta años**, la Orden asesinó y suplantó a los monjes originales, remodelando el complejo a su medida. Mediante métodos sobrenaturales excavaron varios niveles subterráneos destinados a rituales peligrosos y a contener a centenares de criaturas convocadas para servirlos; las cámaras estancas más profundas sirven además de punto de reunión para los [[azathoth|Azathoth]].
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+De cara al exterior dirige el monasterio el **abad Nevin Roxis** (*Ilusionista Nv 4, ♂*); en ausencia de los Azathoth, el mando real recae en el **Maestro Margulis** (*Convocador Nv 7, ♂*), ambicioso aspirante a convertirse en uno de los señores de la Orden.
+:::
