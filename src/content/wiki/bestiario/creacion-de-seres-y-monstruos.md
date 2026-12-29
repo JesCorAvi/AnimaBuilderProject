@@ -77,10 +77,10 @@ Un hechicero que engendre una criatura mediante conjuros **no** elige caracterí
 
 ## Elementales, Acumulación de Daño y Metamorfismo
 
-- **Elementales (*Core*, p. 303):** solo *Entre Mundos* o *Ánimas* pueden atarse a un elemento. Pagan **`−10 PD`** en cada poder (solo una vez en poderes compuestos), ganan **`+20`** a resistencias de su elemento, **`−20`** a su opuesto y sufren **`×2` daño** del elemento contrario.
-- **Acumulación de Daño:** desarrolla PV mediante el *Múltiplo de Acumulación* por tamaño (también multiplica bonos de categoría, curación y regeneración) y limita su **HA a `¼` de los PD totales**. Ver mecánica completa en [[acumulacion-de-dano|Acumulación de Daño]].
-- **Seres Construidos (*LQC*, p. 172):** marionetas, autómatas y golems. Exención física gratuita, *Regeneración 0* (requieren reparación) e inmunes a *Convocatoria* salvo sincronía sobrenatural específica (nunca si son puramente científicos).
-- **Metamorfismo (*LQC*, p. 172):** al cambiar de tamaño, divide los PV invertidos (tras restar base de CON y categoría) por el múltiplo antiguo y multiplica por el nuevo. Pasar de defensa convencional a Acumulación convierte los PD invertidos en HP/HE en PV multiplicados por el nuevo tamaño.
+- **Elementales (*Core*, p. 303):** ver desglose completo en [[reglas-de-elementales|Reglas de Elementales]] (`-10 PD/poder`, `+20/-20`, `×2` daño opuesto).
+- **Acumulación de Daño:** desarrolla PV mediante el *Múltiplo de Acumulación* por tamaño y limita su **HA a `¼` de los PD totales**. Ver [[acumulacion-de-dano|Acumulación de Daño]] y [[comparativa-de-tamanos-y-escala|Comparativa de Tamaños]].
+- **Seres Construidos y Metamorfismo (*LQC*, p. 172):** ver [[seres-construidos-y-metamorfismo|Seres Construidos y Metamorfismo]] y [[reglas-de-constructos-y-golems|Reglas de Constructos y Golems]].
+- **No-Muertos y Espíritus (*Core*, p. 303):** ver [[reglas-de-no-muertos|Reglas de No-Muertos]] y [[reglas-de-espiritus-y-espectros|Reglas de Espíritus y Ánimas]].
 
 :::author-faq{id="faq-ser-hidra-regen"}:::
 :::author-faq{id="faq-ser-turak-tamano"}:::

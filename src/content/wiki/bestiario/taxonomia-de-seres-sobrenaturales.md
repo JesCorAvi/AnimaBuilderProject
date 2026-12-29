@@ -66,11 +66,11 @@ lot: F
 
 ## Familias principales y ecología de reglas
 
-- **Elementales y Altos Señores:** desde *Luminarias*, *Salamandras* y *Silfos* hasta los cuatro *Altos Señores Elementales* ([[agni|Agni]], [[arias-vayu|Arias Vayu]], [[chthon|Chthon]], [[varuna|Varuna]]) y altos elementales oscuros como [[arhiman|Arhiman]] o de vacío como [[etrien-gnosos|Etrien Gnosos]]. Recuerda revisar sus afinidades para aplicar `+20 / -20` y daño **`×2`** opuesto ([[creacion-de-seres-y-monstruos|Creación de Seres]]).
-- **No-Muertos:** el libro separa **cuerpos animados** (*Zombi, Esqueleto, Armadura animada*) de **espectros** (*Fantasma Menor/Mayor/Arcano, Banshee, Observador Espectral, Señor de los Muertos*) y armas nigrománticas de Sol Negro ([[raziel-archetypum|Raziel Type-100]], [[raziel-nk-x|Raziel NK-X Type-666]]). No pertenecen al [[cosmologia-y-la-vigilia|Flujo de Almas]].
-- **Demonios (5 Jerarquías):** estructurados en *LQC* (`pp. 38–48`) con ejemplos como *Ignis, Cerberus, Barroque, Stribog, Manfeitor*, *Duque Infernal* y entidades ligadas a [[avatar-de-baal|Baal]], [[hijo-de-baal|Hijo de Baal]], [[druaga-el-caido|Druaga]] o [[ginnungaus|Ginnungaus]].
-- **Seres de la Vigilia y Hadas:** *Súcubos*, *Hamadrías*, *Dúllahan*, *Valkyrias*, *Asagiri*, [[cath-flidais|Cath Flidais]], [[humbaba|Humbaba]], [[kappel|Jonathan Kappel]], [[dementia|Dementia]] y [[malekith|Malekith]] (ver [[sheele-y-espiritus|Sheele]] y [[familiares-y-vinculos|Familiares]]).
-- **Razas de la Oscuridad, entidades supremas y creaciones:** *Balzak*, *Blatoddea*, *Caballeros del Vacío*, *Type-005 / Cazador (Type-012)*, *Hecatondies Sigma*, [[behemoth|Behemoth]], [[dragon-de-gaira|Dragón de Gaira]], [[ergo-mundus|Ergo Mundus]], [[omega|Omega]] (y [[la-sombra-de-omega|La Sombra de Omega]]) y creadores singulares como [[nascal|Nascal, Maestro Marionetista]].
+- **Elementales y Altos Señores:** ver [[reglas-de-elementales|Reglas de Elementales]] y entidades como [[agni|Agni]], [[arias-vayu|Arias Vayu]], [[chthon|Chthon]], [[varuna|Varuna]], [[arhiman|Arhiman]] y [[etrien-gnosos|Etrien Gnosos]].
+- **No-Muertos y Espíritus:** ver [[reglas-de-no-muertos|Reglas de No-Muertos]] y [[reglas-de-espiritus-y-espectros|Reglas de Espíritus y Ánimas]] (*Raziel*, [[raziel-archetypum|Type-100]], [[raziel-nk-x|Type-666]]).
+- **Demonios (5 Jerarquías):** ver [[reglas-de-demonios-y-jerarquia|Reglas de Demonios y Jerarquía Demoníaca]] (`pp. 38–48`: [[avatar-de-baal|Baal]], [[hijo-de-baal|Hijo de Baal]], [[druaga-el-caido|Druaga]], [[ginnungaus|Ginnungaus]]).
+- **Constructos, La Máquina y Djinn:** ver [[reglas-de-constructos-y-golems|Reglas de Constructos y Golems]], [[reglas-de-la-maquina|Reglas de La Máquina]] y [[djinn-y-seres-de-pesadilla|Djinn y Seres de Pesadilla]].
+- **Seres de la Vigilia, Hadas y Razas de la Oscuridad:** [[cath-flidais|Cath Flidais]], [[humbaba|Humbaba]], [[kappel|Jonathan Kappel]], [[dementia|Dementia]], [[malekith|Malekith]], [[behemoth|Behemoth]], [[dragon-de-gaira|Dragón de Gaira]], [[ergo-mundus|Ergo Mundus]], [[omega|Omega]] (y [[la-sombra-de-omega|La Sombra de Omega]]) y [[nascal|Nascal]]. Escala visual en [[comparativa-de-tamanos-y-escala|Comparativa de Tamaños]].
 
 :::author-faq{id="faq-tax-espectros-telepatia"}:::
 :::author-faq{id="faq-tax-demonios-jerarquia"}:::

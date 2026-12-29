@@ -81,10 +81,9 @@ lot: F
 
 ## Poderes tácticos y divinos (LQC, pp. 173–179)
 
-Además de los poderes físicos/elementales/sobrenaturales base de *Core* (`pp. 306–316`), *Los que Caminaron con Nosotros* incorpora herramientas para jefes finales y seres de alto nivel:
-- **Combate:** *Ataque adicional independiente, Ataque retardado, Ataque camuflado, Ataque mantenido, Imparable, Reflejar ataques, Arma natural a distancia, Impactos de fuerza, Ataque automático condicionado, Bonos a la rotura, Crítico automático, Acumular ataque, Ataques adicionales aleatorios (D5/D10), Carga natural, Reducción de daño, Estilo defensivo* y *Escudo (físico o místico hasta irrompible)*.
-- **Varios y mágicos:** *Visión radial/gnóstica, Ojos de la realidad, Planear, Efecto permanente, Transformación/evolución, Maestría sobrenatural, Magia natural* y *Mente sistemática*.
-- **Divinos (`GN 30–45`):** *Inmunidad crítica, Existencia compacta, Espacio cerrado, Barreras existenciales* (`50 PD`, frenan todo exceso de daño salvo contra `GN ≥` propio) y *Daño existencial* (`40 PD`, curación de sacrificio `10 PV/día`).
+Además de los poderes base de *Core* (`pp. 306–316`), *Los que Caminaron con Nosotros* incorpora herramientas detalladas en dos artículos atómicos:
+- **[[poderes-de-combate-lqc|Poderes de Combate (LQC)]]** (pp. 173–176): los 18 poderes ofensivos y defensivos con costes PD y GN.
+- **[[poderes-varios-magicos-y-divinos-lqc|Poderes Varios, Mágicos, Psíquicos y Divinos (LQC)]]** (pp. 177–179): *Visión Radial/Gnóstica*, *Transformación*, *Maestría Sobrenatural*, *Magia Natural*, *Mente Sistemática*, *Barreras Existenciales*, *Espacio Cerrado* y *Daño Existencial*.
 
 :::author-faq{id="faq-pod-ojos-muerte-barreras"}:::
 :::author-faq{id="faq-pod-miedos-cardinales"}:::
