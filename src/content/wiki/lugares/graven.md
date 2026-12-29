@@ -1,31 +1,50 @@
 ---
 slug: graven
 title: "Graven"
-aliases: ["Graven"]
+aliases: ["Graven", "Metrópolis oscura", "Castillo de Nix"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Graven (Lugares de interés). (¿Metrópolis?, número de habitantes desconocido). La desconocida capital de Moth se ha convertido en una reciente leyenda para los habitantes del principado."
+bookTheme: elan
+coverage: completo
+priority: 56
+tldr: "Mítica capital de Moth edificada realmente en la Vigilia por el Señor de las Pesadillas Malekith (Príncipe de los Cuervos) para fusionarla con Gaïa. Imita a Arkángel en clave oscura y cambiante, dividida en 7 sectores, poblada por soñadores atrapados («la enfermedad del sueño») y hogar de dioses menores y entidades poderosas."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis onírica (Vigilia)"
+  subsistema: "Moth / La Vigilia"
+  afiliacion: "Malekith (Príncipe de los Cuervos)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "139"
-    section: "Graven"
-  terminosClave: ["Graven", "Lugares de interés", "Gaïa Vol. I"]
+    section: "Lugares de interés — Graven"
+  terminosClave: ["Malekith", "Vigilia", "Enfermedad del sueño", "Bosque Gehena", "Castillo de Nix", "Siete sectores"]
 references:
   - book: "Gaïa Vol. I"
     pages: "139"
-    section: "Graven"
+    section: "Graven y La enfermedad del sueño"
 status: revisado
-lot: G7C
+lot: E5F1
 ---
 
-**Graven** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 139).
+**Graven** (*¿Metrópolis?, habitantes desconocidos*) es la legendaria capital de [[moth|Moth]] (*Gaïa Vol. I*, p. 139). Cientos de viajeros afirman haberla visitado por accidente, pero nadie consigue ubicarla en un mapa ni hallar el camino de regreso.
 
-(¿Metrópolis?, número de habitantes desconocido). La desconocida capital de Moth se ha convertido en una reciente leyenda para los habitantes del principado.
+## Naturaleza real: ciudad en la Vigilia
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Graven **no existe todavía físicamente en Gaïa**: es una gigantesca metrópolis en construcción dentro de **[[cosmologia-y-la-vigilia|la Vigilia]]** que actúa como nexo con el mundo real. Su creador y señor es el Señor de las Pesadillas **[[malekith|Malekith]]** (*Príncipe de los Cuervos*), cuyo gran proyecto consiste en manifestarla en Gaïa y fusionar ambos planos para ejercer poder absoluto sobre un fragmento de la realidad (*Gaïa Vol. I*, p. 139).
+- **Acceso:** cuando alguien duerme viajando por Moth, su consciencia puede ser atraída hasta despertar en las afueras de Graven; el nexo más frecuente es el **Bosque Gehena**.
+- **La enfermedad del sueño:** desde hace algo más de una década, víctimas en Moth caen en un sueño imperturbable (a veces durante años o indefinidamente). Al despertar no recuerdan nada y se vuelven melancólicas. Su origen es Graven, que **atrapa sus consciencias oníricas** para poblar y ayudar a levantar inconscientemente la ciudad.
+:::
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+## Arquitectura y los siete sectores
+Inspirada en [[arkangel|Arkángel]] pero mucho más oscura y retorcida, sus altos edificios recargados se alteran ligeramente de un día para otro (o en pocas horas), impidiendo trazar un plano fiable. Aun así, se distinguen **siete sectores**:
+1. **Barrios del mercado**.
+2. **Zona residencial**.
+3. **Mansiones (barrios altos)**.
+4. **Zona baja**.
+5. **Parques de la medianoche**.
+6. **Alcantarillas**.
+7. **Castillo de Nix** (fortaleza central).
+
+## Habitantes
+La mayoría son **soñadores** que creen llevar vidas normales sin saber que sostienen el crecimiento de la urbe. Al mismo tiempo, muchas **entidades sobrenaturales** y varios **dioses menores** ocultos en la Vigilia tras la máquina de Rah la usan como punto de encuentro o residencia, por lo que cualquier vecino o noble puede ser mucho más de lo que aparenta.
+
+Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
