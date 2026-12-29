@@ -1,31 +1,47 @@
 ---
 slug: claidheim-soluis
 title: "Claidheim Soluis"
-aliases: ["Claidheim Soluis"]
+aliases: ["Claidheim Soluis", "Dyrnwyn", "Calad Bolg", "Fragarach", "Nua", "Carn"]
 namespace: lore
 category: reliquias
-bookTheme: elan
+bookTheme: arcana
 coverage: completo
-priority: 52
-tldr: "La treceava arma de leyenda es Claidheim Soluis, la espada de la luz, la portadora de justicia. Incluso dentro de las trece, se trata de un artefacto especial, pues es la única capaz de evolucionar y mejorar."
+priority: 62
+tldr: "Decimotercera Arma de Leyenda (Nivel 3, potencial 5, calidad +10/+20 con Dyrnwyn): única capaz de evolucionar heredando poderes de cada dueño (Dyrnwyn, Carn, Calad Bolg, Fragarach y Nua). En secreto, forjada con restos de un Pilar de Almas de Imperium."
 infobox:
-  tipo: "Arma de Leyenda"
+  tipo: "Arma de Leyenda #6 (espada larga evolutiva)"
   subsistema: "Las Trece Armas de Leyenda"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "104"
     section: "Las Trece Armas de Leyenda"
-  terminosClave: ["Arma de Leyenda", "Las", "Prometheus"]
+  terminosClave: ["Nivel de Poder 3 (5)", "Pilar de Almas", "Imperium", "Herencia Existencial"]
 references:
   - book: "Prometheus Exxet"
     pages: "104"
-    section: "Las Trece Armas de Leyenda"
+    section: "Claidheim Soluis"
 status: revisado
-lot: G4
+lot: E5D1
 ---
 
-**Claidheim Soluis** es un objeto singular clasificado como **Arma de Leyenda** en *Prometheus Exxet* (p. 104).
+**Claidheim Soluis**, *la espada de la luz*, es una singular Arma de Leyenda que evoluciona heredando un poder de cada portador digno —recibiendo cinco nombres sucesivos: **Dyrnwyn, Calad Bolg, Carn, Fragarach y Nua** (*Prometheus Exxet*, p. 104). Hace más de trescientos años que carece de portador y su paradero se desconoce.
 
-La treceava arma de leyenda es Claidheim Soluis, la espada de la luz, la portadora de justicia. Incluso dentro de las trece, se trata de un artefacto especial, pues es la única capaz de evolucionar y mejorar.
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Aunque figura entre las Trece Armas de Leyenda, Claidheim Soluis fue forjada a partir de los restos de un **Pilar de Almas de [[imperium|Imperium]]** (y probablemente un arma de Azrael): ese es el verdadero origen de su capacidad evolutiva.
+:::
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]] y [[fundamentos-de-artefactos|Fundamentos de Artefactos]].
+## Estadísticas (normal / Dyrnwyn activo)
+| Daño | Turno | FUE R. | Crítico | Tipo | Ent. | Rot. | Pres. |
+| --- | --- | ---: | --- | --- | ---: | --- | ---: |
+| `70 / 90` | `+10 / +20` | `6` | `FIL` | Espada | `33` | `7 / 11` | `225` |
+
+## Propiedades y poderes heredados
+- **Nivel de Poder:** `3` *(potencialmente `5`)* · **Fábula:** `80 / 240 / 280` · **Vinculación:** justicia y destruir un fuerte mal.
+- **Herencia Existencial y Lazo Roto:** adquiere un poder único de cada portador; derramar sangre inocente o cometer maldad (aun sin saberlo) **rompe definitivamente el vínculo**.
+- **Dyrnwyn** *(Ritual)*: al desenvainarla por una causa noble se cubre de fuego plateado (sin calor): pasa a **`+20`** y daña energía.
+- **Carn:** todo ser negativo que vea el fuego por primera vez debe superar **`RF 140`** o quedar cegado tantos asaltos como el fracaso.
+- **Calad Bolg:** **dobla el daño** contra criaturas negativas.
+- **Fragarach** *(Noción 2)*: detecta fuentes de oscuridad o seres negativos en **`1 km`** (salvo `RM 180`).
+- **Nua:** mientras luche por una causa justa, el portador es **inmune a todo crítico** y **ignora penalizadores** incluso en PV negativos.
+
+Véase [[asclepios|Las Trece Armas de Leyenda]].
