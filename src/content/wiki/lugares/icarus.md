@@ -7,15 +7,18 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Ícarus (Lugares de interés). (Fortaleza, 6.000+ habitantes). En un lugar con una herencia sobrenatural tan elevada como Galgados, resulta natural que Tol Rauko tenga una fuerte presencia."
+tldr: "Centro de operaciones de Tol Rauko en Galgados (6.000+ hab.), fortaleza de fuerte seguridad sobrenatural dirigida por el veterano Milton Droth."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Fortaleza"
   subsistema: "Gaïa Vol. I"
+  bloque: "Galgados"
+  afiliacion: "Tol Rauko"
+  lider: "Milton Droth"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "76"
     section: "Ícarus"
-  terminosClave: ["Ícarus", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Ícarus", "Galgados", "Tol Rauko", "Milton Droth"]
 references:
   - book: "Gaïa Vol. I"
     pages: "76"
@@ -24,8 +27,6 @@ status: revisado
 lot: G7G
 ---
 
-**Ícarus** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 76).
+**Ícarus** es una fortaleza (**6.000+ habitantes**) erigida en un pequeño valle céntrico de [[galgados|Galgados]] que sirve de centro de operaciones de [[tol-rauko|Tol Rauko]] en el principado, desde donde los templarios vigilan ruinas y artefactos dada la enorme herencia sobrenatural del territorio.
 
-(Fortaleza, 6.000+ habitantes). En un lugar con una herencia sobrenatural tan elevada como Galgados, resulta natural que Tol Rauko tenga una fuerte presencia.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Dotada de poderosas defensas sobrenaturales, se asienta en un terreno por el que la orden pagó siglos atrás una suma desorbitada al virrey local. La dirige el veterano [[milton-droth|Milton Droth]] (*Maestro en Armas Nv 7, ♂*), sumamente celoso de su deber ante las graves consecuencias que implicaría cualquier descuido.

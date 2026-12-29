@@ -1,21 +1,22 @@
 ---
 slug: la-cordillera-de-las-eras
 title: "La Cordillera de las Eras"
-aliases: ["La Cordillera de las Eras"]
+aliases: ["La Cordillera de las Eras", "Cordillera de las Eras", "La Muralla"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "La Cordillera de las Eras (Accidentes geográficos relevantes). La monstruosa Cordillera de las Eras es una gran masa montañosa que se extiende a lo largo de toda la costa."
+tldr: "Escarpada cordillera costera de Helenia terminada en el acantilado de La Muralla; resistió la máquina de Rah y esconde grutas con seres sobrenaturales aletargados."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Helenia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "55"
     section: "La Cordillera de las Eras"
-  terminosClave: ["La Cordillera de las Eras", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Cordillera de las Eras", "La Muralla", "Helenia", "Mar Interior", "Máquina de Rah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "55"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7D
 ---
 
-**La Cordillera de las Eras** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 55).
+**La Cordillera de las Eras** recorre toda la costa de [[helenia|Helenia]] hasta precipitarse abruptamente en el [[el-mar-interior|Mar Interior]] en un acantilado que los marinos llaman **La Muralla**. Se cree que su interior alberga grandes vetas de algún metal sobrenatural lo bastante concentrado como para haber resistido la primera onda de choque de la **máquina de Rah**.
 
-La monstruosa Cordillera de las Eras es una gran masa montañosa que se extiende a lo largo de toda la costa.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Los acantilados de La Muralla están perforados por decenas de cuevas y grutas subterráneas, algunas ocupadas por criaturas sobrenaturales aletargadas.

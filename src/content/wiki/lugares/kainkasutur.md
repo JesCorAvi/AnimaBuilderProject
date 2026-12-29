@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Kainkasutur (Lugares de interés). (Fortaleza, 8.000+ habitantes). Kainkasutur es una inmensa fortaleza de piedra, construida en el año 452 sobre los restos de una edificación Jayán."
+tldr: "Autosuficiente fortaleza de piedra en Goldar (8.000+ hab.), construida en 452 sobre ruinas jayán y perteneciente al misterioso cuarto Señor de la Guerra."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Fortaleza"
   subsistema: "Gaïa Vol. I"
+  bloque: "Goldar"
+  afiliacion: "Cuarto Señor de la Guerra"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "116"
     section: "Kainkasutur"
-  terminosClave: ["Kainkasutur", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Kainkasutur", "Goldar", "Jayán", "Cuarto Señor de la Guerra"]
 references:
   - book: "Gaïa Vol. I"
     pages: "116"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7D
 ---
 
-**Kainkasutur** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 116).
+**Kainkasutur** es una inmensa fortaleza de piedra (**8.000+ habitantes**) erigida en el año **452** sobre los restos de una construcción **jayán**, sobre una colina rodeada de rocas escarpadas en [[goldar|Goldar]].
 
-(Fortaleza, 8.000+ habitantes). Kainkasutur es una inmensa fortaleza de piedra, construida en el año 452 sobre los restos de una edificación Jayán.
+## Autosuficiencia y recelo local
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Además de varios miles de soldados, alberga población civil dedicada a la agricultura y la ganadería, lo que la vuelve autosuficiente. Aunque se halla en territorio de [[goldar|Goldar]], no guarda relación con sus habitantes y pertenece al misterioso **cuarto Señor de la Guerra** (véase [[los-senores-de-la-guerra|Los Señores de la Guerra]]). Pese a no haber mostrado hostilidad hasta ahora, numerosos clanes desconfían de sus ocupantes y temen que se tornen enemigos en el futuro.

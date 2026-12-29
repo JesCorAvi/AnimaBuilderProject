@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque Inanimado (Accidentes geográficos relevantes). El bosque Inanimado, situado en la zona septentrional de Ilmora junto a los Montes Galénicos, es un inmenso bosque pétreo en el que no hay rastro de vida."
+tldr: "Bosque de miles de árboles de piedra blanca al norte de Ilmora donde el dragón aletargado Ygoronath y su progenie se filtran en los sueños de los visitantes."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Ilmora"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "51"
     section: "Bosque Inanimado"
-  terminosClave: ["Bosque Inanimado", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque Inanimado", "Ilmora", "Montes Galénicos", "Ygoronath", "Máquina de Rah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "51"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque Inanimado** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 51).
+El **Bosque Inanimado** se halla en el norte de [[ilmora|Ilmora]], junto a los **Montes Galénicos**: una vasta extensión pétrea de miles de árboles de piedra blanca completamente carente de vida. Deshabitado y temido como sitio de mal agüero, transmite una fría sensación de vacío y melancolía.
 
-El bosque Inanimado, situado en la zona septentrional de Ilmora junto a los Montes Galénicos, es un inmenso bosque pétreo en el que no hay rastro de vida.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Quienes permanecen mucho tiempo allí empiezan a soñar con palabras en un idioma incomprensible porque bajo tierra dormitan —aletargados desde la activación de la **máquina de Rah**— el dragón ancestral **Ygoronath** y otros miembros de su progenie, enlazando inconscientemente sus subconscientes con los visitantes.
+:::

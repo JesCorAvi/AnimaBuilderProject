@@ -1,21 +1,22 @@
 ---
 slug: montanas-de-creix
 title: "Montañas de Creix"
-aliases: ["Montañas de Creix"]
+aliases: ["Montañas de Creix", "Creix"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Montañas de Creix (Accidentes geográficos relevantes). Creix es un estrecho macizo montañoso en el sector meridional del principado."
+tldr: "Estrecho macizo meridional de Lucrecio fracturado por un terremoto reciente; sirve de refugio oculto a los restos de la Orden de Yehudah tras los ataques de Wissenschaft."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lucrecio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "201"
     section: "Montañas de Creix"
-  terminosClave: ["Montañas de Creix", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Montañas de Creix", "Lucrecio", "Orden de Yehudah", "Wissenschaft"]
 references:
   - book: "Gaïa Vol. I"
     pages: "201"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Montañas de Creix** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 201).
+**Montañas de Creix** es un estrecho macizo del sur de [[lucrecio|Lucrecio]] gravemente afectado hace menos de una década por un terremoto que fracturó sus cumbres: aunque expuso ricas vetas minerales, dejó el terreno muy inestable y con alto riesgo de desprendimientos.
 
-Creix es un estrecho macizo montañoso en el sector meridional del principado.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+La [[orden-de-yehudah|Orden de Yehudah]] —que aún considera [[lucrecio|Lucrecio]] parte de su esfera— se replegó aquí tras ver masacrada a casi toda su red local por una fuerza desconocida (en realidad, **cuervos de [[wissenschaft|Wissenschaft]]**). En sus grutas han levantado un complejo refugio oculto mediante artes sobrenaturales.
+:::

@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Valle del Lago (Accidentes geográficos relevantes). Todo este valle, situado cerca de la Cordillera de los Vientos, se encuentra completamente inundado, formando un inmenso y tranquilo lago."
+tldr: "Inmenso valle inundado junto a la Cordillera de los Vientos (Galgados), sobrevolado por jinetes de los vientos y sede del palacete veraniego de los virreyes."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Galgados"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "74"
     section: "Valle del Lago"
-  terminosClave: ["Valle del Lago", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Valle del Lago", "Galgados", "Cordillera de los Vientos", "Jinetes de los vientos", "Virreyes"]
 references:
   - book: "Gaïa Vol. I"
     pages: "74"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7G
 ---
 
-**Valle del Lago** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 74).
+El **Valle del Lago** es una cuenca cercana a la Cordillera de los Vientos, en [[galgados|Galgados]], completamente inundada en un vasto lago de aguas cristalinas. Muy apreciado por visitantes y sobrevolado a menudo por **jinetes de los vientos**, ofrece una de las panorámicas más hermosas del Imperio.
 
-Todo este valle, situado cerca de la Cordillera de los Vientos, se encuentra completamente inundado, formando un inmenso y tranquilo lago.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+En una ladera que desciende casi hasta la orilla se levanta un pequeño y lujoso **palacete**, residencia tradicional de verano y retiro de los virreyes de [[galgados|Galgados]], empleado también para recibir a altas autoridades de [[abel|Abel]] cuando visitan el País de los Valles.

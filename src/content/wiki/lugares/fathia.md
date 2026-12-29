@@ -1,21 +1,22 @@
 ---
 slug: fathia
 title: "Fathia"
-aliases: ["Fathia"]
+aliases: ["Fathia", "Valle del Arco Iris"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Fathia (Lugares de interés). (Aldea, 800+ habitantes). Al suroeste de Santa Helena se halla la región de Fathia, más conocida como el Valle del Arco Iris debido a los kilómetros y kilómetros de campos de…"
+tldr: "Aldea de Helenia (800+ hab.) rodeada por el Valle del Arco Iris, uno de los mayores viveros florales del Imperio, célebre por sus ramos secos, perfumes y miel."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Aldea"
   subsistema: "Gaïa Vol. I"
+  bloque: "Helenia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "57"
     section: "Fathia"
-  terminosClave: ["Fathia", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Fathia", "Valle del Arco Iris", "Helenia", "Flores", "Perfumes", "Miel"]
 references:
   - book: "Gaïa Vol. I"
     pages: "57"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7C
 ---
 
-**Fathia** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 57).
+Al suroeste de Santa Helena ([[helenia|Helenia]]) se extiende la región de **Fathia**, conocida como el **Valle del Arco Iris** por los kilómetros de campos florales que tapizan la hondonada verde con centenares de especies distintas y decenas de cabañas de madera.
 
-(Aldea, 800+ habitantes). Al suroeste de Santa Helena se halla la región de Fathia, más conocida como el Valle del Arco Iris debido a los kilómetros y kilómetros de campos de flores que la rodean.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Uno de los mayores viveros naturales de [[abel|Abel]], sostiene a la aldea de **Fathia** (**800+ habitantes**), dedicada casi íntegramente al cultivo y venta de flores y derivados. Gozan de especial aprecio sus **ramos secos y preparados** ornamentales, además de sus **perfumes** y **miel** de altísima calidad.

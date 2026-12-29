@@ -1,21 +1,22 @@
 ---
 slug: la-gran-sabana
 title: "La Gran Sabana"
-aliases: ["La Gran Sabana"]
+aliases: ["La Gran Sabana", "Gran Sabana"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "La Gran Sabana (Accidentes geográficos relevantes). La parte central de Kashmir es la mayor sabana de Gaïa, una inmensa llanura de alta hierba salpicada por zonas semiáridas y algún que otro árbol."
+tldr: "La mayor sabana de Gaïa, en el centro de Kashmir: ecosistema propio dividido en seis zonas fluviales, hogar de tribus dispersas y coto de caza extremo."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kashmir"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "209"
     section: "La Gran Sabana"
-  terminosClave: ["La Gran Sabana", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["La Gran Sabana", "Kashmir", "Ecosistema único", "Coto de caza"]
 references:
   - book: "Gaïa Vol. I"
     pages: "209"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7D
 ---
 
-**La Gran Sabana** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 209).
+**La Gran Sabana** ocupa el centro de [[kashmir|Kashmir]] y constituye la mayor sabana de Gaïa: una planicie inmensa de hierba alta salpicada de tramos semiáridos y árboles aislados. Sus condiciones geográficas han dado origen a un ecosistema propio con flora y fauna únicas, dividido en **seis grandes zonas** por varios ríos.
 
-La parte central de Kashmir es la mayor sabana de Gaïa, una inmensa llanura de alta hierba salpicada por zonas semiáridas y algún que otro árbol.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Allí habitan la mayoría de las tribus y pequeñas aldeas del país —demasiado diminutas para figurar en los mapas—, además de considerarse uno de los mayores y más letales cotos de caza del planeta, donde a menudo se confunde quién es cazador y quién presa.

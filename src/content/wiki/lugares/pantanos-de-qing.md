@@ -1,21 +1,22 @@
 ---
 slug: pantanos-de-qing
 title: "Pantanos de Qing"
-aliases: ["Pantanos de Qing"]
+aliases: ["Pantanos de Qing", "Qing"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Pantanos de Qing (Accidentes geográficos relevantes). Los oscuros pantanos de Qing están considerados como uno de los lugares más inhóspitos y peligrosos de Shivat."
+tldr: "Ciénaga hedionda de Shivat con gases nocivos, arenas movedizas, mosquitos mortales y una brecha desconocida hacia el Tiryagyoni-gati aún sin sellar."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Shivat"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "235"
     section: "Pantanos de Qing"
-  terminosClave: ["Pantanos de Qing", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Pantanos de Qing", "Shivat", "Tiryagyoni-gati", "Feng Shui"]
 references:
   - book: "Gaïa Vol. I"
     pages: "235"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7F
 ---
 
-**Pantanos de Qing** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 235).
+Los **Pantanos de Qing** figuran entre los parajes más inhóspitos y peligrosos de [[shivat|Shivat]]. Sin ninguna aldea en su interior, combinan gases nocivos, arenas movedizas y nubes de insectos y mosquitos cuyas picaduras dolorosas pueden resultar mortales.
 
-Los oscuros pantanos de Qing están considerados como uno de los lugares más inhóspitos y peligrosos de Shivat.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+En lo profundo de la foresta permanece abierta una gran brecha hacia el **Tiryagyoni-gati**, por la que ya han irrumpido espíritus y bestias depredadoras. Nadie la ha descubierto todavía, por lo que los maestros de *Feng Shui* no han podido sellarla.
+:::

@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Sawmathaba (Lugares de interés). (Ruinas, habitantes desconocidos). En la parte suroriental de la Cordillera de Sharanya, ocultas por recovecos al pie de las montañas, hay unas pequeñas construcciones de…"
+tldr: "Antiguas ruinas subterráneas al sureste de la Cordillera de Sharanya (Kashmir), kilómetros de salones y pasillos derrumbados aún sin explorar por riesgo de colapso."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ruinas subterráneas"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kashmir"
+  estado: "En ruinas / sin explorar"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "211"
     section: "Sawmathaba"
-  terminosClave: ["Sawmathaba", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Sawmathaba", "Cordillera de Sharanya", "Kashmir"]
 references:
   - book: "Gaïa Vol. I"
     pages: "211"
@@ -24,8 +26,6 @@ status: revisado
 lot: G7G
 ---
 
-**Sawmathaba** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 211).
+Al pie suroriental de la [[cordillera-de-sharanya|Cordillera de Sharanya]] ([[kashmir|Kashmir]]), unas pequeñas estructuras pétreas ocultan la entrada a **Sawmathaba**. No se ha determinado si fue un templo o una ciudad subterránea, pero bajo tierra se extienden kilómetros de salones y pasillos, mayoritariamente derrumbados y en estado pésimo.
 
-(Ruinas, habitantes desconocidos). En la parte suroriental de la Cordillera de Sharanya, ocultas por recovecos al pie de las montañas, hay unas pequeñas construcciones de piedra que son la entrada a las antiguas…
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El verdadero peligro que se atribuye a Sawmathaba no son monstruos ni maldiciones, sino el riesgo constante de quedar sepultado bajo los derrumbes; por ello nadie ha logrado explorarla adecuadamente.

@@ -1,21 +1,23 @@
 ---
 slug: eustace
 title: "Eustace"
-aliases: ["Eustace"]
+aliases: ["Eustace", "Paso de los Sabios"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Eustace (Lugares de interés). (Ciudad, 91.000+ habitantes). Eustace, situada en la zona septentrional del principado, cerca de la frontera con Dalaborn, es la segunda población más importante de Ilmora y la…"
+tldr: "Segunda ciudad de Ilmora (91.000+ hab.), célebre por sus bibliotecas y el Paso de los Sabios; la gobierna el filósofo Nikkos Spyridion, hostil hacia la Emperatriz."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad"
   subsistema: "Gaïa Vol. I"
+  bloque: "Ilmora"
+  lider: "Nikkos Spyridion"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "52"
     section: "Eustace"
-  terminosClave: ["Eustace", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Eustace", "Ilmora", "Paso de los Sabios", "Nikkos Spyridion", "Costa de Comercio"]
 references:
   - book: "Gaïa Vol. I"
     pages: "52"
@@ -24,8 +26,8 @@ status: revisado
 lot: G7C
 ---
 
-**Eustace** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 52).
+**Eustace** es la segunda mayor población de [[ilmora|Ilmora]] (**91.000+ habitantes**), ubicada en el norte junto a la frontera con [[dalaborn|Dalaborn]], y la única que junto a [[hausser|Hausser]] merece el título de gran ciudad. Considerada una versión reducida de la capital sin sus grandes torres, cuenta con vastas bibliotecas y con el célebre **Paso de los Sabios**, una calzada kilométrica flanqueada por estatuas de los mayores filósofos y pensadores históricos; se dice que inspira a quienes han perdido la musa.
 
-(Ciudad, 91.000+ habitantes). Eustace, situada en la zona septentrional del principado, cerca de la frontera con Dalaborn, es la segunda población más importante de Ilmora y la única que junto a Hausser merece la…
+## Gobierno
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su señor es el gran filósofo [[nikkos-spyridion|Nikkos Spyridion]] (*Novel Nv 4, ♂*), misógino empedernido que rechaza a la Emperatriz y procura estrechar una alianza con la **Costa de Comercio**.

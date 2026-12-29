@@ -1,21 +1,22 @@
 ---
 slug: lago-profundo
 title: "Lago Profundo"
-aliases: ["Lago Profundo"]
+aliases: ["Lago Profundo", "Lorelei"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Lago Profundo (Accidentes geográficos relevantes). Este imponente lago está situado cerca de donde convergen las fronteras de Goldar y Gabriel."
+tldr: "Gran lago entre Goldar, Gabriel y Helenia que oculta una comunidad de ondinas en paulatino despertar y a su poderosa señora elemental durmiente, Lorelei."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Helenia / Goldar / Gabriel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "56"
     section: "Lago Profundo"
-  terminosClave: ["Lago Profundo", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Lago Profundo", "Goldar", "Gabriel", "Helenia", "Ondinas", "Lorelei"]
 references:
   - book: "Gaïa Vol. I"
     pages: "56"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Lago Profundo** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 56).
+El **Lago Profundo** es un extenso lago situado cerca de donde convergen [[goldar|Goldar]], [[gabriel|Gabriel]] y [[helenia|Helenia]]. Sus abundantes peces de agua dulce sostienen a varias familias de pescadores locales.
 
-Este imponente lago está situado cerca de donde convergen las fronteras de Goldar y Gabriel.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+En el pasado, una numerosa comunidad de **ondinas** se refugió en sus profundidades para sobrevivir al retroceso de la magia. Tras siglos aletargadas, en las últimas **cinco décadas** algunas han empezado a despertar y a mezclarse con los humanos (véase [[un-corazon-de-agua|Un corazón de agua]]). Su señora, la poderosísima elemental de agua **Lorelei**, continúa dormida sin ser molestada, aunque quizá no por mucho tiempo.
+:::
