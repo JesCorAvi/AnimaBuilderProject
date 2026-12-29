@@ -1,31 +1,37 @@
 ---
 slug: tarvos
 title: "Tarvos"
-aliases: ["Tarvos"]
+aliases: ["Tarvos", "Puerto de Tarvos", "Isla de Tarvos"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Tarvos (Lugares de interés). (Ciudad, 6.000+ habitantes). El puerto de Tarvos, urbe con el mismo nombre que la isla en la que se encuentra ubicado, se fundó con el único objetivo de enviar cargamentos de…"
+coverage: completo
+priority: 46
+tldr: "Puerto vital de la isla de Tarvos (6.000+ hab.), incorporado a El Dominio en el año 411. Despensa agrícola de Narses (sin ella Albídion apenas aguantaría 3–4 meses) y comunidad cerrada descendiente de solo trece familias capaces de detectar al instante a cualquier forastero."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad portuaria / Isla"
+  subsistema: "El Dominio (Estados Episcopales)"
+  afiliacion: "El Dominio"
   libroPrincipal:
     book: "Gaïa Vol. I"
-    pages: "165"
-    section: "Tarvos"
-  terminosClave: ["Tarvos", "Lugares de interés", "Gaïa Vol. I"]
+    pages: "163, 165"
+    section: "Isla de Tarvos y Puerto de Tarvos"
+  terminosClave: ["6.000+ habitantes", "Trece familias", "Año 411", "Suministros a Albídion", "La Fe"]
 references:
   - book: "Gaïa Vol. I"
-    pages: "165"
-    section: "Tarvos"
+    pages: "163, 165"
+    section: "Isla de Tarvos y Tarvos"
 status: revisado
-lot: G7G
+lot: E5F2
 ---
 
-**Tarvos** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 165).
+**Tarvos** (*Ciudad, `6.000+` habitantes*) es el puerto principal de la isla homónima, anexionada a [[el-dominio|El Dominio]] por edicto imperial en el año **`411`** (*Gaïa Vol. I*, pp. 163, 165).
 
-(Ciudad, 6.000+ habitantes). El puerto de Tarvos, urbe con el mismo nombre que la isla en la que se encuentra ubicado, se fundó con el único objetivo de enviar cargamentos de víveres y alimentos a Narses.
+## Geografía y papel estratégico
+- **Despensa de la teocracia:** a diferencia de la árida *Narses*, la isla de Tarvos rebosa vegetación y bosques gracias a una barrera montañosa en su costa oeste que frena los vientos marinos. El puerto reúne toda la producción agrícola de las aldeas isleñas y la envía a **La Fe**.
+- **Dependencia crítica:** sin los cargamentos de Tarvos, **[[albidion|Albídion]] tendría serios problemas para sobrevivir más de `3–4` meses**.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+## Sociedad
+Toda la población del puerto desciende de **solo trece familias**. Esta estrecha cohesión ha dado lugar a una comunidad muy unida donde prácticamente todos se conocen entre sí y **reconocen a los forasteros a primera vista**. Ha gozado de paz y prosperidad durante los últimos tres siglos (*Gaïa Vol. I*, p. 165).
+
+Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
