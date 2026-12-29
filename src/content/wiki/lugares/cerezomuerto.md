@@ -4,28 +4,31 @@ title: "Cerezomuerto"
 aliases: ["Cerezomuerto"]
 namespace: lore
 category: lugares
-bookTheme: core
-coverage: breve
+bookTheme: arcana
+coverage: completo
 priority: 42
-tldr: "Cerezomuerto (Lugares de interés). (Pueblo, 500+ habitantes). Cerezomuerto, uno de tantos pueblos diminutos de la Marca Gris, no merecería aparecer en este apartado de no ser por un detalle: se trata de la…"
+tldr: "Pequeña aldea de la Marca Gris (Argos, 500+ hab.), principal foco hereje del principado. Dominada desde hace dos décadas por Ágata (seguidora de Abbadon), celebra un sacrificio humano mensual en luna nueva con viajeros o secuestrados tras haber quemado a su propio párroco."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Pueblo hereje (500+ hab.)"
+  subsistema: "Argos / Marca Gris"
+  origen: "Marca Gris, Argos"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "172"
     section: "Cerezomuerto"
-  terminosClave: ["Cerezomuerto", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Cerezomuerto", "Argos", "Marca Gris", "Ágata", "Abbadon"]
 references:
   - book: "Gaïa Vol. I"
     pages: "172"
-    section: "Cerezomuerto"
+    section: "Argos — Cerezomuerto"
 status: revisado
-lot: G7B
+lot: E6A3
 ---
 
-**Cerezomuerto** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 172).
+**Cerezomuerto** (*Pueblo, `500+` habitantes*), en los páramos yermos de la [[la-marca-gris|Marca Gris]] de [[argos|Argos]], es el mayor núcleo hereje del principado (*Gaïa Vol. I*, p. 172).
 
-(Pueblo, 500+ habitantes). Cerezomuerto, uno de tantos pueblos diminutos de la Marca Gris, no merecería aparecer en este apartado de no ser por un detalle: se trata de la principal agrupación de herejes de todo Argos.
+## Caída en la herejía
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Hace más de dos décadas llegó **[[agata|Ágata]]** (*Convocadora Nv 6, ♀*), seguidora de *Abbadon Shajad* que trascendió su humanidad sin envejecer. Tras volver milagrosamente fértiles los campos, el párroco local intentó quemarla acusándola de brujería, pero **los aldeanos quemaron al sacerdote**. Desde entonces toda la aldea practica la brujería y realiza un **sacrificio humano mensual** en luna nueva con viajeros solitarios o vecinos secuestrados de otros pueblos. Ágata planea partir pronto y legar la comunidad a sus tres aprendices: **Bernardo, Amador e Ignacio**.
+
+Consulta [[agata|Ágata]] y [[argos|Argos]].

@@ -1,31 +1,34 @@
 ---
 slug: rio-turin
 title: "Río Turín"
-aliases: ["Río Turín"]
+aliases: ["Río Turín", "La Vereda del Agua"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
-priority: 42
-tldr: "Río Turín (Accidentes geográficos relevantes). Este gran río nace en las Montañas de Creix y sube hacia el Mar Interior atravesando el principado."
+priority: 41
+tldr: "Gran río de Lucrecio que nace en las Montañas de Creix y desemboca en el Mar Interior. Lucanor construyó a lo largo de su curso presas, esclusas y «La Vereda del Agua» (obra de quince años) para abastecer Du'Lucart."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Accidente geográfico / Obra hidráulica"
+  subsistema: "Lucrecio"
+  origen: "Montañas de Creix, Lucrecio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "201"
     section: "Río Turín"
-  terminosClave: ["Río Turín", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Río Turín", "Lucrecio", "La Vereda del Agua", "Montañas de Creix", "Lucanor"]
 references:
   - book: "Gaïa Vol. I"
     pages: "201"
-    section: "Río Turín"
+    section: "Lucrecio — Río Turín"
 status: revisado
-lot: G7G
+lot: E6A3
 ---
 
-**Río Turín** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 201).
+El **Río Turín** es el gran cauce fluvial de [[lucrecio|Lucrecio]]: nace en las *Montañas de Creix* y desciende hacia el *Mar Interior* atravesando todo el principado y comunicando comunidades rurales como [[krause|Krause]] (*Gaïa Vol. I*, p. 201).
 
-Este gran río nace en las Montañas de Creix y sube hacia el Mar Interior atravesando el principado.
+## Presas y La Vereda del Agua
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Por orden de *Lucanor*, se levantaron numerosas presas y esclusas a lo largo del río para optimizar el suministro de las poblaciones cercanas. Hace más de una década culminó además **La Vereda del Agua**, una larga desviación fluvial cuya construcción duró **más de quince años** para abastecer directamente a *Du'Lucart*. *(En la misma página comienza el recuadro sobre las cuatro líneas comerciales de zepelines creadas por Lucanor tras desaparecer La Dama, con pasajes normal/lujo, 20 % de descuento a ciudadanos de Lucrecio y un Cuervo de Wissenschaft encubierto en cada vuelo.)*
+
+Consulta [[lucrecio|Lucrecio]] y [[krause|Krause]].

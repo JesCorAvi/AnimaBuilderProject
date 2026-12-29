@@ -1,31 +1,36 @@
 ---
 slug: schlotterstein
 title: "Schlotterstein"
-aliases: ["Schlotterstein"]
+aliases: ["Schlotterstein", "Roin Piepenschnurz", "Noche de Walpurgis"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Schlotterstein (Lugares de interés). (Ciudad, 32.000+ habitantes). Schlotterstein es la segunda ciudad más importante de Moth y, con toda probabilidad, la única que mantiene un comercio estable con otros…"
+coverage: completo
+priority: 43
+tldr: "Segunda ciudad de Moth (32.000+ hab.) y la única con comercio estable con Gabriel. Cruzada por el río Tebren, nació junto a un monasterio del año 310 y disfruta de calles pavimentadas y farolas. Sufre tensión contra Les Zigeuner y asesinatos rituales en Walpurgis; la rige Roin Piepenschnurz."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad (32.000+ hab.)"
+  subsistema: "Moth"
+  origen: "Río Tebren, Moth"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "136"
     section: "Schlotterstein"
-  terminosClave: ["Schlotterstein", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Schlotterstein", "Moth", "Río Tebren", "Les Zigeuner", "Noche de Walpurgis", "Roin Piepenschnurz"]
 references:
   - book: "Gaïa Vol. I"
     pages: "136"
-    section: "Schlotterstein"
+    section: "Moth — Schlotterstein"
 status: revisado
-lot: G7G
+lot: E6A3
 ---
 
-**Schlotterstein** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 136).
+**Schlotterstein** (*Ciudad, `32.000+` habitantes*) es la segunda ciudad más importante de [[moth|Moth]] y probablemente la única con comercio estable hacia otros principados —sobre todo [[gabriel|Gabriel]] y la Costa de Comercio— (*Gaïa Vol. I*, p. 136).
 
-(Ciudad, 32.000+ habitantes). Schlotterstein es la segunda ciudad más importante de Moth y, con toda probabilidad, la única que mantiene un comercio estable con otros principados.
+## Historia y sociedad
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Lujo inusual en Moth:** surgió en torno a un viejo monasterio eclesiástico del año **`310`** que atrajo peregrinos y nobles por su buen clima. Atravesada por el *río Tebren*, luce calles pavimentadas, farolas nocturnas y grandes mansiones.
+- **Tensión y crímenes rituales:** recientes robos de bandas *zínner* han empujado al ayuntamiento a sopesar prohibir la entrada a *Les Zigeuner*. Además, desde hace unos años se cometen **asesinatos rituales** en víspera de la **Noche de Walpurgis**, atribuidos a una secta diabólica.
+- **Alcalde Roin Piepenschnurz (*Novel Nv 3, ♂*):** gobernante tranquilo, frío y sin vínculo alguno con lo sobrenatural, pero obsesionado con proteger su ciudad hasta el punto de contratar mercenarios o encargar asesinatos contra cualquier amenaza.
+
+Consulta [[moth|Moth]] y [[gabriel|Gabriel]].

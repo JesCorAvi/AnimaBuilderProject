@@ -5,27 +5,31 @@ aliases: ["Huan Zhou"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
-priority: 42
-tldr: "Huan Zhou (Lugares de interés). (Metrópolis, 315.000+ habitantes). Huan Zhou es el principal puerto comercial de Shivat, con la única posible excepción de Yokai."
+coverage: completo
+priority: 43
+tldr: "Principal puerto comercial de Shivat con occidente (Metrópolis, 315.000+ hab.), rival de Setsu en Lannet y la ciudad más occidentalizada del país. Alberga intensas rivalidades de artes marciales (competición anual de primavera), fuerte presencia de Sol Negro y el consejo mercantil de Lo Pao."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis portuaria (315.000+ hab.)"
+  subsistema: "Shivat (Varja)"
+  origen: "Costa de Shivat"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "237"
     section: "Huan Zhou"
-  terminosClave: ["Huan Zhou", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Huan Zhou", "Shivat", "Lo Pao", "Setsu", "Sol Negro", "Joshua Fardelys"]
 references:
   - book: "Gaïa Vol. I"
     pages: "237"
-    section: "Huan Zhou"
+    section: "Shivat — Huan Zhou"
 status: revisado
-lot: G7D
+lot: E6A3
 ---
 
-**Huan Zhou** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 237).
+**Huan Zhou** (*Metrópolis, `315.000+` habitantes*) es el principal puerto comercial de [[shivat|Shivat]] (quizá salvo [[yokai|Yokai]]) y rival directo del puerto lannetense de *Setsu* en el tráfico con el Viejo Continente (*Gaïa Vol. I*, p. 237). Es la urbe shivatense con más extranjeros y mansiones de influencia gabrielense.
 
-(Metrópolis, 315.000+ habitantes). Huan Zhou es el principal puerto comercial de Shivat, con la única posible excepción de Yokai.
+## Escuelas marciales y gobierno
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Torneo de primavera:** las numerosas escuelas de artes marciales compiten ferozmente (con peleas callejeras prohibidas en ciertos espacios públicos). Cada primavera cada escuela presenta a sus **cinco mejores alumnos**, pues el prestigio decide qué contratos burgueses consiguen.
+- **Consejo comercial:** gobernada por el consejo mercantil que encabeza **[[lo-pao|Lo Pao]]** (*Novel Nv 2, ♂*), actualmente en conversaciones comerciales con el Archicanciller [[joshua-fardelys|Joshua Fardelys]]. **[[sol-negro|Sol Negro]]** tiene fuerte presencia para dirigir desde allí sus equipos de recuperadores en Shivat.
+
+Consulta [[shivat|Shivat]] y [[lo-pao|Lo Pao]].

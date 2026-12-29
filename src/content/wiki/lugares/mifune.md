@@ -7,25 +7,26 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Mifune (Lugares de interés). (Ciudad, 22.000+ habitantes). La fama de Mifune ha recorrido el mundo entero, y no son pocos los viajeros que realizan enormes travesías para poder visitar este insólito lugar."
+tldr: "Célebre ciudad del juego en Phaion (22.000+ hab.), repleta de salas de apuestas, grandes casinos y el mayor hipódromo de Gaïa para purasangres. Su opulencia convive con legiones de jugadores arruinados obligados a trabajar años en los casinos para saldar sus deudas."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Ciudad (22.000+ hab.)"
+  subsistema: "Phaion Eien Seimon"
+  origen: "Phaion Eien Seimon"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "158"
     section: "Mifune"
-  terminosClave: ["Mifune", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Mifune", "Phaion", "Casinos", "Hipódromo", "Deudas"]
 references:
   - book: "Gaïa Vol. I"
     pages: "158"
-    section: "Mifune"
+    section: "Phaion — Mifune"
 status: revisado
-lot: G7E
+lot: E6A3
 ---
 
-**Mifune** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 158).
+**Mifune** (*Ciudad, `22.000+` habitantes*) es una célebre urbe de [[phaion-eien-seimon|Phaion]] consagrada por entero al juego, atrayendo a viajeros desde todos los rincones de Gaïa (*Gaïa Vol. I*, p. 158).
 
-(Ciudad, 22.000+ habitantes). La fama de Mifune ha recorrido el mundo entero, y no son pocos los viajeros que realizan enormes travesías para poder visitar este insólito lugar.
+Prácticamente cada calle dispone de salas de apuestas o acceso a grandes casinos, además del **recinto de carreras de caballos más importante del mundo**, donde compiten los mejores purasangres. Sin embargo, su opulencia oculta un duro reverso: incontables jugadores arruinados se ven obligados a trabajar durante años en los propios casinos para pagar sus deudas.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Consulta [[phaion-eien-seimon|Phaion]].

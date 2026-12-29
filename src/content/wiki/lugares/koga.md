@@ -1,31 +1,36 @@
 ---
 slug: koga
 title: "Koga"
-aliases: ["Koga"]
+aliases: ["Koga", "Hiumeji Kurokami"]
 namespace: lore
 category: lugares
-bookTheme: core
+bookTheme: dominus
 coverage: breve
-priority: 42
-tldr: "Koga (Lugares de interés). (Metrópolis, 102.000+ habitantes). Esta metrópolis, la más importante ciudad de la familia Kurokami, es un gran bastión fortificado situado en una zona montañosa próxima a las…"
+priority: 43
+tldr: "Bastión montañoso y mayor ciudad de la familia Kurokami en Lannet (Metrópolis, 102.000+ hab.), junto a las Montañas de Kajiyama. Escalonada socialmente según la altura, es célebre por la rivalidad sangrienta entre dojos y la gobierna Hiumeji Kurokami («la espada del demonio»)."
 infobox:
-  tipo: "Lugares de interés"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Metrópolis fortificada (102.000+ hab.)"
+  subsistema: "Lannet"
+  origen: "Montañas de Kajiyama, Lannet"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "229"
     section: "Koga"
-  terminosClave: ["Koga", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Koga", "Lannet", "Kurokami", "Hiumeji Kurokami", "Dojos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "229"
-    section: "Koga"
+    section: "Lannet — Koga"
 status: revisado
-lot: G7D
+lot: E6A3
 ---
 
-**Koga** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 229).
+**Koga** (*Metrópolis, `102.000+` habitantes*) es la ciudad principal de la familia *Kurokami*, un gran bastión fortificado alzado en las inmediaciones de las *Montañas de Kajiyama* en [[lannet|Lannet]] (*Gaïa Vol. I*, p. 229).
 
-(Metrópolis, 102.000+ habitantes). Esta metrópolis, la más importante ciudad de la familia Kurokami, es un gran bastión fortificado situado en una zona montañosa próxima a las Montañas de Kajiyama.
+## Sociedad escalonada y duelos
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+- **Jerarquía por altura:** sus fuertes desniveles separan los barrios por rango social: a mayor elevación, mayor estatus. La clase baja soporta condiciones muy severas y trabajos extenuantes impuestos por señores estrictos.
+- **Rivalidad entre escuelas:** famosa por sus dojos de combate, donde son trágicamente frecuentes los duelos sangrientos entre samuráis ansiosos por demostrar su estilo.
+- **Gobierno:** la rige **Hiumeji Kurokami** (*Guerrero acróbata Nv 7, ♂*), hijo del patriarca *Yuu Kurokami*, apodado **«la espada del demonio»**; apasionado del combate, acepta en persona cualquier desafío sin usar campeones.
+
+Consulta [[lannet|Lannet]] y [[kuromitsu-jo|Kuromitsu-Jo]].
