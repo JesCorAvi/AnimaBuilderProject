@@ -79,7 +79,7 @@ Todas las maniobras ofensivas pueden combinarse entre sí **sumando sus penaliza
 - **Crítico secundario (`-10`):** cambia al segundo tipo de ataque de un arma dual (ej. usar un mandoble en `CON`).
 - **Ataque en área (`-50`):** golpea hasta **`3` blancos** (arma Pequeña), **`4`** (Media) o **`5`** (Grande) adyacentes. Si uno para y contraataca, detiene la trayectoria y los restantes no tiran; si esquiva, el ataque continúa hasta el final antes de la devolución.
 - **Engatillar (`-100`, aplica armadura):** si causara cualquier daño, no resta PV pero deja al objetivo **Amenazado** solo frente a quien lo engatilla. Golpear a un engatillado es acción pasiva (salvo sorpresa sobre el atacante).
-- **Ataques apuntados:** penalizadores por zona anatómica en [[criticos-y-localizaciones|Críticos y Localizaciones]].
+- **Ataques apuntados:** penalizadores por zona anatómica y puntos vulnerables (`10 %` PV) en [[ataques-apuntados-y-puntos-vulnerables|Ataques Apuntados y Puntos Vulnerables]] y [[criticos-y-localizaciones|Críticos y Localizaciones]].
 
 ## Carga y Acrobacias tácticas
 

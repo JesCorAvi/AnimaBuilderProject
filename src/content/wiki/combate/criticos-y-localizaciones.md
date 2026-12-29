@@ -95,7 +95,7 @@ No se tira localización si el ataque fue apuntado o si el fracaso de `RF` es `�
 
 ## Ataques apuntados (Tabla 45)
 
-Apuntar a una zona concreta aplica el penalizador indicado a `HA` y usa **únicamente la TA de esa zona** (p. ej. cabeza sin yelmo = `TA 0`). Ver también [[maniobras-de-combate|Maniobras de Combate]] (*Inutilizar* e *Inconsciencia*).
+Apuntar a una zona concreta aplica el penalizador indicado a `HA` y usa **únicamente la TA de esa zona** (p. ej. cabeza sin yelmo = `TA 0`). Consulta la regla detallada de puntos vulnerables (`10 %` PV), ejemplos e interacción con armas *Precisas* en [[ataques-apuntados-y-puntos-vulnerables|Ataques Apuntados y Puntos Vulnerables]] y [[maniobras-de-combate|Maniobras de Combate]].
 
 | Zona | Pen. HA | Zona | Pen. HA |
 | --- | ---: | --- | ---: |

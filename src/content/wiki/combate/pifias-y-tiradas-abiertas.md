@@ -85,6 +85,6 @@ Al obtener `1`, `2` o `3` (`1–2` con Maestría), se produce un fallo automáti
 Para maniobras como [[presa|Presa]], **Derribo** o **Desarmar** se utiliza `1d10 + característica` (dificultad por defecto `10+`; *Tabla 1*: Simple `6+`, Normal `10+`, Complejo `15+`, Extremo `20+`). Ver también [[habilidades-secundarias-y-dificultades|Habilidades Secundarias y Dificultades]] y [[caracteristicas-y-resistencias|Características y Resistencias]].
 
 - **Desigualdad `> 4`:** en controles enfrentados, cada punto por encima de `4` de diferencia entre las características base **vale doble** (ej. `FUE 5` vs `FUE 11` → diferencia `6`, el `11` cuenta como `13`).
-- **Regla del 10 (y eliminación de la regla del 1):** sacar `10` suma **`+12`** en lugar de `+10`. Según la fe de erratas oficial (*Complemento Web Vol. 3*, pp. 2 y 4), en *Core Exxet* **la regla del 1 quedó eliminada**.
+- **Regla del 10 (y eliminación de la regla del 1):** sacar `10` suma **`+12`** en lugar de `+10`. Según la fe de erratas oficial (*Complemento Web Vol. 3*, pp. 2 y 4), en *Core Exxet* **la regla del 1 quedó eliminada** (ver [[tiradas-regla-del-10-y-maestria|Tiradas, Regla del 10 y Maestría]]).
 
 Para fallos sobrenaturales específicos, consulta la pifia en [[lanzamiento-y-proyeccion-magica|Lanzamiento y Proyección Mágica]] y el fracaso gradual en [[convocacion-y-pactos|Convocación, Invocaciones y Pactos]].

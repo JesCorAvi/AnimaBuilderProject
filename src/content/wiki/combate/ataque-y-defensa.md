@@ -104,6 +104,8 @@ El bono de contraataque equivale a la **mitad del margen defensivo redondeado a 
 
 ## Defensas adicionales y ataques múltiples
 
+Consulta el desarrollo completo de tablas, contraataques múltiples y combinaciones en [[defensas-adicionales-y-ataques-multiples|Defensas Adicionales y Ataques Múltiples]] y [[combate-con-dos-armas-y-escudos|Combate con Dos Armas y Escudos]].
+
 - **Defensas adicionales (*Tabla 44*):** contra el 1.er ataque no hay penalizador; contra el **2.º** se aplica **`-30`**; **3.º** **`-50`**; **4.º** **`-70`**; **5.º o posteriores** **`-90`** (tope). Se acumulan con [[modificadores-de-situacion|flanco, espalda y estados]].
 - **Ataques adicionales:** por cada **100 puntos de HA** puede declararse un golpe extra (ej. HA 220 permite hasta 3 ataques). El penalizador se aplica a **todos** los ataques de esa secuencia según el tamaño del arma: **Pequeña `-20`**, **Media `-30`**, **Grande `-40`**. Si eres puesto a la defensiva antes de ejecutarlos, pierdes los ataques restantes. Todos cuentan como **una sola acción activa**.
 - **Combate con dos armas:** añade **1 ataque extra** con **`-40`** solo en el segundo golpe (**`-10`** si tienes *Ambidiestría*). Se usa la iniciativa del arma más lenta y el penalizador de ataques múltiples del arma más grande. Ver más en [[armas-escudos-y-rotura|Armas, Escudos y Rotura]].

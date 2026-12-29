@@ -67,6 +67,8 @@ lot: A
 
 ## Uso de escudos y combate con dos armas
 
+Para la tabla completa de mano torpe, *Ambidiestría*, armas dobles y reglas tácticas de rodela/escudo corporal, consulta [[combate-con-dos-armas-y-escudos|Combate con Dos Armas y Escudos]]. Para máquinas de asedio, armas enormes/gigantes y objetos improvisados, consulta [[armas-improvisadas-y-de-asedio|Armas Improvisadas, Especiales y de Asedio]].
+
 - **Escudos (*Tabla 33*):** usar un escudo de modo defensivo **no** cuenta como arma adicional y **no** sufre penalizador de mano torpe en parada (sí al atacar). Restan su penalizador especial al [[iniciativa|Turno final]]. Si se usan para atacar en ese turno, pierden su bono defensivo.
 - **Contra [[combate-a-distancia|proyectiles]]:** parar disparos con escudo reduce el penalizador de `-80` a **`-30`** (`0` con Maestría), y contra lanzamientos es `0`.
 - **Dos armas:** concede un ataque adicional (ver [[ataque-y-defensa|Ataque y Defensa]]) con `-40` solo en la segunda mano (`-10` con *Ambidiestría*), tomando la iniciativa del arma más lenta y el penalizador de ataques múltiples del arma mayor.
@@ -75,14 +77,19 @@ lot: A
 :::author-faq{id="faq-arm-daga-rodela"}:::
 :::author-faq{id="faq-arm-imposibles-dobles"}:::
 
-## Calidad de armas y armaduras (+5 a +25, mediocre -5)
+## Calidad de armas y armaduras (-5 a +25)
 
-| Por cada `+5` | Arma | Armadura |
-| --- | --- | --- |
-| Habilidad | `+5` HA y HP | `-5` requerimiento de *Llevar Armadura* |
-| Daño / TA | `+10` daño, **`-1 TA`** del rival | **`+1 TA`** (salvo ENE si no es mágica) |
-| Velocidad / Mov. | `+5` Turno | `-5` pen. natural/turno, `-1` restricción mov. |
-| Resistencia | `+2` Rotura, `+10` Entereza, `+50` Presencia | `+5` Entereza, `+50` Presencia |
+| Escalón | HA / HP | Daño | Turno | TA rival / propia | Rotura | Entereza | Presencia | Req. / Pen. Mov. (arm.) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Mediocre (`-5`)** | `-5` | `-10` | `-5` | `+1` / `-1` | `-2` | `-10` / `-5` | `+0` | `+5` / `+1` |
+| **Normal (`+0`)** | `0` | `0` | `0` | `0` | `0` | `0` | `0` | `0` |
+| **`+5` (Extraordinaria)** | `+5` | `+10` | `+5` | `-1` / `+1` | `+2` | `+10` / `+5` | `+50` | `-5` / `-1` |
+| **`+10` (Maestro)** | `+10` | `+20` | `+10` | `-2` / `+2` | `+4` | `+20` / `+10` | `+100` | `-10` / `-2` |
+| **`+15` (Legendaria)** | `+15` | `+30` | `+15` | `-3` / `+3` | `+6` | `+30` / `+15` | `+150` | `-15` / `-3` |
+| **`+20` (Casi divina)** | `+20` | `+40` | `+20` | `-4` / `+4` | `+8` | `+40` / `+20` | `+200` | `-20` / `-4` |
+| **`+25` (Tope máximo)** | `+25` | `+50` | `+25` | `-5` / `+5` | `+10` | `+50` / `+25` | `+250` | `-25` / `-5` |
+
+En armaduras, el bono de TA **no** se aplica a Energía salvo que la pieza sea mágica; el bono a `Ent.` muestra `Arma / Armadura`. En objetos generales (ni armas ni armaduras), cada `+5` otorga `+10` a la habilidad de uso, `+10` a la Entereza y `+50` a la Presencia (*Core Exxet*, p. 73). *(Nota editorial: la prosa de Core Exxet p. 73 dice que el bono se suma a la rotura, pero el recuadro y el ejemplo de la espada bastarda +10 fijan **`+2` a Rotura por cada `+5`**.)*
 
 Las armas mediocres (`-5`) invierten los bonos pero **no** alteran su Presencia. Para materiales y límites de calidad (`+0` a `+15`), ver [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[creacion-y-forja-de-artefactos|Creación y Forja de Artefactos]].
 
