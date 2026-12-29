@@ -1,21 +1,22 @@
 ---
 slug: jardin-de-oriente
 title: "Jardín de Oriente"
-aliases: ["Jardín de Oriente"]
+aliases: ["Jardín de Oriente", "Museo de la Escritura"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Jardín de Oriente (Accidentes geográficos relevantes). Desde mucho antes de que el papel estuviera tan extendido como en la actualidad, Ilmora ya era conocida por sus grandes bibliotecas."
+tldr: "Antiguo bosque artificial de Ilmora plantado para obtener papiro de especies orientales; hoy alberga el Museo de la Escritura y la principal escuela de impresión de Hausser."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Ilmora"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "51"
     section: "Jardín de Oriente"
-  terminosClave: ["Jardín de Oriente", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Jardín de Oriente", "Ilmora", "Hausser", "Museo de la Escritura", "Imprenta"]
 references:
   - book: "Gaïa Vol. I"
     pages: "51"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7D
 ---
 
-**Jardín de Oriente** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 51).
+El **Jardín de Oriente** es una pequeña foresta artificial de [[ilmora|Ilmora]] creada siglos atrás por los ilustrados para abastecer de papiros a las grandes bibliotecas del principado antes de la expansión del papel. Para ello plantaron semillas de árboles y flora exótica traídas de Oriente, elegidas por la calidad de sus hojas.
 
-Desde mucho antes de que el papel estuviera tan extendido como en la actualidad, Ilmora ya era conocida por sus grandes bibliotecas.
+## Función actual
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Con la llegada del papel el jardín perdió su propósito original y hoy permanece como testimonio histórico del cambio de época. En su interior funcionan el pequeño **Museo de la Escritura** y una escuela dedicada a la fabricación de papel y los procesos de impresión, donde se ha formado la mayoría de copistas, impresores y fabricantes de tinta de [[hausser|Hausser]].

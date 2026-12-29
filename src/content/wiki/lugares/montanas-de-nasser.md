@@ -1,21 +1,22 @@
 ---
 slug: montanas-de-nasser
 title: "Montañas de Nasser"
-aliases: ["Montañas de Nasser"]
+aliases: ["Montañas de Nasser", "Ladrones de Almir"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Montañas de Nasser (Accidentes geográficos relevantes). Estas montañas dividen las tierras llanas del norte, donde se encuentra situada la capital, de la meseta central que forma la Palma de Jihamath."
+tldr: "Cordillera de fácil tránsito entre el norte de Kushistán y la Palma de Jihamath, refugio de los proscritos de Almir liderados por Haroum al Nasser."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "177"
     section: "Montañas de Nasser"
-  terminosClave: ["Montañas de Nasser", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Montañas de Nasser", "Kushistán", "Palma de Jihamath", "Almir al Nasser", "Haroum al Nasser"]
 references:
   - book: "Gaïa Vol. I"
     pages: "177"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Montañas de Nasser** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 177).
+Las **Montañas de Nasser** separan las llanuras septentrionales de [[kushistan|Kushistán]] —donde se ubica la capital— de la meseta central conocida como la **Palma de Jihamath**. Numerosos pasos rocosos permiten cruzarlas con facilidad.
 
-Estas montañas dividen las tierras llanas del norte, donde se encuentra situada la capital, de la meseta central que forma la Palma de Jihamath.
+## Los ladrones de Almir
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Más de un siglo atrás, el sultán **Almir al Nasser** fue acusado de diversos crímenes y huyó a estas montañas con sus seguidores, dedicándose a asaltar a los mercaderes rumbo a la capital. Sus descendientes y seguidores —los **ladrones de Almir**— siguen luchando por restaurar la dinastía y lograr que el Gran Sultán reconozca a su actual líder, [[haroum-al-nasser|Haroum al Nasser]] (*Ladrón Nv 4, ♂*), como legítimo señor de estas tierras. Los sultanes llevan años buscando sin éxito su escondite.

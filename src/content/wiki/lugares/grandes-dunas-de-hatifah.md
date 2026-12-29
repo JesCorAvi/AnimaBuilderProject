@@ -1,21 +1,22 @@
 ---
 slug: grandes-dunas-de-hatifah
 title: "Grandes Dunas de Hatifah"
-aliases: ["Grandes Dunas de Hatifah"]
+aliases: ["Grandes Dunas de Hatifah", "Dunas de Hatifah"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Grandes Dunas de Hatifah (Accidentes geográficos relevantes). Las Dunas de Hatifah, quien según la leyenda era un demonio que vivía en el desierto alimentándose de los viajeros que se acercaban a su oasis,…"
+tldr: "Zona del desierto de Meskhenet (Estigia) con dunas móviles de más de 50 m capaces de sepultar campamentos enteros durante fuertes vientos y tormentas."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Estigia"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "185"
     section: "Grandes Dunas de Hatifah"
-  terminosClave: ["Grandes Dunas de Hatifah", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Grandes Dunas de Hatifah", "Desierto de Meskhenet", "Estigia", "Hatifah"]
 references:
   - book: "Gaïa Vol. I"
     pages: "185"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7C
 ---
 
-**Grandes Dunas de Hatifah** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 185).
+Las **Grandes Dunas de Hatifah** —bautizadas según el mito de un demonio del desierto que devoraba viajeros junto a su oasis— forman un sector característico del [[desierto-de-meskhenet|desierto de Meskhenet]], en [[estigia|Estigia]].
 
-Las Dunas de Hatifah, quien según la leyenda era un demonio que vivía en el desierto alimentándose de los viajeros que se acercaban a su oasis, es una zona característica dentro del Meskhenet.
+## Peligros del terreno
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+El viento amontona aquí dunas inmensas de más de **cincuenta metros**. Aunque fuera del mediodía proyectan sombra en sus laderas, avanzar resulta extenuante y un resbalón puede causar una peligrosa caída por la pendiente arenosa. Su mayor amenaza, sin embargo, es que **no son estáticas**: con viento fuerte ondulan y avanzan hasta engullir campamentos enteros en mitad de la noche. Entrar en Hatifah durante una tormenta de arena es un error mortal.

@@ -5,17 +5,19 @@ aliases: ["Holzburg"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Holzburg (Lugares de interés). (Pueblo fantasma, sin habitantes). Holzburg era hasta hace poco un solitario pueblo de unos quinientos habitantes, situado a las afueras del bosque de Metzger."
+tldr: "Pueblo fantasma junto al Bosque de Metzger (antes 500+ hab.) masacrado por el procesado fugitivo 13, que anida allí rodeado de cadáveres parasitados mientras evade a Wissenschaft."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo fantasma"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lucrecio"
+  estado: "Sin habitantes (zona letal)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "205"
     section: "Holzburg"
-  terminosClave: ["Holzburg", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Holzburg", "Lucrecio", "Bosque de Metzger", "13", "Procesados", "Wissenschaft"]
 references:
   - book: "Gaïa Vol. I"
     pages: "205"
@@ -24,8 +26,10 @@ status: revisado
 lot: G7D
 ---
 
-**Holzburg** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 205).
+**Holzburg** fue hasta hace poco una aldea solitaria de unos **quinientos habitantes** en las afueras del [[bosque-de-metzger|Bosque de Metzger]] ([[lucrecio|Lucrecio]]). Hoy permanece desierta y todo viajero que entra acaba compartiendo el destino de sus vecinos.
 
-(Pueblo fantasma, sin habitantes). Holzburg era hasta hace poco un solitario pueblo de unos quinientos habitantes, situado a las afueras del bosque de Metzger.
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Semanas atrás, el procesado fugitivo **13** —una criatura violenta y extremadamente poderosa— arrasó el pueblo sin dejar supervivientes. Gravemente herido durante su huida de [[wissenschaft|Wissenschaft]], se esconde aquí temporalmente para recuperarse antes de cazar a otros procesados de los que alimentarse.
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Además de sus capacidades físicas extremas, **13** genera pequeños parásitos capaces de anidar en cadáveres, reuniendo así una horda de monstruosidades mutantes a partir de los aldeanos muertos para protegerse. [[wissenschaft|Wissenschaft]] envió una partida de búsqueda, pero las capacidades de indetección de 13 le han impedido localizarlo.
+:::

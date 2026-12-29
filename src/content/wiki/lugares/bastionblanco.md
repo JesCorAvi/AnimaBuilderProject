@@ -1,21 +1,23 @@
 ---
 slug: bastionblanco
 title: "Bastionblanco"
-aliases: ["Bastionblanco"]
+aliases: ["Bastionblanco", "Cruz Blanca"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Bastionblanco (Lugares de interés). (Ciudad, 22.000+ habitantes). Vecina y rival de Medina del Monte, Bastionblanco es conocida por la excepcional calidad de sus caballos, fruto de una serie de cruces con…"
+tldr: "Ciudad de Argos rival de Medina del Monte (22.000+ hab.), sede de los cruzados de la Cruz Blanca y gobernada por Sergio de Garragrís, cuya criada Remy Miyuki es la Arconte de Samael local."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad"
   subsistema: "Gaïa Vol. I"
+  bloque: "Argos"
+  lider: "Duque Sergio de Garragrís"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "172"
     section: "Bastionblanco"
-  terminosClave: ["Bastionblanco", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Bastionblanco", "Argos", "Medina del Monte", "Cruz Blanca", "Sergio de Garragrís", "Remy Miyuki", "Samael"]
 references:
   - book: "Gaïa Vol. I"
     pages: "172"
@@ -24,8 +26,12 @@ status: revisado
 lot: G7A
 ---
 
-**Bastionblanco** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 172).
+**Bastionblanco** es una ciudad de [[argos|Argos]] (**22.000+ habitantes**), vecina y rival de [[medina-del-monte|Medina del Monte]]. Debe su prestigio a sus excepcionales caballos, fruto del cruce con alazanes de [[kushistan|Kushistán]], que convierten a la orden de cruzados de la **Cruz Blanca** —con sede en la urbe— en una de las caballerías ligeras más admiradas del país.
 
-(Ciudad, 22.000+ habitantes). Vecina y rival de Medina del Monte, Bastionblanco es conocida por la excepcional calidad de sus caballos, fruto de una serie de cruces con alazanes de Kushistán.
+## Gobierno y secreto
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La gobierna el duque [[sergio-de-garragris|Sergio de Garragrís]] (*Explorador Nv 2, ♂*), apodado **«el Lince»** tanto por su astucia política como por su afición a adiestrar linces de caza. Canoso y entregado al trabajo y la lectura, aún no ha buscado esposa.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+Sin que Sergio lo sospeche, una de las criadas de su casa, la daimah [[remy-miyuki|Remy Miyuki]] (*Ladrón Nv 6, ♀*), es en realidad la **Arconte de [[samael|Samael]]** en la ciudad y lleva años perdidamente enamorada de él.
+:::

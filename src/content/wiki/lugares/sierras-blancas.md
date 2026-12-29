@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Sierras Blancas (Accidentes geográficos relevantes). Marcando el límite de los Llanos Santos, al sur del principado se encuentran las Sierras Blancas, una pequeña línea de montañas que, aunque forman una…"
+tldr: "Las montañas más altas de Bellafonte (menos de 2.000 m), divididas en cuatro macizos famosos por sus rocas claras, nieve invernal, mármol y fauna septentrional."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Bellafonte"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "106"
     section: "Sierras Blancas"
-  terminosClave: ["Sierras Blancas", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Sierras Blancas", "Bellafonte", "Llanos Santos", "Canteras de mármol"]
 references:
   - book: "Gaïa Vol. I"
     pages: "106"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7G
 ---
 
-**Sierras Blancas** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 106).
+Las **Sierras Blancas** marcan el límite meridional de los Llanos Santos, en [[bellafonte|Bellafonte]]. Aunque integran una sola cordillera, se dividen en **cuatro conglomerados rocosos** separados por valles amplios; sus faldas suaves contrastan con cumbres escarpadas que, sin alcanzar los **dos mil metros**, figuran entre las escasas zonas del principado donde nieva en invierno.
 
-Marcando el límite de los Llanos Santos, al sur del principado se encuentran las Sierras Blancas, una pequeña línea de montañas que, aunque forman una sola cordillera, están agrupadas en cuatro conglomerados rocosos…
+## Nombre y fauna
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La combinación de roca clara, nieve y canteras de mármol blanco (véase [[cantera-de-lavin|Cantera de Lavín]]) justifica su nombre. Como cota máxima de [[bellafonte|Bellafonte]] —salvo el nacimiento del río Bellio—, albergan flora y fauna propias de latitudes más frías, con zorros, gamos y aves raras muy apreciados para la caza.

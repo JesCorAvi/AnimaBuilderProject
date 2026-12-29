@@ -1,21 +1,22 @@
 ---
 slug: meseta-oeste
 title: "Meseta Oeste"
-aliases: ["Meseta Oeste"]
+aliases: ["Meseta Oeste", "Planos de Emment"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Meseta Oeste (Accidentes geográficos relevantes). ha alimentado durante siglos la imaginación de la gente de Togarini."
+tldr: "Principal unidad de relieve de Togarini («los planos de Emment»), motor económico gracias a sus minas de oro y supuestamente arrasada por el choque entre La Cofradía, Zhorne y Taumiel Sylvanus."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Togarini"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "93"
     section: "Meseta Oeste"
-  terminosClave: ["Meseta Oeste", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Meseta Oeste", "Planos de Emment", "Togarini", "Minas de oro", "La Cofradía", "Zhorne Giovanni", "Taumiel Sylvanus"]
 references:
   - book: "Gaïa Vol. I"
     pages: "93"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7E
 ---
 
-**Meseta Oeste** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 93).
+La **Meseta Oeste**, también llamada **«los planos de Emment»**, ocupa la mayor parte de [[togarini|Togarini]] —extendiéndose curiosamente por el sector oriental del reino— y sustenta varias ciudades importantes. Aunque menos fértil que las praderas occidentales, conserva vegetación abundante y algunos bosques.
 
-ha alimentado durante siglos la imaginación de la gente de Togarini.
+## Riqueza aurífera y origen
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su valor esencial radica en sus enormes **yacimientos de oro**, mayor fuente económica del principado, explotados por decenas de canteras y minas.
+
+Tanto la leyenda como varios geógrafos sugieren un origen no natural: la versión más sombría afirma que aquella vasta extensión fue arrasada durante los combates entre [[la-cofradia|La Cofradía]] y las fuerzas conjuntas de [[zhorne-giovanni|Zhorne]] y **Taumiel Sylvanus**.
