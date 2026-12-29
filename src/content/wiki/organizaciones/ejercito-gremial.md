@@ -5,26 +5,28 @@ aliases: ["Ejército Gremial", "El Ejército Gremial"]
 namespace: lore
 category: organizaciones
 bookTheme: core
-coverage: mencion
+coverage: breve
 priority: 47
-tldr: "Fuerza armada conjunta que supervisa los enfrentamientos entre cofradías en Elcia y protege la estabilidad del país bajo el Regente de las Penas Xem."
+tldr: "Modelo militar único de Elcia: las fuerzas permanentes apenas superan el millar de hombres, pero el Regente de las Penas (actualmente Xem Cortana) o el Parlamento pueden contratar ejércitos gremiales de hasta cien mil soldados en menos de un día."
 infobox:
-  tipo: "Fuerza militar estatal"
+  tipo: "Sistema y fuerza militar estatal"
   subsistema: "Elcia"
   afiliacion: "Elcia"
-  origen: "Elcia"
-  lider: "Regente de las Penas Xem"
+  origen: "Elcia (Aydin)"
+  lider: "Regente de las Penas Lord Xem Cortana"
   libroPrincipal:
     book: "Gaïa Vol. II"
     pages: "66, 71"
-    section: "Elcia — Ejército Gremial"
-  terminosClave: ["Cofradías", "Regente de las Penas", "Xem", "Elcia"]
+    section: "El Ejército Gremial"
+  terminosClave: ["Cofradías", "Regente de las Penas", "Lord Xem Cortana", "Lobos del Crepúsculo", "Cuervo de Sombras"]
 references:
   - book: "Gaïa Vol. II"
-    pages: "66, 71"
-    section: "Elcia"
+    pages: "66, 68, 71"
+    section: "Elcia — El Ejército Gremial y Aydin"
 status: revisado
 lot: G3
 ---
 
-El **Ejército Gremial** es la institución militar encargada de moderar las disputas armadas entre las cofradías de [[elcia|Elcia]] y defender las fronteras (*Gaïa Vol. II*, pp. 66, 71). Bajo la regencia de *Xem*, su adiestramiento ha sido reforzado notablemente para sostener el orden interior frente a las tensiones continentales.
+El **Ejército Gremial** define la singular estructura armada de [[elcia|Elcia]] (*Gaïa Vol. II*, p. 66). Los ejércitos del país proceden de **fuerzas mercenarias contratadas a las cofradías** por el *Regente de las Penas* o el Parlamento (entre ellas los **[[grandes-gremios|Lobos del Crepúsculo]]** y **Cuervo de Sombras**; *Gaïa Vol. II*, p. 68).
+
+Aunque sobre el papel las tropas permanentes de Elcia apenas superan **mil hombres** —aparentemente uno de los ejércitos más débiles del mundo—, si la situación lo exige el Regente puede levantar **cien mil soldados en menos de un día** a golpe de talonario. Durante los seis años de gobierno de *Lord Xem Cortana*, el gasto adicional dedicado a mejorar el adiestramiento del Ejército Gremial ha resultado decisivo para mantener la estabilidad interior frente al caos global (*Gaïa Vol. II*, p. 71).
