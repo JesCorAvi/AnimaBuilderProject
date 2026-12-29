@@ -1,0 +1,8 @@
+{
+  "search.exclude": {
+    "src/data/wiki/generated/**": true,
+    ".wiki-staging/**": true,
+    "referencia/**": true,
+    "src/content/wiki/**": true
+  }
+}

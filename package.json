@@ -6,6 +6,7 @@
   "description": "Aplicación web completa para crear y gestionar personajes de Anima: Beyond Fantasy, con paridad exacta respecto a Ficha Anima v8.7.0.xlsm.",
   "scripts": {
     "build:wiki": "tsx scripts/build_wiki.ts",
+    "wiki:find": "node scripts/wiki_find.mjs",
     "predev": "npm run build:wiki",
     "dev": "vite",
     "build": "npm run typecheck && vite build",

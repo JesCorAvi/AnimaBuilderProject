@@ -6,6 +6,14 @@
 
 ---
 
+## Alcance de la Wiki y ahorro de tokens
+
+- **Si la tarea NO trata sobre contenido de la Wiki:** NO listar, recorrer ni hacer `grep` en `src/content/wiki/`, `src/data/wiki/generated/`, `.wiki-staging/` ni `referencia/`. Acotar búsquedas a `src/engine/`, `src/ui/`, `src/store/`, `src/wiki/`, `src/db/`, `src/importers/`, `src/exporters/`, `src/lib/`, `src/services/`, `worker/`, `tests/` y `scripts/`. No ejecutar `npm run build:wiki` ni `tests/wiki.test.ts` salvo que se hayan tocado archivos de la Wiki o se pida verificación global.
+- **Prohibido leer archivos JSON masivos completos** (`src/data/wiki/generated/*.json`, `src/data/bestiary/seres_lore.json`); consultarlos únicamente mediante scripts filtrados o `npm run wiki:find`.
+- **Si la tarea SÍ trata sobre artículos o fichas de la Wiki:** ejecutar primero `npm run wiki:find -- <término>` (admite `--cat <categoria>`, `--statblock`, `--limit <N>` y `--slug <exacto>`) para obtener las rutas exactas y abrir únicamente los `.md` / `statblocks/*.json` afectados (nunca listar ni recorrer los 1.175 artículos).
+
+---
+
 ## 1. Propósito y reglas innegociables
 
 1. **Fuente única de verdad matemática:** `./referencia/Ficha Anima v8.7.0.xlsm`. Prohibido inventar o aproximar fórmulas de memoria; toda fórmula en `src/engine/` debe citar hoja, celda(s) o macro VBA de `./analysis/`.
