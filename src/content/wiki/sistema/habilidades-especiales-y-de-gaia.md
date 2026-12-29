@@ -53,4 +53,4 @@ Si un concepto requiere una pericia ausente en la lista estándar de [[habilidad
 | **Etiqueta** | Sociales | `INT` | Protocolo, cortesía noble, conducta en mesas y recepciones de alta sociedad, y papel de anfitrión. |
 | **Táctica** | Intelectuales | `INT` | Metodología militar, planificación de asedios, disposición de formaciones en batalla y corte de suministros enemigos. |
 
-*(En el sistema de creación de ficha, estas tres se suman junto a las habilidades extra disponibles bajo la categoría de [[secundarias-sociales|Sociales]] e [[secundarias-intelectuales|Intelectuales]].)*
+*(En el sistema de creación de ficha, estas tres se suman junto a las habilidades extra disponibles bajo la categoría de [[secundarias-sociales|Sociales]] e [[secundarias-intelectuales|Intelectuales]]. Para los idiomas iniciales y lenguas muertas de Gaïa, consulta [[idiomas-de-gaia|Idiomas de Gaïa]]; para rutas y transportes, ver [[viajes-transportes-y-clima|Viajes, Transportes y Clima]].)*

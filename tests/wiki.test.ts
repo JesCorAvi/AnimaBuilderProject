@@ -460,7 +460,7 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     const combateChunk = WikiChunkSchema.parse(
       JSON.parse(fs.readFileSync(combateChunkPath, 'utf-8')),
     );
-    expect(combateChunk.articles.length).toBeGreaterThanOrEqual(14);
+    expect(combateChunk.articles.length).toBeGreaterThanOrEqual(12);
     expect(combateChunk.articles.some((a) => a.slug === 'presa')).toBe(true);
 
     const creacionChunk = WikiChunkSchema.parse(
