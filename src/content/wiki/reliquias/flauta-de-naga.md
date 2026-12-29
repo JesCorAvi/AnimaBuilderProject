@@ -1,31 +1,37 @@
 ---
 slug: flauta-de-naga
 title: "Flauta de Naga"
-aliases: ["Flauta de Naga"]
+aliases: ["Flauta de Naga", "Flautas de Naga"]
 namespace: lore
 category: reliquias
 bookTheme: arcana
 coverage: completo
-priority: 45
-tldr: "Las Flautas de Naga son una colección de artefactos mágicos que originaron la leyenda de que las serpientes pueden ser dominadas a través de la música."
+priority: 49
+tldr: "Instrumentos hechos con escamas de Naga, Señora de los Venenos (Nivel de Poder 2, Fábula 180/240/280): permiten controlar reptiles y sierpes con Música (Difícil a Absurdo) e impedir ser objetivo directo de dragones (Casi Imposible)."
 infobox:
-  tipo: "Artefacto / Objeto Especial"
+  tipo: "Artefacto menor (instrumento encantado)"
   subsistema: "Artefactos"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "59"
-    section: "Artefactos"
-  terminosClave: ["Artefacto / Objeto Especial", "Artefactos", "Prometheus"]
+    section: "Artefactos Menores"
+  terminosClave: ["Nivel de Poder 2", "Naga", "Música", "Dragones y sierpes"]
 references:
   - book: "Prometheus Exxet"
     pages: "59"
-    section: "Artefactos"
+    section: "Flauta de Naga"
 status: revisado
-lot: G4
+lot: E5A
 ---
 
-**Flauta de Naga** es un objeto singular clasificado como **Artefacto / Objeto Especial** en *Prometheus Exxet* (p. 59).
+Las **Flautas de Naga** son instrumentos musicales —en su mayoría flautas— elaborados con escamas de **Naga, Señora de los Venenos** (*Prometheus Exxet*, p. 59). Son el origen de las leyendas sobre músicos capaces de someter serpientes con su melodía. Sobreviven más de una decena en tierras de Al-Enneth y al menos otras tantas dispersas por el resto de Gaïa.
 
-Las Flautas de Naga son una colección de artefactos mágicos que originaron la leyenda de que las serpientes pueden ser dominadas a través de la música.
+## Propiedades y reglas
+| Parámetro | Valor |
+| --- | --- |
+| **Nivel de Poder** | `2` |
+| **Fábula** | `180 / 240 / 280` |
+| **Encantadora de Reptiles** | Exige un control de **Música** contra dificultad entre **Difícil (`120`)** y **Absurdo (`180`)**, según el tamaño y poder natural del reptil. Lo vuelve dócil y obediente dentro de su limitado intelecto. Funciona sobre **Sierpes**, pero **no controla dragones**. |
+| **Protección** | Alcanzando un control de **Música** contra **Casi Imposible (`240`)** y mientras siga tocando, el músico **no puede ser objetivo de ningún ataque directo** de dragones ni seres sobrenaturales reptilianos (aunque tampoco obtiene control sobre ellos). |
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]] y [[fundamentos-de-artefactos|Fundamentos de Artefactos]].
+Véase [[habilidades-secundarias-y-dificultades|Habilidades Secundarias y Dificultades]] y [[entidades-superiores-y-dragones|Entidades Superiores y Dragones]].

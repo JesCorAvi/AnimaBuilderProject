@@ -1,31 +1,42 @@
 ---
 slug: blutig-e-rose
 title: "Blutige Rose"
-aliases: ["Blutige Rose"]
+aliases: ["Blutige Rose", "Cestus de Linx Kazte Hex"]
 namespace: lore
 category: reliquias
 bookTheme: arcana
 coverage: completo
-priority: 47
-tldr: "Cestus sobrenatural ornamentado que perteneció a Linx Kazte Hex en tiempos del Imperio de Yehudah; al impactar despliega agujas eléctricas que recorren los nervios del objetivo."
+priority: 54
+tldr: "Cestus ornamentado de Linx Kazte Hex (Nivel de Poder 3+, calidad +15, Fábula 180/240/280): sus ataques siempre cuentan como dirigidos a puntos vulnerables para críticos y despliega agujas eléctricas en el interior del objetivo (PEN/ELE). En manos de Tol Rauko."
 infobox:
-  tipo: "Artefacto Mayor"
-  subsistema: "Artefactos Mayores"
+  tipo: "Artefacto mayor (cestus eléctrico)"
+  subsistema: "Artefactos"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "62"
     section: "Artefactos Mayores"
-  terminosClave: ["Artefacto Mayor", "Artefactos", "Prometheus"]
+  terminosClave: ["Nivel de Poder 3+", "Linx Kazte Hex", "Tol Rauko", "Puntos vulnerables"]
 references:
   - book: "Prometheus Exxet"
     pages: "62"
-    section: "Artefactos Mayores"
+    section: "Blutige Rose"
 status: revisado
-lot: G4
+lot: E5A
 ---
 
-**Blutige Rose** es un objeto singular clasificado como **Artefacto Mayor** en *Prometheus Exxet* (p. 62).
+**Blutige Rose** es el menos conocido de los dos artefactos de la heroína **Linx Kazte Hex** (el otro es [[wonne-stieg|Wonne Stieg]]) (*Prometheus Exxet*, p. 62). Se trata de un cestus bellamente ornamentado con empuñadura circular y una cruz semejante a un lirio afilado.
 
-Cestus sobrenatural ornamentado que perteneció a Linx Kazte Hex en tiempos del Imperio de Yehudah; al impactar despliega agujas eléctricas que recorren los nervios del objetivo.
+Al impactar, su punta se abre brevemente para desplegar diminutas agujas eléctricas por músculos y nervios, destrozando el cuerpo desde dentro de modo que incluso un rasguño en el hombro puede resultar letal. Fue descubierto recientemente por [[tol-rauko|Tol Rauko]], aunque la orden aún no planea trasladarlo a su isla.
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[orden-de-yehudah|La Orden de Yehudah]].
+## Estadísticas de arma
+| Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Ent. | Rot. | Pres. |
+| ---: | ---: | ---: | --- | --- | ---: | ---: | ---: |
+| `55` | `+25` | `3` | `PEN / ELE` | Arma corta | `26` | `2` | `165` |
+
+## Propiedades y reglas
+- **Nivel de Poder:** `3+` · **Fábula:** `180 / 240 / 280`.
+- **Calidad:** cestus de **calidad `+15`** capaz de **dañar energía**.
+- **Precisión:** todos sus ataques se consideran dirigidos a **puntos vulnerables** a la hora de calcular si producen críticos.
+- **Electricidad** *(Noción de Uso 1)*: puede atacar en **Electricidad** como crítico secundario.
+
+Véase [[criticos-y-localizaciones|Críticos y Localizaciones]] y [[fundamentos-de-artefactos|Fundamentos de Artefactos]].
