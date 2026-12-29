@@ -114,4 +114,4 @@ También existen *Tabla de tipología* (`50 PD`), *Tabla de proyectiles* (`50 PD
 :::catalog{type="style-tables" title="Las 22 Tablas de Estilo oficiales (Core + Dominus)" limit="25"}:::
 :::catalog{type="style-tables" filter="armas-am" title="Tablas de Armas asociadas a Artes Marciales (Dominus p. 043)" limit="30"}:::
 
-Ver también [[artes-marciales|Artes Marciales]], [[armas-escudos-y-rotura|Armas, Escudos y Rotura]] y [[maniobras-de-combate|Maniobras de Combate]].
+Ver también [[tablas-de-estilo-dominus|Tablas de Estilo de Dominus Exxet (9 Tablas)]], [[artes-marciales|Artes Marciales]], [[armas-escudos-y-rotura|Armas, Escudos y Rotura]] y [[maniobras-de-combate|Maniobras de Combate]].

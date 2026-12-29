@@ -117,4 +117,4 @@ Requieren únicamente la habilidad *Técnicas Improvisadas* (`50 CM`, *Dominus* 
 
 :::catalog{type="ki-schools" title="Muestra de técnicas predeterminadas oficiales (22 escuelas)" limit="20"}:::
 
-Ver también [[creacion-de-tecnicas-del-ki|Creación de Técnicas de Ki]], [[fundamentos-del-ki|Fundamentos del Ki]] y [[habilidades-del-ki|Habilidades del Ki]].
+Ver también [[creacion-de-tecnicas-del-ki|Creación de Técnicas de Ki]], [[tecnicas-mantenidas-sostenidas-y-combinables|Técnicas Mantenidas, Sostenidas y Combinables]], [[tecnicas-de-complemento-web-1|Técnicas de Complemento Web Vol. 1]], [[arte-marcial-sirius|Sirius (CW1 p. 6)]], [[fundamentos-del-ki|Fundamentos del Ki]] y [[habilidades-del-ki|Habilidades del Ki]].

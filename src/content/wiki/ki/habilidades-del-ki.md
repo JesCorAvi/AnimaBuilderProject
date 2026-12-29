@@ -94,7 +94,7 @@ lot: D
 - **Movilidad y manipulación:** *Eliminación de peso* (`10 CM`), *Levitación* (`20 CM`, vuelo hasta `¼ Movimiento`), *Vuelo* (`20 CM`, hasta Movimiento completo; `1 Ki/min`), *Movimiento de objetos* (`10 CM`, `1 Ki/asalto` por cada 5 kg).
 - **Cuerpo y apoyo:** *Curación por Ki* (`10 CM`), *Transmisión de Ki* (`10 CM`), *Control de la edad* (`20 CM`, triplica/cuadruplica esperanza de vida), *Multiplicación de cuerpos* (`30 CM` base / `30 CM` mayor / `40 CM` arcana; copias con `1 PV` que no usan técnicas ni magia, mejorables con *Magnitud*).
 - **Detección y Ocultación del Ki (*Recuadro VIII*, *Core* p. 101):** alcance según dificultad de `Detección`: Rutinario (contacto), Fácil (`1 m`), Media (`5 m`), Difícil (`10 m`), Muy Difícil (`20 m`), Absurdo (`50 m`), Casi Imposible (`100 m`), Imposible (`250 m`), **Inhumano (`1 km`)**, **Zen (cientos de km)**. Ocultar Ki resta `10` por cada punto de Ki acumulado y suma la **mitad** de su valor a la resistencia contra detecciones mágicas/psíquicas.
-- **Límites humanos:** *Inhumanidad* (`30 CM`) y *Zen* (`50 CM`) en la rama del Ki (más baratos en [[nemesis|Némesis]]: `20/40 CM`). Ver [[habilidades-secundarias-y-dificultades|Habilidades Secundarias y Dificultades]].
+- **Límites humanos:** *Inhumanidad* (`30 CM`) y *Zen* (`50 CM`) en la rama del Ki (más baratos en [[nemesis|Némesis]]: `20/40 CM`). Ver [[habilidades-secundarias-y-dificultades|Habilidades Secundarias y Dificultades]], [[aura-de-combate-y-cambio-fisico|Aura de Combate y Cambio Físico]] y [[deteccion-y-ocultacion-del-ki|Detección y Ocultación del Ki]].
 
 :::author-faq{id="faq-hk-activa-acumular"}:::
 :::author-faq{id="faq-hk-eliminacion-peso"}:::

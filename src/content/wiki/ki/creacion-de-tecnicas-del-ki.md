@@ -79,6 +79,8 @@ lot: D
 
 ## Mantenidas, Sostenidas y Combinables
 
+Consulta la guía dedicada con ejemplos y la errata de canje *CW3* p. 3 en [[tecnicas-mantenidas-sostenidas-y-combinables|Técnicas Mantenidas, Sostenidas y Combinables]].
+
 - **Mantenida (*Tabla 17*):** añade **`+10/+20/+30 CM`** y un coste extra de Ki al valor base; después cuesta ese mismo Ki añadido por asalto (de forma **innata**, sin depender de tu acumulación). Puedes mantener solo parte de los efectos.
 - **Sostenida (*Tabla 18*):** solo **Nv 2 y 3**, usando exclusivamente efectos de **nivel inferior**. No paga mantenimiento por asalto: dura **5 asaltos (Menor)** o **20 asaltos / 1 min (Mayor)**. **No** puede mezclarse con efectos *Mantenidos* en la misma técnica.
 - **Combinable (*Tabla 19*):** añade `+3/+6/+9 Ki` y `+10/+20/+30 CM`. Permite disparar dos o más técnicas *Combinables* en una sola acción; si comparten el mismo efecto, **no se suman** (prevalece el mayor).
