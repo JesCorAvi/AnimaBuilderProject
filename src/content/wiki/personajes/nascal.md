@@ -5,36 +5,47 @@ aliases: [Nascal, El Hijo Oscuro de la Luz, Maestro Marionetista]
 namespace: lore
 category: personajes
 bookTheme: dominus
-coverage: breve
+coverage: completo
 hasStatblock: true
 bestiaryRefId: ext-ser-nascal-maestro-marionetista
 bestiarySection: seres_extra
 priority: 48
-tldr: "Nascal, el Maestro Marionetista («el Hijo Oscuro de la Luz»), es un Mensajero de clase Nóvel (nivel 13, Entre Mundos / Creación 25) constructor de marionetas tecnomágicas y Prototipos de Combate. Su bloque estadístico completo se enlaza en vivo desde el Bestiario oficial."
+tldr: "Nascal, Maestro Marionetista (VII Mensajero; Nóvel, Nv 13, Entre Mundos / Creación 25), enloqueció tras ser humillado por Gaudemus y reconstruyó su cuerpo como arma tecnomágica gigante. Teóricamente destruido por Bringreus en Eru Zoto."
 infobox:
   tipo: Entidad nombrada (Mensajero)
   subsistema: Bestiario oficial
   tituloCargo: Maestro Marionetista
   raza: "Entre Mundos, Creación 25"
   nivel: 13
-  primeraAparicion: "Bestiario, pp. 197, 205–206"
+  estado: Presuntamente destruido por Bringreus
+  primeraAparicion: "Bestiario, pp. 197, 205–206; Gaïa Vol. II, p. 92"
   libroPrincipal:
     book: Bestiario
     pages: "205–206"
     section: "Nascal, Maestro Marionetista"
-  terminosClave: [Mensajero, Marionetas, Tecnomagia, Prototipos de Combate, Creación 25]
+  terminosClave: [Mensajero, Gaudemus, Bringreus, Eru Zoto, Marionetas, Tecnomagia, Creación 25]
 references:
   - book: Bestiario
     pages: "197, 205–206"
     section: "Prototipos de Nascal y Nascal, Maestro Marionetista"
+  - book: Gaïa Vol. II
+    pages: "92"
+    section: "Eru Zoto"
 status: revisado
-lot: G1-PILOTO
+lot: G1B
 ---
 
-## Naturaleza y obras
+**Nascal**, el **Maestro Marionetista** (*«el Hijo Oscuro de la Luz»*, **VII Mensajero** para la Iglesia), fue un artífice humano de talento prodigioso obsesionado con fabricar títeres indistinguibles de seres vivos (*Bestiario*, pp. 205–206). Tras ser humillado por su rival —el célebre *Hacedor de Maravillas Gaudemus*—, se encerró años en una mansión rodeado de monstruosidades y perdió la cordura. Al salir ya no era humano: se ignora si modificó su propio cuerpo o si construyó una marioneta convencida de ser él.
 
-**Nascal**, apodado *el Hijo Oscuro de la Luz*, es un Mensajero artificial y creador magistral de títeres tecnomágicos (*Bestiario*, pp. 197 y 205–206). Opera con un cuerpo colosal de gran tamaño equipado con *Cañones Ígneos* (explosiones de fuego sobrenatural de 25 metros de radio), *Alas de Espadas* y múltiples terminales de combate.
+## Crímenes, refugio y presunta destrucción
 
-A menudo evita exponer su forma real controlando a distancia **Prototipos de Combate** (marionetas con alas metálicas y autonomía limitada que funcionan como extensiones o cuerpos de reemplazo) y ejércitos de títeres menores. Para consultar su ecología dentro del catálogo, revisa [[taxonomia-de-seres-sobrenaturales|Taxonomía de Seres Sobrenaturales]] y [[entidades-superiores-y-dragones|Entidades Superiores y Dragones]].
+Necesitado de energía vital para sus experimentos, comenzó a sacrificar personas, atrayendo la persecución de la [[la-inquisicion|Inquisición]] y otras fuerzas. Se apropió de las ruinas volcánicas de **Eru Zoto** ([[itzi|Itzi]]), llenándolas de golems. Hace tres años cayó un meteoro de *metal estelar* trayendo a **Bringreus**: Nascal atacó primero por error y Bringreus lo **destruyó con suma facilidad**, dejando intactos a los golems que aún ejecutan sus órdenes (*Gaïa Vol. II*, p. 92). No está confirmado si sobrevivió alguna copia de su consciencia en otro cuerpo (*Bestiario*, pp. 205–206).
 
-Sus estadísticas completas se cargan **en vivo desde el Bestiario oficial** (sin duplicar datos) en la pestaña **Anexo: Ficha de Combate**.
+## Sistemas y rasgos de combate
+
+- **Cañones Ígneos (`25 m` radio, `12` cargas):** sacrificando un ataque dispara fuego sobrenatural sin selección de blancos (inmune él mismo).
+- **Alas de Espadas y Extremidades:** dos cuchillas dorsales (`-4 TA`, un solo blanco) combinables con pisotones/aplastamientos de área (`5 m`).
+- **Terminales y Marionetas (`20` internas):** lleva hasta veinte marionetas de combate dentro de su cuerpo gigante (incluidos *Prototipos de Combate* autónomos) y puede enlazar sus sentidos y órdenes a cualquiera.
+- **Punto Vulnerable:** su cabeza —situada a más de `20 m` de altura— aloja la maquinaria delicada y **carece de armadura física** frente a ataques que logren alcanzarla.
+
+Sus estadísticas completas se cargan **en vivo desde el Bestiario oficial** en **Anexo: Ficha de Combate**.
