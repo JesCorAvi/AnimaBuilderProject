@@ -7,15 +7,17 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "La Fe (Lugares de interés). (Pueblo, 1.300+ habitantes). A pesar de su escaso tamaño, La Fe es un lugar majestuoso."
+tldr: "Majestuoso puerto de acceso a la Isla de Narses rumbo a Albídion (1.300+ hab.), flanqueado por estatuas de 80 m de Mikael y Gabriel y custodiado por la Guardia Eclesiástica e inquisidores."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo portuario"
   subsistema: "Gaïa Vol. I"
+  bloque: "El Dominio"
+  afiliacion: "Iglesia de Abel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "165"
     section: "La Fe"
-  terminosClave: ["La Fe", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["La Fe", "Isla de Narses", "Albídion", "El Dominio", "Mikael", "Gabriel", "Guardia Eclesiástica"]
 references:
   - book: "Gaïa Vol. I"
     pages: "165"
@@ -24,8 +26,6 @@ status: revisado
 lot: G7D
 ---
 
-**La Fe** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 165).
+Pese a su pequeño tamaño (**1.300+ habitantes**), **La Fe** es un puerto suntuoso creado con un propósito único: servir de puerta principal a la [[isla-de-narses|Isla de Narses]] e impresionar a los viajeros rumbo a [[albidion|Albídion]]. Sus edificios lujosos albergan decenas de comercios y hoteles para visitantes adinerados.
 
-(Pueblo, 1.300+ habitantes). A pesar de su escaso tamaño, La Fe es un lugar majestuoso.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La entrada al puerto está flanqueada por dos colosales estatuas de mármol blanco de casi **ochenta metros** dedicadas a los arcángeles **Mikael** y **Gabriel**. Custodia la localidad una guarnición de la **Guardia Eclesiástica**, siempre acompañada de al menos **dos inquisidores** para evitar infiltraciones de brujos o demonios.

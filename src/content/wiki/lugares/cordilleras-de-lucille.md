@@ -1,21 +1,22 @@
 ---
 slug: cordilleras-de-lucille
 title: "Cordilleras de Lucille"
-aliases: ["Cordilleras de Lucille"]
+aliases: ["Cordilleras de Lucille", "Lucille"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Cordilleras de Lucille (Accidentes geográficos relevantes). en el este, el territorio del principado es bastante uniforme."
+tldr: "Cadenas montañosas y volcanes inactivos entre el noreste de Gabriel y Moth, vitales por sus vetas de diamantes y residencia de nobles y miembros de la Orden de Magus."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Gabriel / Moth"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "148"
     section: "Cordilleras de Lucille"
-  terminosClave: ["Cordilleras de Lucille", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Cordilleras de Lucille", "Gabriel", "Moth", "Diamantes", "Orden de Magus"]
 references:
   - book: "Gaïa Vol. I"
     pages: "148"
@@ -24,8 +25,6 @@ status: revisado
 lot: G7B
 ---
 
-**Cordilleras de Lucille** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 148).
+Las **Cordilleras de Lucille** conforman el sistema montañoso del noreste de [[gabriel|Gabriel]], frontera natural con [[moth|Moth]]. Resultan esenciales para la economía gabrielense gracias a importantes vetas de **diamantes y piedras preciosas**, en torno a las cuales proliferan pueblos mineros.
 
-en el este, el territorio del principado es bastante uniforme.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La zona incluye numerosos **volcanes inactivos** desde hace años. En las cumbres más bajas se alzan mansiones nobiliarias, varias empleadas por miembros pudientes de la [[orden-de-magus|Orden de Magus]] para retirarse apartados de la sociedad.

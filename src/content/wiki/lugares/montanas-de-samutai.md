@@ -1,21 +1,22 @@
 ---
 slug: montanas-de-samutai
 title: "Montañas de Samutai"
-aliases: ["Montañas de Samutai"]
+aliases: ["Montañas de Samutai", "Árbol de la Iluminación", "Habrauk"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Montañas de Samutai (Accidentes geográficos relevantes). Samutai es una pequeña franja de montañas ubicadas en el centro de Kushistán."
+tldr: "Cordillera sagrada del centro de Kushistán donde El Eyad recibió las revelaciones de Jihamath; rica en gemas inviolables custodiadas por los guerreros Habrauk."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Kushistán"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "177"
     section: "Montañas de Samutai"
-  terminosClave: ["Montañas de Samutai", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Montañas de Samutai", "Kushistán", "Enneath", "El Eyad", "Jihamath", "Árbol de la Iluminación", "Habrauk"]
 references:
   - book: "Gaïa Vol. I"
     pages: "177"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Montañas de Samutai** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 177).
+Las **Montañas de Samutai** son una pequeña cordillera en el centro de [[kushistan|Kushistán]], sagrada para los **Enneath** porque allí el primer Iluminado, **El Eyad**, recibió las revelaciones de **Jihamath** para guiar a la humanidad hacia la Verdadera Fe. Se afirma que en un punto conocido solo por los más altos clérigos crece el **Árbol de la Iluminación**, depositario de las primeras palabras del creador.
 
-Samutai es una pequeña franja de montañas ubicadas en el centro de Kushistán.
+## Riquezas inviolables
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Aunque las montañas albergan grandes vetas de esmeraldas, rubíes y otras gemas valiosas, su santidad prohíbe explotarlas. Los **Habrauk**, un grupo de guerreros consagrados, patrullan Samutai para impedir que bandidos saqueen sus tesoros.

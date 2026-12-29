@@ -1,21 +1,22 @@
 ---
 slug: bosque-de-avalbane
 title: "Bosque de Avalbane"
-aliases: ["Bosque de Avalbane"]
+aliases: ["Bosque de Avalbane", "Avalbane"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Bosque de Avalbane (Accidentes geográficos relevantes). Este lugar, que recibe su nombre en honor a la primera Emperatriz, Lucía Avalbane, esposa de Zhorne Giovanni, es la foresta de mayor extensión de todo…"
+tldr: "La mayor foresta de Abel (nombrada en honor a la primera emperatriz Lucía Avalbane), coto de caza noble que oculta instalaciones perdidas de Sólomon custodiadas por tecnogólems."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Abel / Kanon"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "42"
     section: "Bosque de Avalbane"
-  terminosClave: ["Bosque de Avalbane", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de Avalbane", "Lucía Avalbane", "Zhorne Giovanni", "Abel", "Kanon", "Sólomon", "Tecnogólems"]
 references:
   - book: "Gaïa Vol. I"
     pages: "42"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque de Avalbane** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 42).
+Nombrado en honor a la primera emperatriz, **Lucía Avalbane** (esposa de [[zhorne-giovanni|Zhorne Giovanni]]), el **Bosque de Avalbane** es la mayor foresta de [[abel|Abel]] y una de las mayores de Gaïa. Situado al sur de la [[cordillera-de-tol-jaegren|Cordillera de Tol Jaegren]], penetra hasta [[kanon|Kanon]] y alberga decenas de claros con pequeñas poblaciones (la mayor, [[eytan|Eytan]]), además de abundantes cotos de caza nobiliarios.
 
-Este lugar, que recibe su nombre en honor a la primera Emperatriz, Lucía Avalbane, esposa de Zhorne Giovanni, es la foresta de mayor extensión de todo el territorio de Abel y también una de las mayores de Gaïa.
-
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+:::callout{variant="aviso" title="Solo Director de Juego"}
+El rumor sobre ruinas de **Sólomon** es cierto: el bosque oculta instalaciones de tecnología perdida defendidas por arcaicos **tecnogólems**, con entradas tan bien disimuladas que nadie ha conseguido hallarlas durante siglos.
+:::

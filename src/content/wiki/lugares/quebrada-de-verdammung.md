@@ -1,21 +1,22 @@
 ---
 slug: quebrada-de-verdammung
 title: "Quebrada de Verdammung"
-aliases: ["Quebrada de Verdammung"]
+aliases: ["Quebrada de Verdammung", "Garganta de Teufel"]
 namespace: lore
 category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Quebrada de Verdammung (Accidentes geográficos relevantes). En apariencia una vulgar zona de pendiente situada entre el valle de Luzt y el de Bremah, se ha convertido en un lugar muy popular desde la…"
+tldr: "Escabrosa pendiente aurífera entre los valles de Luzt y Bremah (Galgados) que termina en la abismal Garganta de Teufel, entre rumores de aves gigantes nocturnas."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Galgados"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "74"
     section: "Quebrada de Verdammung"
-  terminosClave: ["Quebrada de Verdammung", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Quebrada de Verdammung", "Garganta de Teufel", "Galgados", "Fiebre del oro"]
 references:
   - book: "Gaïa Vol. I"
     pages: "74"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7F
 ---
 
-**Quebrada de Verdammung** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 74).
+La **Quebrada de Verdammung** es una pendiente abrupta situada entre los valles de **Luzt** y **Bremah**, en [[galgados|Galgados]], popularizada tras descubrirse importantes **vetas de oro** que atraen a cientos de buscadores de fortuna. Las inclinaciones extremas del terreno provocan frecuentes accidentes graves.
 
-En apariencia una vulgar zona de pendiente situada entre el valle de Luzt y el de Bremah, se ha convertido en un lugar muy popular desde la aparición de grandes vetas de oro que atraen a cientos de buscadores de fortuna.
+## Garganta de Teufel
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su extremo menos explotado desemboca en la **Garganta de Teufel**, una grieta de **medio kilómetro de ancho** y profundidad jamás medida donde un paso en falso resulta mortal. Corren rumores sin confirmar sobre enormes aves que emergen de noche para atacar a quienes permanecen allí tras el ocaso.

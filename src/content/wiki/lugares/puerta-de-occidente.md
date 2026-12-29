@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Puerta de Occidente (Lugares de interés). (Pueblo, 1.100+ habitantes). La Puerta de Occidente es una antigua construcción de la época de Kuon Teikoku, construida hace dos mil años para crear un punto de…"
+tldr: "Pueblo de Lannet (1.100+ hab.) junto a dos ciclópeas columnas rojas de 100 m de la época de Kuon Teikoku, gemelas de la Puerta de Oriente y célebre escenario de duelos samurái."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo y monumento ancestral"
   subsistema: "Gaïa Vol. I"
+  bloque: "Lannet"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "227"
     section: "Puerta de Occidente"
-  terminosClave: ["Puerta de Occidente", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Puerta de Occidente", "Lannet", "Kuon Teikoku", "Puerta de Oriente", "Phaion", "Samuráis"]
 references:
   - book: "Gaïa Vol. I"
     pages: "227"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7F
 ---
 
-**Puerta de Occidente** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 227).
+La **Puerta de Occidente** data de la época de **Kuon Teikoku**, alzada hace **dos mil años** como supuesto portal místico de unión entre las islas orientales y el continente frente a su gemela, la [[puerta-de-oriente|Puerta de Oriente]] en [[phaion-eien-seimon|Phaion]]. Consiste en dos ciclópeas **columnas rojas de más de cien metros** coronadas por una gran losa metálica.
 
-(Pueblo, 1.100+ habitantes). La Puerta de Occidente es una antigua construcción de la época de Kuon Teikoku, construida hace dos mil años para crear un punto de unión entre las islas orientales y el continente.
+## El pueblo
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Tomándola por buen augurio, hace más de dos siglos nació a su alrededor una aldea hoy convertida en pueblo (**1.100+ habitantes**) en [[lannet|Lannet]]. Pese a su ubicación costera, los acantilados impiden pescar, por lo que vive de la agricultura y la ganadería. El espacio entre las columnas es además un célebre escenario de **duelos entre samuráis**.

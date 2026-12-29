@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Valls (Lugares de interés). (Pueblo, 1.800+ habitantes). Valls es un pueblo de la Marca Gris que fue creado hará algo menos de ochenta años."
+tldr: "Pueblo de la Marca Gris (1.800+ hab.) fundado por refugiados cristianos de etnia tayahar huidos de Kushistán, ahora injustamente sospechoso de los ataques en la Cordillera Elisalda."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo"
   subsistema: "Gaïa Vol. I"
+  bloque: "Argos"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "172"
     section: "Valls"
-  terminosClave: ["Valls", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Valls", "La Marca Gris", "Argos", "Tayahar", "Kushistán", "Cordillera Elisalda"]
 references:
   - book: "Gaïa Vol. I"
     pages: "172"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7G
 ---
 
-**Valls** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 172).
+**Valls** es un pueblo de [[la-marca-gris|la Marca Gris]] (**1.800+ habitantes**, en [[argos|Argos]]) fundado hace menos de **ochenta años** por cristianos devotos de **etnia tayahar** emigrados de [[kushistan|Kushistán]] huyendo del trato recibido en su tierra natal.
 
-(Pueblo, 1.800+ habitantes). Valls es un pueblo de la Marca Gris que fue creado hará algo menos de ochenta años.
+## Desconfianza y tensión
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Pese a su sincera devoción, la población argesa siempre ha recelado de ellos considerándolos espías o brujos. Ante las recientes correrías contra aldeas de la [[cordillera-elisalda|Cordillera Elisalda]], un pequeño destacamento de soldados ha sido desplegado en Valls bajo la falsa sospecha de su complicidad; aunque los vecinos son por completo inocentes, corren un grave riesgo si no actúan con suma cautela.

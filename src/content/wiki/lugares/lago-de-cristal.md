@@ -7,15 +7,16 @@ category: lugares
 bookTheme: core
 coverage: breve
 priority: 42
-tldr: "Lago de Cristal (Accidentes geográficos relevantes). La belleza de este paraje es simplemente sobrecogedora. El Lago de Cristal es un inmenso estanque formado mediante la unión de tres grandes cascadas de…"
+tldr: "Lago alimentado por tres cascadas y columnas surtidoras que inspiró el nombre de Bellafonte; alberga un balneario de lujo y un luminoso reflejo en la Vigilia hostil a lo oscuro."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  bloque: "Bellafonte"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "106"
     section: "Lago de Cristal"
-  terminosClave: ["Lago de Cristal", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Lago de Cristal", "Bellafonte", "Vigilia", "Elementales luminosos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "106"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-**Lago de Cristal** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 106).
+El **Lago de Cristal** es un inmenso estanque alimentado por tres cascadas de aguas azules y salpicado de columnas cristalinas que brotan como surtidores. Se cree que inspiró el nombre de [[bellafonte|Bellafonte]] (*«fuente hermosa»*). A sus aguas se atribuyen propiedades medicinales, aprovechadas por un pequeño pero lujoso balneario en una de sus orillas.
 
-La belleza de este paraje es simplemente sobrecogedora. El Lago de Cristal es un inmenso estanque formado mediante la unión de tres grandes cascadas de aguas limpias y azules.
+## Reflejo en la Vigilia
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Su reflejo en la **Vigilia** forma un paraíso de emociones positivas habitado por numerosos **elementales luminosos**; las criaturas oscuras se debilitan en sus proximidades y procuran evitarlo.
