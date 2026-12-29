@@ -1,33 +1,32 @@
 ---
 slug: principe-caido
-title: "Príncipe Caído"
-aliases: ["Príncipe Caído"]
+title: "Príncipe Caído (redirección a Nérelas Ul Del Sylvanus)"
+aliases: ["Príncipe Caído", "Heredero de Ruinas", "Soberano de los Traicionados"]
 namespace: lore
 category: personajes
 bookTheme: arcana
 coverage: breve
 priority: 44
-tldr: "Príncipe Caído (Warlock Nv 14, ♂ Sylvain). Opuestamente a lo habitual en su pueblo, Nérelas se deja siempre guiar por sus pasiones."
+tldr: "Títulos de Nérelas Ul Del Sylvanus (Warlock Nv 14, Sylvain). Redirección al artículo completo y ficha oficial de Dramatis Personae."
 infobox:
-  tipo: "PNJ oficial (Warlock Nv 14)"
-  subsistema: "Gaïa Vol. I"
+  tipo: "Redirección"
+  subsistema: "Sylvania / Los Perdidos"
+  afiliacion: "Los Perdidos"
   raza: "Sylvain"
   nivel: "14"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "274"
-    section: "Príncipe Caído"
-  terminosClave: ["Príncipe Caído", "Gaïa Vol. I", "Warlock Nv 14"]
+    section: "Nérelas, el Príncipe Caído"
+  terminosClave: ["Príncipe Caído", "Nérelas Ul Del Sylvanus", "Los Perdidos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "274"
-    section: "Príncipe Caído"
+    section: "Nérelas, el Príncipe Caído"
 status: revisado
-lot: G6E
+lot: E6B1
 ---
 
-**Príncipe Caído** (*Warlock Nv 14, ♂ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 274).
+*«Príncipe Caído»*, *«Heredero de Ruinas»* y *«Soberano de los Traicionados»* son los títulos de **[[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]]** (*Warlock Nv 14, ♂, Sylvain*).
 
-Opuestamente a lo habitual en su pueblo, Nérelas se deja siempre guiar por sus pasiones.
-
-Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].
+Esta página se conserva para mantener íntegros los enlaces internos; consulta la biografía completa, sus vínculos con *Kagami* y *El Ojo de Dios*, y su **Anexo de Ficha Oficial de *Dramatis Personae*** en [[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]].
