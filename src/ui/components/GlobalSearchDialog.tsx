@@ -1,7 +1,5 @@
 import * as React from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
-import * as ScrollArea from '@radix-ui/react-scroll-area';
-import * as Separator from '@radix-ui/react-separator';
 import * as Tabs from '@radix-ui/react-tabs';
 import {
   AlertTriangle,
@@ -324,6 +322,7 @@ export function GlobalSearchDialog({
   const loadedDynamicRef = React.useRef(false);
 
   const inputRef = React.useRef<HTMLInputElement>(null);
+  const activeRowRef = React.useRef<HTMLButtonElement>(null);
 
   React.useEffect(() => {
     if (!open) return;
@@ -477,6 +476,20 @@ export function GlobalSearchDialog({
   const safeCursor = Math.min(cursor, Math.max(0, results.length - 1));
   const selected: UnifiedSearchResult | null = results[safeCursor] ?? null;
 
+  React.useEffect(() => {
+    activeRowRef.current?.scrollIntoView({ block: 'nearest' });
+  }, [safeCursor, open]);
+
+  const handleRowClick = (item: UnifiedSearchResult, idx: number) => {
+    const isDesktop =
+      typeof window !== 'undefined' && window.matchMedia('(min-width: 1024px)').matches;
+    if (!isDesktop) {
+      openSelected(item);
+      return;
+    }
+    setCursor(idx);
+  };
+
   const recentQueries = React.useMemo(
     () => history.filter((h) => h.kind === 'query').slice(0, 5),
     [history],
@@ -547,31 +560,19 @@ export function GlobalSearchDialog({
         <Dialog.Content
           onKeyDown={handleKeyDown}
           aria-describedby={undefined}
-          className="fixed left-1/2 top-[6dvh] z-50 w-[min(95vw,60rem)] max-h-[88dvh] -translate-x-1/2 flex flex-col rounded-[2px] border border-border-strong bg-surface shadow-2xl text-foreground focus:outline-none overflow-hidden"
+          className="fixed left-1/2 top-[3dvh] lg:top-[5dvh] z-50 w-[96vw] lg:w-[94vw] max-w-6xl h-[92dvh] lg:h-[86vh] lg:max-h-[900px] -translate-x-1/2 flex flex-col min-h-0 rounded-[2px] border border-border-strong bg-surface shadow-2xl text-foreground focus:outline-none overflow-hidden"
         >
-          {/* Cabecera del buscador */}
-          <div className="flex items-center justify-between gap-2 px-4 py-2.5 border-b border-border bg-surface-elevated">
-            <div className="flex items-center gap-2 min-w-0">
-              <Search className="h-4 w-4 text-primary shrink-0" aria-hidden="true" />
-              <Dialog.Title className="font-title text-sm sm:text-[15px] font-semibold tracking-[0.03em] text-foreground truncate">
-                Buscador Modo Partida · Wiki y Compendio
-              </Dialog.Title>
+          {/* Cabecera unificada con el campo de búsqueda */}
+          <div className="shrink-0 flex items-center gap-2 px-3 py-2 border-b border-border bg-surface-elevated">
+            <Dialog.Title className="sr-only">
+              Buscador Modo Partida · Wiki y Compendio
+            </Dialog.Title>
+            <div className="hidden sm:inline-flex items-center gap-1.5 pr-2.5 border-r border-border-strong/55 font-title text-[11.5px] font-semibold uppercase tracking-[0.04em] text-primary shrink-0">
+              <Search className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>Modo Partida</span>
             </div>
-            <Dialog.Close asChild>
-              <button
-                type="button"
-                aria-label="Cerrar buscador"
-                className="inline-flex h-7 w-7 items-center justify-center rounded-[2px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
-              >
-                <X className="h-4 w-4" aria-hidden="true" />
-              </button>
-            </Dialog.Close>
-          </div>
-
-          <div className="p-3.5 space-y-2.5 flex-1 min-h-0 flex flex-col">
-            {/* Input principal */}
-            <div className="relative">
-              <Search className="h-4 w-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <div className="relative flex-1 min-w-0">
+              <Search className="h-4 w-4 text-muted absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none sm:hidden" />
               <Input
                 ref={inputRef}
                 type="search"
@@ -581,47 +582,23 @@ export function GlobalSearchDialog({
                   setCursor(0);
                 }}
                 placeholder="Busca reglas (Presa, TA, HA/HD, Pifia, RF…), FAQs, conjuros, técnicas, equipo o bestiario…"
-                className="pl-9 h-10 text-sm"
+                className="pl-8 sm:pl-2.5 h-9 text-sm bg-surface"
                 aria-label="Buscar en la Wiki y catálogos"
               />
             </div>
+            <Dialog.Close asChild>
+              <button
+                type="button"
+                aria-label="Cerrar buscador"
+                className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-[2px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </Dialog.Close>
+          </div>
 
-            {/* Alias detectados + historial rápido cuando la consulta está vacía */}
-            {matchedAliases.length > 0 && (
-              <div className="flex flex-wrap items-center gap-1 text-[10.5px] text-muted">
-                <span>Alias expandidos:</span>
-                {matchedAliases.map((al) => (
-                  <span
-                    key={al}
-                    className="rounded-[2px] border border-primary/35 bg-primary-soft/60 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-primary"
-                  >
-                    {al}
-                  </span>
-                ))}
-              </div>
-            )}
-
-            {!query.trim() && recentQueries.length > 0 && (
-              <div className="flex flex-wrap items-center gap-1 text-[10.5px] text-muted">
-                <Clock className="h-3 w-3 shrink-0" aria-hidden="true" />
-                <span>Recientes:</span>
-                {recentQueries.map((rq) => (
-                  <button
-                    key={rq.id}
-                    type="button"
-                    onClick={() => {
-                      setQuery(rq.value);
-                      setCursor(0);
-                    }}
-                    className="rounded-[2px] border border-border bg-surface-elevated px-1.5 py-0.5 text-foreground hover:border-primary cursor-pointer"
-                  >
-                    {rq.value}
-                  </button>
-                ))}
-              </div>
-            )}
-
-            {/* Selector de ámbito (Radix Tabs) */}
+          {/* Barra compacta de ámbito + selector de categoría + contador */}
+          <div className="shrink-0 px-3 py-1.5 border-b border-border/80 bg-surface-elevated/45 flex flex-wrap lg:flex-nowrap items-center justify-between gap-1.5 sm:gap-2">
             <Tabs.Root
               value={scope}
               onValueChange={(val) => {
@@ -629,118 +606,168 @@ export function GlobalSearchDialog({
                 setFacet('todas');
                 setCursor(0);
               }}
-              className="space-y-2"
+              className="min-w-0 max-w-full"
             >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <Tabs.List
-                  aria-label="Ámbito de búsqueda"
-                  className="flex items-center gap-1 overflow-x-auto pb-0.5"
-                >
-                  {SCOPE_TABS.map((t) => (
-                    <Tabs.Trigger
-                      key={t.id}
-                      value={t.id}
-                      className="min-h-[28px] px-2.5 py-1 rounded-[2px] border border-border-strong/60 bg-surface text-[11px] font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer data-[state=active]:border-primary data-[state=active]:bg-primary-solid data-[state=active]:text-primary-foreground data-[state=active]:font-semibold"
-                    >
-                      {t.label}
-                    </Tabs.Trigger>
-                  ))}
-                </Tabs.List>
-                <span className="text-[10.5px] text-muted whitespace-nowrap">
-                  {loadingDynamic ? 'Indexando bestiario y tienda…' : `${totalCount} entradas`}
-                </span>
-              </div>
+              <Tabs.List
+                aria-label="Ámbito de búsqueda"
+                className="flex items-center gap-1 overflow-x-auto"
+              >
+                {SCOPE_TABS.map((t) => (
+                  <Tabs.Trigger
+                    key={t.id}
+                    value={t.id}
+                    className="h-7 px-2.5 rounded-[2px] border border-border-strong/60 bg-surface text-[11px] font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer data-[state=active]:border-primary data-[state=active]:bg-primary-solid data-[state=active]:text-primary-foreground data-[state=active]:font-semibold"
+                  >
+                    {t.label}
+                  </Tabs.Trigger>
+                ))}
+              </Tabs.List>
             </Tabs.Root>
 
-            {/* Facetas por categoría */}
-            <div className="flex items-center gap-1 overflow-x-auto sm:flex-wrap pb-0.5">
-              <button
-                type="button"
-                onClick={() => {
-                  setFacet('todas');
+            <div className="flex items-center gap-2 w-full sm:w-auto lg:shrink-0">
+              <select
+                aria-label="Filtrar por categoría"
+                value={facet}
+                onChange={(e) => {
+                  setFacet(e.target.value);
                   setCursor(0);
                 }}
-                className={`px-2 py-0.5 rounded-[2px] border text-[10.5px] whitespace-nowrap shrink-0 cursor-pointer ${
-                  facet === 'todas'
-                    ? 'border-primary/60 bg-primary-soft text-primary font-semibold'
-                    : 'border-border bg-surface text-muted hover:text-foreground'
-                }`}
+                className="h-7 flex-1 sm:flex-none sm:min-w-[11.5rem] rounded-[2px] border border-border-strong/75 bg-surface px-2 text-[11.5px] font-medium text-foreground focus-visible:outline-2 focus-visible:outline-primary cursor-pointer"
               >
-                Todas
-              </button>
-              {availableFacets.map((f) => (
-                <button
-                  key={f.id}
-                  type="button"
-                  onClick={() => {
-                    setFacet(f.id);
-                    setCursor(0);
-                  }}
-                  className={`px-2 py-0.5 rounded-[2px] border text-[10.5px] whitespace-nowrap shrink-0 cursor-pointer ${
-                    facet === f.id
-                      ? 'border-primary/60 bg-primary-soft text-primary font-semibold'
-                      : 'border-border bg-surface text-muted hover:text-foreground'
-                  }`}
-                >
-                  {f.label}
-                </button>
-              ))}
+                <option value="todas">Todas las categorías</option>
+                {scope === 'todo' ? (
+                  <>
+                    <optgroup label="Wiki (Reglas y Lore)">
+                      {WIKI_FACETS.filter((c) => c !== 'campana').map((c) => (
+                        <option key={c} value={c}>
+                          {WIKI_CATEGORY_LABELS[c]}
+                        </option>
+                      ))}
+                    </optgroup>
+                    <optgroup label="Catálogos">
+                      {CATALOG_FACETS.map((k) => (
+                        <option key={k} value={k}>
+                          {CATALOG_KIND_META[k].label}
+                        </option>
+                      ))}
+                    </optgroup>
+                  </>
+                ) : (
+                  availableFacets.map((f) => (
+                    <option key={f.id} value={f.id}>
+                      {f.label}
+                    </option>
+                  ))
+                )}
+              </select>
+              <span className="text-[10.5px] text-muted whitespace-nowrap shrink-0 tabular-nums">
+                {loadingDynamic ? 'Indexando…' : `${totalCount} entradas`}
+              </span>
             </div>
+          </div>
 
-            {pinWarning && (
-              <div className="rounded-[2px] border border-warning/50 bg-warning-soft px-2.5 py-1 text-[11px] text-warning flex items-center gap-1.5">
-                <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden="true" />
-                <span>{pinWarning}</span>
-              </div>
-            )}
+          {/* Franja fina opcional: alias expandidos o recientes (solo con búsqueda vacía) */}
+          {(matchedAliases.length > 0 || (!query.trim() && recentQueries.length > 0)) && (
+            <div className="shrink-0 px-3 py-1 border-b border-border/70 bg-surface flex items-center gap-1.5 overflow-x-auto text-[10.5px] text-muted">
+              {matchedAliases.length > 0 ? (
+                <>
+                  <span className="shrink-0">Alias expandidos:</span>
+                  {matchedAliases.map((al) => (
+                    <span
+                      key={al}
+                      className="rounded-[2px] border border-primary/35 bg-primary-soft/60 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-primary whitespace-nowrap shrink-0"
+                    >
+                      {al}
+                    </span>
+                  ))}
+                </>
+              ) : (
+                <>
+                  <Clock className="h-3 w-3 shrink-0" aria-hidden="true" />
+                  <span className="shrink-0">Recientes:</span>
+                  {recentQueries.map((rq) => (
+                    <button
+                      key={rq.id}
+                      type="button"
+                      onClick={() => {
+                        setQuery(rq.value);
+                        setCursor(0);
+                      }}
+                      className="rounded-[2px] border border-border bg-surface-elevated px-1.5 py-0.5 text-foreground hover:border-primary whitespace-nowrap shrink-0 cursor-pointer"
+                    >
+                      {rq.value}
+                    </button>
+                  ))}
+                </>
+              )}
+            </div>
+          )}
 
-            <Separator.Root className="h-px bg-border/80" />
+          {pinWarning && (
+            <div className="shrink-0 mx-3 mt-2 rounded-[2px] border border-warning/50 bg-warning-soft px-2.5 py-1 text-[11px] text-warning flex items-center gap-1.5">
+              <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{pinWarning}</span>
+            </div>
+          )}
 
-            {/* Panel dual: Resultados (izq.) + Vista previa "En partida" (dcha.) */}
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-3 flex-1 min-h-[17rem]">
-              <ScrollArea.Root className="md:col-span-6 border border-border rounded-[2px] overflow-hidden max-h-[min(50vh,25rem)]">
-                <ScrollArea.Viewport className="h-full w-full [&>div]:!block [&>div]:min-w-0">
-                  {results.length === 0 ? (
-                    <p className="p-6 text-center text-xs text-muted">
-                      {scope === 'campana' && !query.trim()
-                        ? 'El espacio Campaña está vacío por ahora. Añade tus artículos en src/content/wiki/campana/.'
-                        : `Sin coincidencias para «${query}». Prueba con abreviaturas (TA, HA, HD, PV, RF, CM, ACT, TDA) o cambia el filtro.`}
-                    </p>
-                  ) : (
-                    <div className="divide-y divide-border/70">
-                      {results.map((item, idx) => {
-                        const active = idx === safeCursor;
-                        const Icon =
-                          item.source === 'wiki'
-                            ? ScrollText
-                            : CATALOG_KIND_META[item.catalogKind!].icon;
-                        const isPinned = Boolean(
-                          item.articleSlug && pinnedSlugs.includes(item.articleSlug),
-                        );
-                        return (
+          {/* Panel principal: móvil = lista a pantalla completa; escritorio (lg+) = lista 39% + preview 61% */}
+          <div className="grid grid-cols-1 lg:grid-cols-[minmax(320px,39%)_1fr] flex-1 min-h-0 overflow-hidden lg:divide-x lg:divide-border/80">
+            {/* Lista de resultados */}
+            <div className="flex flex-col min-h-0 overflow-hidden">
+              <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain">
+                {results.length === 0 ? (
+                  <p className="p-6 text-center text-xs text-muted">
+                    {scope === 'campana' && !query.trim()
+                      ? 'El espacio Campaña está vacío por ahora. Añade tus artículos en src/content/wiki/campana/.'
+                      : `Sin coincidencias para «${query}». Prueba con abreviaturas (TA, HA, HD, PV, RF, CM, ACT, TDA) o cambia el filtro.`}
+                  </p>
+                ) : (
+                  <div className="divide-y divide-border/70">
+                    {results.map((item, idx) => {
+                      const active = idx === safeCursor;
+                      const Icon =
+                        item.source === 'wiki'
+                          ? ScrollText
+                          : CATALOG_KIND_META[item.catalogKind!].icon;
+                      const isPinned = Boolean(
+                        item.articleSlug && pinnedSlugs.includes(item.articleSlug),
+                      );
+                      return (
+                        <div
+                          key={item.uid}
+                          className={`flex items-stretch ${
+                            active ? 'lg:bg-primary-soft/85 bg-surface' : 'hover:bg-surface-elevated/60'
+                          }`}
+                        >
                           <button
-                            key={item.uid}
+                            ref={active ? activeRowRef : undefined}
                             type="button"
-                            onClick={() => setCursor(idx)}
+                            onClick={() => handleRowClick(item, idx)}
                             onDoubleClick={() => openSelected(item)}
-                            className={`w-full pl-3 pr-3.5 py-2 text-left flex items-center justify-between gap-2 text-xs cursor-pointer ${
-                              active ? 'bg-primary-soft/85' : 'hover:bg-surface-elevated/60'
-                            }`}
+                            className="flex-1 min-w-0 pl-3 pr-2.5 py-2.5 lg:py-2 text-left flex items-center justify-between gap-2 text-xs cursor-pointer"
                           >
                             <div className="flex items-center gap-2 min-w-0 flex-1">
                               <Icon className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
                               <div className="min-w-0">
-                                <div className={`truncate text-foreground flex items-center gap-1.5 ${active ? 'font-semibold' : 'font-medium'}`}>
+                                <div
+                                  className={`truncate text-foreground flex items-center gap-1.5 ${
+                                    active ? 'lg:font-semibold font-medium' : 'font-medium'
+                                  }`}
+                                >
                                   <span className="truncate">{item.title}</span>
                                   {item.hasStatblock && (
                                     <WikiStatblockBadge
                                       compact
                                       origin={item.statblockOrigin}
-                                      className="px-1 py-0 text-[9px]"
+                                      className="px-1 py-0 text-[9px] shrink-0"
                                     />
                                   )}
-                                  {item.hasAuthorFaq && <WikiAuthorFaqBadge compact className="px-1 py-0 text-[9px]" />}
-                                  {isPinned && <Pin className="h-2.5 w-2.5 text-primary shrink-0" aria-label="Fijado" />}
+                                  {item.hasAuthorFaq && (
+                                    <WikiAuthorFaqBadge compact className="px-1 py-0 text-[9px] shrink-0" />
+                                  )}
+                                  {isPinned && (
+                                    <Pin className="hidden lg:inline h-2.5 w-2.5 text-primary shrink-0" aria-label="Fijado" />
+                                  )}
                                 </div>
                                 <div className="text-[10.5px] font-normal text-muted truncate">
                                   {item.subtitle}
@@ -753,210 +780,233 @@ export function GlobalSearchDialog({
                                 : item.meta}
                             </span>
                           </button>
-                        );
-                      })}
-                    </div>
-                  )}
-                </ScrollArea.Viewport>
-                <ScrollArea.Scrollbar orientation="vertical" className="flex w-2 p-0.5 select-none touch-none">
-                  <ScrollArea.Thumb className="flex-1 rounded-full bg-border-strong/60" />
-                </ScrollArea.Scrollbar>
-              </ScrollArea.Root>
-
-              {/* Vista previa derecha */}
-              <div
-                className="md:col-span-6 border border-border rounded-[2px] bg-surface-elevated/35 overflow-hidden max-h-[min(50vh,25rem)] flex flex-col"
-                data-book={selected?.bookTheme}
-              >
-                {selected ? (
-                  <>
-                    {/* Cabecera y acciones principales fijas arriba (visibles sin scroll) */}
-                    <div className="shrink-0 px-3 pt-2.5 pb-2 sm:px-3.5 sm:pt-3 sm:pb-2.5 border-b border-border-strong/55 bg-surface-elevated/85 space-y-2">
-                      <div className="flex items-start justify-between gap-2">
-                        <div className="min-w-0">
-                          <h3 className="font-title text-[1.08rem] font-semibold text-primary leading-tight">
-                            {selected.title}
-                          </h3>
-                          <p className="text-[11px] text-muted">{selected.subtitle}</p>
-                        </div>
-                        <div className="flex flex-col items-end gap-1 shrink-0">
-                          {selected.source === 'wiki' ? (
-                            <WikiNamespaceBadge namespace={selected.namespace} />
-                          ) : (
-                            <Badge variant={CATALOG_KIND_META[selected.catalogKind!].badge}>
-                              {CATALOG_KIND_META[selected.catalogKind!].label}
-                            </Badge>
-                          )}
-                          {selected.hasStatblock && (
-                            <WikiStatblockBadge compact origin={selected.statblockOrigin} />
-                          )}
-                          {selected.hasAuthorFaq && <WikiAuthorFaqBadge compact />}
-                        </div>
-                      </div>
-
-                      {selected.source === 'wiki' ? (
-                        <div className="flex flex-wrap items-center gap-2">
-                          <Button
-                            size="lg"
-                            className="flex-1 min-w-[10.5rem] h-9 sm:h-10 px-4 text-[13px] font-semibold tracking-[0.01em] border-brass/75 shadow-sm hover:opacity-95 hover:border-brass"
-                            onClick={() => openSelected(selected)}
-                          >
-                            <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
-                            <span>Abrir artículo</span>
-                            <span
-                              aria-hidden="true"
-                              className="ml-auto hidden sm:inline-flex items-center rounded-[2px] bg-black/20 px-1.5 py-0.5 font-mono text-[10px] font-medium leading-none text-primary-foreground/90"
-                            >
-                              Enter
-                            </span>
-                          </Button>
-                          {selected.articleSlug && (
-                            <Button
-                              size="lg"
-                              variant={pinnedSlugs.includes(selected.articleSlug) ? 'secondary' : 'outline'}
-                              className={`w-full sm:w-auto h-9 sm:h-10 px-3 text-xs sm:text-[12.5px] font-medium sm:shrink-0 shadow-xs ${
-                                pinnedSlugs.includes(selected.articleSlug)
-                                  ? 'border-primary/60 bg-primary-soft text-primary hover:bg-primary-soft/85'
-                                  : 'bg-surface border-border-strong text-foreground hover:border-primary/65 hover:bg-surface-muted'
+                          {item.source === 'wiki' && item.articleSlug && (
+                            <button
+                              type="button"
+                              aria-label={isPinned ? `Desfijar ${item.title}` : `Fijar ${item.title}`}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleTogglePin(item.articleSlug!);
+                              }}
+                              className={`lg:hidden px-2.5 border-l border-border/50 flex items-center justify-center shrink-0 cursor-pointer ${
+                                isPinned
+                                  ? 'text-primary bg-primary-soft/60'
+                                  : 'text-muted hover:text-foreground'
                               }`}
-                              onClick={() => handleTogglePin(selected.articleSlug!)}
                             >
-                              {pinnedSlugs.includes(selected.articleSlug) ? (
-                                <>
-                                  <PinOff className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                                  Desfijar
-                                </>
+                              {isPinned ? (
+                                <PinOff className="h-3.5 w-3.5" aria-hidden="true" />
                               ) : (
-                                <>
-                                  <Pin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                                  Fijar en barra de partida
-                                </>
+                                <Pin className="h-3.5 w-3.5" aria-hidden="true" />
                               )}
-                            </Button>
+                            </button>
                           )}
                         </div>
-                      ) : (
-                        selectedBestiaryEntry && (
-                          <div className="flex flex-wrap items-center gap-2">
-                            <Button
-                              size="lg"
-                              className="flex-1 min-w-[9.5rem] h-9 sm:h-10 px-4 text-[13px] font-semibold border-brass/75 shadow-sm hover:opacity-95 hover:border-brass"
-                              onClick={() => {
-                                setActiveTab('bestiario');
-                                onClose();
-                              }}
-                            >
-                              <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
-                              Ir al Bestiario
-                            </Button>
-                            <Button
-                              size="lg"
-                              variant="outline"
-                              className="w-full sm:w-auto h-9 sm:h-10 px-3 text-xs sm:text-[12.5px] font-medium bg-surface border-border-strong hover:border-primary/65 hover:bg-surface-muted sm:shrink-0 shadow-xs"
-                              onClick={() => {
-                                void createCharacter(
-                                  buildBestiaryCharacterSheet(selectedBestiaryEntry),
-                                  'principal',
-                                );
-                                onClose();
-                              }}
-                            >
-                              Abrir como ficha
-                            </Button>
-                          </div>
-                        )
-                      )}
-                    </div>
-
-                    <ScrollArea.Root className="flex-1 min-h-0 overflow-hidden">
-                      <ScrollArea.Viewport className="h-full w-full p-3.5">
-                        <div className="flex flex-col gap-2.5">
-                          {selected.source === 'wiki' ? (
-                            <>
-                              <div className="rounded-[2px] border border-border-strong/60 bg-surface px-2.5 py-2 space-y-1.5">
-                                <div className="text-[10px] font-title font-semibold uppercase tracking-wider text-primary">
-                                  En partida
-                                </div>
-                                <p className="font-display text-[13.5px] leading-snug text-foreground">
-                                  {selected.tldr}
-                                </p>
-                                {selected.tldrSteps.length > 0 && (
-                                  <ol className="list-decimal pl-4 space-y-0.5 text-[11.5px] text-foreground/95">
-                                    {selected.tldrSteps.map((s, i) => (
-                                      <li key={i}>{s}</li>
-                                    ))}
-                                  </ol>
-                                )}
-                              </div>
-
-                              {selected.quickTable && (
-                                <div className="table-wrapper border border-border rounded-[2px] bg-surface">
-                                  <table className="anima-table text-[11px]">
-                                    <thead>
-                                      <tr>
-                                        {selected.quickTable.headers.map((h) => (
-                                          <th key={h}>{h}</th>
-                                        ))}
-                                      </tr>
-                                    </thead>
-                                    <tbody>
-                                      {selected.quickTable.rows.map((r, ri) => (
-                                        <tr key={ri}>
-                                          {r.map((cell, ci) => (
-                                            <td key={ci} className="tabular-nums">
-                                              {cell}
-                                            </td>
-                                          ))}
-                                        </tr>
-                                      ))}
-                                    </tbody>
-                                  </table>
-                                </div>
-                              )}
-                            </>
-                          ) : (
-                            <>
-                              {selected.detailLines && selected.detailLines.length > 0 && (
-                                <dl className="grid grid-cols-1 gap-1 text-xs">
-                                  {selected.detailLines.map((dl) => (
-                                    <div key={dl.label} className="flex justify-between gap-3 border-b border-border/40 pb-0.5">
-                                      <dt className="text-muted shrink-0">{dl.label}</dt>
-                                      <dd className="text-right text-foreground font-medium tabular-nums">{dl.value}</dd>
-                                    </div>
-                                  ))}
-                                </dl>
-                              )}
-
-                              {selected.body && (
-                                <p className="font-display text-[13px] leading-relaxed text-foreground/95 whitespace-pre-line">
-                                  {selected.body}
-                                </p>
-                              )}
-                            </>
-                          )}
-                        </div>
-                      </ScrollArea.Viewport>
-                      <ScrollArea.Scrollbar orientation="vertical" className="flex w-2 p-0.5 select-none touch-none">
-                        <ScrollArea.Thumb className="flex-1 rounded-full bg-border-strong/60" />
-                      </ScrollArea.Scrollbar>
-                    </ScrollArea.Root>
-                  </>
-                ) : (
-                  <p className="text-xs text-muted px-4 py-12 text-center">
-                    Selecciona un resultado para ver su resumen «En partida» y tablas clave sin perder tu contexto.
-                  </p>
+                      );
+                    })}
+                  </div>
                 )}
               </div>
             </div>
 
-            <p className="text-[10.5px] text-muted hidden sm:block">
-              Atajos: <kbd className="font-mono border border-border px-1 rounded-[2px]">Ctrl+K</kbd> /{' '}
-              <kbd className="font-mono border border-border px-1 rounded-[2px]">⌘K</kbd> abrir ·{' '}
-              <kbd className="font-mono border border-border px-1 rounded-[2px]">↑↓</kbd> navegar vista previa ·{' '}
-              <kbd className="font-mono border border-border px-1 rounded-[2px]">Enter</kbd> abrir ·{' '}
-              <kbd className="font-mono border border-border px-1 rounded-[2px]">Esc</kbd> cerrar.
-            </p>
+            {/* Vista previa derecha (solo escritorio lg+) */}
+            <div
+              data-testid="search-preview-pane"
+              className="hidden lg:flex flex-col min-h-0 overflow-hidden bg-surface-elevated/30"
+              data-book={selected?.bookTheme}
+            >
+              {selected ? (
+                <>
+                  {/* Cabecera fija compacta (sin recorte) */}
+                  <div className="shrink-0 px-4 py-3 border-b border-border-strong/55 bg-surface-elevated/85 space-y-2.5">
+                    <div className="flex items-start justify-between gap-3">
+                      <div className="min-w-0">
+                        <h3 className="font-title text-[1.15rem] font-semibold text-primary leading-snug break-words">
+                          {selected.title}
+                        </h3>
+                        <p className="text-[11px] text-muted mt-0.5">{selected.subtitle}</p>
+                      </div>
+                      <div className="flex flex-wrap items-center justify-end gap-1 shrink-0 pt-0.5">
+                        {selected.source === 'wiki' ? (
+                          <WikiNamespaceBadge namespace={selected.namespace} />
+                        ) : (
+                          <Badge variant={CATALOG_KIND_META[selected.catalogKind!].badge}>
+                            {CATALOG_KIND_META[selected.catalogKind!].label}
+                          </Badge>
+                        )}
+                        {selected.hasStatblock && (
+                          <WikiStatblockBadge compact origin={selected.statblockOrigin} />
+                        )}
+                        {selected.hasAuthorFaq && <WikiAuthorFaqBadge compact />}
+                      </div>
+                    </div>
+
+                    {selected.source === 'wiki' ? (
+                      <div className="flex items-center gap-2">
+                        <Button
+                          size="lg"
+                          className="h-9 px-4 flex-1 max-w-[16rem] text-[13px] font-semibold tracking-[0.01em] border-brass/75 shadow-sm hover:opacity-95 hover:border-brass"
+                          onClick={() => openSelected(selected)}
+                        >
+                          <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          <span>Abrir artículo</span>
+                          <span
+                            aria-hidden="true"
+                            className="ml-auto inline-flex items-center rounded-[2px] bg-black/20 px-1.5 py-0.5 font-mono text-[10px] font-medium leading-none text-primary-foreground/90"
+                          >
+                            Enter
+                          </span>
+                        </Button>
+                        {selected.articleSlug && (
+                          <Button
+                            size="lg"
+                            variant={pinnedSlugs.includes(selected.articleSlug) ? 'secondary' : 'outline'}
+                            className={`h-9 px-3 text-xs font-medium shrink-0 shadow-xs ${
+                              pinnedSlugs.includes(selected.articleSlug)
+                                ? 'border-primary/60 bg-primary-soft text-primary hover:bg-primary-soft/85'
+                                : 'bg-surface border-border-strong text-foreground hover:border-primary/65 hover:bg-surface-muted'
+                            }`}
+                            onClick={() => handleTogglePin(selected.articleSlug!)}
+                          >
+                            {pinnedSlugs.includes(selected.articleSlug) ? (
+                              <>
+                                <PinOff className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                                Desfijar
+                              </>
+                            ) : (
+                              <>
+                                <Pin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                                Fijar en barra de partida
+                              </>
+                            )}
+                          </Button>
+                        )}
+                      </div>
+                    ) : (
+                      selectedBestiaryEntry && (
+                        <div className="flex items-center gap-2">
+                          <Button
+                            size="lg"
+                            className="h-9 px-4 flex-1 max-w-[14rem] text-[13px] font-semibold border-brass/75 shadow-sm hover:opacity-95 hover:border-brass"
+                            onClick={() => {
+                              setActiveTab('bestiario');
+                              onClose();
+                            }}
+                          >
+                            <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
+                            Ir al Bestiario
+                          </Button>
+                          <Button
+                            size="lg"
+                            variant="outline"
+                            className="h-9 px-3 text-xs font-medium bg-surface border-border-strong hover:border-primary/65 hover:bg-surface-muted shrink-0 shadow-xs"
+                            onClick={() => {
+                              void createCharacter(
+                                buildBestiaryCharacterSheet(selectedBestiaryEntry),
+                                'principal',
+                              );
+                              onClose();
+                            }}
+                          >
+                            Abrir como ficha
+                          </Button>
+                        </div>
+                      )
+                    )}
+                  </div>
+
+                  {/* Cuerpo scrollable con scroll nativo */}
+                  <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain p-4 space-y-3">
+                    {selected.source === 'wiki' ? (
+                      <>
+                        <div className="rounded-[2px] border border-border-strong/60 bg-surface px-3 py-2.5 space-y-1.5">
+                          <div className="text-[10.5px] font-title font-semibold uppercase tracking-wider text-primary">
+                            En partida
+                          </div>
+                          <p className="font-display text-[14px] leading-relaxed text-foreground">
+                            {selected.tldr}
+                          </p>
+                          {selected.tldrSteps.length > 0 && (
+                            <ol className="list-decimal pl-4 space-y-1 text-[12px] leading-snug text-foreground/95">
+                              {selected.tldrSteps.map((s, i) => (
+                                <li key={i}>{s}</li>
+                              ))}
+                            </ol>
+                          )}
+                        </div>
+
+                        {selected.quickTable && (
+                          <div className="w-full overflow-x-auto border border-border rounded-[2px] bg-surface">
+                            <table className="anima-table w-full text-[11.5px] table-auto">
+                              <thead>
+                                <tr>
+                                  {selected.quickTable.headers.map((h) => (
+                                    <th key={h} className="whitespace-normal break-words px-2.5 py-1.5 text-left align-bottom">
+                                      {h}
+                                    </th>
+                                  ))}
+                                </tr>
+                              </thead>
+                              <tbody>
+                                {selected.quickTable.rows.map((r, ri) => (
+                                  <tr key={ri}>
+                                    {r.map((cell, ci) => (
+                                      <td key={ci} className="tabular-nums whitespace-normal break-words px-2.5 py-1.5 align-top">
+                                        {cell}
+                                      </td>
+                                    ))}
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        )}
+                      </>
+                    ) : (
+                      <>
+                        {selected.detailLines && selected.detailLines.length > 0 && (
+                          <dl className="grid grid-cols-1 gap-1.5 text-xs">
+                            {selected.detailLines.map((dl) => (
+                              <div key={dl.label} className="flex justify-between gap-3 border-b border-border/40 pb-1">
+                                <dt className="text-muted shrink-0">{dl.label}</dt>
+                                <dd className="text-right text-foreground font-medium tabular-nums break-words">
+                                  {dl.value}
+                                </dd>
+                              </div>
+                            ))}
+                          </dl>
+                        )}
+
+                        {selected.body && (
+                          <p className="font-display text-[13.5px] leading-relaxed text-foreground/95 whitespace-pre-line">
+                            {selected.body}
+                          </p>
+                        )}
+                      </>
+                    )}
+                  </div>
+                </>
+              ) : (
+                <p className="text-xs text-muted px-6 py-12 text-center">
+                  Selecciona un resultado para ver su resumen «En partida» y tablas clave sin perder tu contexto.
+                </p>
+              )}
+            </div>
           </div>
+
+          <p className="shrink-0 px-3 py-1.5 border-t border-border/75 bg-surface-elevated/55 text-xs text-muted hidden lg:flex items-center gap-1.5">
+            <span>Atajos:</span>
+            <kbd className="font-mono text-[10.5px] border border-border px-1 rounded-[2px] bg-surface">Ctrl+K</kbd>
+            <span>/</span>
+            <kbd className="font-mono text-[10.5px] border border-border px-1 rounded-[2px] bg-surface">⌘K</kbd>
+            <span>abrir ·</span>
+            <kbd className="font-mono text-[10.5px] border border-border px-1 rounded-[2px] bg-surface">↑↓</kbd>
+            <span>navegar ·</span>
+            <kbd className="font-mono text-[10.5px] border border-border px-1 rounded-[2px] bg-surface">Enter</kbd>
+            <span>abrir ·</span>
+            <kbd className="font-mono text-[10.5px] border border-border px-1 rounded-[2px] bg-surface">Esc</kbd>
+            <span>cerrar.</span>
+          </p>
         </Dialog.Content>
       </Dialog.Portal>
     </Dialog.Root>

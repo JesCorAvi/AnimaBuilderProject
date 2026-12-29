@@ -83,7 +83,7 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     const tldrBox = await enPartidaLabel.boundingBox();
     expect(openBox!.y, 'Abrir artículo debe aparecer arriba del resumen En partida').toBeLessThan(tldrBox!.y);
     await expect(dialog.getByText('Parálisis menor').first()).toBeVisible();
-    await expect(dialog.getByText('FAQ Autor').first()).toBeVisible();
+    await expect(dialog.getByTestId('search-preview-pane').getByText('FAQ Autor')).toBeVisible();
 
     await page.keyboard.press('ArrowDown');
     await expect(dialog.getByRole('heading', { level: 3 })).not.toHaveText('Presa');
@@ -385,6 +385,39 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
       timeout: 10000,
     });
     await checkNoHorizontalOverflow(page, 'wiki-breadcrumb-390');
+
+    // 5. Layout responsive de Ctrl+K: móvil sin preview y tap abre artículo; escritorio 1280x720 preview > lista sin recorte
+    await page.keyboard.press('Control+k');
+    const mobileDialog = page.getByRole('dialog', { name: /Buscador Modo Partida/i });
+    await expect(mobileDialog).toBeVisible();
+    await expect(mobileDialog.getByTestId('search-preview-pane')).toBeHidden();
+    const mobileInput = mobileDialog.getByRole('searchbox', { name: 'Buscar en la Wiki y catálogos' });
+    await mobileInput.fill('Presa');
+    const presaRow = mobileDialog.getByRole('button', { name: /Presa\s+FAQ Autor/i }).first();
+    await expect(presaRow).toBeVisible({ timeout: 10000 });
+    await checkNoHorizontalOverflow(page, 'search-dialog-mobile-390');
+    await presaRow.click();
+    await expect(mobileDialog).toBeHidden();
+    await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible({ timeout: 10000 });
+
+    await page.setViewportSize({ width: 1280, height: 720 });
+    await page.keyboard.press('Control+k');
+    const deskDialog = page.getByRole('dialog', { name: /Buscador Modo Partida/i });
+    await expect(deskDialog).toBeVisible();
+    const deskInput = deskDialog.getByRole('searchbox', { name: 'Buscar en la Wiki y catálogos' });
+    await deskInput.fill('Gnosis');
+    const previewPane = deskDialog.getByTestId('search-preview-pane');
+    const previewTitle = previewPane.getByRole('heading', { level: 3, name: /Gnosis y Natura/i });
+    await expect(previewTitle).toBeVisible({ timeout: 10000 });
+    const dialogBox = await deskDialog.boundingBox();
+    const previewBox = await previewPane.boundingBox();
+    const titleBox = await previewTitle.boundingBox();
+    const listWidth = previewBox!.x - dialogBox!.x;
+    expect(previewBox!.width, 'Preview debe ser más ancha que la lista en escritorio').toBeGreaterThan(listWidth);
+    expect(titleBox!.y, 'Título de la preview no debe estar recortado arriba').toBeGreaterThanOrEqual(
+      previewBox!.y,
+    );
+    await page.keyboard.press('Escape');
 
     expect(consoleErrors).toEqual([]);
     expect(pageErrors).toEqual([]);
