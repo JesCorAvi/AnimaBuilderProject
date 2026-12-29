@@ -70,10 +70,18 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     await input.fill('Wissenschaft');
     await expect(dialog.getByText(/Wissenschaft/i).first()).toBeVisible({ timeout: 10000 });
 
-    // Presa: flechas ↑/↓, vista previa con TL;DR, quickTable, badge Aclaración del Autor, fijar y Enter
+    // Presa: flechas ↑/↓, vista previa con acciones arriba, TL;DR, quickTable, badge Aclaración del Autor, fijar y Enter
     await input.fill('Presa');
     await expect(dialog.getByRole('heading', { level: 3, name: 'Presa' })).toBeVisible({ timeout: 10000 });
-    await expect(dialog.getByText('En partida', { exact: true })).toBeVisible();
+    const openBtn = dialog.getByRole('button', { name: 'Abrir artículo' });
+    const pinBtn = dialog.getByRole('button', { name: 'Fijar en barra de partida' });
+    const enPartidaLabel = dialog.getByText('En partida', { exact: true });
+    await expect(openBtn).toBeVisible();
+    await expect(pinBtn).toBeVisible();
+    await expect(enPartidaLabel).toBeVisible();
+    const openBox = await openBtn.boundingBox();
+    const tldrBox = await enPartidaLabel.boundingBox();
+    expect(openBox!.y, 'Abrir artículo debe aparecer arriba del resumen En partida').toBeLessThan(tldrBox!.y);
     await expect(dialog.getByText('Parálisis menor').first()).toBeVisible();
     await expect(dialog.getByText('FAQ Autor').first()).toBeVisible();
 
@@ -82,7 +90,7 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     await page.keyboard.press('ArrowUp');
     await expect(dialog.getByRole('heading', { level: 3, name: 'Presa' })).toBeVisible();
 
-    await dialog.getByRole('button', { name: 'Fijar en barra de partida' }).click();
+    await pinBtn.click();
     await expect(dialog.getByRole('button', { name: 'Desfijar' })).toBeVisible();
 
     await page.keyboard.press('Enter');

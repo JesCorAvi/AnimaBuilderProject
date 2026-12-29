@@ -764,11 +764,15 @@ export function GlobalSearchDialog({
               </ScrollArea.Root>
 
               {/* Vista previa derecha */}
-              <ScrollArea.Root className="md:col-span-6 border border-border rounded-[2px] bg-surface-elevated/35 overflow-hidden max-h-[min(50vh,25rem)]">
-                <ScrollArea.Viewport className="h-full w-full p-3.5">
-                  {selected ? (
-                    <div className="flex flex-col gap-2.5" data-book={selected.bookTheme}>
-                      <div className="flex items-start justify-between gap-2 border-b border-border/70 pb-2">
+              <div
+                className="md:col-span-6 border border-border rounded-[2px] bg-surface-elevated/35 overflow-hidden max-h-[min(50vh,25rem)] flex flex-col"
+                data-book={selected?.bookTheme}
+              >
+                {selected ? (
+                  <>
+                    {/* Cabecera y acciones principales fijas arriba (visibles sin scroll) */}
+                    <div className="shrink-0 px-3 pt-2.5 pb-2 sm:px-3.5 sm:pt-3 sm:pb-2.5 border-b border-border-strong/55 bg-surface-elevated/85 space-y-2">
+                      <div className="flex items-start justify-between gap-2">
                         <div className="min-w-0">
                           <h3 className="font-title text-[1.08rem] font-semibold text-primary leading-tight">
                             {selected.title}
@@ -791,132 +795,158 @@ export function GlobalSearchDialog({
                       </div>
 
                       {selected.source === 'wiki' ? (
-                        <>
-                          <div className="rounded-[2px] border border-border-strong/60 bg-surface px-2.5 py-2 space-y-1.5">
-                            <div className="text-[10px] font-title font-semibold uppercase tracking-wider text-primary">
-                              En partida
-                            </div>
-                            <p className="font-display text-[13.5px] leading-snug text-foreground">
-                              {selected.tldr}
-                            </p>
-                            {selected.tldrSteps.length > 0 && (
-                              <ol className="list-decimal pl-4 space-y-0.5 text-[11.5px] text-foreground/95">
-                                {selected.tldrSteps.map((s, i) => (
-                                  <li key={i}>{s}</li>
-                                ))}
-                              </ol>
-                            )}
-                          </div>
-
-                          {selected.quickTable && (
-                            <div className="table-wrapper border border-border rounded-[2px] bg-surface">
-                              <table className="anima-table text-[11px]">
-                                <thead>
-                                  <tr>
-                                    {selected.quickTable.headers.map((h) => (
-                                      <th key={h}>{h}</th>
-                                    ))}
-                                  </tr>
-                                </thead>
-                                <tbody>
-                                  {selected.quickTable.rows.map((r, ri) => (
-                                    <tr key={ri}>
-                                      {r.map((cell, ci) => (
-                                        <td key={ci} className="tabular-nums">
-                                          {cell}
-                                        </td>
-                                      ))}
-                                    </tr>
-                                  ))}
-                                </tbody>
-                              </table>
-                            </div>
-                          )}
-
-                          <div className="pt-2 border-t border-border/60 flex flex-wrap gap-1.5">
-                            <Button size="sm" onClick={() => openSelected(selected)}>
-                              <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                              Abrir artículo
+                        <div className="flex flex-wrap items-center gap-2">
+                          <Button
+                            size="lg"
+                            className="flex-1 min-w-[10.5rem] h-9 sm:h-10 px-4 text-[13px] font-semibold tracking-[0.01em] border-brass/75 shadow-sm hover:opacity-95 hover:border-brass"
+                            onClick={() => openSelected(selected)}
+                          >
+                            <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
+                            <span>Abrir artículo</span>
+                            <span
+                              aria-hidden="true"
+                              className="ml-auto hidden sm:inline-flex items-center rounded-[2px] bg-black/20 px-1.5 py-0.5 font-mono text-[10px] font-medium leading-none text-primary-foreground/90"
+                            >
+                              Enter
+                            </span>
+                          </Button>
+                          {selected.articleSlug && (
+                            <Button
+                              size="lg"
+                              variant={pinnedSlugs.includes(selected.articleSlug) ? 'secondary' : 'outline'}
+                              className={`w-full sm:w-auto h-9 sm:h-10 px-3 text-xs sm:text-[12.5px] font-medium sm:shrink-0 shadow-xs ${
+                                pinnedSlugs.includes(selected.articleSlug)
+                                  ? 'border-primary/60 bg-primary-soft text-primary hover:bg-primary-soft/85'
+                                  : 'bg-surface border-border-strong text-foreground hover:border-primary/65 hover:bg-surface-muted'
+                              }`}
+                              onClick={() => handleTogglePin(selected.articleSlug!)}
+                            >
+                              {pinnedSlugs.includes(selected.articleSlug) ? (
+                                <>
+                                  <PinOff className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                                  Desfijar
+                                </>
+                              ) : (
+                                <>
+                                  <Pin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                                  Fijar en barra de partida
+                                </>
+                              )}
                             </Button>
-                            {selected.articleSlug && (
-                              <Button
-                                size="sm"
-                                variant={pinnedSlugs.includes(selected.articleSlug) ? 'secondary' : 'outline'}
-                                onClick={() => handleTogglePin(selected.articleSlug!)}
-                              >
-                                {pinnedSlugs.includes(selected.articleSlug) ? (
-                                  <>
-                                    <PinOff className="h-3.5 w-3.5" aria-hidden="true" />
-                                    Desfijar
-                                  </>
-                                ) : (
-                                  <>
-                                    <Pin className="h-3.5 w-3.5" aria-hidden="true" />
-                                    Fijar en barra de partida
-                                  </>
-                                )}
-                              </Button>
-                            )}
-                          </div>
-                        </>
+                          )}
+                        </div>
                       ) : (
-                        <>
-                          {selected.detailLines && selected.detailLines.length > 0 && (
-                            <dl className="grid grid-cols-1 gap-1 text-xs">
-                              {selected.detailLines.map((dl) => (
-                                <div key={dl.label} className="flex justify-between gap-3 border-b border-border/40 pb-0.5">
-                                  <dt className="text-muted shrink-0">{dl.label}</dt>
-                                  <dd className="text-right text-foreground font-medium tabular-nums">{dl.value}</dd>
-                                </div>
-                              ))}
-                            </dl>
-                          )}
-
-                          {selected.body && (
-                            <p className="font-display text-[13px] leading-relaxed text-foreground/95 whitespace-pre-line">
-                              {selected.body}
-                            </p>
-                          )}
-
-                          {selectedBestiaryEntry && (
-                            <div className="pt-2 border-t border-border/60 flex flex-wrap gap-1.5">
-                              <Button
-                                size="sm"
-                                onClick={() => {
-                                  setActiveTab('bestiario');
-                                  onClose();
-                                }}
-                              >
-                                Ir al Bestiario
-                              </Button>
-                              <Button
-                                size="sm"
-                                variant="outline"
-                                onClick={() => {
-                                  void createCharacter(
-                                    buildBestiaryCharacterSheet(selectedBestiaryEntry),
-                                    'principal',
-                                  );
-                                  onClose();
-                                }}
-                              >
-                                Abrir como ficha
-                              </Button>
-                            </div>
-                          )}
-                        </>
+                        selectedBestiaryEntry && (
+                          <div className="flex flex-wrap items-center gap-2">
+                            <Button
+                              size="lg"
+                              className="flex-1 min-w-[9.5rem] h-9 sm:h-10 px-4 text-[13px] font-semibold border-brass/75 shadow-sm hover:opacity-95 hover:border-brass"
+                              onClick={() => {
+                                setActiveTab('bestiario');
+                                onClose();
+                              }}
+                            >
+                              <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
+                              Ir al Bestiario
+                            </Button>
+                            <Button
+                              size="lg"
+                              variant="outline"
+                              className="w-full sm:w-auto h-9 sm:h-10 px-3 text-xs sm:text-[12.5px] font-medium bg-surface border-border-strong hover:border-primary/65 hover:bg-surface-muted sm:shrink-0 shadow-xs"
+                              onClick={() => {
+                                void createCharacter(
+                                  buildBestiaryCharacterSheet(selectedBestiaryEntry),
+                                  'principal',
+                                );
+                                onClose();
+                              }}
+                            >
+                              Abrir como ficha
+                            </Button>
+                          </div>
+                        )
                       )}
                     </div>
-                  ) : (
-                    <p className="text-xs text-muted py-12 text-center">
-                      Selecciona un resultado para ver su resumen «En partida» y tablas clave sin perder tu contexto.
-                    </p>
-                  )}
-                </ScrollArea.Viewport>
-                <ScrollArea.Scrollbar orientation="vertical" className="flex w-2 p-0.5 select-none touch-none">
-                  <ScrollArea.Thumb className="flex-1 rounded-full bg-border-strong/60" />
-                </ScrollArea.Scrollbar>
-              </ScrollArea.Root>
+
+                    <ScrollArea.Root className="flex-1 min-h-0 overflow-hidden">
+                      <ScrollArea.Viewport className="h-full w-full p-3.5">
+                        <div className="flex flex-col gap-2.5">
+                          {selected.source === 'wiki' ? (
+                            <>
+                              <div className="rounded-[2px] border border-border-strong/60 bg-surface px-2.5 py-2 space-y-1.5">
+                                <div className="text-[10px] font-title font-semibold uppercase tracking-wider text-primary">
+                                  En partida
+                                </div>
+                                <p className="font-display text-[13.5px] leading-snug text-foreground">
+                                  {selected.tldr}
+                                </p>
+                                {selected.tldrSteps.length > 0 && (
+                                  <ol className="list-decimal pl-4 space-y-0.5 text-[11.5px] text-foreground/95">
+                                    {selected.tldrSteps.map((s, i) => (
+                                      <li key={i}>{s}</li>
+                                    ))}
+                                  </ol>
+                                )}
+                              </div>
+
+                              {selected.quickTable && (
+                                <div className="table-wrapper border border-border rounded-[2px] bg-surface">
+                                  <table className="anima-table text-[11px]">
+                                    <thead>
+                                      <tr>
+                                        {selected.quickTable.headers.map((h) => (
+                                          <th key={h}>{h}</th>
+                                        ))}
+                                      </tr>
+                                    </thead>
+                                    <tbody>
+                                      {selected.quickTable.rows.map((r, ri) => (
+                                        <tr key={ri}>
+                                          {r.map((cell, ci) => (
+                                            <td key={ci} className="tabular-nums">
+                                              {cell}
+                                            </td>
+                                          ))}
+                                        </tr>
+                                      ))}
+                                    </tbody>
+                                  </table>
+                                </div>
+                              )}
+                            </>
+                          ) : (
+                            <>
+                              {selected.detailLines && selected.detailLines.length > 0 && (
+                                <dl className="grid grid-cols-1 gap-1 text-xs">
+                                  {selected.detailLines.map((dl) => (
+                                    <div key={dl.label} className="flex justify-between gap-3 border-b border-border/40 pb-0.5">
+                                      <dt className="text-muted shrink-0">{dl.label}</dt>
+                                      <dd className="text-right text-foreground font-medium tabular-nums">{dl.value}</dd>
+                                    </div>
+                                  ))}
+                                </dl>
+                              )}
+
+                              {selected.body && (
+                                <p className="font-display text-[13px] leading-relaxed text-foreground/95 whitespace-pre-line">
+                                  {selected.body}
+                                </p>
+                              )}
+                            </>
+                          )}
+                        </div>
+                      </ScrollArea.Viewport>
+                      <ScrollArea.Scrollbar orientation="vertical" className="flex w-2 p-0.5 select-none touch-none">
+                        <ScrollArea.Thumb className="flex-1 rounded-full bg-border-strong/60" />
+                      </ScrollArea.Scrollbar>
+                    </ScrollArea.Root>
+                  </>
+                ) : (
+                  <p className="text-xs text-muted px-4 py-12 text-center">
+                    Selecciona un resultado para ver su resumen «En partida» y tablas clave sin perder tu contexto.
+                  </p>
+                )}
+              </div>
             </div>
 
             <p className="text-[10.5px] text-muted hidden sm:block">
