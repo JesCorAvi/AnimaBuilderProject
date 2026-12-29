@@ -5,17 +5,18 @@ aliases: ["Terra Umbría"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Terra Umbría (Accidentes geográficos relevantes). Se llama por este nombre a una amplia región al oeste del río Orlen."
+tldr: "Desolada extensión de piedra volcánica al oeste del río Orlen, en Gabriel, repleta de cristales volcánicos sin ningún volcán cercano."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Al oeste del río Orlen (Gabriel)"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "149"
     section: "Terra Umbría"
-  terminosClave: ["Terra Umbría", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Terra Umbría", "Río Orlen", "Gabriel", "Cristales volcánicos"]
 references:
   - book: "Gaïa Vol. I"
     pages: "149"
@@ -24,8 +25,8 @@ status: revisado
 lot: G7G
 ---
 
-**Terra Umbría** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 149).
+**Terra Umbría** es una amplia y desolada región de piedra volcánica situada al oeste del **río Orlen**, en [[gabriel|Gabriel]].
 
-Se llama por este nombre a una amplia región al oeste del río Orlen.
+## Peculiaridad geológica
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Geógrafos destacados sostienen que hace más de mil años el área estaba cubierta por un lago. El motivo de su actual paisaje volcánico resulta inexplicable, ya que no existe ningún volcán en las proximidades. El único recurso apreciable de la zona son los abundantes **cristales volcánicos**, empleados por numerosos artesanos para fabricar objetos decorativos.

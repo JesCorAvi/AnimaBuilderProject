@@ -5,17 +5,19 @@ aliases: ["Nikoleva"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Nikoleva (Lugares de interés). (Pueblo, 1.300+ habitantes). Situada en una ladera de la Cordillera de Zhória, en el ducado de Dimah, Nikoleva es una comunidad de gran renombre por la calidad de sus armas y…"
+tldr: "Pueblo montañoso nevado de Dalaborn (1.300+ hab.), famoso por sus maestros armeros y pionero en armas de pólvora, amenazado por las intrigas del duque de Dimah."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Pueblo"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Cordillera de Zhória, ducado de Dimah (Dalaborn)"
+  poblacion: "1.300+ habitantes"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "61"
     section: "Nikoleva"
-  terminosClave: ["Nikoleva", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Nikoleva", "Dalaborn", "Cordillera de Zhória", "Dimah", "Kiryl Stefan", "Arcabuces"]
 references:
   - book: "Gaïa Vol. I"
     pages: "61"
@@ -24,8 +26,16 @@ status: revisado
 lot: G7F
 ---
 
-**Nikoleva** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 61).
+**Nikoleva** es un pueblo de montaña (**1.300+ habitantes**) situado en una ladera de la **Cordillera de Zhória**, dentro del ducado de **Dimah**, en [[dalaborn|Dalaborn]]. Suele permanecer cubierto de nieve todo el año y el invierno dificulta enormemente el acceso.
 
-(Pueblo, 1.300+ habitantes). Situada en una ladera de la Cordillera de Zhória, en el ducado de Dimah, Nikoleva es una comunidad de gran renombre por la calidad de sus armas y los maestros armeros que viven en ella.
+## Gobierno e intrigas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Gobierna el lugar el anciano **barón Kiryl Stefan** (*Guerrero Nv 5, ♂*), veterano héroe de guerra que luchó junto a **Elías Barbados** y solo busca conservar la paz local.
+
+:::callout{variant="aviso" title="Solo Director de Juego"}
+El **duque de Dimah** ambiciona controlar a los maestros armeros de Nikoleva para equipar a su ejército personal. Para apartar al barón, apoya disturbios protagonizados por **bandidos encapuchados** y planea que acaben con Kiryl —ya cercano a los cincuenta años— durante alguna de las batidas que este realiza con escasos hombres.
+:::
+
+## Forja y armas de pólvora
+
+Nikoleva acoge una de las forjas de armas más prestigiosas del [[abel|Imperio]]. Aunque su producción principal sigue siendo el armamento convencional, en los últimos años ha empezado a fundir y fabricar **arcabuces y pistolas de pólvora**. El suministro de azufre procedente del cercano **Valle Amarillo** de [[galgados|Galgados]] impulsa de forma constante el desarrollo de esta nueva industria.

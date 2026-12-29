@@ -1,21 +1,22 @@
 ---
 slug: bosque-de-schaefer
 title: "Bosque de Schaefer"
-aliases: ["Bosque de Schaefer"]
+aliases: ["Bosque de Schaefer", "Schaefer", "Yoürgoulat"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Bosque de Schaefer (Accidentes geográficos relevantes). En el norte de Lucrecio se encuentra el mayor bosque del principado y también una de sus zonas más peligrosas."
+tldr: "El mayor y más peligroso bosque del norte de Lucrecio, poblado por los temibles osos gigantes Yoürgoulat y utilizado como refugio por fugitivos de Americh."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Norte de Lucrecio"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "200"
     section: "Bosque de Schaefer"
-  terminosClave: ["Bosque de Schaefer", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque de Schaefer", "Lucrecio", "Yoürgoulat", "Americh"]
 references:
   - book: "Gaïa Vol. I"
     pages: "200"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque de Schaefer** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 200).
+El **Bosque de Schaefer** es la mayor masa forestal del norte de [[lucrecio|Lucrecio]] y una de sus zonas más peligrosas. Se compone de encinas, cipreses y otras especies arbóreas menos comunes.
 
-En el norte de Lucrecio se encuentra el mayor bosque del principado y también una de sus zonas más peligrosas.
+## Fauna y refugio
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+La espesura alberga abundantes animales salvajes y depredadores temibles, entre los que sobresalen los **Yoürgoulat**, osos pardos gigantescos de extraordinaria ferocidad: un solo ejemplar basta para aniquilar a una partida de caza completa. Por ese motivo, las autoridades locales ofrecen generosas recompensas por su muerte, a las que se suma el alto valor de sus pieles en el mercado.
+
+En ocasiones, habitantes de **Americh** con problemas en la ciudad se ocultan en lo profundo del bosque hasta que se calma la situación, pues pocos perseguidores están dispuestos a trasladar sus disputas al interior de [[lucrecio|Lucrecio]].

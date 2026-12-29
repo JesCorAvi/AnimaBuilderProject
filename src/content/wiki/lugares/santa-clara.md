@@ -1,21 +1,23 @@
 ---
 slug: santa-clara
 title: "Santa Clara"
-aliases: ["Santa Clara"]
+aliases: ["Santa Clara", "Catedral de los Mártires", "Casa del Libro"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Santa Clara (Lugares de interés). (Ciudad, 46.000+ habitantes). Considerada antiguamente una de las mayores joyas de Argos, Santa Clara es ahora la segunda ciudad más grande e importante de El Dominio."
+tldr: "Segunda ciudad más grande de El Dominio (46.000+ hab.), célebre por la Catedral de los Mártires, donde reposa Santa Clara, y el taller de escribanos de la Casa del Libro."
 infobox:
-  tipo: "Lugares de interés"
+  tipo: "Ciudad"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "El Dominio (antigua Argos)"
+  poblacion: "46.000+ habitantes"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "166"
     section: "Santa Clara"
-  terminosClave: ["Santa Clara", "Lugares de interés", "Gaïa Vol. I"]
+  terminosClave: ["Santa Clara", "El Dominio", "Argos", "Catedral de los Mártires", "Casa del Libro", "Río Carpia"]
 references:
   - book: "Gaïa Vol. I"
     pages: "166"
@@ -24,8 +26,13 @@ status: revisado
 lot: G7G
 ---
 
-**Santa Clara** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 166).
+**Santa Clara** es la segunda ciudad más grande e importante de [[el-dominio|El Dominio]] (**46.000+ habitantes**); antiguamente fue considerada una de las mayores joyas de [[argos|Argos]]. A diferencia de buena parte de la región, la rodean tierras fértiles que sostienen buenos cultivos y una ganadería activa.
 
-(Ciudad, 46.000+ habitantes). Considerada antiguamente una de las mayores joyas de Argos, Santa Clara es ahora la segunda ciudad más grande e importante de El Dominio.
+## Arquitectura y leyenda de Santa Clara
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+De trazado moderno y reluciente, destaca por sus monumentos religiosos —estatuas de ángeles y santos célebres— y sus parques naturales con lagos artificiales. Toma su nombre de **Clara**, una noble que abandonó el lujo al oír la llamada de Dios y realizó algunos de los mayores milagros reconocidos por la [[iglesia-de-abel|Iglesia]]. Falleció muy joven en esta ciudad al salvarla del desbordamiento del **río Carpia**, que habría arrasado la urbe hasta los cimientos.
+
+## Lugares destacados
+
+* **Catedral de los Mártires:** considerado el santuario cristiano más hermoso de Gaïa; conserva los restos de Santa Clara junto a los de otros santos.
+* **Casa del Libro:** regio monasterio famoso como el mayor taller de escribanos del Viejo Continente. Aunque perdió peso tras la imprenta, sus ediciones artesanales siguen muy cotizadas porque muchos manuscritos de su catálogo no existen en ningún otro lugar.

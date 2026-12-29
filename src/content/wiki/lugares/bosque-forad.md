@@ -1,21 +1,22 @@
 ---
 slug: bosque-forad
 title: "Bosque Forad"
-aliases: ["Bosque Forad"]
+aliases: ["Bosque Forad", "Forad"]
 namespace: lore
 category: lugares
 bookTheme: core
-coverage: breve
+coverage: completo
 priority: 42
-tldr: "Bosque Forad (Accidentes geográficos relevantes). La kilométrica franja verde que es el bosque de Forad delimita la zona sur de Goldar con el principado de Gabriel."
+tldr: "Extensa franja boscosa entre el sur de Goldar y Gabriel donde se crió y fue enterrado en paradero desconocido el legendario rey Holst."
 infobox:
-  tipo: "Accidentes geográficos relevantes"
+  tipo: "Accidente geográfico relevante"
   subsistema: "Gaïa Vol. I"
+  ubicacion: "Frontera entre Goldar y Gabriel"
   libroPrincipal:
     book: "Gaïa Vol. I"
     pages: "113"
     section: "Bosque Forad"
-  terminosClave: ["Bosque Forad", "Accidentes geográficos relevantes", "Gaïa Vol. I"]
+  terminosClave: ["Bosque Forad", "Goldar", "Gabriel", "Rey Holst", "Melkiren"]
 references:
   - book: "Gaïa Vol. I"
     pages: "113"
@@ -24,8 +25,10 @@ status: revisado
 lot: G7A
 ---
 
-**Bosque Forad** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 113).
+El **Bosque Forad** es una extensa franja forestal de kilómetros de longitud que separa el sur de [[goldar|Goldar]] del principado de [[gabriel|Gabriel]].
 
-La kilométrica franja verde que es el bosque de Forad delimita la zona sur de Goldar con el principado de Gabriel.
+## Población y leyendas
 
-Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].
+Aunque abundan los mitos y leyendas sobre sus profundidades, el bosque alberga diversas poblaciones y clanes menores; algunos mantienen intercambios comerciales con la **Costa de Comercio** (véase [[gabriel|Gabriel]] y [[phaion-eien-seimon|Phaion]]).
+
+Forad es célebre sobre todo por ser el lugar donde el legendario **rey Holst** creció junto a la elfa **Melkiren** y donde fue enterrado, si bien la ubicación exacta de su tumba sigue siendo un misterio sin resolver.
