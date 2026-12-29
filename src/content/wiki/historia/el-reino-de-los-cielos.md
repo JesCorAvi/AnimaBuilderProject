@@ -24,11 +24,11 @@ status: revisado
 lot: E5E
 ---
 
-**El Reino de los Cielos** designa la campaña final de **Cristo** contra el decadente Imperio de **Sólomon**, último bastión ajeno a la fe cristiana (*Gaïa Vol. I*, pp. 21–22).
+**El Reino de los Cielos** designa la campaña final de **Cristo** contra el decadente Imperio de **Sólomon**, último bastión ajeno a la fe cristiana tras haber asegurado el norte, el sur y el este (*Gaïa Vol. I*, pp. 21–22). Para entonces, tras su encuentro en *Khronos* con la emperatriz *Phometeum Noah*, Cristo contaba con **`28` años** y no cumpliría otro más.
 
-## Traición y crucifixión (año `0`)
-- **Asedio a Sólomon:** los ejércitos del Mesías llegaron pronto a las murallas defendidas por el cruel emperador **Rómulo**. Esa noche, Cristo cenó con sus Apóstoles y habló en privado con **Pietro** y con **Iscariote**.
-- **Colina de los Lamentos:** Iscariote condujo a Cristo a una emboscada imperial y lo besó en la mejilla para secar su última lágrima. Rómulo pagó al traidor **treinta piezas de metal negro** (las mismas que, siglos después, alimentarían la ciencia de [[logias-perdidas|las Logias Perdidas]]).
-- **Muerte en las murallas:** Cristo permaneció crucificado **trece horas** hasta expirar en silencio, sin temblores ni señales celestiales.
+## Traición y crucifixión (año 0)
+- **Asedio a Sólomon:** el despótico y cruel emperador **Rómulo** rechazaba abiertamente las doctrinas del Mesías, respaldado por buena parte de una plebe decadente aferrada a viejos sueños de grandeza. Aun así, los ejércitos de Cristo llegaron en poco tiempo a pocos kilómetros de las murallas de la capital. Esa noche cenó con sus Apóstoles —algunos afirman que anunció implícitamente lo que iba a ocurrir— y habló en privado primero con **Pietro** y luego con **Iscariote**.
+- **Colina de los Lamentos:** Iscariote condujo en silencio a Cristo hasta una guarnición de Sólomon que lo aguardaba para capturarlo. La creencia más extendida sostiene que el Mesías **se dejó prender sin oponer resistencia**, derramó una última lágrima por el destino humano e Iscariote lo besó en la mejilla para secársela. Como pago, Rómulo entregó al traidor **treinta piezas de metal negro** (*«tan oscuras como el corazón de los hombres. Cuídese aquel que posea alguna, pues sobre ellas recaen nuestros pecados»*), vinculadas siglos después al saber de [[logias-perdidas|las Logias Perdidas]].
+- **Muerte en las murallas:** a la mañana siguiente Cristo apareció crucificado en las murallas de Sólomon, donde agonizó **trece horas** hasta expirar en silencio, sin que se abrieran los cielos, temblara la tierra ni lloviera sangre.
 
 Véase [[los-once-reinos-santos|Los Once Reinos Santos]] y [[las-guerras-de-la-cruz|Las Guerras de la Cruz]].

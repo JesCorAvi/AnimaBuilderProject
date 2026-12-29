@@ -13,7 +13,7 @@ quickTable:
   rows:
     - ["Calendario", "Aveh (12 meses / 365 días)", "Bisiesto cada 4 años (actual: 989–990)"]
     - ["Etnias (10)", "Asher, Aion, Tayahar, Zínner, Ryuan", "También Norne, Vildian, Daevar, Kwa, Celsus"]
-    - ["Lengua franca", "Latín (+200 dialectos)", "Además Arkes (norte), Hermital, etc."]
+    - ["Lengua franca", "Latín (+50 idiomas comunes)", "13 oficiales; p. ej. jashú, yamato, arkes"]
     - ["Religiones (5)", "Cristianismo, Lillium, Shukyokami", "También Aityr (norte) y Enneath (sur)"]
     - ["Economía / Armas", "Impuesto del 70 % (Lázaro Giovanni)", "25–50 % o nulo en regiones independientes"]
 infobox:
@@ -47,11 +47,35 @@ status: revisado
 lot: F
 ---
 
-## Tiempo, etnias, lenguas y religiones
+## Tiempo, geografía marítima y etnias
 
-- **Calendario de Aveh (`p. 007`):** recuperado de Sólomon (`12` meses de `28–31` días, `365` en total). Marca los años **`989–990`** en la actualidad de `Gaïa I/II`.
-- **Etnias humanas (`pp. 008–009`):** más de `200` catalogadas por la Universidad de Lucrecio en diez grandes troncos: **Asher, Aion, Tayahar, Zínner, Ryuan, Norne, Vildian, Daevar, Kwa** y **Celsus**. *(Para razas no humanas y Nephilim ocultos en la sociedad, ver [[razas-y-nephilim|Razas y Nephilim]].)*
-- **Lenguas y leyes (`pp. 014–016`):** el **Latín** predomina con más de `200` dialectos, seguido por lenguas regionales como *Arkes*. La ley sigue la tradición imperial y aplica un **impuesto histórico del `70 %` sobre armas** instaurado por *Lázaro Giovanni* (rebajado o ignorado tras `988` en países libres, *Goldar* o *Dwänholf*; ver [[raices-culturales-y-economia|Economía y Fondos]]).
+- **Calendario de Aveh (`p. 007`):** recuperado de *Sólomon* por el arqueólogo Aveh. Divide el año en `12` meses de `28–31` días (`365` en total, nombres equivalentes al gregoriano) con **año bisiesto cada `4` años** (día extra a finales de febrero). *Gaïa Vol. I* se sitúa en el año **`989`**, acercándose a diciembre.
+- **Mares y océanos del Viejo Continente (`p. 008`):** siete grandes masas de agua:
+  - **Océano de los Niños (noreste):** las aguas más peligrosas, con tormentas repentinas cuyo oleaje suena como llanto infantil.
+  - **Océano Calisis (sur):** apacible y poco transitado, salpicado de miles de islotes imposibles de cartografiar.
+  - **Mar Oriental (Varja):** tranquilo salvo tormentas primaverales; alberga los mayores bancos de pesca de Gaïa.
+  - **Mar Blanco (sur entre continentes):** famoso por huracanes y tifones imprevisibles en verano.
+  - **Mar Interior (centro):** el más transitado por el comercio; en su centro yace la isla tormentosa de [[tol-rauko|Tol Rauko]].
+  - **Mar de Guren (o Carmesí):** calmado, bautizado por su tono en el atardecer.
+  - **Mar del Norte (noroeste):** frío y plagado de icebergs nocturnos; lo surcan sobre todo *dakkares* y *karfis* nórdicos.
+- **Etnias humanas (`pp. 008–009`):** la Universidad de Lucrecio cataloga más de `200` etnias solo en el Viejo Continente y las agrupa en grandes troncos arquetípicos *(el texto introductorio menciona nueve, pero enumera **diez** incluyendo Celsus)*:
+  - **Asher:** mayoría central; esbeltos, ojos marrones/grises y pelo oscuro.
+  - **Aion:** segundo grupo imperial; más altos, facciones finas, pelo y ojos claros (supuestos herederos de Sólomon).
+  - **Tayahar:** mayoría de Al-Enneth y parte de Dwänholf; piel oscura bruñida como metal y pelo castaño/negro.
+  - **Zínner:** pueblos nómadas del norte y centro (incluye *Les Zigeuner*, aunque abarca más grupos).
+  - **Ryuan:** pueblo de Varja y *Phaion Eien Seimon*; baja estatura, ojos almendrados, piel dorada y pelo negro; muy poco mezclado.
+  - **Norne (Casta de Holst):** norte y Pico del Mundo; corpulentos, piel pálida, pelo rubio/pelirrojo.
+  - **Vildian:** franja entre Al-Enneth y el núcleo imperial; estatura media, fornidos y piel ligeramente morena.
+  - **Daevar:** minoritarios (sobre todo Togarini); piel muy morena, pelo completamente blanco y ojos oscuros; posible rama distinta de Sólomon.
+  - **Kwa:** tronco de más de cien grupos del sureste; los más altos del mundo, piel y pelo completamente negros.
+  - **Celsus:** bosques de Alberia; piel pálida, pelo/ojos claros y constitución robusta; llegados hace más de `1.500` años de un continente perdido. *(Para razas no humanas y Nephilim ocultos, ver [[razas-y-nephilim|Razas y Nephilim]].)*
+
+## Gobierno, sociedad, viajes y lenguas
+
+- **Modelos de gobierno (`p. 009`):** durante siete siglos el Sacro Imperio supervisó la política global mediante el **[[el-alto-senado-de-abel|Alto Senado]]** y los cuatro **[[los-senores-de-la-guerra|Señores de la Guerra]]**. Hoy coexisten tres esquemas: monarquías/principados con alta nobleza (mayoritarios, incluso tras la fragmentación), **gobiernos consensuados** (élite como [[gabriel|Gabriel]] o voto popular como [[ilmora|Ilmora]]) y modelos singulares (como la corporación mercantil de [[phaion-eien-seimon|Phaion]] o [[baho|Baho]]).
+- **Alta burguesía y nobleza (`p. 009`):** bajo la alta nobleza (casas emparentadas con monarcas) y la baja nobleza ha emergido una clase mercantil muy poderosa —llamada **«gentiles»** en Gabriel— que en algunos países controla la economía o desplaza a la aristocracia.
+- **Viajes y transporte (`p. 014`):** más de medio centenar de grandes calzadas imperiales, compañías de caravanas, transporte fluvial y flotas comerciales o barcos libres (más rápidos y discretos, aunque caros y sin escolta). La mayor innovación son las **cuatro líneas aéreas de zepelines de [[lucrecio|Lucrecio]]** (cuestionadas por algunos tras el reciente accidente de *La Dama*).
+- **Lenguas y leyes (`pp. 014–016`):** el *Trivium* y Lucrecio clasifican alrededor de **medio centenar de idiomas de uso común** (`13` oficiales, además de decenas de dialectos); el **Latín** predomina como lengua imperial, junto a hablas regionales como el *jashú* (Al-Enneth), las dos vertientes del *yamato* (Varja) o el *arkes*. La ley aplica un **impuesto histórico del `70 %` sobre armas** instaurado por *Lázaro Giovanni* (rebajado o ignorado tras `988` en países libres, *Goldar* o *Dwänholf*; ver [[raices-culturales-y-economia|Economía y Fondos]]).
 - **Religiones (`pp. 250–265`):** **Cristianismo** (fe de Abel, predominante), **Lillium** (Alberia y tradiciones élficas), **Shukyokami** (Varja), **Aityr** (norte) y **Enneath** (*zafir* en Kushistán, *mular* en Estigia/Salazar).
 
 :::author-faq{id="faq-cul-magia-cotidiana"}:::
