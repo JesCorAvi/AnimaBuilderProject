@@ -1,31 +1,39 @@
 ---
 slug: baculo-de-magi-a-destructora
 title: "Báculo de Magia Destructora"
-aliases: ["Báculo de Magia Destructora"]
+aliases: ["Báculo de Magia Destructora", "Báculo de Yehudah"]
 namespace: lore
 category: reliquias
 bookTheme: arcana
 coverage: completo
-priority: 47
-tldr: "Báculo de un antiguo dirigente del Imperio de Yehudah y luego de un Azathoth de la Orden, diseñado mediante sacrificios para potenciar la magia destructiva."
+priority: 54
+tldr: "Bastón de bronce creado en Yehudah con cientos de sacrificios y portado luego por un Azathoth (Nivel de Poder 3, Fábula 180/240/280): +10 ACT y PM ofensiva (no Esencia/Creación), 1.000 Zeón, +2 POD/+40 daño en Magia Natural o +1 grado en Destrucción."
 infobox:
-  tipo: "Artefacto Mayor"
-  subsistema: "Artefactos Mayores"
+  tipo: "Artefacto mayor (báculo ofensivo)"
+  subsistema: "Artefactos"
   libroPrincipal:
     book: "Prometheus Exxet"
     pages: "75"
     section: "Artefactos Mayores"
-  terminosClave: ["Artefacto Mayor", "Artefactos", "Prometheus"]
+  terminosClave: ["Nivel de Poder 3", "Yehudah", "Destrucción", "1.000 Zeón"]
 references:
   - book: "Prometheus Exxet"
     pages: "75"
-    section: "Artefactos Mayores"
+    section: "Báculo de Magia Destructora"
 status: revisado
-lot: G4
+lot: E5B
 ---
 
-**Báculo de Magia Destructora** es un objeto singular clasificado como **Artefacto Mayor** en *Prometheus Exxet* (p. 75).
+El **Báculo de Magia Destructora** es un bastón de bronce coronado por un cristal que perteneció a un dirigente del Imperio de **Yehudah** y más tarde a un **Azathoth** de la Orden (*Prometheus Exxet*, p. 75). Forjado mediante el sacrificio involuntario de cientos de personas, su cristal resplandece con luz azulada y revela un ojo demoníaco al canalizar gran energía.
 
-Báculo de un antiguo dirigente del Imperio de Yehudah y luego de un Azathoth de la Orden, diseñado mediante sacrificios para potenciar la magia destructiva.
+## Propiedades y reglas
+| Parámetro | Valor |
+| --- | --- |
+| **Nivel de Poder** | `3` |
+| **Fábula** | `180 / 240 / 280` |
+| **Potenciador Sobrenatural** *(Noción 2)* | **`+10` al `ACT` y a la Proyección Mágica ofensiva** (inaplicable a conjuros de *Esencia* o *Creación*). |
+| **Resistencia** | Calidad **`+10`** para calcular Presencia y Resistencia del báculo. |
+| **Comunión con la Destrucción** *(Noción 2)* | Con [[teoremas-magicos|Magia Natural]]: **`+2` a controles de `POD`** y **`+40` al daño base** de conjuros ofensivos. Con la vía **Destrucción**: lanza el conjuro **un grado por encima** de su potencial. |
+| **Contenedor de Zeón** *(Noción 1)* | Almacena hasta **`1.000` puntos de Zeon**. |
 
-Para su valoración en campaña, reglas de Presencia, Noción de Uso, posibles maldiciones o comercio clandestino, consulta [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]], [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[orden-de-yehudah|La Orden de Yehudah]].
+Véase [[vias-de-magia-y-subvias|Vías y Subvías de Magia]].
