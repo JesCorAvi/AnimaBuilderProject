@@ -1,7 +1,7 @@
 ---
 slug: fundamentos-del-ki
 title: Fundamentos del Ki
-aliases: [Ki, CM, Conocimiento Marcial, Acumulación de Ki, Reserva Unificada, Reserva de Ki, Unificación de Ki, Recuperación de Ki, Aura, Colores de aura, Seres sin alma]
+aliases: [Ki, CM, Conocimiento Marcial, Acumulación de Ki, Reserva Unificada, Reserva de Ki, Unificación de Ki, Recuperación de Ki, Colores de aura]
 namespace: reglas
 category: ki
 bookTheme: dominus

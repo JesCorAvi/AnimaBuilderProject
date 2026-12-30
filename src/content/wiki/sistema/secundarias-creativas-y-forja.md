@@ -1,7 +1,7 @@
 ---
 slug: secundarias-creativas-y-forja
 title: Secundarias Creativas y Forja
-aliases: [Creativas, Arte, Baile, Forja, Música, Trucos de manos, Caligrafía Ritual, Tabla 21, Tabla 22, Materiales de forja, Piedra, Bronce, Acero Negro, Elektra, Malebolgia, Metal Estelar]
+aliases: [Creativas, Arte, Baile, Forja, Música, Trucos de manos, Tabla 21, Tabla 22, Materiales de forja, Piedra, Bronce]
 namespace: reglas
 category: sistema
 bookTheme: core

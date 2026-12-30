@@ -1,7 +1,7 @@
 ---
 slug: combate-con-artefactos-y-tecnomagia
 title: Combate Sobrenatural y Notas de Tecnomagia
-aliases: [Combate sobrenatural, Tablas de combate sobrenatural, Técnica característica, Técnica mayor, Tecnomagia, Logias, Logias perdidas, Ciencia, Cristales psíquicos, Atrapar, Controlar a distancia, Ataque a distancia, Movimiento acelerado, Refuerzo físico, Escudo protector, Prometheus Tabla 16, Prometheus Tabla 17, Prometheus Tabla 18, Prometheus Tabla 19]
+aliases: [Combate sobrenatural, Tablas de combate sobrenatural, Técnica característica, Técnica mayor, Cristales psíquicos, Atrapar, Controlar a distancia, Ataque a distancia, Movimiento acelerado, Refuerzo físico, Escudo protector, Prometheus Tabla 16, Prometheus Tabla 17, Prometheus Tabla 18, Prometheus Tabla 19]
 namespace: reglas
 category: combate
 bookTheme: arcana

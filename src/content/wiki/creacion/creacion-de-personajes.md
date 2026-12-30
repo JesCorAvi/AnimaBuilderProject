@@ -1,7 +1,7 @@
 ---
 slug: creacion-de-personajes
 title: Creación de Personajes
-aliases: [Crear personaje, PD, PDs, Puntos de Desarrollo, Nivel 0, Nivel 1, Límites de PD, Checklist ficha, Pasos de creación]
+aliases: [Crear personaje, PD, PDs, Puntos de Desarrollo, Nivel 1, Límites de PD, Checklist ficha, Pasos de creación]
 namespace: reglas
 category: creacion
 bookTheme: core

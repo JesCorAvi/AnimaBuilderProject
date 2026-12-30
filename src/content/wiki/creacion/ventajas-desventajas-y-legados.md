@@ -1,7 +1,7 @@
 ---
 slug: ventajas-desventajas-y-legados
 title: Ventajas, Desventajas y Legados de Sangre
-aliases: [PC, PCs, Puntos de Creación, Ventajas, Desventajas, Don, Don Incompleto, Sentidos Agudos, Aprendizaje Innato, Apto en una materia]
+aliases: [PC, PCs, Puntos de Creación, Ventajas, Desventajas, Don Incompleto, Sentidos Agudos, Aprendizaje Innato, Apto en una materia]
 namespace: reglas
 category: creacion
 bookTheme: dominus

@@ -1,7 +1,7 @@
 ---
 slug: raices-culturales-y-economia
 title: Raíces Culturales y Economía
-aliases: [Raíces culturales, Economía, Dinero, Monedas, MO, MP, MC, Oro, Plata, Cobre, Fondos iniciales, Disponibilidad, Clase social, Impuesto sobre armas]
+aliases: [Raíces culturales, Economía, Dinero, Monedas, MO, MP, MC, Oro, Plata, Cobre, Fondos iniciales, Disponibilidad, Clase social]
 namespace: reglas
 category: creacion
 bookTheme: elan

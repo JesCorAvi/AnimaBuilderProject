@@ -1,7 +1,7 @@
 ---
 slug: caracteristicas-y-resistencias
 title: Características, Presencia y Resistencias
-aliases: [Características, AGI, CON, DES, FUE, INT, PER, POD, VOL, Resistencias, RF, RM, RP, RE, RV, Presencia, Presencia base, Apariencia, Tamaño, Regla del 10]
+aliases: [Características, AGI, CON, DES, FUE, INT, PER, POD, VOL, Resistencias, RF, RM, RP, RE, RV, Presencia, Presencia base]
 namespace: reglas
 category: creacion
 bookTheme: core

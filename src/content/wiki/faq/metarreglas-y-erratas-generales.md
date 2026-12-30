@@ -1,7 +1,7 @@
 ---
 slug: metarreglas-y-erratas-generales
 title: Metarreglas, Índice de Fuentes y Erratas Generales
-aliases: [FAQ, FAQ Autor, Erratas, Fe de erratas, Metarreglas, Compilación de los Foros, El Círculo de Bardos, Complemento Web, Contradicciones, Regla del 10]
+aliases: [FAQ, FAQ Autor, Erratas, Fe de erratas, Metarreglas, Contradicciones]
 namespace: reglas
 category: faq
 bookTheme: core

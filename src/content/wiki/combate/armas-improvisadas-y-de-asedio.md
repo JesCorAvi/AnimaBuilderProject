@@ -1,7 +1,7 @@
 ---
 slug: armas-improvisadas-y-de-asedio
 title: Armas Improvisadas, Especiales y de Asedio
-aliases: [Armas de asedio, Balista, Balista ligera, Balista pesada, Cañón, Tabla 36, Armas improvisadas, Armas enormes, Armas gigantes, Pólvora, Arcabuz, Pistola de mecha, Reglas especiales de armas]
+aliases: [Armas de asedio, Balista, Balista ligera, Balista pesada, Cañón, Tabla 36, Armas improvisadas, Armas enormes, Armas gigantes, Reglas especiales de armas]
 namespace: reglas
 category: combate
 bookTheme: core

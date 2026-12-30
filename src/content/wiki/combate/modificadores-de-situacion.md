@@ -1,7 +1,7 @@
 ---
 slug: modificadores-de-situacion
 title: Modificadores de Situación
-aliases: [Situaciones especiales, Flanco, Espalda, Posición superior, Espacio reducido, Amenazado, Levitando, Vuelo, Desenfundar, Enemigo pequeño, Tabla 43]
+aliases: [Situaciones especiales, Flanco, Espalda, Posición superior, Espacio reducido, Amenazado, Vuelo, Desenfundar, Tabla 43]
 namespace: reglas
 category: combate
 bookTheme: core

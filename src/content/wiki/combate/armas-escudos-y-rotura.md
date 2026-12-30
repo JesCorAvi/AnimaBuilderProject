@@ -1,7 +1,7 @@
 ---
 slug: armas-escudos-y-rotura
 title: Armas, Escudos y Rotura
-aliases: [Escudos, Rodela, Escudo corporal, Dos armas, Ambidiestría, Entereza, Rotura, Calidad de armas, Armas enormes, Parada sin armas, Penalizador por arma]
+aliases: [Entereza, Rotura, Calidad de armas, Parada sin armas, Penalizador por arma]
 namespace: reglas
 category: combate
 bookTheme: core

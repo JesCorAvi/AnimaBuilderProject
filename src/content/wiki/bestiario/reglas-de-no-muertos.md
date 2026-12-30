@@ -1,7 +1,7 @@
 ---
 slug: reglas-de-no-muertos
 title: Reglas de No-Muertos (Animados y Espectros)
-aliases: [No muertos, No-muertos, Cuerpos animados, Espectros, Cuerpo espectral, Zombis reglas]
+aliases: [No muertos, No-muertos, Cuerpos animados, Cuerpo espectral, Zombis reglas]
 namespace: reglas
 category: bestiario
 bookTheme: core

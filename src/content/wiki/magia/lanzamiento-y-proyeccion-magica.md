@@ -1,7 +1,7 @@
 ---
 slug: lanzamiento-y-proyeccion-magica
 title: Lanzamiento y Proyección Mágica
-aliases: [PM, Proyección Mágica, Desequilibrio ofensivo, Choque de conjuros, Choque de descargas, Acumular magia pura, Preparar conjuro, Daño acumulando, Pifia mágica, Grados de conjuro]
+aliases: [PM, Proyección Mágica, Desequilibrio ofensivo, Acumular magia pura, Preparar conjuro, Daño acumulando, Pifia mágica, Grados de conjuro]
 namespace: reglas
 category: magia
 bookTheme: arcana

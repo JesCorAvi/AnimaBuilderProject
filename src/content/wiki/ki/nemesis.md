@@ -1,7 +1,7 @@
 ---
 slug: nemesis
 title: Némesis y el Vacío
-aliases: [Némesis, Uso del Némesis, Armadura de vacío, Noht, Anulación de Ki, Anulación de magia, Anulación de matrices, Anulación de lazos, Extrusión de vacío, Forma de vacío, Cuerpo de vacío, Esencia de vacío, Uno con la nada, Sin esencia, Aura de vacío, Indetección, Inhumanidad Némesis, Zen Némesis]
+aliases: [Némesis, Uso del Némesis, Armadura de vacío, Noht, Extrusión de vacío, Forma de vacío, Cuerpo de vacío, Esencia de vacío, Uno con la nada, Sin esencia, Aura de vacío, Indetección, Inhumanidad Némesis, Zen Némesis]
 namespace: reglas
 category: ki
 bookTheme: dominus

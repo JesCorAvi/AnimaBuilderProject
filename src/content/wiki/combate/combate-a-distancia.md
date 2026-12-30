@@ -1,7 +1,7 @@
 ---
 slug: combate-a-distancia
 title: Combate a Distancia y Proyectiles
-aliases: [Proyectiles, Arco, Ballesta, Lanzamiento, Recarga, Cadencia de fuego, CF, Cobertura, Bocajarro, Disparos paralelos, Lluvia de proyectiles]
+aliases: [Proyectiles, Arco, Ballesta, Lanzamiento, Cobertura, Bocajarro, Disparos paralelos]
 namespace: reglas
 category: combate
 bookTheme: core

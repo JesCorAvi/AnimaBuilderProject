@@ -1,7 +1,7 @@
 ---
 slug: ventajas-de-arcana-y-dominus
 title: Ventajas de Arcana Exxet y Dominus Exxet
-aliases: [Versatibilidad Metamágica, Hechicero Nato, Aprendizaje Mágico Gradual, Esencia Sheele, Familiar ventaja, Convocador de Masas, Acumulación Plena, Aprendizaje Marcial, Ki Imperceptible, Poder Innato, Técnicas Desvinculadas, Acumulación de Ki Incrementada, Percepción del Ki, Límite Dual, Inutilidad Gestual, Sellos Magistrales, Invocadores, Múltiplos de Regeneración Zeónica]
+aliases: [Versatibilidad Metamágica, Hechicero Nato, Aprendizaje Mágico Gradual, Esencia Sheele, Familiar ventaja, Acumulación Plena, Ki Imperceptible, Técnicas Desvinculadas, Acumulación de Ki Incrementada, Percepción del Ki, Límite Dual, Inutilidad Gestual, Sellos Magistrales, Invocadores, Múltiplos de Regeneración Zeónica]
 namespace: reglas
 category: creacion
 bookTheme: dominus

@@ -1,7 +1,7 @@
 ---
 slug: poderes-y-capacidades-de-monstruo
 title: Poderes y Capacidades de Monstruo
-aliases: [Poderes de monstruo, Habilidades esenciales, Exención física, Ataque independiente, Imparable, Reflejar ataques, Reducción de daño, Inmunidad crítica, Existencia compacta, Espacio cerrado, Barreras existenciales, Daño existencial, Desventajas de criatura]
+aliases: [Poderes de monstruo, Habilidades esenciales, Exención física, Ataque independiente, Reducción de daño, Desventajas de criatura]
 namespace: reglas
 category: bestiario
 bookTheme: core

@@ -1,7 +1,7 @@
 ---
 slug: entre-la-vida-y-la-muerte
 title: Entre la Vida y la Muerte
-aliases: [Desangrarse, Hemorragia, Muerte, Estabilizar, RF 120, El llamamiento, PV negativos]
+aliases: [Desangrarse, Muerte, RF 120, El llamamiento, PV negativos]
 namespace: reglas
 category: sistema
 bookTheme: core

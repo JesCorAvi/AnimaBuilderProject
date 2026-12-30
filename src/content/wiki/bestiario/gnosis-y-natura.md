@@ -1,7 +1,7 @@
 ---
 slug: gnosis-y-natura
 title: Gnosis y Natura
-aliases: [Gnosis, Natura, Escala de Gnosis, Auspice, Áuspice, Avatar, Inmortalidad, Caminar entre mundos, Percepción expandida, Presencia sobrenatural]
+aliases: [Gnosis, Natura, Escala de Gnosis, Auspice, Áuspice, Avatar, Inmortalidad, Caminar entre mundos, Presencia sobrenatural]
 namespace: reglas
 category: bestiario
 bookTheme: elan

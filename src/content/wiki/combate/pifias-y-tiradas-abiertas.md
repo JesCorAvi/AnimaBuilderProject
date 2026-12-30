@@ -1,7 +1,7 @@
 ---
 slug: pifias-y-tiradas-abiertas
 title: Pifias y Tiradas Abiertas
-aliases: [Pifia, Tirada Abierta, Maestría, Fumble, Pifia en turno, Pifia en defensa, Pifia en ataque, Control de característica]
+aliases: [Pifia, Tirada Abierta, Fumble, Pifia en defensa, Pifia en ataque]
 namespace: reglas
 category: combate
 bookTheme: core

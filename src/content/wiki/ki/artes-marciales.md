@@ -1,7 +1,7 @@
 ---
 slug: artes-marciales
 title: Artes Marciales
-aliases: [AM, Arte Marcial, Artes Marciales Básicas, Artes Marciales Avanzadas, Combate desarmado, Tao, Shotokan, Aikido, Kung Fu, Kempo, Tae Kwon Do, Dumah, Godhand, Selene]
+aliases: [AM, Arte Marcial, Artes Marciales Básicas, Artes Marciales Avanzadas, Combate desarmado, Tao, Shotokan, Aikido, Kung Fu, Kempo, Tae Kwon Do, Dumah, Godhand]
 namespace: reglas
 category: ki
 bookTheme: dominus

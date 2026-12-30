@@ -1,7 +1,7 @@
 ---
 slug: elan-y-dones
 title: Elan, Beryls, Shajads y Dones
-aliases: [Elan, Beryl, Beryls, Shajad, Shajads, Dones, Sincronización, Mikael, Zemial, Uriel, Jedah, Gabriel, Noah, Rafael, Erebus, Azrael, Abbadon, Barakiel, Eriol, Edamiel, Meseguis]
+aliases: [Elan, Beryls, Shajads, Dones, Sincronización, Mikael, Zemial, Uriel, Jedah, Gabriel, Rafael, Erebus, Azrael, Abbadon, Barakiel, Eriol, Edamiel, Meseguis]
 namespace: reglas
 category: magia
 bookTheme: elan

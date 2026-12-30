@@ -1,7 +1,7 @@
 ---
 slug: ataque-y-defensa
 title: Ataque y Defensa
-aliases: [HA, HD, HP, HE, Parada, Esquiva, Contraataque, Acción Respuesta, Ataques adicionales, Defensas adicionales, Puesto a la defensiva]
+aliases: [HA, HD, HP, HE, Parada, Esquiva, Contraataque, Acción Respuesta, Puesto a la defensiva]
 namespace: reglas
 category: combate
 bookTheme: core

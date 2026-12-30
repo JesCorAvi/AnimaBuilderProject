@@ -1,7 +1,7 @@
 ---
 slug: accidentes-venenos-y-enfermedades
 title: Accidentes, Venenos y Enfermedades
-aliases: [Caída, Caídas, Asfixia, Ahogamiento, Falta de aire, Trampas, Veneno, Venenos, Antídotos, Enfermedad, Enfermedades, Fuego, En llamas, Prendido, Ardiendo, Calcinado, Electricidad, Frío extremo, Edad]
+aliases: []
 namespace: reglas
 category: sistema
 bookTheme: core

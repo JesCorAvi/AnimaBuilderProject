@@ -1,7 +1,7 @@
 ---
 slug: vias-de-magia-y-subvias
 title: Vías de Magia y Sub-vías
-aliases: [Vías, Vía opuesta, Vías opuestas, Sub-vía, Sub-vías, Libre Acceso, LA, Luz, Oscuridad, Creación, Destrucción, Fuego, Agua, Tierra, Aire, Esencia, Ilusión, Nigromancia]
+aliases: [Vías, Vía opuesta, Vías opuestas, Sub-vía, Sub-vías, Libre Acceso, LA, Luz, Destrucción, Agua, Tierra, Ilusión, Nigromancia]
 namespace: reglas
 category: magia
 bookTheme: arcana

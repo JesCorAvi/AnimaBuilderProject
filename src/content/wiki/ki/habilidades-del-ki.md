@@ -1,7 +1,7 @@
 ---
 slug: habilidades-del-ki
 title: Habilidades del Ki
-aliases: [Uso del Ki, Control del Ki, Extrusión de aura, Extrusión de presencia, Extensión del aura, Armadura de energía, Eliminación de peso, Levitación, Vuelo Ki, Movimiento de objetos, Detección del Ki, Ocultación del Ki, Erudición, Curación por Ki, Transmisión de Ki, Inhumanidad Ki, Zen Ki, Multiplicación de cuerpos, Imitación de Técnicas, Control de la edad]
+aliases: [Uso del Ki, Control del Ki, Extrusión de aura, Extrusión de presencia, Extensión del aura, Armadura de energía, Eliminación de peso, Levitación, Vuelo Ki, Movimiento de objetos, Erudición, Curación por Ki, Transmisión de Ki, Inhumanidad Ki, Zen Ki, Imitación de Técnicas, Control de la edad]
 namespace: reglas
 category: ki
 bookTheme: dominus

@@ -1,7 +1,7 @@
 ---
 slug: fe-de-erratas-dominus-exxet
 title: Fe de Erratas de Dominus Exxet
-aliases: [Erratas Dominus Exxet, Fe de erratas Dominus, Armas imposibles tamaños, Sellos del Dragón 95 CM, Gunslinger errata, Control técnica Ki, Cambio Superior]
+aliases: [Erratas Dominus Exxet, Fe de erratas Dominus, Armas imposibles tamaños, Sellos del Dragón 95 CM, Gunslinger errata, Control técnica Ki]
 namespace: reglas
 category: faq
 bookTheme: dominus

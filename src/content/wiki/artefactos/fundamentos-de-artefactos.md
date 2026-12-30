@@ -1,7 +1,7 @@
 ---
 slug: fundamentos-de-artefactos
 title: Fundamentos de Artefactos Sobrenaturales
-aliases: [Artefacto, Artefactos, Objeto mágico, Objetos mágicos, Prometheus, Prometheum, Ventaja Artefacto, Niveles de artefacto, Objeto vinculado, Armas elementales, Fábula, Análisis sobrenatural, Noción de uso, Afinidad de uso, Capas de armadura]
+aliases: [Artefacto, Artefactos, Objeto mágico, Objetos mágicos, Prometheus, Prometheum, Ventaja Artefacto, Niveles de artefacto, Objeto vinculado]
 namespace: reglas
 category: artefactos
 bookTheme: core

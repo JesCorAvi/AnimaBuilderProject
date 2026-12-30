@@ -1,7 +1,7 @@
 ---
 slug: labor-del-director-y-reglas-especiales
 title: Labor del Director y Reglas Especiales
-aliases: [Labor del Director, DJ, Director de Juego, Bonos especiales, Idiomas por INT, Tamaño adulto, Diferencia FUE y CON]
+aliases: [Labor del Director, DJ, Director de Juego, Bonos especiales, Idiomas por INT, Diferencia FUE y CON]
 namespace: reglas
 category: direccion
 bookTheme: core

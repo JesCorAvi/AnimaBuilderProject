@@ -1,7 +1,7 @@
 ---
 slug: razas-y-nephilim
 title: Razas y Nephilim
-aliases: [Raza, Nephilim, Almas perdidas, Sylvain, Jayán, D'Anjayni, Ebudan, Daimah, Duk'zarist, Tuan Dalyr, Turak, Ajuste de nivel, Modificador de nivel]
+aliases: [Raza, Nephilim, Almas perdidas, Sylvain, Jayán, D'Anjayni, Ebudan, Daimah, Duk'zarist, Turak, Ajuste de nivel, Modificador de nivel]
 namespace: reglas
 category: creacion
 bookTheme: elan

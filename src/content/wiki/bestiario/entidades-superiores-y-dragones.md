@@ -1,7 +1,7 @@
 ---
 slug: entidades-superiores-y-dragones
 title: Entidades Superiores, Dragones y Grandes Potencias
-aliases: [Dragón, Dragones, Dragón de C'iel, Dragón de Gaira, Aeon, Aeones, Eón, Eones, Rudraskha, Señor de las Pesadillas, Señores de Pesadilla, Dementia, Beryl, Shajad, Omega, Lucifer, Ergo Mundus, Mensajeros, Seraphim Potestas]
+aliases: [Dragón, Dragones, Dragón de C'iel, Dragón de Gaira, Aeon, Eón, Eones, Rudraskha, Señor de las Pesadillas, Señores de Pesadilla, Beryl, Shajad, Omega, Lucifer, Ergo Mundus, Mensajeros, Seraphim Potestas]
 namespace: reglas
 category: bestiario
 bookTheme: elan

@@ -1,7 +1,7 @@
 ---
 slug: creacion-de-seres-y-monstruos
 title: Creación de Seres y Monstruos
-aliases: [Creación de seres, Crear ser, Seres naturales, Seres entre mundos, Ánimas, No muertos, Seres construidos, Elementales, Metamorfismo, Tabla 84, Recuadro XVIII]
+aliases: [Creación de seres, Crear ser, Seres naturales, Seres entre mundos, Tabla 84, Recuadro XVIII]
 namespace: reglas
 category: bestiario
 bookTheme: core

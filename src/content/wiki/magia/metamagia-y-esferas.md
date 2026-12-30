@@ -1,7 +1,7 @@
 ---
 slug: metamagia-y-esferas
 title: Metamagia y Esferas (Arcana Shephirah)
-aliases: [Metamagia, Arcana Shephirah, Arcana Shepirah, Esferas metamágicas, Bellum Domini, Potestas Archanum, Esoteros Archanum, Cognos Archanum, Zeon Ilimitado, Doble Daño, Doble Conjuro, Bucle Existencial, Avatar]
+aliases: [Metamagia, Arcana Shephirah, Arcana Shepirah, Esferas metamágicas, Bellum Domini, Potestas Archanum, Esoteros Archanum, Cognos Archanum, Zeon Ilimitado, Doble Daño, Doble Conjuro, Bucle Existencial]
 namespace: reglas
 category: magia
 bookTheme: arcana

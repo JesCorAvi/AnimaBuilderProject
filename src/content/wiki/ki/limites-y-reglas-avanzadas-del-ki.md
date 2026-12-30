@@ -1,16 +1,16 @@
 ---
 slug: limites-y-reglas-avanzadas-del-ki
-title: Límites, Sellos de Invocación y Reglas Avanzadas
-aliases: [Límite, Límites, Mors, Cenobus, Caelum, Agon, Custodium, Cruor, Terminus, Sellos de Invocación, Invocación por Ki, Acumulación de proyectiles, Pantalla de proyectiles, Percepción expandida, Ventajas de Dominus]
+title: Límites del Ki y Ventajas de Dominus
+aliases: [Límite del Ki, Límites del Ki, Mors, Cenobus, Caelum, Agon, Custodium, Cruor, Terminus, Ventajas de Dominus]
 namespace: reglas
 category: ki
 bookTheme: dominus
 priority: 95
-tldr: "Dominus Exxet permite elegir un único Límite (permanente, solo seres naturales con Natura ≥10) para recuperar Ki en combate gastando CM. También introduce los Sellos de Invocación por Ki (Aire, Agua, Fuego, Metal, Tierra/Madera), las 7 ventajas exclusivas de Dominus y reglas avanzadas de combate y aprendizaje."
+tldr: "Dominus Exxet (p. 027) permite elegir un único Límite permanente (solo seres naturales con Natura ≥ 10) para recuperar Ki en combate gastando CM, y añade 7 ventajas exclusivas en p. 016. Para Sellos de Invocación por Ki y reglas avanzadas de combate, abre sus fichas dedicadas."
 tldrSteps:
-  - "Para Límites: comprobar Natura ≥10 (no Entre Mundos ni Espíritus), pagar CM y anotar el tope diario/por asalto."
-  - "Para Sellos de Invocación: comprar Sello Menor (30 CM, 5 Ki) y opcionalmente Mayor (60 CM, 15 Ki, vale como 5 Menores)."
-  - "Tirar 1d100 abierto contra 10 × (Nivel criatura − Nivel PJ), sumando +5/+25 por sello extra; si falla, consultar Tabla 25."
+  - "Comprobar Natura ≥ 10 (ni Seres Entre Mundos ni Espíritus pueden tomar un Límite)."
+  - "Pagar el coste en CM del Límite elegido y anotar su disparador y tope diario o por asalto."
+  - "Para las 7 ventajas exclusivas de Dominus Exxet, respetar la incompatibilidad entre Acumulación Plena y Acumulación Incrementada."
 quickTable:
   caption: Los 7 Límites oficiales de Dominus Exxet (p. 027)
   headers: [Límite, Coste CM, Disparador, Ki recuperado y tope]
@@ -23,25 +23,14 @@ quickTable:
     - ["Cruor (Sangre)", "10", "Sufrir un Crítico", "+10 Ki por Crítico"]
     - ["Terminus (Fin)", "10", "Pasar a PV negativos", "+30 Ki (1 vez/día)"]
 infobox:
-  tipo: Reglas avanzadas
+  tipo: Reglas avanzadas de Ki
   subsistema: Ki (Dominus Exxet)
   libroPrincipal:
     book: Dominus Exxet
-    pages: "008–016, 027, 106–107"
-    section: "Cap. II (Combate Avanzado), Límites y Cap. VIII (Sellos)"
-  terminosClave: [Límites, Sellos de Invocación, Acumulación de proyectiles, Ventajas Dominus]
-  formulasRapidas:
-    - etiqueta: Control Sellos Invocación
-      formula: "1d100 abierto ≥ max(0, (Nv_criatura - Nv_PJ) * 10)"
-    - etiqueta: Refuerzo por sello extra
-      formula: "Menor: +5 (5 Ki)  |  Mayor: +25 (15 Ki)"
+    pages: "016, 027"
+    section: "Cap. III: Ventajas de Dominus y Límites"
+  terminosClave: [Límites, Ventajas Dominus, Acumulación Plena]
 authorFaqs:
-  - id: faq-lim-erratas-dominus
-    question: "¿Qué erratas afectan a Combate Avanzado y Sellos en Dominus Exxet?"
-    summary: "1) Espalda + Ceguera parcial en Acciones Físicas es -90 (p. 9). 2) En dificultades de 4.º grado, 280 es Imposible y 320 es Inhumano (p. 11). 3) El Sello de Fuego rige sobre el Verano (p. 106)."
-    sourceRef: "Complemento Web Vol. 3, pp. 2–3 (Dominus Exxet pp. 9, 11, 106)"
-    sourceType: complemento
-    impact: errata
   - id: faq-lim-vul-dolor-ki
     question: "¿Los poderes del Ki o Elan que eliminan penalizadores suprimen por completo Vulnerable al dolor?"
     summary: "No. Nunca puedes eliminar completamente los efectos derivados de una desventaja de ese tipo."
@@ -56,45 +45,33 @@ authorFaqs:
     impact: matiza
 references:
   - book: Dominus Exxet
-    pages: "008–016, 027, 106–107"
-    section: "Cap. II, III (p. 16 y 27) y VIII (Tabla 25)"
-  - book: Complemento Web Vol. 3
-    pages: "2–3"
+    pages: "016, 027"
+    section: "Ventajas de Dominus y Límites"
   - book: Compilación de los Foros
     pages: "35"
   - book: El Círculo de Bardos
     pages: "19/06/2020"
 status: revisado
-lot: D
+lot: F1
 ---
 
 ## Ventajas exclusivas de Dominus Exxet (p. 016)
 
 - **Acumulación Plena (`2 PC`):** nunca divides tus acumulaciones por actuar o defenderte.
-- **Acumulación de Ki Incrementada (`1 / 2 PC`):** `+1` / `+2` a todas las acumulaciones si **solo** acumulas ese asalto (no combina con *Acumulación Plena*).
+- **Acumulación de Ki Incrementada (`1 / 2 PC`):** `+1` / `+2` a todas las acumulaciones si **solo** acumulas ese asalto (incompatible con *Acumulación Plena*).
 - **Aprendizaje Marcial (`1 PC`):** `+2 Grados` en la *Tabla 6*.
 - **Ki Imperceptible (`1 PC`) / Percepción del Ki (`1 PC`):** `+10` por nivel a *Ocultación* o *Detección del Ki*.
 - **Poder Innato (`1 PC`):** solo con *Reserva Unificada*, tu Ki inicial es `6 × Ki_base(POD)`.
-- **Técnicas Desvinculadas (`1 PC`):** omite el requisito de árbol `2 → 1`. *(Permite también llevar 2 Límites si se usa la ventaja correspondiente.)*
+- **Técnicas Desvinculadas (`1 PC`):** omite el requisito de árbol `2 → 1`.
 
-Ver [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]].
-
-## Sellos de Invocación por Ki (Dominus, pp. 106–107)
-
-Consulta las Tablas 25–27 completas y la referencia a *LQC* Apéndice II en **[[sellos-de-invocacion-por-ki|Sellos de Invocación por Ki]]**.
-
-Alternativa oriental a la [[convocacion-y-pactos|Convocatoria mística]] sin necesidad de *Convocar/Controlar/Atar/Desconvocar*. Existen **5 elementos**: *Aire* (primavera/este), *Agua* (invierno/norte), *Fuego* (verano/sur), *Metal* (otoño/oeste) y *Tierra/Madera* (cambio de estaciones/centro).
-
-- **Sello Menor:** `30 CM`, cuesta `5 Ki` genéricos activar. **Sello Mayor:** `60 CM` (exige Menor previo), cuesta `15 Ki` genéricos y equivale a **5 Menores**. Sin manos libres, tus acumulaciones se reducen a la mitad.
-- **Ejecución:** acción **activa** (turno `+20`). Debes declarar la criatura al iniciar la acumulación; cada turno que retrases activarla pierdes `1 Ki` por sello.
-- **Tabla 25 (Fracasos al invocar):** `0 a -20` pierde Ki de sellos; `-21 a -50` además rompe el pacto de sangre con la criatura; `-50 a -100` pierde `×2 Ki` y `½` Cansancio; `≤ -101` inconsciente y pierde todo el Ki.
-
-## Reglas avanzadas de combate (Dominus, Cap. 2)
-
-El Capítulo 2 de *Dominus Exxet* amplía el combate básico con **Percepción expandida**, **Acumulación de proyectiles** (ver *Tabla de Acumulación de Proyectiles* en [[modulos-y-tablas-de-combate|Módulos y Tablas de Combate]]), **Pantalla de proyectiles**, **Prever sorpresa**, **Maniobras maestras** e impactos sobre el entorno/terremotos. Ver también [[combate-a-distancia|Combate a Distancia]], [[modificadores-de-situacion|Modificadores de Situación]] y [[iniciativa|Iniciativa]].
-
-:::author-faq{id="faq-lim-erratas-dominus"}:::
 :::author-faq{id="faq-lim-vul-dolor-ki"}:::
 :::author-faq{id="faq-lim-ceguera-deteccion"}:::
+
+## Sub-sistemas avanzados en fichas dedicadas
+
+- **[[sellos-de-invocacion-por-ki|Sellos de Invocación por Ki]]** (*Dominus* pp. 106–107, *Tablas 25–27* y errata *Sello de Fuego*).
+- **[[modulos-y-tablas-de-combate|Módulos de Armas y Tablas de Combate]]** y **[[tablas-de-estilo-dominus|Tablas de Estilo de Dominus]]**.
+- **[[maniobras-avanzadas-y-maestras|Maniobras Avanzadas y Maestras]]** (*Acumulación/Pantalla de proyectiles* y entorno).
+- **[[combate-en-oscuridad-y-detecciones|Combate en Oscuridad y Detecciones]]** (*Percepción expandida* y errata `-90` de *Dominus* p. 9).
 
 Ver también [[fundamentos-del-ki|Fundamentos del Ki]], [[habilidades-del-ki|Habilidades del Ki]] y [[nemesis|Némesis]].

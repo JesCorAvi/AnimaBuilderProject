@@ -1,7 +1,7 @@
 ---
 slug: taxonomia-de-seres-sobrenaturales
 title: Taxonomía de Seres Sobrenaturales y Bestiario
-aliases: [Bestiario, Taxonomía, Elementales, Demonios, Jerarquías demoníacas, No muertos, Espectros, Balzak, Constructos, Arquetipos, Animales]
+aliases: [Bestiario, Taxonomía, Jerarquías demoníacas, Balzak]
 namespace: reglas
 category: bestiario
 bookTheme: elan

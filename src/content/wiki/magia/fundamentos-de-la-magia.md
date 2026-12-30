@@ -1,7 +1,7 @@
 ---
 slug: fundamentos-de-la-magia
 title: Fundamentos de la Magia
-aliases: [Don, El Don, Zeón, ACT, Nivel de Magia, NM, Regeneración zeónica, Valoración mágica, Contenedores, Amplificadores, Múltiplos de ACT]
+aliases: [El Don, Zeón, ACT, Nivel de Magia, NM, Regeneración zeónica, Amplificadores, Múltiplos de ACT]
 namespace: reglas
 category: magia
 bookTheme: arcana

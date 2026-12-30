@@ -1,7 +1,7 @@
 ---
 slug: criticos-y-localizaciones
 title: Críticos y Localizaciones
-aliases: [Crítico, Herida crítica, Nivel de crítico, Localización, Puntos vulnerables, Ataques apuntados, Hemorragia, Desangrarse]
+aliases: [Crítico, Herida crítica, Nivel de crítico, Localización, Ataques apuntados]
 namespace: reglas
 category: combate
 bookTheme: core

@@ -1,34 +1,34 @@
 ---
 slug: creacion-y-forja-de-artefactos
 title: Creación y Forja de Artefactos
-aliases: [Forja, Creación de artefactos, Contenedor, Presencia libre, Puntos de poder, PP de artefacto, Materia prima, Ritual de creación, Runas, Animismo, Debilidades de artefacto, Facetas sobrenaturales, Extinguible, Cargas de energía, Tatuaje mágico, Tatuajes]
+aliases: [Creación de artefactos, Contenedor, Presencia libre, Puntos de poder, PP de artefacto, Materia prima, Ritual de creación]
 namespace: reglas
 category: artefactos
 bookTheme: core
 priority: 97
-tldr: "Crear un artefacto sigue cinco pasos (Prometheus Exxet pp. 010–017): elegir contenedor (su Presencia base fija cuántos poderes caben; +40 si es exclusivo), reunir Puntos de Poder (PP niveles 1–5; bajar 1 nivel duplica cantidad), seleccionar poderes por Facetas (+10 PP/poder adicional en la misma Faceta), aplicar debilidades/Extinguible/Cargas y superar el Ritual de Creación (Ocultismo, Runas, Alquimia o Animismo)."
+tldr: "Crear un artefacto sigue cinco pasos (Prometheus Exxet pp. 010–017): elegir contenedor (Tabla 4), reunir Puntos de Poder (PP niveles 1–5), asignar poderes por Facetas (+10 PP/poder adicional), aplicar debilidades/cargas (en ficha dedicada) y superar el Ritual de Creación (Tablas 6–7)."
 tldrSteps:
-  - "Elegir contenedor (Tabla 4: poderes Nv 1–5 ocupan 10 / 15 / 25 / 60 / 100 de Presencia libre; +40 si fue creado exclusivamente para contener poderes, +20 si es afín)."
-  - "Reunir materia prima para obtener PP (Vidas, Gnosis, sacrificio de POD, Zeón ÷5 Extinguible, Objetos de poder o Componentes únicos)."
-  - "Asignar poderes respetando Facetas (+10 PP/poder extra de la misma Faceta) y posibles debilidades (mínimo ½ coste original)."
-  - "Superar el Ritual de Creación (Tabla 6) ajustado por tiempo, poderes adicionales, equipo y asistencia (Tabla 7); fallar remite a las Tablas 8–9."
+  - "Elegir contenedor (Tabla 4: poderes Nv 1–5 ocupan 10 / 15 / 25 / 60 / 100 de Presencia libre; +40 exclusivo, +20 afín)."
+  - "Reunir materia prima para PP (Vidas, Gnosis, sacrificio de POD, Zeón ÷ 5 Extinguible, Objetos o Componentes únicos)."
+  - "Asignar poderes por Facetas (+10 PP por poder adicional de la misma Faceta)."
+  - "Superar el Ritual de Creación (Tablas 6–7); fallos en Fracasos, Debilidades y Cargas."
 quickTable:
-  caption: "Contenedor (Tabla 4), Ritual de Creación (Tabla 6) y Cargas de Energía (Tabla 10)"
-  headers: [Nv. Poder, Pres. req., Ocult. / Runas / Alq. / Anim., Cargas (Zeón / Ki / CV / PV)]
+  caption: "Contenedor (Tabla 4) y Ritual de Creación (Tabla 6) — Prometheus Exxet pp. 010–016"
+  headers: [Nv. Poder, Pres. req., Ocultismo, Runas, Alquimia, Animismo]
   rows:
-    - ["Nivel 1", "10", "180 / 120 / 160 / 140", "10 / 1 / 1 / 1 PV"]
-    - ["Nivel 2", "15", "240 / 160 / 240 / 240", "30 / 3 / 2 / 5 PV"]
-    - ["Nivel 3", "25", "320 / 240 / 300 / 320", "60 / 6 / 4 / 15 PV"]
-    - ["Nivel 4", "60", "440 / 320 / 340 / 380", "150 / 15 / 8 / 50 PV"]
-    - ["Nivel 5", "100", "— / — / 440 / —", "250 / 25 / 12 / 150 PV"]
+    - ["Nivel 1", "10", "180", "120", "160", "140"]
+    - ["Nivel 2", "15", "240", "160", "240", "240"]
+    - ["Nivel 3", "25", "320", "240", "300", "320"]
+    - ["Nivel 4", "60", "440", "320", "340", "380"]
+    - ["Nivel 5", "100", "—", "—", "440", "—"]
 infobox:
   tipo: Reglas de creación
   subsistema: Artefactos (Prometheus Exxet)
   libroPrincipal:
     book: Prometheus Exxet
-    pages: "010–017"
-    section: "Capítulo II: Creación de Artefactos (Tablas 4–10)"
-  terminosClave: [Contenedor, PP, Facetas, Ritual de Creación, Runas, Alquimia, Animismo, Extinguible]
+    pages: "010–016"
+    section: "Capítulo II: Creación de Artefactos (Tablas 4–7)"
+  terminosClave: [Contenedor, PP, Ritual de Creación, Materia Prima, Tabla 4, Tabla 6, Tabla 7]
   formulasRapidas:
     - etiqueta: Bajar nivel de PP
       formula: "1 nivel abajo = ×2 PP  (nunca hacia arriba)"
@@ -63,44 +63,43 @@ authorFaqs:
     impact: errata
 references:
   - book: Prometheus Exxet
-    pages: "010–018"
-    section: "Cap. II: Contenedor, Materia Prima, Ritual, Debilidades y Facetas"
+    pages: "010–016"
+    section: "Cap. II: Contenedor, Materia Prima y Ritual (Tablas 4–7)"
   - book: Compilación de los Foros
     pages: "38"
   - book: El Círculo de Bardos
     pages: "2019; Parte II (2020)"
 status: revisado
-lot: E
+lot: F1
 ---
 
-## Contenedor, Presencia y Puntos de Poder (pp. 010–012)
+## Contenedor, Presencia y Puntos de Poder (pp. 010–014)
 
-- **Contenedor:** determina cuánta **Presencia base** está disponible (`Tabla 4`). Un objeto creado expresamente para contener magia gana **`+40` Presencia virtual**, y usar un contenedor afín (*p. 012*, p. ej. anillo para conjuros innatos o báculo para PM) suma **`+20`**. La **Presencia final** suma los costes de Presencia de todos los poderes (en calidad, queda la más alta), pero para [[convocacion-y-pactos|atar criaturas]] sigue contando la Presencia **base**.
-- **Tatuajes mágicos (`p. 012`):** Presencia base `20` (simple), `40` (complejo), `60` (obra maestra), `+20` (gran tamaño). Máximo poderes **Nv 3**, y todo poder **cuesta el doble de PP**.
-- **Materia prima (PP Nv 1–5):**
+- **Contenedor:** determina cuánta **Presencia base** está disponible (*Tabla 4*). Un objeto creado expresamente para contener magia gana **`+40` Presencia virtual**, y usar un contenedor afín (*p. 012*, p. ej. anillo para conjuros innatos o báculo para PM) suma **`+20`**. La **Presencia final** suma los costes de Presencia de todos los poderes, pero para [[convocacion-y-pactos|atar criaturas]] sigue contando la Presencia **base**.
+- **Materia prima (`PP Nv 1–5`):**
   - **Vidas (`p. 011`):** `2 × Presencia`. Nivel 1 base, `+1` nivel cada `5` de Gnosis sobre Natura (o sobre `15` en seres espirituales/entre mundos). Sacrificio **voluntario**: `+1` nivel adicional. El artífice que se sacrifica muere justo al concluir el ritual.
-  - **Poder (`p. 013`, solo con El Don):** `⌊Presencia ÷ Nivel⌋` (redondeado en múltiplos de 5 hacia abajo) por punto de `POD` sacrificado. Mínimo `POD` natural (*Tabla 5*): Nv 1 **`6+`**, Nv 2 **`8+`**, Nv 3 **`10+`**, Nv 4 **`14+`**, Nv 5 **`16+`**.
-  - **Zeón (`p. 013`):** `Zeón ÷ 5` en PP **Nv 1**, siempre con regla *Extinguible*.
-  - **Objetos de poder (`p. 013`):** dan **½ PP** del poder de mayor nivel o **los mismos PP un nivel por debajo**. Hasta Nv 2 se desmantelan; Nv 3+ se engarzan físicamente.
+  - **Poder (`p. 013`, solo con El Don):** `⌊Presencia ÷ Nivel⌋` (múltiplos de `5` hacia abajo) por punto de `POD` sacrificado. Mínimo `POD` natural (*Tabla 5*): Nv 1 **`6+`**, Nv 2 **`8+`**, Nv 3 **`10+`**, Nv 4 **`14+`**, Nv 5 **`16+`**.
+  - **Zeón (`p. 013`):** `Zeón ÷ 5` en PP **Nv 1**, siempre *Extinguible*.
+  - **Objetos de poder (`p. 013`):** dan **`½ PP`** del poder de mayor nivel o **todos los PP un nivel por debajo**. Hasta Nv 2 se desmantelan; Nv 3+ se engarzan físicamente.
   - **Componentes únicos (`p. 014`):** ver [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]].
 
 :::author-faq{id="faq-cre-pollos-sacrificio"}:::
 :::author-faq{id="faq-cre-orden-magus"}:::
 :::author-faq{id="faq-cre-armas-imp-forja"}:::
 
-## Ritual de Creación y especialidades (pp. 015–016)
+## Ritual de Creación (Tablas 6 y 7, pp. 015–016)
 
-Se toma como dificultad base el **poder de nivel más alto** (*Tabla 6*) y se suman los modificadores de *Tabla 7*:
+Toma la dificultad base del **poder de nivel más alto** (*Tabla 6*) y aplica *Tabla 7*:
 - **Tiempo:** `1 min -120`, `1 h -80`, `varias h -60`, `1 día -40`, `1 sem. +0`, `1 mes +20`, `6 meses +40`, `1 año +80`, `1 década +120`.
 - **Poderes adicionales:** `-10 / -20 / -30 / -40 / -50` por cada poder extra de Nv `1 / 2 / 3 / 4 / 5`.
 - **Equipamiento y ayuda:** sin equipo `-80`, básico `0`, intermedio `+20`, avanzado `+40`, superior `+80`; asistencia `+20`, experta `+40`, consorcio `+80`.
-- **Habilidades alternativas a Ocultismo:** **Runas**, **Alquimia** y **Animismo** (ver detalle y *Tatuajes* en [[runas-tatuajes-y-animismo|Runas, Tatuajes y Animismo]] y [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]]).
-- **Fracaso (*Tablas 8–9*):** `-1 a -20` *Fallo Intrínseco*, `-21 a -50` *Fracaso Menor*, `-50 a -100` *Fracaso Absoluto*, `-101 o menos` *Catástrofe* explosiva. Ver [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]] y [[objetos-malditos-y-lazos-animicos|Objetos Malditos]].
-
-## Facetas y Debilidades (pp. 017–033)
-
-Más de un poder de la misma **Faceta** encarece **`+10 PP` todos los poderes** de esa Faceta por cada adicional (ver [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]]). Los catálogos íntegros de PP se reparten en: [[facetas-ofensivas-y-defensivas|Calidad, Ofensiva y Defensiva]], [[facetas-magicas-psiquicas-y-de-conjuracion|Protección, Magia, Psíquicos y Conjuración]], [[facetas-de-mejora-y-domine|Mejoras y Domine]], [[faceta-esoterica-ego-y-portales|Esotérica, Ego y Portales]] y [[protesis-sobrenaturales|Prótesis Sobrenaturales]].
 
 :::author-faq{id="faq-cre-tecnica-prometheus-calidad"}:::
+
+## Fichas dedicadas (especialidades, fallos y Facetas PP)
+
+- **Especialidades:** [[runas-tatuajes-y-animismo|Runas, Tatuajes y Animismo]] · [[alquimia-pocimas-y-consumibles|Alquimia y Pócimas]].
+- **Fallos y debilidades:** [[fracasos-debilidades-y-cargas|Fracasos, Debilidades y Cargas]] (*Tablas 8–10*) · [[objetos-malditos-y-lazos-animicos|Objetos Malditos y Lazos Anímicos]].
+- **Catálogos de Facetas PP:** [[facetas-ofensivas-y-defensivas|Calidad, Ofensiva y Defensiva]] · [[facetas-magicas-psiquicas-y-de-conjuracion|Protección, Magia, Psíquicos y Conjuración]] · [[facetas-de-mejora-y-domine|Mejoras y Domine]] · [[faceta-esoterica-ego-y-portales|Esotérica, Ego y Portales]] · [[protesis-sobrenaturales|Prótesis Sobrenaturales]].
 
 Ver también [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[armas-escudos-y-rotura|Armas, Escudos y Rotura]].

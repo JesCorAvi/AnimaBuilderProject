@@ -1,7 +1,7 @@
 ---
 slug: cansancio-y-recuperacion
 title: Cansancio, Recuperación y Muerte
-aliases: [Cansancio, Fatiga, Agotamiento, Puntos de Vida, PV, Muerte, Entre la vida y la muerte, Regeneración, Curación, Necesidades físicas]
+aliases: [Cansancio, Fatiga, Agotamiento, Puntos de Vida, PV, Entre la vida y la muerte, Curación]
 namespace: reglas
 category: sistema
 bookTheme: core

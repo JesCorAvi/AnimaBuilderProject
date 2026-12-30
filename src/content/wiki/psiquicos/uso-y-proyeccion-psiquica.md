@@ -1,7 +1,7 @@
 ---
 slug: uso-y-proyeccion-psiquica
 title: Uso y Proyección Psíquica
-aliases: [PP, Proyección Psíquica, Fatiga psíquica, Fracaso psíquico, Pifia psíquica, Escudo psíquico, División de potencial, Shock psíquico, Coma psíquico, Poderes psíquicos en combate]
+aliases: [PP, Proyección Psíquica, Pifia psíquica, Escudo psíquico, División de potencial, Poderes psíquicos en combate]
 namespace: reglas
 category: psiquicos
 bookTheme: psychic

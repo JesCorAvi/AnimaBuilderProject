@@ -1,7 +1,7 @@
 ---
 slug: trasfondo-ventajas-y-desventajas-gaia
 title: Trasfondo, Ventajas y Desventajas de Gaïa
-aliases: [Ventajas de trasfondo, Desventajas de trasfondo, Santo ventaja, Paria, Deudas, Código de conducta, Secreto inconfesable, Ley, Comerciar, Conocimiento de las calles, Etiqueta, Táctica]
+aliases: [Ventajas de trasfondo, Desventajas de trasfondo, Santo ventaja, Paria, Deudas, Código de conducta, Secreto inconfesable, Ley, Comerciar]
 namespace: reglas
 category: direccion
 bookTheme: core

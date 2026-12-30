@@ -1,7 +1,7 @@
 ---
 slug: estados-alterados
 title: Estados Alterados
-aliases: [Estados, Penalizadores, Miedo, Terror, Dolor, Parálisis, Ceguera, Derribado, Sangrado, Negativo a toda acción, Bono a toda acción]
+aliases: [Estados, Penalizadores, Parálisis, Derribado, Sangrado, Negativo a toda acción, Bono a toda acción]
 namespace: reglas
 category: sistema
 bookTheme: core

@@ -1,7 +1,7 @@
 ---
 slug: secundarias-intelectuales
 title: Secundarias Intelectuales
-aliases: [Animales, Ciencia, Herbolaria, Historia, Memorizar, Navegación, Ocultismo, Tasación, Valoración mágica, Habilidades intelectuales]
+aliases: [Animales, Ciencia, Herbolaria, Historia, Memorizar, Navegación, Ocultismo, Tasación, Habilidades intelectuales]
 namespace: reglas
 category: sistema
 bookTheme: core

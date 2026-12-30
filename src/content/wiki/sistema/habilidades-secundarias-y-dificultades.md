@@ -1,7 +1,7 @@
 ---
 slug: habilidades-secundarias-y-dificultades
 title: Habilidades Secundarias y Dificultades
-aliases: [Dificultad, Dificultades, Secundarias, Sin entrenar, Rutinaria, Fácil, Media, Difícil, Muy difícil, Absurdo, Casi imposible, Imposible, Inhumano, Zen, Tabla 7, Especialización, Habilidades de conocimiento]
+aliases: [Dificultad, Dificultades, Secundarias, Sin entrenar, Rutinaria, Fácil, Media, Difícil, Muy difícil, Absurdo, Casi imposible, Imposible, Tabla 7, Especialización, Habilidades de conocimiento]
 namespace: reglas
 category: sistema
 bookTheme: core

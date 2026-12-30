@@ -1,7 +1,7 @@
 ---
 slug: legados-de-sangre
 title: Legados de Sangre
-aliases: [Legados, Sangre de Aeon, Sangre Antigua, Kagutsuchi, Boreas, Niflheim, Rudraksha, Ran, Toa, Phandemonium, Shephirah, Ojos de la Muerte, Ojos del Alma, Ojos del Destino, Tsukiyomi, Uroboros, Grandes Bestias, Sangre Eterna, Orochi, Devorador de Existencia, Esencia Venenosa, Armas Naturales, Sangre de los Muertos, Kami, El Dragón, Sangre Latente, Lim Sidhe]
+aliases: [Legados, Sangre de Aeon, Sangre Antigua, Boreas, Niflheim, Rudraksha, Ran, Toa, Phandemonium, Shephirah, Ojos de la Muerte, Ojos del Alma, Ojos del Destino, Tsukiyomi, Uroboros, Sangre Eterna, Orochi, Devorador de Existencia, Esencia Venenosa, Armas Naturales, Sangre de los Muertos, Kami, El Dragón, Sangre Latente, Lim Sidhe]
 namespace: reglas
 category: creacion
 bookTheme: dominus

@@ -1,7 +1,7 @@
 ---
 slug: tecnicas-de-dominio-del-ki
 title: Técnicas de Dominio en Combate
-aliases: [Técnica, Técnica de Dominio, Técnicas de Ki, Técnica improvisada, Técnicas improvisadas, Escuelas de Ki, Insuficiente CM, Aprendizaje de Ki, Reflejar ataque]
+aliases: [Técnica, Técnica de Dominio, Técnicas de Ki, Técnica improvisada, Técnicas improvisadas, Escuelas de Ki, Aprendizaje de Ki, Reflejar ataque]
 namespace: reglas
 category: ki
 bookTheme: dominus
