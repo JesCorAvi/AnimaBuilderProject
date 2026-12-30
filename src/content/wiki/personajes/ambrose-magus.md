@@ -8,6 +8,13 @@ bookTheme: arcana
 coverage: completo
 priority: 48
 tldr: "Archimago fundador de la Orden de Magus en Ilmora tras romper con el cónclave Azathoth de Yehudah. Murió en la Cuarta Guerra Secreta (Ergo Mundus, luchando junto a Gad Giovanni) y se convirtió en una de las Encarnaciones más recientes invocables en Arcana Exxet."
+quickTable:
+  caption: "Grados de afinidad de Ambrose Magus (Arcana Exxet p. 81)"
+  headers: ["Grado", "Nivel", "Dif. / Zeón", "PM / Turno", "Habilidades destacadas"]
+  rows:
+    - ["Menor", "4", "240 / 200", "140 / 80", "2 Magias/as., Místico 120"]
+    - ["Intermedia", "6", "260 / 350", "160 / 90", "Vuelo 8, Quebrar Magia/Matrices, Místico 180"]
+    - ["Real", "8", "280 / 500", "190 / 110", "3 Magias o 1 Mayor (Ola/Barrera 1.500), Místico 240"]
 infobox:
   tipo: "Archimago histórico / Encarnación"
   subsistema: "Orden de Magus / Arcana Exxet"
@@ -55,4 +62,4 @@ Aunque *Arcana Exxet* (p. 81) cita a *Joshiah Giovanni*, Carlos B. García aclar
   - **Intermedia (Nv 6, Dif 260, Zeon 350, PM 160, Turno 90):** *Vuelo de Brujo* (Tipo `8`), *Quebrar la Magia* (pasiva, anula conjuro ≤`50` Zeon), *Quebrar Matrices* (pasiva, anula poder psíquico ≤`140`), *Energizar* (`+10` toda acción y daña energía), *Potenciación Mística* (`+20` PM), *Místico (Intermedio)* (`180`).
   - **Real (Nv 8, Dif 280, Zeon 500, PM 190, Turno 110):** *Archimago (Real)* (3 *Magia* o 1 *Magia Mayor*/asalto): *Ola de Magia* (área `25 m`, daño `100` ENE, eq. `120` Zeon), *Barrera de Poder* (escudo `1.500` puntos, eq. `120` Zeon), *Místico (Real)* (`240`).
 
-Consulta [[orden-de-magus|Orden de Magus]], [[alexei-magus|Alexei Magus]] y [[convocacion-y-pactos|Convocación y Pactos]].
+Consulta [[encarnaciones|Encarnaciones (Tabla 12)]], [[orden-de-magus|Orden de Magus]], [[alexei-magus|Alexei Magus]] y [[convocacion-y-pactos|Convocación y Pactos]].
