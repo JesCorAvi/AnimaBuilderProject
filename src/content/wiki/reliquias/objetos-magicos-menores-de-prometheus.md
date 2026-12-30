@@ -24,7 +24,7 @@ references:
     pages: "118–119"
     section: "Apéndice I: Precios de Sol Negro"
 status: revisado
-lot: F4A
+lot: F4C
 ---
 
 Esta entrada indexa los **67 objetos mágicos menores e intermedios** recogidos en *Prometheus Exxet* (pp. 35–54 impresas; pp. 37–56 del PDF). Para sus reglas generales de uso, valoración y compra con [[sol-negro|Sol Negro]], consulta [[fundamentos-de-artefactos|Fundamentos de Artefactos]], [[precios-de-sol-negro-y-costes-de-poderes|Precios de Sol Negro]] y [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]].
@@ -89,26 +89,29 @@ Esta entrada indexa los **67 objetos mágicos menores e intermedios** recogidos 
 | [[argon|Argón]] | `2` | `180/240/280` · Pres `65` | Hacha `+5`, llamas, `+5 ACT`/`+10 Pot.`, Desarme | `3.500 MO` (`—`) |
 | [[brujula-de-uriel|Brújula de Uriel]] | `2` | `240/280/320` | Apunta a la libertad; `+25` Res. control | `7.500 MO` (`NA`) |
 
-## Artefactos Intermedios — Pendientes (pp. 48–54)
-- **Arachne** (*Prometheus Exxet*, p. 48)
-- **Syl´granai, Flechas Exterminadoras** (*Prometheus Exxet*, p. 48)
-- **Capa de Fase** (*Prometheus Exxet*, p. 48)
-- **Cadena Esclavo** (*Prometheus Exxet*, p. 49)
-- **Virotes Disruptores** (*Prometheus Exxet*, p. 49)
-- **Nullum Lusec** (*Prometheus Exxet*, p. 50)
-- **Campana de Hechicería** (*Prometheus Exxet*, p. 50)
-- **Las Manos del Brujo** (*Prometheus Exxet*, p. 50)
-- **Prenda de Seguridad** (*Prometheus Exxet*, p. 50)
-- **Cuentas de Brahma** (*Prometheus Exxet*, p. 51)
-- **Piel de Mantícora** (*Prometheus Exxet*, p. 51)
-- **Veritas** (*Prometheus Exxet*, p. 51)
-- **Reloj Astronómico de Belasarius** (*Prometheus Exxet*, p. 52)
-- **Feast** (*Prometheus Exxet*, p. 52)
-- **Botas de Luz** (*Prometheus Exxet*, p. 52)
-- **Nosphos y Sanguinius** (*Prometheus Exxet*, p. 53)
-- **Gemas de la Noche** (*Prometheus Exxet*, p. 53)
-- **Hexxen** (*Prometheus Exxet*, p. 53)
-- **Halum** (*Prometheus Exxet*, p. 53)
-- **Reloj de Chronos** (*Prometheus Exxet*, p. 54)
-- **Astilla Rastreadora** (*Prometheus Exxet*, p. 54)
-- **Pluma del Juramento** (*Prometheus Exxet*, p. 54)
+## Artefactos Intermedios — Parte 3 enlazada (pp. 48–54)
+
+| Objeto | Nv | Fábula / Presencia | Efecto rápido | Sol Negro |
+| --- | :---: | --- | --- | --- |
+| [[arachne|Arachne]] | `2` | `240/280/320` | Vestido: Fascinación RM `120`, `+40` soc., TA `5` | `2.100 MO` (`NA`) |
+| [[syl-granai-flechas-exterminadoras|Syl'granai, Flechas Exterminadoras]] | `2` | `120/140/180` · Pres `170` | Flechas `+5`, `+40 HA` y ENE vs blanco inscrito | `220 MO` (`—`) |
+| [[capa-de-fase|Capa de Fase]] | `2+` | `180/240/280` | Intangible a altura fija; duelo Pres. al salir | `1.350 MO` (`B`) |
+| [[cadena-esclavo|Cadena Esclavo]] | `2+` | `180/240/280` | Enlace/dolor `5 km` (Collar Señorío Nv `3`) | `5.000 MO` (`B`) |
+| [[virotes-disruptores|Virotes Disruptores]] | `2` | `140/180/240` · Pres `65` | Virotes `+5`, `-4 TA`, shock eléctr. RF `140` | `280 MO` (`—`) |
+| [[nullum-lusec|Nullum Lusec]] | `2+` | `240/280/320` | `+30` toda acc. (`10` as.); `10 Ki`/`100 Zeón`/t | `9.500 MO` (`B`) |
+| [[campana-de-hechiceria|Campana de Hechicería]] | `2` | `180/240/280` | Detecta Don (`180`) y conjuros (`240`) | `3.200 MO` (`—`) |
+| [[las-manos-del-brujo|Las Manos del Brujo]] | `2` | `240/280/320` | Hilos `2×POD m`, FUE `POD/2`, Cáncer `+5` | `3.500 MO` (`NA`) |
+| [[prenda-de-seguridad|Prenda de Seguridad]] | `2` | `180/240/280` | `+40 RP`/RM mental y detecta matrices | `1.200 MO` (`—`) |
+| [[cuentas-de-brahma|Cuentas de Brahma]] | `2` | `80/240/320` | Katsu `10 m`, prot. RM `2×Pres`, `+1` Acum. POD | `7.200 MO` (`B`) |
+| [[piel-de-manticora|Piel de Mantícora]] | `2+` | `120/280/320` · Pres `125` | Piel `+10`, ignora cansancio, `+20`/pto extra | `12.500 MO` (`A`) |
+| [[veritas|Veritas]] | `2` | `240/280/320` | Detecta mentiras oídas (RM `100`) | `2.000 MO` (`B`) |
+| [[reloj-astronomico-de-belasarius|Reloj Astronómico de Belasarius]] | `2+` | `240/280/320` | Guarda `300 Zeón` (`PM 240`) y entes Pres `90` | `15.000 MO` (`A`) |
+| [[feast|Feast]] | `2` | `240/280/320` · Pres `140` | Completa `+10`, regenera, armas óseas `+5` | `4.500 MO` (`—`) |
+| [[botas-de-luz|Botas de Luz]] | `2` | `240/280/320` | Puente `2×5 m`, Mov `8–14` (Tabla 12) | `1.850 MO` (`B`) |
+| [[nosphos-y-sanguinius|Nosphos y Sanguinius]] | `2` | `180/240/280` · Pres `70` | Arco `+5`, ultrasonido RF `100/140`, desangra | `1.800 / 150 MO` (`—`) |
+| [[gemas-de-la-noche|Gemas de la Noche]] | `2` | `140/180/240` | `25 m²` oscuridad `10` turnos (Cegado) | `500 MO` (`—`) |
+| [[hexxen|Hexxen]] | `2+` | `240/280/320` · Pres `130` | Mallas `+10`, `+40` sig., Ocult. Ki, sin sombra | `21.500 MO` (`NA`) |
+| [[halum|Halum]] | `2` | `180/280/320` | Halo: `+30 RM` Luz/Osc., `+15 ACT` Luz | `2.200 MO` (`B`) |
+| [[reloj-de-chronos|Reloj de Chronos]] | `2` | `180/240/280` | `3` as.: `+20` Turno y `1` acc. extra sin pen. | `4.200 MO` (`—`) |
+| [[astilla-rastreadora|Astilla Rastreadora]] | `2` | `240/280/320` | Rastreo mágico, tatuaje, Medicina `240` | `2.800 MO` (`—`) |
+| [[pluma-del-juramento|Pluma del Juramento]] | `2+` | `240/280/320` | Contrato con sangre vinculante (RM `180`) | `17.500 MO` (`B`) |

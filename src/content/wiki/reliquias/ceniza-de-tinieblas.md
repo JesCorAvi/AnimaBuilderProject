@@ -34,4 +34,4 @@ La **Ceniza de Tinieblas** se obtiene mezclando sangre con la esencia de un elem
 - **Despliegue:** cada **`10 g`** cubren hasta **`10 m²`**. No funciona en zonas iluminadas con luz sobrenatural.
 - **Zona de Oscuridad:** oscurece y amortigua el sonido gradualmente en `1–3` asaltos (detectarlo exige *Advertir* **`Inhumano`**). Otorga **`+80` a habilidades de subterfugio** dentro del área durante **`10 minutos`**.
 
-Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Evolución: *Gemas de la Noche* (p. 53).
+Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Evolución: [[gemas-de-la-noche|Gemas de la Noche]].
