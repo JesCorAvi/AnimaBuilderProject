@@ -1,12 +1,12 @@
 ---
 slug: compendio-de-grandes-bestias-y-aeones
 title: Compendio de Grandes Bestias, Aeones y Guardianes
-aliases: [Hermod, Enamon, Naaga, Huginn y Muninn, Idea, Galgaliel, Lix Tetrax, Garuda, Raksasha, Idún, Ethelthryth, Eir, Veles, Thanathos, Caronte, Kagutsuchi, Forseti, Druaga, Behemoth, Leviathan, Ziz, Seiryu, Genbu, Suzaku, Byakko, Kirin, El Vendedor, Tawil At-U'mr, Trinidad de las Bestias, Bestias Cardinales]
+aliases: [Hermod, Enamon, Naaga, Huginn y Muninn, Idea, Galgaliel, Lix Tetrax, Garuda, Raksasha, Idún, Ethelthryth, Eir, Veles, Thanathos, Caronte, Kagutsuchi, Forseti, Druaga, Behemoth, Leviathan, Ziz, Seiryu, Genbu, Suzaku, Byakko, Kirin, El Vendedor, Tawil At-U'mr, Rudraskha, Void Nova, Exodus Void Nova, Zvilpogghua, Ossadagowah, Vilfain, Vaifron, Norfiav, Trinidad de las Bestias, Bestias Cardinales]
 namespace: reglas
 category: magia
 bookTheme: arcana
 priority: 86
-tldr: "Referencia completa de las 29 entidades invocables de Arcana Exxet (pp. 58–71): Poderes Menores (9), Intermedios (8), Grandes Potencias (2), Trinidad de las Bestias (3), Bestias Cardinales (5), El Vendedor y Tawil At-U'mr, con Pacto, Dificultad, Zeón, HA/HD, Acción, Efecto y Duración exactos."
+tldr: "Referencia completa de las 32 entidades invocables oficiales: las 29 de Arcana Exxet (pp. 58–71: Poderes Menores, Intermedios, Grandes Potencias, Trinidad, Cardinales, El Vendedor y Tawil At-U'mr) más Rudraskha (LQC pp. 140–143), Zvilpogghua y Vilfain (Dramatis Personae Vol. 2 pp. 6–7, 37), con Pacto, Dificultad, Zeón, HA/HD, Acción, Efecto y Duración exactos."
 tldrSteps:
   - "Comprobar el pacto y requisitos exclusivos (ej. las 4 Bestias Cardinales se excluyen entre sí; Kirin solo exige cumplir sus requisitos según CW3)."
   - "Para poderes con múltiples invocaciones (Huginn y Muninn, Idún, Ethelthryth, Eir, Kagutsuchi, Forseti, Druaga, Trinidad, Cardinales, Tawil), pagar primero el pacto inicial."
@@ -21,6 +21,7 @@ quickTable:
     - ["Trinidad de las Bestias (3)", "Behemoth, Leviathan, Ziz", "240–380 / 350–800"]
     - ["Bestias Cardinales (5)", "Seiryu, Genbu, Suzaku, Byakko, Kirin", "220–440 / 300–1.000"]
     - ["Especiales (2)", "El Vendedor, Tawil At-U'mr", "240–500 / 500–1.200"]
+    - ["LQC y DP2 (3)", "Rudraskha, Zvilpogghua, Vilfain", "200–380 / 250–800"]
 infobox:
   tipo: Compendio de invocaciones
   subsistema: Convocatoria (Arcana Exxet)
@@ -33,6 +34,12 @@ references:
   - book: Arcana Exxet
     pages: "058–071"
     section: "Capítulo V: Invocaciones"
+  - book: Los que Caminaron con Nosotros
+    pages: "140–143"
+    section: "Rudraskha (Void Nova y Exodus Void Nova)"
+  - book: Dramatis Personae Vol. II
+    pages: "6–7, 37"
+    section: "Zvilpogghua y Vilfain"
   - book: Complemento Web Vol. 3
     pages: "2, 4"
 status: revisado
@@ -188,5 +195,21 @@ Un invocador **no puede pactar con dos Bestias Cardinales distintas** (salvo *Ki
 - **Compresión del Tiempo** (`280 / 500 · 1 turno c/+20`): congela el tiempo para sí (sin alterar el entorno ni afectar terceros).
 - **La Puerta** (`400 / 900 · HD 400 · 1 min c/+10`): absorbe `1` ataque cualquiera (`+1` c/`+20`) y lo almacena para relanzarlo con su habilidad final original.
 - **Más Allá del Tiempo y el Espacio** (`500 / 1.200 · Activa`): **`RM 140`** (`+5` c/`+10`, máx. `260`) o queda congelado fuera del flujo tantos **siglos** como pts sobre la dif.; fallo `>60` lo arroja a la nada absoluta.
+
+## Entidades de suplementos (LQC y Dramatis Personae Vol. 2)
+
+### Rudraskha, Aeon de las Tormentas (LQC pp. 140–143)
+- **Pacto:** alcanzar el Templo de las Tormentas (*Rudra Sampradaya*, en Baho) donde descansa como *Durmiente* y probar su valía. **Apariencia:** titánico dragón metálico de cuatro alas rodeado de tormentas.
+- **Void Nova** (`Dif. 280 · Zeón 450 · HA 250 · Activa · +1 turno c/+20`): cúpula eléctrica estática de **`50 m` radio**, **`DB 120` (`ELE`, daña energía)**; se repite al inicio de cada asalto adicional. Invocador inmune.
+- **Exodus Void Nova** (`Dif. 380 · Zeón 800 · HA 320 · Activa · +1 turno c/+20`): cúpula eléctrica de **`200 m` radio**, **`DB 220` (`ELE`, daña energía)**; invocador inmune (e inmune a electricidad mientras dure).
+
+### Zvilpogghua, Dios Primigenio (DP2 pp. 6–7)
+- **Pacto:** sacrificar innumerables vidas inocentes para crear una nueva vida ligada a esas muertes y entregarla como recipiente/avatar al dios. **Inicial:** Dif. `320`, Zeón `600`. **Apariencia:** neblina maloliente (sapo alado con cuello largo y rostro de tentáculos en sueños).
+- **Ossadagowah** (`Dif. 300 · Zeón 450 · HA 280 · Activa · Presa 5 turnos`): **`5` ataques de tentáculos** (`DB 100 CON`, o *Presa* `FUE 12`); máx. `2` por blanco Medio o menor (sobrantes atacan al azar, incluso al invocador).
+
+### Vilfain, Aeon del Azar y la Dualidad (DP2 p. 37)
+- **Pacto:** ligado por sangre a la estirpe Vilfain (beber sangre de un miembro sella el pacto automáticamente). **Inicial:** Dif. `280`, Zeón `600`. **Apariencia:** dos figuras entrelazadas (ángel y demonio) formando una balanza.
+- **Vaifron** (`Dif. 200 · Zeón 250 · HA 150 · Activa`): **`2` ataques CaC consecutivos** (`FIL`, **`DB 100`**); la **1.ª tirada es siempre abierta** (incluso con resultado de pifia). Pueden darse en el mismo turno o en dos seguidos.
+- **Norfiav** (`Dif. 260 · Zeón 500 · Activa · 1 as. + 1 c/+10`): obliga a **repetir cualquier tirada vista** (sin tope de objetivos, máx. `1`/persona/asalto; no afecta **`GN 35+`**).
 
 Ver también [[invocaciones-y-arcanos|Invocaciones y Arcanos]] y [[compendio-de-arcanos|Compendio de los 44 Arcanos]].

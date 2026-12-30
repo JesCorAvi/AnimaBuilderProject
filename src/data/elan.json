@@ -17,7 +17,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Permite extripar cualquier enfermedad de nivel igual o inferior a 0."
+          "descripcion": "Permite extirpar cualquier enfermedad de nivel igual o inferior a su nivel de Elan."
         },
         {
           "fila": 1767,
@@ -33,7 +33,7 @@
           "elanMin": 40,
           "requisito": "1",
           "coste": 20,
-          "descripcion": "Otorga un bonificador especial a todas las resistencias de 0."
+          "descripcion": "Otorga un bonificador especial a todas las resistencias equivalente a la mitad de su Elan."
         },
         {
           "fila": 1769,
@@ -41,7 +41,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "Permite desconvocar a un ser sobrenatural maligno si no supera un control de RM de 0."
+          "descripcion": "Permite desconvocar a un ser sobrenatural maligno si no supera un control de RM contra el doble de su nivel de Elan."
         },
         {
           "fila": 1770,
@@ -49,7 +49,7 @@
           "elanMin": 50,
           "requisito": "0",
           "coste": 10,
-          "descripcion": "Extiende el bono a las resistencias de Resistencia Celestial en un radio de 0 metros."
+          "descripcion": "Extiende el bono a las resistencias de Resistencia Celestial en un radio en metros equivalente a la mitad de su nivel de Elan."
         },
         {
           "fila": 1771,
@@ -126,7 +126,7 @@
           "elanMin": 30,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Incrementa el daño base de sus ataques en 0."
+          "descripcion": "Incrementa el daño base de sus ataques en la mitad de su nivel de Elan (redondeada a la baja en grupos de 5)."
         },
         {
           "fila": 1781,
@@ -227,7 +227,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ añade un bono especial a sus controles de Resistencias contra cualquier clase de dominación de +0."
+          "descripcion": "El PJ añade un bono especial a sus controles de Resistencias contra cualquier clase de dominación equivalente a su Elan."
         },
         {
           "fila": 1794,
@@ -259,7 +259,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Permite obligar una vez por individuo a liberar los esclavos que tenga bajo su control si no supera una RM de 0."
+          "descripcion": "Permite obligar una vez por individuo a liberar los esclavos que tenga bajo su control si no supera una RM contra el doble de su nivel de Elan."
         },
         {
           "fila": 1798,
@@ -320,7 +320,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Otorga un bono especial a Persuasión y Liderazgo de +0."
+          "descripcion": "Otorga un bono especial a Persuasión y Liderazgo equivalente a su nivel de Elan."
         },
         {
           "fila": 1806,
@@ -328,7 +328,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Aplica un bono especial a su habilidad de convocatoria Dominación de +0. Este don no funciona contra seres basados en luz."
+          "descripcion": "Aplica un bono especial a su habilidad de convocatoria Dominación equivalente a la mitad de su Elan. Este don no funciona contra seres basados en luz."
         },
         {
           "fila": 1807,
@@ -352,7 +352,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Obtiene un bono especial en todas las habilidades secundarias intelecuales de +0."
+          "descripcion": "Obtiene un bono especial en todas las habilidades secundarias intelectuales equivalente a la mitad de su nivel de Elan."
         },
         {
           "fila": 1810,
@@ -376,7 +376,7 @@
           "elanMin": 65,
           "requisito": "0",
           "coste": 15,
-          "descripcion": "Permite invocar y mantener el control sobre hasta 0 criaturas oscuras. Si alguna de ellas es destruida debe esperar un día para que aparezca otra."
+          "descripcion": "Permite invocar y mantener el control sobre 1 criatura oscura por cada 2 puntos de Elan (máx. floor(Elan / 2)). Si alguna de ellas es destruida debe esperar un día para que aparezca otra."
         },
         {
           "fila": 1813,
@@ -429,7 +429,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Otorga un bono especial a sus habilidades secundarias Arte y Música de +0."
+          "descripcion": "Otorga un bono especial a sus habilidades secundarias Arte y Música equivalente a su nivel de Elan."
         },
         {
           "fila": 1820,
@@ -461,7 +461,7 @@
           "elanMin": 40,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ se vuelve inmune a cualquier estado psicológico negativo, como miedo, rabia o tristeza. Si se le inducen sobrenaturalmente suma +0 a su RM."
+          "descripcion": "El PJ se vuelve inmune a cualquier estado psicológico negativo, como miedo, rabia o tristeza. Si se le inducen sobrenaturalmente suma su nivel de Elan a su RM."
         },
         {
           "fila": 1824,
@@ -477,7 +477,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "Permite inducir un sentimiento positivo si el objetivo no supera una RM contra 0."
+          "descripcion": "Permite inducir un sentimiento positivo si el objetivo no supera una RM contra el doble de su nivel de Elan."
         },
         {
           "fila": 1826,
@@ -501,7 +501,7 @@
           "elanMin": 80,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "La canción se oye en un radio de 0 metros. Quien la escuche por más de medio minuto deberá superar una RM contra 0 o dejará de luchar. Cada nivel de dificultad por encima de Dificil en Música incrementa en 10 la RM."
+          "descripcion": "La canción se oye en un radio de 100 metros por cada punto de Elan. Quien la escuche por más de medio minuto deberá superar una RM contra el doble de su nivel de Elan o dejará de luchar. Cada nivel de dificultad por encima de Difícil en Música incrementa en 10 la RM."
         },
         {
           "fila": 1829,
@@ -509,7 +509,7 @@
           "elanMin": 90,
           "requisito": "1",
           "coste": 20,
-          "descripcion": "Todo ser capaz de albergar sentimientos se ve obligado a realizar una RM contra 0 o, de lo contrario, se sentirá incapaz de perjudicarle."
+          "descripcion": "Todo ser capaz de albergar sentimientos se ve obligado a realizar una RM contra el doble de su nivel de Elan o, de lo contrario, se sentirá incapaz de perjudicarle."
         },
         {
           "fila": 1830,
@@ -546,7 +546,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "El PJ obtiene un bono a su RF de +0."
+          "descripcion": "El PJ obtiene un bono a su RF equivalente a la mitad de su Elan."
         },
         {
           "fila": 1835,
@@ -562,7 +562,7 @@
           "elanMin": 40,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ puede anular, automáticamente, una cantidad de negativos a la acción de -0."
+          "descripcion": "El PJ puede anular, automáticamente, una cantidad de negativos a la acción equivalente a la mitad de su nivel de Elan."
         },
         {
           "fila": 1837,
@@ -570,7 +570,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "El PJ obtiene 0 puntos que puede gastar como bonos a las tiradas siempre y cuando no sean más de 30 en una sola acción. Se recuperan a un índice de 5 por día."
+          "descripcion": "El PJ obtiene una reserva de puntos equivalente al doble de su nivel de Elan que puede gastar como bonos a las tiradas, siempre y cuando no sean más de 30 en una sola acción. Se recuperan a un índice de 5 por día."
         },
         {
           "fila": 1838,
@@ -594,7 +594,7 @@
           "elanMin": 70,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "En un radio de 0 metros todos los subordinados al PJ reciben un bono de +10 a su ataque y defensa, siempre que no superen al PJ."
+          "descripcion": "En un radio en metros equivalente a su nivel de Elan todos los subordinados al PJ reciben un bono de +10 a su ataque y defensa, siempre que no superen al PJ."
         },
         {
           "fila": 1841,
@@ -602,7 +602,7 @@
           "elanMin": 80,
           "requisito": "0",
           "coste": 20,
-          "descripcion": "El PJ obtiene armas naturales, un bono de +30 a toda acción así como un +3 a sus características y Zen durante 0 asaltos. Una vez se acabe el tiempo recibe un penalizador de -30 durante tantos días como asaltos lo haya usado."
+          "descripcion": "El PJ obtiene armas naturales, un bono de +30 a toda acción así como un +3 a sus características y Zen durante tantos asaltos como su nivel de Elan. Una vez se acabe el tiempo recibe un penalizador de -30 durante tantos días como asaltos lo haya usado."
         },
         {
           "fila": 1842,
@@ -631,7 +631,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Herbolaria de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Herbolaria equivalente a su nivel de Elan."
         },
         {
           "fila": 1846,
@@ -639,7 +639,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Animales de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Animales equivalente a su nivel de Elan."
         },
         {
           "fila": 1847,
@@ -647,7 +647,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Puede curar una cantidad de 0 PVs, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra 0 o recibir un daño equivalente al nivel de fracaso."
+          "descripcion": "Puede curar al día una cantidad de PV equivalente a su nivel de Elan, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra el doble de su nivel de Elan o recibir un daño equivalente al nivel de fracaso (×5 si usa Acumulación; tope = curación diaria)."
         },
         {
           "fila": 1848,
@@ -663,7 +663,7 @@
           "elanMin": 40,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Permite extripar cualquier veneno de nivel igual o inferior a 0."
+          "descripcion": "Permite extirpar cualquier veneno natural de nivel igual o inferior a su nivel de Elan."
         },
         {
           "fila": 1850,
@@ -679,7 +679,7 @@
           "elanMin": 50,
           "requisito": "0",
           "coste": 15,
-          "descripcion": "Puede curar una cantidad de 0 PV al día, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra 0 o recibir un daño equivalente al nivel de fracaso."
+          "descripcion": "Puede curar al día una cantidad de PV equivalente a 10 × su nivel de Elan, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra el doble de su nivel de Elan o recibir un daño equivalente al nivel de fracaso (×5 si usa Acumulación)."
         },
         {
           "fila": 1852,
@@ -687,7 +687,7 @@
           "elanMin": 60,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ puede unir sus sentidos con un animal, obteniendo la capacidad de ver y oír a través de él. Este poder puede usarse 0 veces al día."
+          "descripcion": "El PJ puede unir sus sentidos con un animal, obteniendo la capacidad de ver y oír a través de él. Este poder puede usarse 1 vez al día por cada 10 puntos de Elan."
         },
         {
           "fila": 1853,
@@ -695,7 +695,7 @@
           "elanMin": 60,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ puede invocar una vez al día hasta 0 seres si son pequeños, o 0 si son grandes. Sólo es posible invocar animales de una determinada especie."
+          "descripcion": "El PJ puede invocar una vez al día tantos animales pequeños como su nivel de Elan, o 1 grande por cada 5 puntos de Elan. Sólo es posible invocar animales de una determinada especie."
         },
         {
           "fila": 1854,
@@ -703,7 +703,7 @@
           "elanMin": 70,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ puede transformarse en un animal natural, obteniendo todas las características y habilidades físicas de este, si son mayores a las suyas. Puede elegir hasta 0 especies distintas."
+          "descripcion": "El PJ puede transformarse en un animal natural, obteniendo todas las características y habilidades físicas de este, si son mayores a las suyas. Puede elegir 1 especie distinta por cada 10 puntos de Elan."
         },
         {
           "fila": 1855,
@@ -711,7 +711,7 @@
           "elanMin": 80,
           "requisito": "0",
           "coste": 10,
-          "descripcion": "El PJ puede elegir invocar 0 razas adicionales o, en su defecto, multiplicar por diez el número de la especie por la que optó originariamente."
+          "descripcion": "El PJ puede elegir invocar 1 raza adicional por cada 5 puntos de Elan o, en su defecto, multiplicar por diez el número de la especie por la que optó originariamente."
         },
         {
           "fila": 1856,
@@ -719,7 +719,7 @@
           "elanMin": 90,
           "requisito": "0",
           "coste": 20,
-          "descripcion": "Puede curar una cantidad de PV ilimitada al día, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra 0 o recibir un daño equivalente al nivel de fracaso."
+          "descripcion": "Puede curar una cantidad de PV ilimitada al día, a ritmo de 5 PV por asalto. Contra seres no muertos, estos deben superar una RM contra el doble de su nivel de Elan o recibir un daño equivalente al nivel de fracaso."
         },
         {
           "fila": 1857,
@@ -740,7 +740,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Ocultismo de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Ocultismo equivalente a su nivel de Elan."
         },
         {
           "fila": 1860,
@@ -748,7 +748,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Intimidar de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Intimidar equivalente a su nivel de Elan."
         },
         {
           "fila": 1861,
@@ -772,7 +772,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "Cada día el PJ dispondrá de 0 puntos de Zeon para lanzar cualquier hechizo de libre acceso que desee. El nivel máximo de los sortilegios es 0 aunque el grado que puedan alcanzar seguirá dependiendo de su Inteligencia."
+          "descripcion": "Cada día el PJ dispondrá del doble de su nivel de Elan en puntos de Zeon para lanzar cualquier hechizo de libre acceso que desee. El nivel máximo de los sortilegios es igual a su nivel de Elan, aunque el valor zeónico que puedan alcanzar seguirá dependiendo de su Inteligencia."
         },
         {
           "fila": 1864,
@@ -833,7 +833,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Liderazgo de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Liderazgo equivalente a su nivel de Elan."
         },
         {
           "fila": 1872,
@@ -841,7 +841,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Frialdad de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Frialdad equivalente a su nivel de Elan."
         },
         {
           "fila": 1873,
@@ -873,7 +873,7 @@
           "elanMin": 60,
           "requisito": "0",
           "coste": 10,
-          "descripcion": "En un radio de 0 metros todo ser de naturaleza negativa está obligado a superar automáticamente, cada cinco asaltos, un control de RM o RF contra 0 o sufrirá un daño equivalente a la mitad de su nivel de fracaso por turno."
+          "descripcion": "En un radio en metros equivalente a la mitad de su nivel de Elan todo ser de naturaleza negativa está obligado a superar automáticamente, cada cinco asaltos, un control de RM o RF contra el doble de su nivel de Elan o sufrirá un daño equivalente a la mitad de su nivel de fracaso por turno."
         },
         {
           "fila": 1877,
@@ -913,7 +913,7 @@
           "elanMin": 90,
           "requisito": "0",
           "coste": 15,
-          "descripcion": "El PJ bendice contra criaturas oscuras o malignas, durante 0 horas o permanente sacrificando 1 punto de Elan, un arma (+50% al daño base, no se apila a Destructor del Mal) o un lugar (impide el paso si se fracasa un control de RM 140)."
+          "descripcion": "El PJ bendice contra criaturas oscuras o malignas, durante 1 hora por cada 10 puntos de Elan o permanente sacrificando 1 punto de Elan, un arma (+50% al daño base, no se apila a Destructor del Mal) o un lugar (impide el paso si se fracasa un control de RM 140)."
         },
         {
           "fila": 1882,
@@ -950,7 +950,7 @@
           "elanMin": 30,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ aviva el pecado capital que más profundamente se halle arraigado en el interior de un individuo, si este no supera un control de RM o RP contra 0."
+          "descripcion": "El PJ aviva el pecado capital que más profundamente se halle arraigado en el interior de un individuo, si este no supera un control de RM o RP contra el doble de su nivel de Elan."
         },
         {
           "fila": 1887,
@@ -974,7 +974,7 @@
           "elanMin": 60,
           "requisito": "0",
           "coste": 10,
-          "descripcion": "El PJ recibe 0 PDs para gastar en cualquier poder sobrenatural como si tuviera Gnosis 25."
+          "descripcion": "El PJ recibe tantos PD como el doble de su nivel de Elan para gastar en cualquier poder sobrenatural como si tuviera Gnosis 25."
         },
         {
           "fila": 1890,
@@ -1027,7 +1027,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Estilo de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Estilo equivalente a su nivel de Elan."
         },
         {
           "fila": 1897,
@@ -1043,7 +1043,7 @@
           "elanMin": 30,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Ciencia de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Ciencia equivalente a su nivel de Elan."
         },
         {
           "fila": 1899,
@@ -1144,7 +1144,7 @@
           "elanMin": 20,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Baja 0 grados el resultado necesario para obtener una Tirada Abierta, a la vez que amplía en 0 el de la Pifia. El PJ decide, antes de tirar los dados, si quiere hacer uso de esta capacidad o no."
+          "descripcion": "Baja 2 grados el resultado necesario para obtener una Tirada Abierta por cada 20 puntos de Elan, a la vez que amplía en 1 el de la Pifia por cada 20 puntos de Elan. El PJ decide, antes de tirar los dados, si quiere hacer uso de esta capacidad o no."
         },
         {
           "fila": 1912,
@@ -1160,7 +1160,7 @@
           "elanMin": 40,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ tiene el poder de robar la fortuna de otros individuos, obteniendo temporalmente la buena suerte de los demás si estos no superan un control de RM contra 0."
+          "descripcion": "El PJ tiene el poder de robar la fortuna de otros individuos, obteniendo temporalmente la buena suerte de los demás si estos no superan un control de RM contra el doble de su nivel de Elan."
         },
         {
           "fila": 1914,
@@ -1168,7 +1168,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ obtiene la capacidad de repetir una de sus tiradas de dados y quedarse con este nuevo resultado, aunque este sea inferior al primero. Puede usarse 0 veces por sesión de juego."
+          "descripcion": "El PJ obtiene la capacidad de repetir una de sus tiradas de dados y quedarse con este nuevo resultado, aunque este sea inferior al primero. Puede usarse 1 vez por sesión de juego por cada 10 puntos de Elan."
         },
         {
           "fila": 1915,
@@ -1176,7 +1176,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "El PJ obtiene 0 PDs con los que podrá elegir cualquier poder sobrenatural como si tuviera Gnosis 25."
+          "descripcion": "El PJ obtiene tantos PD como el doble de su nivel de Elan con los que podrá elegir cualquier poder sobrenatural como si tuviera Gnosis 25."
         },
         {
           "fila": 1916,
@@ -1200,7 +1200,7 @@
           "elanMin": 80,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "El PJ puede provocar que una de sus tiradas sea automáticamente abierta sin importar el resultado obtenido. Puede usarse 0 veces por sesión de juego."
+          "descripcion": "El PJ puede provocar que una de sus tiradas sea automáticamente abierta sin importar el resultado obtenido. Puede usarse 1 vez por sesión de juego por cada 20 puntos de Elan."
         },
         {
           "fila": 1919,
@@ -1208,7 +1208,7 @@
           "elanMin": 90,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "Una vez al día el PJ puede obligar a un ser a superar un control de RM contra 0 o pifiar en la siguiente tirada de dados sin importar cual sea su valor. El valor de la tirada será su nivel de pifia."
+          "descripcion": "Una vez al día el PJ puede obligar a un ser a superar un control de RM contra el doble de su nivel de Elan o pifiar en la siguiente tirada de dados sin importar cual sea su valor. El valor de la tirada será su nivel de pifia."
         },
         {
           "fila": 1920,
@@ -1245,7 +1245,7 @@
           "elanMin": 30,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Persuasión (Seducción) de +0."
+          "descripcion": "Obtiene un bonificador especial a la habilidad secundaria Persuasión (Seducción) equivalente a su nivel de Elan."
         },
         {
           "fila": 1925,
@@ -1261,7 +1261,7 @@
           "elanMin": 50,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "El PJ se vuelve inmune a los efectos de cualquier estado psicológico. Si se le inducen sobrenaturalmente aplica un bono de +0 a su RM."
+          "descripcion": "El PJ se vuelve inmune a los efectos de cualquier estado psicológico. Si se le inducen sobrenaturalmente aplica un bono a su RM equivalente a su nivel de Elan."
         },
         {
           "fila": 1927,
@@ -1277,7 +1277,7 @@
           "elanMin": 60,
           "requisito": "1",
           "coste": 15,
-          "descripcion": "Si algún ser mira o habla con el PJ y no supera un control de RM contra 0, será incapaz de ejecutar ninguna acción activa o desplazarse mientras el se encuentre en su presencia. Puede repetir el control si recibe un ataque o sufre daño."
+          "descripcion": "Si algún ser mira o habla con el PJ y no supera un control de RM contra el doble de su nivel de Elan, será incapaz de ejecutar ninguna acción activa o desplazarse mientras él se encuentre en su presencia. Puede repetir el control si recibe un ataque o sufre daño."
         },
         {
           "fila": 1929,
@@ -1285,7 +1285,7 @@
           "elanMin": 70,
           "requisito": "0",
           "coste": 15,
-          "descripcion": "El PJ puede revocar una acción activa realizada por otro individuo durante ese mismo asalto si este no supera una RM contra 140. Puede usarse 0 veces por semana."
+          "descripcion": "El PJ puede revocar una acción activa realizada por otro individuo durante ese mismo asalto si este no supera una RM contra 140. Puede usarse 1 vez por semana por cada 10 puntos de Elan."
         },
         {
           "fila": 1930,
@@ -1301,7 +1301,7 @@
           "elanMin": 90,
           "requisito": "1",
           "coste": 25,
-          "descripcion": "Durante 5 asaltos el PJ lanza innatamente el conjuro \"Vacío\" de nivel 90 de la vía de Destrucción en grado base pero, al contrario de lo que indica el sortilegio, el PJ no será tragado por la apertura. Puede usarse 0 veces al día."
+          "descripcion": "Durante 5 asaltos el PJ lanza innatamente el conjuro \"Vacío\" de nivel 90 de la vía de Destrucción en grado base pero, al contrario de lo que indica el sortilegio, el PJ no será tragado por la apertura. Puede usarse 1 vez al día por cada 10 puntos de Elan."
         },
         {
           "fila": 1932,
@@ -1322,7 +1322,7 @@
           "elanMin": 10,
           "requisito": "1",
           "coste": 5,
-          "descripcion": "Obtiene un bonificador especial a las habilidades secundarias Frialdad y Resistir el dolor de +0."
+          "descripcion": "Obtiene un bonificador especial a las habilidades secundarias Frialdad y Resistir el dolor equivalente a su nivel de Elan."
         },
         {
           "fila": 1935,
@@ -1354,7 +1354,7 @@
           "elanMin": 40,
           "requisito": "1",
           "coste": 10,
-          "descripcion": "Permite al PJ transmitir sus propios sentimientos de dolor y pesadumbre a un tercero si este no supera una RM o RP contra 0."
+          "descripcion": "Permite al PJ transmitir sus propios sentimientos de dolor y pesadumbre a un tercero si este no supera una RM o RP contra el doble de su nivel de Elan."
         },
         {
           "fila": 1939,
