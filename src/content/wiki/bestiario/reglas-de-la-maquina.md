@@ -35,7 +35,7 @@ references:
     pages: "093"
     section: "La Máquina: Las Larvas, Mente Colmena, Las Madres y Adaptación"
 status: revisado
-lot: R11
+lot: R12C
 ---
 
 ## Larvas, transformación y Mente Colmena (p. 093)
@@ -48,6 +48,6 @@ Cada unidad de **La Máquina** nace de un ser vivo inoculado quirúrgicamente co
 ## Adaptación en combate (p. 093)
 
 - **Pautas de Combate:** al combatir de forma continuada contra un adversario, las unidades ganan **`+10`** tras `3` asaltos, **`+20`** tras `10` asaltos y **`+30`** tras `1` minuto en toda tirada de combate enfrentada contra él.
-- **Invulnerabilidad Física:** un minuto después de que `3 / 10 / 25 / 100` miembros sean destruidos por una misma clase de arma, el resto resta **`-10 / -20 / -30 / -40`** al daño base de esa arma. **El daño mágico de conjuros nunca se reduce.**
+- **Invulnerabilidad Física:** un minuto después de que `3 / 10 / 25 / 100` miembros sean destruidos por una misma clase de arma, el resto resta **`-10 / -20 / -30 / -40`** al daño base de esa arma. **El daño mágico de conjuros nunca se reduce.** En grandes escaramuzas contra oleadas de *Drones*, agiliza el recuento con [[combate-de-masas|Combate de Masas]].
 
 Consulta [[taxonomia-de-seres-sobrenaturales|Taxonomía de Seres Sobrenaturales]] y [[poderes-de-combate-lqc|Poderes de Combate (LQC)]].

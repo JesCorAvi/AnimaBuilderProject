@@ -39,15 +39,18 @@ lot: R12A
 
 ## Principios y ritmo en mesa (Core, pp. 240–241)
 
-- **Sentido común y cambios de reglas:** no memorices cada tabla; antes de alterar una norma comprueba que guste al grupo y no rompa el ritmo. Aplaza las discusiones de reglamento para el final de la sesión.
-- **Interpretación sin alineamientos:** *Anima* rechaza etiquetas rígidas; interpreta a los PNJ en primera persona y describe el combate de forma cinematográfica.
-- **Tiradas y equilibrio:** evita pedir dados para actos cotidianos. Si un jugador maximiza combate en exceso frente a una mesa narrativa, habla con él fuera de partida.
+- **Reglas y sentido común:** *Anima* se apoya en un motor único (`1d100 + habilidad` contra dificultad; si no existe pericia adecuada, usa **`1d10` contra característica** con penalizadores). No memorices cada excepción ni obligues a tirar por tareas cotidianas: pide dados solo cuando exista riesgo real de fracaso.
+- **Cambiar las reglas:** antes de alterar una mecánica oficial, comprueba tres condiciones: *¿te gusta a ti?, ¿le gusta al grupo? y ¿no estorba al buen curso de la partida?* Aplaza cualquier debate de reglamento hasta el final de la sesión.
+- **Atmósfera y descripción:** el manual sugiere cuidar luz tenue y bandas sonoras según tono (tensión/terror, épica o acción clásica como *Carmina Burana* / *Dies Irae*). Visualiza mentalmente cada escena y descríbela con detalle conciso (sin monólogos de diez minutos).
+- **Interpretación sin alineamientos:** *Anima* rechaza etiquetas fijas como «vengativo» o «bueno». Ayuda a los jugadores a definir motivaciones y trasfondos coherentes, interpreta a los PNJ en **primera persona** modulando la voz y narra los combates de forma cinematográfica.
+- **Niveles de poder y trato justo:** incluso un PJ de Nv 1 destaca sobre la gente corriente (para novatos reales existe **Nivel 0**), un **Nv 4–5** es un gran maestro y un **Nv 8–9** es una leyenda capaz de afrontar ejércitos (nadie es inmortal ante la mala suerte). Nunca juegues «para ganar» contra la mesa ni favorezcas a un jugador; si alguien maximiza combate y rompe el ritmo narrativo, háblalo fuera de partida.
 
 ## Reglas especiales de campaña (pp. 241–242)
 
-- **Bonos especiales:** cuando un PJ supera una dificultad extraordinaria en una **habilidad secundaria** gracias a tiradas abiertas, otorga **`+5`** especial (tope **`+15/+20`** por habilidad). **Nunca** en primarias (en ese caso, premia con XP).
-- **Idiomas, tamaño y FUE/CON:** guía orientativa de lenguas según `INT` (ver *quickTable*); tamaño adulto fijo usando atributos base más PC (sin bonos de nivel); evitar diferencias superiores a **`5` puntos** entre `FUE` y `CON`.
-- **Negativos `-30` y bonos apilables:** el `-30` sin entrenar solo aplica a secundarias, nunca a primarias (HA/HD/LA). Por norma general, los bonos especiales similares **no se apilan**: queda el mayor.
+- **Bonos especiales:** cuando un jugador usa una **habilidad secundaria** en una situación dramáticamente arriesgada y la supera gracias a una o dos tiradas abiertas muy afortunadas, puedes premiarle con un **`+5` especial** en esa pericia (o en un rasgo como *Estilo* o *Frialdad* tras una hazaña extraordinaria). No aplica a quien ya lograba la dificultad con una tirada normal, ni debe superar **`+15` o `+20`** acumulados en la misma habilidad. **Prohibido en primarias** (`HA/HD`): esos aciertos se premian únicamente con **Experiencia**.
+- **Idiomas:** no hay habilidad secundaria ni límite rígido; depende de la historia personal y de forma orientativa de `INT` (`≤5`: idioma natal; `6–7`: `2–3` lenguas; `8+`: cualquier cantidad justificada). Lenguas muertas o arcanas (como el alfabeto *Duk'zarist*) deben respaldarse con *Ocultismo* o *Historia*.
+- **Tamaño adulto y diferencia FUE–CON:** una vez adulto, el tamaño permanece fijo calculándose con los **atributos base iniciales más modificadores de PC** (excluyendo los aumentos por nivel). Por coherencia física, recomienda mantener como máximo **`5` puntos de separación** entre `FUE` y `CON` (p. ej. `CON 4` no debería alcanzar `FUE 10`).
+- **Penalizador `-30` y bonos apilables:** el `-30` por falta de entrenamiento se aplica **únicamente a secundarias**, nunca a primarias (`HA`, `HD`, `LA`). Salvo excepción expresa, los bonos especiales equivalentes (p. ej. dos objetos que mejoran la misma acción) **no se suman**: prevalece el más alto.
 
 ## Mapa de reglas de Dirección
 

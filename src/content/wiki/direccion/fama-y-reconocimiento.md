@@ -43,11 +43,27 @@ status: revisado
 lot: R12A
 ---
 
-## Ganancia escalonada y los cinco grupos (pp. 290–291)
+## Ganancia escalonada y ejemplo oficial (pp. 290–291)
 
-La fama depende de lo que **la gente sabe**, no de hazañas secretas. *Ejemplo oficial (p. 291):* con `18` puntos (*Conocido*, `-1`) y un premio de `+10`, descuentas `1` (`9` sobrantes), subes a *Popular* (`20`, quedan `7`), y restas la nueva dificultad `-3` → **`24` puntos**. Los cinco grupos (*Audacia, Cobardía, Honorabilidad, Infamia, Habilidad*) describen *cómo* percibe la sociedad la suma total.
+La fama mide **lo que la gente conoce o rumorea**, nunca proezas secretas (evitar el despertar del *Filisnogos* sin testigos da `0` puntos). Al cruzar de un escalón a otro en la **Tabla 34**, el resto aplica también la dificultad del **nuevo** nivel (sin bajar jamás de él):
 
-- **Derrotar rival célebre:** mitad de su fama solo si su nivel de reconocimiento es **`≥`** al propio.
-- **Ventaja Fama:** `1 PC = 40 pts` (*Famoso*), `2 PC = 65 pts` (*Célebre*).
+- **Ejemplo oficial (p. 291):** con **`18` puntos** (*Conocido*, dif. `-1`), realizas un acto de **`+10` puntos**. Pagas `-1` (`9` sobrantes), subes a *Popular* (`20`, quedan `7`), restas la nueva dificultad `-3` (`4` restantes) y terminas en **`24` puntos**.
+- **Ejemplos de premios:**
+  - *Actos menores (`1–15`):* destacar en batalla, salvar una aldea de bandidos, ganar un torneo regional.
+  - *Actos importantes (`15–25`):* evitar en público el asesinato de un príncipe, atentado sonado, robar una obra célebre.
+  - *Máxima trascendencia (`25–40`):* contener un ejército en las puertas de una fortaleza, salvar una ciudad de un cataclismo, ganar el *Tao Zan*.
+  - *Actos de leyenda (`40–60`):* asesinar públicamente a la Emperatriz o arrasar *Albidion* a lomos de un dragón.
+  - *Derrotar rival prestigioso:* **`½` de su fama** solo si su nivel de reconocimiento es **`≥`** al propio (y es conocido por combatir).
+  - *Obra famosa (`10–40`):* paseo de esculturas (`10`), pieza en el Museo Imperial (`25–30`), palacio de la Emperatriz (`40`).
 
-Consulta [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo, Ventajas y Desventajas de Gaïa]] y [[contactos-y-aliados|Contactos y Aliados]].
+## Pérdida y los cinco grupos de fama (p. 291)
+
+La fama se desvanece lentamente: por defecto **`-1` punto cada `2` meses** sin hazañas llamativas (el DJ puede acelerar o congelar este olvido). La puntuación total se desglosa en cinco facetas que indican *cómo* se percibe al personaje (*ej.:* `55` total = `30` Infamia + `20` Habilidad + `5` Audacia → alguien cruel y temible):
+
+- **Audacia:** actos valientes y arriesgados.
+- **Cobardía:** conducta pusilánime o huida del peligro.
+- **Honorabilidad:** honestidad, rectitud y virtud (admiración positiva).
+- **Infamia:** crueldad y actos desalmados (miedo e intimidación).
+- **Habilidad:** pericia reconocida (combate, forja, arte o ciencia).
+
+*Ventaja Fama:* `1 PC = 40 pts` (*Famoso*), `2 PC = 65 pts` (*Célebre*). Consulta [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo de Gaïa]] y [[contactos-y-aliados|Contactos y Aliados]].

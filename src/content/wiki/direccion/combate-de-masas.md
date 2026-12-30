@@ -41,16 +41,28 @@ status: revisado
 lot: R12A
 ---
 
-## Estadísticas y resolución de masas (pp. 181–182)
+## Construcción de una masa de enemigos (LQC, p. 181)
 
-- **Daño e Iniciativa:** `+50 %` al daño base físico medio, **`×2`** en conjuros/poderes sobrenaturales. **Defensa:** valor fijo medio (sin tirada; nunca penaliza por ataques múltiples, pero conserva limitaciones como no parar `ENE`). **Inmune a críticos.**
-- **Ataques en área (*Tabla 2*):** un arma *Pequeña* barre `2–3`, *Media* `3–4`, *Grande* `~5`; poderes en área sin formación cerrada alcanzan `5–10` blancos por cada `10 m` de radio. Nunca puede aplicarse un multiplicador mayor que el número real de miembros restantes.
-- **Resistencias en área (un solo objetivo no afecta a una masa):** **`>+40`** ilesa; **`+1..+40`** ½ penalizadores (abajo) o `⅓` bajas; **`-1..-40`** ½ penalizadores (arriba) o `⅔` bajas; **`<-40`** efecto pleno.
+En lugar de gestionar decenas o miles de enemigos uno a uno, el grupo actúa como una **única entidad con Acumulación de Daño** e inmunidad total a críticos (conviene que la diferencia entre ataque o defensa de sus miembros sea **`≤ 50`** y separar a los líderes como individuos independientes; máximo **`10.000`** por masa, dividiendo ejércitos mayores en batallones):
+
+- **PV sin Acumulación:** suma los `PV` de cada miembro **redondeados a la baja en grupos de `50`** (`130 → 100`, `190 → 150`). A partir del miembro `101`, cada adicional suma solo **`10 PV`** (si tiene `<250 PV`) o **`25 PV`** (si tiene `≥250 PV`). *Ejemplos oficiales:* `10` soldados de `140 PV` = **`1.000 PV`**; `25` pretorianos de `210 PV` = **`5.000 PV`**; `1.200` soldados de `120 PV` = **`21.000 PV`** (`10.000` por los `100` primeros + `11.000` por los `1.100` extra).
+- **PV con Acumulación:** toma la media redondeada a la baja en grupos de **`100`** para el primero y suma la **mitad** por cada adicional (a partir de `51` miembros, solo `+100 PV` si `<1.000` o `+250 PV` si `≥1.000`). *Ejemplo:* `10` cadáveres animados (`345 PV`) = **`1.650 PV`** (`300 + 9 × 150`).
+- **Habilidad Ofensiva (*Tabla 1*):** media del ataque base más el bono por número de integrantes. Si la masa ataca a varios PJ, **ataca a todos sin penalizador**, dividiendo su número entre los objetivos para calcular el bono de *Tabla 1* (*ej.:* `20` guardias contra `4` PJ dan `5` por PJ → **`+50`**, no `+90`; `500` soldados contra `4` PJ siguen dando **`+150`**). Puede usar maniobras (*Presa*, *Engatillar*), nunca ataques adicionales contra un solo blanco (salvo varios ataques naturales).
+- **Daño, Defensa, TA e Iniciativa:** `+50 %` al daño base físico medio (`50 → 75`) y **`×2`** al daño de conjuros/poderes sobrenaturales (`60 → 120`); elige el tipo de ataque más ventajoso. La **Defensa Final** es la media **sin tirar dado** (sin penalizador por ataques múltiples, pero manteniendo limitaciones como no parar `ENE`). `TA` e `Iniciativa` = media.
+
+## Bajas, ataques en área y Resistencias (pp. 182–183)
+
+- **Pérdida de efectivos:** al bajar PV, la masa pierde integrantes y reduce su bono de *Tabla 1* (*ej.:* `15` drones = `1.500 PV`; al caer a `900 PV` han caído `6`). **Inmune a críticos.**
+- **Ataques en área (*Tabla 2*):** armas *Pequeñas* barren `2–3` blancos, *Medianas* `3–4`, *Grandes* `~5`; poderes en área sin formación cerrada cubren `5–10` objetivos por cada `10 m` de radio. *Ejemplos:* arma `60` golpeando a `5` = **`240` (`×4`)**; *Bola de Fuego* `50` alcanzando `15` = **`250` (`×5`)**. Nunca excede el multiplicador de los enemigos reales restantes.
+- **Resistencias en área** (efectos de un solo blanco no afectan a una masa; se tira la **Resistencia media**):
+  - **Supera por `> +40`:** la masa no sufre secuelas apreciables.
+  - **Supera por `1 a 40`:** mitad de penalizadores (redondeo **abajo**) en el área, o **`⅓`** de bajas (*ej.:* `20` enemigos → `7` caen).
+  - **Falla por `1 a 40`:** mitad de penalizadores (redondeo **arriba**) en el área, o **`⅔`** de bajas (*ej.:* *Perdición* `-40` fallada por `10` → `-20`).
+  - **Falla por `> 40`:** efecto pleno sobre todos los objetivos del área.
 
 ## Poderes, maniobras y masas enfrentadas (p. 183)
 
-- **Múltiples ataques y poderes:** cada ataque natural recibe el bono de *Tabla 1*; los efectos con Resistencia lanzados por la masa suben **`+20`** (`≤10`) o **`+50`** (`>10`). Reserva media de Zeón/Ki/CV.
-- **Maniobras exclusivas:** *Minimizar Daños* (**`-20 HA`**) y *No Matar* (**`-50 HA`**, deja inconscientes o heridos leves).
-- **Desorganización y Masas vs. Masas:** masas caóticas dividen a la **mitad** el bono de *Tabla 1*. Dos masas chocando atacan a la vez con un bono táctico/terreno de **`+10 a +100`** para el bando favorecido. Máximo recomendado: **`10.000`** miembros por masa (dividir ejércitos mayores en batallones).
-
-Consulta [[combate-dramatico|Combate Dramático]] y [[acumulacion-de-dano|Acumulación de Daño]].
+- **Múltiples ataques y poderes:** cada ataque natural aplica *Tabla 1* (*ej.:* `10` blatoddeas hacen Fauces y Cuchillas a **`+70`** cada uno). Conjuros/técnicas ofensivas suman *Tabla 1* a `HA/PM/PP`; si exigen **Resistencia**, suben **`+20`** (`≤10` enemigos) o **`+50`** (`>10`), gastando la reserva media de Ki/Zeón/CV.
+- **Maniobras exclusivas:** *Minimizar Daños* (**`-20 HA`**, casi sin muertes) y *No Matar* (**`-50 HA`**, solo inconscientes o heridos leves).
+- **Desorganización:** masas caóticas o inexpertas reducen a la **mitad** el bono de *Tabla 1*.
+- **Masas contra Masas:** ambas atacan en paralelo; ventaja táctica, terreno o armamento concede **`+10 a +100` a `HA`** al bando favorecido. Combina bien con [[combate-dramatico|Combate Dramático]]. Ver [[acumulacion-de-dano|Acumulación de Daño]].

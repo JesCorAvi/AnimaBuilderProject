@@ -46,14 +46,19 @@ status: revisado
 lot: R12A
 ---
 
+## Naturaleza del Pacto y subida de nivel (pp. 291–292)
+
+Por su naturaleza ligada al alma de Gaïa, los dragones **no** pueden ser atados como familiares ni sometidos por convocatoria convencional; su único vínculo permanente es el **Pacto** (menos de un centenar sellados en toda la historia). La unión es **voluntaria**, **única** e **irreversible** salvo por muerte: el dragón funde la mitad de su alma con el mortal, convirtiéndolo en un *Elegido del Dragón*.
+
+- **Ganancia de niveles:** el participante de nivel inferior gana tantos niveles como la **mitad de la diferencia** (redondeo abajo; *ej.:* Nv `3` + dragón Nv `9` → el PJ sube **`+3` niveles**). Si el mortal tiene nivel superior, es el dragón quien sube; si la diferencia es `0` o `1`, **ambos** ganan **`+1` nivel**.
+- **El sacrificio (*Tabla 35*):** el precio es impredecible e involuntario (se elige por DJ o `1d100` en *Tabla 35*: **`41–44`** capacidad de soñar, **`45–48`** esperanza o ganas de vivir, hasta **`85–00`** razón de ser). Tras la activación de la *Máquina de Rah*, la mayoría de dragones y Elegidos cayeron en letargo.
+
 ## Los Cinco Lazos del Elegido (p. 292)
 
-Al fundir la mitad del alma del dragón con el mortal (*menos de un centenar de casos en la historia*), ambos obtienen los **Cinco Lazos**:
-
-- **Lazo de llamada:** invoca al dragón desde cualquier lugar en segundos a cambio de **`1` punto de Cansancio**.
-- **Lazo de sentidos:** telepatía de ideas/pensamientos y préstamo mutuo de vista y oído sin límite de distancia.
-- **Lazo de Resistencias:** cualquiera de los dos puede usar las Resistencias del otro en un control.
-- **Lazo de tiempo:** el Elegido deja de envejecer de inmediato (solo muere por causas no naturales).
-- **Lazo de vida:** si uno muere, el otro muere irremediablemente.
+- **Lazo de llamada:** invoca al dragón desde cualquier lugar para que se manifieste en segundos (vórtice, llamas, grieta en la realidad); cada uso cuesta **`1` punto de Cansancio** al Elegido.
+- **Lazo de sentidos:** comunicación mental directa (ideas y pensamientos, no solo palabras) y préstamo mutuo de vista y oído sin límite de distancia.
+- **Lazo de Resistencias:** cualquiera de los dos puede sustituir sus propias Resistencias por las del compañero al ejecutar un control.
+- **Lazo de tiempo:** el Elegido deja de envejecer al instante; al igual que su dragón, solo muere por causas no naturales.
+- **Lazo de vida:** al compartir un solo alma, si cualquiera de los dos fallece, el otro muere irremediablemente.
 
 Consulta [[entidades-superiores-y-dragones|Entidades Superiores y Dragones]] y [[familiares-y-vinculos|Familiares y Vínculos]].

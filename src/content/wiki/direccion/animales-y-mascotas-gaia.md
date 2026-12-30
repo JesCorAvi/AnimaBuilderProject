@@ -1,26 +1,25 @@
 ---
 slug: animales-y-mascotas-gaia
 title: Animales, Monturas y Mascotas (Gaïa)
-aliases: [Animales Gaïa, Mascotas Anima, Monturas Anima, Ilona, Gato ver lo sobrenatural, Culastis]
+aliases: [Animales Gaïa, Mascotas Anima, Monturas Anima, Ilona, Gato ver lo sobrenatural, Culastis, Lija coralina, Mesagardón, Acinonyx, Tiranosaurio]
 namespace: reglas
 category: direccion
 bookTheme: core
 priority: 80
-tldr: "Core Exxet (p. 301) y Gaïa Vol. I (pp. 296–297) reúnen fichas de fauna natural, monturas y mascotas (sin duplicar las 364 entradas del Bestiario). Destacan los gatos (Ver lo Sobrenatural), la Ilona (lazo espiritual con su jinete), el Caballo de Guerra (TA 5 con bardas) y el Culastis (veneno Nv 60 mortal)."
+tldr: "Core Exxet (p. 301) y Gaïa Vol. I (pp. 296–297) reúnen 28 perfiles de fauna natural, monturas y mascotas (estadísticas completas en la pestaña Bestiario, sin duplicar JSON aquí). Claves en partida: todo animal natural tiene Natura 0; los gatos, Nya Leusi y Acinonyx ven lo sobrenatural; la Ilona forma lazo espiritual con su jinete; el Culastis posee veneno mortal Nv 60."
 tldrSteps:
-  - "Consultar las fichas completas en la pestaña Bestiario (sección Fauna / Core) sin duplicar bloques numéricos aquí."
-  - "En combate a lomos de montura, aplicar Combate Montado, Aéreo y Submarino."
-  - "Para mascotas especiales con vínculo mágico, remitir a Familiares y Vínculos."
+  - "Abrir las fichas numéricas exactas en la pestaña Bestiario de la app (sin duplicar bloques completos en la Wiki)."
+  - "Recordar que los animales naturales tienen Natura 0 (límite de 1 abierta y sin auto-éxito en 100 de Resistencia)."
+  - "Aplicar Combate Montado, Aéreo y Submarino para monturas y Familiares y Vínculos si la mascota es mágica."
 quickTable:
-  caption: "Fauna destacada de Core Exxet (p. 301) y Gaïa Vol. I (pp. 296–297)"
-  headers: [Animal, Nv / PV / TA, Rasgo diferencial]
+  caption: "Índice por función y rasgos especiales (Core p. 301; Gaïa I pp. 296–297)"
+  headers: [Rol / Grupo, Especies incluidas, Nv / PV / TA, Regla especial destacada]
   rows:
-    - ["Gato / Zorro / Búho", "Nv 0 / 40–70 / No", "Gato: Ver lo sobrenatural; Búho: Vuelo 10"]
-    - ["Mastín / Lobo / Wulfgar", "Nv 0–2 / 95–140 / No", "Olfato agudizado; rastreo"]
-    - ["Caballo / Purasangre / Guerra", "Nv 0–2 / 300–620 / 3 (5 barda)", "Acumulación; Coz CON"]
-    - ["Ilona (montura Baho)", "Nv 3 / 875 / 3", "Lazo espiritual con su jinete; Atletismo 200"]
-    - ["Culastis / Lija coralina", "Nv 1 / 260 / 2 · 40 / No", "Culastis: veneno Nv 60 (RV 80 o muerte)"]
-    - ["Oso / Elefante / Tiranosaurio", "Nv 2–6 / 760–2.765 / 4–6", "Acumulación; Barrera 60 (T-Rex)"]
+    - ["Mascotas y aves", "Gato, Perro, Zorro, Búho, Mono, Comadreja, Águila imperial", "Nv 0–1 / 40–75 / No (4 Águila)", "Gato: Ver lo sobrenatural; Búho Vuelo 10 / Águila Vuelo 12"]
+    - ["Monturas", "Caballo, Purasangre, Caballo de Guerra, Purasangre Baho, Ilona", "Nv 0–3 / 300–875 / 3 (5 barda)", "Acumulación, Coz CON; Ilona: lazo espiritual y Atletismo 200"]
+    - ["Cánidos y felinos", "Mastín, Lobo, Lobo de Wulfgar, León, Tigre, Dientes de sable, Nya Leusi, Acinonyx", "Nv 0–3 / 95–140 / No", "Olfato agudizado; Nya Leusi y Acinonyx ven lo sobrenatural; Acinonyx tentáculo Presa 10"]
+    - ["Acuáticos / reptiles", "Cocodrilo, Lija coralina, Culastis", "Nv 1 / 40–930 / No–3", "Culastis: veneno Nv 60 (RV 80 o muerte); Cocodrilo Presa 8 / Barrera 40; Lija rastrea sangre"]
+    - ["Grandes bestias", "Oso, Elefante, Yoürgoulat, Mamut, Mesagardón, Tiranosaurio", "Nv 2–6 / 760–2.765 / 4–6", "Acumulación; Mesagardón TA 6 (Abierta panza) / Barrera 60; T-Rex Barrera 60 / Daño +40"]
 infobox:
   tipo: Guía de fauna y monturas
   subsistema: Dirección / Bestiario (Core + Gaïa I)
@@ -28,18 +27,29 @@ infobox:
     book: Gaïa Vol. I
     pages: "296–297"
     section: "Capítulo VII: Animales"
-  terminosClave: [Monturas, Mascotas, Ilona, Gato, Bestiario, Combate montado]
+  terminosClave: [Monturas, Mascotas, Ilona, Gato, Culastis, Acinonyx, Mesagardón, Tiranosaurio, Natura 0]
 references:
   - book: Core Exxet
     pages: "301"
   - book: Gaïa Vol. I
     pages: "296–297"
 status: revisado
-lot: R12A
+lot: R12C
 ---
 
-## Animales en partida (sin duplicar Bestiario)
+## Reglas transversales para fauna y mascotas en mesa
 
-Todas las estadísticas completas de fauna residen en la pestaña **Bestiario** de la app (ver [[taxonomia-de-seres-sobrenaturales|Taxonomía de Seres Sobrenaturales]]). En dirección ten presentes tres reglas rápidas: los animales naturales tienen **`Natura 0`** ([[puntos-de-destino|Puntos de Destino]]), los **gatos** perciben lo sobrenatural y *La Vigilia* de forma innata, y las monturas en combate siguen [[combate-montado-aereo-y-submarino|Combate Montado, Aéreo y Submarino]].
+Las fichas íntegras se consultan en la pestaña **Bestiario** de la aplicación (ver [[taxonomia-de-seres-sobrenaturales|Taxonomía de Seres Sobrenaturales]]). Al dirigir animales en partida, aplica estas pautas:
 
-Consulta también [[familiares-y-vinculos|Familiares y Vínculos]].
+- **Natura `0`:** los animales naturales no poseen *Puntos de Destino*, limitan sus tiradas abiertas a un solo grado y no logran éxito automático con `100` en Resistencias (salvo cerca de un *Núcleo trascendental* de `Natura +20`; ver [[puntos-de-destino|Puntos de Destino]]).
+- **Percepción de lo oculto:** los **gatos** (`Nv 0`), el **Nya Leusi** (`Nv 3`) y el **Acinonyx** (`Nv 3`) poseen **Ver lo sobrenatural** de forma innata; los gatos también atisban *La Vigilia* (ver [[reglas-de-la-vigilia-en-partida|Reglas de la Vigilia en Partida]]).
+- **Lazos y monturas especiales:** la **Ilona** (montura de Baho, `Atletismo 200`, `Saltar 140`, `PV 875`) desarrolla un **lazo espiritual con su jinete**. El *Caballo de Guerra* pasa de `TA 3` a **`TA 5` con bardas**.
+- **Riesgos letales y puntos débiles:**
+  - **Culastis (`Nv 1`):** su mordisco inocula **Veneno Nivel `60`** (`RV 80` o muerte instantánea) pese a su daño base `5`.
+  - **Lija coralina (`Nv 1`):** *Movimiento acuático*, *Rastrear `70` (sangre)* y mordisco `PEN` con *Daño `+30`*.
+  - **Mesagardón (`Nv 3`):** *Barrera de daño `60`* y *Armadura natural `4` (`TA 6`)* con rasgo **Abierta en la panza** (permite atacar el punto desprotegido con ataque apuntado).
+  - **Acinonyx (`Nv 3`):** añade **tentáculo** con *Presa `10`* (`CON`) junto a garras con *Daño `+40`*.
+  - **Tiranosaurio (`Nv 6`):** *PV `2.765`*, *TA `6`*, *Barrera de daño `60`*, *Daño `165` (`+40`, `PEN`)* y *Resistir el dolor `50`*.
+- **Monturas en batalla y familiares:** aplica [[combate-montado-aereo-y-submarino|Combate Montado, Aéreo y Submarino]] para cargas o combate a caballo, y [[familiares-y-vinculos|Familiares y Vínculos]] para compañeros atados por magia.
+
+Consulta también [[habilidades-secundarias-y-dificultades|Habilidades Secundarias]] (*Animales* y *Montar*).

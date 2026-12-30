@@ -1,30 +1,33 @@
 ---
 slug: fe-de-erratas-core-exxet
 title: Fe de Erratas de Core Exxet y Edición Revisada
-aliases: [Erratas Core Exxet, Fe de erratas Core, Cambios Core Exxet, Regla del 10 errata, Apto en una materia errata]
+aliases: [Erratas Core Exxet, Fe de erratas Core, Cambios Core Exxet, Regla del 10 errata, Apto en una materia errata, CW2 erratas]
 namespace: reglas
 category: faq
 bookTheme: core
 priority: 97
-tldr: "Reúne todas las correcciones oficiales de la Edición Revisada (Complemento Web Vol. 2, pp. 1–2) y de Core Exxet (Complemento Web Vol. 3, pp. 2–4), incluyendo la Regla del 10 (10 → +12, sin regla del 1), Resistencias automáticas sin +20, Ataque asesino (-170 HD), Pifias, Armas Enormes/Gigantes, Sentidos Agudos (+50/+1 PER; +80 Tuan Dalyr) y el cambio al sistema mágico de 4 grados."
+tldr: "Listado completo y consultable en mesa de todas las erratas y reglas alteradas de Core Exxet (Complemento Web Vol. 3, pp. 2–4) y de la Edición Revisada (Complemento Web Vol. 2, pp. 1–2): Regla del 10, Resistencias automáticas, Ataque asesino (-170 HD), conjuros corregidos, Pifia, armas, yelmos, Paladines, Telepatía/Sentiente, Balística y Jedah 65."
 tldrSteps:
-  - "Sustituir cualquier lectura de la Edición Revisada antigua por los cambios troncales de Core Exxet listados abajo."
-  - "Para la errata de Ataque asesino (-170 HD en lugar de +170 HA), consultar Subterfugio en Combate."
-  - "Para las erratas psíquicas de CW2 p. 2 (Balística, Telepatía/Sentiente, Incremento Total), consultar Balística y Poderes Visibles."
+  - "En Core Exxet, priorizar siempre la tabla de CW3 pp. 2–4 frente a erratas arrastradas de ediciones anteriores."
+  - "En campañas que consulten el básico antiguo o conjuros no reimpresos, aplicar las correcciones de CW2 pp. 1–2."
+  - "Para dudas de Balística o Telepatía/Sentiente revisar Balística y Poderes Visibles; para Armas Imposibles ver Fe de Erratas de Dominus Exxet."
 quickTable:
-  caption: "Erratas principales de Core Exxet (Complemento Web Vol. 3, pp. 2–4)"
-  headers: [Regla / Página Core, Corrección oficial]
+  caption: "Fe de erratas oficial de Core Exxet (Complemento Web Vol. 3, pp. 2 y 4)"
+  headers: [Regla / Página Core, Corrección oficial CW3]
   rows:
-    - ["Resistencia (p. 8)", "Éxito automático si Resistencia base ≥ dificultad (sin exigir +20)"]
-    - ["Regla del 10 (p. 8)", "10 natural en 1d10 suma 12 al atributo (no existe regla del 1)"]
-    - ["Apto en una materia (p. 19)", "Se descarta el 3.er punto (no hay secundarias de coste 4)"]
+    - ["Resistencia (p. 8)", "Éxito automático si Res. base ≥ dificultad (sin +20)"]
+    - ["Regla del 10 (p. 8)", "10 natural en 1d10 suma 12 (ej. DES 9 + 10 = 21; sin regla del 1)"]
+    - ["Apto en una materia (p. 19)", "Descartado el 3.er punto (no hay secundarias de coste 4)"]
     - ["Ataque asesino (p. 99)", "-170 a la Defensa rival (no +170 al Ataque)"]
-    - ["Calidad de armas (Rotura)", "+2 Rotura por cada +5 Calidad (no +5)"]
-    - ["Sentidos Agudos", "+50 Adv./Bus. y +1 PER (+80 en Tuan Dalyr)"]
-    - ["Aprendizaje Innato", "Eliminada la opción de 3 PC"]
-    - ["Ataques adicionales", "-20 Pequeñas, -30 Medianas, -40 Grandes (antes -25 plano)"]
-    - ["Resistir el golpe", "-80 a la defensa (antes mitad de HD)"]
-    - ["Incapaz de Errar (p. 292)", "Descartada la regla de chequeos enfrentados de características"]
+    - ["Creación Menor (p. 135)", "Presencia máxima en Grado Arcano = 30"]
+    - ["Crear Fuego (p. 154)", "Conjuro de nivel 2"]
+    - ["Adquirir Cap. Naturales (p. 164)", "En Grado Intermedio otorga +100 PD"]
+    - ["Invisibilidad Ilusoria (p. 168)", "INT requerida: 12 (Avanzado) y 15 (Arcano)"]
+    - ["El Despertar (p. 176)", "Nivel máximo de objetivo en Arcano = 15"]
+    - ["Incapaz de Errar (p. 292)", "Descartados chequeos enfrentados de características"]
+    - ["Sentidos Agudos (CW3 p. 4)", "+50 Adv./Bus. y +1 PER (+80 en Tuan Dalyr)"]
+    - ["Añadidos incrementados (CW3 p. 4)", "Cada uno equivale a 10 Zeón ya invertidos (ej. 2 = 80 por 100)"]
+    - ["Némesis vs 4 grados (CW3 p. 4)", "Baja de grado si cae Zeón; bajo Base se destruye"]
 infobox:
   tipo: Fe de erratas oficial
   subsistema: FAQ / Core Exxet
@@ -32,28 +35,37 @@ infobox:
     book: Complemento Web Vol. 3
     pages: "2–4"
     section: "Fe de Erratas y Especificaciones de Cambios Core Exxet"
-  terminosClave: [Core Exxet, Regla del 10, Ataque asesino, Sentidos Agudos, CW2, CW3]
+  terminosClave: [Core Exxet, Regla del 10, Ataque asesino, Sentidos Agudos, CW2, CW3, Balística, Paladín]
 references:
   - book: Complemento Web Vol. 2
     pages: "1–2"
   - book: Complemento Web Vol. 3
     pages: "2–4"
 status: revisado
-lot: R12B
+lot: R12C
 ---
 
-## Erratas puntuales de conjuros en Core Exxet (CW3, p. 2)
+## Erratas de la Edición Revisada (CW2, pp. 1–2)
 
-- **Creación Menor (p. 135):** presencia máxima del objeto en Grado Arcano = **`30`**.
-- **Crear Fuego (p. 154):** es conjuro de nivel **`2`**.
-- **Adquirir Capacidades Naturales (p. 164):** en Grado Intermedio otorga **`+100 PD`**.
-- **Invisibilidad Ilusoria (p. 168):** Inteligencia requerida `12` (Avanzado) y `15` (Arcano).
-- **El Despertar (p. 176):** nivel máximo en Grado Arcano = **`15`**.
+| Área (Pág. Ed. Rev.) | Corrección exacta |
+| --- | --- |
+| **La Pifia (`p. 46`)** | Rangos: `1–50`, `51–100` y `+101` |
+| **Secundarias (`pp. 49–52`)** | *Arte, Música y Valoración Mágica* usan **`POD`** |
+| **Cansancio (`p. 57`)** | Vale en combate para `DES` y `AGI`; `3 pts` = `1,5–3 h` descanso |
+| **Bárbaro (`p. 59`) y precios (`p. 68`)** | *Hacha de combate* = dos manos; *Pólvora* (2 disp.) `10 MO`; *Catalejo* `150 MO`; *Libro grande* `1 MO` |
+| **Armas (`pp. 69–74`)** | *Espada ancha `-5`* daño `45`; *Enormes* `+6 ENT/+3 ROT`, *Gigantes* `+16 ENT/+8 ROT`; críticos presa = `CON`; FUE 1/2m: *Bastarda `7/9`, Lanza `4/6`, Tridente `6/7`, Hacha leñador `5/7`*; *Jabalina* cadencia `80`; *Arco Largo (Compuesto)* 2 manos |
+| **Yelmos / Vuelo / Lanzamiento (`pp. 79, 85, 91`)** | Duros: *Anilla, Frentón, Coronilla, Completo Abierto*; blando: *Capucha de malla*; *Tabla 40 Vuelo* `7–14`; `4` proyectiles `-30` |
+| **Esencia (`p. 119`) y *Jedah* (`p. 267`)** | Vía opuesta a *Esencia* = *Ilusión*; *Señor de las Sombras* exige **`Elan 65`** |
+| **Conjuros (`pp. 127–177`)** | *Rey Pesadillas* (`p. 127`): GN 30 si sueño agradable; *Metamorfismo* (`p. 131`): sin `+10 m`; *Destr. Matrices* (`p. 134`): Pasivo; *Magia Cap. Fuego* (`p. 147`): `+1` solo `1` atrib.; *Crear Ifreet* (`p. 147`): elem. fuego; *Escudo Magnético* (`p. 149`): Pasivo/Defensa; *Resistencia* (`p. 150`): `+50 PV`; *Barrera Almas* (`p. 152`): *Lluvia de Destrucción*; *Confusión* (`p. 157`): `RM 120`; *Drenar Vida* (`p. 160`): Pasivo; *Cambio Aspecto* (`p. 169`): sin `+10` Presencia; *Desproteger* (`p. 160`): Automático; *Fortalecer Magia* (`p. 177`): Nv `90–100` |
+| **Psíquicos (`pp. 207–209`)** | *Incr. Percepción*: sin añadido; *Incr. Total*: ½ progreso sobre `10`; *Descarga/Cúpula de Energía*: visibles sin ver matrices |
 
-## Erratas destacadas de la Edición Revisada (CW2, pp. 1–2)
+## Reglas alteradas (CW2, p. 2)
 
-- **Generales y equipo:** *Pifia* (`1–50 / 51–100 / +101`); *Arte, Música y Valoración Mágica* usan **`POD`**; *Cansancio* vale para combate `DES` y `AGI` (`3` pts = `1,5–3 h`); *Hacha de combate* = dos manos; *Pólvora* (2 disp.) `10 MO`, *Catalejo* `150 MO`, *Libro grande* `1 MO`; *Espada Ancha `-5`* daño `45`.
-- **Armas y armaduras:** *Enormes* `+6 ENT / +3 ROT`, *Gigantes* `+16 ENT / +8 ROT`; críticos de presa = `CON`; FUE 1/2 manos: *Bastarda `7/9`, Lanza `4/6`, Tridente `6/7`, Hacha leñador `5/7`*; *Jabalina* cadencia `80`; *Arco Largo (Compuesto)* a dos manos; yelmos duros (*Anilla, Frentón, Coronilla, Completo Abierto*) vs. blandos (*Capucha de malla*); *Tabla 40 Vuelo* `7–14`; `4` proyectiles `-30`.
-- **Reglas alteradas:** *Paladín / Paladín Oscuro* (p. 37) pueden cambiar bonos sobrenaturales por `+10 Frialdad / Resistir el dolor` por nivel; *Homúnculo* sin *El Don*; *Incremento de Reacción* (p. 138) mitad sobre turno `200`; *Jedah* `Elan 65`.
+- **Paladín (`p. 37`):** sin habilidades sobrenaturales, cambia `+10 Desconvocar / +20 Zeón` por **`+10 Frialdad` / nivel**.
+- **Paladín Oscuro (`p. 37`):** sin sobrenatural, cambia `+10 Controlar / +20 Zeón` por **`+10 Resistir el dolor` / nivel**.
+- **Homúnculo (`p. 129`):** incapaz de poseer *El Don*.
+- **Incremento de Reacción (`p. 138`):** desde Turno `200`, el aumento se reduce a la mitad.
+- **Telepatía y Sentiente (`pp. 198, 210`):** afectan aunque Proyección < HD rival; si no alcanzan `10 %`, el blanco gana **`+60 RP`**.
+- **Balística (`p. 201`):** tabla revisada desde `20` (*Fatiga 4*) hasta `440 Zen` (`+60` Proyección / `150 m`); en área daño `+50 %` (ver [[balistica-y-poderes-visibles|Balística y Poderes Visibles]]).
 
-Consulta [[metarreglas-y-erratas-generales|Metarreglas y Erratas Generales]], [[subterfugio-en-combate|Subterfugio en Combate]] y [[balistica-y-poderes-visibles|Balística y Poderes Visibles]].
+Consulta [[metarreglas-y-erratas-generales|Metarreglas y Erratas Generales]] y [[subterfugio-en-combate|Subterfugio en Combate]].

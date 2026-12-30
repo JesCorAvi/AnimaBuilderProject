@@ -37,11 +37,17 @@ status: revisado
 lot: R12A
 ---
 
-## Uso en partida de Contactos, Aliados y Enemigos
+## Uso en partida de Contactos, Aliados y Enemigos (pp. 288–289)
 
-Las cifras de la **Tabla 33** (*quickTable*) representan el **mínimo en PC**: invertir `3 PC` en una organización de coste `2` sitúa los contactos en sus altas esferas (*Gaïa Vol. I*, p. 288).
+Las cifras de la **Tabla 33** (*quickTable*) fijan el **mínimo en PC** para acceder a esa esfera o institución, pero no el techo: cualquier jugador puede invertir más `PC` (hasta `3`) para escalar el rango y alcance de su influencia (*ej.:* `3 PC` en la *Orden de Magus* sitúan al contacto en las más altas esferas de la organización).
 
-- **Alcance realista:** un contacto en la *Orden de Magus* brinda saber sobrenatural, pero rara vez rumores de taberna o política local.
-- **Aliado Poderoso (`1–3 PC`) y Enemigo Poderoso (`+1–2 PC`):** tienen impacto exclusivamente interpretativo, calibrando la talla del protector o perseguidor con la misma **Tabla 33**.
+- **Ámbito realista de ayuda:** los contactos solo aportan información o apoyo limitado dentro de **su campo natural**. Un enlace en la *Orden de Magus* conoce secretos arcanos, pero poco sabrá de intrigas callejeras o contrabando portuario; para esto último corresponden los *Bajos fondos* o *Sol Negro*.
+- **Aliado Poderoso (`1 / 2 / 3 PC`):** una figura individual con poder o influencia (noble, señor del crimen, hechicero) dispuesta a asistir al personaje cuando lo requiera; su talla e impacto se calibran con la misma **Tabla 33** (plano interpretativo).
+- **Enemigo Poderoso (`+1 / +2 PC`):** desventaja espejo (ver [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo de Gaïa]]). Otorga PC adicionales a cambio de un perseguidor o facción empeñada en destruir al personaje (p. ej. la *Inquisición* cazándolo por brujería), escalando su peligro según el coste de *Tabla 33*.
+
+## Criterio de arbitraje para el DJ
+
+- **Sin convertirlos en muleta:** los contactos dan pistas, refugio temporal o acceso a bibliotecas/audiencias; no sustituyen a la aventura ni resuelven combates principales salvo pacto dramático.
+- **Mantenimiento coherente:** pedir favores ilegales o arriesgados puede exigir contraprestaciones, dinero o favores futuros, y traicionar a un contacto puede transformarlo en *Enemigo poderoso*.
 
 Consulta [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo, Ventajas y Desventajas de Gaïa]] y [[fama-y-reconocimiento|Fama y Reconocimiento]].

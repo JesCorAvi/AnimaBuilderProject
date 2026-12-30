@@ -39,10 +39,13 @@ lot: R12A
 
 ## Mecánica y ritmo cinematográfico (LQC, p. 180)
 
-Pensado para duelos épicos donde un héroe retiene a un general mientras sus aliados huyen o detienen un ritual, el **Combate Dramático** multiplica la duración ficticia de cada asalto (`3 s → 6 s → 12 s → 24 s → 1 min`) sin alterar el gasto ni la secuencia de reglas.
+El **Combate Dramático** resuelve el clásico problema de los duelos épicos donde uno o dos personajes contienen a un general oscuro para ganar tiempo mientras el resto detiene un ritual: en un combate normal, pocos asaltos suman apenas unos segundos reales. Esta modalidad opcional **expande la duración en ficción** de cada turno sin añadir tiradas en la mesa (todos los jugadores deben conocer que está activa desde el principio):
 
-- **Qué representa:** cada intercambio resuelve decenas de golpes, fintas y maniobras; en magia, Ki o psíquicos, el efecto activado es el único que cristaliza tras esos intercambios.
-- **Reinicio:** cuando ocurre una **presa**, parálisis u obstáculo que exige tiempo real exacto, el asalto siguiente regresa a **`3 segundos`** hasta resolverse.
-- **Límites recomendados:** combatientes de habilidad media `≤ 150` no deberían pasar de `12 s`; el asalto de `1 minuto` se reserva a partir de habilidad **`200+`**.
+- **Escalado temporal exacto:** 1.er asalto **`3 s`** (toma de contacto normal para permitir una victoria rápida o dramática), 2.º asalto **`6 s`**, 3.er asalto **`12 s`**, 4.º asalto **`24 s`** y del 5.º en adelante **`1 minuto`** por asalto.
+- **Mismas reglas mecánicas:** cada `HA/HD` representa una larga sucesión cinematográfica de choques, fintas y desplazamientos por un escenario amplio. Los usuarios de magia, Ki o poderes psíquicos siguen acumulando y activando exactamente igual; en ficción se sobreentiende que ejecutan múltiples hechizos o técnicas, aunque únicamente **cristaliza de forma decisiva** el que logran activar en ese asalto.
+- **Neutralización y reinicio a `3 s`:** si un combatiente sufre una **presa**, parálisis o cualquier efecto sobrenatural que lo detenga o fije un plazo exacto, el asalto inmediatamente posterior vuelve a durar **`3 segundos`** y permanece así hasta resolver la situación. El DJ también puede reducir un asalto manualmente por exigencia narrativa.
 
-Combina especialmente bien con [[combate-de-masas|Combate de Masas]]. Ver [[flujo-del-asalto|Flujo del Asalto]].
+## Limitaciones, escala y sinergia (p. 180)
+
+- **Topes recomendados por habilidad:** no subas por encima de **`12 segundos`** por asalto si la habilidad media de los combatientes no supera **`150`**, ni al escalón de **`1 minuto`** si no superan **`200`**.
+- **Combinación con *Combate de Masas*:** *LQC* (p. 183) recomienda enlazar ambas modalidades para prolongar batallas heroicas contra hordas o ejércitos enteros sin volver tediosa la sesión. Ver [[combate-de-masas|Combate de Masas]] y [[flujo-del-asalto|Flujo del Asalto]].

@@ -1,19 +1,19 @@
 ---
 slug: juicios-y-procesos-legales
 title: Juicios y Procesos Legales (Tablas 40–41)
-aliases: [Juicios, Procesos legales, Tabla 40 Juicios, Tabla 41 Veredicto, Absuelto, Pena máxima]
+aliases: [Juicios, Procesos legales, Tabla 40 Juicios, Tabla 41 Veredicto, Absuelto, Pena máxima, Ley y Persuasión]
 namespace: reglas
 category: direccion
 bookTheme: core
 priority: 84
-tldr: "Gaïa Vol. I (p. 294, Tablas 40–41) resuelve juicios en estados con estructura judicial mediante un control enfrentado entre acusado/abogado y acusación usando la media de Persuasión y Ley más modificadores (+20..-120/+120). El margen define el veredicto: Absuelto (≥0), Pena mínima (-1..-20), normal (-21..-80) o máxima (≤-81)."
+tldr: "Gaïa Vol. I (p. 294, Tablas 40–41) resuelve juicios en estados con estructura judicial mediante un control enfrentado entre acusado/abogado y acusación usando (Persuasión + Ley) / 2 más los 11 modificadores oficiales de Tabla 40 (+20..-120/+120). El margen final determina el veredicto en Tabla 41: Absuelto (≥0), Pena mínima (-1..-20), normal (-21..-80) o máxima (≤-81)."
 tldrSteps:
-  - "Comprobar que el país posea sistema judicial (en lugares como Salazar o Haufman rigen tradición o fuerza)."
-  - "Usar la interpretación y pruebas reunidas por los PJ para fijar los modificadores de la Tabla 40."
-  - "Tirar enfrentado con (Persuasión + Ley) / 2 + modificadores (en juicios largos, acumular varias tiradas)."
-  - "Leer el veredicto en la Tabla 41 según el margen final a favor o en contra del acusado."
+  - "Verificar que el país posea sistema judicial real (no aplica en Salazar ni Haufman, donde priman tradición o fuerza bruta)."
+  - "Recopilar pruebas, testigos e interpretación previa para fijar los modificadores aplicables de la Tabla 40."
+  - "Resolver control enfrentado con (Persuasión + Ley) / 2 + modificadores (en procesos largos, sumar los márgenes de varias tiradas)."
+  - "Leer el margen a favor o en contra del acusado en la Tabla 41 para dictar sentencia."
 quickTable:
-  caption: "Tablas 40 y 41: Juicios y Veredicto (Gaïa Vol. I p. 294)"
+  caption: "Tablas 40 y 41: Modificadores y Veredicto (Gaïa Vol. I p. 294)"
   headers: [Situación (T40), Mod., Margen acusado (T41), Veredicto]
   rows:
     - ["Opinión pública a favor / contra", "+20 / -40", "+0 o más", "Absuelto"]
@@ -28,7 +28,7 @@ infobox:
     book: Gaïa Vol. I
     pages: "294"
     section: "Juicios y Procesos Legales (Tablas 40–41)"
-  terminosClave: [Juicios, Tabla 40, Tabla 41, Ley, Persuasión, Veredicto]
+  terminosClave: [Juicios, Tabla 40, Tabla 41, Ley, Persuasión, Veredicto, Chivo expiatorio]
   formulasRapidas:
     - etiqueta: Habilidad base de juicio
       formula: "(Persuasión + Ley) / 2"
@@ -37,13 +37,41 @@ references:
     pages: "294"
     section: "Juicios y Procesos Legales (Tablas 40–41)"
 status: revisado
-lot: R12A
+lot: R12C
 ---
 
-## Desarrollo y resolución (p. 294)
+## Ámbito de aplicación y tirada base
 
-Nunca debe reducirse un juicio interesante a una sola tirada fría: las pesquisas, testigos encontrados y coartadas preparan los modificadores de la **Tabla 40** (*quickTable*). Los estados influidos por el *Sacro Santo Imperio* comparten base legal (la habilidad **Ley** aplica penalizadores en jurisdicciones muy distintas).
+Estas reglas solo se emplean en principados y naciones con una **estructura judicial establecida**. En territorios como **Salazar** o **Haufman**, donde las disputas se zanjan por tradición tribal o fuerza bruta, no existe proceso formal. Los reinos influidos por el *Sacro Santo Imperio* comparten base legal, mientras que fuera de su órbita el DJ puede penalizar **Ley**.
 
-- **Juicios complejos:** realiza varias tiradas enfrentadas y suma los márgenes parciales para determinar el veredicto definitivo en la **Tabla 41**.
+- **Partes enfrentadas:** el **defensor** (el propio acusado o su representante legal) contra la **acusación**. Ambas partes efectúan una tirada enfrentada con **`(Persuasión + Ley) / 2`** (ej. *Persuasión* `80` y *Ley* `40` → base **`60`**).
+- **No sustituir la investigación por dados:** antes del juicio, la aventura debe centrarse en encontrar pruebas, testigos y coartadas que activen o neutralicen los modificadores de la **Tabla 40**.
+- **Juicios largos y complejos:** realiza **varias tiradas enfrentadas** (una por sesión o fase probatoria); cada resultado refleja la evolución pública del proceso y la **suma acumulada de los márgenes parciales** decide el veredicto final.
+- **Factores externos del juez:** si el magistrado siente animadversión o existe soborno o presión oculta, el DJ añade el modificador discrecional que estime apropiado.
 
-Consulta [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo y Nuevas Secundarias]] y [[fama-y-reconocimiento|Fama y Reconocimiento]].
+## Tabla 40: Definiciones oficiales de los 11 modificadores
+
+| Situación | Modificador | Criterio exacto de aplicación |
+| --- | --- | --- |
+| Opinión pública a favor | `+20` | Solo al **defensor** y solo en juicios de gran trascendencia social en los que la calle simpatiza con el acusado |
+| Opinión pública en contra | `-40` | Solo contra el **defensor** y solo en juicios de interés público donde la población desea verlo condenado |
+| Testigo clave | `+60 / -60` | Para la parte con un testigo que presenció los hechos con claridad y carece de interés aparente |
+| Multitud de testigos | `+30 / -30` | Gran número de testigos menores que inclinan el relato a favor o en contra |
+| Chivo expiatorio | `-20` | La sociedad exige un culpable y a las autoridades les importa poco la inocencia real |
+| Crimen horrible | `-20` | Delito especialmente grave para la moral del país (asesinato ritual, brujería en estado eclesiástico) |
+| Posición social inferior | `-50` | Acusado de clase baja enfrentado a nobleza o Iglesia |
+| Posición social superior | `+50` | Acusado de clase alta enfrentado a alguien de clase baja |
+| Indicios dudosos | `+20 / -20` | Pistas circunstanciales a favor o en contra, nada concluyente |
+| Pruebas menores | `+60 / -60` | Evidencias claras que señalan culpabilidad o inocencia |
+| Pruebas aplastantes | `+120 / -120` | Evidencias innegables (ej. hallado junto al cadáver con arma ensangrentada gritando su autoría) |
+
+## Tabla 41: Resolución del veredicto
+
+| Margen del acusado | Veredicto | Consecuencia |
+| --- | --- | --- |
+| `+0` o superior | **Absuelto** | Declarado inocente de los cargos |
+| `-1` a `-20` | **Pena mínima** | Condenado, pero con atenuantes que fijan la sanción más leve posible |
+| `-21` a `-80` | **Pena normal** | Condena ordinaria prevista por la ley para ese delito |
+| `-81` o menos | **Pena máxima** | Condenado sin duda alguna a la pena más severa contemplada |
+
+Consulta [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo y Nuevas Secundarias]], [[fama-y-reconocimiento|Fama y Reconocimiento]] y [[reglas-de-religiones-y-ordenes-gaia|Reglas de Religiones y Órdenes]].
