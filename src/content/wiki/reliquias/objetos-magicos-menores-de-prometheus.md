@@ -62,29 +62,34 @@ Esta entrada indexa los **67 objetos mágicos menores e intermedios** recogidos 
 | [[envidia-de-primavera|Envidia de Primavera]] | `2` | `240/280/320` · Pres `65` | Daga `+5`, fundirse madera, raíces `30 m` | `16.000 MO` (`B`) |
 | [[gnome-ares|Gnome Ares]] | `2` | `180/240/280` · Pres `130` | Hacha `+10`, `+10 HA`, abre grieta `20 m` | `18.000 MO` (`NA`) |
 
-## Artefactos Intermedios — Pendientes (pp. 41–54)
-- **Redes Mantincore** (*Prometheus Exxet*, p. 41)
-- **Seiken** (*Prometheus Exxet*, p. 41)
-- **Canace** (*Prometheus Exxet*, p. 41)
-- **Gema de la Mañana** (*Prometheus Exxet*, p. 42)
-- **Brazal del Dragón** (*Prometheus Exxet*, p. 42)
-- **Duman** (*Prometheus Exxet*, p. 42)
-- **Nihilims** (*Prometheus Exxet*, p. 42)
-- **Macahuitl** (*Prometheus Exxet*, p. 43)
-- **Ramudah** (*Prometheus Exxet*, p. 43)
-- **Taiyonotsuki** (*Prometheus Exxet*, p. 43)
-- **Daga del Exilio** (*Prometheus Exxet*, p. 43)
-- **Dagas del Sol y la Luna** (*Prometheus Exxet*, p. 44)
-- **Mournehäven** (*Prometheus Exxet*, p. 44)
-- **Kaithel** (*Prometheus Exxet*, p. 44)
-- **Exuberwulf** (*Prometheus Exxet*, p. 45)
-- **Armaduras de Dragón** (*Prometheus Exxet*, pp. 45–46)
-- **Nudus** (*Prometheus Exxet*, p. 46)
-- **Anillo de Rafael** (*Prometheus Exxet*, p. 46)
-- **Sylphide** (*Prometheus Exxet*, p. 47)
-- **Anillo de No Muerto** (*Prometheus Exxet*, p. 47)
-- **Argón** (*Prometheus Exxet*, p. 47)
-- **Brújula de Uriel** (*Prometheus Exxet*, p. 47)
+## Artefactos Intermedios — Parte 2 enlazada (pp. 41–47)
+
+| Objeto | Nv | Fábula / Presencia | Efecto rápido | Sol Negro |
+| --- | :---: | --- | --- | --- |
+| [[redes-mantincore|Redes Mantincore]] | `2` | `180/240/280` · Pres `65` | Red `+5` energía, Presa `12/14`, RM `120` | `650 MO` (`—`) |
+| [[seiken|Seiken]] | `2+` | `140/240/280` · Pres `140` | Katana `+10`, `-2 TA`, traba armaduras | `28.500 MO` (`NA`) |
+| [[canace|Canace]] | `2` | `140/180/240` · Pres `65` | Arco `+5`, `-2/-4 TA` (o `+10 DB` sin arm.) | `1.650 MO` (`—`) |
+| [[gema-de-la-manana|Gema de la Mañana]] | `2+` | `140/240/320` | Brazal `+10`, disparo `4 Ki`, escudo `250` | `32.000 MO` (`NA`) |
+| [[brazal-del-dragon|Brazal del Dragón]] | `2` | `240/280/320` | Inmune 10 int. Fuego; cono `20 m` `DB 80` | `6.000 MO` (`B`) |
+| [[duman|Duman]] | `2+` | `240/280/320` · Pres `125` | Lanza `+10`, bruma `30 m`, intangibilidad | `24.000 MO` (`NA`) |
+| [[nihilims|Nihilims]] | `2` | `240/280/320` | Armas `+10` energía de Oscuridad (Jaeger) | `8.000 MO` (`B`) |
+| [[macahuitl|Macahuitl]] | `2` | `120/140/180` · Pres `65` | Maza `+5`, energía, críticos de Fuego | `2.500 MO` (`NA`) |
+| [[ramudah|Ramudah]] | `2` | `120/140/180` · Pres `60` | Átlatl `+5`, `+4 FUE` alc., `+40 DB` disparo | `2.200 MO` (`NA`) |
+| [[taiyonotsuki|Taiyonotsuki]] | `2` | `140/180/240` | Vaina: tras 5 as., desenvaine `+15` ENE | `1.800 MO` (`B`) |
+| [[daga-del-exilio|Daga del Exilio]] | `2` | `140/180/240` | Desconvoca (RM `80+daño`), `+20` Contr./Desc. | `4.800 MO` (`—`) |
+| [[dagas-del-sol-y-la-luna|Dagas del Sol y la Luna]] | `2+` | `140/180/240` · Pres `115` | `0/+5/+10` luz; descarga `20 m`; área ½ pen. | `125.000 MO` (`NA`) |
+| [[mournehaven|Mournehäven]] | `2+` | `40/280/320` · Pres `175` | Espada bastarda `+15`, energía, sec. Frío | `500.000 MO` (`NA`) |
+| [[kaithel|Kaithel]] | `2` | `140/180/240` · Pres `70` | Arco largo `+5`, `120 m`, suma `DES` al daño | `2.100 MO` (`—`) |
+| [[exuberwulf|Exuberwulf]] | `2+` | `180/240/280` · Pres `145` | Completa `+10`, `FUE 12/+3`, Barrera `80` | `35.000 MO` (`NA`) |
+| [[armaduras-de-dragon|Armaduras de Dragón]] | `2` | `180/240/280` · Pres `135–145` | Coraza `+10` (no ENE), `+4 TA` / 10 int. elem. | `16.000 MO` (`B`) |
+| [[nudus|Nudus]] | `2` | `120/140/180` | `140 Adv/Buscar`, ½ Zeón cham., ver esp. | `1.050 MO` (`—`) |
+| [[anillo-de-rafael|Anillo de Rafael]] | `2` | `180/240/280` | Sin magia; Regen. base `10` o `+2` (máx. 16) | `2.500 MO` (`B`) |
+| [[sylphide|Sylphide]] | `2` | `240/280/320` · Pres `120` | Estoque `+10`, `+10` Turno, teletransp. `>5 m` | `13.500 MO` (`B`) |
+| [[anillo-de-no-muerto|Anillo de No Muerto]] | `2` | `240/280/320` | Enmascara esencia como no-muerto | `1.500 MO` (`B`) |
+| [[argon|Argón]] | `2` | `180/240/280` · Pres `65` | Hacha `+5`, llamas, `+5 ACT`/`+10 Pot.`, Desarme | `3.500 MO` (`—`) |
+| [[brujula-de-uriel|Brújula de Uriel]] | `2` | `240/280/320` | Apunta a la libertad; `+25` Res. control | `7.500 MO` (`NA`) |
+
+## Artefactos Intermedios — Pendientes (pp. 48–54)
 - **Arachne** (*Prometheus Exxet*, p. 48)
 - **Syl´granai, Flechas Exterminadoras** (*Prometheus Exxet*, p. 48)
 - **Capa de Fase** (*Prometheus Exxet*, p. 48)
