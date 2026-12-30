@@ -1,7 +1,7 @@
 ---
 slug: convocacion-y-pactos
 title: Convocación, Invocaciones y Pactos
-aliases: [Convocación, Convocatoria, Convocar, Controlar, Dominar, Atar, Desconvocar, El Loco, Gnosis convocatoria, Círculo de convocadores]
+aliases: [Convocación, Convocatoria, Convocar, Controlar, Dominar, Atar, Desconvocar, Gnosis convocatoria, Círculo de convocadores]
 namespace: reglas
 category: magia
 bookTheme: arcana

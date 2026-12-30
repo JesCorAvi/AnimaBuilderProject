@@ -1,7 +1,7 @@
 ---
 slug: interaccion-entre-subsistemas
 title: Interacción entre Subsistemas (Magia, Ki, Psíquicos y Sagrado)
-aliases: [Interacción entre subsistemas, Sagrado e impío, Combinar hechizos y técnicas, Mina de fuego en flecha, Cubrir y apartar, Penalizador máximo, Elementales puros, El Juicio]
+aliases: [Interacción entre subsistemas, Sagrado e impío, Combinar hechizos y técnicas, Mina de fuego en flecha, Cubrir y apartar, Penalizador máximo, Elementales puros]
 namespace: reglas
 category: direccion
 bookTheme: core

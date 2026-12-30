@@ -98,6 +98,21 @@ Una Sheele **no usa PD** ni tiene fichas convencionales (comparte **Resistencias
 :::author-faq{id="faq-shl-defensa-contra"}:::
 :::author-faq{id="faq-shl-multiples-y-esencia"}:::
 
+## Aspecto y personalidad de las 8 Sheele (Arcana Exxet, pp. 92–99)
+
+*(Los atributos base, poderes iniciales, Tabla 14 y 95 mejoras ya residen estructurados en `sheele.json` y se muestran abajo en vivo.)*
+
+| Elemento / Nombre | Aspecto habitual | Personalidad típica |
+| --- | --- | --- |
+| **Aire (*Haley*)** | Niña élfica de pelo azul/eléctrico rodeada de vientos | Altiva y voluble; oculta su afecto tras actitud brusca |
+| **Agua (*Corale*)** | Sirena diminuta alada (o humanoide de hielo) | Tranquila, agradable y amable con su señor |
+| **Fuego (*Faren*)** | Jovencita élfica envuelta en llamas cálidas inocuas | Muy activa, fanfarrona y amante de la acción |
+| **Tierra (*Emerald*)** | Jovencita regordeta cubierta de gemas y roca | Cabezona y simple, pero la más devota a su amo |
+| **Luz (*Shina*)** | Hada tradicional con vestido lujoso y corona luminosa | Educada, serena y curiosa por aprender |
+| **Oscuridad (*Xianne*)** | Piel azulada/blanca, plumas negras y atuendo gótico | Maliciosa, fría y distante salvo respeto hacia su amo |
+| **Naturaleza (*Quinn*)** | *Niña de las flores* con pétalos y pelo verdoso | Respetuosa de la vida y sosegada, aunque irascible |
+| **Ilusión (*Mesmeria*)** | Alas llenas de ojos y largos cabellos blancos | Juguetona, mentirosa, traviesa e inestable |
+
 ## Catálogo en vivo (sheele.json)
 
 :::catalog{type="sheele-types" title="Los 8 tipos oficiales de Sheele y sus atributos base" limit="10"}:::
