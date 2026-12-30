@@ -15,8 +15,8 @@ quickTable:
   caption: "Bandas visuales del Apéndice I: Comparativa de Tamaños (LQC pp. 184–185)"
   headers: [Escala visual, Ejemplos oficiales representativos]
   rows:
-    - ["≤ 2 m (escala humana)", "Humano, Drone, Salamandra, Alius, Balzak, Súcubo, Fantasma, Esqueleto, Cazador, Raziel, Nyx, Tecnócrita"]
-    - ["~2–4 m (grandes)", "Valkyria, Type-005, Pretoriano, Ignis, Oni Ashura, Humbaba, Banshee, Medusa, Blattodea, Minotauro, Mantícora, Al-Djinn, Ahriman"]
+    - ["≤ 2 m (escala humana)", "Humano, Orbe del Infinito, Carroñero de almas, Drone, Salamandra Ígnea, Zoppo, Lapsia, Rana Globo, Yinnum, Hormiga Roja, León de Espinas, Cazador Espectral, Belphe, Armadura Animada, Etrien Gnosos, Barroque, Alius, Marioneta, Hamdría, Balzak, Cazador, Raziel (y NK-X), Archetypum, Seraphim Potestas, Observador Espectral, Súccubo, Duque Infernal, Fantasma, Esqueleto, Caballero del Vacío, Chichusei, Recolector de Huesos, Nyx, Tecnócrita, Manfeitor, Ginnungaus, Hecatondies Sigma, El Señor del Infinito"]
+    - ["~2–4 m (grandes)", "Valkyria, Type-005, Pretoriano, Ignis, Oni Ashura, Oni Menor, Humbaba, Banshee, Medusa, Doncella del Hielo, Shinigami, Gwyllgi, Simbiosis, Arias, Vayu, Huldra, Blattodea, Dullahan, Minotauro, Mantícora, Dementia, Sombra de Omega, Hijo de Baal, Al-Djinn, Maestro de las Sombras, Ahriman"]
     - ["~4–8 m (enormes)", "Rosa de Sangre, Quimera Ártica, Zaqqun, Cerberus, Ira de la Naturaleza, Esfinge, Portador Menor"]
     - ["~8–16 m (gigantescos)", "Archiquimera, Agni, Varuna, Chthon, Meragrifo, Stribog, Sierpe, Señor de los Muertos, Necrogolem, Behemoth, Portador Mayor, Omega Lucifer"]
     - ["Escala colosal (hasta 2 km)", "Dragón de C'iel, Dragón de Gaira, Rudraskha, Gurmah-Gharus, Gusano de las Profundidades"]

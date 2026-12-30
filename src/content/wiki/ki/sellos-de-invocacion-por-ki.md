@@ -57,8 +57,9 @@ lot: R9A
 | **Tierra / Madera** | Oscuridad | Naturaleza, espíritus, magia | Asesino, Hechicero, Sombra, H. Mentalista |
 | **Metal** | Tierra | Lentos, gran tamaño, terrenales | M. en Armas, Mentalista, G. Mentalista, Novel |
 
-- **Invocación inicial (Pacto de Sangre):** `5 min` a `10 h` dibujando con sangre; dificultad **`+30`** (`+3` niveles) y **`×2 Ki`**. Un *Pacto Mayor* con un señor permite invocar a sus subordinados sin pacto individual.
-- **Mantenimiento y retraso:** retrasar una llamada ya preparada cuesta `1 Ki` por sello y asalto; mantener la criatura cuesta `1 Ki/turno` (`< Nv 10`) o `2 Ki/turno` (`≥ Nv 10`) de forma automática.
+- **Preparación y gesticulación:** declarar previamente a qué criatura se invoca (no vale acumular para sellos arbitrarios). Exige gesticular con al menos una mano; de no poder, las acumulaciones de Ki se reducen a la **mitad (redondeo arriba)**. Invocar es acción activa con **`Turno +20`**.
+- **Invocación inicial (Pacto de Sangre):** `5 min` a `10 h` dibujando con sangre; dificultad **`+30`** (`+3` niveles) y **`×2 Ki`**. La criatura se manifiesta libre (no controlada) y debe aceptar el Pacto. Un *Pacto Mayor* con un señor permite invocar a sus subordinados sin pacto individual.
+- **Mantenimiento y retraso:** retrasar una llamada ya preparada cuesta `1 Ki` por sello y asalto; mantener la criatura cuesta `1 Ki/turno` (`< Nv 10`) o `2 Ki/turno` (`≥ Nv 10`) de forma automática. Mientras se materializa no puede ser dañada; al quedar inconsciente o sin Ki desaparece.
 - **Referencia de bestiario (*LQC*, Apéndice II, p. 186 / PDF 188):** cataloga los sellos exactos de decenas de criaturas (p. ej. *Salamandra Ígnea*: Fuego 1; *Ignis*: Fuego 4, Aire 2; *Huldra*: Madera Mayor 1; *Valkyria*: No Muerto, no invocable por sellos; *Cerberus*: Fuego Mayor 1, Madera 1).
 
 :::author-faq{id="faq-siki-fuego-verano"}:::
