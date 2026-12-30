@@ -127,17 +127,31 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     const catalogosText = (await catalogosTab.innerText()).replace(/\s+/g, ' ');
     expect(catalogosText).not.toMatch(/\b0$/);
 
-    // Reglas -> FAQ Autor (>= 65 artículos con aclaración integrada)
+    // Reglas -> solo subcategorías de Reglas + FAQ Autor acotado al ámbito Reglas
     await page.getByRole('button', { name: /^Reglas\s*\d+/ }).click();
+    await expect(page.getByRole('button', { name: /^Combate\s*\d+/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: /^Sistema\s*\d+/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: /^Lugares\s*\d+/ })).toHaveCount(0);
+    await expect(page.getByRole('button', { name: /^Personajes\s*\d+/ })).toHaveCount(0);
     const faqPill = page.getByRole('button', { name: /^FAQ Autor\s*\d+/ });
     await expect(faqPill).toBeVisible();
     const faqMatch = (await faqPill.innerText()).match(/(\d+)/);
-    expect(Number(faqMatch?.[1] ?? 0)).toBeGreaterThanOrEqual(65);
+    const reglasFaqCount = Number(faqMatch?.[1] ?? 0);
+    expect(reglasFaqCount).toBeGreaterThanOrEqual(65);
+    expect(reglasFaqCount).toBeLessThan(151);
     await faqPill.click();
     await expect(page.getByText(/FAQ Autor/i).first()).toBeVisible();
 
-    // Lore -> Personajes: A–Z, paginación y Con ficha (Incl. Fan-Made vs Solo oficiales)
+    // Lore -> solo subcategorías de Lore + FAQ Autor acotado al ámbito Lore
     await page.getByRole('button', { name: /^Lore\s*\d+/ }).click();
+    await expect(page.getByRole('button', { name: /^Lugares\s*\d+/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: /^Combate\s*\d+/ })).toHaveCount(0);
+    await expect(page.getByRole('button', { name: /^Sistema\s*\d+/ })).toHaveCount(0);
+    await expect(page.getByRole('button', { name: /^Dirección\s*\d+/ })).toHaveCount(0);
+    const loreFaqPill = page.getByRole('button', { name: /^FAQ Autor\s*\d+/ });
+    const loreFaqCount = Number(((await loreFaqPill.innerText()).match(/(\d+)/))?.[1] ?? 0);
+    expect(loreFaqCount).toBeGreaterThan(0);
+    expect(loreFaqCount).toBeLessThan(reglasFaqCount);
     await page.getByRole('button', { name: /^Personajes\s*\d+/ }).click();
     await expect(page.getByText(/Mostrando 1–48 de \d+ artículos/)).toBeVisible();
     await page.getByRole('button', { name: 'Siguiente', exact: true }).click();

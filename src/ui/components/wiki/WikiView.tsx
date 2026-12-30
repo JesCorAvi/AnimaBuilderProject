@@ -186,18 +186,22 @@ export function WikiView({
     onOpenSearch();
   };
 
-  const scopedBasePreviews = React.useMemo(() => {
+  const namespacePreviews = React.useMemo(() => {
     if (!manifest || scopeFilter === 'catalogos') return [];
-    return Object.values(manifest.previews)
-      .filter((p) => (scopeFilter === 'todo' ? true : p.namespace === scopeFilter))
-      .filter((p) =>
-        categoryFilter === 'todas'
-          ? true
-          : categoryFilter === 'faq'
-            ? p.category === 'faq' || p.hasAuthorFaq
-            : p.category === categoryFilter,
-      );
-  }, [manifest, scopeFilter, categoryFilter]);
+    return Object.values(manifest.previews).filter((p) =>
+      scopeFilter === 'todo' ? true : p.namespace === scopeFilter,
+    );
+  }, [manifest, scopeFilter]);
+
+  const scopedBasePreviews = React.useMemo(() => {
+    return namespacePreviews.filter((p) =>
+      categoryFilter === 'todas'
+        ? true
+        : categoryFilter === 'faq'
+          ? p.category === 'faq' || p.hasAuthorFaq
+          : p.category === categoryFilter,
+    );
+  }, [namespacePreviews, categoryFilter]);
 
   const anyStatblockInScope = React.useMemo(
     () => scopedBasePreviews.some((p) => p.hasStatblock),
@@ -249,15 +253,24 @@ export function WikiView({
   );
 
   const activeCategories = React.useMemo(() => {
-    if (!manifest) return [] as Array<{ id: WikiCategory; count: number }>;
-    const faqWithEmbedded = Object.values(manifest.previews).filter(
-      (p) => p.category === 'faq' || p.hasAuthorFaq,
-    ).length;
-    return (Object.entries(manifest.chunks) as Array<[WikiCategory, number]>)
-      .map(([id, count]) => ({ id, count: id === 'faq' ? faqWithEmbedded : count }))
-      .filter((c) => c.count > 0 || c.id === categoryFilter)
+    if (!manifest || scopeFilter === 'catalogos') {
+      return [] as Array<{ id: WikiCategory; count: number }>;
+    }
+    const counts = new Map<WikiCategory, number>();
+    let faqWithEmbedded = 0;
+    for (const p of namespacePreviews) {
+      counts.set(p.category, (counts.get(p.category) ?? 0) + 1);
+      if (p.category === 'faq' || p.hasAuthorFaq) {
+        faqWithEmbedded += 1;
+      }
+    }
+    if (faqWithEmbedded > 0) {
+      counts.set('faq', faqWithEmbedded);
+    }
+    return Array.from(counts.entries())
+      .map(([id, count]) => ({ id, count }))
       .sort((a, b) => b.count - a.count || a.id.localeCompare(b.id, 'es'));
-  }, [manifest, categoryFilter]);
+  }, [manifest, scopeFilter, namespacePreviews]);
 
   const activePreview = activeSlug && manifest ? manifest.previews[activeSlug] : null;
 
@@ -502,6 +515,7 @@ export function WikiView({
                       goToIndex(ns.id, 'todas', ns.label);
                       setLetterFilter(null);
                       setOnlyWithStatblock(false);
+                      setOnlyOfficialStatblocks(false);
                     }}
                     className={`h-7 px-3 rounded-[2px] border text-xs font-medium cursor-pointer transition-colors ${
                       scopeFilter === ns.id
@@ -523,7 +537,7 @@ export function WikiView({
                 ))}
               </div>
 
-              {scopeFilter !== 'catalogos' && (
+              {scopeFilter !== 'catalogos' && (activeCategories.length > 0 || anyStatblockInScope) && (
                 <>
                   <div className="flex flex-wrap items-center gap-1">
                     <button
