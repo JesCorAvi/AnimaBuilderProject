@@ -1136,7 +1136,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "2",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bonificador especial de +10 PV por nivel adicionales a los de su categoría. Si se usan las reglas opcionales de Entre la vida y la muerte (p. 014), también otorga +10 a esos controles de Resistencia.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 357,
@@ -1146,7 +1148,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "2",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bonificador especial de +20 PV por nivel adicionales a los de su categoría. Si se usan las reglas opcionales de Entre la vida y la muerte (p. 014), también otorga +20 a esos controles de Resistencia.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 358,
@@ -1156,7 +1160,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "2",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bonificador especial de +30 PV por nivel adicionales a los de su categoría. Si se usan las reglas opcionales de Entre la vida y la muerte (p. 014), también otorga +30 a esos controles de Resistencia.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 359,
@@ -1166,9 +1172,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Al Límite. La Sangre del Sol: La sangre del invocador está maldita y abrasa el alma de aquellos que la derraman. Cualquiera que le ataque y le produzca una herida que le haga perder al menos 50 puntos de vida debe superar automáticamente un control de RF contra 140 o sufrir un daño equivalente al doble del nivel de fracaso basado en calor, o contra 160 si el ataque hizo perder al invocador más de 100 puntos de vida.",
-      "fuentePdf": "edoc.site_edg9108-anima-arcana-exxet.pdf",
-      "paginaPdf": 79
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): cuando los puntos de vida del personaje disminuyen por debajo de una cuarta parte de su total, añade un bono de +20 a toda acción. Solo se aplica en situaciones en las que pone su vida, o la de otros, en peligro.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 360,
@@ -1178,7 +1184,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): ignora automáticamente cualquier conjuro de valor zeónico 60 o inferior lanzado sobre él y supera directamente efectos místicos de RM ≤ 80 (solo efectos directos, no daños derivados como un techo derrumbado). Limitación: no permite acceder al Don ni a Ver lo sobrenatural, ni está disponible para Nephilim Sylvain, Duk'zarist o Daimah.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 361,
@@ -1188,7 +1196,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): ignora automáticamente cualquier conjuro de valor zeónico 90 o inferior lanzado sobre él y supera directamente efectos místicos de RM ≤ 100 (solo efectos directos, no daños derivados como un techo derrumbado). Limitación: no permite acceder al Don ni a Ver lo sobrenatural, ni está disponible para Nephilim Sylvain, Duk'zarist o Daimah.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 362,
@@ -1198,7 +1208,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): ignora automáticamente cualquier conjuro de valor zeónico 120 o inferior lanzado sobre él y supera directamente efectos místicos de RM ≤ 120 (solo efectos directos, no daños derivados como un techo derrumbado). Limitación: no permite acceder al Don ni a Ver lo sobrenatural, ni está disponible para Nephilim Sylvain, Duk'zarist o Daimah.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 363,
@@ -1208,7 +1220,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): el personaje deja de estar limitado a tener un solo familiar y puede crear un lazo de unión con tantas criaturas como desee.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 364,
@@ -1218,7 +1232,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +5 por nivel a la habilidad primaria de Ataque, sumable al de su categoría. Cuenta como bono innato por categoría: no puede superar +50 combinándolo con otros bonos innatos o de artes marciales.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 365,
@@ -1228,7 +1244,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +5 por nivel a la habilidad primaria de Parada, sumable al de su categoría. Cuenta como bono innato por categoría: no puede superar +50 combinándolo con otros bonos innatos o de artes marciales.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 366,
@@ -1238,7 +1256,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +5 por nivel a la habilidad primaria de Esquiva, sumable al de su categoría. Cuenta como bono innato por categoría: no puede superar +50 combinándolo con otros bonos innatos o de artes marciales.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 367,
@@ -1248,7 +1268,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet; en el libreto: Bonificador natural incrementado): en cada subida de nivel puede sumar dos veces el bono de una característica a cualquiera de sus habilidades secundarias. Cada bonificador natural debe aplicarse a una habilidad distinta.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 368,
@@ -1258,7 +1280,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +5 por nivel a la habilidad primaria Llevar armadura, sumable al de su categoría.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 369,
@@ -1268,7 +1292,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +10 por nivel a la habilidad primaria Llevar armadura, sumable al de su categoría.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 370,
@@ -1278,7 +1304,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +15 por nivel a la habilidad primaria Llevar armadura, sumable al de su categoría.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 371,
@@ -1288,7 +1316,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): reduce a la mitad el coste en PD para cambiar de categoría (10 afines, 20 mixtas, 30 arquetipos distintos) y elimina la espera de dos niveles, con el paso de tiempo y la justificación apropiados para el Director.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 372,
@@ -1298,7 +1328,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): aguanta 10×CON puntos de vida negativos (en vez de 5×), suma +40 a los controles de RF para estabilizarse (o resistir en la regla opcional de p. 014) y al salir de Entre la vida y la muerte sufre -30 a toda acción en lugar de -60.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 3
     },
     {
       "fila": 373,
@@ -1308,7 +1340,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): una vez por partida permite repetir cualquier tirada (pruebas de habilidad, controles de Resistencia, etc.) y elegir el nuevo resultado. Puede adquirirse tantas veces como se desee.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 374,
@@ -1318,9 +1352,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Inmunidad psíquica: Excepto rabia o ira, es incapaz de sentir ninguna otra emoción y, por tanto, ignora el resto de los estados psicológicos. Inmunidad: El Filisnogos es virtualmente inmune a los efectos de todos los elementos, salvo el frío y el agua.",
-      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
-      "paginaPdf": 333
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet — versión [PN] distinta de la ventaja homónima de Core Exxet): otorga +60 a cualquier control de Frialdad enfocado a mitigar estados emocionales (y +4 a Controles de Shock en la regla opcional de Cordura). Incompatible con Fobia, Cobardía o Adicción grave.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 375,
@@ -1330,7 +1364,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "2",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): añade un bono especial de +30 a Trucos de manos y +3 a cualquier control enfrentado de la característica Destreza.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 376,
@@ -1340,7 +1376,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono especial de +60 a cualquier control de Resistencia relacionado con posesión o dominación.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 377,
@@ -1350,7 +1388,9 @@
       "tipo": "Comunes",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): aplica un bono de +60 a los controles de Persuasión en todos los campos relacionados con la seducción frente al sexo opuesto.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 379,
@@ -2024,7 +2064,9 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): no dobla el coste de nivel de magia de las vías opuestas (por ejemplo, Luz y Oscuridad a coste normal).",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 441,
@@ -2034,7 +2076,9 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +50 puntos de Zeón por nivel, sumable al de su categoría.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 442,
@@ -2044,7 +2088,9 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +100 puntos de Zeón por nivel, sumable al de su categoría.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 443,
@@ -2054,7 +2100,9 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un bono innato de +150 puntos de Zeón por nivel, sumable al de su categoría.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 444,
@@ -2064,7 +2112,9 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): para calcular el potencial máximo de los conjuros utiliza la característica de Poder en lugar de Inteligencia. No influye en el nivel de vía (sigue empleando Inteligencia).",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 4
     },
     {
       "fila": 445,
@@ -2074,7 +2124,9 @@
       "tipo": "Don",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): no reduce su ACT al ejecutar conjuros inscritos en grimorios, pergaminos o libros, utilizando siempre su potencial al máximo incluso si no es capaz de gesticular.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 447,
@@ -2372,9 +2424,9 @@
       "tipo": "Psiquicos",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Ambivalencia Psíquica 15 Modificador Psíquico Incrementado",
-      "fuentePdf": "Anima Los que Caminaron con Nosotros.pdf",
-      "paginaPdf": 175
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): cuando divide su potencial psíquico para ejecutar más de un poder por asalto, obtiene un bono especial acumulativo de +5 por cada poder que declare (ej. 3 poderes: +15 a cada uno).",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 474,
@@ -2384,7 +2436,9 @@
       "tipo": "Psiquicos",
       "esDesventaja": false,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet; en el libreto: Modificador psíquico incrementado): dobla cualquier modificador natural (tanto positivo como negativo) de la disciplina psíquica que use (ej. +20 por contacto → +40).",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 476,
@@ -3078,7 +3132,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): cuando los puntos de vida disminuyen por debajo de un tercio de su total, sufre un penalizador de -30 a toda acción hasta lograr recuperarse.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 536,
@@ -3088,9 +3144,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Cobardía: Mide la aprensión del individuo ante situaciones que requieran valor. Es la fama que se consigue por comportarse de un modo pusilánime, o escapar cobardemente del peligro.",
-      "fuentePdf": "Anima_Beyond_Fantasy_Gaia_Volumen_I_Más_Allá_de_los_Sueños.pdf",
-      "paginaPdf": 293
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): cada vez que se encuentre en riesgo real quedará sometido al estado de Miedo. Si supera un control de Frialdad a nivel Muy Difícil, puede reducir el penalizador a solo -20.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 537,
@@ -3100,7 +3156,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): otorga un penalizador de -30 a cualquier habilidad manual que requiera coordinación y -3 a todos los controles de Destreza comparados.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 538,
@@ -3110,7 +3168,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "1",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): hace que el personaje no aplique su bonificador natural por nivel.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 539,
@@ -3120,7 +3180,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): provoca siempre una reacción negativa e irritación en desconocidos (el alcance debe ser interpretado por el Director de Juego).",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 540,
@@ -3130,7 +3192,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): maldición sobrenatural leve que produce continuamente un efecto negativo perjudicial (ej. extraviar armas al perderlas de vista o no poder conservar dinero). Su alcance lo interpreta el Director de Juego.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 541,
@@ -3140,7 +3204,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): maldición sobrenatural de carácter superior con consecuencias graves (ej. condenado a perder todo lo que posee o morir al quitar una vida). Su alcance lo interpreta el Director de Juego.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 542,
@@ -3150,7 +3216,9 @@
       "tipo": "Comunes",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): el personaje no puede obtener un resultado de tirada abierta, sin importar lo que saque con los dados.",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 544,
@@ -3304,7 +3372,9 @@
       "tipo": "Trasfondo",
       "esDesventaja": true,
       "implementada": "",
-      "descripcionPdf": "Desventaja de trasfondo de la hoja Excel (sin entrada homónima en Core Exxet pp. 23–25; consultar acuerdo de mesa con el DJ)."
+      "descripcionPdf": "Regla opcional (Pantalla del Director, 2005, pre-Core Exxet): comienza con 100 PX menos que el resto del grupo (o en Nivel 0 si todos son Nivel 1, requiriendo al menos 3 sesiones para alcanzar el primer nivel). Limitación: solo 1 jugador por grupo (2 si hay 5 o más participantes).",
+      "fuentePdf": "Pantalla del Director",
+      "paginaPdf": 5
     },
     {
       "fila": 559,
