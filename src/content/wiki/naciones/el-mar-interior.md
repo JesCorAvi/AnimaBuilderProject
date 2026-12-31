@@ -1,7 +1,7 @@
 ---
 slug: el-mar-interior
 title: El Mar Interior
-aliases: [El Mar Interior, Tol Rauko, Isla de Selene, Ojo del Huracán, Paradis Paradis, Isla sin Nombre, Corvinus, Zanibar, Pálias, Kirdan]
+aliases: [El Mar Interior, Mar Interior, Tol Rauko, Isla de Selene, Ojo del Huracán, Paradis Paradis, Isla sin Nombre, Corvinus, Zanibar, Pálias, Kirdan]
 namespace: lore
 category: naciones
 bookTheme: core
