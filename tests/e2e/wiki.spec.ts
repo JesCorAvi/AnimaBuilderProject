@@ -51,7 +51,7 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
 
     // Erratas tipográficas (top 3 en resultados)
     await input.fill('tencica');
-    await expect(dialog.getByRole('button', { name: /Técnicas de/i }).first()).toBeVisible({ timeout: 10000 });
+    await expect(dialog.getByRole('option', { name: /Técnicas de/i }).first()).toBeVisible({ timeout: 10000 });
     await input.fill('gnossis');
     await expect(dialog.getByRole('heading', { level: 3, name: /Gnosis y Natura/i })).toBeVisible({ timeout: 10000 });
 
@@ -95,6 +95,14 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
 
     await page.keyboard.press('Enter');
     await expect(dialog).toBeHidden();
+
+    // Fuera de la pestaña Wiki, Ctrl+K abre el artículo en WikiQuickViewDrawer (INT1);
+    // desde allí se pulsa "Abrir en Wiki completa" para verificar WikiView completo con Infobox.
+    const quickDrawer = page.locator('[data-slot="wiki-quickview-drawer"]');
+    await expect(quickDrawer).toBeVisible({ timeout: 5000 });
+    await expect(quickDrawer.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible();
+    await quickDrawer.getByRole('button', { name: /Abrir en Wiki completa/i }).click();
+    await expect(quickDrawer).toBeHidden();
 
     // 2. WikiView sobre artículo Presa: Infobox, Aclaración del Autor, :::catalog, WikiLinkPopover, backlinks y pestañas
     await expect(page.getByRole('heading', { level: 1, name: 'Presa' })).toBeVisible();
@@ -410,7 +418,7 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     await expect(mobileDialog.getByRole('tab', { name: /Reglas\s*\d+/ })).toBeVisible();
     const mobileInput = mobileDialog.getByRole('searchbox', { name: 'Buscar en la Wiki y catálogos' });
     await mobileInput.fill('Presa');
-    const presaRow = mobileDialog.getByRole('button', { name: /Presa\s+FAQ Autor/i }).first();
+    const presaRow = mobileDialog.getByRole('option', { name: /Presa\s+FAQ Autor/i }).first();
     await expect(presaRow).toBeVisible({ timeout: 10000 });
     await checkNoHorizontalOverflow(page, 'search-dialog-mobile-390');
     await presaRow.click();

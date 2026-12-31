@@ -3,6 +3,7 @@ import {
   AlertCircle,
   ArrowUpRight,
   BookOpen,
+  Info,
   Lightbulb,
   Pin,
   PinOff,
@@ -223,12 +224,19 @@ function renderBlock(
                 label: block.title || 'Regla opcional',
                 textCls: 'text-accent',
               }
-            : {
-                icon: Lightbulb,
-                cls: 'border-brass/55 border-l-brass bg-surface-elevated/70',
-                label: block.title || 'Ejemplo en partida',
-                textCls: 'text-primary',
-              };
+            : block.variant === 'nota'
+              ? {
+                  icon: Info,
+                  cls: 'border-border-strong/65 border-l-ki bg-surface-elevated/75',
+                  label: block.title || 'Nota editorial',
+                  textCls: 'text-foreground',
+                }
+              : {
+                  icon: Lightbulb,
+                  cls: 'border-brass/55 border-l-brass bg-surface-elevated/70',
+                  label: block.title || 'Ejemplo en partida',
+                  textCls: 'text-primary',
+                };
       const Icon = cfg.icon;
       return (
         <aside
@@ -376,8 +384,8 @@ export function WikiArticleRenderer({
             )}
           </div>
 
-          <div className="flex flex-wrap items-start justify-between gap-2">
-            <div>
+          <div className="flex flex-col sm:flex-row sm:flex-nowrap items-start justify-between gap-2.5">
+            <div className="min-w-0 flex-1">
               <h1 className="font-title text-[1.6rem] sm:text-[1.9rem] font-semibold tracking-[0.03em] text-primary leading-tight">
                 {article.title}
               </h1>
@@ -389,7 +397,7 @@ export function WikiArticleRenderer({
               )}
             </div>
 
-            <div className="flex items-center gap-1.5 shrink-0">
+            <div className="flex items-center gap-1.5 shrink-0 sm:mt-1">
               <Button
                 size="sm"
                 variant={isPinned ? 'default' : 'outline'}

@@ -11,6 +11,7 @@ import {
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { CollapsibleSection, SlideOverDrawer } from '@/ui/primitives/Layout';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import {
   Badge,
   Button,
@@ -370,6 +371,7 @@ export function PDsUnifiedView({
       <SectionTitle
         title="PDs"
         meta={`${dev.pdGastadosTotal} / ${dev.pdTotales} PD usados · Nivel ${dev.nivelTotal}`}
+        actions={<WikiHelpButton slug="creacion-de-personajes" label="Límites de PD y Creación" />}
       />
 
       {/* Barra fija de anclas rápidas + límites visuales (flush debajo del ribbon de hojas) */}
@@ -433,20 +435,23 @@ export function PDsUnifiedView({
         subtitle="Progresión multiclase y regla de límites primarios"
         badge={<Badge variant={dev.pdLibres < 0 ? 'danger' : 'success'}>{dev.pdLibres} PD libres</Badge>}
         rightSlot={
-          <Button
-            size="sm"
-            variant="outline"
-            disabled={sheet.categorias.length >= 5}
-            onClick={() =>
-              updateActive((s) => ({
-                ...s,
-                categorias: [...s.categorias, { nombre: 'Guerrero', nivel: 1 }],
-              }))
-            }
-          >
-            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-            Añadir categoría
-          </Button>
+          <span className="inline-flex items-center gap-1.5">
+            <WikiHelpButton slug="categorias-y-arquetipos" label="Categorías y Arquetipos" />
+            <Button
+              size="sm"
+              variant="outline"
+              disabled={sheet.categorias.length >= 5}
+              onClick={() =>
+                updateActive((s) => ({
+                  ...s,
+                  categorias: [...s.categorias, { nombre: 'Guerrero', nivel: 1 }],
+                }))
+              }
+            >
+              <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+              Añadir categoría
+            </Button>
+          </span>
         }
       >
         <div className="p-3.5 flex flex-col gap-3">
@@ -558,6 +563,7 @@ export function PDsUnifiedView({
           subtitle={`Base · Puntos de KI · Acumulación de KI · CM · Tablas y Artes (${dev.pdTablasYArtes} PD) · |HA−HD| = ${Math.abs(haComprado - hdComprado)} (máx 50)`}
           badge={
             <div className="flex flex-wrap items-center gap-1.5">
+              <WikiHelpButton slug="ataque-y-defensa" label="Ataque y Defensa" />
               <Badge variant={combatOver ? 'danger' : 'ki'}>
                 Ki {computed.ki.kiTotal} · Acum {computed.ki.acumTotal}
               </Badge>
@@ -658,9 +664,12 @@ export function PDsUnifiedView({
           subtitle="Base (Zeón, ACT, Múltiplo de regeneración, Proyección Mágica, Nivel de Magia) · Conv. · Tablas"
           defaultOpen
           badge={
-            <Badge variant={magiaOver ? 'danger' : 'magic'}>
-              {dev.pdPrimariasMagia} / {dev.limites.magia} PD
-            </Badge>
+            <span className="inline-flex items-center gap-1.5">
+              <WikiHelpButton slug="fundamentos-de-la-magia" label="Fundamentos de la Magia" />
+              <Badge variant={magiaOver ? 'danger' : 'magic'}>
+                {dev.pdPrimariasMagia} / {dev.limites.magia} PD
+              </Badge>
+            </span>
           }
           className={magiaOver ? 'border-danger/60' : undefined}
         >
@@ -721,9 +730,12 @@ export function PDsUnifiedView({
           subtitle="Base (CV, Proyección psíquica) · Tablas · Patrones Mentales"
           defaultOpen
           badge={
-            <Badge variant={psiOver ? 'danger' : 'psychic'}>
-              {dev.pdPrimariasPsi} / {dev.limites.psi} PD
-            </Badge>
+            <span className="inline-flex items-center gap-1.5">
+              <WikiHelpButton slug="fundamentos-psiquicos" label="Fundamentos Psíquicos" />
+              <Badge variant={psiOver ? 'danger' : 'psychic'}>
+                {dev.pdPrimariasPsi} / {dev.limites.psi} PD
+              </Badge>
+            </span>
           }
           className={psiOver ? 'border-danger/60' : undefined}
         >
@@ -804,9 +816,15 @@ export function PDsUnifiedView({
           title="Habilidades Secundarias"
           subtitle="51 oficiales en sus 7 apartados + 5 personalizadas — con contadores de Mejora Natural y Múltiplos de Vida al pie"
           badge={
-            <Badge variant="primary">
-              {secondary.pdGastadosTotal} PD · {trainedCount} activas
-            </Badge>
+            <span className="inline-flex items-center gap-1.5">
+              <WikiHelpButton
+                slug="habilidades-secundarias-y-dificultades"
+                label="Habilidades Secundarias"
+              />
+              <Badge variant="primary">
+                {secondary.pdGastadosTotal} PD · {trainedCount} activas
+              </Badge>
+            </span>
           }
           rightSlot={
             <ToggleSwitch label="Solo entrenadas" checked={onlyTrained} onChange={setOnlyTrained} />

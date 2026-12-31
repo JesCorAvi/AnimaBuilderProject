@@ -105,6 +105,5 @@ PV perdidos     = Daño final del arma × (% de daño / 100)
 
 :::author-faq{id="faq-dano-yelmos-errata"}:::
 
-## Catálogo oficial en vivo (equipment.json)
-
+## Catálogo oficial en vivo
 :::catalog{type="armors" title="Armaduras oficiales y sus TA (FIL..ENE)" limit="25"}:::

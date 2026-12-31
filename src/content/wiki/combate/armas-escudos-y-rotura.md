@@ -104,8 +104,7 @@ Cuando chocan armas con gran diferencia de calidad/tamaño o una armadura frena 
 
 :::author-faq{id="faq-arm-erratas-enormes"}:::
 
-## Catálogo oficial en vivo (equipment.json)
-
+## Catálogo oficial en vivo
 :::catalog{type="weapons" filter="escudo" title="Escudos oficiales" limit="10"}:::
 :::catalog{type="weapons" filter="espada" title="Muestra de espadas (Entereza y Rotura)" limit="12"}:::
 :::catalog{type="core-table" filter="armasEnormes" title="Modificadores de Armas Enormes y Gigantes (core_tables.json)"}:::

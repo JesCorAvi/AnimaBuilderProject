@@ -34,6 +34,7 @@ import {
 } from 'lucide-react';
 import { validateCharacterRules } from '@/engine';
 import { formatCategoryAndLevel } from '@/ui/lib/formatCharacter';
+import { subscribeWikiQuickView } from '@/ui/lib/wikiBridge';
 import {
   computeCached,
   selectActiveSheet,
@@ -103,6 +104,11 @@ const WikiView = React.lazy(() =>
 );
 const GlobalSearchDialog = React.lazy(() =>
   import('@/ui/components/GlobalSearchDialog').then((m) => ({ default: m.GlobalSearchDialog })),
+);
+const WikiQuickViewDrawer = React.lazy(() =>
+  import('@/ui/components/wiki/WikiQuickViewDrawer').then((m) => ({
+    default: m.WikiQuickViewDrawer,
+  })),
 );
 
 function ViewSkeleton() {
@@ -178,7 +184,14 @@ export function App() {
   const [xlsmExporting, setXlsmExporting] = React.useState(false);
   const [copyingShared, setCopyingShared] = React.useState(false);
   const [globalSearchOpen, setGlobalSearchOpen] = React.useState(false);
+  const [wikiQuickViewMounted, setWikiQuickViewMounted] = React.useState(false);
   const sharedScopeRef = React.useRef<HTMLDivElement>(null);
+
+  React.useEffect(() => {
+    return subscribeWikiQuickView(() => {
+      setWikiQuickViewMounted(true);
+    });
+  }, []);
 
   // Atajos globales de teclado: Ctrl+K / Cmd+K (buscador global) y '/' (enfocar búsqueda local)
   React.useEffect(() => {
@@ -1061,6 +1074,7 @@ export function App() {
         {globalSearchOpen && (
           <GlobalSearchDialog open={globalSearchOpen} onClose={() => setGlobalSearchOpen(false)} />
         )}
+        {wikiQuickViewMounted && <WikiQuickViewDrawer />}
       </React.Suspense>
 
       <AuthDialog open={authDialogOpen} onClose={() => setAuthDialogOpen(false)} />

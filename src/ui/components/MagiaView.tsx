@@ -15,6 +15,7 @@ import { CreatureBuilderDialog } from '@/ui/components/CreatureBuilderDialog';
 import { MetamagiaTreeSvg } from '@/ui/components/trees/MetamagiaTreeSvg';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import {
   CatalogPickerModal,
   SlideOverDrawer,
@@ -155,10 +156,33 @@ export function MagiaView({
         title="Místicos"
         meta={`Zeón ${magic.zeonMax} · ACT ${magic.actFinal} · NvMag ${magic.nivelMagiaUsado}/${magic.nivelMagiaMax}`}
         actions={
-          <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
-            <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-            Teorema y ajustes
-          </Button>
+          <div className="flex items-center gap-1.5">
+            <WikiHelpButton
+              slug={
+                subTab === 'metamagia'
+                  ? 'metamagia-y-esferas'
+                  : subTab === 'sheele'
+                    ? 'sheele-y-espiritus'
+                    : subTab === 'grimorio'
+                      ? 'vias-de-magia-y-subvias'
+                      : 'fundamentos-de-la-magia'
+              }
+              label={
+                subTab === 'metamagia'
+                  ? 'Metamagia y Esferas'
+                  : subTab === 'sheele'
+                    ? 'Sheele y Espíritus'
+                    : subTab === 'grimorio'
+                      ? 'Vías de Magia y Sub-vías'
+                      : 'Fundamentos de la Magia'
+              }
+            />
+            <WikiHelpButton slug="teoremas-magicos" label="Teoremas Mágicos" />
+            <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
+              <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
+              Teorema y ajustes
+            </Button>
+          </div>
         }
       />
 

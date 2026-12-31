@@ -15,6 +15,7 @@ import {
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import {
   CatalogPickerModal,
   CollapsibleSection,
@@ -182,6 +183,7 @@ export function CombateView({
         meta={`Arma desarrollada: ${sheet.armaDesarrollada || 'Ninguna'}`}
         actions={
           <>
+            <WikiHelpButton slug="ataque-y-defensa" label="Ataque y Defensa" />
             <Button variant="outline" size="sm" onClick={() => setCustomWeaponDrawer(true)}>
               + Arma personalizada
             </Button>
@@ -232,10 +234,13 @@ export function CombateView({
         title="Armas y Escudos Equipados"
         badge={<Badge variant="primary">{sheet.combate.armas.length}</Badge>}
         rightSlot={
-          <Button size="sm" onClick={() => setWeaponPickerOpen(true)}>
-            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-            Equipar
-          </Button>
+          <span className="inline-flex items-center gap-1.5">
+            <WikiHelpButton slug="armas-escudos-y-rotura" label="Armas, Escudos y Rotura" />
+            <Button size="sm" onClick={() => setWeaponPickerOpen(true)}>
+              <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+              Equipar
+            </Button>
+          </span>
         }
       >
         {sheet.combate.armas.length === 0 ? (
@@ -375,10 +380,13 @@ export function CombateView({
         badge={hardArmorCount > 1 ? <Badge variant="danger">{hardArmorCount} Duras (máx. 1)</Badge> : undefined}
         className={hardArmorCount > 1 ? 'border-danger/60' : undefined}
         rightSlot={
-          <Button size="sm" variant="outline" onClick={() => setArmorPickerOpen(true)}>
-            <Shield className="h-3.5 w-3.5" aria-hidden="true" />
-            Añadir armadura
-          </Button>
+          <span className="inline-flex items-center gap-1.5">
+            <WikiHelpButton slug="dano-y-armadura" label="Daño y Armadura" />
+            <Button size="sm" variant="outline" onClick={() => setArmorPickerOpen(true)}>
+              <Shield className="h-3.5 w-3.5" aria-hidden="true" />
+              Añadir armadura
+            </Button>
+          </span>
         }
       >
         <div className="p-5 space-y-5">
@@ -557,6 +565,8 @@ export function CombateView({
         subtitle={`Equipo AM: ${sheet.combate.equipoArtesMarciales}`}
         rightSlot={
           <>
+            <WikiHelpButton slug="artes-marciales" label="Artes Marciales" />
+            <WikiHelpButton slug="ars-magnus" label="Ars Magnus" />
             <Button size="sm" variant="outline" onClick={() => setArtPickerOpen(true)}>
               + Arte marcial
             </Button>

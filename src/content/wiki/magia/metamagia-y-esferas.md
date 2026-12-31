@@ -87,8 +87,7 @@ lot: C
 :::author-faq{id="faq-meta-proy-predet"}:::
 :::author-faq{id="faq-meta-magia-vital-retro"}:::
 
-## Resumen en vivo (metamagic.json)
-
+## Resumen en vivo
 :::catalog{type="metamagic-nodes" title="Esferas del Arcana Shephirah agrupadas desde metamagic.json" limit="40"}:::
 
 Ver también [[fundamentos-de-la-magia|Fundamentos de la Magia]] y [[alta-magia-rituales-y-grimorios|Alta Magia, Rituales y Grimorios]].

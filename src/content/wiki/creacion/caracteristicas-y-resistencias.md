@@ -110,7 +110,6 @@ La **Presencia** mide el peso existencial de un ser u objeto: en personajes vale
 
 :::author-faq{id="faq-car-res-auto"}:::
 
-## Tablas en vivo del motor (core_tables.json)
-
+## Tablas en vivo del motor
 :::catalog{type="core-table" filter="bonoStats" title="Tabla completa de bonos de característica (1–20)" limit="20"}:::
 :::catalog{type="core-table" filter="fuerza" title="Bono de rotura, peso natural y carga máxima por FUE" limit="15"}:::

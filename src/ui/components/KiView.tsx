@@ -16,6 +16,7 @@ import { useCharacterStore } from '@/store/useCharacterStore';
 import { formatSourceBook } from '@/ui/lib/formatSource';
 import { KiTreeSvg } from '@/ui/components/trees/KiTreeSvg';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import {
   CatalogPickerModal,
   CollapsibleSection,
@@ -500,6 +501,12 @@ export function KiView({
         meta={`Ki ${ki.kiTotal} · Acum ${ki.acumTotal} · CM ${ki.cmUsado}/${ki.cmTotal}`}
         actions={
           <div className="flex flex-wrap items-center gap-2">
+            <WikiHelpButton slug="fundamentos-del-ki" label="Fundamentos del Ki" />
+            <WikiHelpButton slug="nemesis" label="Némesis y el Vacío" />
+            <WikiHelpButton
+              slug="tecnicas-de-dominio-del-ki"
+              label="Técnicas de Dominio del Ki"
+            />
             <ToggleSwitch
               label="Unificación del Ki"
               checked={sheet.ki.unificacion === 'Sí'}
@@ -676,6 +683,7 @@ export function KiView({
               title="Sellos del Dragón"
               defaultOpen
               badge={<Badge variant="ki">{sheet.ki.sellosDragon.length}</Badge>}
+              rightSlot={<WikiHelpButton slug="sellos-del-dragon" label="Sellos del Dragón" />}
             >
               <div className="p-4 space-y-3">
                 <div className="flex flex-wrap items-center gap-2">

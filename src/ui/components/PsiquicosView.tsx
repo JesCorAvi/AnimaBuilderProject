@@ -12,6 +12,7 @@ import {
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { SlideOverDrawer, SubTabs } from '@/ui/primitives/Layout';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import {
   Badge,
@@ -132,10 +133,18 @@ export function PsiquicosView({
         title="Psíquicos"
         meta={`CV ${psychic.cvGastados}/${psychic.cvFinal} · Potencial ${psychic.potencialPsi}`}
         actions={
-          <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
-            <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-            Asignar CV
-          </Button>
+          <div className="flex items-center gap-1.5">
+            <WikiHelpButton slug="fundamentos-psiquicos" label="Fundamentos Psíquicos" />
+            <WikiHelpButton slug="patrones-mentales" label="Patrones Mentales" />
+            <WikiHelpButton
+              slug="fracaso-fatiga-y-sobrecarga-psiquica"
+              label="Fatiga y Sobrecarga Psíquica"
+            />
+            <Button variant="outline" size="sm" onClick={() => setSettingsOpen(true)}>
+              <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
+              Asignar CV
+            </Button>
+          </div>
         }
       />
 

@@ -113,8 +113,7 @@ Una Sheele **no usa PD** ni tiene fichas convencionales (comparte **Resistencias
 | **Naturaleza (*Quinn*)** | *Niña de las flores* con pétalos y pelo verdoso | Respetuosa de la vida y sosegada, aunque irascible |
 | **Ilusión (*Mesmeria*)** | Alas llenas de ojos y largos cabellos blancos | Juguetona, mentirosa, traviesa e inestable |
 
-## Catálogo en vivo (sheele.json)
-
+## Catálogo en vivo
 :::catalog{type="sheele-types" title="Los 8 tipos oficiales de Sheele y sus atributos base" limit="10"}:::
 :::catalog{type="sheele-types" filter="escala" title="Tabla 14: Potenciación Mística por habilidad Controlar" limit="12"}:::
 :::catalog{type="sheele-types" filter="mejoras:esotericas" title="Mejoras esotéricas generales (Arcana Exxet p. 090)" limit="12"}:::

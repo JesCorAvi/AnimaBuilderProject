@@ -51,7 +51,7 @@ lot: F
 
 ## Eurakia — El Nuevo Continente (pp. 014–115)
 
-Segundo continente de Gaïa (junto a las islas septentrionales de [[dafne|Dafne]] y [[bekent|Bekent]]). Reúne diez grandes territorios: [[manterra|Manterra]], [[corinia|Corinia]], [[arabal|Arabal]] (vinculada a *La Voz de las Aguas*), [[pristina|Pristina]] ([[cultura-daimah|Daimah]] procedentes de Varja, alterada por el vórtice de Arces), [[ygdramar|Ygdramar]] (23 Casas Nobles), [[elcia|Elcia]] (heredera del imperio sometido por los [[cultura-dukzarist|Duk'zarist]]), [[espheria|Espheria]] (fundada en `707`), [[itzi|Itzi]] (descendientes de [[culto-a-los-antiguos|Ilhuitemoc]] y contacto con los Primigenios), [[dafne|Dafne]], [[bekent|Bekent]] y las [[zonas-independientes-de-eurakia|Zonas Independientes de Eurakia]].
+Segundo continente de Gaïa (junto a las islas septentrionales de Dafne y Bekent). Reúne diez grandes territorios: [[manterra|Manterra]], [[corinia|Corinia]], [[arabal|Arabal]] (vinculada a *La Voz de las Aguas*), [[pristina|Pristina]] (Daimah procedentes de Varja, alterada por el vórtice de Arces), [[ygdramar|Ygdramar]] (23 Casas Nobles), [[elcia|Elcia]] (heredera del imperio sometido por los Duk'zarist), [[espheria|Espheria]] (fundada en `707`), [[itzi|Itzi]] (descendientes de Ilhuitemoc y contacto con los Primigenios), [[dafne|Dafne]], [[bekent|Bekent]] y las [[zonas-independientes-de-eurakia|Zonas Independientes de Eurakia]].
 
 *(Si buscas **Varja, Lannet, Shivat, Baho** o **Kushistán**, consulta [[alianza-azur-y-naciones-del-viejo-continente|Naciones del Viejo Continente]], procedentes de `Gaïa Vol. I`.)*
 

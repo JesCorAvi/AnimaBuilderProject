@@ -6,6 +6,24 @@ import { useCharacterStore } from '@/store/useCharacterStore';
 import { CatalogPickerModal, type CatalogItem } from '@/ui/primitives/Layout';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { Badge, Button, Card, CardContent, CardHeader, CardTitle, Field, Input, SectionTitle } from '@/ui/primitives/ui';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
+
+const ELAN_DEITY_WIKI_SLUGS: Record<string, string> = {
+  Mikael: 'mikael',
+  Zemial: 'zemial',
+  Uriel: 'uriel',
+  Jedah: 'jedah',
+  Gabriel: 'gabriel-beryl',
+  Noah: 'noah',
+  Rafael: 'rafael',
+  Erebus: 'erebus',
+  Azrael: 'azrael',
+  Abbadon: 'abbadon',
+  Barakiel: 'barakiel',
+  Eriol: 'eriol',
+  Edamiel: 'edamiel',
+  Meseguis: 'meseguis',
+};
 
 function cleanEvents(list: Array<{ evento: string; valor: number }>) {
   return list.filter((it) => it.evento && it.evento !== '0' && it.evento !== 'Elan Personalizado');
@@ -59,10 +77,13 @@ export function VentajasElanView({
         title="Elan"
         meta={`${sheet.elan.entradas.length} afinidad${sheet.elan.entradas.length === 1 ? '' : 'es'} · ${acquiredGifts.length} dones`}
         actions={
-          <Button size="sm" onClick={() => setDeityPickerOpen(true)}>
-            <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-            Añadir deidad
-          </Button>
+          <div className="flex items-center gap-1.5">
+            <WikiHelpButton slug="elan-y-dones" label="Elan, Beryls, Shajads y Dones" />
+            <Button size="sm" onClick={() => setDeityPickerOpen(true)}>
+              <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+              Añadir deidad
+            </Button>
+          </div>
         }
       />
 
@@ -98,6 +119,12 @@ export function VentajasElanView({
                   <CardHeader className="py-3 bg-surface-elevated/40">
                     <div className="flex flex-wrap items-center gap-2">
                       <CardTitle className="text-base font-display">{displayName}</CardTitle>
+                      {ELAN_DEITY_WIKI_SLUGS[entry.deidad] && (
+                        <WikiHelpButton
+                          slug={ELAN_DEITY_WIKI_SLUGS[entry.deidad]}
+                          label={`Historia de ${entry.deidad}`}
+                        />
+                      )}
                       <Badge variant={comp?.exceso ? 'danger' : 'primary'} className="font-mono">
                         {comp?.elanGastado ?? 0} / {entry.valor}
                       </Badge>

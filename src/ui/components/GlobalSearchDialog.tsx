@@ -40,6 +40,7 @@ import {
 } from '@/engine';
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { useWikiStore } from '@/store/useWikiStore';
+import { openWikiQuickViewFresh } from '@/ui/lib/wikiBridge';
 import {
   WIKI_CATEGORY_LABELS,
   WIKI_MAX_PINS,
@@ -626,13 +627,22 @@ export function GlobalSearchDialog({
   const openSelected = (item: UnifiedSearchResult) => {
     if (query.trim().length >= 2) recordQuery(query.trim());
     if (item.source === 'wiki' && item.articleSlug) {
+      const charState = useCharacterStore.getState();
+      const hasModalOpen =
+        typeof document !== 'undefined' &&
+        document.querySelectorAll('[data-slot="modal-dialog"]').length > 0;
+      if (charState.activeTab !== 'wiki' || hasModalOpen) {
+        openWikiQuickViewFresh(item.articleSlug, item.title);
+        onClose();
+        return;
+      }
       openWikiArticle(item.articleSlug, item.title);
       setActiveTab('wiki');
       onClose();
       return;
     }
     if (item.bestiaryRefId && bestiaryMap.has(item.bestiaryRefId)) {
-      setActiveTab('bestiario');
+      useCharacterStore.getState().openBestiaryEntry(item.bestiaryRefId);
       onClose();
     }
   };
@@ -724,11 +734,12 @@ export function GlobalSearchDialog({
       }}
     >
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/58 backdrop-blur-[1.5px]" />
+        <Dialog.Overlay className="fixed inset-0 z-[60] bg-black/58 backdrop-blur-[1.5px]" />
         <Dialog.Content
           onKeyDown={handleKeyDown}
           aria-describedby={undefined}
-          className="fixed left-1/2 top-[3dvh] lg:top-[5dvh] z-50 w-[96vw] lg:w-[96vw] max-w-7xl h-[92dvh] lg:h-[86vh] lg:max-h-[900px] -translate-x-1/2 flex flex-col min-h-0 rounded-[2px] border border-border-strong bg-surface shadow-2xl text-foreground focus:outline-none overflow-hidden"
+          data-slot="global-search-dialog"
+          className="fixed left-1/2 top-[3dvh] lg:top-[5dvh] z-[60] w-[96vw] lg:w-[96vw] max-w-7xl h-[92dvh] lg:h-[86vh] lg:max-h-[900px] -translate-x-1/2 flex flex-col min-h-0 rounded-[2px] border border-border-strong bg-surface shadow-2xl text-foreground focus:outline-none overflow-hidden"
         >
           {/* Fila 1: cabecera unificada con el campo de búsqueda */}
           <div className="shrink-0 flex items-center gap-2 px-3 py-2 border-b border-border bg-surface-elevated">
@@ -788,9 +799,14 @@ export function GlobalSearchDialog({
                     <Tabs.Trigger
                       key={t.id}
                       value={t.id}
+                      title={
+                        t.id === 'catalogos'
+                          ? '6 índices buscables (conjuros, psíquicos, Ki, ventajas/desventajas, equipo/tienda y bestiario). Los 14 catálogos completos están en Wiki → Catálogos.'
+                          : undefined
+                      }
                       className="h-7 px-2.5 rounded-[2px] border border-border-strong/60 bg-surface text-[11px] font-medium text-muted hover:text-foreground whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-1.5 data-[state=active]:border-primary data-[state=active]:bg-primary-solid data-[state=active]:text-primary-foreground data-[state=active]:font-semibold"
                     >
-                      <span>{t.label}</span>
+                      <span>{t.id === 'catalogos' ? 'Cat. buscables' : t.label}</span>
                       <span
                         className={`text-[10px] font-mono tabular-nums px-1 py-px rounded-[2px] leading-tight ${
                           isActive
@@ -1009,7 +1025,11 @@ export function GlobalSearchDialog({
                       : `Sin coincidencias para «${query}». Prueba con abreviaturas (TA, HA, HD, PV, RF, CM, ACT, TDA) o cambia el filtro.`}
                   </p>
                 ) : (
-                  <div className="divide-y divide-border/70">
+                  <div
+                    role="listbox"
+                    aria-label="Resultados de búsqueda"
+                    className="divide-y divide-border/70"
+                  >
                     {results.map((item, idx) => {
                       const active = idx === safeCursor;
                       const Icon =
@@ -1029,6 +1049,8 @@ export function GlobalSearchDialog({
                           <button
                             ref={active ? activeRowRef : undefined}
                             type="button"
+                            role="option"
+                            aria-selected={active}
                             onClick={() => handleRowClick(item, idx)}
                             onDoubleClick={() => openSelected(item)}
                             className="flex-1 min-w-0 pl-3 pr-2.5 py-2.5 lg:py-2 text-left flex items-center justify-between gap-2 text-xs cursor-pointer"

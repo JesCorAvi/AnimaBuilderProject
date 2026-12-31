@@ -76,8 +76,7 @@ Las monedas de Gaïa (*Escudos*) se dividen en **cobre (`MC`)**, **plata (`MP`)*
 :::author-faq{id="faq-eco-precios-errata"}:::
 :::author-faq{id="faq-eco-precios-equipo"}:::
 
-## Catálogo oficial en vivo (cultural_roots.json)
-
+## Catálogo oficial en vivo
 *(Las 102 raíces culturales se muestran parcialmente abajo; usa filtros en tu ficha al elegir origen cultural.)*
 
 :::catalog{type="cultural-roots" title="Muestra de raíces culturales oficiales (Abel)" limit="20"}:::

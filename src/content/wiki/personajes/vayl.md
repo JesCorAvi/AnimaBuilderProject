@@ -38,7 +38,7 @@ status: revisado
 lot: E4B
 ---
 
-**Vayl** es un personaje canónico de *Sangre Antigua* (sin ajuste de nivel adicional, *El Círculo de Bardos*, L9452–9453), sin entrada biográfica extensa en los manuales de trasfondo indexados.
+**Vayl** es un personaje canónico de *[[legados-de-sangre|Sangre Antigua]]* (sin ajuste de nivel adicional, *El Círculo de Bardos*, L9452–9453), sin entrada biográfica extensa en los manuales de trasfondo indexados.
 
 :::author-faq{id="vayl-canon-vs-fanmade"}:::
 

@@ -92,8 +92,7 @@ A diferencia de la [[fundamentos-de-la-magia|magia]] o el [[fundamentos-del-ki|K
 :::author-faq{id="faq-psi-elim-cansancio-natural"}:::
 :::author-faq{id="faq-psi-prometheus-potencial"}:::
 
-## Tablas numéricas en vivo (psychic.json)
-
+## Tablas numéricas en vivo
 :::catalog{type="psychic-table" filter="vol" title="Tabla 68 — Potencial Psíquico base por Voluntad" limit="20"}:::
 :::catalog{type="psychic-table" filter="cv" title="Tabla 70 — CV totales para incrementar Potencial Psíquico" limit="12"}:::
 

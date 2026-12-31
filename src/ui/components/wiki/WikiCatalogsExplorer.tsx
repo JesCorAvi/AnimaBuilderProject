@@ -177,11 +177,40 @@ export const WIKI_TOTAL_CATALOG_ENTRIES = WIKI_LIVE_CATALOGS.reduce((sum, c) => 
  */
 export function WikiCatalogsExplorer() {
   const setActiveTab = useCharacterStore((s) => s.setActiveTab);
+  const activeId = useCharacterStore((s) => s.activeId);
   const [selectedId, setSelectedId] = React.useState<string>('conjuros');
   const [filterText, setFilterText] = React.useState<string>('');
   const [limit, setLimit] = React.useState<number>(60);
 
   const active = WIKI_LIVE_CATALOGS.find((c) => c.id === selectedId) ?? WIKI_LIVE_CATALOGS[0];
+
+  const appTarget = React.useMemo<{ label: string; tab: 'bestiario' | 'misticos' | 'psiquicos' | 'ki' | 'combate' | 'principal' | 'elan' } | null>(() => {
+    if (active.id === 'bestiario') return { label: 'Abrir Bestiario completo', tab: 'bestiario' };
+    if (!activeId) return null;
+    switch (active.id) {
+      case 'conjuros':
+      case 'invocaciones':
+      case 'sheele':
+        return { label: 'Abrir en Místicos', tab: 'misticos' };
+      case 'psiquicos':
+        return { label: 'Abrir en Psíquicos', tab: 'psiquicos' };
+      case 'ki':
+        return { label: 'Abrir en Ki', tab: 'ki' };
+      case 'artes-marciales':
+      case 'ars-magnus':
+      case 'armas':
+      case 'armaduras':
+        return { label: 'Abrir en Combate', tab: 'combate' };
+      case 'ventajas':
+      case 'razas':
+      case 'categorias':
+        return { label: 'Abrir en Principal', tab: 'principal' };
+      case 'elan':
+        return { label: 'Abrir en Elan', tab: 'elan' };
+      default:
+        return null;
+    }
+  }, [active.id, activeId]);
 
   return (
     <div className="space-y-3" data-book={active.bookTheme}>
@@ -224,9 +253,9 @@ export function WikiCatalogsExplorer() {
         headerVariant="rule"
         book={active.bookTheme}
         right={
-          active.id === 'bestiario' ? (
-            <Button size="sm" variant="outline" onClick={() => setActiveTab('bestiario')}>
-              Abrir Bestiario completo
+          appTarget ? (
+            <Button size="sm" variant="outline" onClick={() => setActiveTab(appTarget.tab)}>
+              {appTarget.label}
             </Button>
           ) : undefined
         }

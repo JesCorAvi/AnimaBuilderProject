@@ -103,6 +103,5 @@ No es un Legado de *Dominus Exxet*, sino una ventaja de trasfondo de **`2 PC`**:
 
 :::author-faq{id="faq-leg-lim-sidhe"}:::
 
-## Catálogo oficial en vivo (advantages.json)
-
+## Catálogo oficial en vivo
 :::catalog{type="blood-legacies" title="Los 27 Legados de Sangre oficiales" limit="30"}:::

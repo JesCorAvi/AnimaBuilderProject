@@ -97,8 +97,7 @@ lot: D
 :::author-faq{id="faq-am-godhand-tkd"}:::
 :::author-faq{id="faq-am-cambio-clase"}:::
 
-## Catálogo en vivo (combat_arts.json)
-
+## Catálogo en vivo
 *(Las 88 entradas completas por grado y sus prerrequisitos exactos se gestionan en la pestaña **Combate** de la ficha web.)*
 
 :::catalog{type="martial-arts" filter="basicas" title="Artes Marciales Básicas (muestra por grado)" limit="24"}:::

@@ -85,8 +85,7 @@ lot: C
 :::author-faq{id="faq-elan-ventaja-core"}:::
 :::author-faq{id="faq-elan-desventajas"}:::
 
-## Catálogo en vivo (elan.json)
-
+## Catálogo en vivo
 *(Los dones completos, modificadores `<50`/`≥50` y penalizadores de las 14 deidades se consultan directamente en la pestaña **Ventajas y Elan** de la ficha web.)*
 
 :::catalog{type="elan-deities" title="Las 14 Beryls y Shajads oficiales y número de dones" limit="16"}:::

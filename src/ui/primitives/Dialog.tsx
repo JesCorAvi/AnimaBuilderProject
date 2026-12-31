@@ -1,7 +1,14 @@
 import * as React from 'react';
+import * as Dialog from '@radix-ui/react-dialog';
 import { X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
+/**
+ * Modal estándar unificado sobre Radix Dialog (`z-50`).
+ * Evita conflictos con el Top Layer de `<dialog>.showModal()` para que
+ * `GlobalSearchDialog` (`z-[60]`) y `WikiQuickViewDrawer` (`z-[70]`) siempre
+ * queden por encima y `Esc` cierre únicamente la capa superior.
+ */
 export function ModalDialog({
   open,
   onClose,
@@ -15,75 +22,40 @@ export function ModalDialog({
   children: React.ReactNode;
   className?: string;
 }) {
-  const ref = React.useRef<HTMLDialogElement>(null);
-  const titleId = React.useId();
-
-  React.useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog) return;
-    if (open && !dialog.open) {
-      dialog.showModal();
-    } else if (!open && dialog.open) {
-      dialog.close();
-    }
-  }, [open]);
-
-  React.useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog) return;
-    const handleClose = () => {
-      dialog.returnValue = '';
-      onClose();
-    };
-    dialog.addEventListener('close', handleClose);
-
-    let pressedOutside = false;
-    const isOutside = (e: PointerEvent) => {
-      const r = dialog.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-    };
-    const onDown = (e: PointerEvent) => {
-      pressedOutside = isOutside(e);
-    };
-    const onUp = (e: PointerEvent) => {
-      if (pressedOutside && isOutside(e)) dialog.close();
-      pressedOutside = false;
-    };
-    if (!('closedBy' in HTMLDialogElement.prototype)) {
-      dialog.addEventListener('pointerdown', onDown);
-      dialog.addEventListener('pointerup', onUp);
-    }
-
-    return () => {
-      dialog.removeEventListener('close', handleClose);
-      dialog.removeEventListener('pointerdown', onDown);
-      dialog.removeEventListener('pointerup', onUp);
-    };
-  }, [onClose]);
-
   return (
-    <dialog
-      ref={ref}
-      aria-labelledby={titleId}
-      {...({ closedby: 'any' } as Record<string, string>)}
-      className={cn('modal-dialog p-0', className)}
+    <Dialog.Root
+      open={open}
+      onOpenChange={(next) => {
+        if (!next) onClose();
+      }}
     >
-      <div className="flex flex-col max-h-[88dvh]">
-        <div className="flex items-center justify-between gap-3 px-4 py-3 border-b border-border bg-surface-elevated">
-          <h1 id={titleId} className="font-display text-lg font-medium text-foreground">
-            {title}
-          </h1>
-          <button
-            type="button"
-            onClick={() => ref.current?.close()}
-            aria-label="Cerrar ventana"
-            className="inline-flex h-7 w-7 items-center justify-center rounded-[3px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
-          >
-            <X className="h-4 w-4" aria-hidden="true" />
-          </button>
-        </div>
-        <div className="overflow-y-auto p-4 flex-1">{children}</div>
-      </div>
-    </dialog>
+      <Dialog.Portal>
+        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/48 backdrop-blur-[1.5px]" />
+        <Dialog.Content
+          aria-describedby={undefined}
+          data-slot="modal-dialog"
+          className={cn(
+            'modal-dialog fixed left-1/2 top-1/2 z-50 -translate-x-1/2 -translate-y-1/2 flex flex-col max-h-[88dvh] p-0 focus:outline-none',
+            className,
+          )}
+        >
+          <div className="flex items-center justify-between gap-3 px-4 py-3 border-b border-border bg-surface-elevated shrink-0">
+            <Dialog.Title className="font-display text-lg font-medium text-foreground">
+              {title}
+            </Dialog.Title>
+            <Dialog.Close asChild>
+              <button
+                type="button"
+                aria-label="Cerrar ventana"
+                className="inline-flex h-7 w-7 items-center justify-center rounded-[3px] text-muted hover:text-foreground hover:bg-surface-muted cursor-pointer"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </Dialog.Close>
+          </div>
+          <div className="overflow-y-auto p-4 flex-1">{children}</div>
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
   );
 }

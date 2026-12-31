@@ -63,8 +63,7 @@ Ocho disciplinas proceden de *Core Exxet* (**Telepatía, Telequinesis, Piroquine
 :::author-faq{id="faq-pat-impulsos-elec"}:::
 :::author-faq{id="faq-pat-telepatia-espiritus"}:::
 
-## Catálogos oficiales en vivo (psychic.json)
-
+## Catálogos oficiales en vivo
 *(Los 125 poderes psíquicos con sus tramos `RUT..ZEN` completos viven en la pestaña **Psíquicos** de tu ficha y en `Ctrl+K` — aquí se enlaza el resumen sin duplicar fichas.)*
 
 :::catalog{type="psychic-disciplines" title="Las 13 disciplinas psíquicas, recuento por nivel y modificadores" limit="15"}:::

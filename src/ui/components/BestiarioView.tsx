@@ -36,6 +36,7 @@ import {
   DiamondGlyph,
 } from '@/ui/primitives/AnimaOrnament';
 import { Button, Input } from '@/ui/primitives/ui';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 
 type SortKey = 'nombre' | 'nivel_asc' | 'nivel_desc' | 'gnosis_desc' | 'pv_desc';
 type AnimaBookTheme = 'core' | 'dominus' | 'arcana' | 'psychic' | 'elan';
@@ -115,6 +116,40 @@ function safeSlug(name: string): string {
 
 export function BestiarioView() {
   const createCharacter = useCharacterStore((s) => s.createCharacter);
+  const pendingBestiaryTargetId = useCharacterStore((s) => s.pendingBestiaryTargetId);
+  const clearPendingBestiaryTarget = useCharacterStore((s) => s.clearPendingBestiaryTarget);
+
+  React.useEffect(() => {
+    if (!pendingBestiaryTargetId) return;
+    const targetId = pendingBestiaryTargetId;
+    clearPendingBestiaryTarget();
+    let alive = true;
+    const lookup = async () => {
+      for (const tab of TOP_TABS) {
+        const chunks = await Promise.all(tab.sections.map((sec) => loadBestiarySection(sec)));
+        const found = chunks.flat().find((e) => e.id === targetId);
+        if (found && alive) {
+          setTopTab(tab.id);
+          setQuery('');
+          setGroupFilter('todas');
+          setSubFilter('Todas');
+          setCatFilter('Todas');
+          setSelectedId(found.id);
+          return;
+        }
+      }
+      const hb = await listHomebrewCreatures().catch(() => []);
+      const foundHb = hb.find((r) => r.entry.id === targetId);
+      if (foundHb && alive) {
+        setTopTab('propios');
+        setSelectedId(foundHb.entry.id);
+      }
+    };
+    void lookup();
+    return () => {
+      alive = false;
+    };
+  }, [pendingBestiaryTargetId, clearPendingBestiaryTarget]);
 
   const [topTab, setTopTab] = React.useState<ExtendedTopTabId>('criaturas');
   const [groupFilter, setGroupFilter] = React.useState<string>('todas');
@@ -189,7 +224,9 @@ export function BestiarioView() {
         if (!alive) return;
         const merged = chunks.flat();
         setEntries(merged);
-        setSelectedId(merged[0]?.id ?? null);
+        setSelectedId((prev) =>
+          prev && merged.some((m) => m.id === prev) ? prev : (merged[0]?.id ?? null),
+        );
       })
       .catch((err: unknown) => {
         if (!alive) return;
@@ -408,6 +445,10 @@ export function BestiarioView() {
         title="Bestiario y Arquetipos"
         right={
           <div className="flex items-center gap-2">
+            <WikiHelpButton
+              slug="poderes-y-capacidades-de-monstruo"
+              label="Poderes y Capacidades de Monstruo"
+            />
             <span className="whitespace-nowrap hidden sm:inline">{totalCatalogCount} fichas</span>
             <Button size="sm" onClick={() => setBuilderOpen(true)}>
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />

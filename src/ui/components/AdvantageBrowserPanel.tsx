@@ -14,6 +14,8 @@ import { cn } from '@/lib/utils';
 import { formatSourceBook, pluralEs } from '@/ui/lib/formatSource';
 import { RequirementBadges } from '@/ui/primitives/RequirementBadges';
 import { Badge, Button, Input, ToggleSwitch } from '@/ui/primitives/ui';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
+import { openWikiQuickViewFresh } from '@/ui/lib/wikiBridge';
 
 export type AdvantageBrowserTab = 'ventajas' | 'desventajas';
 export type AdvantageSubSection = 'Comunes' | 'Don' | 'Psiquicos' | 'Trasfondo' | 'Legados';
@@ -501,10 +503,61 @@ export function AdvantageBrowserPanel({
           })
         )}
 
-        <span className="text-[11px] text-muted ml-auto tabular-nums">
-          {isLegacyView
-            ? pluralEs(filteredLegacies.length, 'legado', 'legados')
-            : pluralEs(filtered.length, 'rasgo', 'rasgos')}
+        <span className="inline-flex items-center gap-1.5 text-[11px] text-muted ml-auto tabular-nums">
+          <button
+            type="button"
+            onClick={() =>
+              openWikiQuickViewFresh(
+                isLegacyView ? 'legados-de-sangre' : 'ventajas-desventajas-y-legados',
+                isLegacyView ? 'Legados de Sangre' : 'Ventajas, Desventajas y Legados',
+              )
+            }
+            className="text-[10.5px] font-medium text-primary hover:underline cursor-pointer"
+          >
+            Ver guía
+          </button>
+          <span aria-hidden="true">·</span>
+          <button
+            type="button"
+            onClick={() =>
+              openWikiQuickViewFresh('ventajas-de-arcana-y-dominus', 'Ventajas de Arcana y Dominus')
+            }
+            className="text-[10.5px] text-muted hover:text-primary hover:underline cursor-pointer"
+          >
+            Arc./Dom.
+          </button>
+          <span aria-hidden="true">·</span>
+          <button
+            type="button"
+            onClick={() =>
+              openWikiQuickViewFresh('ventajas-pantalla-del-director', 'Ventajas Pantalla del Director')
+            }
+            className="text-[10.5px] text-muted hover:text-primary hover:underline cursor-pointer"
+          >
+            Pantalla
+          </button>
+          <span aria-hidden="true">·</span>
+          <button
+            type="button"
+            onClick={() =>
+              openWikiQuickViewFresh(
+                'liberalizacion-de-puntos-de-creacion',
+                'Liberalización de PC',
+              )
+            }
+            className="text-[10.5px] text-muted hover:text-primary hover:underline cursor-pointer"
+          >
+            PC
+          </button>
+          <WikiHelpButton
+            slug={isLegacyView ? 'legados-de-sangre' : 'ventajas-desventajas-y-legados'}
+            label={isLegacyView ? 'Legados de Sangre' : 'Ventajas, Desventajas y Legados'}
+          />
+          <span>
+            {isLegacyView
+              ? pluralEs(filteredLegacies.length, 'legado', 'legados')
+              : pluralEs(filtered.length, 'rasgo', 'rasgos')}
+          </span>
         </span>
       </div>
 

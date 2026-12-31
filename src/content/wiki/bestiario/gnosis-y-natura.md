@@ -99,8 +99,7 @@ Cada tramo incluye los poderes de los anteriores, **excepto** los *Bonos de Crea
 :::author-faq{id="faq-gno-jared-anulador"}:::
 :::author-faq{id="faq-gno-convocar-alto"}:::
 
-## Natura racial en vivo (races.json)
-
+## Natura racial en vivo
 :::catalog{type="races" title="Razas jugables y Nephilim oficiales (21 entradas)" limit="25"}:::
 
 Consulta también [[creacion-de-seres-y-monstruos|Creación de Seres y Monstruos]], [[entidades-superiores-y-dragones|Entidades Superiores y Dragones]] y [[razas-y-nephilim|Razas y Nephilim]].

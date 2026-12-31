@@ -86,6 +86,7 @@ interface WikiStoreState {
   categoryFilter: string;
   pinBarExpanded: boolean;
   quickViewSlug: string | null;
+  quickViewStack: Array<{ slug: string; title: string }>;
   navStack: WikiNavEntry[];
   navIndex: number;
 
@@ -107,6 +108,10 @@ interface WikiStoreState {
   setCategoryFilter: (category: string) => void;
   setPinBarExpanded: (expanded: boolean) => void;
   setQuickViewSlug: (slug: string | null) => void;
+  openQuickView: (slug: string, title?: string, opts?: { resetStack?: boolean }) => void;
+  quickViewBack: () => void;
+  closeQuickView: () => void;
+  updateQuickViewTitle: (slug: string, title: string) => void;
 }
 
 export const useWikiStore = create<WikiStoreState>((set, get) => ({
@@ -120,6 +125,7 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
   categoryFilter: 'todas',
   pinBarExpanded: true,
   quickViewSlug: null,
+  quickViewStack: [],
   navStack: [],
   navIndex: -1,
 
@@ -373,7 +379,67 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
   setScopeFilter: (scope) => set({ scopeFilter: scope }),
   setCategoryFilter: (category) => set({ categoryFilter: category }),
   setPinBarExpanded: (expanded) => set({ pinBarExpanded: expanded }),
-  setQuickViewSlug: (slug) => set({ quickViewSlug: slug }),
+  setQuickViewSlug: (slug) => {
+    if (!slug) {
+      get().closeQuickView();
+      return;
+    }
+    get().openQuickView(slug);
+  },
+  openQuickView: (slug, title, opts) => {
+    set((state) => {
+      const label = title || slug.replace(/-/g, ' ');
+      if (opts?.resetStack || state.quickViewStack.length === 0) {
+        return {
+          quickViewSlug: slug,
+          quickViewStack: [{ slug, title: label }],
+        };
+      }
+      const top = state.quickViewStack[state.quickViewStack.length - 1];
+      if (top?.slug === slug) {
+        return {
+          quickViewSlug: slug,
+          quickViewStack:
+            title && top.title !== title
+              ? [...state.quickViewStack.slice(0, -1), { slug, title }]
+              : state.quickViewStack,
+        };
+      }
+      const next = [...state.quickViewStack, { slug, title: label }];
+      if (next.length > 25) next.splice(0, next.length - 25);
+      return {
+        quickViewSlug: slug,
+        quickViewStack: next,
+      };
+    });
+  },
+  quickViewBack: () => {
+    set((state) => {
+      if (state.quickViewStack.length <= 1) {
+        return { quickViewSlug: null, quickViewStack: [] };
+      }
+      const next = state.quickViewStack.slice(0, -1);
+      return {
+        quickViewSlug: next[next.length - 1].slug,
+        quickViewStack: next,
+      };
+    });
+  },
+  closeQuickView: () => set({ quickViewSlug: null, quickViewStack: [] }),
+  updateQuickViewTitle: (slug, title) => {
+    if (!title) return;
+    set((state) => {
+      let changed = false;
+      const next = state.quickViewStack.map((item) => {
+        if (item.slug === slug && item.title !== title) {
+          changed = true;
+          return { ...item, title };
+        }
+        return item;
+      });
+      return changed ? { quickViewStack: next } : state;
+    });
+  },
 }));
 
 // Registrar puente de historial hacia useCharacterStore para mantener useWikiStore lazy fuera del bundle inicial

@@ -25,6 +25,7 @@ import { listCampaigns, upsertCampaignCreatureApi, type CampaignSummary } from '
 import { useCharacterStore } from '@/store/useCharacterStore';
 import { ModalDialog } from '@/ui/primitives/Dialog';
 import { Badge, Button, Field, Input, Select, Textarea } from '@/ui/primitives/ui';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 
 type BuilderTab = 'base' | 'esenciales' | 'poderes' | 'lore';
 
@@ -187,6 +188,13 @@ export function CreatureBuilderDialog({
       className="max-w-4xl"
     >
       <div className="space-y-3.5">
+        <div className="flex flex-wrap items-center justify-end gap-1.5 text-[11px] text-muted">
+          <span>Guías:</span>
+          <WikiHelpButton slug="poderes-y-capacidades-de-monstruo" label="Poderes de Monstruo" />
+          <WikiHelpButton slug="poderes-y-esenciales-core" label="Habilidades Esenciales Core" />
+          <WikiHelpButton slug="poderes-de-combate-lqc" label="Poderes de Combate LQC" />
+          <WikiHelpButton slug="acumulacion-de-dano" label="Acumulación de Daño" />
+        </div>
         {/* Resumen vivo de Gnosis / PD / Derivados */}
         <div className="rounded-[2px] border border-brass/70 bg-surface-elevated/60 p-3 grid grid-cols-2 sm:grid-cols-6 gap-2 text-center text-xs tabular-nums">
           <div>

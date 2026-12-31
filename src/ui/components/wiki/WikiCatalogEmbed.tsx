@@ -1339,8 +1339,8 @@ export function WikiCatalogEmbed({
           <Database className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
           {heading}
         </span>
-        <span className="text-[10px] font-mono text-muted">
-          Datos en vivo · {meta.sourcePath}
+        <span className="text-[10px] text-muted" title={meta.sourcePath}>
+          Catálogo oficial · referencia integrada
         </span>
       </div>
       <div className="table-wrapper">{content}</div>

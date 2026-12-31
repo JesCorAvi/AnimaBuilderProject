@@ -105,8 +105,7 @@ Consulta las Tablas 10–14 íntegras en **[[anulacion-de-nemesis|Anulación de 
 :::author-faq{id="faq-nem-proteccion-vacio"}:::
 :::author-faq{id="faq-nem-el-loco"}:::
 
-## Catálogo en vivo (ki_techniques.json)
-
+## Catálogo en vivo
 *(El árbol conectado completo de Némesis se gestiona en la pestaña **Ki** de la ficha web.)*
 
 :::catalog{type="ki-abilities" filter="nemesis" title="Las 19 habilidades oficiales del árbol de Némesis" limit="25"}:::

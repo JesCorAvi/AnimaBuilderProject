@@ -69,7 +69,7 @@ El venerable **Wang Shou Bo** desarrolló la mayoría de las artes marciales ori
 
 ### Afinidad Real (Nivel 13 · Dif. 500 · Zeón 1.200)
 `HA 260` · `HE 260` · `Turno 165`.
-- **Dios de las [[artes-marciales|Artes Marciales]]:** **`+20 DB`** al estilo elegido.
+- **Dios de las Artes Marciales:** **`+20 DB`** al estilo elegido.
 - **Astucia del Mono Dorado (Mayor):** **`+60`** a `1` tirada o **`+20` a `3`**.
 - **Más Rápido que el Viento:** hasta **`3` ataques/asalto sin penalizador**.
 - **Omnisciencia Marcial:** posee **todas las habilidades de Ki**.

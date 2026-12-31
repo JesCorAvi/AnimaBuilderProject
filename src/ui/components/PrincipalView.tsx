@@ -26,6 +26,7 @@ import { AnimaDiamondRule, AnimaPlate, AnimaSheetHeader } from '@/ui/primitives/
 import { BreakdownTip } from '@/ui/primitives/BreakdownTip';
 import { InlineAlert } from '@/ui/primitives/InlineAlert';
 import { ModalDialog } from '@/ui/primitives/Dialog';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import {
   CatalogPickerModal,
   CollapsibleSection,
@@ -218,8 +219,15 @@ export function PrincipalView({
           <AnimaPlate
             title={`Características`}
             right={
-              <span className="font-mono text-[10.5px] opacity-90 tabular-nums">
-                {computed.char.statPointsUsed} pts
+              <span className="inline-flex items-center gap-1.5">
+                <span className="font-mono text-[10.5px] opacity-90 tabular-nums">
+                  {computed.char.statPointsUsed} pts
+                </span>
+                <WikiHelpButton
+                  slug="generacion-de-caracteristicas-y-limites-humanos"
+                  label="Generación de Características"
+                  tone="band"
+                />
               </span>
             }
           >
@@ -285,14 +293,17 @@ export function PrincipalView({
             title="Turno"
             headerVariant="rule"
             right={
-              <button
-                type="button"
-                onClick={() => setVitalsDrawerOpen(true)}
-                className="text-[10.5px] text-muted hover:text-primary cursor-pointer"
-                title="Ajustar bonos especiales"
-              >
-                <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
-              </button>
+              <span className="inline-flex items-center gap-1">
+                <WikiHelpButton slug="iniciativa" label="Iniciativa y Turno" />
+                <button
+                  type="button"
+                  onClick={() => setVitalsDrawerOpen(true)}
+                  className="text-[10.5px] text-muted hover:text-primary cursor-pointer"
+                  title="Ajustar bonos especiales"
+                >
+                  <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
+                </button>
+              </span>
             }
           >
             <div className="divide-y divide-border/70 text-xs tabular-nums">
@@ -325,13 +336,16 @@ export function PrincipalView({
             title="Resistencias"
             headerVariant="rule"
             right={
-              <button
-                type="button"
-                onClick={() => setResDrawerOpen(true)}
-                className="text-[10.5px] text-muted hover:text-primary cursor-pointer inline-flex items-center gap-1"
-              >
-                Ajustar
-              </button>
+              <span className="inline-flex items-center gap-1">
+                <WikiHelpButton slug="caracteristicas-y-resistencias" label="Resistencias y Presencia" />
+                <button
+                  type="button"
+                  onClick={() => setResDrawerOpen(true)}
+                  className="text-[10.5px] text-muted hover:text-primary cursor-pointer inline-flex items-center gap-1"
+                >
+                  Ajustar
+                </button>
+              </span>
             }
           >
             <div className="table-wrapper" role="region" tabIndex={0} aria-label="Tabla de resistencias">
@@ -436,7 +450,12 @@ export function PrincipalView({
                 <div className="text-[10px] text-muted truncate mt-0.5">{computed.char.regeneracionTexto}</div>
               </div>
             </AnimaPlate>
-            <AnimaPlate title="Movimiento" headerVariant="rule" className="text-center">
+            <AnimaPlate
+              title="Movimiento"
+              headerVariant="rule"
+              className="text-center"
+              right={<WikiHelpButton slug="tipo-de-movimiento-e-indice-de-peso" label="Movimiento y Carga" />}
+            >
               <div className="py-2 px-2">
                 <div className="text-2xl font-bold text-foreground tabular-nums leading-tight">
                   {computed.char.tipoMovimiento.total}
@@ -444,7 +463,12 @@ export function PrincipalView({
                 <div className="text-[10px] text-muted truncate mt-0.5">{computed.char.movimientoTexto}</div>
               </div>
             </AnimaPlate>
-            <AnimaPlate title="Cansancio" headerVariant="rule" className="text-center">
+            <AnimaPlate
+              title="Cansancio"
+              headerVariant="rule"
+              className="text-center"
+              right={<WikiHelpButton slug="cansancio-y-recuperacion" label="Cansancio y Recuperación" />}
+            >
               <div className="py-2 px-2">
                 <BreakdownTip
                   title="Cansancio"
@@ -507,7 +531,12 @@ export function PrincipalView({
           <AnimaPlate
             title="Puntos de Creación"
             right={
-              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+              <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
+                <WikiHelpButton
+                  slug="ventajas-desventajas-y-legados"
+                  label="Ventajas, Desventajas y Legados"
+                  tone="band"
+                />
                 <span
                   className={`font-mono text-[11px] font-bold px-2 py-0.5 rounded-[2px] tabular-nums ${
                     computed.pcResumen.libres < 0
@@ -846,7 +875,10 @@ export function PrincipalView({
               />
               <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted border-t border-border/70 pt-1.5 tabular-nums">
                 <span>Fama: <strong className="text-foreground">{sheet.general.fama}</strong> ({computed.char.famaReconocimiento})</span>
-                <span>Salud mental: <strong className="text-foreground">{computed.char.saludMental}</strong> ({computed.char.umbralCordura})</span>
+                <span className="inline-flex items-center gap-1">
+                  Salud mental: <strong className="text-foreground">{computed.char.saludMental}</strong> ({computed.char.umbralCordura})
+                  <WikiHelpButton slug="cordura-y-locura" label="Salud Mental y Cordura" />
+                </span>
               </div>
             </div>
           </AnimaPlate>
@@ -857,13 +889,20 @@ export function PrincipalView({
           title="Habilidades Secundarias"
           className="lg:col-span-4 xl:col-span-1"
           right={
-            <button
-              type="button"
-              onClick={() => setActiveTab('pds')}
-              className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
-            >
-              Editar en PDs →
-            </button>
+            <span className="inline-flex items-center gap-1.5">
+              <WikiHelpButton
+                slug="habilidades-secundarias-y-dificultades"
+                label="Habilidades Secundarias"
+                tone="band"
+              />
+              <button
+                type="button"
+                onClick={() => setActiveTab('pds')}
+                className="text-[10.5px] opacity-85 hover:opacity-100 cursor-pointer"
+              >
+                Editar en PDs →
+              </button>
+            </span>
           }
         >
           <div
@@ -1040,25 +1079,33 @@ export function PrincipalView({
               />
             </Field>
             <Field label="Raza">
-              <Select
-                value={sheet.general.raza}
-                onChange={(e) => updateActive((s) => ({ ...s, general: { ...s.general, raza: e.target.value } }))}
-              >
-                {baseRaces.map((r) => (
-                  <option key={r.nombre} value={r.nombre}>{r.nombre}</option>
-                ))}
-              </Select>
+              <div className="flex items-center gap-1.5">
+                <Select
+                  className="flex-1"
+                  value={sheet.general.raza}
+                  onChange={(e) => updateActive((s) => ({ ...s, general: { ...s.general, raza: e.target.value } }))}
+                >
+                  {baseRaces.map((r) => (
+                    <option key={r.nombre} value={r.nombre}>{r.nombre}</option>
+                  ))}
+                </Select>
+                <WikiHelpButton slug="razas-y-nephilim" label="Razas y Nephilim" />
+              </div>
             </Field>
             <Field label="Nephilim">
-              <Select
-                value={sheet.general.nephilim}
-                onChange={(e) => updateActive((s) => ({ ...s, general: { ...s.general, nephilim: e.target.value } }))}
-              >
-                <option value="">Ninguno</option>
-                {nephilimRaces.map((r) => (
-                  <option key={r.nombre} value={r.nombre}>{r.nombre}</option>
-                ))}
-              </Select>
+              <div className="flex items-center gap-1.5">
+                <Select
+                  className="flex-1"
+                  value={sheet.general.nephilim}
+                  onChange={(e) => updateActive((s) => ({ ...s, general: { ...s.general, nephilim: e.target.value } }))}
+                >
+                  <option value="">Ninguno</option>
+                  {nephilimRaces.map((r) => (
+                    <option key={r.nombre} value={r.nombre}>{r.nombre}</option>
+                  ))}
+                </Select>
+                <WikiHelpButton slug="razas-perdidas-devah-vetala-tuan-dalyr" label="Razas Perdidas" />
+              </div>
             </Field>
             <Field label="Etnia">
               <Select

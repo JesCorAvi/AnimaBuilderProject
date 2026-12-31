@@ -111,8 +111,7 @@ Requieren únicamente la habilidad *Técnicas Improvisadas* (`50 CM`, *Dominus* 
 
 :::author-faq{id="faq-tec-el-colmillo"}:::
 
-## Escuelas oficiales en vivo (preset_ki_techniques.json)
-
+## Escuelas oficiales en vivo
 *(Las 127 técnicas oficiales en 22 escuelas se exploran completas en la pestaña **Ki → Escuelas y Técnicas** de la ficha web.)*
 
 :::catalog{type="ki-schools" title="Muestra de técnicas predeterminadas oficiales (22 escuelas)" limit="20"}:::

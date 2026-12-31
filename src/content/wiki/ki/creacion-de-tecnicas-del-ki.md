@@ -89,8 +89,7 @@ Consulta la guía dedicada con ejemplos y la errata de canje *CW3* p. 3 en [[tec
 :::author-faq{id="faq-ctk-matrix-final"}:::
 :::author-faq{id="faq-ctk-forzar-hab-pred"}:::
 
-## Resumen en vivo (ki_techniques.json)
-
+## Resumen en vivo
 *(El creador interactivo con validación automática de las 11 reglas `AM33:AM43` está en la pestaña **Ki** de la ficha web.)*
 
 :::catalog{type="ki-technique-effects" filter="resumen" title="Categorías de Efectos para Técnicas (ki_techniques.json)" limit="15"}:::

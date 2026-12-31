@@ -38,7 +38,7 @@ status: revisado
 lot: E4B
 ---
 
-**Hiro** procede de *Anima Tactics* y carece tanto de ficha oficial para *Anima: Beyond Fantasy* como de arcano asignado (*Compilación de los Foros*, p. 13; *El Círculo de Bardos*, L2348).
+**Hiro** procede de *Anima Tactics* y carece tanto de ficha oficial para *Anima: Beyond Fantasy* como de arcano asignado (*[[compilacion-de-los-foros-reglas|Compilación de los Foros]]*, p. 13; *[[indice-de-reglas-en-el-circulo-de-bardos|El Círculo de Bardos]]*, L2348).
 
 :::author-faq{id="hiro-canon-vs-fanmade"}:::
 

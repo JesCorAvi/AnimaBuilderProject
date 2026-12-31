@@ -60,7 +60,7 @@ A diferencia de los [[invocaciones-y-arcanos|Arcanos y Grandes Bestias]], una En
 
 | Encarnación | Título | Niveles (M / I / R) | Llave principal |
 | --- | --- | :---: | --- |
-| [[linx-kazte-hex|Linx Kazte Hex]] | [[cultura-danjayni|La Sombra]] que trae la Muerte | `4 / 8 / 12` | Broche de Linx (`+120`) |
+| [[linx-kazte-hex|Linx Kazte Hex]] | La Sombra que trae la Muerte | `4 / 8 / 12` | Broche de Linx (`+120`) |
 | [[nerval|Nerval]] | Defensor de los Perdidos | `4 / 7 / 11` | Claudius (`+130`) |
 | [[eiko|Eiko]] | La Princesa Oni | `3 / 6 / 9` | [[chinomi|Chinomi]] (`+140`) |
 | [[quezcatli|Quezcatli]] | Hijo del Sol | `2 / 4 / 6` | Collar de Quezcatli (`+150`) |
@@ -69,9 +69,9 @@ A diferencia de los [[invocaciones-y-arcanos|Arcanos y Grandes Bestias]], una En
 | [[kha-nefer|Kha-nefer]] | El Sacerdote Impío | `3 / 6 / 9` | Bastón de Sacerdote (`+120`) |
 | [[anassilish|Anassilish]] | El Sin Rostro | `2 / 5 / 8` | No poseer nombre (`+150`) |
 | [[ambrose-magus|Ambrose Magus]] | El Hechicero | `4 / 6 / 8` | Libro de hechizos (`+140`) |
-| [[ruatha-synn|Ruatha Synn]] | Héroe de los [[lillium|Lim Sidhe]] | `4 / 8 / 12` | [[mjolnir|Mjolnir]] (`+100`) |
+| [[ruatha-synn|Ruatha Synn]] | Héroe de los Lim Sidhe | `4 / 8 / 12` | [[mjolnir|Mjolnir]] (`+100`) |
 | [[kristoff|Kristoff]] | El Rey Pirata | `4 / 8 / 11` | Fragmento de su barco (`+120`) |
 | [[loly-ann|Loly Ann]] | Maestra de Marionetas | `1 / 3 / 5` | Muñeco original (`+150`) |
 | [[aeriel|Aeriel]] | El Caballero de Argenta | `6 / 9 / 12` | Corona de Aeriel (`+140`) |
-| [[wang-shou-bo|Wang Shou Bo]] | Maestro de [[artes-marciales|Artes Marciales]] | `5 / 9 / 13` | Posesión suya (`+80`) |
+| [[wang-shou-bo|Wang Shou Bo]] | Maestro de Artes Marciales | `5 / 9 / 13` | Posesión suya (`+80`) |
 | [[holst|Holst]] | Rey de Héroes | `8 / 12 / 15` | Mournehäven (`+150`) |

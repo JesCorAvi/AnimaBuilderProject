@@ -101,6 +101,5 @@ Consulta los límites de subida de característica en [[generacion-de-caracteris
 :::author-faq{id="faq-vent-erratas-core"}:::
 :::author-faq{id="faq-vent-pc-niveles-altos"}:::
 
-## Catálogo oficial en vivo (advantages.json)
-
+## Catálogo oficial en vivo
 :::catalog{type="advantages" filter="comunes" title="Muestra de ventajas comunes (292 entradas en el selector de ficha)" limit="18"}:::

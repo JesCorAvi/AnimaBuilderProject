@@ -178,9 +178,13 @@ export function WikiView({
     }
   };
 
-  const handleOpenCatalog = (catalogType: string) => {
+  const handleOpenCatalog = (catalogType: string, target?: string) => {
     if (catalogType === 'creature' || catalogType === 'bestiary') {
-      setActiveTab('bestiario');
+      if (target) {
+        useCharacterStore.getState().openBestiaryEntry(target);
+      } else {
+        setActiveTab('bestiario');
+      }
       return;
     }
     onOpenSearch();
@@ -378,10 +382,17 @@ export function WikiView({
         }
       >
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-          <h1 className="font-title text-[1.08rem] font-semibold tracking-[0.04em] text-primary inline-flex items-center gap-2">
-            <Library className="h-4 w-4 text-primary" aria-hidden="true" />
-            Wiki Enciclopédica
-          </h1>
+          {activeSlug ? (
+            <span className="font-title text-[1.08rem] font-semibold tracking-[0.04em] text-primary inline-flex items-center gap-2">
+              <Library className="h-4 w-4 text-primary" aria-hidden="true" />
+              Wiki Enciclopédica
+            </span>
+          ) : (
+            <h1 className="font-title text-[1.08rem] font-semibold tracking-[0.04em] text-primary inline-flex items-center gap-2">
+              <Library className="h-4 w-4 text-primary" aria-hidden="true" />
+              Wiki Enciclopédica
+            </h1>
+          )}
           <span className="text-xs text-muted">
             {manifest
               ? `${manifest.totalArticles} artículos · Reglas, FAQs del autor y Lore · 100 % offline`
@@ -511,6 +522,11 @@ export function WikiView({
                   <button
                     key={ns.id}
                     type="button"
+                    title={
+                      ns.id === 'catalogos'
+                        ? '14 catálogos vivos de referencia (incluye razas, categorías, artes marciales, Ars Magnus, Elan, Sheele e invocaciones)'
+                        : undefined
+                    }
                     onClick={() => {
                       goToIndex(ns.id, 'todas', ns.label);
                       setLetterFilter(null);
@@ -539,14 +555,14 @@ export function WikiView({
 
               {scopeFilter !== 'catalogos' && (activeCategories.length > 0 || anyStatblockInScope) && (
                 <>
-                  <div className="flex flex-wrap items-center gap-1">
+                  <div className="flex flex-nowrap overflow-x-auto sm:flex-wrap sm:overflow-visible items-center gap-1 pb-1 sm:pb-0 -mx-0.5 px-0.5">
                     <button
                       type="button"
                       onClick={() => {
                         goToIndex(scopeFilter, 'todas', scopeFilter === 'todo' ? 'Índice' : undefined);
                         setLetterFilter(null);
                       }}
-                      className={`px-2 py-0.5 rounded-[2px] border text-[11px] cursor-pointer ${
+                      className={`px-2 py-0.5 rounded-[2px] border text-[11px] whitespace-nowrap shrink-0 cursor-pointer ${
                         categoryFilter === 'todas'
                           ? 'border-primary/60 bg-primary-soft text-primary font-semibold'
                           : 'border-border bg-surface text-muted hover:text-foreground'
@@ -562,7 +578,7 @@ export function WikiView({
                           goToIndex(scopeFilter, cat.id, WIKI_CATEGORY_LABELS[cat.id]);
                           setLetterFilter(null);
                         }}
-                        className={`px-2 py-0.5 rounded-[2px] border text-[11px] cursor-pointer ${
+                        className={`px-2 py-0.5 rounded-[2px] border text-[11px] whitespace-nowrap shrink-0 cursor-pointer ${
                           categoryFilter === cat.id
                             ? 'border-primary/60 bg-primary-soft text-primary font-semibold'
                             : 'border-border bg-surface text-muted hover:text-foreground'
@@ -573,11 +589,11 @@ export function WikiView({
                       </button>
                     ))}
                     {(anyStatblockInScope || categoryFilter === 'personajes') && (
-                      <div className="ml-auto inline-flex items-center gap-1">
+                      <div className="sm:ml-auto inline-flex items-center gap-1 shrink-0">
                         <button
                           type="button"
                           onClick={() => setOnlyWithStatblock((v) => !v)}
-                          className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-[2px] border text-[11px] cursor-pointer ${
+                          className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-[2px] border text-[11px] whitespace-nowrap shrink-0 cursor-pointer ${
                             onlyWithStatblock
                               ? 'border-brass bg-surface-elevated text-primary font-semibold'
                               : 'border-border bg-surface text-muted hover:text-foreground'

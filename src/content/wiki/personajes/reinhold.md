@@ -35,7 +35,7 @@ status: revisado
 lot: E4B
 ---
 
-**Reinhold** es un personaje canónico de *Anima: Beyond Fantasy* evaluado en *Compilación de los Foros* (p. 13), sin entrada biográfica extensa en los manuales de trasfondo indexados (`Gaïa Vol. I–II`, *Core Exxet*).
+**Reinhold** es un personaje canónico de *Anima: Beyond Fantasy* evaluado en *[[compilacion-de-los-foros-reglas|Compilación de los Foros]]* (p. 13), sin entrada biográfica extensa en los manuales de trasfondo indexados (`Gaïa Vol. I–II`, *Core Exxet*).
 
 :::author-faq{id="reinhold-canon-vs-fanmade"}:::
 

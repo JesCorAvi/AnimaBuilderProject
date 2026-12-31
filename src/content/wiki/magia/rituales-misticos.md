@@ -57,7 +57,7 @@ A diferencia de los rituales mágicos de *Core Exxet* (ver [[alta-magia-rituales
 
 ### 1. Antim Sanskar (Asegurar el Camino) · p. 111
 - **Integrantes / Tiempo / Coste:** `1+` · `1 hora` · **`150` Zeón**.
-- **Requisitos:** *Ocultismo* `160` (`80` si está especializado en *[[culturas-religiones-y-vida-en-gaia|Religiones]] antiguas*).
+- **Requisitos:** *Ocultismo* `160` (`80` si está especializado en *Religiones antiguas*).
 - **Realización:** embalsamar y vestir al difunto con ropas ceremoniales, dibujar simbologías con tinta negra sobre el cuerpo y entonar un cántico/oración.
 - **Efecto:** envía el alma directa al *[[cosmologia-y-la-vigilia|Flujo de Almas]]* (no acelera su absorción), impidiendo que cuerpo o espíritu sean manipulados por nigromancia o poderes que consuman almas.
 - **In Momentum:** en lugares consagrados, la duración baja a **`5 minutos`**.

@@ -248,7 +248,7 @@ export const WikiBlockSchema = z.discriminatedUnion('kind', [
   }),
   z.object({
     kind: z.literal('callout'),
-    variant: z.enum(['ejemplo', 'aviso', 'regla_opcional']),
+    variant: z.enum(['ejemplo', 'aviso', 'regla_opcional', 'nota']),
     title: z.string().optional(),
     blocks: z.array(z.object({ tokens: z.array(WikiInlineTokenSchema) })).min(1),
   }),

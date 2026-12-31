@@ -84,6 +84,5 @@ Las categorías que figuran en dos arquetipos se consideran **categorías mixtas
 :::author-faq{id="faq-cat-guardar-pd"}:::
 :::author-faq{id="faq-cat-no-inventar"}:::
 
-## Catálogo oficial en vivo (categories.json)
-
+## Catálogo oficial en vivo
 :::catalog{type="categories" title="Todas las categorías oficiales (22)" limit="25"}:::

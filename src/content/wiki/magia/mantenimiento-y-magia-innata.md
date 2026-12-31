@@ -99,8 +99,7 @@ Un mago puede moldear la energía ambiental para lanzar conjuros pequeños **sin
 
 :::author-faq{id="faq-mant-erratas-arcana"}:::
 
-## Tabla numérica en vivo (magic.json)
-
+## Tabla numérica en vivo
 :::catalog{type="magic-table" filter="magiaInnata" title="Tabla 58 oficial: Magia Innata por ACT" limit="12"}:::
 
 Ver también [[fundamentos-de-la-magia|Fundamentos de la Magia]] y [[lanzamiento-y-proyeccion-magica|Lanzamiento y Proyección Mágica]].

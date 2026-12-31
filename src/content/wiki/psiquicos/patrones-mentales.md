@@ -92,8 +92,7 @@ Un **Patrón Mental** refleja cómo la estructura profunda de la personalidad mo
 
 Para el séptimo Patrón (*Locura* y la *Tabla 15*), consulta [[patron-mental-locura|Patrón Mental: Locura]].
 
-## Catálogo en vivo de Patrones Mentales (psychic.json)
-
+## Catálogo en vivo de Patrones Mentales
 :::catalog{type="psychic-patterns" title="Patrones Mentales registrados en la ficha oficial" limit="10"}:::
 
 Consulta también [[disciplinas-y-patrones-mentales|Disciplinas y Patrones Mentales]] y [[fundamentos-psiquicos|Fundamentos Psíquicos]].

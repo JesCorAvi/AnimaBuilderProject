@@ -11,6 +11,7 @@ import {
   Trash2,
 } from 'lucide-react';
 import { loadShopCatalog } from '@/data/shop';
+import { WikiHelpButton } from '@/ui/components/wiki/WikiHelpButton';
 import {
   addCoins,
   canAffordPurchase,
@@ -256,6 +257,19 @@ export function InventarioView({
           icon={<Backpack className="h-4 w-4 text-primary" aria-hidden="true" />}
           title="Equipo, Monedas e Inventario"
           meta={`${enc.totalWeight.toFixed(1)} / ${enc.pesoNatural} kg`}
+          actions={
+            <div className="flex items-center gap-1">
+              <WikiHelpButton
+                slug="materiales-especiales-y-gemas"
+                label="Materiales Especiales y Gemas"
+              />
+              <WikiHelpButton slug="fundamentos-de-artefactos" label="Artefactos Sobrenaturales" />
+              <WikiHelpButton
+                slug="precios-de-sol-negro-y-costes-de-poderes"
+                label="Precios de Sol Negro"
+              />
+            </div>
+          }
         />
         <div role="tablist" aria-label="Inventario y tienda" className="flex items-center gap-1">
           <button

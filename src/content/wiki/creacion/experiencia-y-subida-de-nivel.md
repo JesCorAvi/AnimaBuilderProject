@@ -108,6 +108,5 @@ Si un *Guerrero* guarda `40 PD` en nivel 3 para gastarlos al pasar a *Hechicero*
 :::author-faq{id="faq-px-pc-16"}:::
 :::author-faq{id="faq-px-guardar-cat"}:::
 
-## Tabla viva de experiencia (core_tables.json)
-
+## Tabla viva de experiencia
 :::catalog{type="core-table" filter="expTotal" title="Experiencia acumulada necesaria por nivel (1–30)" limit="20"}:::

@@ -103,8 +103,7 @@ Una **sub-vía** reúne **10 conjuros temáticos** en posiciones terminadas en *
 :::author-faq{id="faq-via-anadidos-inc"}:::
 :::author-faq{id="faq-via-elementales"}:::
 
-## Catálogo en vivo de vías, sub-vías y selección (magic.json)
-
+## Catálogo en vivo de vías, sub-vías y selección
 *(Los 640 conjuros completos se consultan directamente en la pestaña **Magia / Grimorio** de la ficha o con `Ctrl+K` — aquí no se duplican.)*
 
 :::catalog{type="magic-vias" title="Las 11 vías oficiales y sus opuestas" limit="15"}:::

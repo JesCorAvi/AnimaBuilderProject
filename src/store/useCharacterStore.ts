@@ -152,8 +152,11 @@ interface CharacterStoreState {
   navMaxDepth: number;
   navBackLabel: string | null;
   navForwardLabel: string | null;
+  pendingBestiaryTargetId: string | null;
 
   init: () => Promise<void>;
+  openBestiaryEntry: (targetId: string) => void;
+  clearPendingBestiaryTarget: () => void;
   goHome: () => Promise<void>;
   goBack: () => void;
   goForward: () => void;
@@ -767,6 +770,7 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   navMaxDepth: 0,
   navBackLabel: null,
   navForwardLabel: null,
+  pendingBestiaryTargetId: null,
 
   init: async () => {
     if (get().initialized) return;
@@ -993,6 +997,8 @@ export const useCharacterStore = create<CharacterStoreState>((set, get) => ({
   },
 
   setActiveTab: (tab) => set({ activeTab: tab }),
+  openBestiaryEntry: (targetId) => set({ activeTab: 'bestiario', pendingBestiaryTargetId: targetId }),
+  clearPendingBestiaryTarget: () => set({ pendingBestiaryTargetId: null }),
   setActiveCampaignId: (id) => set({ activeCampaignId: id }),
   clearPendingInvite: () => {
     setPendingInviteInStorage(null);

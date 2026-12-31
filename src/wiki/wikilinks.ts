@@ -374,9 +374,13 @@ export function parseWikiMarkdownBody(markdown: string): ParsedMarkdownBody {
         });
       } else {
         const variant =
-          attrs.variant === 'aviso' || attrs.variant === 'regla_opcional'
-            ? attrs.variant
-            : 'ejemplo';
+          attrs.variant === 'aviso'
+            ? 'aviso'
+            : attrs.variant === 'regla_opcional' || attrs.variant === 'regla'
+              ? 'regla_opcional'
+              : attrs.variant === 'nota'
+                ? 'nota'
+                : 'ejemplo';
         const paragraphs = innerLines
           .join('\n')
           .split(/\n{2,}/)
