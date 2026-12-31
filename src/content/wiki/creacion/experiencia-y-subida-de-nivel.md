@@ -6,7 +6,7 @@ namespace: reglas
 category: creacion
 bookTheme: core
 priority: 95
-tldr: "Al acumular los PX de la Tabla 6 (100 PX para nivel 2, +25 incremental hasta 3.675 en Nv 15; +450/nivel después), el personaje gana +100 PD, +5 Presencia, bonos de categoría, Mejora Natural (+10 a 5 secundarias y 2 bonos naturales) y +1 a una característica en niveles pares. Cada sesión suele premiar entre 15 y 35 PX."
+tldr: "Al acumular los PX de la Tabla 6 (100 PX para nivel 2, +25 incremental hasta 3.675 en Nv 15; +450/nivel después), el personaje gana +100 PD, +5 Presencia, bonos de categoría, Mejora Natural (+10 a 5 secundarias y 2 bonos naturales) y en niveles pares +1 a una característica y +1 PC. Cada sesión suele premiar entre 15 y 35 PX."
 tldrSteps:
   - "Calcular PX de la sesión (interpretación 5–25, acciones difíciles y combate según Tabla 82)."
   - "Comprobar PX acumulados frente a la Tabla 6 (ajustando por modificador de nivel racial o Legados)."
@@ -69,7 +69,7 @@ lot: R1
 ## Los seis pasos de subida de nivel
 
 1. **Repartir los `+100 PD`:** respetando los topes de [[creacion-de-personajes|Creación de Personajes]] (`50` o `60 PD` en una primaria, `50 PD` en `HA+HD`, `25–30 PD` en Proyección). Es válido guardar `PD` para gastarlos más adelante (pero conservan la tarifa de la categoría en que se ganaron).
-2. **Niveles pares (`2, 4, 6...`):** suma **`+1`** a una característica primaria. Si sube `CON` o `POD`, recalcula inmediatamente PV base/múltiplos o Zeón base (ver [[caracteristicas-y-resistencias|Características, Presencia y Resistencias]]).
+2. **Niveles pares (`2, 4, 6...`):** suma **`+1`** a una característica primaria y obtén **`+1 PC`** adicional (que también continúa concediéndose desde nivel 16 en adelante). Si sube `CON` o `POD`, recalcula inmediatamente PV base/múltiplos o Zeón base (ver [[caracteristicas-y-resistencias|Características, Presencia y Resistencias]]).
 3. **Mejora Natural:** elige `5` secundarias distintas (`+10` c/u) y `2` bonificadores naturales (uno físico y uno psíquico). El bloque **BONO** (sumando el bono de característica) nunca supera **`+100`**.
 4. **Bonos de categoría:** vuelve a sumar los bonos de tu [[categorias-y-arquetipos|categoría]] (máximo **`+50`** en combate; sin tope en el resto).
 5. **PV y Turno:** añade los PV y Turno innatos del nivel.

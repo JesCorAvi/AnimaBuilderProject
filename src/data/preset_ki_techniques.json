@@ -33,7 +33,7 @@
       "cm": 20,
       "kiEstimado": 9,
       "tipo": "Acción (Mantenida)",
-      "descripcion": "Rodea el arma con un aura de fuego: +25 al daño base y ataca en la TA de Calor como crítico primario. Mantenida (1 VOL, 1 POD/asalto).",
+      "descripcion": "Rodea el arma con un aura de fuego: +25 al daño base y ataca en la TA de Calor como crítico primario. Mantenida (1 FUE, 1 VOL/asalto según bloque de stats de Core Exxet p. 115; la prosa del libro menciona 1 VOL y 1 POD).",
       "efectosTexto": "+25 al daño, Ataque elemental: Calor, Técnica mantenida.",
       "desventajasTexto": "Atadura elemental (Fuego).",
       "kiTexto": "FUE 3 (Mant. 1), POD 1, VOL 5 (Mant. 1)",

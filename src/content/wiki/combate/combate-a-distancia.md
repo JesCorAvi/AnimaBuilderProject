@@ -91,7 +91,7 @@ lot: A
 | Escasa visibilidad | `-20` | Fuera de alcance efectivo | `-30` |
 | Blanco con cobertura | `-40` | Blanco grande (> 2,5 m) | `+30` |
 | Cambiar de blanco | `-10` | Apuntar (1 / 2 / 3 turnos) | `+10 / +20 / +30` |
-| Blanco a vel. > 8 / 10 | `-20 / -40` | A bocajarro (< 1 m) | `+30` |
+| Blanco a vel. > 8 / = 10 | `-20 / -40` | A bocajarro (< 1 m) | `+30` |
 
 ## Recarga, cadencia de fuego y lluvia de proyectiles
 
@@ -108,6 +108,6 @@ Para las tablas completas de armas de disparo, armas de pólvora, *Arco de balas
 
 ## Escudos, calidad y proyectiles atrapados
 
-- En armas de **disparo de calidad**, el bono del arma suma a **`HA`** (no daño), y el bono de la **munición** suma al **daño** (no `HA`).
+- **En armas de disparo de calidad**, el bono del arma suma a **`HA`** (no daño), y el bono de la **munición** suma al **daño** (no `HA`). *(En `equipment.json`, los arcos listan daño `0` porque el daño base —p. ej. `30`/`40 PEN`— reside en las flechas bajo categoría `MUNICIÓN`.)*
 - **Atrapar en el aire (*Trucos de manos*):** natural lanzado = *Absurdo*; disparado = *Casi Imposible*; arma de fuego = *Maestría + Inhumano*; sobrenatural = enfrentada a `HA`. Cada intento adicional en el asalto penaliza `-25`; fallar aún deja esquivar con **`-50`**.
 - Los **escudos físicos** reducen el penalizador a parada contra disparos a **`-30`** (`0` con Maestría) y `0` contra lanzamientos (ver [[armas-escudos-y-rotura|Armas, Escudos y Rotura]]).

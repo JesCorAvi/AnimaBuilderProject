@@ -18,7 +18,7 @@ quickTable:
   rows:
     - ["1 a 50", "No", "Penalizador = fracaso (solo dolor: -5/asalto)"]
     - ["51 a 100", "Sí", "½ dolor (-5/asalto) + ½ físico (-5/semana); cabeza = inconsciente"]
-    - ["101 a 150", "Sí", "Miembro destrozado/amputado; cabeza o corazón = muerte"]
+    - ["101 a 150", "Sí", "½ dolor + ½ físico; brazo/pierna inservible; cabeza/corazón = muerte; resto torso sin muerte auto."]
     - ["> 150", "Sí", "Igual + inconsciente; muere en CON minutos sin medicina MD"]
 infobox:
   tipo: Daño grave
@@ -82,7 +82,7 @@ Fracaso        = Nivel final - (RF + 1d100 sin abierta)
 
 ## Tabla de localizaciones (1d100, Tabla 51)
 
-No se tira localización si el ataque fue apuntado o si el fracaso de `RF` es `≤ 50`.
+No se tira localización si el ataque fue apuntado o si el fracaso de `RF` es `≤ 50`. En el tramo **`101–150`** (*Core Exxet*, p. 96), **brazo o pierna** quedan inservibles/amputados y **cabeza o corazón** matan automáticamente; las demás zonas del **torso** (*costillas, hombro, estómago, riñones y pecho*) aplican el mismo reparto **½ dolor / ½ deterioro físico** sin muerte automática (solo si el fallo supera **`150`** se suma inconsciencia y muerte en `CON` minutos sin atención médica).
 
 | Tirada | Zona general | Detalle anatómico |
 | --- | --- | --- |

@@ -35,7 +35,7 @@ infobox:
     - etiqueta: PD iniciales
       formula: "Nivel 0: 400 PD  |  Nivel 1: 600 PD  |  +100 PD/nivel"
     - etiqueta: Presencia y PV base
-      formula: "Presencia = PD / 20  |  PV = 20 + CON×10 + bono CON + cat."
+      formula: "Presencia = PD / 20  |  PV = Tabla 4 (20 + CON×10 + bono CON; CON 1 = 5) + cat. + múltiplos"
 authorFaqs:
   - id: faq-crea-gnosis-pd
     question: "¿Los PD o PC extra otorgados por un Gnosis alto suben el Nivel del personaje?"

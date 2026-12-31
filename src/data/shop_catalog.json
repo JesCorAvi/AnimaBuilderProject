@@ -3630,7 +3630,7 @@
   {
     "id": "w-balas",
     "nombre": "Balas",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "20 MP",
     "precioMC": 200,
     "peso": 0.05,
@@ -3643,7 +3643,7 @@
   {
     "id": "w-balas-de-arco",
     "nombre": "Balas de arco",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "8 MO",
     "precioMC": 8000,
     "peso": 1.4,
@@ -3656,7 +3656,7 @@
   {
     "id": "w-balas-de-canon",
     "nombre": "Balas de cañón",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "10 MO",
     "precioMC": 10000,
     "peso": 15.0,
@@ -3669,7 +3669,7 @@
   {
     "id": "w-balas-de-canon-leo",
     "nombre": "Balas de cañón Leo",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "30 MO",
     "precioMC": 30000,
     "peso": 1.4,
@@ -3682,7 +3682,7 @@
   {
     "id": "w-balas-de-leo",
     "nombre": "Balas de Leo",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "12 MO",
     "precioMC": 12000,
     "peso": 1.4,
@@ -3695,7 +3695,7 @@
   {
     "id": "w-dardos-de-cerbatana",
     "nombre": "Dardos de cerbatana",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "20 MP",
     "precioMC": 200,
     "peso": 0.1,
@@ -3708,7 +3708,7 @@
   {
     "id": "w-flechas-de-descarga",
     "nombre": "Flechas de descarga",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "2 MP",
     "precioMC": 20,
     "peso": 0.1,
@@ -3721,7 +3721,7 @@
   {
     "id": "w-flechas-de-fajo",
     "nombre": "Flechas de fajo",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "1 MP",
     "precioMC": 10,
     "peso": 0.1,
@@ -3734,7 +3734,7 @@
   {
     "id": "w-flechas-de-mella",
     "nombre": "Flechas de mella",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "50 MP",
     "precioMC": 500,
     "peso": 0.1,
@@ -3760,7 +3760,7 @@
   {
     "id": "w-piedras-de-arco",
     "nombre": "Piedras de arco",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "5 MO",
     "precioMC": 5000,
     "peso": 1.4,
@@ -3773,7 +3773,7 @@
   {
     "id": "w-piedras-de-honda",
     "nombre": "Piedras de honda",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "4 MO",
     "precioMC": 4000,
     "peso": 1.4,
@@ -3786,7 +3786,7 @@
   {
     "id": "w-saetas",
     "nombre": "Saetas",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "1 MP",
     "precioMC": 10,
     "peso": 0.1,
@@ -3799,7 +3799,7 @@
   {
     "id": "w-saetas-ligeras",
     "nombre": "Saetas ligeras",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "2 MP",
     "precioMC": 20,
     "peso": 0.1,
@@ -3812,7 +3812,7 @@
   {
     "id": "w-saetas-pesadas",
     "nombre": "Saetas pesadas",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "1 MP",
     "precioMC": 10,
     "peso": 0.2,
@@ -3825,7 +3825,7 @@
   {
     "id": "w-virote-ligero",
     "nombre": "Virote ligero",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "10 MP",
     "precioMC": 100,
     "peso": 2.0,
@@ -3838,7 +3838,7 @@
   {
     "id": "w-virote-pesado",
     "nombre": "Virote pesado",
-    "categoria": "Armas cuerpo a cuerpo",
+    "categoria": "Munición y pólvora",
     "precioTexto": "50 MP",
     "precioMC": 500,
     "peso": 5.0,

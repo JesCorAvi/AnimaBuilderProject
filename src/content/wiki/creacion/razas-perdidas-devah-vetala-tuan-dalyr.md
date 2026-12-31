@@ -60,6 +60,8 @@ lot: R1
 
 Las tres razas de *Los que Caminaron con Nosotros* (p. 166) comparten un **Modificador de Nivel `+2`**. Esos dos niveles virtuales no conceden PV, Presencia, PD ni bonos de categoría: solo desplazan el arranque de [[experiencia-y-subida-de-nivel|PX]] a **`225 PX`** en nivel `1`, exigiendo `375 PX` para nivel `2` y `550 PX` para nivel `3`.
 
+> **Convención en la tabla digital (`core_tables.json` → `expTotal`):** la ficha web normaliza el arranque en `0 PX` y muestra solo el **delta acumulado desde nivel 1** en la columna de ajuste `+2`: **`0`** (Nv 1) → **`150 PX`** (Nv 2) → **`325 PX`** (Nv 3). Ambos cómputos exigen exactamente los mismos PX ganados en partida (`+150` para subir a Nv 2 y `+175` más para Nv 3); no sumes ni restes `225 PX` dos veces.
+
 *(Para las razas y Nephilim del libro básico, ver [[razas-y-nephilim|Razas y Nephilim]].)*
 
 ## Devah (pp. 166–167)

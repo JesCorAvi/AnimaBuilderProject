@@ -72,7 +72,7 @@ lot: A
 Todas las maniobras ofensivas pueden combinarse entre sí **sumando sus penalizadores** (y repartirse en [[ataque-y-defensa|ataques adicionales]]):
 
 - **Derribo (`-30`; `-60` con arma corta no desarmado, vs `TA 0`):** con `≥ 10 %` se disputa `FUE|DES` vs `FUE|AGI` (`-3` si `< 100 %`, `+3` si `> 200 %`; cuadrúpedos `+3`). Si gana, el rival queda **Derribado** (ver [[estados-alterados|Estados Alterados]]). Opcionalmente inflige daño a la **mitad** (ahí sí aplica armadura).
-- **Desarmar (`-40`, vs `TA 0`):** sin daño. Con `≥ 10 %` se disputa `FUE|DES` vs `FUE|DES` con los mismos modificadores `±3`.
+- **Desarmar (`-40`, vs `TA 0`):** sin daño. Con `≥ 10 %` se disputa `FUE|DES` vs `FUE|DES` con los mismos modificadores `±3`. *(Core Exxet p. 91 no fija distancia de caída ni acción para recoger el arma: queda a criterio del DJ según el entorno.)*
 - **[[presa|Presa]] (`-40`, vs `TA 0`):** solo desarmado o armas específicas; impone Parálisis menor, parcial o completa según el margen.
 - **Inutilizar:** golpe apuntado a brazo o pierna; reduce el **daño final a la mitad** pero lo cuenta íntegro para el [[criticos-y-localizaciones|Nivel de Crítico]] (la extremidad actúa como punto débil). Inútil contra seres con [[acumulacion-de-dano|Acumulación de Daño]].
 - **Inconsciencia:** golpe apuntado a la cabeza con daño `CON` (otro tipo añade `-40`). Reduce el daño a la mitad pero cuenta completo para crítico; si el Nivel de Crítico supera `50`, el objetivo cae inconsciente y nunca causa muerte automática.

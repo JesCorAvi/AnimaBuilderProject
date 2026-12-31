@@ -67,7 +67,7 @@ Iniciativa = 1d100 (con Tirada Abierta) + Turno final del arma o acción declara
 
 - **Múltiples turnos finales:** declara antes de tirar qué arma o habilidad usarás.
 - **Desarmado o preparado para disparar:** turno de arma **`+20`** (ver [[combate-a-distancia|Combate a Distancia]]).
-- **Dos armas o escudo:** dos armas usan la iniciativa de la más lenta; los escudos añaden su penalizador especial (`-15`/`-25`/`-40`, ver [[armas-escudos-y-rotura|Armas, Escudos y Rotura]]).
+- **Armadura, dos armas o escudo:** el **penalizador natural de armadura** (reducido con *Llevar Armadura* por encima del requisito; más **`-20`** fijo por cada capa adicional, ver [[dano-y-armadura|Daño y Armadura]]) también se resta del Turno final. Con dos armas se usa la iniciativa de la más lenta; los escudos añaden su penalizador especial (`-15`/`-25`/`-40`, ver [[armas-escudos-y-rotura|Armas, Escudos y Rotura]]).
 - **Empates:** actúa primero quien posea el **turno final** más alto.
 - **Pifia (`01–03`):** actúa en último lugar y resta `-125` / `-100` / `-75` para comprobar Sorpresa (ver [[pifias-y-tiradas-abiertas|Pifias y Tiradas Abiertas]]).
 - **Reservar acción:** puedes ceder el turno para actuar más tarde; si varios reservan, el menor resultado actúa antes.

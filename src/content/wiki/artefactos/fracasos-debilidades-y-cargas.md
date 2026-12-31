@@ -47,6 +47,24 @@ lot: R10
 - **Extinguible:** reduce a la **mitad** el coste en PP del poder a cambio de degradarse: **`-1 PP/día`** en uso continuo (cesa al llegar a `0`) o **`-5 PP` por cada activación**. El Zeón en bruto usado como materia prima siempre impone *Extinguible* sin rebaja adicional.
 - **Cargas de Energía (`Tabla 10`):** rebaja **`-30 PP`** por poder afectado y exige verter una única clase de energía (fija por artefacto: Zeón, Ki, CV o PV) para operar **5 asaltos** tomando como referencia el poder de **mayor nivel**. En seres con Acumulación de Daño, el coste en PV se multiplica por su múltiplo y se recupera como daño de sacrificio.
 
+### Debilidades comunes por poder (Prometheus Exxet, pp. 20–32)
+
+| Debilidad | Descuento PP / Nivel | Aplicación típica |
+| --- | :---: | --- |
+| **1 / 3 / 5 veces al día** | `-40 / -20 / -10 PP` *(Portales: `-30/-20/-10`)* | Ataques especiales, poderes activos y portales |
+| **X Asaltos** *(recarga/uso)* | `-5 PP/asalto` (o `-Var.`) | Ataque especial, técnicas Ki y convocación |
+| **Habilidad Final** | `-40 PP` o `-1 Nv` | Ataque especial y conjuros innatos (sin dado) |
+| **Limitado / Única vía / Única disciplina** | `-20 PP` o `-1 Nv` | Inmunidades, resistencias, ACT, PM o Zeón |
+| **Solo ante un tipo de magia / disciplina psi** | `-20 PP` | Bonos de resistencia (`RF..RP`) |
+| **Condicionado** | `-10 a -40 PP` | Requisito narrativo/situacional de activación |
+| **Solo enfrentamientos** | `-20 PP` y `-1 Nv` | Mejora de característica (no da bonos pasivos) |
+| **No recuperación / Solo recuperación** | `-10 PP` / `-1 Nv` | Acumulación de Ki en artefacto |
+| **Consume Ki** | `-50 PP` | Técnicas de Ki incrustadas |
+| **Fuga de poder / Filtro debilitador** | `-40 PP` / `-25 PP` | Reserva de Ki (`-1 Ki/h` o carga a la mitad) |
+| **Objeto dividido** | `-25 PP` | Poderes que exigen reunir piezas (p. ej. portales) |
+
+*(Recuerda que el descuento acumulado de Debilidades nunca reduce el poder por debajo de **`½`** de su coste original.)*
+
 ## Tablas 8 y 9: fallos en el Ritual de Creación (p. 015)
 
 | Nivel de fracaso (T8) | Consecuencia |
