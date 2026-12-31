@@ -492,6 +492,9 @@ export function CreatureBuilderDialog({
                     <div className="min-w-0">
                       <span className="text-foreground">{h.nombre}</span>{' '}
                       <span className="text-[10.5px] font-normal text-muted">({h.categoria})</span>
+                      {h.descripcion && (
+                        <p className="text-[11px] font-normal text-muted leading-snug mt-0.5 line-clamp-2">{h.descripcion}</p>
+                      )}
                     </div>
                     <div className="flex items-center gap-1.5 shrink-0 tabular-nums">
                       <Badge variant={overGnosis ? 'danger' : 'neutral'}>GN {h.gnosis}</Badge>
@@ -555,6 +558,9 @@ export function CreatureBuilderDialog({
                     <div className="min-w-0">
                       <span className="text-foreground">{p.nombre}</span>{' '}
                       <span className="text-[10.5px] font-normal text-muted">({p.categoria})</span>
+                      {p.descripcion && (
+                        <p className="text-[11px] font-normal text-muted leading-snug mt-0.5 line-clamp-2">{p.descripcion}</p>
+                      )}
                     </div>
                     <div className="flex items-center gap-1.5 shrink-0 tabular-nums">
                       <Badge variant={overGnosis ? 'danger' : 'neutral'}>GN {p.gnosis}</Badge>

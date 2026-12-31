@@ -79,16 +79,15 @@ lot: F
 - **Desventajas esenciales:** no hay límite de elecciones (*Vicio racial +10*, *Miembros atrofiados +20*, *Ciego +20*, *Necesidad física/extrema +10/+20*, *Vulnerabilidad elemental +50 % / ×2* = `+10 / +20 PD`, *Vulnerable a tipo de ataque +20 PD*, y en *LQC* p. 173 *Vulnerable al daño* `-30`/bono — muere con cualquier crítico — y *Punto vulnerable adicional*).
 - **Novedades *LQC* (`p. 173`):** *Inmune al dolor* (`20 PD`), *Poder innato* (calcula Ki solo por `POD`, `20 PD`), *Sentido del peligro* (`40 PD`, `GN 20`) y equivalentes de ventajas mágicas/psíquicas.
 
-## Poderes tácticos y divinos (LQC, pp. 173–179)
+## Poderes base, tácticos y divinos (Core + LQC)
 
-Además de los poderes base de *Core* (`pp. 306–316`), *Los que Caminaron con Nosotros* incorpora herramientas detalladas en dos artículos atómicos:
-- **[[poderes-de-combate-lqc|Poderes de Combate (LQC)]]** (pp. 173–176): los 18 poderes ofensivos y defensivos con costes PD y GN.
-- **[[poderes-varios-magicos-y-divinos-lqc|Poderes Varios, Mágicos, Psíquicos y Divinos (LQC)]]** (pp. 177–179): *Visión Radial/Gnóstica*, *Transformación*, *Maestría Sobrenatural*, *Magia Natural*, *Mente Sistemática*, *Barreras Existenciales*, *Espacio Cerrado* y *Daño Existencial*.
+Las descripciones breves de las `198` habilidades esenciales y `494` poderes están integradas en `src/data/creatures.json` (visibles en el **Creador de Criaturas**) y desarrolladas en tres fichas atómicas:
+- **[[poderes-y-esenciales-core|Habilidades Esenciales y Poderes Base (Core Exxet)]]** (`pp. 305–317`): resumen operativo de todos los bloques base de *Core*.
+- **[[poderes-de-combate-lqc|Poderes de Combate (LQC)]]** (`pp. 173–176`): los 18 poderes ofensivos y defensivos con costes PD y GN.
+- **[[poderes-varios-magicos-y-divinos-lqc|Poderes Varios, Mágicos, Psíquicos y Divinos (LQC)]]** (`pp. 177–179`): *Visión Radial/Gnóstica*, *Transformación*, *Maestría Sobrenatural*, *Magia Natural*, *Mente Sistemática*, *Barreras Existenciales*, *Espacio Cerrado* y *Daño Existencial*.
 
 :::author-faq{id="faq-pod-ojos-muerte-barreras"}:::
 :::author-faq{id="faq-pod-miedos-cardinales"}:::
 :::author-faq{id="faq-pod-poder-psi-natural"}:::
-
-> **Sin duplicación:** las **198 habilidades esenciales** y **494 opciones de poderes** están indexadas en `src/data/creatures.json` y listas para usar en el **Creador de Criaturas** del Bestiario de la app.
 
 Ver también [[creacion-de-seres-y-monstruos|Creación de Seres y Monstruos]], [[gnosis-y-natura|Gnosis y Natura]] y [[taxonomia-de-seres-sobrenaturales|Taxonomía de Seres Sobrenaturales]].

@@ -566,6 +566,7 @@ export const CreaturesSchema = z.object({
       gnosis: z.number(),
       coste: z.number(),
       implementada: z.string(),
+      descripcion: z.string().optional(),
     }),
   ),
   poderesCriatura: z.array(
@@ -575,6 +576,7 @@ export const CreaturesSchema = z.object({
       categoria: z.string(),
       gnosis: z.number(),
       coste: z.number(),
+      descripcion: z.string().optional(),
     }),
   ),
   listaPoderesCriatura: z.array(z.string()),

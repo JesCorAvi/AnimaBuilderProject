@@ -221,7 +221,8 @@ export function WikiCatalogEmbed({
             (v) =>
               !fNorm ||
               normalizeWikiText(v.nombre).includes(fNorm) ||
-              normalizeWikiText(v.tipo).includes(fNorm),
+              normalizeWikiText(v.tipo).includes(fNorm) ||
+              normalizeWikiText(v.descripcionPdf ?? '').includes(fNorm),
           )
           .slice(0, limit);
         return (
@@ -232,15 +233,19 @@ export function WikiCatalogEmbed({
                 <th>Clase</th>
                 <th>Tipo</th>
                 <th className="text-right">PC</th>
+                <th>Efecto</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((v) => (
                 <tr key={`${v.esDesventaja ? 'd' : 'v'}-${v.nombre}`}>
-                  <th scope="row">{v.nombre}</th>
-                  <td className="text-muted">{v.esDesventaja ? 'Desventaja' : 'Ventaja'}</td>
-                  <td className="text-muted">{v.tipo}</td>
+                  <th scope="row" className="whitespace-nowrap">{v.nombre}</th>
+                  <td className="text-muted whitespace-nowrap">{v.esDesventaja ? 'Desventaja' : 'Ventaja'}</td>
+                  <td className="text-muted whitespace-nowrap">{v.tipo}</td>
                   <td className="text-right tabular-nums">{v.coste}</td>
+                  <td className="text-muted max-w-md leading-snug">
+                    {v.descripcionPdf ? (v.descripcionPdf.length > 180 ? `${v.descripcionPdf.slice(0, 177)}…` : v.descripcionPdf) : '—'}
+                  </td>
                 </tr>
               ))}
             </tbody>

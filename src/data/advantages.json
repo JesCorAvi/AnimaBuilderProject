@@ -7,7 +7,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Permite repetir una vez la tirada de características durante la creación (no aplicable en método Tipo IV).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 258,
@@ -16,7 +19,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de AGI durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 259,
@@ -25,7 +31,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de CON durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 260,
@@ -34,7 +43,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de DES durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 261,
@@ -43,7 +55,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de FUE durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 262,
@@ -52,7 +67,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de INT durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 263,
@@ -61,7 +79,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de PER durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 264,
@@ -70,7 +91,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de POD durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 265,
@@ -79,7 +103,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +1 al valor base de VOL durante la creación (superar 10 en atributos físicos requiere Inhumanidad/Zen para efectos plenos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 266,
@@ -88,7 +115,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Permite sustituir una de tus tiradas iniciales de característica por un 9 (no aplicable en método Tipo IV).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 267,
@@ -97,7 +127,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga +25 a RF, RE y RV.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 268,
@@ -106,7 +139,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga +50 a RF, RE y RV.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 269,
@@ -115,7 +151,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga +25 a RM.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 270,
@@ -124,7 +163,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga +50 a RM.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 271,
@@ -133,7 +175,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga +25 a RP.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 272,
@@ -142,7 +187,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga +50 a RP.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 273,
@@ -151,7 +199,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Permite desarrollar poderes psíquicos gastando CV únicamente en una disciplina elegida.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 274,
@@ -160,7 +211,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Permite desarrollar poderes psíquicos gastando CV en cualquier disciplina psíquica.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 275,
@@ -241,7 +295,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "2"
+      "implementada": "2",
+      "descripcionPdf": "Concede la capacidad innata de acumular Zeón y lanzar conjuros (requerido para ventajas Con Don).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 282,
@@ -298,7 +355,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Atléticas (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 287,
@@ -307,7 +367,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Sociales (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 288,
@@ -316,7 +379,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Perceptivas (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 289,
@@ -325,7 +391,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Intelectuales (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 290,
@@ -334,7 +403,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Vigor (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 291,
@@ -343,7 +415,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Subterfugio (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 292,
@@ -352,7 +427,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en 1 punto el coste en PD de todas las habilidades secundarias del grupo Creativas (mínimo 1 PD).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 293,
@@ -397,7 +475,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Atléticas (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 297,
@@ -406,7 +487,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Sociales (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 298,
@@ -415,7 +499,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Perceptivas (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 299,
@@ -424,7 +511,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Intelectuales (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 300,
@@ -433,7 +523,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Vigor (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 301,
@@ -442,7 +535,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Subterfugio (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 302,
@@ -451,7 +547,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga un bono de categoría de +5 por nivel en todas las habilidades secundarias del grupo Creativas (errata CW3: se elimina la opción de 3 PC).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 303,
@@ -460,7 +559,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Atléticas).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 304,
@@ -469,7 +571,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Sociales).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 305,
@@ -478,7 +583,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Perceptivas).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 306,
@@ -487,7 +595,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Intelectuales).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 307,
@@ -496,7 +607,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Vigor).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 308,
@@ -505,7 +619,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Subterfugio).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 309,
@@ -514,7 +631,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción de 3 PC eliminada por errata oficial CW3 (en Core Exxet solo rige Aprendizaje innato en un campo de 2 PC: +5 por nivel en Creativas).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 310,
@@ -523,7 +643,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Elimina el penalizador -30 por no entrenar cualquier habilidad secundaria y suma un bono natural de +10 (errata: requiere permiso para conocimientos puros).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 18
     },
     {
       "fila": 311,
@@ -616,7 +739,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en +1 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 319,
@@ -625,7 +751,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en +2 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 320,
@@ -634,7 +763,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en +3 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 321,
@@ -643,7 +775,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en +4 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 322,
@@ -652,7 +787,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en +5 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 323,
@@ -661,7 +799,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en -1 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 324,
@@ -670,7 +811,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en -2 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 325,
@@ -679,7 +823,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en -3 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 326,
@@ -688,7 +835,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en -4 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 327,
@@ -697,7 +847,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Modifica tu Tamaño derivado (FUE + CON) en -5 en creación de personaje.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 328,
@@ -742,7 +895,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Concede un poder psíquico concreto que puede usarse de forma natural hasta dificultad Media (MED 80) gastando Cansancio/CV según reglas de Core.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 332,
@@ -751,7 +907,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Igual que Acceso psíquico natural (1), aumentando el potencial psíquico natural hasta dificultad Muy Difícil (MDF 140).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 333,
@@ -760,7 +919,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Igual que Acceso psíquico natural (1), aumentando el potencial psíquico natural hasta dificultad Absurdo (ABS 180).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 334,
@@ -769,7 +931,10 @@
       "seccion": "VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce a la mitad los penalizadores provocados por el dolor y por el agotamiento/Cansancio.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 19
     },
     {
       "fila": 335,
@@ -970,7 +1135,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "2"
+      "implementada": "2",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 357,
@@ -979,7 +1145,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "2"
+      "implementada": "2",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 358,
@@ -988,7 +1155,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "2"
+      "implementada": "2",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 359,
@@ -1009,7 +1177,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 361,
@@ -1018,7 +1187,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 362,
@@ -1027,7 +1197,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 363,
@@ -1036,7 +1207,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 364,
@@ -1045,7 +1217,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 365,
@@ -1054,7 +1227,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 366,
@@ -1063,7 +1237,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 367,
@@ -1072,7 +1247,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 368,
@@ -1081,7 +1257,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 369,
@@ -1090,7 +1267,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 370,
@@ -1099,7 +1277,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 371,
@@ -1108,7 +1287,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 372,
@@ -1117,7 +1297,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 373,
@@ -1126,7 +1307,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 374,
@@ -1147,7 +1329,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": "2"
+      "implementada": "2",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 376,
@@ -1156,7 +1339,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 377,
@@ -1165,7 +1349,8 @@
       "seccion": "[PN] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 379,
@@ -1234,7 +1419,10 @@
       "seccion": "[DE] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Si en el asalto solo acumulas Ki (sin ninguna otra acción activa ni pasiva), sumas +1 a todas tus Acumulaciones de Ki ese asalto.",
+      "fuentePdf": "dominus-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 385,
@@ -1243,7 +1431,10 @@
       "seccion": "[DE] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Si en el asalto solo acumulas Ki (sin ninguna otra acción activa ni pasiva), sumas +2 a todas tus Acumulaciones de Ki ese asalto.",
+      "fuentePdf": "dominus-exxet.pdf",
+      "paginaPdf": 17
     },
     {
       "fila": 386,
@@ -1384,7 +1575,10 @@
       "seccion": "[PE] VENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +5 a POD al calcular el tiempo necesario para dominar los poderes de Noción de Uso de tus artefactos.",
+      "fuentePdf": "prometheus-exxet.pdf",
+      "paginaPdf": 9
     },
     {
       "fila": 401,
@@ -1393,7 +1587,8 @@
       "seccion": "VENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 402,
@@ -1402,7 +1597,8 @@
       "seccion": "VENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 403,
@@ -1411,7 +1607,8 @@
       "seccion": "VENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 404,
@@ -1420,7 +1617,8 @@
       "seccion": "VENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 406,
@@ -1429,7 +1627,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Regenera el Zeón al doble de tu regeneración zeónica normal.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 407,
@@ -1438,7 +1639,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Regenera el Zeón al triple de tu regeneración zeónica normal.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 408,
@@ -1447,7 +1651,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Regenera el Zeón al cuádruple de tu regeneración zeónica normal.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 409,
@@ -1456,7 +1663,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Suma +3 a tu INT únicamente para calcular la Inteligencia Requerida de los conjuros y grados que lanzas.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 410,
@@ -1465,7 +1675,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Luz (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 411,
@@ -1474,7 +1687,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Osc. (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 412,
@@ -1483,7 +1699,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Fuego (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 413,
@@ -1492,7 +1711,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Agua (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 414,
@@ -1501,7 +1723,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Aire (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 415,
@@ -1510,7 +1735,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Tierra (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 416,
@@ -1519,7 +1747,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Creación (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 417,
@@ -1528,7 +1759,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Destruc. (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 418,
@@ -1537,7 +1771,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Esencia (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 419,
@@ -1546,7 +1783,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Ilusión (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 420,
@@ -1555,7 +1795,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga conocimiento natural de la vía Nigro. (acceso directo sin estudiarla, normalmente hasta nivel 40).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 421,
@@ -1600,7 +1843,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Suma +50 a tus tiradas de choque de conjuros/descargas.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 425,
@@ -1633,7 +1879,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Luz; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 428,
@@ -1642,7 +1891,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Oscuridad; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 429,
@@ -1651,7 +1903,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Fuego; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 430,
@@ -1660,7 +1915,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Agua; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 431,
@@ -1669,7 +1927,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Aire; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 432,
@@ -1678,7 +1939,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Tierra; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 433,
@@ -1687,7 +1951,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Creación; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 434,
@@ -1696,7 +1963,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Destrucción; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 435,
@@ -1705,7 +1975,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Esencia; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 436,
@@ -1714,7 +1987,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Ilusión; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 437,
@@ -1723,7 +1999,10 @@
       "seccion": "VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "+20 a ACT y +20 a RM en conjuros de Nigromancia; -20 a ACT y -20 a RM en su vía opuesta.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 21
     },
     {
       "fila": 438,
@@ -1744,7 +2023,8 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 441,
@@ -1753,7 +2033,8 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 442,
@@ -1762,7 +2043,8 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 443,
@@ -1771,7 +2053,8 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 444,
@@ -1780,7 +2063,8 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 445,
@@ -1789,7 +2073,8 @@
       "seccion": "[PN] VENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 447,
@@ -1858,7 +2143,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Los poderes psíquicos mantenidos de forma innata operan un grado de dificultad por encima de tu Potencial base (no apila con CV retenidos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 454,
@@ -1867,7 +2155,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Impide perder puntos de Cansancio al fallar poderes psíquicos de nivel 1 y 2 una vez agotados los CV libres.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 455,
@@ -1912,7 +2203,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Piroquinesis (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 459,
@@ -1921,7 +2215,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Crioquinesis (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 460,
@@ -1930,7 +2227,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Telequinesis (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 461,
@@ -1939,7 +2239,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Telepatía (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 462,
@@ -1948,7 +2251,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Energía (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 463,
@@ -1957,7 +2263,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Inc. Físico (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 464,
@@ -1966,7 +2275,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Sentiente (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 465,
@@ -1975,7 +2287,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Telemetría (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 466,
@@ -1984,7 +2299,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Causalidad (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 467,
@@ -1993,7 +2311,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Electromagnetismo (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 468,
@@ -2002,7 +2323,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Teletransporte (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 469,
@@ -2011,7 +2335,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Luz (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 470,
@@ -2020,7 +2347,10 @@
       "seccion": "VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Otorga automáticamente +1 grado de dificultad al usar poderes de la disciplina Hipersensibilidad (siempre que no se obtenga Fatiga).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 22
     },
     {
       "fila": 471,
@@ -2053,7 +2383,8 @@
       "seccion": "[PN] VENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": false,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 476,
@@ -2326,7 +2657,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de AGI en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 500,
@@ -2335,7 +2669,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de CON en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 501,
@@ -2344,7 +2681,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de DES en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 502,
@@ -2353,7 +2693,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de FUE en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 503,
@@ -2362,7 +2705,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de INT en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 504,
@@ -2371,7 +2717,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de PER en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 505,
@@ -2380,7 +2729,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de POD en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 506,
@@ -2389,7 +2741,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Reduce en -2 el valor de VOL en la creación (no puede bajar de 1).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 507,
@@ -2422,7 +2777,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "La RV del personaje queda reducida a la mitad.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 510,
@@ -2443,7 +2801,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "La RM del personaje queda reducida a la mitad.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 512,
@@ -2452,7 +2813,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Elige frío o calor: -80 a toda Resistencia frente a ese elemento y -30 a toda acción en climas extremos.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 513,
@@ -2521,7 +2885,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "El contacto o inhalación del alérgeno provoca de -40 a -80 a toda acción durante horas.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 24
     },
     {
       "fila": 519,
@@ -2614,7 +2981,10 @@
       "seccion": "DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Aplica -30 a tu habilidad de combate con cualquier arma distinta de tu arma elegida.",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 527,
@@ -2707,7 +3077,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 536,
@@ -2728,7 +3099,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 538,
@@ -2737,7 +3109,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": "1"
+      "implementada": "1",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 539,
@@ -2746,7 +3119,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 540,
@@ -2755,7 +3129,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 541,
@@ -2764,7 +3139,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 542,
@@ -2773,7 +3149,8 @@
       "seccion": "[PN] DESVENTAJAS COMUNES",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Opción adicional de la hoja Excel v8.7.0 (no figura en los PDFs oficiales de referencia; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 544,
@@ -2818,7 +3195,10 @@
       "seccion": "DESVENTAJAS: DON",
       "tipo": "Don",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Solo puedes lanzar conjuros mientras ejecutas una acción específica (ej. bailar, luchar o cantar).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 548,
@@ -2899,7 +3279,10 @@
       "seccion": "DESVENTAJAS: PSIQUICOS",
       "tipo": "Psiquicos",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Solo puedes proyectar un único poder psíquico por asalto (no permite dividir Potencial salvo los ya mantenidos).",
+      "fuentePdf": "edoc.site_anima-beyond-fantasy-core-exxet.pdf",
+      "paginaPdf": 23
     },
     {
       "fila": 556,
@@ -2920,7 +3303,8 @@
       "seccion": "DESVENTAJAS TRASFONDO",
       "tipo": "Trasfondo",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Desventaja de trasfondo de la hoja Excel (sin entrada homónima en Core Exxet pp. 23–25; consultar acuerdo de mesa con el DJ)."
     },
     {
       "fila": 559,
@@ -3001,7 +3385,8 @@
       "seccion": "DESVENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 567,
@@ -3010,7 +3395,8 @@
       "seccion": "DESVENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 568,
@@ -3019,7 +3405,8 @@
       "seccion": "DESVENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     },
     {
       "fila": 569,
@@ -3028,7 +3415,8 @@
       "seccion": "DESVENTAJAS PERSONALIZADAS",
       "tipo": "Comunes",
       "esDesventaja": true,
-      "implementada": ""
+      "implementada": "",
+      "descripcionPdf": "Entrada personalizable por el jugador y el Director de Juego."
     }
   ],
   "legadosDeSangre": [
