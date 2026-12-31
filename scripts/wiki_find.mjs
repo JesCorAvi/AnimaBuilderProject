@@ -128,6 +128,26 @@ function formatOneLine(preview, manifest) {
   return parts.join(' | ');
 }
 
+const STOP_WORDS = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'y', 'o', 'en', 'a', 'al', 'un', 'una', 'por', 'para', 'con', 'sin']);
+
+function stemWord(w) {
+  if (w.length <= 4) return w;
+  return w.replace(/(aciones|icion|amientos|imiento|adores|adora|ando|iendo|mente|os|as|es|ar|er|ir|s)$/i, '');
+}
+
+function wordMatches(w, haystack, hayTokens) {
+  if (haystack.includes(w)) return 2;
+  const st = stemWord(w);
+  if (st.length >= 4 && hayTokens.some((t) => t.startsWith(st) || (t.length >= 4 && stemWord(t) === st))) {
+    return 1.2;
+  }
+  if (w.length >= 5) {
+    const pref = w.slice(0, w.length - 1);
+    if (hayTokens.some((t) => t.startsWith(pref))) return 1;
+  }
+  return 0;
+}
+
 function scoreEntry(preview, queryNorm) {
   if (!queryNorm) return 1;
   const slugNorm = normalize(preview.slug);
@@ -144,13 +164,42 @@ function scoreEntry(preview, queryNorm) {
   if (titleNorm.includes(queryNorm)) return 450;
   if (aliasesNorm.some((a) => a.includes(queryNorm))) return 400;
 
-  const words = queryNorm.split(/\s+/).filter(Boolean);
-  if (words.length > 1) {
-    const haystack = `${slugNorm} ${titleNorm} ${aliasesNorm.join(' ')}`;
-    if (words.every((w) => haystack.includes(w))) return 300;
+  const rawWords = queryNorm.split(/\s+/).filter(Boolean);
+  const words = rawWords.filter((w) => !STOP_WORDS.has(w));
+  const activeWords = words.length > 0 ? words : rawWords;
+  const haystack = `${slugNorm.replace(/-/g, ' ')} ${titleNorm} ${aliasesNorm.join(' ')}`;
+  const hayTokens = haystack.split(/[^a-z0-9]+/).filter(Boolean);
+
+  if (activeWords.length === 1) {
+    const m = wordMatches(activeWords[0], haystack, hayTokens);
+    return m > 0 ? Math.round(160 * m) : 0;
   }
 
-  return 0;
+  // Coincidencia exacta de todos los términos
+  if (activeWords.every((w) => haystack.includes(w))) {
+    const titleAliasBoost = activeWords.filter((w) => titleNorm.includes(w) || aliasesNorm.some((a) => a.includes(w))).length * 15;
+    return 300 + titleAliasBoost;
+  }
+
+  // Fallback de coincidencia parcial puntuada (AND -> parcial/OR ordenado por cobertura)
+  let matched = 0;
+  let scoreSum = 0;
+  let exactTitleAlias = 0;
+  for (const w of activeWords) {
+    const m = wordMatches(w, haystack, hayTokens);
+    if (m > 0) {
+      matched += 1;
+      scoreSum += m;
+      if (titleNorm.includes(w) || aliasesNorm.some((a) => a.includes(w))) {
+        exactTitleAlias += 1;
+      }
+    }
+  }
+  if (matched === 0) return 0;
+  const coverage = matched / activeWords.length;
+  // Prioriza artículos donde coinciden todos/más términos por raíz antes que coincidencias sueltas
+  const base = matched === activeWords.length ? 260 : Math.round(80 + coverage * 140);
+  return base + Math.round(scoreSum * 8) + exactTitleAlias * 12;
 }
 
 function main() {

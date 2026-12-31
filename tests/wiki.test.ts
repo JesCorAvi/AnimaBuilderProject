@@ -548,6 +548,11 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
       { query: 'critico', expected: ['criticos-y-localizaciones'], requireFaq: true },
       { query: 'pifia', expected: ['pifias-y-tiradas-abiertas'], requireFaq: true },
       { query: 'derribo', expected: ['maniobras-de-combate'], requireFaq: true },
+      { query: 'flanqueo', expected: ['modificadores-de-situacion'] },
+      { query: 'modificadores combate', expected: ['modificadores-de-situacion'] },
+      { query: 'desarme desarmar', expected: ['maniobras-de-combate'] },
+      { query: 'equipo inicial', expected: ['raices-culturales-y-economia'] },
+      { query: 'zeon act', expected: ['fundamentos-de-la-magia'] },
       { query: 'rotura', expected: ['armas-escudos-y-rotura'], requireFaq: true },
       { query: 'cansancio', expected: ['cansancio-y-recuperacion'], requireFaq: true },
       // Erratas tipográficas frecuentes en mesa

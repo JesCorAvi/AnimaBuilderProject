@@ -1,7 +1,7 @@
 ---
 slug: maniobras-de-combate
 title: Maniobras de Combate
-aliases: [Maniobra, Derribo, Desarmar, Ataque en área, Engatillar, Defensa total, Apartar, Cubrir, Resistir el golpe, Carga, Crítico secundario]
+aliases: [Maniobra, Derribo, Desarmar, Desarme, Ataque en área, Engatillar, Defensa total, Apartar, Cubrir, Resistir el golpe, Carga, Crítico secundario]
 namespace: reglas
 category: combate
 bookTheme: core

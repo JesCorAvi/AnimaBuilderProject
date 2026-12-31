@@ -1,7 +1,7 @@
 ---
 slug: dano-y-armadura
 title: Daño y Armadura (TDA y TA)
-aliases: [TDA, TA, Tipo de Armadura, Absorción, Tabla de daño, Tipos de ataque, FIL, CON, PEN, CAL, FRI, ELE, ENE, Armaduras, Yelmos]
+aliases: [TDA, TA, Tipo de Armadura, Absorción, Tabla de daño, Tipos de ataque, Arma a dos manos, Dos manos, FIL, CON, PEN, CAL, FRI, ELE, ENE, Armaduras, Yelmos]
 namespace: reglas
 category: combate
 bookTheme: core
