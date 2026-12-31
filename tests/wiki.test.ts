@@ -344,7 +344,7 @@ describe('Wiki · Artefactos compilados (scripts/build_wiki.ts)', () => {
     expect(fs.existsSync(searchIndexLorePath)).toBe(true);
     expect(fs.existsSync(legacyIndexPath)).toBe(false);
     expect(fs.existsSync(combateChunkPath)).toBe(true);
-    expect(fs.statSync(searchIndexReglasPath).size).toBeLessThan(700 * 1024);
+    expect(fs.statSync(searchIndexReglasPath).size).toBeLessThan(800 * 1024);
 
     const manifest = WikiManifestSchema.parse(JSON.parse(fs.readFileSync(manifestPath, 'utf-8')));
     const backlinksPath = path.join(GENERATED_DIR, 'backlinks.json');

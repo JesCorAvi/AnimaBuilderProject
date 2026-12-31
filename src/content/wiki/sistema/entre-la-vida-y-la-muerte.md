@@ -38,6 +38,9 @@ references:
   - book: Core Exxet
     pages: "58–59"
     section: "Desangrarse, La Muerte, Entre la vida y la muerte y El llamamiento"
+  - book: Pantalla del Director
+    pages: "014"
+    section: "Capítulo 2: Entre la vida y la muerte (regla alternativa)"
 status: revisado
 lot: R3
 ---
@@ -60,3 +63,16 @@ Recibir un [[criticos-y-localizaciones|crítico]] (incluso si no produce efectos
 ## El llamamiento (p. 59)
 
 Tras morir, el espíritu permanece en el mundo **`POD` horas** (junto al cuerpo o en el lugar de la muerte, según el DJ) antes de transmigrar definitivamente al más allá. *(Ver también [[curacion-natural-y-regeneracion|Curación Natural y Regeneración]] y [[cansancio-y-recuperacion|Cansancio y Recuperación]].)*
+
+## Regla alternativa de PV negativos — Regla opcional — Pantalla del Director (2005, pre-Core Exxet)
+
+No sustituye la regla vigente de *Core Exxet* (pp. 58–59), pero *La Pantalla del Director* (p. 014) ofrece un método más cinematográfico para quienes caen por debajo de `0 PV`:
+
+- **Sin límite fijo `-5 × CON` ni inconsciencia automática:** se realiza un control de **`RF`** contra **`40 + |PV negativos|`** para seguir vivo y **`100 + |PV negativos|`** para seguir consciente.
+- **Resultados:** fallar el primer umbral mata; fallar solo el segundo deja inconsciente *Entre la vida y la muerte*. Si supera ambos, actúa con un **penalizador igual a sus PV negativos** y repite la tirada de `RF` **cada minuto** o cada vez que vuelva a perder PV.
+- **Ajustes raciales y de monstruo:**
+  - *Duk'zarist — Aguante a la muerte:* **`+20`** a estos controles de `RF`.
+  - *Duk'zarist — Aguante extremo a la muerte:* **mitad del penalizador** a toda acción y **`+20`** a los controles de `RF`.
+  - *No muertos:* nunca caen inconscientes; siguen actuando con penalizador hasta fallar la tirada mortal y ser destruidos.
+  - *Acumulación de daño:* **mitad del penalizador** a toda acción y **`+40`** a los controles de `RF`.
+  - *Ventajas de 2005:* [[ventajas-pantalla-del-director|Difícil de matar]] suma **`+10/+20/+30`** a estos controles de `RF` y *Superviviente* suma **`+40`**.

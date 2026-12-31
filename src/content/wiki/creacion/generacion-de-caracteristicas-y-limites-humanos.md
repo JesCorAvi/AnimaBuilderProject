@@ -39,6 +39,9 @@ references:
   - book: Core Exxet
     pages: "14–15"
     section: "Apariencia, Tamaño y Tabla 3"
+  - book: Pantalla del Director
+    pages: "002"
+    section: "Capítulo 1: Generación de Características (Tipo V)"
 status: revisado
 lot: R1
 ---
@@ -55,6 +58,14 @@ En [[creacion-de-personajes|Creación de Personajes]] el Director de Juego fija 
 | **Tipo IV** | Lanzar `7d10`, sumar (rango `7–70`) y repartir esa reserva entre las `8` características. | Ninguna característica supera `10` | Optimización controlada (no admite repetir tirada por ventaja). |
 
 Ningún método de generación inicial permite comenzar con un valor superior a **`10`**.
+
+### Método Tipo V — Regla opcional — Pantalla del Director (2005, pre-Core Exxet)
+
+Además de los cuatro métodos de *Core Exxet*, *La Pantalla del Director* (p. 002) añade una variante sin azar orientada a igualar exactamente el nivel de poder del grupo:
+
+- **Reserva directa:** otorga **`55` puntos** para repartir libremente entre las ocho características, con valores entre **`3` y `10`**.
+- **Coste del `10`:** cualquier característica puesta a **`10`** cuesta **`2` puntos** en lugar de `1`.
+- **Escala de campaña:** en partidas de individuos normales puede reducirse hasta **`45` puntos**; en campañas legendarias se mantiene en **`55` puntos** *(nota literal del original; muchos grupos acuerdan valores superiores si buscan héroes aún más altos)*.
 
 ## Escala descriptiva (Recuadro I)
 

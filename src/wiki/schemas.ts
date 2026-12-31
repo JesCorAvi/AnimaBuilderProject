@@ -53,6 +53,7 @@ export const WikiSourceBookSchema = z.enum([
   'Dramatis Personae Vol. II',
   'Dramatis Personae Vol. II (Alt)',
   'Dramatis Personae: Les Jaeger',
+  'Pantalla del Director',
 ]);
 export type WikiSourceBook = z.infer<typeof WikiSourceBookSchema>;
 

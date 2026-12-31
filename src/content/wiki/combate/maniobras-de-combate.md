@@ -63,6 +63,9 @@ references:
     pages: "4–5, 37"
   - book: El Círculo de Bardos
     pages: "13/01/2011"
+  - book: Pantalla del Director
+    pages: "007–008"
+    section: "Capítulo 1: Maniobras opcionales de combate"
 status: revisado
 lot: A
 ---
@@ -91,6 +94,16 @@ Todas las maniobras ofensivas pueden combinarse entre sí **sumando sus penaliza
 - **Defensa total (`+30` a HP o HE):** declarada antes de iniciativa o teniendo la iniciativa. Impide cualquier otra acción activa y se mantiene hasta que el personaje decida salir en un asalto posterior.
 - **Apartar (`-30`) y Cubrir (`-40`):** acciones para desviar o interponer la defensa ante un ataque dirigido a un aliado cercano.
 - **Resistir el golpe (`-80` a HD, mínimo `0`):** permite **seguir actuando libremente** aunque no se contraataque (solo pierde la acción si sufre un crítico con efectos).
+
+## Maniobras opcionales — Pantalla del Director (2005, pre-Core Exxet)
+
+Opciones tácticas exclusivas de *La Pantalla del Director* (pp. 007–008), no reeditadas en *Core Exxet* (solo con permiso del DJ; las maniobras de *Presa* adicionales —*Aplastar*, *Estrangular* y *Ataque completo*— están en [[presa|Presa]]):
+
+- **Forzar la velocidad de armas pesadas (p. 007):** declarada **antes de tirar iniciativa**, permite sacrificar parte o todo el bono de `FUE` al daño para **reducir en la misma cantidad el penalizador negativo al Turno** del arma. Solo anula negativos; nunca puede generar un bono positivo de turno *(ej.: `FUE 8` con mandoble de daño `110` y turno `-60` puede elegir daño `105/-55`, `100/-50`, `95/-45` o `90/-40`)*.
+- **Movimiento ofensivo y defensivo (p. 007):** declarado antes de tirar iniciativa; se mantiene en asaltos siguientes hasta desactivarlo.
+  - ***A la ofensiva:*** **`+10 HA` / `-30 HD`** (solo cuerpo a cuerpo; no combinable con *Ataque total*). *Nota del original:* puede sumarse al efecto de *Seraphite* para un total de **`+30 HA` / `-60 HD`**.
+  - ***A la defensiva:*** **`+10 HD` / `-30 HA`** (no combinable con *Defensa total*).
+- **Ataque total (p. 008):** opuesto directo a *Defensa total*. Declarado antes de iniciativa (persiste hasta desactivarlo), otorga **`+30 HA`** a cambio de **no poder defenderse** (`HP` y `HE = 0`, usa *Resistir el golpe* contra todo impacto; si recibe un crítico con efectos pierde su acción). *Nota de compatibilidad:* el texto de 2005 permitía a criaturas con *Acumulación de Daño* usar *Ataque total* considerándolas inanimadas; **prevalece la aclaración posterior de *El Círculo de Bardos* (13/01/2011)** que lo prohíbe al no poder modificar su habilidad defensiva.
 
 :::author-faq{id="faq-man-apartar-cubrir"}:::
 :::author-faq{id="faq-man-acumulacion-total"}:::

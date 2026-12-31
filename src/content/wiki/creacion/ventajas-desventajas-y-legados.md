@@ -74,6 +74,9 @@ references:
     pages: "36"
   - book: El Círculo de Bardos
     pages: "13/01/2011; 19/06/2020"
+  - book: Pantalla del Director
+    pages: "003–005, 009–014"
+    section: "Nuevas Ventajas/Desventajas y Liberalización de PC"
 catalogRefs:
   - advantages
   - blood-legacies
@@ -89,6 +92,7 @@ lot: R1
 - **Trasfondo:** posición social, riquezas, contactos, [[fundamentos-de-artefactos|artefactos]] (y [[reliquias-maldiciones-y-complementos|maldiciones]]), organización y sincronía con [[elan-y-dones|Elan, Beryls y Shajads]].
 - **Ampliaciones de *Arcana Exxet* y *Dominus Exxet*:** las `7` ventajas místicas y `10` ventajas de Ki/Némesis (además de *Invocadores* y *Múltiplos de Regeneración Zeónica*) están desglosadas en [[ventajas-de-arcana-y-dominus|Ventajas de Arcana Exxet y Dominus Exxet]].
 - **Legados de Sangre y Sangre Antigua:** las mecánicas completas de los `27` registros de *Dominus Exxet* (pp. 74–81) más *Sangre Antigua* (*Gaïa Vol. I*, p. 284) y *Sangre de [[lillium|Lim Sidhe]]* (*Foros*, pp. 32–33) están desarrolladas en [[legados-de-sangre|Legados de Sangre]].
+- **Reglas opcionales de *Pantalla del Director* (2005, pre-*Core Exxet*):** las `28` ventajas y desventajas `[PN]` exclusivas no reeditadas en los *Exxet* se encuentran en [[ventajas-pantalla-del-director|Ventajas y Desventajas de Pantalla del Director (2005)]], y las reglas para adquirirlas o eliminarlas tras la creación en [[liberalizacion-de-puntos-de-creacion|Liberalización de Puntos de Creación]].
 
 Consulta los límites de subida de característica en [[generacion-de-caracteristicas-y-limites-humanos|Generación de Características y Límites Humanos]] y el flujo completo en [[creacion-de-personajes|Creación de Personajes]].
 

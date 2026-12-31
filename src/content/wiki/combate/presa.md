@@ -53,6 +53,9 @@ references:
     pages: "37"
   - book: Complemento Web Vol. 2
     pages: "1"
+  - book: Pantalla del Director
+    pages: "006–007"
+    section: "Capítulo 1: Maniobras de combate — Presa"
 catalogRefs:
   - status-effects
 status: revisado
@@ -92,6 +95,15 @@ Un luchador con `FUE 8` realiza una Presa (`-40`) contra un guardia con `FUE 7` 
 
 :::author-faq{id="faq-presa-crit-con"}:::
 :::author-faq{id="faq-presa-stack"}:::
+
+## Maniobras ampliadas de Presa — Regla opcional — Pantalla del Director (2005, pre-Core Exxet)
+
+Además de la Presa base de *Core Exxet*, *La Pantalla del Director* (pp. 006–007) propone cuatro desarrollos tácticos opcionales tras haber apresado a un rival:
+
+- **Ataques y defensas manteniendo el agarre:** mientras prosiga con la presa, el captor sufre **`-40` a la habilidad** (por *Parálisis parcial*) si ataca directamente al apresado. Cada ataque realizado concede al rival una nueva oportunidad de liberarse mediante control enfrentado (incluso si está en *Parálisis completa*).
+- **Ataque completo (soltar al golpear):** el apresador ejecuta un ataque **sin el `-40` de Parálisis parcial**, pero al terminar el golpe **suelta automáticamente al rival** (proyecciones, llaves de lucha libre, lanzamientos contra el suelo).
+- **Aplastar** *(requiere Parálisis o Parálisis completa desarmado)*: no exige tirada de ataque; consume la acción ofensiva (acción completa, o con **`-3` al control** si el DJ permite otras acciones) y enfrenta **`FUE` vs `FUE`**, sumando **`+1` por cada punto de `TA` Contundente** del defensor. El apresado sufre **`10` de daño automático por punto de diferencia** (o **`20` por punto** si la diferencia supera **`6`**). Es un control distinto del de escape; no sirve contra seres inmunes a ser aplastados (p. ej. un elemental de agua).
+- **Estrangular** *(desde Parálisis parcial, normal o completa si agarra el cuello)*: control enfrentado de **`FUE` contra `CON` o `FUE`**. Si el atacante vence, el objetivo empieza a sufrir falta de aire y debe superar cada asalto un control de `RF` de asfixia (ver [[estados-alterados|Estados Alterados]] y [[secundarias-de-vigor|Secundarias de Vigor]]).
 
 ## Penalizadores en vivo (datos del motor)
 

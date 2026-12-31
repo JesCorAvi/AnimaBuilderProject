@@ -42,6 +42,9 @@ references:
     section: "Ataques con armas adicionales"
   - book: Compilación de los Foros
     pages: "6, 34"
+  - book: Pantalla del Director
+    pages: "008"
+    section: "Capítulo 1: El turno al usar dos armas"
 status: revisado
 lot: R4
 ---
@@ -75,3 +78,10 @@ Los escudos son piezas primordialmente defensivas con un comportamiento diferent
 ## Armas dobles especiales
 
 *Core Exxet* (pp. 79–80) incluye armas a dos manos diseñadas para girar como si fueran dos armas (**Anciano de primavera** y **Katana de doble hoja**): requieren ambas manos, **no doblan el bono de Fuerza**, y permiten realizar un segundo ataque aplicando únicamente **`-10`** a ese golpe.
+
+### Regla opcional — El turno al usar dos armas (Pantalla del Director, 2005, pre-Core Exxet)
+
+Además de usar el turno del arma más lenta (*Core Exxet*), *La Pantalla del Director* (p. 008) introduce un penalizador adicional cuando **ambas armas son idénticas o del mismo tamaño**:
+
+- **Velocidad positiva:** **`-10`** al turno del arma *(ej.: dos dagas de turno `+20` → turno final `+10`)*.
+- **Velocidad negativa:** **`-20`** al turno del arma *(ej.: dos espadas bastardas de turno `-30` → turno final `-50`)*.
