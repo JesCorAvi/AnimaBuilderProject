@@ -25,7 +25,7 @@ status: revisado
 lot: E5F1
 ---
 
-**El Pico del Mundo** es la masa montañosa más elevada de toda Gaïa y el núcleo territorial del reino de [[haufman|Haufman]] (*Gaïa Vol. I*, p. 119). Tras la muerte del rey Holst, el clan del norte se asentó en la cordillera proclamándose heredero de *Haufmarsormen*, y la zona aislada escapó tanto a los ejércitos de Rah en [[la-guerra-de-dios|la Guerra de Dios]] como a la anexión directa del primer Emperador.
+**El Pico del Mundo** es la masa montañosa más elevada de toda Gaïa y el núcleo territorial del reino de [[haufman|Haufman]] (*Gaïa Vol. I*, p. 119). Tras la muerte del rey [[holst|Holst]], el clan del norte se asentó en la cordillera proclamándose heredero de *Haufmarsormen*, y la zona aislada escapó tanto a los ejércitos de Rah en [[la-guerra-de-dios|la Guerra de Dios]] como a la anexión directa del primer Emperador.
 
 ## Geografía y cumbres supremas
 - **Altitud:** sus picos oscilan entre **`5.000` y `11.000` metros**, helados todo el año, con pasos rarísimos que dificultan cruzar entre vertientes. Sus valles son escasos, pero de enorme tamaño, albergando la mayoría de ciudades y aldeas del reino.

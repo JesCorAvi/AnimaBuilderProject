@@ -25,7 +25,7 @@ status: revisado
 lot: E6A2
 ---
 
-**Vasago** (*Isla grande, `9.000+` habitantes*) es una isla árida y abrupta del Mar Interior desgajada artificialmente de la *Cordillera de las Eras* de [[helenia|Helenia]], considerada uno de los lugares culturalmente más atrasados del Viejo Continente (*Gaïa Vol. I*, p. 241). Su litoral escarpado impide el comercio y la Iglesia suele enviar allí como castigo a clérigos problemáticos.
+**Vasago** (*Isla grande, `9.000+` habitantes*) es una isla árida y abrupta del [[el-mar-interior|Mar Interior]] desgajada artificialmente de la *[[la-cordillera-de-las-eras|Cordillera de las Eras]]* de [[helenia|Helenia]], considerada uno de los lugares culturalmente más atrasados del Viejo Continente (*Gaïa Vol. I*, p. 241). Su litoral escarpado impide el comercio y la Iglesia suele enviar allí como castigo a clérigos problemáticos.
 
 ## Guerreros mercenarios
 

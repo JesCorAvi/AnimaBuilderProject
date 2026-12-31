@@ -31,7 +31,7 @@ lot: E3B
 
 ## Origen y naturaleza
 
-**Los Despertados** son la creación más terrible atribuida a **Eljared**, ideados como una «versión propia de los *Protodeus* de [[jurgand|Jürgand]]» para encarnar a [[la-nueva-cofradia|La Nueva Cofradía]] (*Gaïa Vol. I*, pp. 278–279). *Gaïa Vol. II* (p. 169) precisa que Eljared recogió la corrupción y los cuerpos de los Primigenios **Nyogtha, Vorvadoss y Zuchequon** tras la Primera Guerra Secreta para dar vida mediante nigromancia y tecnomagia a tres seres que no son ni dioses ni verdaderos no muertos.
+**Los Despertados** son la creación más terrible atribuida a **Eljared**, ideados como una «versión propia de los *Protodeus* de [[jurgand|Jürgand]]» para encarnar a [[la-nueva-cofradia|La Nueva Cofradía]] (*Gaïa Vol. I*, pp. 278–279). *Gaïa Vol. II* (p. 169) precisa que Eljared recogió la corrupción y los cuerpos de los Primigenios **[[primera-guerra-secreta-primigenios|Nyogtha]], Vorvadoss y Zuchequon** tras la Primera Guerra Secreta para dar vida mediante nigromancia y tecnomagia a tres seres que no son ni dioses ni verdaderos no muertos.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Por su incontrolable ansia destructiva, Eljared ordenó a *Némesis* sellarlos durante siglos hasta desatarlos de nuevo en la *Ruptura de los Cielos*. Perdida su creadora, conservan la necesidad compulsiva de **obedecer a un señor** que les imponga retos (sin importar si es más débil que ellos), aunque invariablemente **acaban destruyéndolo** al cumplir la tarea o aburrirse.

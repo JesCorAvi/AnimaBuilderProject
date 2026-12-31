@@ -78,7 +78,7 @@ A los **15 años** superaba ampliamente a todos sus maestros juntos y sus podere
 
 ### Cinco años como Inquisidor Supremo
 
-En solo **cinco años** en el cargo se ha consolidado como el Alto Inquisidor más poderoso de la historia, capaz de movilizar a miles de fieles —radicales y moderados por igual— con una palabra (*DP*, p. 14). Dentro de la **[[iglesia-de-abel|Iglesia de Abel]]** solo responde ante el Sumo Arzobispo y el *Decimotercer Cardenal*, siendo la única persona junto a *Magnus* que conoce la identidad secreta de este último.
+En solo **cinco años** en el cargo se ha consolidado como el Alto Inquisidor más poderoso de la historia, capaz de movilizar a miles de fieles —radicales y moderados por igual— con una palabra (*DP*, p. 14). Dentro de la **[[iglesia-de-abel|Iglesia de Abel]]** solo responde ante el Sumo Arzobispo y el *[[la-inquisicion|Decimotercer Cardenal]]*, siendo la única persona junto a *Magnus* que conoce la identidad secreta de este último.
 
 :::author-faq{id="faq-romeo-nathaniel"}:::
 
@@ -99,7 +99,7 @@ En solo **cinco años** en el cargo se ha consolidado como el Alto Inquisidor m�
 ### Jared Apocrytus y Alas de Azrael
 
 * **[[jared-apocrytus|Jared Apocrytus]]** (*Espada Bastarda `+20`*, mandoble cruciforme forjado con sangre del Mesías para el Apóstol Jared; *Prometheus Exxet*, p. 96): Romeo ni siquiera la desenfunda habitualmente, haciéndola flotar mediante *Mundus* (`HA/HD 275`, daño `160`, `T 95`, `PM 230`, `ACT 100`). Solo ha sido desenvainada dos veces en toda la historia. Suma `+20` a `PM/PP`, posee naturaleza sagrada/Luz, dotes *Estigma* y *Calibrada*, *Control del Entorno* envainada (`50 m`: Telekinesis `25 kg`, Desviar proyectiles, Luminosidad, Inmunidad Ambiental, Impacto invisible `FUE 8 / daño 20`), *Uso con Mundus* (`+20` daño y `2` usos/asalto), `+10 ACT`, `+2` Acumulaciones *POD/VOL*, *Exterminadora de Dioses* (`+100` daño vs `Gnosis 25–30`, **`+250` vs `Gnosis 35+`**) y *Anulador Divino* (inmune a capacidades divinas de `Gnosis 25–40`).
-* **Alas de Azrael (Semicompleta `+15`):** `FIL–PEN 7, CAL 5, ELE 3, FRI/ENE 4` (*Llevar Armadura 75*).
+* **Alas de [[azrael|Azrael]] (Semicompleta `+15`):** `FIL–PEN 7, CAL 5, ELE 3, FRI/ENE 4` (*Llevar Armadura 75*).
 
 ### Magia, Elan y Ki
 

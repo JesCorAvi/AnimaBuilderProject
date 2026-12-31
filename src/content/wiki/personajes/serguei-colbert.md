@@ -28,6 +28,6 @@ lot: G6C
 
 **Serguei Colbert** (*Novel Nv 7, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 144).
 
-Serguei Colbert se encontraba dando los toques finales a uno de los proyectos más ambiciosos: Ragnarok, un arma viviente de descomunal poder que en comparación hace palidecer incluso a los Raziel.
+Serguei Colbert se encontraba dando los toques finales a uno de los proyectos más ambiciosos: Ragnarok, un arma viviente de descomunal poder que en comparación hace palidecer incluso a los [[raziel-archetypum|Raziel]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

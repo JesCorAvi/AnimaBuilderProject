@@ -35,7 +35,7 @@ status: revisado
 lot: G1B
 ---
 
-**Jonathan Kappel** (*«Rey de las Hadas»*, **XIV Mensajero**) es una de las entidades activas más extrañas e impredecibles de *Gaïa* (*Bestiario*, p. 205; *Gaïa Vol. I*, p. 286). Nació mestizo de la mejor hechicera de su tiempo y de **El Dragón**, el *Aeón* supremo de la fantasía. Cuando la *máquina de Rah* encerró a su padre en un Interregno, una sombra residual intentó devorar al niño Jonathan, pero fue él quien **absorbió los restos de su padre**, convirtiéndose en un avatar parcial de la fantasía y un niño eterno incapaz de crecer.
+**Jonathan Kappel** (*«Rey de las Hadas»*, **XIV Mensajero**) es una de las entidades activas más extrañas e impredecibles de *Gaïa* (*Bestiario*, p. 205; *Gaïa Vol. I*, p. 286). Nació mestizo de la mejor hechicera de su tiempo y de **El Dragón**, el *Aeón* supremo de la fantasía. Cuando la *máquina de Rah* encerró a su padre en un [[eurakia-y-los-interregnos|Interregno]], una sombra residual intentó devorar al niño Jonathan, pero fue él quien **absorbió los restos de su padre**, convirtiéndose en un avatar parcial de la fantasía y un niño eterno incapaz de crecer.
 
 ## Carácter, alianzas y morada
 
@@ -46,7 +46,7 @@ lot: G1B
 
 Domina nivel `80` en *Luz* y *Oscuridad* con altísima *Convocatoria* (`370`), además de:
 - **Afinidad Sobrenatural y Conocimiento Gnóstico:** toda criatura de menor *Gnosis* lo percibe como un afín o elemental superior; al mirar a cualquiera con *Gnosis* no superior, ve flotando su **nombre verdadero**.
-- **En todas partes (`1/turno`):** teletransporte activo a cualquier punto del mundo, *La Vigilia* o lugares sellados (puede debilitarlo y imponer espera si el destino está muy protegido).
+- **En todas partes (`1/turno`):** teletransporte activo a cualquier punto del mundo, *[[cosmologia-y-la-vigilia|La Vigilia]]* o lugares sellados (puede debilitarlo y imponer espera si el destino está muy protegido).
 - **Inmunidad Elemental selectiva:** elige *Luz*, *Oscuridad*, *Fuego* o *Hielo*; todos los **demás** elementos/ataques le causan solo la **mitad de daño**.
 - **Amado por la Magia:** recupera `5–10 Zeón/asalto` en zonas ricas en magia.
 - **Puerta a la Fantasía:** convoca y controla no solo criaturas reales sino **seres imaginarios** nacidos de la fantasía (`Gnosis` inferior a la suya), adaptados a la necesidad del instante.

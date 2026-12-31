@@ -42,7 +42,7 @@ lot: R12C
 
 ## Ámbito de aplicación y tirada base
 
-Estas reglas solo se emplean en principados y naciones con una **estructura judicial establecida**. En territorios como **Salazar** o **Haufman**, donde las disputas se zanjan por tradición tribal o fuerza bruta, no existe proceso formal. Los reinos influidos por el *Sacro Santo Imperio* comparten base legal, mientras que fuera de su órbita el DJ puede penalizar **Ley**.
+Estas reglas solo se emplean en principados y naciones con una **estructura judicial establecida**. En territorios como **Salazar** o **Haufman**, donde las disputas se zanjan por tradición tribal o fuerza bruta, no existe proceso formal. Los reinos influidos por el *[[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio]]* comparten base legal, mientras que fuera de su órbita el DJ puede penalizar **Ley**.
 
 - **Partes enfrentadas:** el **defensor** (el propio acusado o su representante legal) contra la **acusación**. Ambas partes efectúan una tirada enfrentada con **`(Persuasión + Ley) / 2`** (ej. *Persuasión* `80` y *Ley* `40` → base **`60`**).
 - **No sustituir la investigación por dados:** antes del juicio, la aventura debe centrarse en encontrar pruebas, testigos y coartadas que activen o neutralicen los modificadores de la **Tabla 40**.

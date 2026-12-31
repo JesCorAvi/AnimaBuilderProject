@@ -28,6 +28,6 @@ lot: G6B
 
 **Deiter** (*Novel Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 96).
 
-Deiter gobernante oficial de la región, y el barón Clovis (Explorador Nv 3, ♂), quien posee la mayor parte de las minas de oro.
+Deiter gobernante oficial de la región, y el barón [[clovis|Clovis]] (Explorador Nv 3, ♂), quien posee la mayor parte de las minas de oro.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Argón** (*garra de dragón*) es un hacha de mano Duk'zarist rematada en tres cuchillas de madera de Ghestal, propia de la antigua Orden del Fuego (*Prometheus Exxet*, p. 47).
+**Argón** (*garra de dragón*) es un hacha de mano [[cultura-dukzarist|Duk'zarist]] rematada en tres cuchillas de madera de Ghestal, propia de la antigua Orden del Fuego (*Prometheus Exxet*, p. 47).
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Enter. / Rot. / Pres. |
@@ -36,7 +36,7 @@ lot: F4B
 
 - **Nivel de Poder:** `2` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `3.500 MO` (estándar).
 - **Calidad:** hacha de mano **`+5`**, daña **energía** y tiene `PEN` como crítico secundario.
-- **Cuchilla de Llamas** *(Noción de Uso 1)*: opcionalmente genera fuego (`+10 DB`, crítico sec. `CAL`).
+- **Cuchilla de Llamas** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: opcionalmente genera fuego (`+10 DB`, crítico sec. `CAL`).
 - **Portadora de Llamas** *(Noción de Uso 1)*: **`+5 ACT`** en vía de *Fuego* y **`+10 Potencial Psíquico`** en *Piroquinesis*.
 - **Área Incrementada** *(Noción de Uso 2)*: con *Cuchilla de Llamas* activa, gastar **`1 CV`** añade **`+40 DB`** y la trata como arma *Grande* para ataques en área.
 - **Desarme:** reduce a la **mitad** el penalizador de la maniobra *Desarme*.

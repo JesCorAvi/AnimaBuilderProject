@@ -70,10 +70,10 @@ lot: F
 
 ## Dragones, Aeones y Señores de Pesadilla
 
-- **Dragones (*Core* `p. 326`, *LQC* `pp. 56–61`):** tras la activación de la Máquina de Rah, la mayoría se retiró de Gaïa o cayó en letargo. Destacan los **Dragones de C'iel** (asociados a la luz y al *Aliento de Plumas*) y los **Dragones de Gaira**. Suelen combinar **Acumulación de Daño**, tamaño enorme/colosal, `GN 30+` y capacidades mágicas innatas.
+- **Dragones (*Core* `p. 326`, *LQC* `pp. 56–61`):** tras la activación de la [[maquina-de-rah|Máquina de Rah]], la mayoría se retiró de Gaïa o cayó en letargo. Destacan los **Dragones de C'iel** (asociados a la luz y al *Aliento de Plumas*) y los **Dragones de Gaira**. Suelen combinar **[[acumulacion-de-dano|Acumulación de Daño]]**, tamaño enorme/colosal, `GN 30+` y capacidades mágicas innatas.
 - **Beryls y Shajads (*Core* `pp. 282–295`):** entidades de escala `GN 45–50` vinculadas respectivamente a la Luz y a la Oscuridad. Sus reglas completas de sincronía, ganancia y dones están en [[elan-y-dones|Elan, Beryls, Shajads y Dones]].
-- **Aeones y Grandes Bestias (*LQC* `pp. 140–143`, *Core* `p. 209`):** potencias casi divinas que otorgan poder mediante pactos y [[convocacion-y-pactos|Convocación]] (no pueden ser atados normalmente ni atravesar La Barrera hacia [[eurakia-y-los-interregnos|Interregnos]], salvo los más colosales como *Tawil At-U'mr*).
-- **Señores de las Pesadillas, *Ergo Mundus* y *Omega*:** anomalías únicas fuera del equilibrio ordinario. Combina su lectura con [[poderes-y-capacidades-de-monstruo|Poderes Divinos]] (*Barreras Existenciales*, *Daño Existencial*, *Inmunidad Crítica*).
+- **[[arium|Aeones]] y Grandes Bestias (*LQC* `pp. 140–143`, *Core* `p. 209`):** potencias casi divinas que otorgan poder mediante pactos y [[convocacion-y-pactos|Convocación]] (no pueden ser atados normalmente ni atravesar La Barrera hacia [[eurakia-y-los-interregnos|Interregnos]], salvo los más colosales como *[[compendio-de-grandes-bestias-y-aeones|Tawil At-U'mr]]*).
+- **Señores de las Pesadillas, *Ergo Mundus* y *[[omega|Omega]]*:** anomalías únicas fuera del equilibrio ordinario. Combina su lectura con [[poderes-y-capacidades-de-monstruo|Poderes Divinos]] (*Barreras Existenciales*, *Daño Existencial*, *Inmunidad Crítica*).
 
 :::author-faq{id="faq-ent-angel-convocar"}:::
 :::author-faq{id="faq-ent-mensajeros-harael"}:::

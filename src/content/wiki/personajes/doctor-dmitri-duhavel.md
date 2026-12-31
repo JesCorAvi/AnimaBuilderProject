@@ -28,6 +28,6 @@ lot: G6B
 
 **Doctor Dmitri Duhavel** (*Novel Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 47).
 
-Doctor Dmitri Duhavel teme que, incluso con su aterradora capacidad destructiva, la Torre de Babel no sea más que el prototipo de otra arma aún más poderosa: un artefacto llamado Gravestone.
+Doctor Dmitri Duhavel teme que, incluso con su aterradora capacidad destructiva, la [[la-torre-de-babel|Torre de Babel]] no sea más que el prototipo de otra arma aún más poderosa: un artefacto llamado Gravestone.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -36,6 +36,6 @@ lot: E6B3
 ## Datos del autor (El Círculo de Bardos, L4590)
 
 - **Arquetipo:** Carlos B. García señaló que se inspiró en el concepto del *tío Scrooge* (un genio que levantó una fortuna inmensa).
-- **Vínculo con *Alias Nul Del Feil*:** rescató cuando era joven a *Alias Nul Del Feil* —una *Sylvain* («elfa oscura») no maga erudita en objetos mágicos y leyendas— y la crio; ella se considera parte de la familia Graves, fue niñera de *Gillian* y la familia ha velado por ella durante un siglo.
+- **Vínculo con *Alias Nul Del Feil*:** rescató cuando era joven a *Alias Nul Del Feil* —una *[[cultura-sylvain|Sylvain]]* («elfa oscura») no maga erudita en objetos mágicos y leyendas— y la crio; ella se considera parte de la familia Graves, fue niñera de *Gillian* y la familia ha velado por ella durante un siglo.
 
 Consulta [[empresas-providence|Empresas Providence]] y [[arkangel|Arkángel]].

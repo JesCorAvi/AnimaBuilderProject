@@ -33,7 +33,7 @@ lot: E2D
 
 ## Arquitectura en cuatro niveles y sociedad
 
-Levantada tras La Barrera sobre las ruinas *Sylvain* de *Chronia* (>500 km² amurallados en un pantano tóxico, rodeada por una foresta de lluvia perpetua que marca La Barrera), **Neo Chronia** funciona como una ciudad-torre vertical comunicada únicamente por **tres grandes ascensores** (bajar al Subsuelo es libre; subir al 1.º o 2.º Piso exige permiso de noble o Ministro) (*Gaïa Vol. II*, pp. 160–162):
+Levantada tras [[cosmologia-y-la-vigilia|La Barrera]] sobre las ruinas *[[cultura-sylvain|Sylvain]]* de *Chronia* (>500 km² amurallados en un pantano tóxico, rodeada por una foresta de lluvia perpetua que marca La Barrera), **Neo Chronia** funciona como una ciudad-torre vertical comunicada únicamente por **tres grandes ascensores** (bajar al Subsuelo es libre; subir al 1.º o 2.º Piso exige permiso de noble o Ministro) (*Gaïa Vol. II*, pp. 160–162):
 
 | Nivel | Población / función |
 | --- | --- |
@@ -46,7 +46,7 @@ No existe odio racial. La nobleza (antes individuos con dones especiales, hoy he
 
 ## Gobierno, El Sistema y religión
 
-Los **Trece Ministros** (electos democráticamente al formarse el Interregno) prolongan sus vidas y poderes mediante **implantes** conectados a **El Sistema**. En orden decreciente de importancia son: *Ciudad, Espíritu, Justicia, Social, Alimentación, Defensa, Salud, Ciencia, Ocultismo, Industria, Economía, Festividades* y *Educación* (con rivalidades internas ocultas).
+Los **Trece Ministros** (electos democráticamente al formarse el [[eurakia-y-los-interregnos|Interregno]]) prolongan sus vidas y poderes mediante **implantes** conectados a **El Sistema**. En orden decreciente de importancia son: *Ciudad, Espíritu, Justicia, Social, Alimentación, Defensa, Salud, Ciencia, Ocultismo, Industria, Economía, Festividades* y *Educación* (con rivalidades internas ocultas).
 
 **El Sistema** (red proto-tecnomágica creada por las mejores mentes iniciales) produce comida procesada (de pago; la natural es un lujo extremo), medicinas, energía y depura agua pantanosa. Sus escapes provocan anomalías ocultadas por agentes del *Ministro de Espíritu* (líder oficial simultáneo de todas las religiones, incluso antagónicas) y han vuelto tóxico y agresivo el pantano exterior.
 
@@ -58,7 +58,7 @@ Los **Trece Ministros** (electos democráticamente al formarse el Interregno) pr
 :::callout{variant="aviso"}
 **Solo Director de Juego — Remiel y la droga *Neah***
 
-• **[[remiel|Remiel]] (*Lady Rushaldia Salazar*):** la diosa elemental caída de la *Cofradía de Rah* vive oculta como noble excéntrica e influyente del Primer Piso, investigando desde sus laboratorios exteriores cómo cruzar La Barrera para reencontrar al hombre que amaba.
+• **[[remiel|Remiel]] (*Lady Rushaldia Salazar*):** la diosa elemental caída de la *[[la-cofradia|Cofradía de Rah]]* vive oculta como noble excéntrica e influyente del Primer Piso, investigando desde sus laboratorios exteriores cómo cruzar La Barrera para reencontrar al hombre que amaba.
 
 • **Neah:** droga obtenida filtrando residuos de *El Sistema* (alucinaciones, euforia y poderes sobrenaturales temporales). La comercializan bandas criminales sin saber que detrás está el **Ministerio de Justicia**, buscando fabricar supersoldados obedientes.
 :::

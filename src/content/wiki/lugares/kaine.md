@@ -25,7 +25,7 @@ status: revisado
 lot: E5F1
 ---
 
-**Kaine** (*Metrópolis, `980.000+` habitantes*) es la capital de [[togarini|Togarini]] y está ampliamente considerada la **segunda ciudad más importante del antiguo Imperio**, única rival de [[arkangel|Arkángel]] en belleza y escala (*Gaïa Vol. I*, p. 94). Sus orígenes se remontan a la unificación regional de la **[[orden-de-yehudah|Orden de Yehudah]]**; tras caer y reconstruirse repetidas veces, alcanzó su esplendor con el Sacro Santo Imperio.
+**Kaine** (*Metrópolis, `980.000+` habitantes*) es la capital de [[togarini|Togarini]] y está ampliamente considerada la **segunda ciudad más importante del antiguo Imperio**, única rival de [[arkangel|Arkángel]] en belleza y escala (*Gaïa Vol. I*, p. 94). Sus orígenes se remontan a la unificación regional de la **[[orden-de-yehudah|Orden de Yehudah]]**; tras caer y reconstruirse repetidas veces, alcanzó su esplendor con el [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio]].
 
 ## Geografía, urbanismo y modernidades
 - **Meseta defensiva:** asentada sobre una amplia meseta que ofrece protección natural frente a asedios.
@@ -34,7 +34,7 @@ lot: E5F1
 - **Servicios modernos:** adaptados de Arkángel, incluyen **alumbrado**, **alcantarillado**, **depósitos de agua potable** y transporte público mediante **líneas de vagones** (enormes carruajes tirados por caballos sobre carriles metálicos).
 
 ## Gobierno
-Su señor titular es el Arconte Supremo **Matthew Gaul**; durante sus largas ausencias gobierna el **Árbitro Raimi** (*Hechicero Nv 9, ♂*), mientras familias nobles rivales administran las distintas barriadas.
+Su señor titular es el Arconte Supremo **Matthew Gaul**; durante sus largas ausencias gobierna el **[[arbitro-raimi|Árbitro Raimi]]** (*Hechicero Nv 9, ♂*), mientras familias nobles rivales administran las distintas barriadas.
 
 ## Poderes en la sombra
 :::callout{variant="aviso" title="Solo Director de Juego"}

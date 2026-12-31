@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-Los **Anillos o Dones de Rafael** son misteriosos aros de madera de origen desconocido asociados a la Beryl de la naturaleza (*Prometheus Exxet*, p. 46).
+Los **Anillos o Dones de [[rafael|Rafael]]** son misteriosos aros de madera de origen desconocido asociados a la Beryl de la naturaleza (*Prometheus Exxet*, p. 46).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `2.500 MO` (`B`, bajo encargo).

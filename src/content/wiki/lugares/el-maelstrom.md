@@ -32,5 +32,5 @@ Más que un mito, **El Maëlstrom** es la pesadilla de los marinos septentrional
 Lo preceden tormentas que tiñen de rojo el cielo —«los [[credo-aityr|Aityr]] deben de estar luchando», dicen los norteños— y extraños fuegos fatuos. Los marineros rezan una oración cada vez que avistan miles de astillas flotando en el agua; los supuestos relatos de capitanes que sobrevivieron tras acercarse son meras invenciones.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-El fenómeno nace de un **vórtice en la Barrera** y las correcciones que esta ejerce sobre la realidad. En ocasiones los barcos atrapados y parte de sus tripulantes son arrastrados a través del pasaje: este no lleva al infierno, sino a [[heinlein|Heinlein]], uno de los **Interregnos**.
+El fenómeno nace de un **vórtice en la Barrera** y las correcciones que esta ejerce sobre la realidad. En ocasiones los barcos atrapados y parte de sus tripulantes son arrastrados a través del pasaje: este no lleva al infierno, sino a [[heinlein|Heinlein]], uno de los **[[eurakia-y-los-interregnos|Interregnos]]**.
 :::

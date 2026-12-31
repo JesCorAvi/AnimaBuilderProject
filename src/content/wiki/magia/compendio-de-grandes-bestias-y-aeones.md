@@ -46,7 +46,7 @@ status: revisado
 lot: F5B
 ---
 
-Reglas generales de pactos, *Pandora* (`Tabla 11`) y erratas en **[[invocaciones-y-arcanos|Invocaciones, Arcanos y Pandora]]**.
+Reglas generales de pactos, *[[prision-de-pandora|Pandora]]* (`Tabla 11`) y erratas en **[[invocaciones-y-arcanos|Invocaciones, Arcanos y Pandora]]**.
 
 ## Poderes Menores (Arcana Exxet, pp. 59–61)
 
@@ -76,7 +76,7 @@ Reglas generales de pactos, *Pandora* (`Tabla 11`) y erratas en **[[invocaciones
 - **Dif. `260` · Zeón `400` · Activa · `1 h` c/`+10`:** crea un arma **`+10`** de **Luz** con **doble daño** vs malvados/impíos.
 
 ### Lix Tetrax
-- **Pacto:** liberar de un cautiverio injusto a alguien elegido por ella. **Apariencia:** mujer Sylvain alada.
+- **Pacto:** liberar de un cautiverio injusto a alguien elegido por ella. **Apariencia:** mujer [[cultura-sylvain|Sylvain]] alada.
 - **Dif. `180` · Zeón `200` · Pasiva · `1 as.` por pto:** concede alas con **Vuelo natural `12`**.
 
 ### Garuda, Alas de Fuego
@@ -183,7 +183,7 @@ Un invocador **no puede pactar con dos Bestias Cardinales distintas** (salvo *Ki
 
 ### Kirin, El Centro
 - **Pacto:** haber cumplido los requisitos de las cuatro Bestias Cardinales (*CW3* p. 2: no exige haber firmado sus pactos).
-- **Feng Shui** (`440 / 1.000 · Activa`): invoca cualquier poder de las otras cuatro Bestias Cardinales usando el resultado de *Feng Shui*.
+- **[[shivat|Feng Shui]]** (`440 / 1.000 · Activa`): invoca cualquier poder de las otras cuatro Bestias Cardinales usando el resultado de *Feng Shui*.
 
 ## Entidades Especiales (Arcana Exxet, p. 71)
 
@@ -199,7 +199,7 @@ Un invocador **no puede pactar con dos Bestias Cardinales distintas** (salvo *Ki
 ## Entidades de suplementos (LQC y Dramatis Personae Vol. 2)
 
 ### Rudraskha, Aeon de las Tormentas (LQC pp. 140–143)
-- **Pacto:** alcanzar el Templo de las Tormentas (*Rudra Sampradaya*, en Baho) donde descansa como *Durmiente* y probar su valía. **Apariencia:** titánico dragón metálico de cuatro alas rodeado de tormentas.
+- **Pacto:** alcanzar el [[baho|Templo de las Tormentas]] (*Rudra Sampradaya*, en Baho) donde descansa como *Durmiente* y probar su valía. **Apariencia:** titánico dragón metálico de cuatro alas rodeado de tormentas.
 - **Void Nova** (`Dif. 280 · Zeón 450 · HA 250 · Activa · +1 turno c/+20`): cúpula eléctrica estática de **`50 m` radio**, **`DB 120` (`ELE`, daña energía)**; se repite al inicio de cada asalto adicional. Invocador inmune.
 - **Exodus Void Nova** (`Dif. 380 · Zeón 800 · HA 320 · Activa · +1 turno c/+20`): cúpula eléctrica de **`200 m` radio**, **`DB 220` (`ELE`, daña energía)**; invocador inmune (e inmune a electricidad mientras dure).
 

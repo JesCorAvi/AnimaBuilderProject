@@ -35,8 +35,8 @@ La **cultura Daimah** comparte profundas raíces con la civilización oriental d
 ## Ramas culturales
 | Rama | Rasgo distintivo |
 | --- | --- |
-| **Kuon Teikoku** | Ciudadanos de primera categoría durante casi diez mil años en el imperio de los Kami. |
+| **Kuon [[hymnos-sacra|Teikoku]]** | Ciudadanos de primera categoría durante casi diez mil años en el imperio de los Kami. |
 | **Tabiito** | Escisión milenaria de ciudades independientes erigidas en nexos espirituales y regidas por líderes del Culto a las Estaciones. |
-| **Kishin** | Pequeño país beligerante aliado a las Naciones Feéricas y devoto de la Beryl [[rafael|Rafael]]. |
+| **Kishin** | Pequeño país beligerante aliado a las [[cultura-sylvain|Naciones Feéricas]] y devoto de la Beryl [[rafael|Rafael]]. |
 
 Véase [[kitsune-yuki|Kitsune-Yuki]] y [[razas-y-nephilim|Razas y Nephilim]].

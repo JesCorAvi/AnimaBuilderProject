@@ -24,7 +24,7 @@ status: revisado
 lot: E5B
 ---
 
-Las **Arenas del Tiempo** consisten en un pequeño reloj de arena cuya verdadera esencia reside en los escasos gramos de arena robados por un ocultista del descomunal reloj de la **Ciudadela Olvidada**, vinculados al dios muerto **Ulrioka Yama** (*Prometheus Exxet*, p. 65). En la actualidad pertenece a **Alystaire Fardelys**, hermana del dirigente de [[gabriel|Gabriel]].
+Las **Arenas del Tiempo** consisten en un pequeño reloj de arena cuya verdadera esencia reside en los escasos gramos de arena robados por un ocultista del descomunal reloj de la **Ciudadela Olvidada**, vinculados al dios muerto **[[fe-aramense|Ulrioka Yama]]** (*Prometheus Exxet*, p. 65). En la actualidad pertenece a **[[alystaire-fardelys|Alystaire Fardelys]]**, hermana del dirigente de [[gabriel|Gabriel]].
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `3` · **Fábula:** `240 / 280 / 320`.

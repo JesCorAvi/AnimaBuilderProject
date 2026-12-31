@@ -25,7 +25,7 @@ status: revisado
 lot: G7D
 ---
 
-**Hirsch** es un pequeño pueblo de [[lucrecio|Lucrecio]] (**2.200+ habitantes**) levantado sobre la ladera de una gran colina en las **Llanuras de Fuchs**, con pronunciados desniveles entre sus viviendas. Actualmente se encuentra en reconstrucción tras resultar gravemente incendiado por un choque reciente entre un grupo de **Altos Inquisidores** y el **Cónclave**.
+**Hirsch** es un pequeño pueblo de [[lucrecio|Lucrecio]] (**2.200+ habitantes**) levantado sobre la ladera de una gran colina en las **Llanuras de Fuchs**, con pronunciados desniveles entre sus viviendas. Actualmente se encuentra en reconstrucción tras resultar gravemente incendiado por un choque reciente entre un grupo de **[[la-inquisicion|Altos Inquisidores]]** y el **Cónclave**.
 
 ## La mansión de la colina
 

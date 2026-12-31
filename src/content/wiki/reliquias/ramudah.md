@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Ramudah** es un átlatl antiguo de Itxi grabado con runas mágicas, asociado a la leyenda de Quezcatli y encantado mucho después de su muerte (*Prometheus Exxet*, p. 43). Se supone oculto en alguna tribu del principado.
+**Ramudah** es un átlatl antiguo de Itxi grabado con runas mágicas, asociado a la leyenda de [[quezcatli|Quezcatli]] y encantado mucho después de su muerte (*Prometheus Exxet*, p. 43). Se supone oculto en alguna tribu del principado.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Tipo | Enter. / Rot. / Pres. |

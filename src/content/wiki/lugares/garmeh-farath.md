@@ -25,7 +25,7 @@ status: revisado
 lot: E6A3
 ---
 
-**Garmeh Farath** (*Metrópolis, `567.000+` habitantes*) es la gran potencia del sur de [[kushistan|Kushistán]], feudo del joven y ambicioso **Sultán Hakim al Farath** (*Guerrero acróbata Nv 4, ♂*), quien aspira a convertirse en señor supremo del país (*Gaïa Vol. I*, p. 179).
+**Garmeh Farath** (*Metrópolis, `567.000+` habitantes*) es la gran potencia del sur de [[kushistan|Kushistán]], feudo del joven y ambicioso **[[sultan-hakim-al-farath|Sultán Hakim al Farath]]** (*Guerrero acróbata Nv 4, ♂*), quien aspira a convertirse en señor supremo del país (*Gaïa Vol. I*, p. 179).
 
 ## Arquitectura, fe y esclavitud
 

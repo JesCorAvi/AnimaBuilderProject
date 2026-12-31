@@ -30,7 +30,7 @@ Sin ser la capital, el **Puerto de Tibas** es la urbe más poblada de [[dwanholf
 
 ## Los Cuatro Señores
 
-Gobierna la ciudad un consejo de familias nobles y burguesas que conserva el poder dominando los bajos fondos y apoyándose en [[sol-negro|Sol Negro]]. Los **Cuatro Señores** actuales son los **Von Malakai**, los **barones de Somer**, los **señores de Raveola** y el **Marqués de Radfest**. Su potencia económica los convierte en los principales impulsores de la independencia de [[dwanholf|Dwänholf]], tratando de extender su influencia a otras urbes.
+Gobierna la ciudad un consejo de familias nobles y burguesas que conserva el poder dominando los bajos fondos y apoyándose en [[sol-negro|Sol Negro]]. Los **Cuatro Señores** actuales son los **Von [[malakai|Malakai]]**, los **barones de Somer**, los **señores de Raveola** y el **Marqués de Radfest**. Su potencia económica los convierte en los principales impulsores de la independencia de [[dwanholf|Dwänholf]], tratando de extender su influencia a otras urbes.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 [[samael|Samael]] mantiene una presencia notable en Tibas —sobre todo agentes **d'anjayni**— que influyen discretamente en la mayoría de los tratos de los bajos fondos.

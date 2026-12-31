@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-**Gnome Ares** fue el hacha del último gran señor de la guerra Jayán del Nuevo Continente, forjada con metal de la espalda de un *Chthon* y bendecida por chamanes de la tierra (*Prometheus Exxet*, p. 40). Tras ser subastada en Phaion, fue robada y pasó por manos dispares.
+**Gnome Ares** fue el hacha del último gran señor de la guerra Jayán del [[eurakia-y-los-interregnos|Nuevo Continente]], forjada con metal de la espalda de un *[[chthon|Chthon]]* y bendecida por chamanes de la tierra (*Prometheus Exxet*, p. 40). Tras ser subastada en Phaion, fue robada y pasó por manos dispares.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Enter. / Rot. / Pres. |

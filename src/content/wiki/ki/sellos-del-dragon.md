@@ -53,7 +53,7 @@ lot: R9A
 
 ## Funcionamiento de los sellos y las cinco Puertas
 
-Exclusivo del Legado *Sangre de El Dragón* (ver [[ventajas-desventajas-y-legados|Legados de Sangre]]). Puede combinarse con Técnicas de Ki y con cualquier Ars Magnus que **no** sea otra transformación física:
+Exclusivo del Legado *Sangre de El Dragón* (ver [[ventajas-desventajas-y-legados|Legados de Sangre]]). Puede combinarse con Técnicas de Ki y con cualquier Ars [[iglesia-de-abel|Magnus]] que **no** sea otra transformación física:
 
 - **Coste y apertura:** pagar `20 PD`, `50 CM` base y cada sello en orden. En combate se abren hasta **`2` sellos por asalto**, concediendo `+5` a Toda Acción y Turno por sello (`1 Ki/asalto` por sello abierto).
 - **Cuarta Puerta (8.º sello):** exige estar por debajo de la **mitad de PV totales** (si se fuerza con más vida, se pierde la diferencia automáticamente) e impide curarse por encima de ese umbral mientras esté activa. Sustituye extremidades amputadas con energía y otorga *Vuelo* usando **`POD`**.

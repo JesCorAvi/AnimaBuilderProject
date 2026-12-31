@@ -25,14 +25,14 @@ status: revisado
 lot: G3
 ---
 
-Aunque existen muchos más nobles en [[ygdramar|Ygdramar]], **veintitrés casas feudales principales** controlan los territorios clave del país (*Gaïa Vol. II*, pp. 58–59). El gobierno tradicional recae en **La Trinidad** (*Veritas*, *Amsberg* y *Varnhagen*), actualmente fracturada por la guerra declarada por el *Rey Negro Stravos Veritas*.
+Aunque existen muchos más nobles en [[ygdramar|Ygdramar]], **veintitrés casas feudales principales** controlan los territorios clave del país (*Gaïa Vol. II*, pp. 58–59). El gobierno tradicional recae en **La Trinidad** (*[[veritas|Veritas]]*, *Amsberg* y *Varnhagen*), actualmente fracturada por la guerra declarada por el *[[stravos-veritas|Rey Negro]] Stravos Veritas*.
 
 ## Las 23 Casas Principales
 
 | Casa | Rango / Bando | Símbolo | Líder y rasgos clave |
 | --- | --- | --- | --- |
 | **Veritas** | Mayor (*Trinidad*) | Lobo blanco | La más poderosa y militarizada; riqueza en minas de gemas y comercio de armas. **Stravos Veritas** (*Rey Negro*) inició la guerra usando la muerte de un hijo como excusa. |
-| **Amsberg** | Mayor (*Trinidad*) | Espada enjoyada | Potente ejército, tradición, honor y justicia. **Tyr Amsberg** (*Rey Anciano*) lidera la resistencia contra Veritas; sus hijos (*«príncipes gemelos»*) comandan en batalla. |
+| **Amsberg** | Mayor (*Trinidad*) | Espada enjoyada | Potente ejército, tradición, honor y justicia. **[[tyr-amsberg|Tyr Amsberg]]** (*Rey Anciano*) lidera la resistencia contra Veritas; sus hijos (*«príncipes gemelos»*) comandan en batalla. |
 | **Varnhagen** | Mayor (*Trinidad*) | Sol | Antiguos tradicionalistas ahora volcados a modernizar el país con ideas del Viejo Continente; genios estratégicos liderados por **Emilian Varnhagen**. Opositores encubiertos de Veritas. |
 | **Hohenstaufen** | Menor (*Veritas*) | Árbol | Forzada a unirse a Veritas tras el asesinato del anterior duque y las amenazas contra su hijo. |
 | **Seinsheim** | Intermedia (*Neutral*) | Fauces de bestia | «Los demonios de Ygdramar»; tiranos crueles en *El Hueco* con ejecuciones diarias. Esperan el desgaste mutuo de las grandes casas. |

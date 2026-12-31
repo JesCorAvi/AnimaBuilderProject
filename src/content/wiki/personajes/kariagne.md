@@ -31,11 +31,11 @@ status: revisado
 lot: E6B2
 ---
 
-**Kariagne** (*Tecnicista Nv 10, ♂*) es uno de los diez [[arbitros-de-azur|Árbitros de Azur]] y, junto al asesino *D'Anjayni* **Aizen** (*Asesino Nv 10, ♂*), forma la pareja conocida como **«Las Manos de Gaul»**, escolta habitual de [[matthew-gaul|Matthew Gaul]] (*Gaïa Vol. I*, p. 90).
+**Kariagne** (*Tecnicista Nv 10, ♂*) es uno de los diez [[arbitros-de-azur|Árbitros de Azur]] y, junto al asesino *[[cultura-danjayni|D'Anjayni]]* **[[aizen|Aizen]]** (*Asesino Nv 10, ♂*), forma la pareja conocida como **«Las Manos de Gaul»**, escolta habitual de [[matthew-gaul|Matthew Gaul]] (*Gaïa Vol. I*, p. 90).
 
 ## Perfil oficial
 
 - **«El Cazador» (*El Círculo de Bardos*, L1178–L1180):** es un maestro ocultista absolutamente leal a Gaul. Su gran afición consiste en coleccionar artefactos y utilizarlos para **cazar criaturas sobrenaturales con cuyos restos fabrica nuevos artefactos**.
-- **Nota humorística del autor:** ante una broma de los lectores en *El Círculo de Bardos* (L4840) sobre el guiño de las armaduras de *Hringham* y Kariagne a *Sailor Moon*, Carlos B. García respondió afirmativamente en tono distendido.
+- **Nota humorística del autor:** ante una broma de los lectores en *El Círculo de Bardos* (L4840) sobre el guiño de las armaduras de *[[hringham|Hringham]]* y Kariagne a *Sailor Moon*, Carlos B. García respondió afirmativamente en tono distendido.
 
 Consulta [[arbitros-de-azur|Árbitros de Azur]] y [[matthew-gaul|Matthew Gaul]].

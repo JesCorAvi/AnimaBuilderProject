@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Gae Bolg**, *la lanza que precede la muerte*, fue tallada en la columna vertebral de una Gran Bestia imbuida del mundo espiritual hace algo más de dos milenios (*Prometheus Exxet*, p. 103). Actualmente pertenece a una descendiente de los Lim Sidhe al servicio de la Niña Emperatriz Elisabetta.
+**Gae Bolg**, *la lanza que precede la muerte*, fue tallada en la columna vertebral de una Gran Bestia imbuida del mundo espiritual hace algo más de dos milenios (*Prometheus Exxet*, p. 103). Actualmente pertenece a una descendiente de los [[lillium|Lim Sidhe]] al servicio de la [[anna-never|Niña Emperatriz]] Elisabetta.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |
@@ -35,7 +35,7 @@ lot: E5D1
 - **Nivel de Poder:** `4` · **Fábula:** `80 / 180 / 240` · **Vinculación:** necesidad, deseo de vencer y de obtener mayor poder.
 - **Calidad:** lanza **`+15`**, daña energía.
 - **Atraviesacorazones:** apuntar al **corazón** solo aplica **`-10`**.
-- **Incapaz de Errar** *(Noción 2)*: cuando el defensor supera su tirada (no en ataques múltiples, maniobras, técnicas ni Ars Magnus), sustituye la `HA` por un **resultado final de `320`** reduciendo el daño a la **mitad**.
+- **Incapaz de Errar** *(Noción 2)*: cuando el defensor supera su tirada (no en ataques múltiples, maniobras, técnicas ni [[ars-magnus|Ars Magnus]]), sustituye la `HA` por un **resultado final de `320`** reduciendo el daño a la **mitad**.
 - **Celthar Lúin** *(Noción 3)*: lanzada hasta **`250 m + bono FUE`**, gana **`+50 HA` y `+50 Daño`**, golpea a **todo ser en la línea** e **ignora toda armadura**.
 
 Véase [[asclepios|Las Trece Armas de Leyenda]].

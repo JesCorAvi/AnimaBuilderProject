@@ -29,8 +29,8 @@ lot: E6A1
 
 ## La fiesta eterna
 
-- **Potencia de la Era del Caos:** hace más de `5.000` años fue una gran metrópolis mágica erigida sobre **uno de los diecisiete nodos de magia**, habitada por archimagos y visitada por avatares divinos.
-- **El ritual de *Ulrioka Yama*:** temiendo que sus días de esplendor terminaran, sellaron la ciudad bajo una inmensa **cúpula de metal oscuro** que simula un cielo estrellado, tallaron una **estatua de cristal** por ciudadano vestida de gala y consumieron casi todo el poder del nodo para atrapar parte de la esencia de **Ulrioka Yama** (dios del tiempo y la muerte) dentro de un **enorme reloj de arena**. Sus almas quedaron suspendidas entre vida y muerte, celebrando una fiesta eterna.
+- **Potencia de la [[historia-y-cronologia-de-gaia|Era del Caos]]:** hace más de `5.000` años fue una gran metrópolis mágica erigida sobre **uno de los diecisiete nodos de magia**, habitada por archimagos y visitada por avatares divinos.
+- **El ritual de *[[fe-aramense|Ulrioka Yama]]*:** temiendo que sus días de esplendor terminaran, sellaron la ciudad bajo una inmensa **cúpula de metal oscuro** que simula un cielo estrellado, tallaron una **estatua de cristal** por ciudadano vestida de gala y consumieron casi todo el poder del nodo para atrapar parte de la esencia de **Ulrioka Yama** (dios del tiempo y la muerte) dentro de un **enorme reloj de arena**. Sus almas quedaron suspendidas entre vida y muerte, celebrando una fiesta eterna.
 
 ## Acceso, tesoros y peligros
 

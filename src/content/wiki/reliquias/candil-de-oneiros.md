@@ -31,7 +31,7 @@ Los **Candiles de Oneiros** son lámparas de aceite confeccionadas necesariament
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1+` · **Fábula:** `80 / 120 / 140` · **Sol Negro:** `1.200 MO` (`B`, bajo encargo).
-- **Candil de los Sueños:** todos los durmientes alcanzados por su luz comparten un único sueño (el del primero en dormirse, salvo que una Presencia muy superior absorba a los demás).
+- **Candil de los [[cosmologia-y-la-vigilia|Sueños]]:** todos los durmientes alcanzados por su luz comparten un único sueño (el del primero en dormirse, salvo que una Presencia muy superior absorba a los demás).
 - **Vínculo:** el efecto cesa en el instante en que la llama se apaga, devolviendo a cada soñador a su sueño individual.
 - **Observador** *(Ritual)*: dormir en contacto con el candil permite llevarlo al sueño; mientras se empuña allí, el portador es **invisible**, inmune e incapaz de influir en el sueño. Apagar la llama dentro del sueño la apaga también en el plano real.
 

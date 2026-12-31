@@ -34,8 +34,8 @@ Los **Ginnungaus** (*«Devoradores Abismales»*) son horrores informes de carne,
 
 ## Origen mítico y hábitat
 
-- **Tres teorías compatibles:** el [[credo-aityr|Credo Aityr]] los hace nacer del pecado de *Jera* al robar sangre de un gigante para engendrar a las *Tres Bestias*; los *Duk'zarist* los vinculan con *Zemial* (y en menor medida *Edamiel*); *Sylvain* y *Devas* los consideraban **fetos de *Aeones*** incapaces de alcanzar un concepto. El manual sugiere que quizá las tres teorías sean ciertas a la vez.
-- **Letargo y sangre:** prefieren regiones frías (como la *Cordillera de los Hielos Eternos*), aunque existen por toda *Gaïa* y *La Vigilia*. Suelen dormir en grutas y ruinas sin identidad ni meta salvo devorar y volver a dormir —pero perciben al instante **la más mínima gota de sangre** cercana—. [[balthassar|Balthassar]] conserva uno entre sus criaturas atadas.
+- **Tres teorías compatibles:** el [[credo-aityr|Credo Aityr]] los hace nacer del pecado de *Jera* al robar sangre de un gigante para engendrar a las *Tres Bestias*; los *[[cultura-dukzarist|Duk'zarist]]* los vinculan con *[[zemial|Zemial]]* (y en menor medida *[[edamiel|Edamiel]]*); *[[cultura-sylvain|Sylvain]]* y *Devas* los consideraban **fetos de *[[arium|Aeones]]*** incapaces de alcanzar un concepto. El manual sugiere que quizá las tres teorías sean ciertas a la vez.
+- **Letargo y sangre:** prefieren regiones frías (como la *Cordillera de los Hielos Eternos*), aunque existen por toda *Gaïa* y *[[cosmologia-y-la-vigilia|La Vigilia]]*. Suelen dormir en grutas y ruinas sin identidad ni meta salvo devorar y volver a dormir —pero perciben al instante **la más mínima gota de sangre** cercana—. [[balthassar|Balthassar]] conserva uno entre sus criaturas atadas.
 
 ## Modus Operandi y rasgos clave
 

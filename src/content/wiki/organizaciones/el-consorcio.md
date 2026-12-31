@@ -27,7 +27,7 @@ lot: E3B
 
 ## Propósito y orígenes
 
-**El Consorcio** opera en absoluto anonimato desde hace más de seis siglos para **proteger el equilibrio económico de Gaïa** frente a abusos sobrenaturales (*Gaïa Vol. I*, pp. 267–268). Antes de la Máquina de Rah los gobiernos sellaban mágicamente moneda y mercancías; al perderse ese control, la magia y la psiónica pasaron a amenazar el mercado global.
+**El Consorcio** opera en absoluto anonimato desde hace más de seis siglos para **proteger el equilibrio económico de Gaïa** frente a abusos sobrenaturales (*Gaïa Vol. I*, pp. 267–268). Antes de la [[maquina-de-rah|Máquina de Rah]] los gobiernos sellaban mágicamente moneda y mercancías; al perderse ese control, la magia y la psiónica pasaron a amenazar el mercado global.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Fue creado originalmente como división de [[imperium|Imperium]] y desligado al poco tiempo para respetar *El Pacto*. Aunque muchos miembros ignoran su origen, **agentes de Imperium siguen integrando la cúpula directiva** y proveen acceso a tecnomagia de primer orden (*Gaïa Vol. I*, p. 268).
@@ -40,7 +40,7 @@ Fue creado originalmente como división de [[imperium|Imperium]] y desligado al 
 | Ganarse la vida como mercenario sobrenatural o engañar a un posadero con una ilusión | **No** |
 | Crear una mansión aislada para uso propio | **No** |
 | Traficar con artefactos ya existentes (caso de **[[sol-negro|Sol Negro]]**) | **No** |
-| **Fabricar** dinero, oro o gemas (llegaron a frenar a la **Alianza Azur** y **[[samael|Samael]]**) o alterar un mercado a gran escala con ánimo de lucro (p. ej. crear mansiones para vender) | **Sí** |
+| **Fabricar** dinero, oro o gemas (llegaron a frenar a la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]** y **[[samael|Samael]]**) o alterar un mercado a gran escala con ánimo de lucro (p. ej. crear mansiones para vender) | **Sí** |
 
 ## Los «hombres de las gabardinas» y Los Arregladores
 

@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Mournehäven**, la *mordedora de hielo*, es la legendaria espada bastarda de cristal y electra entregada al Rey de los Héroes **Holst** por su madre adoptiva Melkiren (*Prometheus Exxet*, p. 44). Aunque extraordinaria, su fama supera con creces sus poderes reales.
+**Mournehäven**, la *mordedora de hielo*, es la legendaria espada bastarda de cristal y electra entregada al [[holst|Rey de los Héroes]] **Holst** por su madre adoptiva Melkiren (*Prometheus Exxet*, p. 44). Aunque extraordinaria, su fama supera con creces sus poderes reales.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Enter. / Rot. / Pres. |

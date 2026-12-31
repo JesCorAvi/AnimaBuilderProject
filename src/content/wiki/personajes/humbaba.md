@@ -34,7 +34,7 @@ Los **Humbabas** son enormes tótems guardianes de granito (`3–5 m`) venerados
 
 ## Función y estado actual
 
-Aunque en el pasado algunos acompañaron a sus tribus como campeones de guerra, su labor principal fue siempre custodiar **templos, cementerios y enclaves sagrados**: permanecen inmóviles y en silencio hasta que alguien profana el lugar o daña a descendientes de su pueblo, momento en que se alzan sin advertencia para aplastarlo. Extinguida la cultura *jayán*, apenas sobreviven unos pocos en las llanuras del Nuevo Continente y las selvas de [[nanwe|Nanwe]].
+Aunque en el pasado algunos acompañaron a sus tribus como campeones de guerra, su labor principal fue siempre custodiar **templos, cementerios y enclaves sagrados**: permanecen inmóviles y en silencio hasta que alguien profana el lugar o daña a descendientes de su pueblo, momento en que se alzan sin advertencia para aplastarlo. Extinguida la cultura *jayán*, apenas sobreviven unos pocos en las llanuras del [[eurakia-y-los-interregnos|Nuevo Continente]] y las selvas de [[nanwe|Nanwe]].
 
 ## Modus Operandi y rasgos clave
 

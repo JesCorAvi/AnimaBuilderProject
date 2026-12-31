@@ -72,7 +72,7 @@ Esta entrada indexa los **67 objetos mágicos menores e intermedios** recogidos 
 | [[gema-de-la-manana|Gema de la Mañana]] | `2+` | `140/240/320` | Brazal `+10`, disparo `4 Ki`, escudo `250` | `32.000 MO` (`NA`) |
 | [[brazal-del-dragon|Brazal del Dragón]] | `2` | `240/280/320` | Inmune 10 int. Fuego; cono `20 m` `DB 80` | `6.000 MO` (`B`) |
 | [[duman|Duman]] | `2+` | `240/280/320` · Pres `125` | Lanza `+10`, bruma `30 m`, intangibilidad | `24.000 MO` (`NA`) |
-| [[nihilims|Nihilims]] | `2` | `240/280/320` | Armas `+10` energía de Oscuridad (Jaeger) | `8.000 MO` (`B`) |
+| [[nihilims|Nihilims]] | `2` | `240/280/320` | Armas `+10` energía de Oscuridad ([[les-jaeger|Jaeger]]) | `8.000 MO` (`B`) |
 | [[macahuitl|Macahuitl]] | `2` | `120/140/180` · Pres `65` | Maza `+5`, energía, críticos de Fuego | `2.500 MO` (`NA`) |
 | [[ramudah|Ramudah]] | `2` | `120/140/180` · Pres `60` | Átlatl `+5`, `+4 FUE` alc., `+40 DB` disparo | `2.200 MO` (`NA`) |
 | [[taiyonotsuki|Taiyonotsuki]] | `2` | `140/180/240` | Vaina: tras 5 as., desenvaine `+15` ENE | `1.800 MO` (`B`) |

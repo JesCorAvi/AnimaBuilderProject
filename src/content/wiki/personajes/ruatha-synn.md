@@ -35,7 +35,7 @@ status: revisado
 lot: F5A
 ---
 
-**Ruatha Synn** lideró a los *Lim Sidhe* contra la invasión de las grandes bestias y empuñó **[[mjolnir|Mjolnir]]** (*Arcana Exxet*, p. 82). Perdió ambas manos contra el dragón ancestral *Hatherell*, recibiendo a cambio dos manos de plata bendita de los grandes espíritus. Murió traicionado por la mujer a la que amaba: la hija de Hatherell disfrazada de humana.
+**Ruatha Synn** lideró a los *[[lillium|Lim Sidhe]]* contra la invasión de las grandes bestias y empuñó **[[mjolnir|Mjolnir]]** (*Arcana Exxet*, p. 82). Perdió ambas manos contra el dragón ancestral *Hatherell*, recibiendo a cambio dos manos de plata bendita de los grandes espíritus. Murió traicionado por la mujer a la que amaba: la hija de Hatherell disfrazada de humana.
 
 ## Modificadores de invocación y Llaves
 

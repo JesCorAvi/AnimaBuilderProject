@@ -100,7 +100,7 @@ Desde entonces gobierna promulgando leyes y edictos revolucionarios —escuchand
 
 Contra los consejos —y desesperación— de Kisidan y Tadeus, escapa en secreto para recorrer Gaïa y juzgar con sus propios ojos qué es justo (*DP*, p. 11; *Gaïa Vol. I*, p. 46). En sus andanzas ha compartido camino con compañeros tan dispares como **[[sylvia-ul-del-sylvanus|Sylvia Ul Del Sylvanus]]** y *Donoban Van Horsman*, e incluso se ha opuesto a abusos del propio Imperio.
 
-* **El impacto de Remo:** su breve visita a **[[remo|Remo]]** la horrorizó profundamente; comprende el odio local hacia Abel y considera injustificables las atrocidades allí cometidas. Esa experiencia es una de las razones principales por las que **rechaza abrir una guerra total contra la Alianza Azur**, convencida de que la gente ya ha sufrido demasiado (*DP*, p. 11).
+* **El impacto de Remo:** su breve visita a **[[remo|Remo]]** la horrorizó profundamente; comprende el odio local hacia Abel y considera injustificables las atrocidades allí cometidas. Esa experiencia es una de las razones principales por las que **rechaza abrir una guerra total contra la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]**, convencida de que la gente ya ha sufrido demasiado (*DP*, p. 11).
 * **Identidad flexible:** aunque le tiene cariño al alias *Anna Never*, no dudaría en adoptar otro nombre si necesitara seguir viajando en el anonimato.
 
 ## Personalidad, relaciones y papel cósmico

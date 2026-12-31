@@ -33,7 +33,7 @@ Los **Anillos de la Serpiente** pertenecieron a un culto clandestino de Estigia 
 - **Nivel de Poder:** `2` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `9.000 MO` (`B`, bajo encargo).
 - **Siseo** *(Ritual)*: permite comunicarse con cualquier reptil.
 - **Inmune a los Venenos:** inmunidad total a venenos de **nivel `80` o inferior**.
-- **Ojos de Serpiente** *(Noción de Uso 2)*: permite ver a través de cualquier serpiente a **`≤ 250 m`** (bloqueado por sellos sobrenaturales).
+- **Ojos de Serpiente** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: permite ver a través de cualquier serpiente a **`≤ 250 m`** (bloqueado por sellos sobrenaturales).
 - **Indetección:** **`+80` a resistencias** contra detección mágica o psíquica; **`-80` a Valoración Mágica** para detectar los poderes del anillo.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

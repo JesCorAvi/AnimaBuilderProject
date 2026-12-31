@@ -26,6 +26,6 @@ lot: G7B
 
 **Cordillera de Serra** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 169).
 
-Serra es una de las tres grandes cordilleras que dividen el centro de Argos.
+Serra es una de las tres grandes cordilleras que dividen el centro de [[argos|Argos]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

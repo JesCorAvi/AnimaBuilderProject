@@ -29,7 +29,7 @@ lot: G3
 
 ## Fachada pública
 
-Oficialmente son una sociedad filantrópica dedicada al estudio de las civilizaciones perdidas de la selva. Sostienen la tesis —cuestionada por la mayoría de académicos por falta de pruebas— de que en Itzi floreció una civilización con tecnología próxima a la de *Sólomon*, cuyos artefactos habrían servido para detener a los *Antiguos Dioses del Abismo* mucho antes que las naciones feéricas (*Gaïa Vol. II*, p. 91).
+Oficialmente son una sociedad filantrópica dedicada al estudio de las civilizaciones perdidas de la selva. Sostienen la tesis —cuestionada por la mayoría de académicos por falta de pruebas— de que en Itzi floreció una civilización con tecnología próxima a la de *[[solomon|Sólomon]]*, cuyos artefactos habrían servido para detener a los *Antiguos Dioses del Abismo* mucho antes que las naciones feéricas (*Gaïa Vol. II*, p. 91).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 En realidad sus miembros persiguen **estudiar y analizar a los Dioses Primigenios** para apropiarse de una ciencia sobrenatural incomparable. No los adoran como fanáticos (sus líderes comprenden que esas entidades no «recompensan» a nadie), sino que intentan observarlos a distancia segura: para lograrlo ayudan a cultistas auténticos, reactivan sistemas *Balzak* olvidados en la jungla y promueven el despertar de *semillas primigenias* y deidades menores. Disponen de numerosos artefactos primigenios y recientemente obtuvieron un **Triterpazerton** (*Gaïa Vol. II*, p. 91).

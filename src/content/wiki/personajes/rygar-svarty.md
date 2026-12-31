@@ -32,7 +32,7 @@ status: revisado
 lot: E6B2
 ---
 
-**Rygar Svarty** (*Tecnicista Nv 10, ♂*) es el actual **Rey de los Hielos**, señor de la ciudad de *Nornas* —donde gobierna desde la fortaleza de *Rapnos*— y el hombre más temido y admirado del Interregno de [[heinlein|Heinlein]] (*Gaïa Vol. II*, pp. 120, 124).
+**Rygar Svarty** (*Tecnicista Nv 10, ♂*) es el actual **Rey de los Hielos**, señor de la ciudad de *Nornas* —donde gobierna desde la fortaleza de *Rapnos*— y el hombre más temido y admirado del [[eurakia-y-los-interregnos|Interregno]] de [[heinlein|Heinlein]] (*Gaïa Vol. II*, pp. 120, 124).
 
 ## Del héroe a la corrupción
 

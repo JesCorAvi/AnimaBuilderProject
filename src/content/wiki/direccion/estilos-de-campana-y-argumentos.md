@@ -56,9 +56,9 @@ En *Gaïa* rara vez existen simples «aventureros» que salen de viaje sin motiv
 
 ## Las cinco semillas argumentales (Core p. 243)
 
-- **Desvelar la mentira:** un hallazgo fortuito lleva a investigar cultos, seres sobrenaturales o Poderes en la Sombra.
+- **Desvelar la mentira:** un hallazgo fortuito lleva a investigar cultos, seres sobrenaturales o [[organizaciones-secretas-de-gaia|Poderes en la Sombra]].
 - **En el lugar equivocado:** testigos de un acto prohibido o receptores de un artefacto que resulta ser la punta del iceberg.
-- **Detener un acontecimiento:** impedir a contrarreloj que una entidad escape de *La Vigilia* o que una facción asesine a un noble.
+- **Detener un acontecimiento:** impedir a contrarreloj que una entidad escape de *[[cosmologia-y-la-vigilia|La Vigilia]]* o que una facción asesine a un noble.
 - **Alguien te persigue:** supervivencia y búsqueda de causa/cura mientras la *Inquisición*, *Tol Rauko* o un ser vengativo acosan al grupo (más tenso con un peligro mortal con plazo).
 - **Nephilim:** visiones de vidas pasadas, búsqueda de una ciudad u objeto repetido en sueños o un antiguo asesino decidido a destruir el alma reencarnada.
 

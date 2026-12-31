@@ -28,6 +28,6 @@ lot: G6F
 
 **Theone Hellies** (*Novel Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 68).
 
-Lionise: El que empezó siendo un gremio menor de adiestradores de animales y cazadores ha crecido en los últimos tres siglos hasta convertirse en uno de los principales grupos de poder de Elcia.
+Lionise: El que empezó siendo un gremio menor de adiestradores de animales y cazadores ha crecido en los últimos tres siglos hasta convertirse en uno de los principales grupos de poder de [[elcia|Elcia]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -29,7 +29,7 @@ El **Triterparzerton** (*Triterpazerton*) es una estructura cristalina de geomet
 ## Propiedades y riesgos
 - **Nivel de Poder:** `4` · **Fábula:** `240 / 280 / 320`.
 - **Indestructible:** inmune a todo daño (quizá salvo **`Gnosis 40+`**).
-- **Potenciador** *(Noción 2)*: **`+20` a `ACT`, Potencial Psíquico y Proyección**.
+- **Potenciador** *(Noción 2)*: **`+20` a `ACT`, [[fundamentos-psiquicos|Potencial Psíquico]] y Proyección**.
 - **Ligado al Horror** *(Noción 1)*: **`+30` a Convocación** con criaturas primigenias.
 - **Visiones** *(Ritual)*: muestra tiempos y lugares remotos; con **Ocultismo `< 240`** las visiones son incoherentes y demenciales.
 - **Pesadillas Reales** *(Noción 3)*: materializa a menos de **`500 m`** (una por minuto, incluso involuntariamente) una **Abominación de nivel `6–10`**, inmune a convocación e incontrolable, pero **destruida al instante por la luz del sol**.

@@ -25,11 +25,11 @@ status: revisado
 lot: E6A3
 ---
 
-**Presta y Adlia, las Islas Gemelas** (*Islas grandes, `76.000+` habitantes*), son las islas más pobladas del Mar Interior (*Gaïa Vol. I*, p. 243). Fértiles y famosas por su cultivo y ganadería de animales exóticos (abastecen carnes selectas a la nobleza de Abel), están salpicadas de cientos de aldeas pequeñas y solo dos ciudades: el puerto de **Morín** (`26.000+` hab., en Presta) y la céntrica **Alanis** (`32.000+` hab., en Adlia).
+**Presta y Adlia, las Islas Gemelas** (*Islas grandes, `76.000+` habitantes*), son las islas más pobladas del [[el-mar-interior|Mar Interior]] (*Gaïa Vol. I*, p. 243). Fértiles y famosas por su cultivo y ganadería de animales exóticos (abastecen carnes selectas a la nobleza de Abel), están salpicadas de cientos de aldeas pequeñas y solo dos ciudades: el puerto de **Morín** (`26.000+` hab., en Presta) y la céntrica **Alanis** (`32.000+` hab., en Adlia).
 
 ## El Paseo Marino y la ruptura
 
 - **Puente monumental:** separadas por poco más de un kilómetro, las une el **Paseo Marino**, una obra maestra imperial de más de cincuenta años de construcción bajo la que navegan los barcos mercantes.
-- **Guerra comercial y *Logias Perdidas*:** una concesión exclusiva otorgada a Presta abrió una brecha en la última década. Se pactó una boda para reconciliarlas, pero el futuro conde de Adlia ridiculizó públicamente a su prometida, desencadenando hostilidades comerciales mutuas. Recientemente se hallaron **restos de *Logias Perdidas* en Presta** cuyo alcance el Imperio aún no logra determinar.
+- **Guerra comercial y *[[logias-perdidas|Logias Perdidas]]*:** una concesión exclusiva otorgada a Presta abrió una brecha en la última década. Se pactó una boda para reconciliarlas, pero el futuro conde de Adlia ridiculizó públicamente a su prometida, desencadenando hostilidades comerciales mutuas. Recientemente se hallaron **restos de *Logias Perdidas* en Presta** cuyo alcance el Imperio aún no logra determinar.
 
 Consulta [[abel|Abel]].

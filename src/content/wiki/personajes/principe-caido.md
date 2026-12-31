@@ -27,6 +27,6 @@ status: revisado
 lot: E6B1
 ---
 
-*«Príncipe Caído»*, *«Heredero de Ruinas»* y *«Soberano de los Traicionados»* son los títulos de **[[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]]** (*Warlock Nv 14, ♂, Sylvain*).
+*«Príncipe Caído»*, *«Heredero de Ruinas»* y *«Soberano de los Traicionados»* son los títulos de **[[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]]** (*Warlock Nv 14, ♂, [[cultura-sylvain|Sylvain]]*).
 
-Esta página se conserva para mantener íntegros los enlaces internos; consulta la biografía completa, sus vínculos con *Kagami* y *El Ojo de Dios*, y su **Anexo de Ficha Oficial de *Dramatis Personae*** en [[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]].
+Esta página se conserva para mantener íntegros los enlaces internos; consulta la biografía completa, sus vínculos con *[[kagami|Kagami]]* y *[[el-ojo-de-dios|El Ojo de Dios]]*, y su **Anexo de Ficha Oficial de *Dramatis Personae*** en [[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]].

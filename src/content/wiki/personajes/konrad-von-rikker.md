@@ -75,7 +75,7 @@ Cuando dos inquisidores cercaron una aldea cercana buscando aberraciones, Konrad
 
 ## Modus operandi
 
-La edad lo ha vuelto sereno y calculador: rara vez inicia un combate personal por voluntad propia, pero si sus hombres caen se lanza a apoyarlos (*DP2*, p. 23). En lucha combina décadas de experiencia, escudo (`HD 290`), ballesta (`HA 260`), *Grappling* (`Base`) y el *Ars Magnus* **Libra** (empuñadura larga con engranajes estilo arma transformable; *CB*, 30/06/2020), junto a una maniobra especial autodidacta que lanza arena y chispas en tajo ascendente. Sus penalizadores por vejez (`-2` a `FUE/DES/AGI/CON/PER`) ya están aplicados en la ficha.
+La edad lo ha vuelto sereno y calculador: rara vez inicia un combate personal por voluntad propia, pero si sus hombres caen se lanza a apoyarlos (*DP2*, p. 23). En lucha combina décadas de experiencia, escudo (`HD 290`), ballesta (`HA 260`), *Grappling* (`Base`) y el *[[ars-magnus|Ars Magnus]]* **Libra** (empuñadura larga con engranajes estilo arma transformable; *CB*, 30/06/2020), junto a una maniobra especial autodidacta que lanza arena y chispas en tajo ascendente. Sus penalizadores por vejez (`-2` a `FUE/DES/AGI/CON/PER`) ya están aplicados en la ficha.
 
 ## Las Armaduras de Tol Rauko y la Armadura Von Rikker
 
@@ -95,7 +95,7 @@ Konrad lidera una pequeña sociedad idealista desconocida para el resto de Tol R
 
 1. **Reeducación histórica:** infiltrar en universidades tratados falsificados que presentan a seres sobrenaturales como aliados históricos del Imperio contra Rah (aprovechando la pérdida de influencia de la Iglesia).
 2. **Negociación con [[espheria|Espheria]]:** convencer a [[etheldrea|Etheldrea]] para acoger también razas no humanas dispuestas a coexistir (la Primera Bruja pide a cambio favores aún fuera del alcance de Konrad).
-3. **Agnosia global *(descartado por Konrad)*:** emplear una Logia de Sólomon y el mayor cristal psíquico existente (una *Madre de La Máquina* dormida bajo una fortaleza secundaria de Tol Rauko) con amplificadores de Rah. Konrad lo abandonó por su inmenso peligro, pero algunos discípulos aún contemplan ejecutarlo en secreto.
+3. **Agnosia global *(descartado por Konrad)*:** emplear una Logia de [[solomon|Sólomon]] y el mayor cristal psíquico existente (una *Madre de La Máquina* dormida bajo una fortaleza secundaria de Tol Rauko) con amplificadores de Rah. Konrad lo abandonó por su inmenso peligro, pero algunos discípulos aún contemplan ejecutarlo en secreto.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Secretos de Von Rikker, Imperium y Tol Rauko"}
 • Konrad conoce la verdadera identidad del **XIII Cardenal** y de la **Sombra del Emperador** (*DP2*, p. 25).

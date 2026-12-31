@@ -28,5 +28,5 @@ lot: G7F
 Situado cerca de la frontera de [[phaion-eien-seimon|Phaion]] con [[moth|Moth]], el **Pantano Akquo** es temido sobre todo por sus extensas áreas de **arenas movedizas**.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-En uno de sus rincones más oscuros se esconde una pequeña aldea de **grendels**, ocultos durante siglos para cumplir la misión encomendada a sus antepasados: vigilar una de las grandes armas tecnomágicas de **Judas**, caída y parcialmente sumergida en el pantano.
+En uno de sus rincones más oscuros se esconde una pequeña aldea de **grendels**, ocultos durante siglos para cumplir la misión encomendada a sus antepasados: vigilar una de las grandes armas tecnomágicas de **[[judas|Judas]]**, caída y parcialmente sumergida en el pantano.
 :::

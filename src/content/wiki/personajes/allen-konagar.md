@@ -28,6 +28,6 @@ lot: G6B
 
 **Allen Konagar** (*Maestro en Armas Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 69).
 
-Allen Konagar quien mantiene una conocida rivalidad con Aidem Roy. Allen está casado con la hermana del príncipe, Meriel Roy (Convocadora Nv 6, ♀), quien es en secreto una alta sacerdotisa de los Lillium.
+Allen Konagar quien mantiene una conocida rivalidad con Aidem Roy. Allen está casado con la hermana del príncipe, [[meriel-roy|Meriel Roy]] (Convocadora Nv 6, ♀), quien es en secreto una alta sacerdotisa de los Lillium.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

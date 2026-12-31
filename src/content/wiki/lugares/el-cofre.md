@@ -29,7 +29,7 @@ lot: G7C
 
 ## El secreto del cofre de Kristoff
 
-La leyenda de que el cofre del **Rey Pirata Kristoff** nunca ha sido saqueado es falsa: su contenido desapareció hace mucho —y tampoco era gran cosa—, aunque todo ladrón que lo descubre vacío vuelve a dejarlo en su sitio para no sufrir represalias por un simple pedazo de madera.
+La leyenda de que el cofre del **Rey Pirata [[kristoff|Kristoff]]** nunca ha sido saqueado es falsa: su contenido desapareció hace mucho —y tampoco era gran cosa—, aunque todo ladrón que lo descubre vacío vuelve a dejarlo en su sitio para no sufrir represalias por un simple pedazo de madera.
 
 El verdadero tesoro es el propio cofre, pues los arañazos sin sentido grabados en su interior forman un **mapa cifrado** hacia el escondite donde Kristoff enterró su gran fortuna.
 

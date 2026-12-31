@@ -34,7 +34,7 @@ lot: E6B2
 ## Ruina de Remo y pacto con Azur
 
 - **Heredero a los diecisiete años:** cuando los ejércitos imperiales arrasaron Remo (ciudades destruidas y campos devastados en represalia contra su padre), Fabian heredó el título con diecisiete años frente a un pueblo hambriento y desesperado.
-- **Alianza con [[matthew-gaul|Matthew Gaul]]:** ante la falta de recursos, aceptó el apoyo ofrecido por Gaul a cambio de ingresar en [[alianza-azur-y-naciones-del-viejo-continente|la Alianza Azur]]. Posteriormente se reunió en la **Roca de Azur** junto a Gaul y [[juliano-stratto|Juliano Stratto]] para formalizar la Alianza (*Gaïa Vol. I*, p. 105).
+- **Alianza con [[matthew-gaul|Matthew Gaul]]:** ante la falta de recursos, aceptó el apoyo ofrecido por Gaul a cambio de ingresar en [[alianza-azur-y-naciones-del-viejo-continente|la Alianza Azur]]. Posteriormente se reunió en la **[[la-roca-de-azur|Roca de Azur]]** junto a Gaul y [[juliano-stratto|Juliano Stratto]] para formalizar la Alianza (*Gaïa Vol. I*, p. 105).
 
 ## Gobierno y reconstrucción
 

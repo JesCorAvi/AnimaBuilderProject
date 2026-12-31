@@ -40,6 +40,6 @@ Posteriormente cayó en manos de **Alkaiser**, lugarteniente del rey de la no vi
 - **Mortal:** sus heridas provocan **desangramiento**, se curan como daño por **sacrificio** y añaden **`+20` a críticos**.
 - **Maldición:** queda adherida a la mano hasta matar a un ser con **Presencia al menos igual a la mitad de la del portador**. Envainarla o soltarla antes exige **`RM` contra `180`** o morir desangrado por todos los poros en menos de un minuto.
 - **Portadora de Infortunio:** tras **21 víctimas**, el portador adquiere la desventaja *Desafortunado*, pero gana **`+20` a `HA` y `+20` al daño** con el arma.
-- **Arma de la Muerte** *(Noción de Uso 2)*: permite a **criaturas nigrománticas** emplear **técnicas de Ki** en lugar de limitarse únicamente a [[nemesis|Némesis]].
+- **Arma de la Muerte** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: permite a **criaturas nigrománticas** emplear **técnicas de Ki** en lugar de limitarse únicamente a [[nemesis|Némesis]].
 
 Véase [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]] y [[fundamentos-del-ki|Fundamentos del Ki]].

@@ -29,9 +29,9 @@ lot: E6A2
 
 ## Industria, sociedad y contrastes
 
-- **Fábricas y gemas:** decenas de fábricas explotan mano de obra barata y controlan los pueblos mineros de las *Cordilleras de Lucille*, obligando a los nobles a mantener ejércitos privados para custodiar el transporte de piedras preciosas. Su mercado compite con las calles de Lys de [[arkangel|Arkángel]] y destaca por sus joyerías de precios muy competitivos.
+- **Fábricas y gemas:** decenas de fábricas explotan mano de obra barata y controlan los pueblos mineros de las *[[cordilleras-de-lucille|Cordilleras de Lucille]]*, obligando a los nobles a mantener ejércitos privados para custodiar el transporte de piedras preciosas. Su mercado compite con las calles de Lys de [[arkangel|Arkángel]] y destaca por sus joyerías de precios muy competitivos.
 - **Clubes y cultura:** museos, bibliotecas y salas de música quedan reservados a la élite. Sobresalen casi una decena de clubes de caballeros; los dos mayores —el **Club de Hombres** y el **Club de Comerciantes**— mantienen una rivalidad cada vez más peligrosa.
 - **Suburbios excluidos:** extensos arrabales miserables tienen prohibido el paso a los distritos ricos (la guardia expulsa brutalmente a los infractores); solo se permite entrar a los niños para vender flores y regalos, nunca para mendigar.
-- **Convento de Santa Catalina y gobierno:** tras este convento se extiende el campo más célebre de la ciudad para **saldar ofensas en duelo**. El canciller es el archiduque **Armand Leconte** (*Novel Nv 4, ♂*), centrado desde la muerte de su esposa únicamente en el orgullo familiar y su fortuna.
+- **Convento de Santa Catalina y gobierno:** tras este convento se extiende el campo más célebre de la ciudad para **saldar ofensas en duelo**. El canciller es el archiduque **[[armand-leconte|Armand Leconte]]** (*Novel Nv 4, ♂*), centrado desde la muerte de su esposa únicamente en el orgullo familiar y su fortuna.
 
 Consulta [[gabriel|Gabriel]] y [[chaville|Chaville]].

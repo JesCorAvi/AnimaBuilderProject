@@ -30,7 +30,7 @@ lot: E6A4
 ## Comercio, picaresca y gobierno
 
 - **Avenidas vibrantes:** rara vez hay crímenes graves, pero abundan pequeños robos, timos, tahúres, vendedores y bardos en sus tres grandes avenidas y muelles; las autoridades toleran a los estafadores como parte del encanto turístico.
-- **Embarcadero del río Bellio:** al quedar pequeños los muelles, se habilitó un puerto auxiliar occidental en el *río Bellio*, repleto de almacenes baratos controlados en su mayoría por comerciantes ligados a **[[sol-negro|Sol Negro]]**.
+- **Embarcadero del río [[rio-bellio|Bellio]]:** al quedar pequeños los muelles, se habilitó un puerto auxiliar occidental en el *río Bellio*, repleto de almacenes baratos controlados en su mayoría por comerciantes ligados a **[[sol-negro|Sol Negro]]**.
 - **Gido Másimo (*Guerrero acróbata Nv 6, ♂*):** estrafalario señor de Ripia y uno de los mejores jugadores de **Edén** de Gaïa; capitanea al equipo local con la meta de ganar el mundial si llega a disputarse.
 
 Consulta [[bellafonte|Bellafonte]] y [[sol-negro|Sol Negro]].

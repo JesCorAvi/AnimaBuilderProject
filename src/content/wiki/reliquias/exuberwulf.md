@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Exuberwulf** es una descomunal armadura dorada con yelmo cerrado creada por **Ambrose Magus** y obsequiada a la familia Van Horsman de Dalaborn (*Prometheus Exxet*, p. 45).
+**Exuberwulf** es una descomunal armadura dorada con yelmo cerrado creada por **Ambrose Magus** y obsequiada a la familia Van Horsman de [[dalaborn|Dalaborn]] (*Prometheus Exxet*, p. 45).
 
 ## Perfil de armadura y reglas
 | Pieza | Req. | Pen. / Percep. | Mov. | Enter. | Pres. | FIL / CON / PEN / CAL / ELE / FRI / ENE |

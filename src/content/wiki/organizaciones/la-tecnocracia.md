@@ -27,10 +27,10 @@ lot: E3A
 
 ## Papel, jerarquía y alcance
 
-**La Tecnocracia** es el segundo de los tres **Poderes en la Sombra** (*Core Exxet*, pp. 247, 268–271) y el que acoge mayor diversidad de razas sobrenaturales, aunque sus altos dirigentes son **Sylvain** y vigila **Khalis**.
+**La Tecnocracia** es el segundo de los tres **[[organizaciones-secretas-de-gaia|Poderes en la Sombra]]** (*Core Exxet*, pp. 247, 268–271) y el que acoge mayor diversidad de razas sobrenaturales, aunque sus altos dirigentes son **[[cultura-sylvain|Sylvain]]** y vigila **[[cosmologia-y-la-vigilia|Khalis]]**.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Se estructura en **castas raciales**, si bien las funciones se asignan por capacidad y no por especie. Tras la destrucción de Sólomon advirtió junto a [[los-illuminati|Los Illuminati]] a [[imperium|Imperium]] y pactó la no intervención mutua; en Gaïa solo infiltra agentes concretos para espionaje o capturar fugitivos (incluso un tratado con ella frenó temporalmente la acción directa de Imperium contra [[sylvania|Sylvania]]).
+Se estructura en **castas raciales**, si bien las funciones se asignan por capacidad y no por especie. Tras la destrucción de [[solomon|Sólomon]] advirtió junto a [[los-illuminati|Los Illuminati]] a [[imperium|Imperium]] y pactó la no intervención mutua; en Gaïa solo infiltra agentes concretos para espionaje o capturar fugitivos (incluso un tratado con ella frenó temporalmente la acción directa de Imperium contra [[sylvania|Sylvania]]).
 
 Dado que sus pueblos ya dominan la magia, su tecnomagia prioriza **mecánica y matrices psíquicas** basadas en **metal y cristal**, dejando la biología en segundo plano. Sus sistemas centrales emplean grandes cristales donde **almacenan las mentes de varios individuos**, suprimiendo por completo sus emociones para maximizar lógica y eficacia.
 :::

@@ -41,7 +41,7 @@ Veilar perteneció a la familia **Meizo** durante largos años, pero fue entrega
 ## Propiedades y reglas
 - **Nivel de Poder:** `2+` · **Fábula:** `240 / 280 / 320`.
 - **Calidad:** armadura completa de cuero de **calidad `+15`**.
-- **Velocidad** *(Noción de Uso 1)*: incrementa en **`+2` el Tipo de Movimiento** (máximo `16`) y permite alcanzar velocidades **Inhumanas**.
+- **Velocidad** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: incrementa en **`+2` el Tipo de Movimiento** (máximo `16`) y permite alcanzar velocidades **Inhumanas**.
 - **Ignífuga:** no puede arder; añade **`+2` a la TA contra Calor** (ya reflejado en la tabla superior) y resta **`120` puntos** a cualquier resultado de la *Tabla 76: En Llamas* (*Core Exxet*) al recibir fuego.
 - **Esencia de las Bestias:** salvo si son forzadas a ello, las bestias naturales y místicas evitan atacar al portador al percibir en la piel la presencia del Rey de las Bestias.
 

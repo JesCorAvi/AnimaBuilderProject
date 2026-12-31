@@ -31,6 +31,6 @@ La **Ouija de Conexión** es una tabla de madera o metal dotada de un pequeño n
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1` · **Fábula:** `120 / 140 / 180` · **Sol Negro:** `300 MO` (estándar).
-- **Mensaje del Otro Lado** *(Noción de Uso 1)*: permite contactar con espectros de La Vigilia y formular preguntas cuyas respuestas se escriben en el tablero (en lugar de oírse). Las entidades siguen siendo **libres de responder o no**.
+- **Mensaje del Otro Lado** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: permite contactar con espectros de [[cosmologia-y-la-vigilia|La Vigilia]] y formular preguntas cuyas respuestas se escriben en el tablero (en lugar de oírse). Las entidades siguen siendo **libres de responder o no**.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Reglas: [[ver-lo-sobrenatural-e-ilusiones|Ver lo Sobrenatural e Ilusiones]].

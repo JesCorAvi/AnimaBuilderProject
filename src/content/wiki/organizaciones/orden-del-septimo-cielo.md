@@ -34,7 +34,7 @@ lot: E3A
 
 El **Séptimo Cielo** es el grado más elevado de la [[orden-del-cielo|Orden del Cielo]] (*Core Exxet*, p. 262). Su nombramiento depende exclusivamente de la **Emperatriz Elisabetta**, y visten los ropajes **blancos** reservados a los rangos supremos.
 
-Actúan como sus **sumos pretorianos** y última línea de defensa tanto de su persona como del palacio imperial en [[arkangel|Arkángel]]. Al igual que los Altos Inquisidores, justifican sus capacidades sobrenaturales como dones divinos concedidos para proteger a la corona. El rumor popular —probablemente cierto— afirma que cualquiera de ellos puede aplastar a un ejército completo sin recibir un solo rasguño.
+Actúan como sus **sumos pretorianos** y última línea de defensa tanto de su persona como del palacio imperial en [[arkangel|Arkángel]]. Al igual que los [[la-inquisicion|Altos Inquisidores]], justifican sus capacidades sobrenaturales como dones divinos concedidos para proteger a la corona. El rumor popular —probablemente cierto— afirma que cualquiera de ellos puede aplastar a un ejército completo sin recibir un solo rasguño.
 
 ## Los cuatro caballeros actuales
 

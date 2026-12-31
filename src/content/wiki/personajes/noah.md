@@ -27,12 +27,12 @@ status: revisado
 lot: E4B2
 ---
 
-**Noah** (*El Guerrero Oscuro*) es el Shajad que sigue los preceptos de *Gaira* de la forma más directa (*Core Exxet*, p. 287).
+**Noah** (*El [[arhiman|Guerrero Oscuro]]*) es el Shajad que sigue los preceptos de *Gaira* de la forma más directa (*Core Exxet*, p. 287).
 
 ## Naturaleza y filosofía
 
 - **Superación mediante el conflicto:** encarna la competitividad, el combate y la victoria —además de la guerra y la violencia—. Considera que el único ser realmente débil es el que carece de voluntad de mejorar; apoya las crisis y guerras porque empujan a los seres vivos a dar lo mejor de sí mismos.
-- **Códigos y oposiciones:** desprecia a quienes abusan neciamente del poder o no saben controlarlo. Mantiene múltiples frentes contra las **Beryls**, a quienes considera una debilidad para el mundo. (*Nota:* no confundir con *Ghestalt Noah Orbatos* ni con *Ark Noah*, nombres *Duk'zarist* vinculados históricamente a su culto.)
+- **Códigos y oposiciones:** desprecia a quienes abusan neciamente del poder o no saben controlarlo. Mantiene múltiples frentes contra las **Beryls**, a quienes considera una debilidad para el mundo. (*Nota:* no confundir con *Ghestalt Noah Orbatos* ni con *Ark Noah*, nombres *[[cultura-dukzarist|Duk'zarist]]* vinculados históricamente a su culto.)
 
 ## Sincronización y dones emblemáticos de Elan
 

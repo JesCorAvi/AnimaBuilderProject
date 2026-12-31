@@ -37,7 +37,7 @@ Aunque fueron relativamente comunes en la antigüedad, los anillos quedaron disp
 | --- | --- |
 | **Nivel de Poder** | `2` |
 | **Fábula** | `180 / 240 / 280` |
-| **Potenciador** *(Noción de Uso 1)* | Otorga un bonificador de **`+5` al `ACT`** del portador. |
+| **Potenciador** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)* | Otorga un bonificador de **`+5` al `ACT`** del portador. |
 | **Incremento de Rango** *(Noción de Uso 1)* | Amplía las distancias o áreas de cualquier sortilegio lanzado a través del anillo como si hubiese sido lanzado **un grado superior** (únicamente en lo relativo al área afectable, sin conceder otros beneficios del grado superior). |
 
 Consulta [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[fundamentos-de-la-magia|Fundamentos de la Magia]] para sus reglas de uso y acumulación mágica.

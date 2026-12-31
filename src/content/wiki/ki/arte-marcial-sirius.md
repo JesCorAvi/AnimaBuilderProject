@@ -38,7 +38,7 @@ lot: R8
 
 ## Mecánica y precisión editorial
 
-Aunque *Sirius* se describe narrativamente como un «arte de combate», mecánicamente *Complemento Web Vol. 1* (p. 6) la publica como una **escuela de 5 Técnicas de Dominio del Ki** (no como un Arte Marcial de PD de *Dominus Exxet*). Suele emplearse desarmado, aunque algunos practicantes la adaptan a ciertas armas.
+Aunque *Sirius* se describe narrativamente como un «arte de combate», mecánicamente *Complemento Web Vol. 1* (p. 6) la publica como una **escuela de 5 [[tecnicas-de-dominio-del-ki|Técnicas de Dominio]] del Ki** (no como un [[artes-marciales|Arte Marcial]] de PD de *Dominus Exxet*). Suele emplearse desarmado, aunque algunos practicantes la adaptan a ciertas armas.
 
 - **Itami:** no causa PV; un impacto que hubiera herido fuerza `RF 100` o penalizador a Toda Acción igual al fracaso.
 - **Hakai:** sí causa daño normal **y además** un impacto interno que exige `RF 120` o PV adicionales iguales al nivel de fracaso.
@@ -46,4 +46,4 @@ Aunque *Sirius* se describe narrativamente como un «arte de combate», mecánic
 - **Yowai:** sin daño; `RF 180` o reduce la `RF` del blanco en una cantidad igual al nivel de fracaso (ideal como paso previo a *Korosu*).
 - **Korosu:** sin daño; `RF 140` o **muerte instantánea**.
 
-*(Nota: no debe confundirse con la técnica **Sirius, Luz Negra** de la escuela **Thanathos** de Dominus Exxet p. 127.)* Ver también [[tecnicas-de-complemento-web-1|Técnicas de Complemento Web Vol. 1]].
+*(Nota: no debe confundirse con la técnica **Sirius, Luz Negra** de la escuela **[[compendio-de-grandes-bestias-y-aeones|Thanathos]]** de Dominus Exxet p. 127.)* Ver también [[tecnicas-de-complemento-web-1|Técnicas de Complemento Web Vol. 1]].

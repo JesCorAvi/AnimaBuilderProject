@@ -24,7 +24,7 @@ status: revisado
 lot: E5C
 ---
 
-**La Rosa de Azrael** es una rosa blanca con tallo, hojas y espinas doradas considerada el recipiente físico residual empleado por la Beryl [[azrael|Azrael]] en su única visita al mundo material (*Prometheus Exxet*, pp. 82–83). Venerada desde [[la-era-del-caos|la Era del Caos]] como una reliquia sagrada *Luminus Lacrimae* en [[sylvania|Sylvania]] —nunca usada en guerra—, **desapareció tras la destrucción de la ciudad** pese a la búsqueda de [[tol-rauko|Tol Rauko]].
+**La Rosa de Azrael** es una rosa blanca con tallo, hojas y espinas doradas considerada el recipiente físico residual empleado por la Beryl [[azrael|Azrael]] en su única visita al mundo material (*Prometheus Exxet*, pp. 82–83). Venerada desde [[la-era-del-caos|la Era del Caos]] como una reliquia sagrada *[[luminus-lacrimae|Luminus Lacrimae]]* en [[sylvania|Sylvania]] —nunca usada en guerra—, **desapareció tras la destrucción de la ciudad** pese a la búsqueda de [[tol-rauko|Tol Rauko]].
 
 ## Estadísticas base
 | Daño | Turno / FUE / Crítico / Tipo | Ent. | Rot. | Pres. |
@@ -34,7 +34,7 @@ lot: E5C
 ## Propiedades y reglas
 - **Nivel de Poder:** `4+` · **Fábula:** `180 / 320 / 440`.
 - **Sin Forma** *(Noción 1)*: adopta cualquier arma cuerpo a cuerpo (sus espinas recorren brazo y venas, causando **`20 PV`** al activarse o cambiar; volver a rosa no cuesta PV). Mientras está activa es **indesarmable** (*Ligada*).
-- **Calidad e Indestructible:** **calidad `+20`** (sumable también a **`PM` y Proyección Psíquica** incluso en forma de rosa), daña energía e **indestructible**.
+- **Calidad e Indestructible:** **calidad `+20`** (sumable también a **`PM` y [[uso-y-proyeccion-psiquica|Proyección Psíquica]]** incluso en forma de rosa), daña energía e **indestructible**.
 - **Destructora del Mal:** **dobla el daño** contra criaturas oscuras o malignas. Si un ser maligno intenta empuñarla pierde **`100 PV`** y muere al instante salvo **`RF 180`**.
 - **Potenciador** *(Noción 2)*: **`+20` al `ACT`**.
 - **Forma de Luz** *(Noción 3)*: cuesta **`10 PV`** iniciales y **`5 PV/asalto`** (sacrificio). Ataca con crítico primario **Energía** imparable por defensas mundanas y concede:

@@ -61,8 +61,8 @@ lot: R1
 | Arquetipo | Enfoque principal | Categorías típicas |
 | --- | --- | --- |
 | **Luchador** | Habilidades primarias de combate (`HA`, `HP`, `HE`, armas). | Guerrero, Guerrero acróbata, Paladín, Paladín oscuro, Maestro en armas. |
-| **Místico** | Zeón, `ACT`, Proyección Mágica y Convocatoria (ver [[fundamentos-de-la-magia|Fundamentos de la Magia]] y [[convocacion-y-pactos|Convocación]]). | Hechicero, Ilusionista, Conjurador, Warlock, Hechicero mentalista. |
-| **Psíquico** | `CV` y Proyección Psíquica (ver [[fundamentos-psiquicos|Fundamentos Psíquicos]] y [[disciplinas-y-patrones-mentales|Disciplinas y Patrones Mentales]]). | Mentalista, Guerrero mentalista, Hechicero mentalista. |
+| **Místico** | Zeón, `ACT`, [[lanzamiento-y-proyeccion-magica|Proyección Mágica]] y Convocatoria (ver [[fundamentos-de-la-magia|Fundamentos de la Magia]] y [[convocacion-y-pactos|Convocación]]). | Hechicero, Ilusionista, Conjurador, Warlock, Hechicero mentalista. |
+| **Psíquico** | `CV` y [[uso-y-proyeccion-psiquica|Proyección Psíquica]] (ver [[fundamentos-psiquicos|Fundamentos Psíquicos]] y [[disciplinas-y-patrones-mentales|Disciplinas y Patrones Mentales]]). | Mentalista, Guerrero mentalista, Hechicero mentalista. |
 | **Acechador** | Subterfugio, habilidades secundarias y versatilidad física. | Ladrón, Asesino, Sombra, Explorador, Ilusionista. |
 | **Domine** | Ki, CM, acumulaciones y técnicas de combate (ver [[fundamentos-del-ki|Fundamentos del Ki]], [[artes-marciales|Artes Marciales]] y [[tecnicas-de-dominio-del-ki|Técnicas de Dominio]]). | Tao, Tecnicista. |
 | **Sin Categoría** | Sin especialización rígida ni bonos extremos. | Novel (aprendices, artesanos, eruditos y conceptos abiertos). |

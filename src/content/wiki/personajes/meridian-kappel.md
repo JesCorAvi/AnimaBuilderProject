@@ -28,6 +28,6 @@ lot: G6D
 
 **Meridian Kappel** (*Novel Nv 7, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 203).
 
-Meridian Kappel una Nephilim Sylvain que ha logrado recuperar parte de los conocimientos y recuerdos de su vida anterior, en la que también era una erudita.
+Meridian Kappel una Nephilim [[cultura-sylvain|Sylvain]] que ha logrado recuperar parte de los conocimientos y recuerdos de su vida anterior, en la que también era una erudita.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

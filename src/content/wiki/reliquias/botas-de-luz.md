@@ -35,6 +35,6 @@ Las **Botas de Luz** despliegan bajo las suelas un puente sobrenatural de `2 m` 
 | Dificultad | `NA` | Media (`80`) | Difícil (`120`) | Muy Difícil (`140`) | Absurdo (`180`) | Casi Imp. (`240`) | Imposible (`280`) |
 
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `1.850 MO` (`B`, bajo encargo).
-- **Saltos Aéreos** *(Noción de Uso 1)*: crear un puente en pleno aire exige *Acrobacias* **`Muy Difícil`**; al asalto siguiente vuelve a actuar la gravedad y debe descender.
+- **Saltos Aéreos** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: crear un puente en pleno aire exige *Acrobacias* **`Muy Difícil`**; al asalto siguiente vuelve a actuar la gravedad y debe descender.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

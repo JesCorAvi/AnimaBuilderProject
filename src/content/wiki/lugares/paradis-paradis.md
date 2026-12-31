@@ -25,7 +25,7 @@ status: revisado
 lot: E5F2
 ---
 
-**Paradis Paradis** (*Isla pequeña, `1.000+` habitantes*) es el lugar más estrambótico del Mar Interior: un **parque de atracciones insular** levantado hace solo tres años sobre la antigua isla de **Belkiane**, comprada por una suma exorbitante a sus habitantes (primero constructores y luego empleados del complejo) (*Gaïa Vol. I*, p. 244).
+**Paradis Paradis** (*Isla pequeña, `1.000+` habitantes*) es el lugar más estrambótico del [[el-mar-interior|Mar Interior]]: un **parque de atracciones insular** levantado hace solo tres años sobre la antigua isla de **Belkiane**, comprada por una suma exorbitante a sus habitantes (primero constructores y luego empleados del complejo) (*Gaïa Vol. I*, p. 244).
 
 ## Acceso, precios y atracciones
 - **Transporte:** los barcos **«Camino al Paraíso»** trasladan visitantes desde [[gabriel|Gabriel]], [[phaion-eien-seimon|Phaion]] y [[abel|Abel]]. Además de familias ricas, la dirección regala **`1.000` entradas al año** a personas pobres de ciudades costeras.
@@ -33,8 +33,8 @@ lot: E5F2
 - **Tecnología insólita:** sus atracciones asombran por basarse en tecnología de las **[[logias-perdidas|Logias Perdidas]]**, lo que despertó recelos en la Iglesia y el Imperio; sin embargo, la propia emperatriz **Elisabetta** lo visitó en persona y juzgó que no merecía cerrarse.
 
 ## Dirección y seguridad
-- **Gold Collins** (*Novel Nv 3, ♂ Antiguo*): dueño orondo y jovial que pasea con disfraces estrafalarios (pollo, vaca) regalando presentes por puro deseo de ver feliz a la gente.
-- **Laura Saye** (*Guerrero acróbata Nv 7, ♀*): jefa de seguridad; antigua agente de **[[selene|Selene]]** retirada tras casarse y tener a su hija *Korin*.
+- **[[gold-collins|Gold Collins]]** (*Novel Nv 3, ♂ Antiguo*): dueño orondo y jovial que pasea con disfraces estrafalarios (pollo, vaca) regalando presentes por puro deseo de ver feliz a la gente.
+- **[[laura-saye|Laura Saye]]** (*Guerrero acróbata Nv 7, ♀*): jefa de seguridad; antigua agente de **[[selene|Selene]]** retirada tras casarse y tener a su hija *Korin*.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Collins era un rico gabrielense tan infeliz que intentó suicidarse; el doctor **Loctus Khan Schwarzwald** se topó con él, percibió que era un **Antiguo** (hecho que el propio Collins ignora) y diseñó Paradis Paradis conectándolo con las atracciones para que absorbiera la alegría de quienes las disfrutan (*Gaïa Vol. I*, p. 244).

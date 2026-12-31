@@ -34,7 +34,7 @@ lot: E6B2
 ## Origen y secreto
 
 - **Del suicidio al parque:** fue uno de los hombres más ricos de [[gabriel|Gabriel]], pero también tan infeliz que intentó quitarse la vida. El doctor *Schwarzwald* lo conoció por azar y, al advertir sin decírselo que Collins era un **Antiguo**, diseñó y levantó *Paradis Paradis*: **todas las atracciones están vinculadas a él**, transmitiéndole la misma alegría que sienten los visitantes (*Gaïa Vol. I*, p. 244).
-- **Seguridad y descontrol:** sus rarezas desesperan a su jefa de seguridad, **Laura Saye** (*Guerrero acróbata Nv 7, ♀*), una ex-agente de [[selene|Selene]] retirada tras casarse y tener a su hija *Korin*. Collins desconoce por completo la existencia oculta del *País de las Maravillas* bajo su parque (*Gaïa Vol. I*, p. 245).
+- **Seguridad y descontrol:** sus rarezas desesperan a su jefa de seguridad, **[[laura-saye|Laura Saye]]** (*Guerrero acróbata Nv 7, ♀*), una ex-agente de [[selene|Selene]] retirada tras casarse y tener a su hija *Korin*. Collins desconoce por completo la existencia oculta del *País de las Maravillas* bajo su parque (*Gaïa Vol. I*, p. 245).
 - **Trama *«¿Eso es… un bañador?»*:** planea organizar el concurso *Bellezas en el agua* (premio de `10.000` escudos de oro), desatando un conflicto con la *Orden de la Moral* (*Gaïa Vol. I*, p. 247).
 
 Consulta [[paradis-paradis|Paradis Paradis]] y [[gabriel|Gabriel]].

@@ -28,7 +28,7 @@ status: revisado
 lot: G3
 ---
 
-**El Alto Senado** (también denominado **Consejo de los Señores**) fue instituido por *Lázaro Giovanni* para dotar de cohesión a los principados del **[[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio de Abel]]** (*Gaïa Vol. I*, pp. 27 y 35). Se reúne en el *Corazón del Ángel*, una gran construcción blanca en el centro de *Arkángel* ([[abel|Abel]]).
+**El Alto Senado** (también denominado **Consejo de los Señores**) fue instituido por *[[lazaro-giovanni|Lázaro Giovanni]]* para dotar de cohesión a los principados del **[[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio de Abel]]** (*Gaïa Vol. I*, pp. 27 y 35). Se reúne en el *Corazón del Ángel*, una gran construcción blanca en el centro de *Arkángel* ([[abel|Abel]]).
 
 ## Composición y funcionamiento
 

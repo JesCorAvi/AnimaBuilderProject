@@ -27,6 +27,6 @@ status: revisado
 lot: E6B3
 ---
 
-*«El Rey de los Hielos»* es el título ostentado por **[[rygar-svarty|Rygar Svarty]]** (*Tecnicista Nv 10, ♂*), gobernante de *Nornas* en el Interregno de [[heinlein|Heinlein]].
+*«El Rey de los Hielos»* es el título ostentado por **[[rygar-svarty|Rygar Svarty]]** (*Tecnicista Nv 10, ♂*), gobernante de *Nornas* en el [[eurakia-y-los-interregnos|Interregno]] de [[heinlein|Heinlein]].
 
 Esta página se conserva para preservar los enlaces internos; consulta su historia completa, la corrupción de *Trigón* y sus planes para la *Lágrima de las Estrellas* en [[rygar-svarty|Rygar Svarty]].

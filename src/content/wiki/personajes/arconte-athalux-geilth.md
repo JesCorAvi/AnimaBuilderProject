@@ -26,8 +26,8 @@ status: revisado
 lot: G6B
 ---
 
-**Arconte Athalux Geilth** (*Sombra Nv 8, ♂ Duk'zarist*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 96).
+**Arconte Athalux Geilth** (*Sombra Nv 8, ♂ [[cultura-dukzarist|Duk'zarist]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 96).
 
-Arconte Athalux Geilth un poderoso Duk'zarist de pocas palabras y comportamiento frío, vive en la casa del barón Clovis, a quien salvó la vida hace más de diez años.
+Arconte Athalux Geilth un poderoso Duk'zarist de pocas palabras y comportamiento frío, vive en la casa del barón [[clovis|Clovis]], a quien salvó la vida hace más de diez años.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

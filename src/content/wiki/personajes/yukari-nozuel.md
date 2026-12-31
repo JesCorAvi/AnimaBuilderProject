@@ -34,7 +34,7 @@ status: revisado
 lot: E6B3
 ---
 
-**Yukari Nozuel** (*Guerrero convocador, ♀*) fue uno de los miembros más complejos de **[[la-cofradia|La Cofradía]]** original: hija mestiza de un *Daimah* mortal y la poderosa *Kami* del agua **Umetsuki Nozuel** (madre a su vez de *Yagarema no Mikoto*) (*Gaïa Vol. I*, p. 24).
+**Yukari Nozuel** (*Guerrero convocador, ♀*) fue uno de los miembros más complejos de **[[la-cofradia|La Cofradía]]** original: hija mestiza de un *[[cultura-daimah|Daimah]]* mortal y la poderosa *Kami* del agua **Umetsuki Nozuel** (madre a su vez de *Yagarema no Mikoto*) (*Gaïa Vol. I*, p. 24).
 
 ## Infancia, tutor y venganza
 

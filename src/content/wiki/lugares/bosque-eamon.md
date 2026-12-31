@@ -26,6 +26,6 @@ lot: G7A
 
 **Bosque Eamon** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 68).
 
-Este enorme bosque de abedules, manzanos y tejos marca la frontera meridional del principado, separándolo de la enorme extensión de Dalaborn.
+Este enorme bosque de abedules, manzanos y tejos marca la frontera meridional del principado, separándolo de la enorme extensión de [[dalaborn|Dalaborn]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

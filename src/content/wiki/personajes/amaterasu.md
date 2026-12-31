@@ -44,7 +44,7 @@ lot: L1A
 
 ## Origen en Varja y Kuon Teikoku
 
-La tradición de **Varja** sitúa hace más de diez mil años el nacimiento de los **Kami** —mil ochenta y siete espíritus vivos de la isla— y del mismísimo **Amaterasu no Mikoto** (*Gaïa Vol. I*, p. 219). Cuando Varja tomó forma terrenal, los *Shizukana Sozosha* (los creadores silenciosos) obsequiaron al gran Kami tres artefactos sagrados para proteger su dominio (*Prometheus Exxet*, p. 108). Bajo su gobierno nació **Kuon Teikoku** (el *Imperio Eterno*), matriz histórica de [[lannet|Lannet]] y *Shivat*.
+La tradición de **Varja** sitúa hace más de diez mil años el nacimiento de los **Kami** —mil ochenta y siete espíritus vivos de la isla— y del mismísimo **Amaterasu no Mikoto** (*Gaïa Vol. I*, p. 219). Cuando Varja tomó forma terrenal, los *Shizukana Sozosha* (los creadores silenciosos) obsequiaron al gran Kami tres artefactos sagrados para proteger su dominio (*Prometheus Exxet*, p. 108). Bajo su gobierno nació **Kuon [[hymnos-sacra|Teikoku]]** (el *Imperio Eterno*), matriz histórica de [[lannet|Lannet]] y *Shivat*.
 
 Durante su reinado, Amaterasu reconoció el valor del [[teorema-onmyodo|Teorema Onmyodo]], permitiendo que esta disciplina sobreviviera cuando el imperio se escindió en los reinos del Sol y la Luna (*Arcana Exxet*, p. 14).
 
@@ -53,4 +53,4 @@ Durante su reinado, Amaterasu reconoció el valor del [[teorema-onmyodo|Teorema 
 - **Sello de Orochi:** junto a [[compendio-de-grandes-bestias-y-aeones|Kagutsuchi]], Amaterasu enfrentó al Aeon Oscuro **Orochi**, lo desmembró y selló sus nueve cabezas mediante las tres armas sagradas (*Arcana Exxet*, p. 65; *Dominus Exxet*, pp. 76 y 80; *Dramatis Personae Vol. 1*, p. 26). Algunos contenedores custodiados por clanes orientales ocultaron durante milenios fragmentos de aquel sello (*Gaïa Vol. II*, p. 75).
 - **Expansión a Eien Seimon:** sus ejércitos cruzaron al Viejo Continente fundando **Eien Seimon** (la *Puerta Eterna*) frente a la confederación de *Markushias* (*Gaïa Vol. I*, pp. 31 y 157–158).
 - **Rebelión de Hideyuki:** el *Shogun Oscuro* **Hideyuki** lideró un alzamiento militar en el que tomaron parte uno de los cuatro grandes generales de Amaterasu (creador de una escuela elemental de hielo y reflejos, *Dominus Exxet*, p. 112) y Kami como *Jorogumo no Kami*, obligando al Emperador Eterno a replegar sus fuerzas de Eien Seimon (*Gaïa Vol. I*, p. 31; *Gaïa Vol. II*, p. 149).
-- **Duelo con Hringham:** en toda su existencia, Amaterasu no Mikoto ha sido la única entidad capaz de derrotar realmente a **Hringham**, quien quedó tan impresionado por su maestría marcial que le prometió una revancha (*Dramatis Personae Vol. 2*, p. 32).
+- **Duelo con [[hringham|Hringham]]:** en toda su existencia, Amaterasu no Mikoto ha sido la única entidad capaz de derrotar realmente a **Hringham**, quien quedó tan impresionado por su maestría marcial que le prometió una revancha (*Dramatis Personae Vol. 2*, p. 32).

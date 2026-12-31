@@ -24,7 +24,7 @@ status: revisado
 lot: E5C2
 ---
 
-**Danu** es considerada la fórmula alquímica más compleja jamás elaborada (*Prometheus Exxet*, p. 85). Parte del agua pura del Jardín Eterno de **Enuma Jannah** mezclada con savia de los árboles de la Beryl [[rafael|Rafael]] y otros raros ingredientes; en la actualidad **solo tres personas** conocen su receta, aunque sobreviven viales antiguos.
+**Danu** es considerada la fórmula alquímica más compleja jamás elaborada (*Prometheus Exxet*, p. 85). Parte del agua pura del Jardín Eterno de **Enuma [[enuma-jannah|Jannah]]** mezclada con savia de los árboles de la Beryl [[rafael|Rafael]] y otros raros ingredientes; en la actualidad **solo tres personas** conocen su receta, aunque sobreviven viales antiguos.
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `3+` · **Fábula:** `240 / 280 / 320`.

@@ -31,7 +31,7 @@ La **Hermandad de Seth** es la unidad de operaciones especiales al servicio del 
 ## Estructura y base de operaciones
 
 - **Jerarquía marcial:** sigue una estricta estructura de **maestros y aprendices** en la que el rango depende directamente del talento combativo de cada miembro (*Gaïa Vol. I*, p. 270).
-- **Harekratia:** esta ciudad estigia —descrita como baluarte del saber de pergaminos y escritos del pasado— actúa como núcleo clave de la Hermandad, donde muchos agentes se reúnen para tomar decisiones antes de desplegarse por todo el reino. Pese a la presencia de la Hermandad, *Harekratia* es también una de las pocas ciudades *Al-Enneth* que aún tolera un reducido grupo de templarios de [[tol-rauko|Tol Rauko]] (*Gaïa Vol. I*, p. 186).
+- **Harekratia:** esta ciudad estigia —descrita como baluarte del saber de pergaminos y escritos del pasado— actúa como núcleo clave de la Hermandad, donde muchos agentes se reúnen para tomar decisiones antes de desplegarse por todo el reino. Pese a la presencia de la Hermandad, *[[harekratia|Harekratia]]* es también una de las pocas ciudades *[[kushistan|Al-Enneth]]* que aún tolera un reducido grupo de templarios de [[tol-rauko|Tol Rauko]] (*Gaïa Vol. I*, p. 186).
 
 ## Situación actual
 

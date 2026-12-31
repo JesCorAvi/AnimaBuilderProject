@@ -26,7 +26,7 @@ status: revisado
 lot: G7C
 ---
 
-El **Faro de Lucerna** es una gran fortaleza militar (**4.000+ habitantes**) que se alza sobre un escarpado acantilado de [[bellafonte|Bellafonte]]. Símbolo marítimo del principado y orgullo de sus gentes, figura entre los principales enclaves estratégicos de la **Alianza Azur**.
+El **Faro de Lucerna** es una gran fortaleza militar (**4.000+ habitantes**) que se alza sobre un escarpado acantilado de [[bellafonte|Bellafonte]]. Símbolo marítimo del principado y orgullo de sus gentes, figura entre los principales enclaves estratégicos de la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]**.
 
 ## Estructura y poder naval
 

@@ -30,7 +30,7 @@ status: revisado
 lot: E4B2
 ---
 
-**Erebus** (*La Sombra de los Sueños*) es uno de los Shajads más enigmáticos: ignora las luchas de poder entre sus hermanos para centrarse en sus propios fines ocultos (*Core Exxet*, p. 289).
+**Erebus** (*La Sombra de los [[cosmologia-y-la-vigilia|Sueños]]*) es uno de los Shajads más enigmáticos: ignora las luchas de poder entre sus hermanos para centrarse en sus propios fines ocultos (*Core Exxet*, p. 289).
 
 ## Naturaleza y filosofía
 

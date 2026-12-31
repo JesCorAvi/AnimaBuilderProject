@@ -32,7 +32,7 @@ Desmont es una aldea apartada y actualmente **sin habitantes** cuya historia rec
 Años atrás, la aldea prosperó de pronto cuando el rico y excéntrico mercader **Dylan Ferris** erigió a pocos kilómetros una inmensa mansión laberíntica. Casi toda la población empezó a trabajar para él directa o indirectamente y, gracias al flujo constante de oro, nadie hizo preguntas incómodas.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Ferris era en realidad un alto cargo de [[sol-negro|Sol Negro]] al servicio directo de la **familia Delacroix**. Recibió el encargo de desarrollar nuevas armas nigrománticas a partir de una copia incompleta del **Libro de los Muertos**. La mansión funcionaba como laboratorio secreto con decenas de científicos y alquimistas experimentando con animales no muertos, zombis, degolladores y otras creaciones. Su proyecto principal consistía en fabricar una nueva bestia muerta viviente tomando como base a varios **Tuan Dalyr** cautivos.
+Ferris era en realidad un alto cargo de [[sol-negro|Sol Negro]] al servicio directo de la **familia Delacroix**. Recibió el encargo de desarrollar nuevas armas nigrománticas a partir de una copia incompleta del **Libro de los Muertos**. La mansión funcionaba como laboratorio secreto con decenas de científicos y alquimistas experimentando con animales no muertos, zombis, degolladores y otras creaciones. Su proyecto principal consistía en fabricar una nueva bestia muerta viviente tomando como base a varios **[[alberia|Tuan Dalyr]]** cautivos.
 :::
 
 ## La masacre y el encubrimiento

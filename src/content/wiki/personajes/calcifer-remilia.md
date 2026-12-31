@@ -28,6 +28,6 @@ lot: G6F
 
 **Calcifer Remilia** (*Maestro de Armas Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 33).
 
-Rhundar (Ciudad, 31 000+ habitantes) Rhundar es la más sucia, salvaje y violenta ciudad de Corinia, un oscuro paraíso para los bárbaros que viven en ella.
+[[corinia|Rhundar]] (Ciudad, 31 000+ habitantes) Rhundar es la más sucia, salvaje y violenta ciudad de Corinia, un oscuro paraíso para los bárbaros que viven en ella.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

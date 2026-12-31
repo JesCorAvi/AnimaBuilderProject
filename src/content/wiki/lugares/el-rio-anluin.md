@@ -25,6 +25,6 @@ status: revisado
 lot: G7C
 ---
 
-**El río Anluin** es el único curso fluvial de gran caudal que atraviesa [[dalaborn|Dalaborn]]. Sus afluentes brotan en el sector oriental de la **Cordillera de los Vientos** y el río desemboca en el **Mar del Norte** abriendo paso a través de la **Meseta de Argadas** (junto a [[puerto-leena|Puerto Leena]]).
+**El río Anluin** es el único curso fluvial de gran caudal que atraviesa [[dalaborn|Dalaborn]]. Sus afluentes brotan en el sector oriental de la **Cordillera de los Vientos** y el río desemboca en el **Mar del Norte** abriendo paso a través de la **[[meseta-de-argadas|Meseta de Argadas]]** (junto a [[puerto-leena|Puerto Leena]]).
 
 Dadas las barreras montañosas de la costa, el Anluin constituye una importante arteria de tránsito tanto para embarcaciones mercantes como para pequeños buques de guerra.

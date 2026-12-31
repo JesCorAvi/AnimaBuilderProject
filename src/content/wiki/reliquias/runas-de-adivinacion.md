@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-Las **Runas de Adivinación** son un conjunto de pequeñas piedras grabadas desarrolladas originalmente en el antiguo Imperio de **Yehudah** (*Prometheus Exxet*, p. 56). Aunque sus usuarios las empleaban para leer el porvenir, su verdadero poder no es predecir el futuro, sino **forzar que suceda un destino concreto**.
+Las **Runas de Adivinación** son un conjunto de pequeñas piedras grabadas desarrolladas originalmente en el antiguo Imperio de **[[orden-de-yehudah|Yehudah]]** (*Prometheus Exxet*, p. 56). Aunque sus usuarios las empleaban para leer el porvenir, su verdadero poder no es predecir el futuro, sino **forzar que suceda un destino concreto**.
 
 ## Regla de uso
 - **Nivel de Poder:** `2` · **Fábula:** `120 / 180 / 240`.
@@ -39,7 +39,7 @@ Las **Runas de Adivinación** son un conjunto de pequeñas piedras grabadas desa
 | `4` | **Fortuna invertida** | Aplica las desventajas *Mala Suerte* y *Desafortunado*. |
 | `5` | **Vínculos** | Concede la ventaja *Encanto* (ayuda desinteresada y menor hostilidad). |
 | `6` | **Vínculos invertida** | Aplica la desventaja *Insufrible* (rechazo y mayor hostilidad violenta). |
-| `7` | **Poder** | `+1` al Cansancio máximo, `+1` a todas las acumulaciones físicas de Ki, **`+10` al `ACT`** y **`+10` al Potencial Psíquico**. |
+| `7` | **Poder** | `+1` al Cansancio máximo, `+1` a todas las acumulaciones físicas de Ki, **`+10` al `ACT`** y **`+10` al [[fundamentos-psiquicos|Potencial Psíquico]]**. |
 | `8` | **Poder invertida** | Agotamiento continuo: **`-10` a toda acción**. |
 | `9` | **Paz** | **`+10` a todas las Resistencias** e inmunidad a *Miedo* y *Terror*. |
 | `10` | **Paz invertida** | **`-10` a todas las Resistencias**. |

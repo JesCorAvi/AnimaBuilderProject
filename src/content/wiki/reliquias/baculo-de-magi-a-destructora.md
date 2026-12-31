@@ -24,14 +24,14 @@ status: revisado
 lot: E5B
 ---
 
-El **Báculo de Magia Destructora** es un bastón de bronce coronado por un cristal que perteneció a un dirigente del Imperio de **Yehudah** y más tarde a un **Azathoth** de la Orden (*Prometheus Exxet*, p. 75). Forjado mediante el sacrificio involuntario de cientos de personas, su cristal resplandece con luz azulada y revela un ojo demoníaco al canalizar gran energía.
+El **Báculo de Magia Destructora** es un bastón de bronce coronado por un cristal que perteneció a un dirigente del Imperio de **[[orden-de-yehudah|Yehudah]]** y más tarde a un **[[azathoth|Azathoth]]** de la Orden (*Prometheus Exxet*, p. 75). Forjado mediante el sacrificio involuntario de cientos de personas, su cristal resplandece con luz azulada y revela un ojo demoníaco al canalizar gran energía.
 
 ## Propiedades y reglas
 | Parámetro | Valor |
 | --- | --- |
 | **Nivel de Poder** | `3` |
 | **Fábula** | `180 / 240 / 280` |
-| **Potenciador Sobrenatural** *(Noción 2)* | **`+10` al `ACT` y a la Proyección Mágica ofensiva** (inaplicable a conjuros de *Esencia* o *Creación*). |
+| **Potenciador Sobrenatural** *(Noción 2)* | **`+10` al `ACT` y a la [[lanzamiento-y-proyeccion-magica|Proyección Mágica]] ofensiva** (inaplicable a conjuros de *Esencia* o *Creación*). |
 | **Resistencia** | Calidad **`+10`** para calcular Presencia y Resistencia del báculo. |
 | **Comunión con la Destrucción** *(Noción 2)* | Con [[teoremas-magicos|Magia Natural]]: **`+2` a controles de `POD`** y **`+40` al daño base** de conjuros ofensivos. Con la vía **Destrucción**: lanza el conjuro **un grado por encima** de su potencial. |
 | **Contenedor de Zeón** *(Noción 1)* | Almacena hasta **`1.000` puntos de Zeon**. |

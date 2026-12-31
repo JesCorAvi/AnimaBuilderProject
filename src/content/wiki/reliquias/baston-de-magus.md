@@ -31,7 +31,7 @@ Los **Bastones de Magus** (*varas de la magia*) son **diez** largas varas de mar
 | --- | --- |
 | **Nivel de Poder** | `3` |
 | **Fábula** | `140 / 280 / 320` |
-| **Potenciador Sobrenatural** *(Noción 2)* | **`+10` al `ACT` y a la Proyección Mágica** al canalizar conjuros. |
+| **Potenciador Sobrenatural** *(Noción 2)* | **`+10` al `ACT` y a la [[lanzamiento-y-proyeccion-magica|Proyección Mágica]]** al canalizar conjuros. |
 | **Resistencia** | Calidad **`+10`** para Presencia y Resistencia del bastón. |
 | **Contenedor de Conjuros** *(Noción 2)* | Almacena **1 conjuro** (≤ **`80` Zeón**) lanzado previamente con el bastón; se consume al liberarlo. |
 | **Magia Innata** *(Noción 2)* | Conjuros innatos con potencial equivalente a **`+10 ACT`**. |

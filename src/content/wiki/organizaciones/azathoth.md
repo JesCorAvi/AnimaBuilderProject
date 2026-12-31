@@ -38,5 +38,5 @@ lot: E3B
 ## Azathoth notables citados en los manuales
 
 * **Ambrose Magus** *(desertor):* abandonó Yehudah para fundar [[orden-de-magus|la Orden de Magus]] hace más de dos siglos (*Gaïa Vol. I*, p. 266).
-* **Malogrius** *(superviviente):* colaboró con *Guy Lambrose* en la Segunda Guerra Secreta y aprendió un ritual para prolongar su vida absorbiendo la de sus enemigos (*Gaïa Vol. II*, p. 170).
-* **Dos caídos en la Primera Guerra Secreta:** perecieron intentando controlar al Primigenio *Nyogtha* en la Cordillera de los Vientos (*Gaïa Vol. II*, p. 169).
+* **Malogrius** *(superviviente):* colaboró con *[[segunda-guerra-secreta-consorcio-de-las-sombras|Guy Lambrose]]* en la Segunda Guerra Secreta y aprendió un ritual para prolongar su vida absorbiendo la de sus enemigos (*Gaïa Vol. II*, p. 170).
+* **Dos caídos en la [[primera-guerra-secreta-primigenios|Primera Guerra Secreta]]:** perecieron intentando controlar al Primigenio *Nyogtha* en la Cordillera de los Vientos (*Gaïa Vol. II*, p. 169).

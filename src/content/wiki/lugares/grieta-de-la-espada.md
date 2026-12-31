@@ -25,6 +25,6 @@ status: revisado
 lot: G7C
 ---
 
-La **Grieta de la Espada** es una enorme fisura que parte de lo alto de los acantilados de la **Costa Brechada** y se interna varios kilómetros en [[arlan|Arlan]]. Llena de agua salada al conectar directamente con el mar, resulta navegable para barcos de bajo calado.
+La **Grieta de la Espada** es una enorme fisura que parte de lo alto de los acantilados de la **[[faro-de-bronwen|Costa Brechada]]** y se interna varios kilómetros en [[arlan|Arlan]]. Llena de agua salada al conectar directamente con el mar, resulta navegable para barcos de bajo calado.
 
 Su trazado completamente recto y sus paredes lisas llevan a muchos ocultistas a sospechar un origen sobrenatural de poder descomunal. El reciente interés de [[tol-rauko|Tol Rauko]] por la zona ha despertado también la codicia de [[sol-negro|Sol Negro]], ansiosa por apoderarse de lo que causó semejante cicatriz si aún yace allí.

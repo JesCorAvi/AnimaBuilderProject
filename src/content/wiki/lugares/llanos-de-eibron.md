@@ -26,6 +26,6 @@ lot: G7E
 
 **Llanos de Eibron** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 61).
 
-Las enormes planicies de Dalaborn, divididas en dos por el Anluin, se llaman los llanos de Eibron.
+Las enormes planicies de [[dalaborn|Dalaborn]], divididas en dos por el [[el-rio-anluin|Anluin]], se llaman los llanos de Eibron.
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

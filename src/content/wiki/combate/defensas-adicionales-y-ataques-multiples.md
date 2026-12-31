@@ -81,7 +81,7 @@ Para representar la pérdida de precisión al acelerar el ritmo, cada ataque ext
 - **Una sola acción activa:** sin importar cuántos golpes declares (`2`, `3` o `4`), la secuencia completa consume **una única acción activa** y no sufre el `-25` por acciones activas distintas.
 - **Reparto de objetivos y maniobras:** puedes repartir los golpes entre distintos rivales al alcance, mezclar [[maniobras-de-combate|Maniobras de Combate]] o ejecutar [[ataques-apuntados-y-puntos-vulnerables|ataques apuntados]], sumando los modificadores pertinentes.
 - **Pérdida por contraataque:** si eres impactado y puesto a la defensiva antes de completar la secuencia, pierdes automáticamente todos los ataques restantes.
-- **Múltiples Acciones Respuesta:** cada ataque adicional declarado puede reservarse como **contraataque** (ver ejemplo clásico de Celia en *Core Exxet*, p. 88). Una vez agotados los ataques declarados, aunque sigas defendiendo con éxito no podrás devolver más golpes ese asalto.
+- **Múltiples Acciones Respuesta:** cada ataque adicional declarado puede reservarse como **contraataque** (ver ejemplo clásico de [[celia|Celia]] en *Core Exxet*, p. 88). Una vez agotados los ataques declarados, aunque sigas defendiendo con éxito no podrás devolver más golpes ese asalto.
 - **Combinación con dos armas:** el golpe extra de [[combate-con-dos-armas-y-escudos|combate con dos armas]] se suma *después* de calcular el penalizador de ataques múltiples (tomando siempre el tamaño del arma mayor).
 
 :::callout{variant="ejemplo" title="Tres ataques con arma Media frente a dos armas"}

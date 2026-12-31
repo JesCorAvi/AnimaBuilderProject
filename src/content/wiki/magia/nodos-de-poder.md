@@ -44,8 +44,8 @@ lot: F2
 
 Cuando dos o más *Líneas del Dragón* se cruzan surge un **Nodo Existencial** (en todo Gaïa **solo existen siete**, sin listado nominal en *Arcana Exxet* pp. 122–124). Quien intente canalizarlo elige sus beneficios, suma sus modificadores a **Dificultad `10`** más la **Tabla 24**, y supera un **Control de `POD`** (**ignora** cualquier bono antinatural a `POD`). El éxito dura **`5` asaltos**; al expirar o querer cambiar ventajas se tira de nuevo.
 
-- **Regla de no apilamiento:** *`ACT +X`* no se elige dos veces ni se combina con *Multiplicador de ACT*. Tampoco se repiten *Nivel Máximo*, *Proyección Mágica*, *Potencial Psíquico*, *Proyección Psíquica* ni *Acumulaciones*.
-- **Conjuros mantenidos de Alta Magia / Divina:** pueden mantenerse indefinidamente *junto al Nodo*, pero al alejarse se extinguen en máximo **`1 día`**.
+- **Regla de no apilamiento:** *`ACT +X`* no se elige dos veces ni se combina con *Multiplicador de ACT*. Tampoco se repiten *Nivel Máximo*, *[[lanzamiento-y-proyeccion-magica|Proyección Mágica]]*, *[[fundamentos-psiquicos|Potencial Psíquico]]*, *[[uso-y-proyeccion-psiquica|Proyección Psíquica]]* ni *Acumulaciones*.
+- **Conjuros mantenidos de [[alta-magia-rituales-y-grimorios|Alta Magia]] / Divina:** pueden mantenerse indefinidamente *junto al Nodo*, pero al alejarse se extinguen en máximo **`1 día`**.
 
 ## Tablas 18, 20, 22 y 24: Bonificadores y modificadores
 

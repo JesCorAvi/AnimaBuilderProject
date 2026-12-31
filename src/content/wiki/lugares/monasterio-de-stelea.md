@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-El **Monasterio de Stelea** (*Edificación, `100+` habitantes*), consagrado a la resurrección de Cristo, es el mayor bastión de [[iglesia-de-abel|la Iglesia de Abel]] en [[moth|Moth]] (*Gaïa Vol. I*, p. 138). Antaño lujoso y hoy muy deteriorado, este recinto amurallado reúne tres edificios: la **Iglesia de la Iluminación**, la **Basílica del Corazón** y la **Capilla de los Olvidados**. Sus monjes estudian, meditan y envían sustitutos a las parroquias que quedan vacantes (como [[villa-de-tres-cruces|Villa de Tres Cruces]]).
+El **Monasterio de Stelea** (*Edificación, `100+` habitantes*), consagrado a la resurrección de [[las-guerras-de-la-cruz|Cristo]], es el mayor bastión de [[iglesia-de-abel|la Iglesia de Abel]] en [[moth|Moth]] (*Gaïa Vol. I*, p. 138). Antaño lujoso y hoy muy deteriorado, este recinto amurallado reúne tres edificios: la **Iglesia de la Iluminación**, la **Basílica del Corazón** y la **Capilla de los Olvidados**. Sus monjes estudian, meditan y envían sustitutos a las parroquias que quedan vacantes (como [[villa-de-tres-cruces|Villa de Tres Cruces]]).
 
 ## El proyecto del año 450 y la puerta secreta
 

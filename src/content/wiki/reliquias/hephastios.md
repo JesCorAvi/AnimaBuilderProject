@@ -24,12 +24,12 @@ status: revisado
 lot: E5B
 ---
 
-**Hephastios**, *el Brazo del Dios del Fuego*, es un guantelete hasta el hombro forjado en **Malebolgia, hueso de dragón ancestral y oro** (*Prometheus Exxet*, p. 70). Algunos historiadores sospechan que pertenece a las Trece Armas de Leyenda por ser obra del Clan del Norte, aunque se desconocen sus portadores originales. Actualmente se encuentra en manos de **Les Jaeger** de la Alianza Azur.
+**Hephastios**, *el Brazo del Dios del Fuego*, es un guantelete hasta el hombro forjado en **[[tuwileh|Malebolgia]], hueso de dragón ancestral y oro** (*Prometheus Exxet*, p. 70). Algunos historiadores sospechan que pertenece a las Trece Armas de Leyenda por ser obra del Clan del Norte, aunque se desconocen sus portadores originales. Actualmente se encuentra en manos de **[[les-jaeger|Les Jaeger]]** de la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]].
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `3+` · **Fábula:** `180 / 240 / 280`.
 - **Calidad:** **calidad `+15`**; con [[artes-marciales|Artes Marciales]] o combate desarmado no bonifica `HA`/Turno pero da **`+30` al daño base** y reduce **`3` puntos la `TA`**.
-- **Potenciador de Ki** *(Noción de Uso 3)*: **`+1` a acumulaciones de Ki en `FUE`, `POD` y `VOL`**, y alberga una **reserva de `20 Ki` genérico** extraíble con *Transmisión de Ki*.
+- **Potenciador de Ki** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3)*: **`+1` a acumulaciones de Ki en `FUE`, `POD` y `VOL`**, y alberga una **reserva de `20 Ki` genérico** extraíble con *Transmisión de Ki*.
 - **Dominio Marcial:** aprender sus tres técnicas ígneas cuesta **`20 CM`** (ninguna requiere acumular Ki previamente):
 
 | Técnica | Noción | Coste | Efecto |

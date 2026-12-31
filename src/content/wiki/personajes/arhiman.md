@@ -35,7 +35,7 @@ Los **Arhiman** ostentan el mismo rango que los *Señores de las Tinieblas*, per
 ## Aspecto, lealtades y carácter
 
 - **Apariencia:** hechos de pura oscuridad, exhiben una anatomía más humana que la de los Señores de las Tinieblas y visten armaduras ornamentadas (*Placas Sombrías*) salpicadas de lazos y cuchillas —con yelmo podrían confundirse con mortales—.
-- **Afiliación y contradicciones:** suelen vincularse a las doctrinas de los Shajads [[abbadon|Abbadon]], *Jedah* o *Meseguis*. Sus personalidades resultan contradictorias e imprevisibles: crueles y compasivos, violentos y sutiles; detestan y admiran a la humanidad a la vez, considerándola «la más fascinante aberración». En ocasiones forjan lazos con individuos interesantes solo para ver cómo los sorprenden.
+- **Afiliación y contradicciones:** suelen vincularse a las doctrinas de los Shajads [[abbadon|Abbadon]], *[[jedah|Jedah]]* o *[[meseguis|Meseguis]]*. Sus personalidades resultan contradictorias e imprevisibles: crueles y compasivos, violentos y sutiles; detestan y admiran a la humanidad a la vez, considerándola «la más fascinante aberración». En ocasiones forjan lazos con individuos interesantes solo para ver cómo los sorprenden.
 - **Residencia:** suelen evitar a los mortales y morar en lo más profundo de [[cosmologia-y-la-vigilia|La Vigilia]], aunque unos pocos sirven en ejércitos mercenarios o junto a un Señor de las Tinieblas afín.
 
 ## Modus Operandi y rasgos clave

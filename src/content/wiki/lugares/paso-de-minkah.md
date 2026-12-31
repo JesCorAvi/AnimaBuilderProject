@@ -26,6 +26,6 @@ lot: G7F
 
 **Paso de Minkah** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 209).
 
-Ubicado en el centro de la Cordillera de Sharanya, este gran paso de montaña es el único camino fácilmente franqueable que conecta la sabana con el desierto.
+Ubicado en el centro de la Cordillera de [[cordillera-de-sharanya|Sharanya]], este gran paso de montaña es el único camino fácilmente franqueable que conecta la sabana con el desierto.
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

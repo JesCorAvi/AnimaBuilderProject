@@ -39,9 +39,9 @@ lot: R12C
 
 ## Lannet frente a Shivat y los 21 templos
 
-En ambos imperios de Varja la fragmentación de la Vigilia altera las artes místicas, pero la presencia de las **Magatamas** marca una diferencia crítica:
+En ambos imperios de Varja la fragmentación de la Vigilia altera las artes místicas, pero la presencia de las **[[lannet|Magatamas]]** marca una diferencia crítica:
 
-- **Lannet (con Magatamas):** la convocatoria aplica **`+40` a Convocar** y **`-40` a Atar, Controlar y Desconvocar**, y solo responde a seres del *Samsara* o la *Vigilia de Varja* (salvo *Arcanos*). Las piedras de alma reparan el tejido y **no quedan brechas permanentes**.
+- **Lannet (con Magatamas):** la convocatoria aplica **`+40` a Convocar** y **`-40` a Atar, Controlar y Desconvocar**, y solo responde a seres del *[[shivat|Samsara]]* o la *Vigilia de Varja* (salvo *Arcanos*). Las piedras de alma reparan el tejido y **no quedan brechas permanentes**.
 - **Shivat (sin Magatamas):** mantiene el `+40 / -40` y la misma restricción de origen, pero además **reduce a la mitad (`½`) el coste en Zeón** de toda llamada o invocación, y cada convocatoria **rasga la realidad de forma irreversible durante siglos**.
 - **Templos de los Cinco Elementos:** la única forma de contener una brecha abierta es construir un templo de los Cinco Elementos a su alrededor (no repara la herida, pero sella el paso). El gobierno del Emperador Dorado ha levantado **`21` templos** hasta la fecha.
 
@@ -64,7 +64,7 @@ Cada conjuro lanzado en Shivat exige tirar **`1d100` (sin tiradas abiertas)** + 
 | `120 a 129` | Abertura considerable: se manifiesta algún espíritu de elevado poder |
 | `130 a 139` | Como la anterior, pero irrumpe un número mucho más elevado de criaturas o espíritus |
 | `140 a 149` | Abertura descomunal: surge una entidad (o entidades) de alto poder espiritual |
-| `150` o más | **Portal continuo:** se manifiesta la máxima potencia de esa capa (ej. un *Kami Ashura*, una de las nueve grandes bestias de *Tiryagyoni* o una encarnación de *Tsukiyomi*), activa en el mundo real mientras no se cierre la brecha |
+| `150` o más | **Portal continuo:** se manifiesta la máxima potencia de esa capa (ej. un *Kami Ashura*, una de las nueve grandes bestias de *Tiryagyoni* o una encarnación de *[[shukyokami|Tsukiyomi]]*), activa en el mundo real mientras no se cierre la brecha |
 
 - **Vínculo con un plano:** el DJ puede permitir que la esencia de un hechicero esté atada a una de las capas del Samsara para alimentar sus poderes en Shivat, otorgando ventajas o habilidades innatas derivadas de esa sincronización.
 

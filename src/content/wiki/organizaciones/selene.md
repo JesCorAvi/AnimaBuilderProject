@@ -31,7 +31,7 @@ lot: E3A
 
 ## Panorama, reclutamiento y las tres reglas
 
-**Selene** es una refinada secta mercenaria de entre **`200` y `300`** mujeres (*Core Exxet*, p. 265; *Gaïa Vol. I*, p. 271) dedicadas al asesinato, el espionaje y la escolta sin distinguir entre objetivos humanos o sobrenaturales. Se llaman **«hermanas»**, se reconocen por un diminuto **amuleto de plata con forma de estilete** y veneran a *Selene, Diosa de la Luna* ([[los-ascendidos|Los Ascendidos]], *Gaïa Vol. I*, p. 265). Su líder absoluta es la *Sylvain* **[[alaxa|Alaxa]]** (>700 años, juventud preservada por rituales).
+**Selene** es una refinada secta mercenaria de entre **`200` y `300`** mujeres (*Core Exxet*, p. 265; *Gaïa Vol. I*, p. 271) dedicadas al asesinato, el espionaje y la escolta sin distinguir entre objetivos humanos o sobrenaturales. Se llaman **«hermanas»**, se reconocen por un diminuto **amuleto de plata con forma de estilete** y veneran a *Selene, Diosa de la Luna* ([[los-ascendidos|Los Ascendidos]], *Gaïa Vol. I*, p. 265). Su líder absoluta es la *[[cultura-sylvain|Sylvain]]* **[[alaxa|Alaxa]]** (>700 años, juventud preservada por rituales).
 
 * **Selección y rango:** reclutan huérfanas **menores de 8 años** atractivas y con talento marcial (o hijas enviadas voluntariamente por una hermana) para formarlas en la isla de Selene como **adeptas**. Al superar la prueba final se convierten en **hermanas** con plena libertad fuera de la isla.
 * **Las tres reglas obligatorias:**
@@ -43,7 +43,7 @@ lot: E3A
 
 Aunque prefieren subterfugio y seducción (muchas desprecian a los hombres y prefieren parejas femeninas), dominan un estilo marcial propio, Ki y Técnicas de combate capaces de barrer batallones. Su arma favorita son **estiletes arrojadizos impregnados en veneno de cobra blanca**. Mantienen contactos con [[sol-negro|Sol Negro]], [[samael|Samael]] y consejos de Ciudades de Libre Comercio, y una fuerte rivalidad con [[clan-barakah|el Clan Barakah]].
 
-* **Origen trágico:** fundada mucho antes de Cristo por ~100 mujeres *Duk'zarist* devotas de la filosofía de la señora de la luna para perfeccionar cuerpo y espíritu; se abrieron a todas las razas en una isla del Mar Interior. Durante la Guerra de Dios, *Rah* las juzgó demasiado cercanas a la religión y ordenó exterminar la isla. Las únicas supervivientes fueron unas jóvenes ausentes en una misión —entre ellas la niña **Alaxa**—, quienes invirtieron su filosofía pacífica para sobrevivir vendiendo su arte letal al mejor postor.
+* **Origen trágico:** fundada mucho antes de [[las-guerras-de-la-cruz|Cristo]] por ~100 mujeres *[[cultura-dukzarist|Duk'zarist]]* devotas de la filosofía de la señora de la luna para perfeccionar cuerpo y espíritu; se abrieron a todas las razas en una isla del Mar Interior. Durante la [[historia-y-cronologia-de-gaia|Guerra de Dios]], *Rah* las juzgó demasiado cercanas a la religión y ordenó exterminar la isla. Las únicas supervivientes fueron unas jóvenes ausentes en una misión —entre ellas la niña **Alaxa**—, quienes invirtieron su filosofía pacífica para sobrevivir vendiendo su arte letal al mejor postor.
 * **La isla de Selene y *Templo de la Luna*:** enclave paradisíaco prácticamente inaccesible en [[el-mar-interior|el Mar Interior]]. Alberga a las adeptas, instructoras veteranas y a Alaxa (custodiada por cuatro de las mejores hermanas). En siete siglos solo se ha convocado reunión general **cinco veces**.
 
 ## Kali, la ejecutora

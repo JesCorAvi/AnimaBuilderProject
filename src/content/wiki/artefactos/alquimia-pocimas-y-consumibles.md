@@ -73,10 +73,10 @@ lot: E
 
 A diferencia de los artefactos permanentes, las pócimas se consumen al usarse y suelen activar controles de **[[caracteristicas-y-resistencias|RV]]**:
 
-- **Livanne (Poción de Vida):** dosis completa da *Regeneración 16* durante `5` asaltos (*Intermedia* Nv 2: `10` asaltos; *Mayor* Nv 2+: *Regeneración 17* `10` asaltos). Dosis parcial solo dura `2` asaltos pero cuenta entera para **Intoxicación** (`>2/h` o `>3/24h` → `RV 140` o *Dolor*).
-- **Nill (Antídoto Absoluto):** cura como antídoto nivel `80` o previene con `+80 RV` (`-10/hora`). Tomarlo un mes entero da **`+20 RV` permanente**, pero anula para siempre cualquier antídoto futuro (ver [[accidentes-venenos-y-enfermedades|Venenos y Enfermedades]]).
-- **Qiyamah y Frenesí:** drogas de combate; *Qiyamah* da `10–12 h` de `+2 FUE/DES/AGI/PER`, `+20` Turno y acciones **Inhumanas**, con altísimo riesgo de muerte y toxicidad residual (`+10 RV` si no esperas `1` mes; `-5/año`).
-- **Danu (Agua de la Vida):** anima materia o resucita un cadáver (si el alma aún no se separó); segunda exposición la incinera.
-- **Incienso Espiritual:** **no requiere PP**, solo **`180` Ocultismo, `120` Herbolaria y `80` Animales** con flora/insectos del Nuevo Continente; separa alma y cuerpo (sin Ki, `½ ACT` y `½ Potencial Psíquico`).
+- **[[livanne-pocion-de-vida|Livanne]] (Poción de Vida):** dosis completa da *Regeneración 16* durante `5` asaltos (*Intermedia* Nv 2: `10` asaltos; *Mayor* Nv 2+: *Regeneración 17* `10` asaltos). Dosis parcial solo dura `2` asaltos pero cuenta entera para **Intoxicación** (`>2/h` o `>3/24h` → `RV 140` o *Dolor*).
+- **Nill ([[nill-antidoto-absoluto|Antídoto Absoluto]]):** cura como antídoto nivel `80` o previene con `+80 RV` (`-10/hora`). Tomarlo un mes entero da **`+20 RV` permanente**, pero anula para siempre cualquier antídoto futuro (ver [[accidentes-venenos-y-enfermedades|Venenos y Enfermedades]]).
+- **[[qiyamah|Qiyamah]] y [[frenesi|Frenesí]]:** drogas de combate; *Qiyamah* da `10–12 h` de `+2 FUE/DES/AGI/PER`, `+20` Turno y acciones **Inhumanas**, con altísimo riesgo de muerte y toxicidad residual (`+10 RV` si no esperas `1` mes; `-5/año`).
+- **Danu ([[danu-agua-de-la-vida|Agua de la Vida]]):** anima materia o resucita un cadáver (si el alma aún no se separó); segunda exposición la incinera.
+- **Incienso Espiritual:** **no requiere PP**, solo **`180` Ocultismo, `120` Herbolaria y `80` Animales** con flora/insectos del [[eurakia-y-los-interregnos|Nuevo Continente]]; separa alma y cuerpo (sin Ki, `½ ACT` y `½ Potencial Psíquico`).
 
 Ver también [[materiales-especiales-y-gemas|Materiales Especiales y Gemas]], [[estados-alterados|Estados Alterados]] y [[cansancio-y-recuperacion|Cansancio y Recuperación]].

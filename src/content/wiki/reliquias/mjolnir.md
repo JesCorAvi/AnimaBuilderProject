@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Mjolnir**, *el Martillo del Trueno y las Tormentas*, fue portado por **Ruatha Synn** contra el dragón **Hatherell** y **Bloodbane** (*Prometheus Exxet*, p. 101). Forjado en un nexo por el Clan del Norte con un fragmento del corazón de cristal del Aeon **Rudraskha**, hoy está en poder de agentes especiales imperiales (sin vínculo completo).
+**Mjolnir**, *el Martillo del Trueno y las Tormentas*, fue portado por **[[ruatha-synn|Ruatha Synn]]** contra el dragón **Hatherell** y **Bloodbane** (*Prometheus Exxet*, p. 101). Forjado en un nexo por el Clan del Norte con un fragmento del corazón de cristal del Aeon **[[compendio-de-grandes-bestias-y-aeones|Rudraskha]]**, hoy está en poder de agentes especiales imperiales (sin vínculo completo).
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |
@@ -33,7 +33,7 @@ lot: E5D1
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `4` · **Fábula:** `80 / 280 / 320` · **Vinculación:** fuerza de carácter, superación y obsesión por vencer.
-- **Calidad y Restricción:** martillo **`+20`** (Pres. `220`, daña energía). Quien no descienda de los Lim Sidhe afronta **`FUE 18` requerida**.
+- **Calidad y Restricción:** martillo **`+20`** (Pres. `220`, daña energía). Quien no descienda de los [[lillium|Lim Sidhe]] afronta **`FUE 18` requerida**.
 - **El Poder de la Tormenta:** todo golpe causa impacto de **`FUE 12`** (o la del portador si es mayor).
 - **Vendaval** *(Noción 2)*: gasta **`1` Cansancio** para ampliar el ataque en área a **`5 m`**.
 - **Terremoto** *(Ritual, `1/min`, `5 Ki` o `100 Zeón`)*: en **`50 m`**, exige **`AGI 14`** o caer 3 asaltos; destruye estructuras con barrera `< 80` (daña `< 100`).

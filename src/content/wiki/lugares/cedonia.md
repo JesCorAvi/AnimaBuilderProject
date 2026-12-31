@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-**Cedonia** (*Ciudad, `16.000+` habitantes*) es el segundo muelle de [[bellafonte|Bellafonte]], con una capacidad de amarre comparable a [[puerto-de-ripia|Ripia]] pero especializada en la construcción gracias a las cercanas canteras de *mármol blanco de Lavín* en las *Sierras Blancas* (*Gaïa Vol. I*, p. 107).
+**Cedonia** (*Ciudad, `16.000+` habitantes*) es el segundo muelle de [[bellafonte|Bellafonte]], con una capacidad de amarre comparable a [[puerto-de-ripia|Ripia]] pero especializada en la construcción gracias a las cercanas canteras de *mármol blanco de Lavín* en las *[[sierras-blancas|Sierras Blancas]]* (*Gaïa Vol. I*, p. 107).
 
 ## Urbanismo funcional y mercantes cedonios
 

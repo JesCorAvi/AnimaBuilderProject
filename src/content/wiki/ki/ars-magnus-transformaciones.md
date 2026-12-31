@@ -37,7 +37,7 @@ status: revisado
 lot: F3
 ---
 
-Todas las transformaciones son **Ars Magnus Mayores** que pueden combinarse con cualquier Técnica de Ki, pero **no pueden apilarse** con otro *Ars Magnus* que implique transformación física.
+Todas las transformaciones son **Ars [[iglesia-de-abel|Magnus]] Mayores** que pueden combinarse con cualquier Técnica de Ki, pero **no pueden apilarse** con otro *Ars Magnus* que implique transformación física.
 
 ## El Despertar (50 PD / 50 CM, p. 091)
 
@@ -55,7 +55,7 @@ Todas las transformaciones son **Ars Magnus Mayores** que pueden combinarse con 
 ## Eliodón (20 PD / 40 CM, p. 092)
 
 - **Requisitos:** `HA 150+`, `HD 150+` y el [[ventajas-desventajas-y-legados|Legado de Sangre]] *Sangre de las Grandes Bestias*.
-- **Mecánica:** otorga una reserva adicional de **`2 × Presencia` PD** para comprar *Habilidades Esenciales* y *Poderes de Criatura* (*Core Exxet*, cap. 26) como si tuviera **`Gnosis 20`**.
+- **Mecánica:** otorga una reserva adicional de **`2 × Presencia` PD** para comprar *[[poderes-y-capacidades-de-monstruo|Habilidades Esenciales]]* y *Poderes de Criatura* (*Core Exxet*, cap. 26) como si tuviera **`Gnosis 20`**.
 - **Forma fijada:** las elecciones se fijan en la **primera transformación** y deben repetirse siempre. Al subir de nivel, los nuevos PD ganados pueden gastarse en mejorar poderes existentes (pagando la diferencia) o añadir nuevos.
 - **Activación y duración:** acción pasiva (efectiva al **siguiente asalto**). Cuesta **`3 Ki / asalto`** y debe mantenerse un **mínimo de `5` asaltos**: si el personaje no posee más de **`15 Ki`**, no puede activarla.
 

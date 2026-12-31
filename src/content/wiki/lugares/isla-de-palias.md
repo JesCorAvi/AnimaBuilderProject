@@ -25,12 +25,12 @@ status: revisado
 lot: E6A1
 ---
 
-La **Isla de Pálias** (*Isla media, `300+` habitantes en apariencia*) es una inquietante isla boscosa del Mar Interior habitada únicamente por muñecos animados con almas humanas y animales (*Gaïa Vol. I*, p. 246).
+La **Isla de Pálias** (*Isla media, `300+` habitantes en apariencia*) es una inquietante isla boscosa del [[el-mar-interior|Mar Interior]] habitada únicamente por muñecos animados con almas humanas y animales (*Gaïa Vol. I*, p. 246).
 
 ## La tragedia de Origal y Alice
 
 - **El naufragio:** años atrás, el antiguo *Magus Rex* **Origal** abandonó [[gabriel|Gabriel]] hacia el sur junto a su hija pequeña *Alice*, pero su goleta chocó contra unos arrecifes y despertó en la playa con la niña casi muerta.
-- **Transmigración incompleta:** cuando intentó salvarla con magia, la influencia residual de la Máquina de Rah interfirió en el conjuro. Desesperado, transmigró el alma de Alice a su marioneta de madera; el hechizo triunfó solo a medias y la niña quedó atada de forma inseparable al muñeco.
+- **Transmigración incompleta:** cuando intentó salvarla con magia, la influencia residual de la [[maquina-de-rah|Máquina de Rah]] interfirió en el conjuro. Desesperado, transmigró el alma de Alice a su marioneta de madera; el hechizo triunfó solo a medias y la niña quedó atada de forma inseparable al muñeco.
 - **Sociedad de marionetas:** enloquecido por la culpa, Origal fabricó compañeros cada vez más perfectos (indistinguibles de humanos reales) y transmigró en ellos las almas de toda la fauna y población de la isla. Luego creó un cuerpo idéntico a Alice alojando dentro el muñeco original, otra marioneta poderosa para **su propia alma**, y una segunda llamada **«Momo»** como protectora y compañera de su hija.
 
 ## Lugares internos

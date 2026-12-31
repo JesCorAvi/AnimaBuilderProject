@@ -31,4 +31,4 @@ El **Bosque Forad** es una extensa franja forestal de kilómetros de longitud qu
 
 Aunque abundan los mitos y leyendas sobre sus profundidades, el bosque alberga diversas poblaciones y clanes menores; algunos mantienen intercambios comerciales con la **Costa de Comercio** (véase [[gabriel|Gabriel]] y [[phaion-eien-seimon|Phaion]]).
 
-Forad es célebre sobre todo por ser el lugar donde el legendario **rey Holst** creció junto a la elfa **Melkiren** y donde fue enterrado, si bien la ubicación exacta de su tumba sigue siendo un misterio sin resolver.
+Forad es célebre sobre todo por ser el lugar donde el legendario **rey [[holst|Holst]]** creció junto a la elfa **Melkiren** y donde fue enterrado, si bien la ubicación exacta de su tumba sigue siendo un misterio sin resolver.

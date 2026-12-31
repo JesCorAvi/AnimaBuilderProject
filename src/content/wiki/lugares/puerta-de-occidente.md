@@ -25,7 +25,7 @@ status: revisado
 lot: G7F
 ---
 
-La **Puerta de Occidente** data de la época de **Kuon Teikoku**, alzada hace **dos mil años** como supuesto portal místico de unión entre las islas orientales y el continente frente a su gemela, la [[puerta-de-oriente|Puerta de Oriente]] en [[phaion-eien-seimon|Phaion]]. Consiste en dos ciclópeas **columnas rojas de más de cien metros** coronadas por una gran losa metálica.
+La **Puerta de Occidente** data de la época de **Kuon [[hymnos-sacra|Teikoku]]**, alzada hace **dos mil años** como supuesto portal místico de unión entre las islas orientales y el continente frente a su gemela, la [[puerta-de-oriente|Puerta de Oriente]] en [[phaion-eien-seimon|Phaion]]. Consiste en dos ciclópeas **columnas rojas de más de cien metros** coronadas por una gran losa metálica.
 
 ## El pueblo
 

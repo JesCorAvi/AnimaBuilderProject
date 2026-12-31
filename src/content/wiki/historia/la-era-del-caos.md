@@ -30,14 +30,14 @@ lot: E5E
 | Fecha aprox. | Acontecimiento |
 | --- | --- |
 | **`-10.000`** | Los Kami descienden al mundo. |
-| **`-4.000`** | Desaparece la Ciudad Olvidada. |
-| **`-3.000 / -2.700`** | Fundación de *Al Kairr* en el río Iometh; *El Eyad* recibe las revelaciones de Jihamath. |
-| **`-2.500 / -2.400`** | Fundación y caída de **Sólomon** (*las Siete Horas de Fuego*). |
-| **`-1.900 / -1.400`** | *Elura'amman* desciende sobre Al-Enneth; choque aéreo con *Nogos Roxxas* y destrucción de *Al Abyan*. |
+| **`-4.000`** | Desaparece la [[la-ciudad-olvidada|Ciudad Olvidada]]. |
+| **`-3.000 / -2.700`** | Fundación de *Al Kairr* en el río [[rio-iometh|Iometh]]; *[[fe-enneath|El Eyad]]* recibe las revelaciones de Jihamath. |
+| **`-2.500 / -2.400`** | Fundación y caída de **[[solomon|Sólomon]]** (*las Siete Horas de Fuego*). |
+| **`-1.900 / -1.400`** | *[[nahime|Elura'amman]]* desciende sobre Al-Enneth; choque aéreo con *Nogos Roxxas* y destrucción de *Al Abyan*. |
 | **`-1.500`** | Las naciones élficas sellan a la mayoría de los **Dioses Primigenios** en la Cordillera de los Vientos. |
-| **`-1.200 / -1.185`** | *Kuon Teikoku* funda *Eien Seimon*; rebelión de *Hideyuki*; surgen [[lannet|Lannet]] y [[shivat|Shivat]]. |
-| **`-750 / -700`** | Gran Guerra de los Devas; Ciclo de Gloria de [[estigia|Estigia]]. |
-| **`-540 / -500`** | Guerras de Pelegrí y caída de *Mnemósite*; **Holst** unifica *Haufmarsormen*. |
+| **`-1.200 / -1.185`** | *Kuon [[hymnos-sacra|Teikoku]]* funda *Eien Seimon*; rebelión de *Hideyuki*; surgen [[lannet|Lannet]] y [[shivat|Shivat]]. |
+| **`-750 / -700`** | Gran Guerra de los Devas; [[desierto-de-meskhenet|Ciclo de Gloria]] de [[estigia|Estigia]]. |
+| **`-540 / -500`** | Guerras de Pelegrí y caída de *Mnemósite*; **[[holst|Holst]]** unifica *[[haufman|Haufmarsormen]]*. |
 | **`-400 / -300 / -200`** | Ofensiva fallida de Shivat en [[baho|Baho]] (*Parvati*); reunificación de [[kushistan|Kushistán]]; conquista de [[hendell|Hendell]] por *Alfarinn*. |
 
 Véase [[las-guerras-de-la-cruz|Las Guerras de la Cruz]] y [[historia-y-cronologia-de-gaia|Historia y Cronología de Gaïa]].

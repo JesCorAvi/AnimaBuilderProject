@@ -36,6 +36,6 @@ lot: E5D1
 - **Dote de la Sangre:** *Quebradora de Magia* (daño ×4 a escudos) y *Calibrada* (Lanzable sin penalizador).
 - **Mango y Peso Absurdo:** **`+3`** contra desarme; exige **`FUE 13`**.
 - **Embate** *(Noción 2)*: aplicar **`-20` a `HA`** provoca Embate con la `FUE` del portador.
-- **Carga de Poder** *(Noción 2)*: declarada antes de tirar Iniciativa, otorga **`+20` a `HA` y Daño** ese turno (espera `5` asaltos).
+- **Carga de Poder** *(Noción 2)*: declarada antes de tirar [[iniciativa|Iniciativa]], otorga **`+20` a `HA` y Daño** ese turno (espera `5` asaltos).
 
 Véase [[maniobras-de-combate|Maniobras de Combate]].

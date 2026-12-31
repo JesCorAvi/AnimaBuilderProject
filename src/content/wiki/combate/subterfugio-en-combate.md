@@ -58,7 +58,7 @@ Cualquier personaje puede intentar un ataque asesino contra un blanco inconscien
 
 1. **Aproximación:** superar un control enfrentado de **`Sigilo`** contra **`Advertir`** de la víctima.
 2. **Impacto por Espalda y Sorpresa:** una vez al alcance cuerpo a cuerpo, el objetivo sufre **Espalda (`-80 HD`)** y **Sorpresa (`-90 HD`)**, es decir, **`-170` a su Defensa** (errata oficial *CW3*, p. 2; ver recuadro abajo). Puede usarse para matar, [[ataques-apuntados-y-puntos-vulnerables|dejar inconsciente]] o *Engatillar*.
-3. **Defensa sobrenatural imprevista:** si el blanco no está trabado en combate ni espera peligro alguno, conserva la opción de defenderse con magia, psíquica o Ki, pero ve **reducidos a la mitad su `ACT`, sus acumulaciones de Ki y su Potencial Psíquico** (no ocurre si estaba prevenido).
+3. **Defensa sobrenatural imprevista:** si el blanco no está trabado en combate ni espera peligro alguno, conserva la opción de defenderse con magia, psíquica o Ki, pero ve **reducidos a la mitad su `ACT`, sus acumulaciones de Ki y su [[fundamentos-psiquicos|Potencial Psíquico]]** (no ocurre si estaba prevenido).
 4. **Ataque sigiloso:** si además desea que nadie alrededor note lo ocurrido al matar o noquear al objetivo (salvo quien mire directamente a la víctima), debe **limitar su `HA` máxima al valor de su `Sigilo`** (ej. `HA 140` y `Sigilo 80` → ataca con `80`).
 
 :::author-faq{id="faq-subt-errata-170"}:::

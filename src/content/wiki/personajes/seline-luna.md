@@ -60,7 +60,7 @@ lot: E1D
 
 ## Origen, guerra contra Malekith y cautiverio en Corvinus
 
-**Seline Luna** nació en [[cosmologia-y-la-vigilia|La Vigilia]] a partir del terror extremo de una joven asesinada sin dolor físico (*Dramatis Personae Vol. II*, p. 14). Vinculada instintivamente a cada zona oscura del miedo, ascendió en pocas décadas a **Señora de las Pesadillas**: con cientos de pesadillas sirviéndola y tratos en todo Gaïa, gobernó durante siglos **La Red Oscura**, un reino solo superado entonces por *Tsukiyomi*.
+**Seline Luna** nació en [[cosmologia-y-la-vigilia|La Vigilia]] a partir del terror extremo de una joven asesinada sin dolor físico (*Dramatis Personae Vol. II*, p. 14). Vinculada instintivamente a cada zona oscura del miedo, ascendió en pocas décadas a **Señora de las Pesadillas**: con cientos de pesadillas sirviéndola y tratos en todo Gaïa, gobernó durante siglos **La Red Oscura**, un reino solo superado entonces por *[[shukyokami|Tsukiyomi]]*.
 
 Su supremacía se quebró cuando **[[malekith|Malekith]]** (*Príncipe de los Cuervos*) decidió absorber su dominio (*Gaïa Vol. I*, p. 133). Durante casi **dos décadas** Seline puso en jaque a [[graven|Graven]] aprovechando la movilidad de sus Hilos —llegando a sacrificar uno para arrojar el grueso de las tropas de Malekith en mitad de [[el-dominio|El Dominio]]—. Vencida al fin por poder puro, rompió la estructura de la Red dispersando la mitad de sus Hilos y huyó al mundo real. Debilitada, fue sellada por templarios de [[tol-rauko|Tol Rauko]], cuyo barco naufragó en **[[corvinus|Corvinus]]** (*Gaïa Vol. I*, p. 241). Allí *Galael* (siervo renegado de Malekith bajo el disfraz del *Marqués de Cavalcanti*) la drenó durante una década hasta que los náufragos del zepelín *La Dama* la liberaron y acabaron con su captor.
 
@@ -88,7 +88,7 @@ Su ficha refleja su poder pleno (`DP2`, p. 14); hoy está ligeramente por debajo
 En vez de un único territorio, **La Red Oscura** enlazaba más de medio centenar de «Hilos» terroríficos móviles (calles, castillos, bosques o una montaña entera) que se proyectaban sobre lugares reales análogos: se estima que al menos **una cuarta parte de las leyendas urbanas del Viejo Continente** proceden de ella (*DP2*, pp. 16–17). Tras dispersarla, quedan aún **más de veinte Hilos libres** que Seline planea recuperar con paciencia:
 
 * **La Calle 33:** callejón oscuro lleno de ratas y olor a vinagre que se manifiesta donde se rumoree una muerte. *El Asesino*, figura enmascarada imparable con garfio o machete, persigue a las víctimas por pasajes retorcidos dándoles margen justo para huir (masacra a quien se queda).
-* **El Circo Milloneti:** regentado por *Popo* y sus payasos, aparece 1–2 días antes que un circo real, reparte entradas gratis y desaparece tras la primera noche. Libres de las reglas de Seline, los payasos han convertido la función en un matadero cruel. **Nunca actúa en el Nuevo Continente**, bloqueado existencialmente por el circo demoníaco rival de *Halloway* (*CB*, 05/06/2020).
+* **El Circo Milloneti:** regentado por *Popo* y sus payasos, aparece 1–2 días antes que un circo real, reparte entradas gratis y desaparece tras la primera noche. Libres de las reglas de Seline, los payasos han convertido la función en un matadero cruel. **Nunca actúa en el [[eurakia-y-los-interregnos|Nuevo Continente]]**, bloqueado existencialmente por el circo demoníaco rival de *Halloway* (*CB*, 05/06/2020).
 * **La Montaña Embrujada** (*CB*, 05/06/2020): encabezada por un kami menor asesino huido de Varja y una familia arquetípica de pesadillas (aparece en cualquier sitio salvo Varja).
 
 :::callout{variant="aviso" title="Solo Director de Juego — El secreto de su nacimiento y Eljared"}
@@ -98,9 +98,9 @@ La joven de cuyo miedo nació Seline era en realidad una **agente de [[imperium|
 ## Notas curiosas
 
 * Solo compró el *Anillo Lunar* porque le gustaba su nombre (le molesta lo poco poderoso que es).
-* Es buena amiga de la princesa oscura *Demiurgos* (gata real, hermana mayor de Malachi y compañera de [[millenium|Millenium]]); se conocieron siendo gatas (*DP2*, p. 17; *CB*, 05/06/2020).
+* Es buena amiga de la princesa oscura *[[jurgand|Demiurgos]]* (gata real, hermana mayor de Malachi y compañera de [[millenium|Millenium]]); se conocieron siendo gatas (*DP2*, p. 17; *CB*, 05/06/2020).
 * Cortó amistad con [[etheldrea|Etheldrea]] cuando la Primera Bruja rehusó enfrentar a Malekith (ella le aconsejó retirarse).
-* No odia realmente a Malekith porque tuvo la cortesía de invitarla a pasear y anunciar educadamente su ataque (en forma de *Duk'zarist* con corona; después combatió como serpiente alada).
+* No odia realmente a Malekith porque tuvo la cortesía de invitarla a pasear y anunciar educadamente su ataque (en forma de *[[cultura-dukzarist|Duk'zarist]]* con corona; después combatió como serpiente alada).
 * Detesta la soledad; fabricó una «hija» (*Panda*), que intentó matarla y huyó por La Vigilia.
 * Odia los reptiles y en especial las **tortugas** (recuerdo inconsciente de la agente muerta, casi devorada viva por *Kappas*; *CB*, 05/06/2020). No puede amar románticamente.
 

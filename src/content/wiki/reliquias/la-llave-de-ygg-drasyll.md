@@ -24,7 +24,7 @@ status: revisado
 lot: E5D2
 ---
 
-**La Llave de Yggdrasyll** es una esfera cristalina rodeada de aros dorados giratorios alojada en el interior del reloj de las almas —el artefacto más poderoso de toda la existencia (*Prometheus Exxet*, pp. 110–111). Solo tiene **tres menciones históricas**: los escritos de **Ghestal**, las investigaciones de **Sólomon** previas a las Siete Horas de Fuego, y el testimonio de **[[zhorne-giovanni|Zhorne Giovanni]] y [[karla-edil-sith|Karla Sith]]**, que la vieron sin llevársela. En algún momento de los últimos `700` años alguien la extrajo y la usó brevemente antes de devolverla a su origen.
+**La Llave de Yggdrasyll** es una esfera cristalina rodeada de aros dorados giratorios alojada en el interior del reloj de las almas —el artefacto más poderoso de toda la existencia (*Prometheus Exxet*, pp. 110–111). Solo tiene **tres menciones históricas**: los escritos de **Ghestal**, las investigaciones de **[[solomon|Sólomon]]** previas a las Siete Horas de Fuego, y el testimonio de **[[zhorne-giovanni|Zhorne Giovanni]] y [[karla-edil-sith|Karla Sith]]**, que la vieron sin llevársela. En algún momento de los últimos `700` años alguien la extrajo y la usó brevemente antes de devolverla a su origen.
 
 ## Propiedades y peligro mortal
 - **Nivel de Poder:** `5+` · **Fábula:** `320 / 440 / 560` · **Uso:** un acto por asalto.

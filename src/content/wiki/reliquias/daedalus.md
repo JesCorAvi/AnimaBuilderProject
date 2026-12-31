@@ -39,7 +39,7 @@ El alma de Davinel Nux no fue destruida, sino **fragmentada en varios individuos
 - **Nivel de Poder:** `3+` · **Fábula:** `280 / 320 / 440`.
 - **Calidad:** **`-5`** si se emplea cuerpo a cuerpo, pero **`+15`** a efectos de Presencia y Resistencia.
 - **Sentiente:** **`INT 10`**, se comunica mediante ideas/susurros (no habla), ve lo sobrenatural y posee **`160` en Ocultismo**.
-- **Direccionamiento** *(Noción de Uso 2)*: **`+20` a la Proyección Mágica ofensiva**.
+- **Direccionamiento** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: **`+20` a la Proyección Mágica ofensiva**.
 - **Filo de Magia** *(Noción de Uso 2)*: una vez por asalto convierte un conjuro de *Ataque* en un tajo a **`30 m`** (un solo blanco): ataca en **Filo**, reduce **`6` puntos la `TA`** y suma **`+20` al daño base** (**`+60`** si el hechizo original tenía área).
 - **Contenedor de Zeón** *(Noción de Uso 1)*: almacena hasta **`1.500` puntos de Zeon**.
 

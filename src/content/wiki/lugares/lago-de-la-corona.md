@@ -25,8 +25,8 @@ status: revisado
 lot: G7E
 ---
 
-El **Lago de la Corona** es un enorme lago de aguas cristalinas situado en el norte de [[abel|Abel]], destino frecuente de visitantes por la belleza de su entorno. En su centro emerge el islote conocido como **«El Ojo de la Medianoche»**, que en la antigüedad albergó un poderoso **nodo artificial de magia** del imperio de Sólomon.
+El **Lago de la Corona** es un enorme lago de aguas cristalinas situado en el norte de [[abel|Abel]], destino frecuente de visitantes por la belleza de su entorno. En su centro emerge el islote conocido como **«El Ojo de la Medianoche»**, que en la antigüedad albergó un poderoso **nodo artificial de magia** del imperio de [[solomon|Sólomon]].
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Aunque no es público, la Sumo Arzobispo **Eljared** empleó el islote como residencia temporal y alzó allí una extraña mansión actualmente vacía. Pese a la desaparición del nodo y la destrucción de todas las **Logias Perdidas**, el islote conserva una enorme potencia para quienes poseen capacidades sobrenaturales.
+Aunque no es público, la Sumo Arzobispo **Eljared** empleó el islote como residencia temporal y alzó allí una extraña mansión actualmente vacía. Pese a la desaparición del nodo y la destrucción de todas las **[[logias-perdidas|Logias Perdidas]]**, el islote conserva una enorme potencia para quienes poseen capacidades sobrenaturales.
 :::

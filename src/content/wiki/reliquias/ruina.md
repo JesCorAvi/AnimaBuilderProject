@@ -36,7 +36,7 @@ lot: E5B
 - **Calidad:** espada larga de **calidad `+10`** en manos de una mujer (**`+0`** en manos de un hombre).
 - **Dolor:** duplica la **potencia y duración** de los efectos negativos de los críticos infligidos.
 - **Lazo de Sufrimiento:** al dañar, la víctima debe superar **`RM` o `RP` contra `120`** o sufrir *Dolor* (*Dolor extremo* si la portadora ha sufrido profundamente en su vida).
-- **Voz de la Banshee** *(Noción de Uso 2)*: acción completa de ataque a un blanco en **`50 m`**; exige **`RF` contra `120`** o perder el **doble del nivel de fracaso en PV**. Solo utilizable por una mujer muy desdichada que la posea desde hace tiempo; deja **muda durante un día entero** tras activarse.
+- **Voz de la Banshee** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: acción completa de ataque a un blanco en **`50 m`**; exige **`RF` contra `120`** o perder el **doble del nivel de fracaso en PV**. Solo utilizable por una mujer muy desdichada que la posea desde hace tiempo; deja **muda durante un día entero** tras activarse.
 - **Inmunidad:** la portadora es inmune a poderes de Banshee.
 - **Toque de Banshee:** en manos de un hombre no activa sus poderes y causa malestar constante.
 - **Desdicha:** aplica permanentemente los efectos de la desventaja *Desafortunado*.

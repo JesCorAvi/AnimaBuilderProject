@@ -42,7 +42,7 @@ lot: R12C
 Las fichas íntegras se consultan en la pestaña **Bestiario** de la aplicación (ver [[taxonomia-de-seres-sobrenaturales|Taxonomía de Seres Sobrenaturales]]). Al dirigir animales en partida, aplica estas pautas:
 
 - **Natura `0`:** los animales naturales no poseen *Puntos de Destino*, limitan sus tiradas abiertas a un solo grado y no logran éxito automático con `100` en Resistencias (salvo cerca de un *Núcleo trascendental* de `Natura +20`; ver [[puntos-de-destino|Puntos de Destino]]).
-- **Percepción de lo oculto:** los **gatos** (`Nv 0`), el **Nya Leusi** (`Nv 3`) y el **Acinonyx** (`Nv 3`) poseen **Ver lo sobrenatural** de forma innata; los gatos también atisban *La Vigilia* (ver [[reglas-de-la-vigilia-en-partida|Reglas de la Vigilia en Partida]]).
+- **Percepción de lo oculto:** los **gatos** (`Nv 0`), el **[[montanas-de-dahabu|Nya Leusi]]** (`Nv 3`) y el **[[la-marca-gris|Acinonyx]]** (`Nv 3`) poseen **Ver lo sobrenatural** de forma innata; los gatos también atisban *[[cosmologia-y-la-vigilia|La Vigilia]]* (ver [[reglas-de-la-vigilia-en-partida|Reglas de la Vigilia en Partida]]).
 - **Lazos y monturas especiales:** la **Ilona** (montura de Baho, `Atletismo 200`, `Saltar 140`, `PV 875`) desarrolla un **lazo espiritual con su jinete**. El *Caballo de Guerra* pasa de `TA 3` a **`TA 5` con bardas**.
 - **Riesgos letales y puntos débiles:**
   - **Culastis (`Nv 1`):** su mordisco inocula **Veneno Nivel `60`** (`RV 80` o muerte instantánea) pese a su daño base `5`.

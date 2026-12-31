@@ -28,7 +28,7 @@ lot: E5E
 
 ## Estructura y caída
 - **Los Antiguos y las Videntes:** gobernada por un consejo feudal de Vetala ancianos que dormían en ataúdes de sangre, asistidos por **treinta y dos Videntes de Sangre** capaces de vislumbrar y alterar el destino. Esclavizaron al resto de razas como sirvientes, soldados forzosos y ganado.
-- **Imbatible en casa:** aunque nunca lograron conquistar el Viejo Continente, repelieron toda invasión en Eurakia.
+- **Imbatible en casa:** aunque nunca lograron conquistar el Viejo Continente, repelieron toda invasión en [[eurakia-y-los-interregnos|Eurakia]].
 - **Guerra civil y destrucción:** su caída llegó cuando **Kaleb Zarathos** se proclamó *Rey de la Sangre* derrocando a Los Antiguos. Aprovechando la fractura, una coalición de rebeldes, esclavos, espíritus, elementales y un contingente [[cultura-sylvain|sylvain]] destruyó el sistema que ocultaba el sol y exterminó a los Vetala expuestos.
 - **Legado:** inspiró los mitos vampíricos de Gaïa y dejó monumentos góticos repartidos por Eurakia.
 

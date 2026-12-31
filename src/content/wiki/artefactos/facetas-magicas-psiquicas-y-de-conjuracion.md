@@ -58,7 +58,7 @@ lot: R10
 
 ## Potenciación Mágica y Psíquica (pp. 024–026)
 
-- **Mágica:** `ACT +5..+30` (`150 Nv 1, 50 Nv 2, 50/150 Nv 3, 50/200 Nv 4`); `PM +5..+25` (`50(1), 50/150(2), 50(3), 50(4)`, no apila); `Contenedor de Zeón` `50..10.000` o `Sin Límite` (`100 Nv 5`); `Poder Añadido +10..+40 Zeón` (`100(1), 20/50/140(2)`) o `Grado Superior` (`100 Nv 3`, nunca Alta Magia/Divina); `RM +10..+30` (`40/120(2), 40(3), 40/120(4)`); `Recarga Mágica +10..+60`, *Doble* 200(3), *Triple* 50(4).
+- **Mágica:** `ACT +5..+30` (`150 Nv 1, 50 Nv 2, 50/150 Nv 3, 50/200 Nv 4`); `PM +5..+25` (`50(1), 50/150(2), 50(3), 50(4)`, no apila); `Contenedor de Zeón` `50..10.000` o `Sin Límite` (`100 Nv 5`); `Poder Añadido +10..+40 Zeón` (`100(1), 20/50/140(2)`) o `Grado Superior` (`100 Nv 3`, nunca [[alta-magia-rituales-y-grimorios|Alta Magia]]/Divina); `RM +10..+30` (`40/120(2), 40(3), 40/120(4)`); `Recarga Mágica +10..+60`, *Doble* 200(3), *Triple* 50(4).
 - **Psíquica:** `Potencial +5..+30` (`150(1), 50(2), 50/150(3), 50/200(4)`; ver errata abajo); `PP +5..+25`; `RP/RF +10..+30` (`40/120(2), 40(3), 40(4), 40(5)`); `Mejora de mantenimientos +10..+50` (`50 Nv 1..4`). *Nota: PM, PP, Poder Añadido y RM/RP incrementadas no se apilan entre objetos similares.*
 
 :::author-faq{id="faq-fac-psi-pot30-errata"}:::

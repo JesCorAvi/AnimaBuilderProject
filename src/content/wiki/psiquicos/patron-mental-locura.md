@@ -50,7 +50,7 @@ El **Patrón Mental: Locura** representa mentes completamente desconectadas de l
 
 Cada vez que el psíquico activa un poder mental, lanza **`1d10`** y aplica el modificador de la **Tabla 15** (equivalente lineal a `(d10 - 5) × 10`, desde **`-40`** con un `1` hasta **`+50`** con un `10`; media esperada **`+5`**):
 
-| 1d10 | Mod. Potencial Psíquico |
+| 1d10 | Mod. [[fundamentos-psiquicos|Potencial Psíquico]] |
 | --- | --- |
 | 1 | -40 |
 | 2 | -30 |

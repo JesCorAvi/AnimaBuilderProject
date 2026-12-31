@@ -32,5 +32,5 @@ Aparentemente una abadía corriente en una loma de la [[cordillera-de-la-cicatri
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Hace más de **cincuenta años**, la Orden asesinó y suplantó a los monjes originales, remodelando el complejo a su medida. Mediante métodos sobrenaturales excavaron varios niveles subterráneos destinados a rituales peligrosos y a contener a centenares de criaturas convocadas para servirlos; las cámaras estancas más profundas sirven además de punto de reunión para los [[azathoth|Azathoth]].
 
-De cara al exterior dirige el monasterio el **abad Nevin Roxis** (*Ilusionista Nv 4, ♂*); en ausencia de los Azathoth, el mando real recae en el **Maestro Margulis** (*Convocador Nv 7, ♂*), ambicioso aspirante a convertirse en uno de los señores de la Orden.
+De cara al exterior dirige el monasterio el **abad Nevin Roxis** (*Ilusionista Nv 4, ♂*); en ausencia de los Azathoth, el mando real recae en el **[[maestro-margulis|Maestro Margulis]]** (*Convocador Nv 7, ♂*), ambicioso aspirante a convertirse en uno de los señores de la Orden.
 :::

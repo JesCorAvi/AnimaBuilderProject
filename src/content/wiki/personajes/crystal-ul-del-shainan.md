@@ -26,7 +26,7 @@ status: revisado
 lot: G6E
 ---
 
-**Crystal Ul Del Shainan** (*Convocador Nv 10, ♀ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 275).
+**Crystal Ul Del Shainan** (*Convocador Nv 10, ♀ [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 275).
 
 Crystal Ul Del Shainan quien ha sido bendecida con la capacidad de ver fragmentos del futuro (lo que para ella es una maldición).
 

@@ -28,6 +28,6 @@ lot: G6C
 
 **Sirius Derenme** (*Convocador Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 97).
 
-Sirius Derenme un miembro de la Orden de Yehudah que ha actuado por su cuenta sin informar a sus superiores.
+Sirius Derenme un miembro de la Orden de [[orden-de-yehudah|Yehudah]] que ha actuado por su cuenta sin informar a sus superiores.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

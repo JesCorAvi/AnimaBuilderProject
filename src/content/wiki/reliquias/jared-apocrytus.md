@@ -33,7 +33,7 @@ lot: E5D1
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `4+` · **Fábula:** `120 / 240 / 280`.
-- **Calidad y Naturaleza:** espada bastarda **`+20`** (sumable también a **`PM` y Proyección Psíquica**), sagrada, elemental de **Luz**, daña energía.
+- **Calidad y Naturaleza:** espada bastarda **`+20`** (sumable también a **`PM` y [[uso-y-proyeccion-psiquica|Proyección Psíquica]]**), sagrada, elemental de **Luz**, daña energía.
 - **Dote de la Sangre:** *Estigma* y *Calibrada*.
 - **Control del Entorno** *(Noción 3, envainada, radio `50 m`)*: un efecto por turno:
   - *Telekinesis:* mueve hasta `25 kg` (habilidad `200 + bono DES`).

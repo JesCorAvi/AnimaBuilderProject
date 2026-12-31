@@ -55,7 +55,7 @@ lot: F2
 ## Aclaraciones ambientales de Arcana Exxet (p. 118)
 
 - **Zonas Encantadas (+ errata CW3 p. 2):** lugares en el mismo plano existencial que la magia. Bloquean conjuros anímicos lanzados desde fuera y **prohíben teletransportarse dentro o fuera** salvo efecto específico o Gnosis muy elevada. Daños menores no rompen la barrera; solo una brecha estructural grave (ej. derribar una pared) deja pasar conjuros a esa estancia.
-- **Sacrificios de PV:** los puntos sacrificados voluntariamente **ignoran curación y regeneración** y regresan a ritmo fijo de **`10 PV/día`** (`× múltiplo` en *Acumulación de Daño*, multiplicando también el coste exigido).
+- **Sacrificios de PV:** los puntos sacrificados voluntariamente **ignoran curación y regeneración** y regresan a ritmo fijo de **`10 PV/día`** (`× múltiplo` en *[[acumulacion-de-dano|Acumulación de Daño]]*, multiplicando también el coste exigido).
 - **Regeneración Zeónica:** los multiplicadores **se suman** (dos fuentes de `×2` = **`×3`**) y los bonos planos se añaden *después*.
 - **Cubrir en área con escudos:** una sola tirada con **`-40 HD`** (incluso contra la parte dirigida al lanzador) y el escudo sufre el daño multiplicado por el **número de protegidos** (ej. aliento de `120` cubriendo a `5` personas = `600` daño al escudo).
 

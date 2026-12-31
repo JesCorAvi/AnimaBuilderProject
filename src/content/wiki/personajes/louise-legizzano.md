@@ -28,6 +28,6 @@ lot: G6F
 
 **Louise Legizzano** (*Novel Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 68).
 
-Jardín de Sinfonías: Aunque oficialmente es un grupo gremial que nació para representar a cantantes, el Jardín es actualmente el grupo con mayor poder e influencia política de Elcia.
+Jardín de Sinfonías: Aunque oficialmente es un grupo gremial que nació para representar a cantantes, el Jardín es actualmente el grupo con mayor poder e influencia política de [[elcia|Elcia]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

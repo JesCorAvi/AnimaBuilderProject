@@ -28,9 +28,9 @@ lot: E3B
 
 ## Herencia histórica y objetivos
 
-**La Orden de Yehudah** es la heredera ideológica del antiguo imperio homónimo que dominó gran parte de la humanidad tras la caída de Sólomon (*Gaïa Vol. I*, p. 267). En aquella magnocracia los poseedores del Don eran alta nobleza con poder absoluto sobre los **«nules»** (no dotados), tratados casi como esclavos o animales.
+**La Orden de Yehudah** es la heredera ideológica del antiguo imperio homónimo que dominó gran parte de la humanidad tras la caída de [[solomon|Sólomon]] (*Gaïa Vol. I*, p. 267). En aquella magnocracia los poseedores del Don eran alta nobleza con poder absoluto sobre los **«nules»** (no dotados), tratados casi como esclavos o animales.
 
-* **Resurgimiento y clandestinidad:** destruida por la llegada del Mesías, renació en la sombra y muchos de sus brujos lucharon junto a *Rah*. Poco después de la Guerra de Dios se alzó brevemente en [[togarini|Togarini]], pero la merma mágica causada por la Máquina de Rah permitió a [[zhorne-giovanni|Zhorne Giovanni]] derrotarla. Desde hace dos siglos crece sutilmente aguardando el momento de revelarse de nuevo; para el público es ya solo una leyenda, aunque [[la-inquisicion|la Inquisición]] la persigue implacablemente (ejecutando incluso a inocentes acusados de pertenecer a ella).
+* **Resurgimiento y clandestinidad:** destruida por la llegada del Mesías, renació en la sombra y muchos de sus brujos lucharon junto a *Rah*. Poco después de la [[historia-y-cronologia-de-gaia|Guerra de Dios]] se alzó brevemente en [[togarini|Togarini]], pero la merma mágica causada por la [[maquina-de-rah|Máquina de Rah]] permitió a [[zhorne-giovanni|Zhorne Giovanni]] derrotarla. Desde hace dos siglos crece sutilmente aguardando el momento de revelarse de nuevo; para el público es ya solo una leyenda, aunque [[la-inquisicion|la Inquisición]] la persigue implacablemente (ejecutando incluso a inocentes acusados de pertenecer a ella).
 * **Meta y métodos:** instaurar el dominio absoluto de los dotados. Profesan abierto desprecio hacia los no dotados y suelen actuar a través de **espíritus y criaturas atadas** para reducir riesgos propios. Buscan nodos mágicos, artefactos antiguos, saber místico perdido y nobleza menor dependiente de su ayuda, repartidos en múltiples bases ocultas de experimentación.
 
 ## Estructura: los cinco círculos y Azathoth

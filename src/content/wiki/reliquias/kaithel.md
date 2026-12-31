@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Kaithel** («arco blanco» en *Ultwe'alariel*) es el arma de proyectiles sobrenatural más habitual entre los Sylvain (*Prometheus Exxet*, p. 44).
+**Kaithel** («arco blanco» en *Ultwe'alariel*) es el arma de proyectiles sobrenatural más habitual entre los [[cultura-sylvain|Sylvain]] (*Prometheus Exxet*, p. 44).
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Tipo | Especial | Enter. / Rot. / Pres. |
@@ -37,6 +37,6 @@ lot: F4B
 - **Nivel de Poder:** `2` · **Fábula:** `140 / 180 / 240` · **Sol Negro:** `2.100 MO` (estándar).
 - **Calidad:** arco largo **`+5`**.
 - **Distancia Superior:** alcance base de **`120 m`** (en lugar de `60 m`).
-- **Cuerdas Resonantes** *(Noción de Uso 1)*: suma el bono de **Destreza** en lugar del de Fuerza al daño de las flechas.
+- **Cuerdas Resonantes** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: suma el bono de **Destreza** en lugar del de Fuerza al daño de las flechas.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

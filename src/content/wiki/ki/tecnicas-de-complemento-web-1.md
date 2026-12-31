@@ -38,7 +38,7 @@ lot: R8
 
 ## Escuela Basis (5 técnicas, CW1 pp. 6–7)
 
-Desarrollada por un legendario maestro durante la *Guerra de Dios*, *Basis* destaca por su versatilidad directa en ataque, penetración de armaduras y contraataque:
+Desarrollada por un legendario maestro durante la *[[historia-y-cronologia-de-gaia|Guerra de Dios]]*, *Basis* destaca por su versatilidad directa en ataque, penetración de armaduras y contraataque:
 
 - **Escudo del alba (Nv 1, `25 CM`):** `+40` a `HP` y **`+4` a la TA** durante ese asalto (`DES 4, FUE 5, CON 6`).
 - **Tajo carmesí (Nv 1, `20 CM`):** `+40 HA` y **`-4 TA`** del defensor (`DES 4, FUE 4, CON 4`).

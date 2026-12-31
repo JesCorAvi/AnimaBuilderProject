@@ -29,11 +29,11 @@ lot: G3
 
 | Dios | Dominio | Rasgos y correspondencias |
 | --- | --- | --- |
-| **Hagalaz** | Oscuridad y noche | Gemela de *Kenaz*; gobierna la casa escuchando solo a su madre *Jera*. Pelo negro y manto de noche eterna. Vinculada por ocultistas a *Meseguis Nyx Shajad* o *La Estrella invertida*. |
+| **Hagalaz** | Oscuridad y noche | Gemela de *Kenaz*; gobierna la casa escuchando solo a su madre *Jera*. Pelo negro y manto de noche eterna. Vinculada por ocultistas a *[[meseguis|Meseguis]] Nyx Shajad* o *La Estrella invertida*. |
 | **Nauthiz** | Necesidad y dificultades (*El Castigo*) | Envidioso dios que arrebata bienes y cosechas; las tribus le dejan tributos para aplacarlo. |
 | **Isa** | Hielos eternos | Hermana menor de *Sowilo* y la más joven de la casa; custodia la entrada al *Ginnungagap*. |
 | **Jera** | Tiempo | Diosa primigenia nacida de los gigantes y madre de las Tres Bestias; gran parte de su poder quedó sellada por *Anzus*. |
 | **Eihwaz** | Naturaleza | Señora de flores y herbívoros, creados tras el ejemplo de *Mannaz* con ayuda de *Berkana*. |
-| **Pertho** | Fuerzas ocultas y magia | Dios silencioso que concedió el Don a los humanos; equiparado en ocasiones con el Shajad *Erebus*. |
+| **Pertho** | Fuerzas ocultas y magia | Dios silencioso que concedió el Don a los humanos; equiparado en ocasiones con el Shajad *[[erebus|Erebus]]*. |
 | **Algiz** | Protectora | Hija menor de *Jera*; vela por las tribus contra bestias y peligros naturales (no contra otros hombres). |
 | **Sowilo** | Fuego | Hermana mayor de *Isa*; contiene los hielos del *Ginnungagap*. Cabellos ardientes y ojos como brasas. |

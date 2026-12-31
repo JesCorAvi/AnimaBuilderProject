@@ -29,4 +29,4 @@ La **Costa de los Anhelos** es el próspero litoral interior de [[abel|Abel]], d
 
 ## Incursiones piratas recientes
 
-Tranquila durante siglos, en el último año ha sufrido ataques piratas contra pueblos costeros. La inteligencia imperial sospecha de corsarios contratados por la **Alianza Azur** (véase [[arbitros-de-azur|Árbitros de Azur]]), aunque aún carece de pruebas concluyentes; Elisabetta ha desplegado tropas en la costa, pero algunos atacantes logran eludir el bloqueo marítimo.
+Tranquila durante siglos, en el último año ha sufrido ataques piratas contra pueblos costeros. La inteligencia imperial sospecha de corsarios contratados por la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]** (véase [[arbitros-de-azur|Árbitros de Azur]]), aunque aún carece de pruebas concluyentes; Elisabetta ha desplegado tropas en la costa, pero algunos atacantes logran eludir el bloqueo marítimo.

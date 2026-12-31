@@ -28,7 +28,7 @@ lot: E5B
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `3` · **Fábula:** `120 / 240 / 280`.
-- **Forma Animal** *(Noción de Uso 3)*: con **`VOL` contra `12`**, adopta la forma de su tótem animal durante **`5 min` por punto** de éxito (atributos físicos animales, psíquicos propios); usable **1 vez/día por punto de sincronización**.
+- **Forma Animal** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3)*: con **`VOL` contra `12`**, adopta la forma de su tótem animal durante **`5 min` por punto** de éxito (atributos físicos animales, psíquicos propios); usable **1 vez/día por punto de sincronización**.
 - **Control de las plantas** *(Noción de Uso 2)*: con **`VOL` contra `14`**, manipula plantas en **`50 m` por punto** de éxito (daño `20–80`, usando `HA` o Proyección) durante **`5 asaltos/día` por punto de sincronización**.
 - **Presa** *(Noción de Uso 2)*: apresa con plantas usando atributo `2–6` + sincronización.
 - **Protección Mística:** otorga **`TA` igual a la mitad de la sincronización**.

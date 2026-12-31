@@ -25,7 +25,7 @@ status: revisado
 lot: E5F2
 ---
 
-**Khon Thami** (*Metrópolis, `74.000+` habitantes*) es la capital y única gran urbe portuaria de [[kashmir|Kashmir]], levantada en la desembocadura del **río Gwena** en el Mar Interior (*Gaïa Vol. I*, pp. 207, 211). *(Nota: la ficha de p. 207 transcribe «Khon Thani».)*
+**Khon Thami** (*Metrópolis, `74.000+` habitantes*) es la capital y única gran urbe portuaria de [[kashmir|Kashmir]], levantada en la desembocadura del **río Gwena** en el [[el-mar-interior|Mar Interior]] (*Gaïa Vol. I*, pp. 207, 211). *(Nota: la ficha de p. 207 transcribe «Khon Thani».)*
 
 ## Historia y comercio
 - **Origen:** fundada por una tribu que intentó dominar la sabana, creció con la llegada de tropas y colonos de [[abel|Abel]]. Tras sufrir un devastador ataque de los últimos **Jayanes** de las praderas en el año **`440`**, fue reconstruida combinando estilos occidentales y tradicionales (piedra y madera, asfalto y barro).
@@ -33,8 +33,8 @@ lot: E5F2
 
 ## Ocupación de Azur y resistencia
 Hace solo dos meses cayó sin resistencia ante las fuerzas de Azur lideradas por **[[arbitro-de-azur-dandalion|el Árbitro Dandalion]]**, ya que sus soldados estaban dentro de la ciudad al iniciarse el golpe (*Gaïa Vol. I*, p. 211).
-- **La pirámide-palacio:** antiguo templo central remodelado como sede del *Señor de las Llanuras*. Hoy la ocupan **Dandalion** y el general **Cristian Rewick** (*Paladín Nv 5, ♂*).
-- **Resistencia:** **Laria Bounds** (*Asesina Nv 6, ♀*), uno de los tres caballeros de la **Orden del Quinto Cielo** enviados a Kashmir, se oculta en la urbe espiando al Árbitro y atacando almacenes de suministros mientras intenta averiguar dónde está retenida la princesa **Kaoni Ulyana**.
+- **La pirámide-palacio:** antiguo templo central remodelado como sede del *Señor de las Llanuras*. Hoy la ocupan **Dandalion** y el general **[[cristian-rewick|Cristian Rewick]]** (*Paladín Nv 5, ♂*).
+- **Resistencia:** **[[laria-bounds|Laria Bounds]]** (*Asesina Nv 6, ♀*), uno de los tres caballeros de la **Orden del Quinto Cielo** enviados a Kashmir, se oculta en la urbe espiando al Árbitro y atacando almacenes de suministros mientras intenta averiguar dónde está retenida la princesa **[[kaoni-ulyana|Kaoni Ulyana]]**.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Aunque en Khon Thami circulan rumores de que la princesa **Kaoni Ulyana** (*Exploradora Nv 6, ♀*) está cautiva en la pirámide, en realidad Dandalion la mantiene recluida con trato de invitada en las mazmorras de la fortaleza costera de **Goredema**, esperando convencerla de unir Kashmir públicamente a la Alianza (*Gaïa Vol. I*, p. 211).

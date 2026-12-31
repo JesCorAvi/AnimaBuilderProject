@@ -24,7 +24,7 @@ status: revisado
 lot: E5C2
 ---
 
-**Silfur**, la lanza de plata de las maravillas de la Corte Feérica, fue forjada a partir del *Filo de luz* de la primera Elhaym para el caballero argenta **Aeriel** (*Prometheus Exxet*, p. 89). Actualmente permanece sellada bajo custodia de [[tol-rauko|Tol Rauko]].
+**Silfur**, la lanza de plata de las maravillas de la Corte Feérica, fue forjada a partir del *Filo de luz* de la primera Elhaym para el caballero argenta **[[aeriel|Aeriel]]** (*Prometheus Exxet*, p. 89). Actualmente permanece sellada bajo custodia de [[tol-rauko|Tol Rauko]].
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Ent. | Rot. | Pres. |

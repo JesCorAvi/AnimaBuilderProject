@@ -31,4 +31,4 @@ lot: G7C
 
 Carece de escuelas o bibliotecas convencionales, pero sus templos custodian todos los pergaminos y escritos del pasado estigio, convirtiéndola en el auténtico baluarte del saber local.
 
-Es además un núcleo importante de la [[hermandad-de-seth|Hermandad de Seth]], donde numerosos agentes se reúnen para coordinarse y desplegarse por el reino. De forma inusual, figura también entre las escasas ciudades de Al-Enneth que toleran a un pequeño grupo de templarios de [[tol-rauko|Tol Rauko]], respetados por su tradicional cuidado de las tumbas locales.
+Es además un núcleo importante de la [[hermandad-de-seth|Hermandad de Seth]], donde numerosos agentes se reúnen para coordinarse y desplegarse por el reino. De forma inusual, figura también entre las escasas ciudades de [[kushistan|Al-Enneth]] que toleran a un pequeño grupo de templarios de [[tol-rauko|Tol Rauko]], respetados por su tradicional cuidado de las tumbas locales.

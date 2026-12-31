@@ -24,7 +24,7 @@ status: revisado
 lot: E5C
 ---
 
-**Céfiros** es el único superviviente de una serie inacabada de objetos elementales [[cultura-dukzarist|duk'zarist]] concebidos para canalizar el poder de los grandes Aeones (*Prometheus Exxet*, p. 78). Con mango de **madera de Ghestal** y **cinco plumas de Boreas**, señor de los vientos, su ubicación actual oscila entre los rumores que lo sitúan en [[sol-negro|Sol Negro]] o en poder de [[samael|Samael]].
+**Céfiros** es el único superviviente de una serie inacabada de objetos elementales [[cultura-dukzarist|duk'zarist]] concebidos para canalizar el poder de los grandes [[arium|Aeones]] (*Prometheus Exxet*, p. 78). Con mango de **madera de Ghestal** y **cinco plumas de Boreas**, señor de los vientos, su ubicación actual oscila entre los rumores que lo sitúan en [[sol-negro|Sol Negro]] o en poder de [[samael|Samael]].
 
 ## Propiedades y reglas (todas son Ritual y acción completa)
 - **Nivel de Poder:** `3` · **Fábula:** `240 / 280 / 320`.

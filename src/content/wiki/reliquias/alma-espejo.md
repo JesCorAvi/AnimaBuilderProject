@@ -33,6 +33,6 @@ lot: E5B
 | **Fábula** | `180 / 280 / 320` |
 | **Incremento de Resistencia** | Concede **`+20` a la `RM`**. |
 | **Reflejo** | Si el portador es objetivo de un conjuro de efecto y **supera la `RM`**, el hechizo regresa automáticamente al lanzador, quien debe superar la `RM` de su propio conjuro o sufrirlo. |
-| **Mantenimiento** *(Noción de Uso 3)* | El portador controla el conjuro reflejado como lanzador si posee nivel de vía suficiente (aunque no conozca esa vía) o supera **Ocultismo contra `80 + (2 × nivel del conjuro)`**. De lo contrario, el anillo mantiene el conjuro idéntico suministrando **`50` puntos de Zeón** antes de disiparse. |
+| **Mantenimiento** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3)* | El portador controla el conjuro reflejado como lanzador si posee nivel de vía suficiente (aunque no conozca esa vía) o supera **Ocultismo contra `80 + (2 × nivel del conjuro)`**. De lo contrario, el anillo mantiene el conjuro idéntico suministrando **`50` puntos de Zeón** antes de disiparse. |
 
 Véase [[escudos-y-defensa-magica|Escudos y Defensa Mágica]] y [[mantenimiento-y-magia-innata|Mantenimiento y Magia Innata]].

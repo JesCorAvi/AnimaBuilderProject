@@ -49,7 +49,7 @@ lot: F5A
 ## Poderes genéricos
 
 - **Matadragones:** **doble daño** contra criaturas enormes (**Tamaño `25+`**).
-- **Sangre Eterna:** equivale al Legado de Sangre *Sangre Eterna*.
+- **Sangre Eterna:** equivale al [[legados-de-sangre|Legado de Sangre]] *Sangre Eterna*.
 - **Fuerza inhumana:** otorga **`FUE 13`** y acciones **Inhumanas** de Fuerza.
 
 ## Grados de afinidad

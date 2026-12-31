@@ -26,6 +26,6 @@ lot: G7E
 
 **Llanos de Daoji** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 235).
 
-También llamados Bajo Shivat (en contraposición con la Meseta Fusang, que sería el Alto Shivat), esta gran planicie ocupa toda la zona sur del Imperio de la Luna.
+También llamados Bajo Shivat (en contraposición con la Meseta [[meseta-de-fusang|Fusang]], que sería el Alto Shivat), esta gran planicie ocupa toda la zona sur del [[shivat|Imperio de la Luna]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

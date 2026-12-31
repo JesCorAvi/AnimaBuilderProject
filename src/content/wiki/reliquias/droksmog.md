@@ -27,7 +27,7 @@ lot: E5A
 **Droksmog** es un hacha de guerra tallada en **hueso de dragón** cuyo filo muestra un rostro dracónico aparentemente vivo que altera su expresión según la situación de su dueño (*Prometheus Exxet*, p. 59).
 
 ## Origen y trayectoria
-En la antigüedad, el visir **Nasser** selló un pacto con el dragón **Litabru** para defender la ciudad perdida de **Al Abyan** durante el choque entre las metrópolis flotantes **Elura'amman** y **Nogos Roxxas**. Ambos murieron bajo el bombardeo mágico, pero su odio y voluntad fusionaron sus almas en el hacha del visir. Enterrada durante siglos bajo las ruinas de Al Abyan, fue rescatada por exploradores hace algo más de un siglo y desde entonces ha pasado por numerosos portadores, ninguno considerado digno por el arma.
+En la antigüedad, el visir **Nasser** selló un pacto con el dragón **Litabru** para defender la ciudad perdida de **Al Abyan** durante el choque entre las metrópolis flotantes **[[nahime|Elura'amman]]** y **Nogos Roxxas**. Ambos murieron bajo el bombardeo mágico, pero su odio y voluntad fusionaron sus almas en el hacha del visir. Enterrada durante siglos bajo las ruinas de Al Abyan, fue rescatada por exploradores hace algo más de un siglo y desde entonces ha pasado por numerosos portadores, ninguno considerado digno por el arma.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Ent. | Rot. | Pres. |

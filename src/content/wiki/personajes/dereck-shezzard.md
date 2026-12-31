@@ -44,7 +44,7 @@ lot: E4B
 ## Datos oficiales confirmados
 
 * **Personalidad y juicio de [[kisidan|Kisidan]]:** descrito como un ególatra que «no es mala gente… aún» —de hecho, el autor lo califica como *«el más bueno de todos»* entre los *Godkillers* tratados en esa ronda (*El Círculo de Bardos*, L5689)—. En cambio, Kisidan lo despacha sin contemplaciones como un *«niñato que no sabe dónde tiene los pies»* (*El Círculo de Bardos*, L4019).
-* **Ars / [[artes-marciales|Arte Marcial]] y Ki:** domina *Hakyokuken* en **grado arcano supremo** (sin contar mejoras de Imperium) y posee acceso a los **Sellos del Dragón** gracias al legado *La Sangre de El Dragón*, cuyo único efecto en Dereck es precisamente desbloquear dichos sellos (*El Círculo de Bardos*, L4776, L8618; *Compilación de los Foros*, p. 13).
+* **Ars / [[artes-marciales|Arte Marcial]] y Ki:** domina *Hakyokuken* en **grado arcano supremo** (sin contar mejoras de Imperium) y posee acceso a los **[[sellos-del-dragon|Sellos del Dragón]]** gracias al legado *La Sangre de El Dragón*, cuyo único efecto en Dereck es precisamente desbloquear dichos sellos (*El Círculo de Bardos*, L4776, L8618; *Compilación de los Foros*, p. 13).
 
 :::author-faq{id="dereck-canon-vs-fanmade"}:::
 

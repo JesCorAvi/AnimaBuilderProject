@@ -25,7 +25,7 @@ status: revisado
 lot: G7E
 ---
 
-La **Laguna del Canto del Gallo** es un lago situado en una intersección de la **Cordillera de Erasia**, en [[argos|Argos]].
+La **Laguna del Canto del Gallo** es un lago situado en una intersección de la **[[cordillera-de-erasia|Cordillera de Erasia]]**, en [[argos|Argos]].
 
 ## Origen de la laguna
 

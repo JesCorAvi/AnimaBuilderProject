@@ -25,7 +25,7 @@ status: revisado
 lot: G7G
 ---
 
-**Vishe** es una pequeña y tranquila aldea (**350+ habitantes**) en las luminosas **Montañas de Vishvakarman** ([[baho|Baho]]), semioculta tras una gran catarata cerca del nacimiento del **río Sariel**.
+**Vishe** es una pequeña y tranquila aldea (**350+ habitantes**) en las luminosas **[[montanas-de-vishvakarman|Montañas de Vishvakarman]]** ([[baho|Baho]]), semioculta tras una gran catarata cerca del nacimiento del **río Sariel**.
 
 ## Medicina y hospitalidad
 

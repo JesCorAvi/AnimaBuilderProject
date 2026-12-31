@@ -50,7 +50,7 @@ lot: R9A
 
 ## Rol y reglas comunes
 
-A diferencia de los *Ars Magnus Mayores* (que suelen exigir `Inhumanidad` o `HA/HD 150–250+`), los **6 Ars Magnus Menores** representan proezas marciales excepcionales accesibles desde el principio de la carrera de un combatiente (`10 CM` fijos + `PD` de primaria de combate).
+A diferencia de los *Ars [[iglesia-de-abel|Magnus]] Mayores* (que suelen exigir `Inhumanidad` o `HA/HD 150–250+`), los **6 Ars Magnus Menores** representan proezas marciales excepcionales accesibles desde el principio de la carrera de un combatiente (`10 CM` fijos + `PD` de primaria de combate).
 
 - El detalle completo de cada ficha descriptiva y su selección en hoja se gestiona en la pestaña **Combate** de la ficha web y en el catálogo en vivo bajo estas líneas (sin duplicar entradas).
 - **Guardián** no funciona con escudos mágicos ni psíquicos (*Foros*, p. 37).

@@ -46,17 +46,17 @@ lot: R12C
 | **Arcana p. 16 / 17** (`CW3 p. 2`) | *Llamar Espíritus*: `200` ambas zonas · *PM natural*: `+40` → `120` |
 | **Arcana p. 33 / 34 / 35** (`CW3 p. 2`) | *Campeón* y *Maestro de la Guerra* = tipo *Efecto* (mant. `10/15/20/25`); *Diario de Viaje* mant. `15/20/25/30` |
 | **Arcana p. 39 / 43** (`CW3 p. 2`) | *Mezzo Forte* ataca en `ENE` sin mant. · *Paz Absoluta* sin mant. |
-| **Arcana p. 70 / 71** (`CW3 pp. 2, 4`) | *Byakko* defensa `300` (término *La Bestia Definitiva*) · *Pacto de Kirin*: basta cumplir requisitos, no haber pactado |
+| **Arcana p. 70 / 71** (`CW3 pp. 2, 4`) | *[[compendio-de-grandes-bestias-y-aeones|Byakko]]* defensa `300` (término *La Bestia Definitiva*) · *Pacto de Kirin*: basta cumplir requisitos, no haber pactado |
 | **Arcana p. 94 / 102** (`CW3 p. 2`) | *Fénix* = `100 Zeón` · Opuesto de *Valentía* = **`Cobardía`** |
 | **Arcana p. 118 / 126** (`CW3 p. 2`) | *Zonas Encantadas*: impiden teletransporte salvo `GN`/presencia muy alta · *Conjuros Superiores*: **`-10 Zeón`** |
 | **Arcana retrocomp.** (`CW3 p. 5`) | `+1` grado = `+40 Zeón` · *Magia Vital*: `+50 %` inicial / `×2` arcano · *Chamán*: `0` añadidos en zona débil, máx. `60` en normal |
-| **Prometheus** (`Foros p. 36`) | `+30` *Potencial Psíquico* = **`150 PP` Nv 2** (no `50 PP`); *Anulador Divino* (Jared) bloquea poderes de `GN` elevado |
+| **Prometheus** (`Foros p. 36`) | `+30` *[[fundamentos-psiquicos|Potencial Psíquico]]* = **`150 PP` Nv 2** (no `50 PP`); *Anulador Divino* (Jared) bloquea poderes de `GN` elevado |
 
 ## Las 17 erratas de LQC (CW3, p. 3) y 6 de Core/Bestiario (CW2, p. 2)
 
 | Criatura (Pág.) | Corrección exacta | Criatura (Pág.) | Corrección exacta |
 | --- | --- | --- | --- |
-| **Abominación** (`p. 6`) | Tentáculos: *Drenaje Completo* | **Varuna** (`p. 15`) | ACT de **Agua** (no Aire) |
+| **Abominación** (`p. 6`) | Tentáculos: *Drenaje Completo* | **[[varuna|Varuna]]** (`p. 15`) | ACT de **Agua** (no Aire) |
 | **Voz Mortal** (`p. 25`) | `-3 TA`; dolor = nivel del fracaso | **Behemoth** (`p. 26`) | Incansable; coletazo `CON` |
 | **Bestia Espectral** (`p. 29`) | *Exención Física* | **Cazador Type-012** (`p. 35`) | `TA 6` en todo (`ENE 4`) |
 | **Cerberus** (`p. 42`) | *No se alimenta* | **Al-Djinn** (`p. 50`) | *Exención Física* |

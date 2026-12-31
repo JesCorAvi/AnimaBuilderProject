@@ -24,7 +24,7 @@ status: revisado
 lot: E5D2
 ---
 
-**Rómulo y Remo** son dos drones autónomos de combate creados como guardaespaldas definitivos del Emperador de Sólomon (*Dramatis Personae Vol. II*, p. 22). Compuestos por millones de **nanomáquinas**, obedecen mediante enlace sanguíneo directo sin precisar órdenes verbales; fueron los primeros en detectar a [[matthew-gaul|Matthew Gaul]] en su adolescencia y conducirlo ante **[[primum|Primum]]**.
+**Rómulo y Remo** son dos drones autónomos de combate creados como guardaespaldas definitivos del Emperador de [[solomon|Sólomon]] (*Dramatis Personae Vol. II*, p. 22). Compuestos por millones de **nanomáquinas**, obedecen mediante enlace sanguíneo directo sin precisar órdenes verbales; fueron los primeros en detectar a [[matthew-gaul|Matthew Gaul]] en su adolescencia y conducirlo ante **[[primum|Primum]]**.
 
 ## Estadísticas y capacidades
 | Parámetro | Valor |

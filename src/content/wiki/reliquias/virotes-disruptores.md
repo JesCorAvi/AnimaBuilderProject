@@ -27,7 +27,7 @@ status: revisado
 lot: F4C
 ---
 
-Los **Virotes Disruptores** nacieron como contramedida frente a las máquinas tecnomágicas de Sólomon; hoy existen versiones reforjadas y copias para ballesta (y algunos arcos) (*Prometheus Exxet*, p. 49).
+Los **Virotes Disruptores** nacieron como contramedida frente a las máquinas tecnomágicas de [[solomon|Sólomon]]; hoy existen versiones reforjadas y copias para ballesta (y algunos arcos) (*Prometheus Exxet*, p. 49).
 
 ## Perfil de munición y reglas
 | Daño | Crítico | Tipo | Enter. / Rot. / Pres. |

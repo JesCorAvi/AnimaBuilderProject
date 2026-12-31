@@ -24,11 +24,11 @@ status: revisado
 lot: E5E
 ---
 
-Durante **más de siete siglos** (`233–957`), el Sacro Santo Imperio de Abel unificó Gaïa bajo la estirpe de los **Giovanni**, cuyos miembros eran inexplicablemente longevos (a veces >200 años) y engendraban siempre **un único hijo varón** (*Gaïa Vol. I*, pp. 26–28, 30).
+Durante **más de siete siglos** (`233–957`), el [[abel|Sacro Santo Imperio de Abel]] unificó Gaïa bajo la estirpe de los **Giovanni**, cuyos miembros eran inexplicablemente longevos (a veces >200 años) y engendraban siempre **un único hijo varón** (*Gaïa Vol. I*, pp. 26–28, 30).
 
 ## Consolidación y crisis finales
-- **Unificación (`233–355`):** [[zhorne-giovanni|Zhorne]] sometió al mariscal *Nazhael*, a *Al-Enneth* y a [[lannet|Lannet]], creó los **Señores de la Guerra**, **[[la-inquisicion|la Inquisición]]** y **[[tol-rauko|Tol Rauko]]**. Murió plácidamente a los `149` años.
-- **El Alto Senado:** su hijo [[lazaro-giovanni|Lázaro]] contuvo la rebelión de Varja e instituyó el **Alto Senado** de principados. En estos siglos estallaron el ataque *Thurizung* a Haufman, dos rebeliones orientales y el gran terremoto del siglo VI.
+- **Unificación (`233–355`):** [[zhorne-giovanni|Zhorne]] sometió al mariscal *Nazhael*, a *[[kushistan|Al-Enneth]]* y a [[lannet|Lannet]], creó los **[[los-senores-de-la-guerra|Señores de la Guerra]]**, **[[la-inquisicion|la Inquisición]]** y **[[tol-rauko|Tol Rauko]]**. Murió plácidamente a los `149` años.
+- **El [[el-alto-senado-de-abel|Alto Senado]]:** su hijo [[lazaro-giovanni|Lázaro]] contuvo la rebelión de Varja e instituyó el **Alto Senado** de principados. En estos siglos estallaron el ataque *Thurizung* a Haufman, dos rebeliones orientales y el gran terremoto del siglo VI.
 - **Caída de los Giovanni (`11 de marzo de 957`):** el depravado **[[lascar-giovanni|Lascar Giovanni]]** ordenó el «suicidio» de su esposa y desató un régimen de terror. El Señor de la Guerra **[[elias-barbados|Elías Barbados]]** asaltó el *Castillo del Ángel* con apoyo de *Augustus* y *Tol Rauko*, pero Lascar obligó al niño **[[lucanor-giovanni|Lucanor]]** a ensartarle con [[seoman-kephas-la-espada-imperial|Seoman Kephas]], descalificándole del trono. Elías asumió la corona (con Lucanor nombrado príncipe de Lucrecio) y gobernó con prosperidad durante tres décadas hasta que murió su esposa al dar a luz a **Elisabetta**.
 
 ## Tabla de emperadores Giovanni
@@ -40,7 +40,7 @@ Durante **más de siete siglos** (`233–957`), el Sacro Santo Imperio de Abel u
 | **Elijah Giovanni** | `522–617` | Natural (vejez) |
 | **Gad Giovanni** | `617–695` | Natural (vejez) |
 | **Joshiah Giovanni** | `695–782` | Natural (vejez) |
-| **Baldemar Giovanni** | `782–899` | Natural (vejez) |
+| **[[baldemar|Baldemar]] Giovanni** | `782–899` | Natural (vejez) |
 | **[[lascar-giovanni\|Lascar Giovanni]]** | `899–957` | Asesinado |
 | **[[lucanor-giovanni\|Lucanor Giovanni]]** | *No reinó* | Vivo |
 

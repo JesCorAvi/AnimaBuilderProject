@@ -38,9 +38,9 @@ La **Iglesia de Abel** (o *Iglesia Vaticana*) es probablemente la organización 
 
 ## Origen histórico y crisis del cisma
 
-Fue fundada por **Cristo** años antes de su muerte en las murallas de Sólomon, aunque solo cobró verdadera fuerza después. Al borde de la desaparición durante la Guerra de Dios, [[zhorne-giovanni|Zhorne Giovanni]] la reconstruyó para ofrecer esperanza y unificar a los hombres bajo una sola bandera en el [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio de Abel]].
+Fue fundada por **[[las-guerras-de-la-cruz|Cristo]]** años antes de su muerte en las murallas de [[solomon|Sólomon]], aunque solo cobró verdadera fuerza después. Al borde de la desaparición durante la [[historia-y-cronologia-de-gaia|Guerra de Dios]], [[zhorne-giovanni|Zhorne Giovanni]] la reconstruyó para ofrecer esperanza y unificar a los hombres bajo una sola bandera en el [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio de Abel]].
 
-El nombramiento de *Eljared* como Sumo Arzobispo desencadenó una fuerte oposición interna y externa que mermó el prestigio de los altos cargos. Para recomponer su imagen, la Iglesia culpó íntegramente a *Eljared* alegando que solo acató órdenes del Emperador. Hoy sigue considerándose parte del Imperio (en la práctica ve a [[abel|Abel]] como parte de la Iglesia), pero mantiene relaciones abiertas con la Alianza Azur y los principados independientes fieles a sus dogmas. Ha elegido por su cuenta al sucesor arzobispal, transfiriéndole prerrogativas antes reservadas al Emperador como Sumo Pontífice.
+El nombramiento de *Eljared* como Sumo Arzobispo desencadenó una fuerte oposición interna y externa que mermó el prestigio de los altos cargos. Para recomponer su imagen, la Iglesia culpó íntegramente a *Eljared* alegando que solo acató órdenes del Emperador. Hoy sigue considerándose parte del Imperio (en la práctica ve a [[abel|Abel]] como parte de la Iglesia), pero mantiene relaciones abiertas con la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] y los principados independientes fieles a sus dogmas. Ha elegido por su cuenta al sucesor arzobispal, transfiriéndole prerrogativas antes reservadas al Emperador como Sumo Pontífice.
 
 ### Las escisiones
 

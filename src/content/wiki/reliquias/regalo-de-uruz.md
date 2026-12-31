@@ -24,7 +24,7 @@ status: revisado
 lot: E5C
 ---
 
-**Regalo de Uruz** es el mítico arco largo del **Rey Holst**, obsequio del propio dios de la caza en su juventud (*Prometheus Exxet*, p. 82). Tras la muerte de Holst provocó asesinatos y guerras entre clanes hasta que un joven del clan **Uzuring** decidió ocultarlo. Los rumores oscilan entre situarlo en la colección de [[hringham|Hringham]] en el Castillo de la Medianoche o más allá del océano en el Nuevo Continente.
+**Regalo de Uruz** es el mítico arco largo del **Rey [[holst|Holst]]**, obsequio del propio dios de la caza en su juventud (*Prometheus Exxet*, p. 82). Tras la muerte de Holst provocó asesinatos y guerras entre clanes hasta que un joven del clan **Uzuring** decidió ocultarlo. Los rumores oscilan entre situarlo en la colección de [[hringham|Hringham]] en el [[castillo-de-la-medianoche|Castillo de la Medianoche]] o más allá del océano en el [[eurakia-y-los-interregnos|Nuevo Continente]].
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Tipo | Especial | Ent. | Rot. | Pres. |

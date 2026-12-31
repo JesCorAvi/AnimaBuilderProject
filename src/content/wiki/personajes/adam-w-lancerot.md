@@ -36,7 +36,7 @@ lot: E4B2
 
 ## Biografía por etapas
 
-- **De Magus a Yehudah:** dice ser huérfano de baja cuna descubierto a los cinco años por la **[[orden-de-magus|Orden de Magus]]**, donde estudió bajo *Alexei Magus*. Antes de cumplir los catorce desertó hacia la **[[orden-de-yehudah|Orden de Yehudah]]** «para ver otras facetas del mundo»; menos de tres años después mató a un *Azathoth* tras un «malentendido», exhibiendo un dominio mágico excepcional (*Gaïa Vol. II*, p. 83).
+- **De Magus a Yehudah:** dice ser huérfano de baja cuna descubierto a los cinco años por la **[[orden-de-magus|Orden de Magus]]**, donde estudió bajo *[[alexei-magus|Alexei Magus]]*. Antes de cumplir los catorce desertó hacia la **[[orden-de-yehudah|Orden de Yehudah]]** «para ver otras facetas del mundo»; menos de tres años después mató a un *[[azathoth|Azathoth]]* tras un «malentendido», exhibiendo un dominio mágico excepcional (*Gaïa Vol. II*, p. 83).
 - **Cinco años desaparecido:** se esfumó durante cinco años (etapa que él considera decisiva) y reapareció en Espheria como joven promesa política de la facción conservadora, enfrentándose públicamente a *Reah Eliot* para frenar —sin prohibir— la propagación sobrenatural (*Gaïa Vol. II*, p. 83; *El Círculo de Bardos*, L8110).
 - **Intermediario y «sumo sacerdote» de [[los-cinco|Los Cinco]]:** durante tres años movió en la sombra tratos para entidades desde Señores de las Pesadillas hasta deidades. Actualmente centraliza las operaciones de Los Cinco y **conoce la identidad de cuatro de sus cinco señores**, consciente de que lo destruirían si los abandonara (*Gaïa Vol. II*, pp. 83, 179).
 

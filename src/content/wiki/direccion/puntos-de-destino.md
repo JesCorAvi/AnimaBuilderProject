@@ -45,7 +45,7 @@ La **Natura** es el *Gnosis ordinario* de una raza natural e **independiente del
 | Humano / Nephilim | `0` | *Requisito base:* un PJ humano con `+10` tiene `GN 10` |
 | Animales naturales | `0` | Sin trascendencia narrativa propia |
 | Jayán | `0` | Igual base que humanos y Nephilim |
-| Sylvain, Duk'zarist, Daimah, D'Anjayni | `+5` | Un Sylvain y un humano con `GN 15` no pesan igual: el humano tiene mayor *Natura* (`+15` vs `+10`) |
+| [[cultura-sylvain|Sylvain]], [[cultura-dukzarist|Duk'zarist]], [[cultura-daimah|Daimah]], [[cultura-danjayni|D'Anjayni]] | `+5` | Un Sylvain y un humano con `GN 15` no pesan igual: el humano tiene mayor *Natura* (`+15` vs `+10`) |
 | Ebudán | `+10` | Máxima base racial natural |
 
 - **Exclusiones:** los **Seres Entre Mundos** y los **Espíritus** **no usan Natura** (un `GN` elevado les da presencia existencial, pero no ventajas de *Natura*).

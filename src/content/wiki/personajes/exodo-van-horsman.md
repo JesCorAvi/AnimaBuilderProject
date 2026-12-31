@@ -67,5 +67,5 @@ lot: E4B
 
 ## Notas curiosas
 
-* **Ejemplo de reglas en *Prometheus Exxet*:** *Éxodo* aparece como personaje ejemplo (con `POD 9`) para ilustrar el cálculo de *Afinidad* al dominar habilidades de *Noción de Uso* en artefactos (*Prometheus Exxet*, p. 9).
+* **Ejemplo de reglas en *Prometheus Exxet*:** *Éxodo* aparece como personaje ejemplo (con `POD 9`) para ilustrar el cálculo de *Afinidad* al dominar habilidades de *[[fabula-analisis-y-nocion-de-uso|Noción de Uso]]* en artefactos (*Prometheus Exxet*, p. 9).
 * **La herida incurable:** el autor recalca que *«solo tiene una herida que no se le va a curar»* y que no es intrínsecamente irredimible (*El Círculo de Bardos*, L4992).

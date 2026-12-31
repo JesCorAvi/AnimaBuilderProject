@@ -29,7 +29,7 @@ El **Templo de Ka** (*Edificación, `30+` habitantes*), o **Basílica del Destin
 
 ## Sacerdotes ciegos y el sello del Durmiente
 
-- **Jeroglíficos de *Jihamath*:** sus muros cubiertos de columnas exhiben miles de jeroglíficos incomprensibles, supuestas fórmulas entregadas por *Jihamath* mediante *El Eyad* para descifrar el destino humano. Solo los **grandes sultanes** pueden acceder a las cámaras centrales.
+- **Jeroglíficos de *[[fe-enneath|Jihamath]]*:** sus muros cubiertos de columnas exhiben miles de jeroglíficos incomprensibles, supuestas fórmulas entregadas por *Jihamath* mediante *El Eyad* para descifrar el destino humano. Solo los **grandes sultanes** pueden acceder a las cámaras centrales.
 - **Custodia:** lo rigen sacerdotes fanáticos que **se arrancaron los ojos** para no ver aquello que *«la humanidad no debe presenciar aún»*.
 - **Intereses opuestos:** **[[tol-rauko|Tol Rauko]]** respalda su conservación sospechando que sella a **uno de los Durmientes más peligrosos**, mientras **[[orden-de-yehudah|la Orden de Yehudah]]** prepara un ataque futuro para intentar controlar esa fuerza.
 

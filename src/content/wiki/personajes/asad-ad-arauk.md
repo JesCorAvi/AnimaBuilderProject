@@ -28,6 +28,6 @@ lot: G6D
 
 **Asad Ad Arauk** (*Convocador Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 172).
 
-Asad Ad Arauk uno de sus miembros más relevantes en Argos, haya concebido un siniestro plan.
+Asad Ad Arauk uno de sus miembros más relevantes en [[argos|Argos]], haya concebido un siniestro plan.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

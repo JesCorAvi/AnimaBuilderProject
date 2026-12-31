@@ -28,6 +28,6 @@ lot: G6C
 
 **Gunnar Skulinbert** (*Guerrero Nv 8, Poseído por Bloodbane, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 112).
 
-Gunnar Skulinbert un hombre salvaje y amante de la guerra al que todos temen. Hace poco menos de un año, Alystaire Fardelys, la hermana del canciller de Gabriel, se puso en contacto con Gunnar, proporcionándole un gran…
+Gunnar Skulinbert un hombre salvaje y amante de la guerra al que todos temen. Hace poco menos de un año, [[alystaire-fardelys|Alystaire Fardelys]], la hermana del canciller de Gabriel, se puso en contacto con Gunnar, proporcionándole un gran…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

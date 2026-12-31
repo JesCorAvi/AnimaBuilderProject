@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-El **Desierto de Meskhenet** cubre todo el oriente de [[estigia|Estigia]], al este del *río Iometh*, dividido en tres grandes depresiones por una meseta central (*Gaïa Vol. I*, p. 185). De clima bochornoso todo el año y fauna peligrosa (serpientes, escorpiones y bandadas nocturnas de murciélagos), hoy solo alberga nómadas en dromedario y pequeñas aldeas de oasis.
+El **Desierto de Meskhenet** cubre todo el oriente de [[estigia|Estigia]], al este del *río [[rio-iometh|Iometh]]*, dividido en tres grandes depresiones por una meseta central (*Gaïa Vol. I*, p. 185). De clima bochornoso todo el año y fauna peligrosa (serpientes, escorpiones y bandadas nocturnas de murciélagos), hoy solo alberga nómadas en dromedario y pequeñas aldeas de oasis.
 
 ## Ciclo de Gloria y ruinas cíclicas
 

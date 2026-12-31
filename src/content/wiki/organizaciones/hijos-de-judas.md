@@ -24,6 +24,6 @@ status: revisado
 lot: G3
 ---
 
-Los **Hijos de Judas** siguen las doctrinas de *Rah Sith* y del Apóstol *Iscariote*. Más que una religión, conforman una **filosofía ateísta** minoritaria: afirman que no existen dioses, que las creencias son cadenas que frenan nuestra evolución y que **el hombre es el único dios**, aunque aún no se haya percatado de ello (*Gaïa Vol. I*, p. 265).
+Los **Hijos de Judas** siguen las doctrinas de *Rah Sith* y del Apóstol *[[el-reino-de-los-cielos|Iscariote]]*. Más que una religión, conforman una **filosofía ateísta** minoritaria: afirman que no existen dioses, que las creencias son cadenas que frenan nuestra evolución y que **el hombre es el único dios**, aunque aún no se haya percatado de ello (*Gaïa Vol. I*, p. 265).
 
 Sus escasos adherentes se oponen a toda religión y a menudo la atacan de forma activa, pero carecen de iglesia estructurada o asociación mutua.

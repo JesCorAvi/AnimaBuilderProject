@@ -69,7 +69,7 @@ lot: E1B
 
 ## Identidad y rasgos personales
 
-**Ophiel Akerontes Zeros** —nombre que significa *«Esperanza»* en la lengua de su madre—, el *Predilecto de las Tinieblas* y más joven y ambicioso de los Ángeles Caídos de **[[samael|Samael]]**, nació en **[[dafne|Dafne]]**, tiene **294 años**, etnia **Duk'zarist (mestizo)**, mide **`2,26 m`** y pesa **`89 kg`** (*Dramatis Personae*, pp. 23–24). No tiene aficiones ni nada que aprecie en particular; detesta a **la humanidad**.
+**Ophiel Akerontes Zeros** —nombre que significa *«Esperanza»* en la lengua de su madre—, el *Predilecto de las Tinieblas* y más joven y ambicioso de los Ángeles Caídos de **[[samael|Samael]]**, nació en **[[dafne|Dafne]]**, tiene **294 años**, etnia **[[cultura-dukzarist|Duk'zarist]] (mestizo)**, mide **`2,26 m`** y pesa **`89 kg`** (*Dramatis Personae*, pp. 23–24). No tiene aficiones ni nada que aprecie en particular; detesta a **la humanidad**.
 
 ## Biografía por etapas
 
@@ -81,19 +81,19 @@ Cuando Ophiel tenía **14 años**, unos inquisidores asesinaron a Adelisia mient
 
 ### Desaparición, regreso en 920 y ascenso a Ángel Caído
 
-Tras dejar a Kairos al cuidado de Samael, desapareció durante **un siglo** (especulándose que pasó gran parte en *La Vigilia*). Reapareció hacia el año **920**, arrasando en persona enclaves de la Iglesia y ejecutando a más de una decena de Altos Inquisidores. Acumuló seguidores temibles (demonios, espíritus de la muerte y serafines oscuros) y sirvió décadas como *Supervisor* de Samael, destacando en su facción radical. Tras la muerte del Ángel Caído **Ravernus** (*Vetala*, según *Compilación de los Foros*) a manos de *Legión*, ocupó su plaza como **noveno Ángel Caído** (*DP*, p. 24).
+Tras dejar a Kairos al cuidado de Samael, desapareció durante **un siglo** (especulándose que pasó gran parte en *[[cosmologia-y-la-vigilia|La Vigilia]]*). Reapareció hacia el año **920**, arrasando en persona enclaves de la Iglesia y ejecutando a más de una decena de [[la-inquisicion|Altos Inquisidores]]. Acumuló seguidores temibles (demonios, espíritus de la muerte y serafines oscuros) y sirvió décadas como *Supervisor* de Samael, destacando en su facción radical. Tras la muerte del Ángel Caído **Ravernus** (*[[cultura-vetala|Vetala]]*, según *Compilación de los Foros*) a manos de *Legión*, ocupó su plaza como **noveno Ángel Caído** (*DP*, p. 24).
 
 ### Conjura contra la Iglesia de Abel
 
-Actualmente encabeza un grupo de exterminadores de Samael que opera contra la **[[iglesia-de-abel|Iglesia de Abel]]** (*DP*, p. 24). Hace menos de dos años tomó en secreto la **Ermita de la Sagrada Liberación**, ocultando su caída bajo ilusiones oscuras (*Gaïa Vol. I*, p. 163). Su plan maestro busca **suplantar al Sumo Arzobispo por un títere** para controlar la Inquisición y el dogma cristiano —no para liberar a los sobrenaturales, sino para desatar una guerra fratricida humana y explotar los secretos acumulados por la Iglesia durante siete siglos— (*DP*, p. 24; *Gaïa Vol. I*, p. 166). Sin embargo, el **Decimotercer Cardenal** ya sospecha y realiza purgas encubiertas.
+Actualmente encabeza un grupo de exterminadores de Samael que opera contra la **[[iglesia-de-abel|Iglesia de Abel]]** (*DP*, p. 24). Hace menos de dos años tomó en secreto la **[[bosque-de-la-cruz|Ermita de la Sagrada Liberación]]**, ocultando su caída bajo ilusiones oscuras (*Gaïa Vol. I*, p. 163). Su plan maestro busca **suplantar al Sumo Arzobispo por un títere** para controlar la Inquisición y el dogma cristiano —no para liberar a los sobrenaturales, sino para desatar una guerra fratricida humana y explotar los secretos acumulados por la Iglesia durante siete siglos— (*DP*, p. 24; *Gaïa Vol. I*, p. 166). Sin embargo, el **Decimotercer Cardenal** ya sospecha y realiza purgas encubiertas.
 
-Según *El Círculo de Bardos*, también encabezó un ataque reciente contra **[[albidion|Albidión]]** para recuperar varios objetivos (entre ellos *La Portadora*), y tiene a su servicio a la semidemonio **Bael** (hija de *Tiamat* y un noble traidor de *Yehudah*).
+Según *El Círculo de Bardos*, también encabezó un ataque reciente contra **[[albidion|Albidión]]** para recuperar varios objetivos (entre ellos *La Portadora*), y tiene a su servicio a la semidemonio **Bael** (hija de *Tiamat* y un noble traidor de *[[orden-de-yehudah|Yehudah]]*).
 
 :::author-faq{id="faq-ophiel-samael-facciones"}:::
 
 ## Personalidad y relaciones
 
-Todo afecto murió con su madre: considera a compañeros y amantes simples herramientas desechables. El único ser por quien conserva un vínculo genuino es su hermano **Kairos**, aunque su relación se ha enfriado recientemente (*DP*, p. 24). Su principal antagonista interna dentro de Samael es **Dinah**, pese a haber colaborado en ocasiones anteriores; por contraste, **Jigoku no Kami** apoya la vertiente radical. En *El Círculo de Bardos* también se señala que odia a un adversario capaz de «barrer el suelo con él» (amigo de Kisidan).
+Todo afecto murió con su madre: considera a compañeros y amantes simples herramientas desechables. El único ser por quien conserva un vínculo genuino es su hermano **Kairos**, aunque su relación se ha enfriado recientemente (*DP*, p. 24). Su principal antagonista interna dentro de Samael es **Dinah**, pese a haber colaborado en ocasiones anteriores; por contraste, **Jigoku no Kami** apoya la vertiente radical. En *El Círculo de Bardos* también se señala que odia a un adversario capaz de «barrer el suelo con él» (amigo de [[kisidan|Kisidan]]).
 
 ## Poderes, magia y equipamiento
 
@@ -101,14 +101,14 @@ Todo afecto murió con su madre: considera a compañeros y amantes simples herra
 
 * **Dominio de las Sombras:** equivale gratis al conjuro *Dominio Oscuro* (`Oscuridad Nv 30`) en grado **Base**, o **Intermedio** si se concentra sin realizar otra acción (*DP*, p. 23).
 * **Naturaleza Elemental:** ignora todo daño de **Oscuridad** de criaturas con `Gnosis < 35`, pero sufre **doble daño de Luz**.
-* **Umbra Superior:** utiliza las habilidades del *Ars Magnus* **Umbra** sin coste de Ki. Además, puede atacar con sus sombras y acumular/lanzar conjuros oscuros **sin penalizador por acciones múltiples ni reducir su `ACT`**.
+* **Umbra Superior:** utiliza las habilidades del *[[ars-magnus|Ars Magnus]]* **Umbra** sin coste de Ki. Además, puede atacar con sus sombras y acumular/lanzar conjuros oscuros **sin penalizador por acciones múltiples ni reducir su `ACT`**.
 * **Ataque en Área:** proyecta ataques de sombra hasta **`50 m`** gastando **`5 Ki`**.
 * **Armas de Sombra:** solidifica cualquier arma de oscuridad (`Calidad +0`) y la blande como experto sin penalizadores.
 * **Potenciación Oscura:** por **`2 Ki` o `20 Zeón` cada turno**, las sombras de *Umbra* cuentan como armas de **`Calidad +10`** (bono a HA, daño y reducción de armadura).
 
 ### Equipo, magia y Ki
 
-* **Armadura actual:** ***Escamas de Pandemonium*** (`FIL 6, CON 5, PEN 4, CAL 5, ELE 4, FRI 4, ENE 2`; *Llevar Armadura 25*), fabricada con sangre del Aeon. *(En el pasado encargó la cota **Hexxen**, *Prometheus Exxet*, p. 53, que luego sustituyó.)*
+* **Armadura actual:** ***Escamas de Pandemonium*** (`FIL 6, CON 5, PEN 4, CAL 5, ELE 4, FRI 4, ENE 2`; *Llevar Armadura 25*), fabricada con sangre del Aeon. *(En el pasado encargó la cota **[[hexxen|Hexxen]]**, *Prometheus Exxet*, p. 53, que luego sustituyó.)*
 * **Magia (`Warlock Nv 10`):** `ACT 90` (**`100` usando *Nue***), `Zeón 1.150`, `PM 210` (**`225` usando *Anillo de Sombra***), **`80 Oscuridad`**; *Don* y *Proyección mágica como ataque*; *Sangre de Phandemonium (especial)*.
 * **Ki (`CM 200`, `100 libre`, `Ki Genérico 71`):** Acumulaciones `FUE 1, DES 2, AGI 2, CON 1, POD 2, VOL 2`; *Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria* y *Ars Magnus Umbra: Ataque de sombras*. Técnicas: ***Fin de la Eternidad***, ***Zeul*** y ***Un Mundo sin Dios***.
 * **Habilidades secundarias oficiales (`12` listadas):** *Valoración mágica 190*, *Ocultismo 135*, *Liderazgo/Advertir/Frialdad 130*, *Resistir el dolor 125*, *Intimidar 120*, *Persuasión/Buscar 105*, *Nadar 65*, *Estilo/Historia 60*.

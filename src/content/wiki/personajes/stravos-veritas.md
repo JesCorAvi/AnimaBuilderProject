@@ -29,7 +29,7 @@ status: revisado
 lot: E4B2
 ---
 
-**Lord Stravos Veritas** (*Paladín Oscuro Nv 10, ♂*), conocido como el **Rey Negro de Ygdramar**, es el señor de la *Casa Veritas* (una de **[[las-veintitres-casas-nobles-de-ygdramar|Las Veintitrés Casas Nobles de Ygdramar]]**) y uno de los caudillos más poderosos de Eurakia (*Gaïa Vol. II*, pp. 63–64).
+**Lord Stravos [[veritas|Veritas]]** (*Paladín Oscuro Nv 10, ♂*), conocido como el **Rey Negro de Ygdramar**, es el señor de la *Casa Veritas* (una de **[[las-veintitres-casas-nobles-de-ygdramar|Las Veintitrés Casas Nobles de Ygdramar]]**) y uno de los caudillos más poderosos de [[eurakia-y-los-interregnos|Eurakia]] (*Gaïa Vol. II*, pp. 63–64).
 
 ## Biografía y pacto dracónico
 

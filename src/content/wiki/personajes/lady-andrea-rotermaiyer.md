@@ -28,6 +28,6 @@ lot: G6B
 
 **Lady Andrea Rotermaiyer** (*Novel Nv 5, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 79).
 
-Conocida como la vieja loba de Arlan, Andrea es una fiera mujer de negocios que ha sabido incrementar el poder de su familia desde que ella tomó el control.
+Conocida como la vieja loba de [[arlan|Arlan]], Andrea es una fiera mujer de negocios que ha sabido incrementar el poder de su familia desde que ella tomó el control.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -24,7 +24,7 @@ status: revisado
 lot: E5C
 ---
 
-**Chinomi** es el inmenso tetsubo de metal negro con clavos que empuñó **Eiko**, la princesa Oni del clan **Asakura** (*Prometheus Exxet*, p. 76). Forjado en la isla de Yagarema por orden del general Oni **Shigen** —empleando el cuerno de su propio hermano menor, Chinomi— como regalo de bodas para la Reina Oni, esta huyó para enamorarse de un mortal y transmitió el arma a su hija Eiko, purgando casi toda su maldad original.
+**Chinomi** es el inmenso tetsubo de metal negro con clavos que empuñó **[[eiko|Eiko]]**, la princesa Oni del clan **Asakura** (*Prometheus Exxet*, p. 76). Forjado en la isla de Yagarema por orden del general Oni **Shigen** —empleando el cuerno de su propio hermano menor, Chinomi— como regalo de bodas para la Reina Oni, esta huyó para enamorarse de un mortal y transmitió el arma a su hija Eiko, purgando casi toda su maldad original.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

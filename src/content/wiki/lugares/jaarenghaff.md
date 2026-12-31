@@ -25,7 +25,7 @@ status: revisado
 lot: E6A1
 ---
 
-**Jaarenghäff** (*Pueblo, `1.200+` habitantes*) nació como un pequeño conjunto de casas de madera edificadas en los árboles o sobre plataformas alzadas con pilares en una reducida ciénaga de los *Páramos de la Sombra*, en [[moth|Moth]] (*Gaïa Vol. I*, p. 136).
+**Jaarenghäff** (*Pueblo, `1.200+` habitantes*) nació como un pequeño conjunto de casas de madera edificadas en los árboles o sobre plataformas alzadas con pilares en una reducida ciénaga de los *[[paramos-de-la-sombra|Páramos de la Sombra]]*, en [[moth|Moth]] (*Gaïa Vol. I*, p. 136).
 
 ## Economía y expansión
 

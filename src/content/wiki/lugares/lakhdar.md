@@ -26,7 +26,7 @@ status: revisado
 lot: G7E
 ---
 
-**Lakhdar** es una ciudad de [[kushistan|Kushistán]] (**41.000+ habitantes**) situada en la zona norte de la **Cordillera de Nil ab Burath**. Antaño un remanso de paz, hoy vive sumida en el terror bajo el gobierno opresivo de **Ikram ab Iblis**, el **Sultán Oscuro**. Si las urbes kushistaníes ya suelen ser poco acogedoras con extranjeros, en Lakhdar cualquier infracción a las normas del sultán puede conducir a las salas de tortura del palacio.
+**Lakhdar** es una ciudad de [[kushistan|Kushistán]] (**41.000+ habitantes**) situada en la zona norte de la **[[cordillera-de-nil-ab-burath|Cordillera de Nil ab Burath]]**. Antaño un remanso de paz, hoy vive sumida en el terror bajo el gobierno opresivo de **Ikram ab Iblis**, el **Sultán Oscuro**. Si las urbes kushistaníes ya suelen ser poco acogedoras con extranjeros, en Lakhdar cualquier infracción a las normas del sultán puede conducir a las salas de tortura del palacio.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Bajo apariencia humana, **Ikram ab Iblis** es un **demonio monstruoso** que comete atrocidades con total impunidad.

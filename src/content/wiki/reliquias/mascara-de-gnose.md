@@ -24,7 +24,7 @@ status: revisado
 lot: E5B
 ---
 
-La **Máscara de Gnose** parece una sencilla máscara de carnaval antigua, atribuida tanto al Imperio de **Yehudah** como al creador de maravillas **Gaudemus** (*Prometheus Exxet*, p. 67). Sus efectos recuerdan a las habilidades de los [[cultura-danjayni|D'Anjayni]], pero además de copiar el cuerpo absorben parte de las pericias de la víctima. Desaparecida hace más de un siglo, suele sembrar el caos donde reaparece (como en la semilla de aventura *El Contrato*, ambientada en [[phaion-eien-seimon|Phaion]] con el mercader **Kazu Takayaki**).
+La **Máscara de Gnose** parece una sencilla máscara de carnaval antigua, atribuida tanto al Imperio de **[[orden-de-yehudah|Yehudah]]** como al creador de maravillas **Gaudemus** (*Prometheus Exxet*, p. 67). Sus efectos recuerdan a las habilidades de los [[cultura-danjayni|D'Anjayni]], pero además de copiar el cuerpo absorben parte de las pericias de la víctima. Desaparecida hace más de un siglo, suele sembrar el caos donde reaparece (como en la semilla de aventura *El Contrato*, ambientada en [[phaion-eien-seimon|Phaion]] con el mercader **Kazu Takayaki**).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `3` · **Fábula:** `180 / 240 / 440`.

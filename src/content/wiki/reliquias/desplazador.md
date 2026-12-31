@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-El **Desplazador** es un artilugio circular de metal (~`80 cm` de diámetro) con aros de bronce en su base, creado en el Imperio de Yehudah para facilitar el transporte de cargas pesadas (*Prometheus Exxet*, p. 36). Se adhiere a casi cualquier objeto no orgánico.
+El **Desplazador** es un artilugio circular de metal (~`80 cm` de diámetro) con aros de bronce en su base, creado en el [[judas|Imperio de Yehudah]] para facilitar el transporte de cargas pesadas (*Prometheus Exxet*, p. 36). Se adhiere a casi cualquier objeto no orgánico.
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1+` · **Fábula:** `140 / 180 / 240` · **Sol Negro:** `1.400 MO` (`B`, bajo encargo).

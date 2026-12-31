@@ -33,11 +33,11 @@ lot: E5F2
 - **Cuatro distritos:** **Sheng** (comunidad shivatense), **Haruhi** (barrio central), **Distrito de las Luces** y **Distrito del Muelle**.
 
 ## Gobierno
-Administra la ciudad el *Meister* **Akio Takeshi**, quien viaja frecuentemente a [[markushias|Markushias]] para presidir las decisiones clave de la Asociación de Mercaderes de Eien.
+Administra la ciudad el *Meister* **[[akio-takeshi|Akio Takeshi]]**, quien viaja frecuentemente a [[markushias|Markushias]] para presidir las decisiones clave de la Asociación de Mercaderes de Eien.
 
 ## Misterios bajo los cimientos
 :::callout{variant="aviso" title="Solo Director de Juego"}
-La Asociación contrató ingenieros imperiales para dotar a la ciudad (en su mayoría sin asfaltar) de un **sistema de alcantarillado**. Al avanzar por los barrios ricos, los obreros descubrieron **antiguas ruinas bajo los cimientos**, seguidas de sucesos extraños y la desaparición de un par de trabajadores. La Arconte local de [[samael|Samael]], **Hitomi Yamaoka** (*Sombra Nv 6, ♀ Daimah*), prepara un grupo para investigar el hallazgo (*Gaïa Vol. I*, p. 159).
+La Asociación contrató ingenieros imperiales para dotar a la ciudad (en su mayoría sin asfaltar) de un **sistema de alcantarillado**. Al avanzar por los barrios ricos, los obreros descubrieron **antiguas ruinas bajo los cimientos**, seguidas de sucesos extraños y la desaparición de un par de trabajadores. La Arconte local de [[samael|Samael]], **[[hitomi-yamaoka|Hitomi Yamaoka]]** (*Sombra Nv 6, ♀ [[cultura-daimah|Daimah]]*), prepara un grupo para investigar el hallazgo (*Gaïa Vol. I*, p. 159).
 :::
 
 Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

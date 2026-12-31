@@ -28,6 +28,6 @@ lot: G6D
 
 **Gran Comendador Thabit Sabon** (*Guerrero Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 186).
 
-Gran Comendador Thabit Sabon en el oeste, y lady Mukamutara (Novel Nv 2, ♀) en el este. Aunque les encanta pelear y discutir, y todo el mundo piensa que se odian, en realidad la sana competitividad entre ambos es lo que hace de la…
+Gran Comendador Thabit Sabon en el oeste, y lady [[mukamutara|Mukamutara]] (Novel Nv 2, ♀) en el este. Aunque les encanta pelear y discutir, y todo el mundo piensa que se odian, en realidad la sana competitividad entre ambos es lo que hace de la…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

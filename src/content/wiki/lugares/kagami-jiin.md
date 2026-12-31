@@ -26,6 +26,6 @@ lot: G7D
 
 **Kagami Jiin** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 229).
 
-(Edificación, 100+ habitantes). El Santuario del Espejo es uno de los templos independientes más importantes de Lannet.
+(Edificación, 100+ habitantes). [[albidion|El Santuario]] del Espejo es uno de los templos independientes más importantes de Lannet.
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

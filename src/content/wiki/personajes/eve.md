@@ -31,6 +31,6 @@ lot: E4B
 **Eve** es un personaje oficial concebido expresamente como un **«lienzo en blanco»** (*«personaje vacío»*) para que cada Director de Juego lo integre con libertad en su campaña (*El Círculo de Bardos*, L1278).
 
 - **Rasgo mecánico confirmado:** en la revisión de fichas comunitarias (*El Círculo de Bardos*, L2434), el autor aclara que **Eve genera sus ilusiones mediante técnicas de [[fundamentos-del-ki|Ki]]**.
-- **Nota de desambiguación:** no guarda relación con la metrópolis insular de **Eve** en [[dafne|Dafne]] (*Gaïa Vol. II*, p. 101) ni con el héroe/ente **Evermelion** (*Eve*) de *Theresia* (*Gaïa Vol. II*, p. 137).
+- **Nota de desambiguación:** no guarda relación con la metrópolis insular de **Eve** en [[dafne|Dafne]] (*Gaïa Vol. II*, p. 101) ni con el héroe/ente **[[theresia|Evermelion]]** (*Eve*) de *Theresia* (*Gaïa Vol. II*, p. 137).
 
 *Anexo estadístico:* la pestaña *Anexo: Ficha de Combate* recoge únicamente una **conversión fan-made no oficial** (no incluida en la revisión de *Compilación de los Foros*, pp. 12–14).

@@ -49,7 +49,7 @@ lot: E4B
 
 * **Traición en la base de datos:** siendo un genio en el desarrollo de sistemas y protocolos de seguridad de Jürgand, intentó falsificar entradas en la base de datos para acceder a tecnología restringida. Durante el proceso descubrió información vital sobre el origen de **[[imperium|Imperium]]** y los planes de *Barnabas* (*Gaïa Vol. II*, p. 176; *El Círculo de Bardos*, L960).
 * **Desaparición impecable:** convencido de que el *Círculo Interior* lo ejecutaría en cuanto notara la brecha, borró todos sus rastros y se sumergió en el mundo mortal. Al haber diseñado buena parte de los protocolos de Jürgand, los burla con maestría, sobreviviendo a una persecución que resulta imposible para cualquier otro fugitivo. Evita provocar directamente a Imperium o revelar sus secretos, sabiendo que solo lo toleran como una molestia secundaria y no como amenaza de primera categoría (*Gaïa Vol. II*, p. 176).
-* **Alianza interesada con Nérelas:** busca tecnología de Imperium —y secundariamente de *Sólomon* o [[wissenschaft|Wissenschaft]]— mediante robo o trabajo mercenario. Actualmente coopera con Nérelas aportando sus conocimientos tecnomágicos para activar y controlar **[[el-ojo-de-dios|El Ojo de Dios]]** bajo los hielos de *Bekuse* ([[bekent|Bekent]]). Planea traicionar al *Príncipe Caído* y apropiarse del satélite; sabe perfectamente que Nérelas planea hacer lo mismo (*Gaïa Vol. II*, pp. 177–178).
+* **Alianza interesada con Nérelas:** busca tecnología de Imperium —y secundariamente de *[[solomon|Sólomon]]* o [[wissenschaft|Wissenschaft]]— mediante robo o trabajo mercenario. Actualmente coopera con Nérelas aportando sus conocimientos tecnomágicos para activar y controlar **[[el-ojo-de-dios|El Ojo de Dios]]** bajo los hielos de *Bekuse* ([[bekent|Bekent]]). Planea traicionar al *[[principe-caido|Príncipe Caído]]* y apropiarse del satélite; sabe perfectamente que Nérelas planea hacer lo mismo (*Gaïa Vol. II*, pp. 177–178).
 
 ## Apariencia, personalidad y Modus Operandi
 
@@ -61,7 +61,7 @@ lot: E4B
 
 * **Rango de amenaza:** muy superior a un agente convencional de Jürgand, se le considera **equivalente a un *Godkiller*** —y uno de los contados guerreros que [[kisidan|Kisidan]] considera dignos tras sobrevivir a una técnica de nivel 1 (*El Círculo de Bardos*, L4044)—.
 * **Equipo clave:** conserva una **exoarmadura de combate de Jürgand comparable a la de un patriarca** y un **Arma de Alma**, además de capacidad para remodelar tecnología ajena. Por encima de todo ansía hacerse con un *Deus Ex Machina* (oficialmente aún **no** posee ninguno) (*Gaïa Vol. II*, p. 177; *El Círculo de Bardos*, L960).
-* **Nota de homonimia:** su nombre no guarda relación con el templo *Kagami Jiin* (Lannet) ni con el tesoro sagrado *Yata no Kagami* (*Prometheus Exxet*, p. 107).
+* **Nota de homonimia:** su nombre no guarda relación con el templo *[[kagami-jiin|Kagami Jiin]]* (Lannet) ni con el tesoro sagrado *[[yata-no-kagami|Yata no Kagami]]* (*Prometheus Exxet*, p. 107).
 
 :::author-faq{id="kagami-canon-atributos-y-patriarcado"}:::
 

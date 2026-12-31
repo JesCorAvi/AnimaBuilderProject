@@ -51,7 +51,7 @@ lot: F
 
 ## Eurakia — El Nuevo Continente (pp. 014–115)
 
-Segundo continente de Gaïa (junto a las islas septentrionales de [[dafne|Dafne]] y [[bekent|Bekent]]). Reúne diez grandes territorios: [[manterra|Manterra]], [[corinia|Corinia]], [[arabal|Arabal]] (vinculada a *La Voz de las Aguas*), [[pristina|Pristina]] (Daimah procedentes de Varja, alterada por el vórtice de Arces), [[ygdramar|Ygdramar]] (23 Casas Nobles), [[elcia|Elcia]] (heredera del imperio sometido por los Duk'zarist), [[espheria|Espheria]] (fundada en `707`), [[itzi|Itzi]] (descendientes de Ilhuitemoc y contacto con los Primigenios), [[dafne|Dafne]], [[bekent|Bekent]] y las [[zonas-independientes-de-eurakia|Zonas Independientes de Eurakia]].
+Segundo continente de Gaïa (junto a las islas septentrionales de [[dafne|Dafne]] y [[bekent|Bekent]]). Reúne diez grandes territorios: [[manterra|Manterra]], [[corinia|Corinia]], [[arabal|Arabal]] (vinculada a *La Voz de las Aguas*), [[pristina|Pristina]] ([[cultura-daimah|Daimah]] procedentes de Varja, alterada por el vórtice de Arces), [[ygdramar|Ygdramar]] (23 Casas Nobles), [[elcia|Elcia]] (heredera del imperio sometido por los [[cultura-dukzarist|Duk'zarist]]), [[espheria|Espheria]] (fundada en `707`), [[itzi|Itzi]] (descendientes de [[culto-a-los-antiguos|Ilhuitemoc]] y contacto con los Primigenios), [[dafne|Dafne]], [[bekent|Bekent]] y las [[zonas-independientes-de-eurakia|Zonas Independientes de Eurakia]].
 
 *(Si buscas **Varja, Lannet, Shivat, Baho** o **Kushistán**, consulta [[alianza-azur-y-naciones-del-viejo-continente|Naciones del Viejo Continente]], procedentes de `Gaïa Vol. I`.)*
 
@@ -59,7 +59,7 @@ Segundo continente de Gaïa (junto a las islas septentrionales de [[dafne|Dafne]
 
 Al crearse [[cosmologia-y-la-vigilia|La Barrera]] en el año `226`, menos del `2 %` del territorio mundial quedó atrapado en **burbujas estancas** independientes: los **Interregnos** (más de mil micro-espacios, una veintena conocidos y menos de diez relevantes).
 
-- **Invocación alterada (`p. 116`):** los poderes de [[convocacion-y-pactos|Convocación]] no atraviesan La Barrera. Los **Arcanos** sí responden (residen en el Flujo de Almas), pero los *Aeones* y *Grandes Bestias* quedan bloqueados salvo los más colosales (como *Tawil At-U'mr*).
+- **Invocación alterada (`p. 116`):** los poderes de [[convocacion-y-pactos|Convocación]] no atraviesan La Barrera. Los **Arcanos** sí responden (residen en el Flujo de Almas), pero los *[[arium|Aeones]]* y *Grandes Bestias* quedan bloqueados salvo los más colosales (como *[[compendio-de-grandes-bestias-y-aeones|Tawil At-U'mr]]*).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Ni *Gaïa*, ni *Khalis*, ni *Lunaris* saben normalmente que los Interregnos existen (todos se creen los últimos supervivientes del cataclismo). Cada gran Interregno funciona como escenario autónomo: [[heinlein|Heinlein]] oculta fisuras hacia La Vigilia que desatan *Las Lágrimas de las Estrellas*; en [[dravenor|Dravenor]] despertó una *Madre de La Máquina* (`948`); en [[theresia|Theresia]], escuadrones de **Imperium** combaten por el control del *Portal* (`970`); [[deloran|Deloran]] cae bajo los *Dioses de la Oscuridad*; [[folkia|Folkia]] flota como archipiélago feérico; [[neo-chronia|Neo Chronia]] y [[magna-pratorum|Magna Pratorum]] siguen rutas aisladas; y [[santa-mariannes|Santa Mariannes]] es tan anómala que ni los Beryls, Shajads ni los Poderes en la Sombra conocen su existencia.

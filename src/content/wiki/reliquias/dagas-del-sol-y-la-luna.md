@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-Las **Dagas del Sol y la Luna** fueron un regalo Ebudan al sultán **Abdel Majid Al Karjah** hace 1.300 años, acompañadas de una promesa ancestral de auxilio al sultán que las posea (*Prometheus Exxet*, p. 44). Actualmente están perdidas (se rumorea Estigia o la Necrópolis).
+Las **Dagas del Sol y la Luna** fueron un regalo [[cultura-ebudan|Ebudan]] al sultán **Abdel Majid Al Karjah** hace 1.300 años, acompañadas de una promesa ancestral de auxilio al sultán que las posea (*Prometheus Exxet*, p. 44). Actualmente están perdidas (se rumorea Estigia o la Necrópolis).
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Enter. / Rot. / Pres. |
@@ -36,7 +36,7 @@ Las **Dagas del Sol y la Luna** fueron un regalo Ebudan al sultán **Abdel Majid
 
 - **Nivel de Poder:** `2+` · **Fábula:** `140 / 180 / 240` · **Sol Negro:** `125.000 MO` (`NA`, invendible).
 - **Resistencia y Unidas:** siempre calidad **`+10`** para Presencia/Resistencia. Si se separan más de **`100 m`**, ambas pierden sus poderes y bonos (salvo resistencia).
-- **Daga de Sol:** calidad `+0` (noche/sin luz), `+5` (día normal) o `+10` (sol intenso). **Luz del Sol** *(Noción de Uso 1)*: descarga de calor hasta **`20 m`** (equiv. conjuro Fuego Nv 30 Intermedio, recarga `3` asaltos; reusarla antes exige `RF 160` o pierde `½` del fracaso en calor).
+- **Daga de Sol:** calidad `+0` (noche/sin luz), `+5` (día normal) o `+10` (sol intenso). **Luz del Sol** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: descarga de calor hasta **`20 m`** (equiv. conjuro Fuego Nv 30 Intermedio, recarga `3` asaltos; reusarla antes exige `RF 160` o pierde `½` del fracaso en calor).
 - **Daga de Luna:** calidad `+0` (día/luna nueva), `+5` (otras noches) o `+10` (luz lunar directa). **Medialuna** *(Ritual)*: ataques en área alcanzan hasta `5` enemigos con **la mitad del penalizador**.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

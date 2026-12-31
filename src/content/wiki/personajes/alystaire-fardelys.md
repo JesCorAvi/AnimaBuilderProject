@@ -47,11 +47,11 @@ Todo cuanto hace Alystaire persigue encumbrar a Joshua y destruir cualquier obst
 
 ## Intrigas, agentes y artefactos
 
-- **Control político en [[chaville|Chaville]]:** el canciller *Beauregard Poubel* (*Novel Nv 3, ♂*), amigo personal de Joshua, está perdidamente enamorado de Alystaire, quien lo manipula para mover hilos clave en la capital (*Gaïa Vol. I*, p. 149).
-- **Expedición en la cordillera Miürenheim:** entregó un gran cargamento de armas al jefe *Gunnar Skulinbert* (poseído por *Bloodbane*) a cambio de escolta hasta un templo de las Grandes Bestias, donde ejecutó un ritual de un grimorio. Posteriormente se ha interesado por los textos e insignias para invocar al Devorador / liberar a la entidad sellada (*Gaïa Vol. I*, pp. 112, 116).
-- **Corsarios contra Abel:** mantiene en la isla de *Zanibar* al mentalista *Bren Lapyridion* (*Nv 4, ♂*) financiando piratas para hostigar las costas imperiales; casi todos creen erróneamente que trabaja para la Alianza Azur (*Gaïa Vol. I*, p. 243).
+- **Control político en [[chaville|Chaville]]:** el canciller *[[beauregard-poubel|Beauregard Poubel]]* (*Novel Nv 3, ♂*), amigo personal de Joshua, está perdidamente enamorado de Alystaire, quien lo manipula para mover hilos clave en la capital (*Gaïa Vol. I*, p. 149).
+- **Expedición en la cordillera [[cordillera-miurenheim|Miürenheim]]:** entregó un gran cargamento de armas al jefe *[[gunnar-skulinbert|Gunnar Skulinbert]]* (poseído por *Bloodbane*) a cambio de escolta hasta un templo de las Grandes Bestias, donde ejecutó un ritual de un grimorio. Posteriormente se ha interesado por los textos e insignias para invocar al Devorador / liberar a la entidad sellada (*Gaïa Vol. I*, pp. 112, 116).
+- **Corsarios contra Abel:** mantiene en la isla de *Zanibar* al mentalista *[[bren-lapyridion|Bren Lapyridion]]* (*Nv 4, ♂*) financiando piratas para hostigar las costas imperiales; casi todos creen erróneamente que trabaja para la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] (*Gaïa Vol. I*, p. 243).
 - **Artefactos en su colección (*Prometheus Exxet*, pp. 48, 66):**
-  - **Arachne** (*Fábula 240/280/320*): vestido tejido por *Desdémona* que fascina de modo indetectable a quien mire a su portadora (`RM 120`).
+  - **[[arachne|Arachne]]** (*Fábula 240/280/320*): vestido tejido por *Desdémona* que fascina de modo indetectable a quien mire a su portadora (`RM 120`).
   - **[[arenas-del-tiempo|Arenas del Tiempo]]** (*Fábula 240/280/320*): reloj con arena de la Ciudadela Olvidada que detiene el tiempo durante nueve segundos alrededor de su usuario.
 
 Consulta [[joshua-fardelys|Joshua Fardelys]], [[gabriel|Gabriel]] y [[chaville|Chaville]].

@@ -25,7 +25,7 @@ status: revisado
 lot: E5F2
 ---
 
-**Ilion** (*Metrópolis, `292.000+` habitantes*) es la capital de [[argos|Argos]], conocida como la **Ciudad de la Guerra Santa** o **Puerta al Reino de los Cielos** (*Gaïa Vol. I*, p. 171). Enclavada en una llanura circular entre las cordilleras de **Serra** y **Erasia**, fue el lugar donde el Mesías, tras sufrir un ataque de la **[[orden-de-yehudah|Orden de Yehudah]]**, tomó las armas e inició [[las-guerras-de-la-cruz|las Guerras de la Cruz]].
+**Ilion** (*Metrópolis, `292.000+` habitantes*) es la capital de [[argos|Argos]], conocida como la **Ciudad de la Guerra Santa** o **Puerta al Reino de los Cielos** (*Gaïa Vol. I*, p. 171). Enclavada en una llanura circular entre las cordilleras de **Serra** y **[[cordillera-de-erasia|Erasia]]**, fue el lugar donde el Mesías, tras sufrir un ataque de la **[[orden-de-yehudah|Orden de Yehudah]]**, tomó las armas e inició [[las-guerras-de-la-cruz|las Guerras de la Cruz]].
 
 ## Urbanismo y monumentos
 - **Aspecto sobrio:** predominan los edificios de piedra antiguos y calles sin pavimentar fuera del barrio central, aunque recientemente incorporó un **sistema de alumbrado** inspirado en [[arkangel|Arkángel]].
@@ -34,7 +34,7 @@ lot: E5F2
 - **Cantera de caballeros:** atrae a jóvenes aspirantes de todo el continente para competir en torneos y espectaculares duelos callejeros con el fin de ingresar en las órdenes cruzadas.
 
 ## Gobierno y amenazas ocultas
-Gobierna el rey **Guillermo Andreas II de La Rocha del Castillo y del Monte** (*Paladín Nv 3, ♂*), sumido en una oscura ira contra los seguidores de *Jihamath* desde la desaparición de su prometida.
+Gobierna el rey **[[monte|Guillermo Andreas]] II de La Rocha del Castillo y del Monte** (*Paladín Nv 3, ♂*), sumido en una oscura ira contra los seguidores de *[[fe-enneath|Jihamath]]* desde la desaparición de su prometida.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 - **Mazmorras inquisitoriales:** sus enormes tribunales guardan prisioneros sobrenaturales que misteriosamente siguen con vida tras ser capturados.

@@ -25,7 +25,7 @@ status: revisado
 lot: G7E
 ---
 
-Las **Montañas de Nasser** separan las llanuras septentrionales de [[kushistan|Kushistán]] —donde se ubica la capital— de la meseta central conocida como la **Palma de Jihamath**. Numerosos pasos rocosos permiten cruzarlas con facilidad.
+Las **Montañas de Nasser** separan las llanuras septentrionales de [[kushistan|Kushistán]] —donde se ubica la capital— de la meseta central conocida como la **Palma de [[fe-enneath|Jihamath]]**. Numerosos pasos rocosos permiten cruzarlas con facilidad.
 
 ## Los ladrones de Almir
 

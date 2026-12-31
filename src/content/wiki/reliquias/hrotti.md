@@ -24,11 +24,11 @@ status: revisado
 lot: E5D2
 ---
 
-**Hrotti** es un hacha de mano nórdica que perteneció a uno de los enemigos del rey Holst (*Dramatis Personae Vol. II*, p. 10). Según la leyenda, fue forjada por los gigantes de hielo y bendecida con runas por los propios dioses. Actualmente integra el arsenal de [[konrad-von-rikker|Konrad Von Rikker]].
+**Hrotti** es un hacha de mano nórdica que perteneció a uno de los enemigos del rey [[holst|Holst]] (*Dramatis Personae Vol. II*, p. 10). Según la leyenda, fue forjada por los gigantes de hielo y bendecida con runas por los propios dioses. Actualmente integra el arsenal de [[konrad-von-rikker|Konrad Von Rikker]].
 
 ## Propiedades y reglas
 - **Calidad:** hacha de mano sobrenatural de **calidad `+15`**, capaz de **dañar energía**.
-- **El Camino hacia su Dueño** *(Noción de Uso 2)*: su legítimo y merecedor poseedor en cada generación puede invocarla para que regrese a sus manos al **turno siguiente** desde hasta **`150 metros`** de distancia, con fuerza equivalente a **`FUE 14`** si alguien intenta detenerla.
+- **El Camino hacia su Dueño** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: su legítimo y merecedor poseedor en cada generación puede invocarla para que regrese a sus manos al **turno siguiente** desde hasta **`150 metros`** de distancia, con fuerza equivalente a **`FUE 14`** si alguien intenta detenerla.
 - **Filo de Hielo:** arma elemental de hielo; su portador puede añadir a voluntad **Frío** como **crítico secundario**.
 
 Véase [[konrad-von-rikker|Konrad Von Rikker]].

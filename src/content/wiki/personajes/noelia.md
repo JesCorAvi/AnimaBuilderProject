@@ -34,7 +34,7 @@ lot: E6B2
 ## Apariencia y engaño
 
 - **El barco en el desierto:** joven enérgica y aparentemente desquiciada, construye sola un enorme barco de madera a kilómetros de la costa, en pleno páramo pétreo. Asegura haber visto en sueños una inundación divina y que *el mar llegará al barco*, no al revés.
-- **El encargo:** afirma haber soñado también con los viajeros y les pide recoger un cargamento de tablones en los bosques de *Llanoverde*, cerca de *Bastionblanco*. En el trayecto sufren ataques de saqueadores y alucinaciones monstruosas.
+- **El encargo:** afirma haber soñado también con los viajeros y les pide recoger un cargamento de tablones en los bosques de *[[llanoverde|Llanoverde]]*, cerca de *[[bastionblanco|Bastionblanco]]*. En el trayecto sufren ataques de saqueadores y alucinaciones monstruosas.
 
 ## La verdad (Gaïa Vol. I, p. 173)
 

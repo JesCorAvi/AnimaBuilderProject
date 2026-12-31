@@ -28,6 +28,6 @@ lot: G6E
 
 **Árbitro de Azur Dandalion** (*Guerrero mentalista Nv 9, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 208).
 
-Árbitro de Azur Dandalion quien encabeza los ejércitos de Matthew Gaul residentes en Kashmir y Baho, inició una campaña militar para obtener el dominio del principado.
+Árbitro de Azur Dandalion quien encabeza los ejércitos de [[matthew-gaul|Matthew Gaul]] residentes en Kashmir y Baho, inició una campaña militar para obtener el dominio del principado.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

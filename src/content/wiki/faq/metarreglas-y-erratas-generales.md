@@ -81,7 +81,7 @@ lot: R12C
 | Bloque | Cambios oficiales respecto a la edición original |
 | --- | --- |
 | **Creación** | Nuevo sistema de Bonos naturales y Bonos especiales por nivel |
-| **Ventajas** | *Sentidos Agudos* `+50` Adv./Bus. y `+1 PER` (`+80` en *Tuan Dalyr*); eliminada opción de `3 PC` en *Aprendizaje Innato*; nuevos valores de *Elan*; añadida ventaja *Mutaciones* para campañas de superhéroes |
+| **Ventajas** | *Sentidos Agudos* `+50` Adv./Bus. y `+1 PER` (`+80` en *[[alberia|Tuan Dalyr]]*); eliminada opción de `3 PC` en *Aprendizaje Innato*; nuevos valores de *Elan*; añadida ventaja *Mutaciones* para campañas de superhéroes |
 | **Combate** | Se sustituye la *Tabla de Combate* por **Absorción**; *Resistir el golpe* aplica `-80` HD (antes mitad); seres con Acumulación no tiran defensa; ataques adicionales **`-20 / -30 / -40`** (peq./med./gr., antes `-25`); nuevas reglas de *Sigilo*, *Ataque Encadenado* y escudos sobrenaturales |
 | **Generales** | Controles `1d10` suman directo al atributo (**sin regla del 1**); tablas para habilidades secundarias; calidad de armas suma **`+2` Rotura** (antes `+5`) |
 | **Magia** | Sustitución de añadidos libres por **4 grados** (*Base, Intermedio, Avanzado, Arcano*); varios conjuros cambian costes y efectos; *Añadidos incrementados* = `-10 Zeón` por añadido en CW3 p. 4 |

@@ -56,4 +56,4 @@ lot: E4B
 
 :::author-faq{id="kerberos-canon-vs-fanmade"}:::
 
-*Anexo estadístico:* la pestaña *Anexo: Ficha de Combate* recoge únicamente una **conversión fan-made no oficial** (basada en *Les Jaeger* / *DP2*), junto a la valoración oficial del autor.
+*Anexo estadístico:* la pestaña *Anexo: Ficha de Combate* recoge únicamente una **conversión fan-made no oficial** (basada en *[[les-jaeger|Les Jaeger]]* / *DP2*), junto a la valoración oficial del autor.

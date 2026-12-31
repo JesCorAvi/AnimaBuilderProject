@@ -26,7 +26,7 @@ status: revisado
 lot: G7B
 ---
 
-**Buen Descanso** es un conjunto de algo más de una veintena de posadas (**100+ habitantes**) levantadas junto a un pequeño lago y una arboleda idílica cerca del **Bosque de la Luna**, en [[abel|Abel]]. Al pertenecer cada edificio a un propietario distinto, compiten ferozmente por los viajeros: quien llega suele verse abordado por numerosos «ganchos» que ensalzan su posada y desacreditan a las rivales.
+**Buen Descanso** es un conjunto de algo más de una veintena de posadas (**100+ habitantes**) levantadas junto a un pequeño lago y una arboleda idílica cerca del **[[el-bosque-de-la-luna|Bosque de la Luna]]**, en [[abel|Abel]]. Al pertenecer cada edificio a un propietario distinto, compiten ferozmente por los viajeros: quien llega suele verse abordado por numerosos «ganchos» que ensalzan su posada y desacreditan a las rivales.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Una de estas posadas, la **Casa de Bassi**, forma parte en secreto del entramado de [[wissenschaft|Wissenschaft]]. Su objetivo consiste en estudiar una brecha cercana hacia la **Vigilia** que atrae la consciencia onírica de quienes duermen en el establecimiento. Para analizar sus efectos sobre individuos singulares, ofrecen tratos atractivos a viajeros que juzgan especiales. Al menos uno o dos **cuervos** permanecen siempre de vigilancia allí, destino que muchos consideran lo más parecido a unas vacaciones pagadas dentro de la organización.

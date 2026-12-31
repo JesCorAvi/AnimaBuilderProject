@@ -35,6 +35,6 @@ Los **Jayán** formaron una raza guerrera, espiritual y eminentemente nómada, m
 ## Ramas culturales
 | Rama | Rasgo distintivo |
 | --- | --- |
-| **Tribus Nómadas** | Mayoría itinerante de Eurakia. |
+| **Tribus Nómadas** | Mayoría itinerante de [[eurakia-y-los-interregnos|Eurakia]]. |
 | **Ak-Nan-Te** | Influenciados por las grandes Bestias de Aityr; devotos del caos, la masacre y el salvajismo. |
 | **Abinor** | Única rama sedentaria conocida, más pacífica y avanzada aunque fiel al espíritu marcial. |

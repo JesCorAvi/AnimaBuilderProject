@@ -65,7 +65,7 @@ lot: E1A
 
 ## Identidad y rasgos personales
 
-Bajo la máscara y armadura que simbolizan **El Demonio** entre los Árbitros de Azur se oculta un hombre de **nombre real desconocido**, de **33 años**, etnia **Tayahar**, **`2,53 m`** de estatura y **`164 kg`** de peso (*Dramatis Personae*, p. 29). No cultiva aficiones particulares; lo que más aprecia es estar por encima de los demás y lo que más detesta es la traición.
+Bajo la máscara y armadura que simbolizan **El Demonio** entre los [[arbitros-de-azur|Árbitros de Azur]] se oculta un hombre de **nombre real desconocido**, de **33 años**, etnia **Tayahar**, **`2,53 m`** de estatura y **`164 kg`** de peso (*Dramatis Personae*, p. 29). No cultiva aficiones particulares; lo que más aprecia es estar por encima de los demás y lo que más detesta es la traición.
 
 ## Biografía por etapas
 
@@ -85,7 +85,7 @@ Años después se topó con **[[matthew-gaul|Matthew Gaul]]**: por primera vez e
 
 ### Alto Árbitro de Bellafonte y misión secreta
 
-Oficialmente comanda y coordina todas las órdenes de caballería de **[[bellafonte|Bellafonte]]** —entre ellas los *Templarios de la Fuente*, *La Orden Sagrada* y los recién creados **Hermanos de la Alianza**, que él mismo formó unificando grupos menores y dirige personalmente (*Gaïa Vol. I*, p. 104)—, ganándose su respeto en pocos meses (note la errata menor de edición en *Gaïa Vol. I*, p. 104, que lo lista aún como Nv 9 antes de su actualización a Nv 10 en *DP*, p. 29). También supervisa tropas en el enclave frente a un eventual asalto contra *Kanon*.
+Oficialmente comanda y coordina todas las órdenes de caballería de **[[bellafonte|Bellafonte]]** —entre ellas los *Templarios de la Fuente*, *La Orden Sagrada* y los recién creados **Hermanos de la Alianza**, que él mismo formó unificando grupos menores y dirige personalmente (*Gaïa Vol. I*, p. 104)—, ganándose su respeto en pocos meses (note la errata menor de edición en *Gaïa Vol. I*, p. 104, que lo lista aún como Nv 9 antes de su actualización a Nv 10 en *DP*, p. 29). También supervisa tropas en el enclave frente a un eventual asalto contra *[[kanon|Kanon]]*.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Logias de Sólomon y ambición propia"}
 Su cargo en Bellafonte es solo una fachada. En secreto, **[[matthew-gaul|Matthew Gaul]]** le ha ordenado localizar y recuperar un número concreto de **[[logias-perdidas|Logias de Sólomon]]** capaces de activar el arma más poderosa vista desde **[[la-guerra-de-dios|la Guerra de Dios]]**. Alastor alberga sus propios planes para apropiarse de ella, pero es demasiado prudente como para desafiar abiertamente al Arconte Supremo mientras no esté seguro de su victoria (*DP*, p. 30).
@@ -120,7 +120,7 @@ Todos exigen vestir su armadura y máscara de Árbitro y **solo afectan a quiene
 * **Saytan (Mandoble `+10`):** ataque/defensa `260`, daño `170` (`Turno 40` con armadura y mandoble; `110` natural).
 * **Armadura de Árbitro (Completa `+15`):** `FIL 10, CON 10, PEN 10, CAL 7, ELE 3, FRI 7, ENE 5` (*Llevar Armadura 150*).
 * **Reserva mágica y convocatoria:** `Zeón 400`, `ACT 15`, `Controlar 120` (**`200` contra seres demoníacos**).
-* **Ki y Ars Magnus:** `CM 170`, `Ki Genérico 79`, Acumulaciones `FUE 2, DES 2, AGI 1, CON 2, POD 2, VOL 1`; *Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma*, ***Tabla de Área***, ***Ars Magnus Magnum: Liberación de Poder*** e *Inhumanidad*. Domina la escuela de técnicas **Ignis** (*Core Exxet*, p. 113; atadura elemental al fuego).
+* **Ki y [[ars-magnus|Ars Magnus]]:** `CM 170`, `Ki Genérico 79`, Acumulaciones `FUE 2, DES 2, AGI 1, CON 2, POD 2, VOL 1`; *Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma*, ***Tabla de Área***, ***Ars [[iglesia-de-abel|Magnus]] Magnum: Liberación de Poder*** e *Inhumanidad*. Domina la escuela de técnicas **Ignis** (*Core Exxet*, p. 113; atadura elemental al fuego).
 * **Ventajas y desventajas:** *Difícil de matar*, *Sentido del Combate* y *Fobia* (grave).
 
 :::author-faq{id="faq-alastor-fobia"}:::

@@ -25,12 +25,12 @@ status: revisado
 lot: E6A1
 ---
 
-**Shan Lu** (*Metrópolis, `735.000+` habitantes*) es la capital imperial de [[shivat|Shivat]] (el Imperio de la Luna) y la segunda ciudad más importante de Varja tras [[tsukikage|Tsukikage]] (*Gaïa Vol. I*, p. 238). Levantada en los *Llanos de Daoji* cerca de la costa (conectada al mar mediante puertos vecinos), es una de las mayores urbes del mundo en extensión.
+**Shan Lu** (*Metrópolis, `735.000+` habitantes*) es la capital imperial de [[shivat|Shivat]] (el Imperio de la Luna) y la segunda ciudad más importante de Varja tras [[tsukikage|Tsukikage]] (*Gaïa Vol. I*, p. 238). Levantada en los *[[llanos-de-daoji|Llanos de Daoji]]* cerca de la costa (conectada al mar mediante puertos vecinos), es una de las mayores urbes del mundo en extensión.
 
 ## División urbana
 
 - **Área metropolitana:** antaño toda la ciudad estaba reservada al Emperador Dorado hasta que la dinastía *Jinghai* permitió edificar alrededor del palacio. Reúne barrios nobles de pagodas y jardines, mercadillos, distritos pobres de madera y caña y una intensa manufactura artesanal.
-- **Templo del Reloj de la Luna:** inmensa torre que aloja varias *Magatamas* artificiales fabricadas por *Kami* menores en una compleja maquinaria de engranajes; mediante su estudio los *Feng Shui* detectan cuándo se abre una grieta importante en el *Samsara*.
+- **Templo del Reloj de la Luna:** inmensa torre que aloja varias *[[lannet|Magatamas]]* artificiales fabricadas por *Kami* menores en una compleja maquinaria de engranajes; mediante su estudio los *Feng Shui* detectan cuándo se abre una grieta importante en el *Samsara*.
 - **El Palacio Dorado:** ocupa casi **un tercio de la ciudad** y alberga cerca de **`50.000` personas** dedicadas al servicio del anciano **Emperador Dorado *Gen Wu*** (*Tao Nv 7, ♂*). Hecho de mármol decorado con oro y jade, solo admite invitados y siervos y está protegido por los pretorianos imperiales, los **Caballeros de la Tormenta**.
 
 ## Presencia oculta

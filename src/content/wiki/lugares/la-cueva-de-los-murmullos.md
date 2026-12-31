@@ -25,7 +25,7 @@ status: revisado
 lot: G7D
 ---
 
-**La Cueva de los Murmullos** es un vasto sistema de cavernas en las faldas de la **Cordillera Miürenheim**, al noroeste de **Iadului**, en [[moth|Moth]]. Sus entradas pequeñas y estrechas no delatan los kilómetros de galerías, corredores y aberturas que atraviesan la montaña.
+**La Cueva de los Murmullos** es un vasto sistema de cavernas en las faldas de la **[[cordillera-miurenheim|Cordillera Miürenheim]]**, al noroeste de **Iadului**, en [[moth|Moth]]. Sus entradas pequeñas y estrechas no delatan los kilómetros de galerías, corredores y aberturas que atraviesan la montaña.
 
 ## Acústica y riesgos
 

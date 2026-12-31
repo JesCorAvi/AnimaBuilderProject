@@ -62,9 +62,9 @@ Si los jugadores venden equipo o cobran recompensas en estos países, el Directo
 
 ## El impuesto sobre armas en Gaïa
 
-Instaurado durante el reinado de *Lázaro Giovanni* para impedir la formación de ejércitos independientes, el impuesto imperial grava las armas entre un **`70 %` y un `90 %`** sobre su precio base (*Gaïa Vol. I*, p. 14; *Gaïa Vol. II*, p. 9):
+Instaurado durante el reinado de *[[lazaro-giovanni|Lázaro Giovanni]]* para impedir la formación de ejércitos independientes, el impuesto imperial grava las armas entre un **`70 %` y un `90 %`** sobre su precio base (*Gaïa Vol. I*, p. 14; *Gaïa Vol. II*, p. 9):
 
 - **Viejo Continente:** sigue vigente de forma generalizada, encareciendo espadas, ballestas y equipo militar. Sin embargo, reinos como **[[goldar|Goldar]]** o **[[dwanholf|Dwänholf]]** nunca lo respetaron plenamente, y tras la ruptura del Imperio diversos Estados lo redujeron al **`25–50 %`** para fomentar el comercio bélico.
-- **Eurakia e Islas Lejanas:** rara vez se ha aplicado. En la actualidad solo **[[manterra|Manterra]]** y **[[arabal|Arabal]]** mantienen dicho gravamen, tanto para controlar el armamento civil como para nutrir sus arcas.
+- **[[eurakia-y-los-interregnos|Eurakia]] e Islas Lejanas:** rara vez se ha aplicado. En la actualidad solo **[[manterra|Manterra]]** y **[[arabal|Arabal]]** mantienen dicho gravamen, tanto para controlar el armamento civil como para nutrir sus arcas.
 
 *(Para comercio a gran escala, compañías mercantes e inversión, ver también [[raices-culturales-y-economia|Raíces Culturales y Economía]].)*

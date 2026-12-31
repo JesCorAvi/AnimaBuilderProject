@@ -26,6 +26,6 @@ lot: G7B
 
 **Cordillera de Zhória (Zona oriental)** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 61).
 
-Aunque no tan vasta y abrupta como la Cordillera de los Vientos, Zhória es una masa montañosa que penetra varios kilómetros en el territorio de Dalaborn.
+Aunque no tan vasta y abrupta como la Cordillera de los Vientos, Zhória es una masa montañosa que penetra varios kilómetros en el territorio de [[dalaborn|Dalaborn]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

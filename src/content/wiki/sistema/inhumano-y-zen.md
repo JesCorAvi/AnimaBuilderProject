@@ -66,7 +66,7 @@ En la escala de [[habilidades-secundarias-y-dificultades|dificultades]] (*Core E
 
 ## Vías habituales de acceso
 
-Se accede a *Inhumanidad* y *Zen* mediante habilidades del árbol de [[habilidades-del-ki|Ki]] (o [[nemesis|Némesis]]), ciertos [[legados-de-sangre|Legados de Sangre]] (*Tsukiyomi* en Luna Nueva/Eclipse, *Kami*), rasgos raciales/criaturas o un nivel suficiente de [[gnosis-y-natura|Gnosis]].
+Se accede a *Inhumanidad* y *Zen* mediante habilidades del árbol de [[habilidades-del-ki|Ki]] (o [[nemesis|Némesis]]), ciertos [[legados-de-sangre|Legados de Sangre]] (*[[shukyokami|Tsukiyomi]]* en Luna Nueva/Eclipse, *Kami*), rasgos raciales/criaturas o un nivel suficiente de [[gnosis-y-natura|Gnosis]].
 
 :::author-faq{id="faq-iz-280-320"}:::
 :::author-faq{id="faq-iz-criaturas"}:::

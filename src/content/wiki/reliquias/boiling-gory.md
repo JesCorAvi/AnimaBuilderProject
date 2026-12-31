@@ -34,7 +34,7 @@ lot: E5B
 ## Propiedades y reglas
 - **Nivel de Poder:** `3` · **Fábula:** `180 / 240 / 280`.
 - **Calidad:** **calidad `+15`**, capaz de **dañar energía**, crítico secundario **Calor**.
-- **Carga Ígnea** *(Noción de Uso 2)*: concentra **`1` punto de poder por turno** (máx. **`5`**, retenible hasta **`10` asaltos**). Tras gastar energía, espera el **doble de asaltos que puntos gastados** antes de recargar.
+- **Carga Ígnea** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: concentra **`1` punto de poder por turno** (máx. **`5`**, retenible hasta **`10` asaltos**). Tras gastar energía, espera el **doble de asaltos que puntos gastados** antes de recargar.
 - **Llamas Infernales** *(Noción de Uso 3)*: **`+10` al daño base por carga** en el siguiente ataque.
 - **Tajo de Llamas** *(Noción de Uso 3)*: ataque a distancia de **Calor** (daño **`60`**, usando `HA`), alcance **`10 m` por carga**.
 - **Inmunidad Elemental:** ignora **`10` intensidades de Calor** (**`-50` daño térmico**, **`+50` Resistencias** al fuego).

@@ -35,7 +35,7 @@ lot: R11
 
 ## Dos clases de no-muertos (Core Exxet, p. 303)
 
-Todo no-muerto ha quedado fuera del **Flujo de Almas** en cuerpo y espíritu, lo que los separa tanto de seres vivos como de golems (ver [[reglas-de-constructos-y-golems|Reglas de Constructos y Golems]]):
+Todo no-muerto ha quedado fuera del **[[cosmologia-y-la-vigilia|Flujo de Almas]]** en cuerpo y espíritu, lo que los separa tanto de seres vivos como de golems (ver [[reglas-de-constructos-y-golems|Reglas de Constructos y Golems]]):
 
 - **Cuerpos animados (*zombis, esqueletos, armaduras animadas*):** carcasas vacías **sin alma**. Se crean como *Entre Mundos* (`GN ≥ 10`), reciben gratis **Exención física** y comienzan con **Regeneración `0`** (solo recuperan daño mediante poderes o medios sobrenaturales).
 - **Espectros (*fantasmas, banshees, señores de los muertos*):** almas difuntas que escaparon del Flujo. Siguen íntegramente las reglas de [[reglas-de-espiritus-y-espectros|Ánimas y Espíritus]], pueden comprar *Cuerpo espectral* por **`25 PD`** y, si son destruidos, **desaparecen para siempre** de la existencia.

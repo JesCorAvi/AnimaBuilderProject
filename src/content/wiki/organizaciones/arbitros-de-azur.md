@@ -36,4 +36,4 @@ lot: G3
 ## Secretismo, equipo y figuras destacadas
 
 - **Identidad borrada y artefactos:** al asumir el cargo renuncian a su vida previa, adoptan un nuevo nombre definitivo y jamás se retiran en público su **máscara o yelmo metálico** (combinado con armaduras sobrenaturales características). Los yelmos son artefactos que **alteran la voz** y **escudan contra conjuros o habilidades de identificación y localización**. La mayoría posee además capacidades sobrenaturales propias (*Gaïa Vol. I*, p. 90).
-- **Las Manos de Gaul:** dos Árbitros escoltan habitualmente al Arconte Supremo: **Kariagne** (*Tecnicista Nv 10, ♂*) y **[[aizen|Aizen]]** (*Asesino Nv 10, ♂ D'Anjayni*), supervisor de **[[les-jaeger|Les Jaeger]]**.
+- **Las Manos de Gaul:** dos Árbitros escoltan habitualmente al Arconte Supremo: **Kariagne** (*Tecnicista Nv 10, ♂*) y **[[aizen|Aizen]]** (*Asesino Nv 10, ♂ [[cultura-danjayni|D'Anjayni]]*), supervisor de **[[les-jaeger|Les Jaeger]]**.

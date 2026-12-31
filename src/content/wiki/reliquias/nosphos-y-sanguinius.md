@@ -27,7 +27,7 @@ status: revisado
 lot: F4C
 ---
 
-Los **Nosphos** y sus flechas **Sanguinius** fueron fabricados por miles para los ejércitos de los Vetala (*Prometheus Exxet*, p. 53).
+Los **Nosphos** y sus flechas **Sanguinius** fueron fabricados por miles para los ejércitos de los [[cultura-vetala|Vetala]] (*Prometheus Exxet*, p. 53).
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Tipo | Especial | Enter. / Rot. / Pres. |

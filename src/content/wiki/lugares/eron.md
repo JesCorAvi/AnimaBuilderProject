@@ -25,12 +25,12 @@ status: revisado
 lot: E6A1
 ---
 
-**Eron** (*Metrópolis, `493.000+` habitantes*) es la inmensa capital de [[dalaborn|Dalaborn]], levantada junto al *Anluin* y convertida en capital en el año **`463`** por el príncipe *Sergei Vale* (*Gaïa Vol. I*, p. 62).
+**Eron** (*Metrópolis, `493.000+` habitantes*) es la inmensa capital de [[dalaborn|Dalaborn]], levantada junto al *[[el-rio-anluin|Anluin]]* y convertida en capital en el año **`463`** por el príncipe *Sergei Vale* (*Gaïa Vol. I*, p. 62).
 
 ## Arquitectura bélica y gobierno
 
 - **Ocho secciones fortificadas:** obra maestra de la ingeniería militar, se divide en **ocho barrios independientes**, cada uno con sus propias murallas a distinta altura para sellarse y atrapar a invasores como en una ratonera. Sus cientos de fraguas y chimeneas cubren el horizonte de humo, dándole aspecto de masa sombría de piedra y metal.
-- **Castillos principales:** cada sección posee un castillo gobernado por alta nobleza; destacan el **castillo de Nowe** —residencia de [[tadeus-van-horsman|Tadeus Van Horsman]] cuando no está en [[arkangel|Arkángel]]— y la **fortaleza del Rey de Espadas**, sede oficial del príncipe *Edgar Vale* (*Paladín Nv 6, ♂*), gobernador de la urbe.
+- **Castillos principales:** cada sección posee un castillo gobernado por alta nobleza; destacan el **castillo de Nowe** —residencia de [[tadeus-van-horsman|Tadeus Van Horsman]] cuando no está en [[arkangel|Arkángel]]— y la **fortaleza del Rey de Espadas**, sede oficial del príncipe *[[edgar-vale|Edgar Vale]]* (*Paladín Nv 6, ♂*), gobernador de la urbe.
 
 ## Enclave de Tol Rauko
 

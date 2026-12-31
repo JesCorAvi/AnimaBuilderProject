@@ -28,6 +28,6 @@ lot: G6B
 
 **Aidem Roy** (*Paladín Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 68).
 
-Aidem Roy y de sus caballeros, la Orden del Crisol. Un maestro cazador de Herne 0 6 8 Ilustrado por Wen Yu Li 8
+Aidem Roy y de sus caballeros, la Orden del Crisol. Un maestro cazador de [[herne|Herne]] 0 6 8 Ilustrado por Wen Yu Li 8
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

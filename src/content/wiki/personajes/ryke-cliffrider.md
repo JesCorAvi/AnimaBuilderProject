@@ -28,6 +28,6 @@ lot: G6D
 
 **Ryke Cliffrider** (*Guerrero Acróbata Nv 2, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 166).
 
-Ryke Cliffrider es un intrépido jinete de los vientos de Galgados cuya única pasión es volar.
+Ryke Cliffrider es un intrépido jinete de los vientos de [[galgados|Galgados]] cuya única pasión es volar.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

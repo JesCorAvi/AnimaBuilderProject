@@ -25,7 +25,7 @@ status: revisado
 lot: G7F
 ---
 
-**Puerto Leena** es la principal ciudad portuaria de [[dalaborn|Dalaborn]] (**36.000+ habitantes**). Aprovecha el paso abierto por el **Anluin** en la **Meseta de Argadas** para enlazar cómodamente la costa con el interior, consolidando un próspero mercado de ultramar.
+**Puerto Leena** es la principal ciudad portuaria de [[dalaborn|Dalaborn]] (**36.000+ habitantes**). Aprovecha el paso abierto por el **[[el-rio-anluin|Anluin]]** en la **[[meseta-de-argadas|Meseta de Argadas]]** para enlazar cómodamente la costa con el interior, consolidando un próspero mercado de ultramar.
 
 ## Comercio con el norte y burguesía
 

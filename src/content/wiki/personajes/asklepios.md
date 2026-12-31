@@ -26,7 +26,7 @@ status: revisado
 lot: G6B
 ---
 
-**Asklepios** (*Sombra Nv 6, ♂ Duk'zarist*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 53).
+**Asklepios** (*Sombra Nv 6, ♂ [[cultura-dukzarist|Duk'zarist]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 53).
 
 Asklepios contratado por un burgués que algún tiempo atrás actuó en el Palacio y fue ridiculizado en público por su falta de talento.
 

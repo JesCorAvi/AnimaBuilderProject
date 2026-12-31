@@ -25,6 +25,6 @@ status: revisado
 lot: G7E
 ---
 
-El **Lago Akasta** se halla en el norte de [[phaion-eien-seimon|Phaion]], entre el sector sur de la Meseta de Somer y las [[llanuras-de-roh|Llanuras de Roh]]. De forma muy irregular, su masa central se ramifica en decenas de afluentes y lagos menores. Sus orillas acogen poblados pesqueros turísticos y, en el sur, un gran complejo recreativo de juegos y paseos en barca.
+El **Lago Akasta** se halla en el norte de [[phaion-eien-seimon|Phaion]], entre el sector sur de la [[meseta-de-somer|Meseta de Somer]] y las [[llanuras-de-roh|Llanuras de Roh]]. De forma muy irregular, su masa central se ramifica en decenas de afluentes y lagos menores. Sus orillas acogen poblados pesqueros turísticos y, en el sur, un gran complejo recreativo de juegos y paseos en barca.
 
 Sus pequeños islotes boscosos resultan peligrosos debido a la fauna salvaje; uno de ellos oculta además un **poderoso nodo de magia** inactivo desde hace siglos.

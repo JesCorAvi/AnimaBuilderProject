@@ -24,7 +24,7 @@ status: revisado
 lot: E5E
 ---
 
-**El Reino de los Cielos** designa la campaña final de **Cristo** contra el decadente Imperio de **Sólomon**, último bastión ajeno a la fe cristiana tras haber asegurado el norte, el sur y el este (*Gaïa Vol. I*, pp. 21–22). Para entonces, tras su encuentro en *Khronos* con la emperatriz *Phometeum Noah*, Cristo contaba con **`28` años** y no cumpliría otro más.
+**El Reino de los Cielos** designa la campaña final de **Cristo** contra el decadente Imperio de **[[solomon|Sólomon]]**, último bastión ajeno a la fe cristiana tras haber asegurado el norte, el sur y el este (*Gaïa Vol. I*, pp. 21–22). Para entonces, tras su encuentro en *Khronos* con la emperatriz *Phometeum Noah*, Cristo contaba con **`28` años** y no cumpliría otro más.
 
 ## Traición y crucifixión (año 0)
 - **Asedio a Sólomon:** el despótico y cruel emperador **Rómulo** rechazaba abiertamente las doctrinas del Mesías, respaldado por buena parte de una plebe decadente aferrada a viejos sueños de grandeza. Aun así, los ejércitos de Cristo llegaron en poco tiempo a pocos kilómetros de las murallas de la capital. Esa noche cenó con sus Apóstoles —algunos afirman que anunció implícitamente lo que iba a ocurrir— y habló en privado primero con **Pietro** y luego con **Iscariote**.

@@ -28,6 +28,6 @@ lot: G6C
 
 **Cesarion Atreo** (*Novel Nv 2, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 140).
 
-Cesarion Atreo un rico investigador de Ilmora obsesionado con la cartografía, sueña con ser el primero en trazar mapas de las áreas desconocidas de Moth.
+Cesarion Atreo un rico investigador de [[ilmora|Ilmora]] obsesionado con la cartografía, sueña con ser el primero en trazar mapas de las áreas desconocidas de Moth.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

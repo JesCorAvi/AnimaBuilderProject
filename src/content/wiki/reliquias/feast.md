@@ -37,6 +37,6 @@ lot: F4C
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `4.500 MO` (estándar).
 - **Calidad y Regeneración:** piezas **`+10`**; recupera **`+5` calidad por día** (destruida, reunida se recompone en `1–2` semanas).
 - **Armadura Viva:** en `1` asalto genera una réplica ósea **`+5`** de cualquier arma (sin munición) unida a la armadura.
-- **No Muerto:** los no-muertos menores suelen confundir al portador con uno de ellos, pero los poderosos (como los *Raziel*) suelen atacarlo para devorarlo.
+- **No Muerto:** los no-muertos menores suelen confundir al portador con uno de ellos, pero los poderosos (como los *[[raziel-archetypum|Raziel]]*) suelen atacarlo para devorarlo.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

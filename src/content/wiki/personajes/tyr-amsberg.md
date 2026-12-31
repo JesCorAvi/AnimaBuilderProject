@@ -28,4 +28,4 @@ status: revisado
 lot: G6A
 ---
 
-**Tyr Amsberg** (*el Rey Anciano*) encabeza la *Casa Amsberg* de [[ygdramar|Ygdramar]] y lidera la coalición de casas menores opuesta a [[stravos-veritas|Stravos Veritas]] (*Gaïa Vol. II*, p. 58).
+**Tyr Amsberg** (*el Rey Anciano*) encabeza la *[[las-veintitres-casas-nobles-de-ygdramar|Casa Amsberg]]* de [[ygdramar|Ygdramar]] y lidera la coalición de casas menores opuesta a [[stravos-veritas|Stravos Veritas]] (*Gaïa Vol. II*, p. 58).

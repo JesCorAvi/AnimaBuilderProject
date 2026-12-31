@@ -31,7 +31,7 @@ lot: E6B2
 
 ## La trama de Zhirbat
 
-- **El sueño del derrumbamiento:** en [[baho|Baho]], un niño llamado *Zhirbat* desató el pánico al describir con todo detalle un sueño sobre el colapso de una cueva. Rabdinath reconoció esos detalles en mitos sobre una pequeña **comunidad de *Daimah*** que intentó ocultarse bajo tierra y pereció aplastada al usar aparatos sobrenaturales para excavar la montaña.
+- **El sueño del derrumbamiento:** en [[baho|Baho]], un niño llamado *[[zhirbat|Zhirbat]]* desató el pánico al describir con todo detalle un sueño sobre el colapso de una cueva. Rabdinath reconoció esos detalles en mitos sobre una pequeña **comunidad de *[[cultura-daimah|Daimah]]*** que intentó ocultarse bajo tierra y pereció aplastada al usar aparatos sobrenaturales para excavar la montaña.
 - **Objetivo:** convencido de que Zhirbat es un *Nephilim* cuyas visiones reflejan el pasado de aquella comunidad, Rabdinath planea **secuestrar al niño** para localizar las ruinas sepultadas y apoderarse de las reliquias antiguas que alberguen.
 
 Consulta [[baho|Baho]] y [[orden-de-magus|Orden de Magus]].

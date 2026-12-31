@@ -32,7 +32,7 @@ status: revisado
 lot: E4B2
 ---
 
-**Aizen** (*Asesino Nv 10, ♂ D'Anjayni*) es uno de los diez **[[arbitros-de-azur|Árbitros de Azur]]**, comandante de la policía secreta **[[les-jaeger|Les Jaeger]]** y uno de los hombres más próximos al Arconte Supremo [[matthew-gaul|Matthew Gaul]] (*Gaïa Vol. I*, pp. 90–91).
+**Aizen** (*Asesino Nv 10, ♂ [[cultura-danjayni|D'Anjayni]]*) es uno de los diez **[[arbitros-de-azur|Árbitros de Azur]]**, comandante de la policía secreta **[[les-jaeger|Les Jaeger]]** y uno de los hombres más próximos al Arconte Supremo [[matthew-gaul|Matthew Gaul]] (*Gaïa Vol. I*, pp. 90–91).
 
 ## Papel en la Alianza Azur
 

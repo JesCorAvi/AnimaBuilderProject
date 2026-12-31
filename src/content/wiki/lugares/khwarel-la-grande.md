@@ -35,6 +35,6 @@ lot: E6A2
 
 ## Gobierno
 
-Desde el Palacio de Shamardazhi gobierna **Djafar ibn Musafar** (*Convocador Nv 6, ♂*), llamado **«el sultán de marfil»**. Se rumorea que le sirven *Djinns* (algo que la Inquisición jamás pudo probar), que recorre la ciudad disfrazado de mendigo y que antes de casarse con la princesa *Zobeida* fue un viajero errante en los *Yermos de Natara*. Lo asiste el anciano, sabio y honesto visir **Alí al Muyadm**.
+Desde el Palacio de Shamardazhi gobierna **Djafar ibn [[musafar|Musafar]]** (*Convocador Nv 6, ♂*), llamado **«el sultán de marfil»**. Se rumorea que le sirven *Djinns* (algo que la Inquisición jamás pudo probar), que recorre la ciudad disfrazado de mendigo y que antes de casarse con la princesa *Zobeida* fue un viajero errante en los *Yermos de Natara*. Lo asiste el anciano, sabio y honesto visir **Alí al Muyadm**.
 
 Consulta [[kushistan|Kushistán]].

@@ -25,7 +25,7 @@ status: revisado
 lot: G7E
 ---
 
-Las **Montañas de Samutai** son una pequeña cordillera en el centro de [[kushistan|Kushistán]], sagrada para los **Enneath** porque allí el primer Iluminado, **El Eyad**, recibió las revelaciones de **Jihamath** para guiar a la humanidad hacia la Verdadera Fe. Se afirma que en un punto conocido solo por los más altos clérigos crece el **Árbol de la Iluminación**, depositario de las primeras palabras del creador.
+Las **Montañas de Samutai** son una pequeña cordillera en el centro de [[kushistan|Kushistán]], sagrada para los **Enneath** porque allí el primer Iluminado, **[[fe-enneath|El Eyad]]**, recibió las revelaciones de **Jihamath** para guiar a la humanidad hacia la Verdadera Fe. Se afirma que en un punto conocido solo por los más altos clérigos crece el **Árbol de la Iluminación**, depositario de las primeras palabras del creador.
 
 ## Riquezas inviolables
 

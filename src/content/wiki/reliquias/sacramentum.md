@@ -28,7 +28,7 @@ lot: E5A
 
 ## Paradero de las tres piezas
 - **Dos armaduras de placas** y **una semicompleta** (todas de calidad `+10`).
-- Actualmente dos están en poder de los líderes de la **Orden de Miguel** y los **Caballeros de Santa Helena**; el paradero de la tercera es **desconocido**.
+- Actualmente dos están en poder de los líderes de la **[[orden-de-miguel|Orden de Miguel]]** y los **Caballeros de Santa Helena**; el paradero de la tercera es **desconocido**.
 
 ## Estadísticas de armadura
 | Variante | Req. | Pen. Nat. | Restr. Mov. | Ent. | Pres. | Loca. | Clase | FIL | CON | PEN | CAL | ELE | FRI | ENE |

@@ -28,6 +28,6 @@ lot: G6C
 
 **Hidegart Ritza** (*Novel Nv 2, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 140).
 
-Hidegart Ritza una noble de baja cuna que teóricamente está al mando de Dürgabenh, piensa que Leopold no es más que un aprovechado, aunque tanto ella como sus allegados se ven obligados a guardar silencio bajo amenazas.
+Hidegart Ritza una noble de baja cuna que teóricamente está al mando de [[durgabenh|Dürgabenh]], piensa que [[leopold|Leopold]] no es más que un aprovechado, aunque tanto ella como sus allegados se ven obligados a guardar silencio bajo amenazas.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

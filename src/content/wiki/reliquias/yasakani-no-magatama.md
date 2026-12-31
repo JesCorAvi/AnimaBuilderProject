@@ -33,7 +33,7 @@ lot: E5D2
 - **Aura de Benevolencia:** atacar al portador exige **`RM 140`** (repetible cada hora o tras provocación).
 - **Esencia:** supera automáticamente cualquier efecto con **`RM ≤ 120`**.
 - **Inmunidad Física:** **Barrera de Daño `80`** física y **`40`** sobrenatural/energía.
-- **Estabilidad Sobrenatural:** sus conjuros **no abren portales al Samsara**.
+- **Estabilidad Sobrenatural:** sus conjuros **no abren portales al [[shivat|Samsara]]**.
 - **Potenciador Mágico** *(Noción 2)*: **`+20 ACT` y `+20 PM`**.
 - **Poder Divino** *(Noción 4)*: al sintonizar plenamente asciende a **`Gnosis 30`** y gana **`+4` niveles** (máx. `15`) como Ser Entre Mundos o Espíritu; perder el vínculo arrebata esos dones y **reduce `POD` a la mitad de forma irreversible**.
 

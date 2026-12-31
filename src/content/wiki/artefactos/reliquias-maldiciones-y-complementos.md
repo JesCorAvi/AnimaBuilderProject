@@ -63,7 +63,7 @@ lot: F1
 - **Las Trece Armas de Leyenda:** [[asclepios|Asclepios]], [[gram|Gram]], [[nothung|Nothung]], [[mjolnir|Mjolnir]], [[carnwennan|Carnwennan]], [[caliburn|Caliburn]], [[gae-bolg|Gae Bolg]], [[aegis|Aegis]], [[claidheim-soluis|Claidheim Soluis]].
 - **Bastones de Magus:** [[baston-de-magus|Bastón de Magus]], [[vara-de-pertho|Vara de Pertho]].
 - **Los Tres Tesoros Sagrados:** [[kusanagi-no-tsurugi|Kusanagi no Tsurugi]], [[yata-no-kagami|Yata no Kagami]], [[yasakani-no-magatama|Yasakani no Magatama]].
-- **Artefactos Clase Omega:** [[el-libro-de-los-muertos|El Libro de los Muertos]], [[la-llave-de-ygg-drasyll|La Llave de Yggdrasyll]], [[megas-therion|Megas Therion]].
+- **Artefactos Clase [[omega|Omega]]:** [[el-libro-de-los-muertos|El Libro de los Muertos]], [[la-llave-de-ygg-drasyll|La Llave de Yggdrasyll]], [[megas-therion|Megas Therion]].
 - **Dramatis Personae Vol. II:** [[hrotti|Hrotti]], [[primum|Primum]], [[kadru|Kadru]], [[romulo-y-remo|Rómulo y Remo]].
 - **Objetos Menores:** [[objetos-magicos-menores-de-prometheus|Índice de Objetos Mágicos Menores (Prometheus Exxet)]].
 

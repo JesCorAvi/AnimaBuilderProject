@@ -25,12 +25,12 @@ status: revisado
 lot: G7G
 ---
 
-Las **Tierras de la Tormenta** forman una vasta llanura salpicada de colinas en la parte meridional de la **Pradera Eterna**, en [[abel|Abel]], venerada con respeto y misterio por los abelenses. Una densa capa de nubes negras oculta perpetuamente el cielo, pero hace siglos que no cae ni una gota de lluvia: la tierra está seca y marchita mientras rayos constantes iluminan el firmamento, concentrándose sobre los mismos **monolitos metálicos** repartidos por toda la pradera.
+Las **Tierras de la Tormenta** forman una vasta llanura salpicada de colinas en la parte meridional de la **[[la-pradera-eterna|Pradera Eterna]]**, en [[abel|Abel]], venerada con respeto y misterio por los abelenses. Una densa capa de nubes negras oculta perpetuamente el cielo, pero hace siglos que no cae ni una gota de lluvia: la tierra está seca y marchita mientras rayos constantes iluminan el firmamento, concentrándose sobre los mismos **monolitos metálicos** repartidos por toda la pradera.
 
 ## Rutas
 
 Aunque ofrecería una vía directa hacia [[kanon|Kanon]] y [[togarini|Togarini]], muchos viajeros y mercaderes la evitan por temor a los rayos perdidos, que ya se han cobrado varias víctimas.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-La tormenta seca no es natural: la provoca el fallo de uno de los **sistemas de control climático de Sólomon**, averiado desde hace más de mil años. Las descargas que golpean los monolitos recargan continuamente el mecanismo, por lo que podría seguir operando indefinidamente.
+La tormenta seca no es natural: la provoca el fallo de uno de los **sistemas de control climático de [[solomon|Sólomon]]**, averiado desde hace más de mil años. Las descargas que golpean los monolitos recargan continuamente el mecanismo, por lo que podría seguir operando indefinidamente.
 :::

@@ -34,7 +34,7 @@ Los **Hijos de Baal** son marionetas demoníacas sin alma forjadas a partir de l
 
 ## Historia y uso actual
 
-Surgieron hace algo más de **cuatrocientos años**, cuando la llegada de *Baal* desencadenó las guerras en la sombra. Tras la expulsión de su señor, muchos quedaron errando por *Gaïa* y *La Vigilia*. Al carecer de pactos o jerarquía superior, hoy resultan muy demandados por invocadores y demonios sin hueste: la **[[orden-de-yehudah|Orden de Yehudah]]** los emplea con frecuencia como fuerza de choque.
+Surgieron hace algo más de **cuatrocientos años**, cuando la llegada de *Baal* desencadenó las guerras en la sombra. Tras la expulsión de su señor, muchos quedaron errando por *Gaïa* y *[[cosmologia-y-la-vigilia|La Vigilia]]*. Al carecer de pactos o jerarquía superior, hoy resultan muy demandados por invocadores y demonios sin hueste: la **[[orden-de-yehudah|Orden de Yehudah]]** los emplea con frecuencia como fuerza de choque.
 
 ## Modus Operandi y rasgos clave
 

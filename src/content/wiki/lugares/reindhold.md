@@ -27,6 +27,6 @@ lot: E6A1
 
 **Reindhold** (*Metrópolis, `123.000+` habitantes*) es una ciudad relativamente joven de [[togarini|Togarini]] que, en menos de cien años, ha pasado de ser una aldea minera insignificante a uno de los mayores centros económicos de la región (*Gaïa Vol. I*, p. 94).
 
-Fundada cerca de una amplia garganta de la *Meseta Oeste*, su crecimiento vertiginoso en menos de una década se desencadenó tras el descubrimiento de una **inmensa veta de oro** en sus inmediaciones.
+Fundada cerca de una amplia garganta de la *[[meseta-oeste|Meseta Oeste]]*, su crecimiento vertiginoso en menos de una década se desencadenó tras el descubrimiento de una **inmensa veta de oro** en sus inmediaciones.
 
 Consulta [[togarini|Togarini]].

@@ -24,6 +24,6 @@ status: revisado
 lot: G3
 ---
 
-El **culto a los Ascendidos** tuvo una breve existencia durante la *Era del Caos*, cuando logró reunir numerosos seguidores (*Gaïa Vol. I*, p. 265). Sostuvo que los mortales podían alcanzar poder suficiente para convertirse en dioses (*Ascendidos*), y los fieles practicaban el *Camino de la Ascensión* imitando al detalle la vida de uno de ellos.
+El **culto a los Ascendidos** tuvo una breve existencia durante la *[[historia-y-cronologia-de-gaia|Era del Caos]]*, cuando logró reunir numerosos seguidores (*Gaïa Vol. I*, p. 265). Sostuvo que los mortales podían alcanzar poder suficiente para convertirse en dioses (*Ascendidos*), y los fieles practicaban el *Camino de la Ascensión* imitando al detalle la vida de uno de ellos.
 
-Según los escasos relatos conservados, hubo al menos una **veintena** de Ascendidos. Los dos más conocidos hoy son *Selene*, Diosa de la Luna —aún adorada por la secta de asesinas **[[selene|Selene]]**—, y *Markushias* (santificado por la [[iglesia-de-abel|Iglesia de Abel]]), quien defendió [[phaion-eien-seimon|Eien Phaion Seimon]] contra los ejércitos del emperador *Amaterasu no Mikoto*.
+Según los escasos relatos conservados, hubo al menos una **veintena** de Ascendidos. Los dos más conocidos hoy son *Selene*, Diosa de la Luna —aún adorada por la secta de asesinas **[[selene|Selene]]**—, y *Markushias* (santificado por la [[iglesia-de-abel|Iglesia de Abel]]), quien defendió [[phaion-eien-seimon|Eien Phaion Seimon]] contra los ejércitos del emperador *[[amaterasu|Amaterasu no Mikoto]]*.

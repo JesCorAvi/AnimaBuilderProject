@@ -28,4 +28,4 @@ lot: G7D
 
 La **Isla de Narses** es una de las mayores islas del Viejo Continente y sede de [[el-dominio|El Dominio]]. Devastada por el poder de [[la-cofradia|La Cofradía]] de Rah —que extinguió toda forma de vida en su superficie—, nunca se ha recuperado del todo: el cultivo es escaso y poco productivo, predominando una explanada semidesértica con colinas suaves y el **pastoreo** como sustento habitual.
 
-En Narses sobreviven algunos de los últimos **leones blancos** de Gaïa, mucho mayores e inteligentes que los leones comunes y venerados como sagrados en recuerdo del primer Emperador y su león **Arturia**.
+En Narses sobreviven algunos de los últimos **leones blancos** de Gaïa, mucho mayores e inteligentes que los leones comunes y venerados como sagrados en recuerdo del primer Emperador y su león **[[arturia|Arturia]]**.

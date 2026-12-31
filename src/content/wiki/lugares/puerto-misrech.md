@@ -26,7 +26,7 @@ status: revisado
 lot: G7F
 ---
 
-**Puerto Misrech** es el núcleo mercantil más valioso de [[lucrecio|Lucrecio]] (**34.000+ habitantes**), por cuyos muelles entran y salen casi un centenar de navíos diarios concentrando el tráfico del **Océano Calistis** y las mercancías del Nuevo Continente. Aunque la ciudad conserva una arquitectura antigua, la zona portuaria se reconstruyó en el moderno estilo de **Du'Lucart**.
+**Puerto Misrech** es el núcleo mercantil más valioso de [[lucrecio|Lucrecio]] (**34.000+ habitantes**), por cuyos muelles entran y salen casi un centenar de navíos diarios concentrando el tráfico del **Océano Calistis** y las mercancías del [[eurakia-y-los-interregnos|Nuevo Continente]]. Aunque la ciudad conserva una arquitectura antigua, la zona portuaria se reconstruyó en el moderno estilo de **Du'Lucart**.
 
 ## Intriga y religiosidad
 

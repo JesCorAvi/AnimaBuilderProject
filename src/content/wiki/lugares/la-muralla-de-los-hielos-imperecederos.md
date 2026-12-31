@@ -26,6 +26,6 @@ lot: G7D
 
 **La Muralla de los Hielos Imperecederos** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 119).
 
-En la parte norte de la isla de Belgenmir, más allá de la meseta central, hay una inmensa pared de hielo, alta y pulida como si fuera cristal, de casi setecientos kilómetros de longitud.
+En la parte norte de la isla de [[belgenmir|Belgenmir]], más allá de la meseta central, hay una inmensa pared de hielo, alta y pulida como si fuera cristal, de casi setecientos kilómetros de longitud.
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

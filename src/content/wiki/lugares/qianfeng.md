@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-**Qianfeng** (*Ciudad, `8.000+` habitantes*), conocida como la **«ciudad del viento»**, se asienta al este de [[shivat|Shivat]] cerca de la *Cordillera Yuanyu*, entre corrientes que mantienen el aire en movimiento y el cielo repleto de cometas (*Gaïa Vol. I*, p. 236).
+**Qianfeng** (*Ciudad, `8.000+` habitantes*), conocida como la **«ciudad del viento»**, se asienta al este de [[shivat|Shivat]] cerca de la *[[cordillera-yuanyu|Cordillera Yuanyu]]*, entre corrientes que mantienen el aire en movimiento y el cielo repleto de cometas (*Gaïa Vol. I*, p. 236).
 
 ## Pacifismo y conspiración de Fu Wong
 

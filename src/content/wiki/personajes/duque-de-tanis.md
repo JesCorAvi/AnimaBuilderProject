@@ -28,6 +28,6 @@ lot: G6F
 
 **Duque de Tanis** (*Paladín Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 143).
 
-Duque de Tanis un noble extremadamente competente en su trabajo como administrador, pero el poder recae realmente en la emperatriz de Vatiel Lady Eclessia Li Lum Vita I (Warlock Nv 13, ♀), que rige con poder absoluto el…
+Duque de Tanis un noble extremadamente competente en su trabajo como administrador, pero el poder recae realmente en la emperatriz de Vatiel Lady [[theresia|Eclessia]] Li Lum Vita I (Warlock Nv 13, ♀), que rige con poder absoluto el…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

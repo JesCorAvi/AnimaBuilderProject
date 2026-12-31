@@ -26,7 +26,7 @@ status: revisado
 lot: G7F
 ---
 
-El **Puerto de Eien** es una ciudad fantasma (**200+ habitantes**) situada en mitad de la **Costa de los Pesares**. Aunque en dimensiones supera ampliamente a [[puerto-de-eburah|Eburah]], apenas unos centenares de personas malviven entre sus edificios grises y derruidos.
+El **Puerto de Eien** es una ciudad fantasma (**200+ habitantes**) situada en mitad de la **[[costa-de-los-pesares|Costa de los Pesares]]**. Aunque en dimensiones supera ampliamente a [[puerto-de-eburah|Eburah]], apenas unos centenares de personas malviven entre sus edificios grises y derruidos.
 
 ## Decadencia e intentos fallidos de repoblación
 

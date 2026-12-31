@@ -31,7 +31,7 @@ El **Nudus** es el colgante ritual de roble tallado con tres hojas interconectad
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `120 / 140 / 180` · **Sol Negro:** `1.050 MO` (estándar).
-- **Don Animal** *(Noción de Uso 2)*: tras `3` asaltos distraído y **`VOL 12`**, fija base **`140` en *Advertir/Buscar*** y **`PER 10`** durante `1 min`.
+- **Don Animal** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: tras `3` asaltos distraído y **`VOL 12`**, fija base **`140` en *Advertir/Buscar*** y **`PER 10`** durante `1 min`.
 - **Don Sobrenatural** *(Noción de Uso 1)*: reduce a la **mitad el coste en Zeón** para hacer una zona espiritual más positiva con magia chamánica (ver [[teorema-chamanismo|Teorema: Chamanismo]]).
 - **Don Espiritual** *(Noción de Uso 3)*: con los ojos cerrados y **`VOL 12`**, permite ver y comunicarse con espíritus (sin percibir el mundo físico).
 

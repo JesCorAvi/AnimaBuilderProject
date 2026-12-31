@@ -57,7 +57,7 @@ lot: A
 
 ## Tirada Abierta (90+)
 
-En cualquier control de `1d100` (salvo **Resistencias**, cálculo del **Nivel de Pifia** y cálculo del **Nivel de Crítico**), sacar `90` o más permite volver a lanzar y sumar el nuevo resultado. Cada abierta consecutiva exige **un punto más**:
+En cualquier control de `1d100` (salvo **Resistencias**, cálculo del **Nivel de Pifia** y cálculo del **[[criticos-y-localizaciones|Nivel de Crítico]]**), sacar `90` o más permite volver a lanzar y sumar el nuevo resultado. Cada abierta consecutiva exige **un punto más**:
 
 - **1.ª abierta:** `90–100`
 - **2.ª abierta:** `91–100`

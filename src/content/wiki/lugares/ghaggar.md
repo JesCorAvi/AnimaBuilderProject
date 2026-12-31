@@ -26,7 +26,7 @@ status: revisado
 lot: G7C
 ---
 
-**Ghaggar** es la mayor fortificación de [[baho|Baho]] (**4.000+ habitantes**), emplazada en los **Valles de Ashvins** cerca de la frontera con [[kashmir|Kashmir]]. Concebida para proteger las aldeas locales, ha resultado clave en el conflicto actual al contener las avanzadillas del Árbitro **Dandalion** (véase [[cordillera-de-sharanya|Cordillera de Sharanya]]).
+**Ghaggar** es la mayor fortificación de [[baho|Baho]] (**4.000+ habitantes**), emplazada en los **[[valles-de-ashvins|Valles de Ashvins]]** cerca de la frontera con [[kashmir|Kashmir]]. Concebida para proteger las aldeas locales, ha resultado clave en el conflicto actual al contener las avanzadillas del Árbitro **Dandalion** (véase [[cordillera-de-sharanya|Cordillera de Sharanya]]).
 
 ## Mando
 

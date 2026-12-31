@@ -103,7 +103,7 @@ Al conocer a **[[anna-never|Elisabetta Barbados]]** y ver cómo una niña manten
 
 * **Armas y armadura:** **Mandoble `+10`** (no sobrenatural; `HA 275`, `HD 270 Parada`, `daño 160`, `turno 40` con equipo / `110` natural), **Pankration Avanzado** (`HA 265`, `HD 260`, `daño 50`) y ***Septimus Induviae* (Gabardina Armada `+10`**, no sobrenatural: `FIL 3, CON 2, PEN 4, CAL 3, ELE 4, FRI 4, ENE 2`; *Llevar Armadura 130*). Anillo de resistencias colado por *Elisabetta*.
 * **Ventajas:** *Maestro marcial*, *Al límite* e *Infatigable*.
-* **Habilidades naturales y tablas marciales (`9`):** *Tabla de área*, *Tabla de ataque encadenado*, *Tabla de defensa contra proyectiles*, *Tabla de sujeción*, *Tabla de crítico incrementado*, *Guardaespaldas*, *Arma distinta*, ***Ars Magnus: Ataque Final*** y ***Pankration (Avanzado)***.
+* **Habilidades naturales y tablas marciales (`9`):** *Tabla de área*, *Tabla de ataque encadenado*, *Tabla de defensa contra proyectiles*, *Tabla de sujeción*, *Tabla de crítico incrementado*, *Guardaespaldas*, *Arma distinta*, ***Ars [[iglesia-de-abel|Magnus]]: Ataque Final*** y ***Pankration (Avanzado)***.
 * **Ki (`CM 150`, `Ki Genérico 64`):** Acumulaciones `FUE 2, DES 2, AGI 1, CON 2, POD 1, VOL 2`; *Uso del Ki, Control del Ki, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria* e *Inhumanidad*. **Técnicas de Ki: ninguna**.
 * **Habilidades secundarias oficiales (`11` listadas):** *Advertir 160*, *Buscar 160*, *Proezas de fuerza 160*, *Resistir el dolor 120*, *Trucos de manos 105*, *Montar 75*, *Atletismo 65*, *Intimidar 65*, *Estilo 55*, *Frialdad 55*, *Nadar 40*.
 

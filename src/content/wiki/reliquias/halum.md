@@ -33,7 +33,7 @@ Los **Halum** son gemas romboides forjadas por las **Elhaym** que se activan en 
 - **Nivel de Poder:** `2` · **Fábula:** `180 / 280 / 320` · **Sol Negro:** `2.200 MO` (`B`, bajo encargo).
 - **Vínculo con la Luz:** los seres luminosos reconocen al portador como un semejante.
 - **Resistencia Celestial:** **`+30 RM`** frente a efectos elementales de *Luz* y *Oscuridad*.
-- **Potenciador Luminoso** *(Noción de Uso 2)*: desequilibrio de **`+15 ACT`** al lanzar conjuros de la vía de *Luz*.
+- **Potenciador Luminoso** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: desequilibrio de **`+15 ACT`** al lanzar conjuros de la vía de *Luz*.
 - **Anatema Oscura:** si una criatura oscura o cargada de energía negativa intenta ponérselo, tira **`RM 160`** o recibe daño igual al fracaso.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

@@ -33,7 +33,7 @@ Reúne multitud de aldeas y templos junto a extensas zonas deshabitadas. Viajero
 
 La cordillera alberga dos de los templos de las **Magatamas**:
 
-* **Templo de Byakko:** guardián del metal, en lo alto de la montaña de hierro de **Tetsu**.
+* **Templo de [[compendio-de-grandes-bestias-y-aeones|Byakko]]:** guardián del metal, en lo alto de la montaña de hierro de **Tetsu**.
 * **Templo de Kirin:** cuya ubicación permanece oculta bajo tierra.
 
 En la actualidad, parte de la cordillera pertenece a [[shivat|Shivat]], aunque la línea fronteriza no está claramente delimitada.

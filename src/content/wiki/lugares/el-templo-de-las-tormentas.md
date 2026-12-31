@@ -26,11 +26,11 @@ status: revisado
 lot: G7C
 ---
 
-**El Templo de las Tormentas** es una alta edificación de metal situada en la cima de la **Cordillera Daitya** y una de las escasas construcciones no humanas que sobrevivieron a la Gran Guerra. Lo rodean piedras que levitan lentamente impulsadas por corrientes electromagnéticas, mientras rayos continuos barren periódicamente su perímetro.
+**El Templo de las Tormentas** es una alta edificación de metal situada en la cima de la **[[cordillera-daitya|Cordillera Daitya]]** y una de las escasas construcciones no humanas que sobrevivieron a la Gran Guerra. Lo rodean piedras que levitan lentamente impulsadas por corrientes electromagnéticas, mientras rayos continuos barren periódicamente su perímetro.
 
 ## Origen y efecto electromagnético
 
-Fue levantado en la antigüedad por los **Devas** para canalizar el poder necesario para invocar al **Aeon Rudraksha**. Probablemente existieron templos análogos para otros Aeones, pero este es el único cuya existencia consta hoy.
+Fue levantado en la antigüedad por los **Devas** para canalizar el poder necesario para invocar al **Aeon Rudraksha**. Probablemente existieron templos análogos para otros [[arium|Aeones]], pero este es el único cuya existencia consta hoy.
 
 La intensa carga electromagnética convierte cualquier equipo metálico llevado en las proximidades o el interior en un grave problema: además de atraer descargas eléctricas, queda adherido al suelo con tanta fuerza que resulta casi imposible transportarlo.
 

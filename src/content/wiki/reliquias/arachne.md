@@ -27,7 +27,7 @@ status: revisado
 lot: F4C
 ---
 
-**Arachne** es un vestido negro de noche diseñado por la archimaga **Desdémona** antes de convertirse en la Señora de los Muertos; actualmente pertenece a Alystaire Fardelys (*Prometheus Exxet*, p. 48).
+**Arachne** es un vestido negro de noche diseñado por la archimaga **Desdémona** antes de convertirse en la Señora de los Muertos; actualmente pertenece a [[alystaire-fardelys|Alystaire Fardelys]] (*Prometheus Exxet*, p. 48).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `2.100 MO` (`NA`, invendible).

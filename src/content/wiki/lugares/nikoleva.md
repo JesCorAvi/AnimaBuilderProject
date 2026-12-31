@@ -30,7 +30,7 @@ lot: G7F
 
 ## Gobierno e intrigas
 
-Gobierna el lugar el anciano **barón Kiryl Stefan** (*Guerrero Nv 5, ♂*), veterano héroe de guerra que luchó junto a **Elías Barbados** y solo busca conservar la paz local.
+Gobierna el lugar el anciano **barón [[kiryl-stefan|Kiryl Stefan]]** (*Guerrero Nv 5, ♂*), veterano héroe de guerra que luchó junto a **[[elias-barbados|Elías Barbados]]** y solo busca conservar la paz local.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 El **duque de Dimah** ambiciona controlar a los maestros armeros de Nikoleva para equipar a su ejército personal. Para apartar al barón, apoya disturbios protagonizados por **bandidos encapuchados** y planea que acaben con Kiryl —ya cercano a los cincuenta años— durante alguna de las batidas que este realiza con escasos hombres.
@@ -38,4 +38,4 @@ El **duque de Dimah** ambiciona controlar a los maestros armeros de Nikoleva par
 
 ## Forja y armas de pólvora
 
-Nikoleva acoge una de las forjas de armas más prestigiosas del [[abel|Imperio]]. Aunque su producción principal sigue siendo el armamento convencional, en los últimos años ha empezado a fundir y fabricar **arcabuces y pistolas de pólvora**. El suministro de azufre procedente del cercano **Valle Amarillo** de [[galgados|Galgados]] impulsa de forma constante el desarrollo de esta nueva industria.
+Nikoleva acoge una de las forjas de armas más prestigiosas del [[abel|Imperio]]. Aunque su producción principal sigue siendo el armamento convencional, en los últimos años ha empezado a fundir y fabricar **arcabuces y pistolas de pólvora**. El suministro de azufre procedente del cercano **[[valle-amarillo|Valle Amarillo]]** de [[galgados|Galgados]] impulsa de forma constante el desarrollo de esta nueva industria.

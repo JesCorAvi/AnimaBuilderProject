@@ -29,6 +29,6 @@ lot: E6A3
 
 ## El ataque pirata y la guerra
 
-Hace unos cinco años, un asalto conjunto de **tres grandes Reyes Piratas** incendió casi la mitad de la ciudad y causó numerosas muertes y capturas. Como represalia, Phaion declaró la guerra al principado de [[dwanholf|Dwänholf]]. Actualmente Meidel se encuentra en plena reconstrucción bajo la supervisión del *Meister* **Osric Himura**.
+Hace unos cinco años, un asalto conjunto de **tres grandes Reyes Piratas** incendió casi la mitad de la ciudad y causó numerosas muertes y capturas. Como represalia, Phaion declaró la guerra al principado de [[dwanholf|Dwänholf]]. Actualmente Meidel se encuentra en plena reconstrucción bajo la supervisión del *Meister* **[[osric-himura|Osric Himura]]**.
 
 Consulta [[phaion-eien-seimon|Phaion]] y [[dwanholf|Dwänholf]].

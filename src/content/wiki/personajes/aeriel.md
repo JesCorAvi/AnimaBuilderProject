@@ -35,7 +35,7 @@ status: revisado
 lot: F5A
 ---
 
-**Aeriel ul del Sylvanus**, *El Caballero de Argenta*, fue el más poderoso de los siete monarcas Sylvain durante la Guerra de la Oscuridad (ver [[sylvania|Sylvania]]) (*Arcana Exxet*, p. 85). Primer jinete conocido de un *Ilona*, hirió en un brazo al emperador oscuro *Ghestalt Noah Orbatos*, acuñando la frase: *«No hay nada que temer… ¿Veis? Sangra igual que yo»*.
+**Aeriel ul del Sylvanus**, *El Caballero de Argenta*, fue el más poderoso de los siete monarcas [[cultura-sylvain|Sylvain]] durante la [[la-era-del-caos|Guerra de la Oscuridad]] (ver [[sylvania|Sylvania]]) (*Arcana Exxet*, p. 85). Primer jinete conocido de un *Ilona*, hirió en un brazo al emperador oscuro *Ghestalt Noah Orbatos*, acuñando la frase: *«No hay nada que temer… ¿Veis? Sangra igual que yo»*.
 
 ## Modificadores de invocación y Llaves
 
@@ -44,7 +44,7 @@ lot: F5A
 | Sangre/Nephilim Sylvain | `+10` | Actuar en solitario | `-30` |
 | Ganar una guerra / *Montar* `180+` | `+20` | Ser pesimista | `-40` |
 | Mandar un grupo de soldados | `+30` | Vínculos con la Oscuridad | `-50` |
-| Posesión de Aeriel | `+40` | Sangre/Nephilim Duk'zarist | `-100` |
+| Posesión de Aeriel | `+40` | Sangre/Nephilim [[cultura-dukzarist|Duk'zarist]] | `-100` |
 | **Llave:** corona de Aeriel | **`+140`** | — | — |
 
 ## Poderes genéricos
@@ -71,6 +71,6 @@ lot: F5A
 `HA 300` · `HP 300` · `Turno 140`.
 - **Aura de Reyes:** atacar a Aeriel exige *Frialdad* **`180`** o **`-60 HA`** (no inmunes a estados psicológicos).
 - **Silfur:** calidad **`+20`**, `DB 130` (**`180`** carga).
-- **Zelber (Arma):** espada larga **`+20`**, `DB 120`, `FIL`; **ignora armadura** y causa **crítico automático** (o todo el cuerpo punto vulnerable vs *Acumulación*), daña todo ser.
+- **[[zelber|Zelber]] (Arma):** espada larga **`+20`**, `DB 120`, `FIL`; **ignora armadura** y causa **crítico automático** (o todo el cuerpo punto vulnerable vs *Acumulación*), daña todo ser.
 
 Reglas de invocación: [[encarnaciones|Encarnaciones (Tabla 12)]].

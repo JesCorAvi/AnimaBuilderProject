@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-Las **Flautas de Naga** son instrumentos musicales —en su mayoría flautas— elaborados con escamas de **Naga, Señora de los Venenos** (*Prometheus Exxet*, p. 59). Son el origen de las leyendas sobre músicos capaces de someter serpientes con su melodía. Sobreviven más de una decena en tierras de Al-Enneth y al menos otras tantas dispersas por el resto de Gaïa.
+Las **Flautas de Naga** son instrumentos musicales —en su mayoría flautas— elaborados con escamas de **Naga, Señora de los Venenos** (*Prometheus Exxet*, p. 59). Son el origen de las leyendas sobre músicos capaces de someter serpientes con su melodía. Sobreviven más de una decena en tierras de [[kushistan|Al-Enneth]] y al menos otras tantas dispersas por el resto de Gaïa.
 
 ## Propiedades y reglas
 | Parámetro | Valor |

@@ -28,6 +28,6 @@ lot: G6B
 
 **Barón Paul Hurley** (*Paladín Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 79).
 
-Joven e idealista, el barón Paul Hurley es el representante de una de las firmas comerciales más grandes de Arlan.
+Joven e idealista, el barón Paul Hurley es el representante de una de las firmas comerciales más grandes de [[arlan|Arlan]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

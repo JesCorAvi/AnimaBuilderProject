@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-Las **Cantimploras de Pureza** fueron creadas por los sabios de Al-Enneth para sobrevivir a los grandes desiertos (*Prometheus Exxet*, p. 38). Aún abundan y se consiguen en mercados negros independientes.
+Las **Cantimploras de Pureza** fueron creadas por los sabios de [[kushistan|Al-Enneth]] para sobrevivir a los grandes desiertos (*Prometheus Exxet*, p. 38). Aún abundan y se consiguen en mercados negros independientes.
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1+` · **Fábula:** `140 / 180 / 240` · **Sol Negro:** `1.100 MO` (`B`, bajo encargo).

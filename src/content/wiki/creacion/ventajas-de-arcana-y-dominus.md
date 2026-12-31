@@ -58,7 +58,7 @@ lot: R1
 
 Además de ventajas de PC, *Arcana Exxet* introduce dos especializaciones que se pagan con `PD` o renuncia de uso:
 
-- **Invocadores:** al empezar a desarrollar convocatoria, el personaje puede renunciar permanentemente a usar *Convocar* para llamar criaturas sobrenaturales. A cambio, paga solo la **mitad del Zeón** al ejecutar invocaciones de Arcanos, Encarnaciones, Grandes Bestias o Aeones (sin afectar a *Atar*, *Desconvocar* o *Controlar*).
+- **Invocadores:** al empezar a desarrollar convocatoria, el personaje puede renunciar permanentemente a usar *Convocar* para llamar criaturas sobrenaturales. A cambio, paga solo la **mitad del Zeón** al ejecutar invocaciones de Arcanos, Encarnaciones, Grandes Bestias o [[arium|Aeones]] (sin afectar a *Atar*, *Desconvocar* o *Controlar*).
 - **Múltiplos de Regeneración Zeónica:** pagando la **mitad del coste de `PD`** de un Múltiplo de `ACT`, añade el valor de su **`ACT` base** únicamente a la Regeneración diaria de Zeón (sin incrementar el `ACT` real; cuenta dentro del límite de habilidades sobrenaturales).
 
 ## Las 7 ventajas de Arcana Exxet (p. 11)

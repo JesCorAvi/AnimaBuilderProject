@@ -25,7 +25,7 @@ status: revisado
 lot: G7C
 ---
 
-Cerca de los **Montes del Mariscal**, en [[arlan|Arlan]], perduran las ruinas del **Faro de Bronwen** (**100+ habitantes aprox.**), antigua construcción imperial erigida en el año **332** para guiar a los barcos entre los riscos de la **Costa Brechada**. Se desplomó durante el gran terremoto del **711** y el Consejo optó por levantar faros posteriores en otro emplazamiento.
+Cerca de los **[[montes-del-mariscal|Montes del Mariscal]]**, en [[arlan|Arlan]], perduran las ruinas del **Faro de Bronwen** (**100+ habitantes aprox.**), antigua construcción imperial erigida en el año **332** para guiar a los barcos entre los riscos de la **Costa Brechada**. Se desplomó durante el gran terremoto del **711** y el Consejo optó por levantar faros posteriores en otro emplazamiento.
 
 ## Leyenda y contrabando
 

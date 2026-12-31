@@ -30,9 +30,9 @@ lot: G7D
 
 ## Restauración y guarnición
 
-Abandonada siglos atrás tras la última guerra con [[remo|Remo]], fue modernizada en tiempo récord con fondos del Consejo Comercial para convertirse en la primera —y por ahora única— línea defensiva de [[arlan|Arlan]] frente a un eventual ataque de la **Alianza Azur** (véase [[arbitros-de-azur|Árbitros de Azur]]).
+Abandonada siglos atrás tras la última guerra con [[remo|Remo]], fue modernizada en tiempo récord con fondos del Consejo Comercial para convertirse en la primera —y por ahora única— línea defensiva de [[arlan|Arlan]] frente a un eventual ataque de la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]** (véase [[arbitros-de-azur|Árbitros de Azur]]).
 
-Aloja actualmente a unos **5.000 soldados** del Señor de la Guerra **Tadeus Van Horsman**, con nuevas remodelaciones en marcha ante la llegada prevista de otra división.
+Aloja actualmente a unos **5.000 soldados** del Señor de la Guerra **[[tadeus-van-horsman|Tadeus Van Horsman]]**, con nuevas remodelaciones en marcha ante la llegada prevista de otra división.
 
 ## Mando
 

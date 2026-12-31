@@ -27,7 +27,7 @@ status: revisado
 lot: F4C
 ---
 
-**Hexxen**, *La Oscura*, fue tejida por encargo del Ángel Caído **Ophiel** con plata y cabellos del Aeon **Pandemonium** (*Prometheus Exxet*, p. 53).
+**Hexxen**, *La Oscura*, fue tejida por encargo del Ángel Caído **[[ophiel|Ophiel]]** con plata y cabellos del Aeon **Pandemonium** (*Prometheus Exxet*, p. 53).
 
 ## Perfil de armadura y reglas
 | Pieza (Completa blanda) | Req. | Pen. | Mov. | Enter. | Pres. | FIL / CON / PEN / CAL / ELE / FRI / ENE |

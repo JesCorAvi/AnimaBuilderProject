@@ -29,7 +29,7 @@ lot: E6A3
 
 ## Tensión fronteriza con Goldar
 
-En los últimos meses el clan *Skuling* de Goldar lanzó incursiones sorpresa robando cargamentos de armas y **arrasando la aldea de *Svat*** al sur de Pernov (con rumores de bestias entrenadas). La llegada de una división armada enviada por el príncipe *Edgar Vale* es vista por algunos como preparación ofensiva más que mera defensa.
+En los últimos meses el clan *Skuling* de Goldar lanzó incursiones sorpresa robando cargamentos de armas y **arrasando la aldea de *Svat*** al sur de Pernov (con rumores de bestias entrenadas). La llegada de una división armada enviada por el príncipe *[[edgar-vale|Edgar Vale]]* es vista por algunos como preparación ofensiva más que mera defensa.
 
 ## Gobierno y romance oculto
 

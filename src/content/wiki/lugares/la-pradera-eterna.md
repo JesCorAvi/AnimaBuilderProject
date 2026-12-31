@@ -25,4 +25,4 @@ status: revisado
 lot: G7D
 ---
 
-**La Pradera Eterna** abarca toda la región central de [[abel|Abel]]: una inmensa llanura fértil con decenas de aldeas, pequeñas ciudades, lagos y bosquecillos poco densos. A lo largo de su extensión se reparten —separados varios kilómetros entre sí— enormes pilares de metal y mármol heredados del imperio de **Sólomon**. En su centro se levanta [[arkangel|Arkángel]].
+**La Pradera Eterna** abarca toda la región central de [[abel|Abel]]: una inmensa llanura fértil con decenas de aldeas, pequeñas ciudades, lagos y bosquecillos poco densos. A lo largo de su extensión se reparten —separados varios kilómetros entre sí— enormes pilares de metal y mármol heredados del imperio de **[[solomon|Sólomon]]**. En su centro se levanta [[arkangel|Arkángel]].

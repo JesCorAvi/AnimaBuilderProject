@@ -28,6 +28,6 @@ lot: G6C
 
 **Vittorio Cesi** (*Novel Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 108).
 
-Vittorio Cesi que controla el contrabando, las protecciones y los fumaderos de opio clandestinos, y el legendario Humberto «Sinrostro» Prino (Ladrón Nv 7, ♂ D'Anjayni), señor del gremio de ladrones.
+Vittorio Cesi que controla el contrabando, las protecciones y los fumaderos de opio clandestinos, y el legendario Humberto «Sinrostro» [[prino|Prino]] (Ladrón Nv 7, ♂ [[cultura-danjayni|D'Anjayni]]), señor del gremio de ladrones.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

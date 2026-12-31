@@ -27,14 +27,14 @@ status: revisado
 lot: F4C
 ---
 
-La **Cadena Esclavo** consta de un collar irrompible y un eslabón maestro creados por Yehudah para someter prisioneros físicos (*Prometheus Exxet*, p. 49).
+La **Cadena Esclavo** consta de un collar irrompible y un eslabón maestro creados por [[orden-de-yehudah|Yehudah]] para someter prisioneros físicos (*Prometheus Exxet*, p. 49).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2+` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `5.000 MO` (`B`, bajo encargo).
 - **Irrompible:** **Entereza `30`** y **`RM 140`**.
 - **Collar de Esclavo:** sobre seres físicos (no intangibles/ánimas), exige **`RM 140`** al colocarse (repite cada mes).
 - **Cadena de Mando y Distancia** *(Ritual)*: órdenes orales o conceptuales hasta **`5 km`**. Intentar salir del radio o forzar el collar provoca *Dolor Intenso* `10` asaltos (`RP` y `RF 140` cada asalto; `>3` intentos/hora o `>7`/semana = muerte al fallar).
-- **Castigo** *(Ritual)* y **Apertura** *(Noción de Uso 1)*: dolor desde leve hasta inconsciencia (`RP` y `RF 140`/as.) y liberación remota (no usable por el prisionero).
+- **Castigo** *(Ritual)* y **Apertura** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: dolor desde leve hasta inconsciencia (`RP` y `RF 140`/as.) y liberación remota (no usable por el prisionero).
 - **Variante — Collar de Señorío (`Nivel 3`):** idéntico salvo que las órdenes son **obligatorias** (si atentan contra la vida o naturaleza profunda del cautivo, permite **`RM 140`** para romper el vínculo).
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

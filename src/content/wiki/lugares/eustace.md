@@ -30,4 +30,4 @@ lot: G7C
 
 ## Gobierno
 
-Su señor es el gran filósofo [[nikkos-spyridion|Nikkos Spyridion]] (*Novel Nv 4, ♂*), misógino empedernido que rechaza a la Emperatriz y procura estrechar una alianza con la **Costa de Comercio**.
+Su señor es el gran filósofo [[nikkos-spyridion|Nikkos Spyridion]] (*Novel Nv 4, ♂*), misógino empedernido que rechaza a la Emperatriz y procura estrechar una alianza con la **[[gabriel|Costa de Comercio]]**.

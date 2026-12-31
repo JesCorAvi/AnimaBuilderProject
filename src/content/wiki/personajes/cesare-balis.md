@@ -28,6 +28,6 @@ lot: G6F
 
 **Cesare Balis** (*Explorador Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 68).
 
-Mano de Hierro: Mano de Hierro (cuyos miembros son conocidos abreviadamente como «manos») es el mayor gremio de herreros y arquitectos de Elcia, aunque entre sus filas también hay mercaderes (que se ocupan…
+Mano de Hierro: [[grandes-gremios|Mano de Hierro]] (cuyos miembros son conocidos abreviadamente como «manos») es el mayor gremio de herreros y arquitectos de [[elcia|Elcia]], aunque entre sus filas también hay mercaderes (que se ocupan…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

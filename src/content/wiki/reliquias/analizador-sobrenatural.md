@@ -31,6 +31,6 @@ Los **Analizadores Sobrenaturales** son lentes —monóculos, gafas o parches de
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1` · **Fábula:** `120 / 140 / 180` · **Sol Negro:** `980 MO` (estándar).
-- **Descifrar Magia** *(Noción de Uso 1)*: concede **`+40` a Valoración Mágica** al evaluar el potencial o naturaleza de un objeto, conjuro o individuo. **Limitación:** inútil si el portador no posee la capacidad de ver magia.
+- **Descifrar Magia** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: concede **`+40` a Valoración Mágica** al evaluar el potencial o naturaleza de un objeto, conjuro o individuo. **Limitación:** inútil si el portador no posee la capacidad de ver magia.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Reglas: [[valoracion-deteccion-y-analisis-magico|Valoración, Detección y Análisis Mágico]].

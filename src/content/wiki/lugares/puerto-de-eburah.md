@@ -25,7 +25,7 @@ status: revisado
 lot: E6A1
 ---
 
-**Puerto de Eburah** (*Ciudad, `48.000+` habitantes*) es uno de los puertos comerciales más importantes del Mar Interior, ubicado en la desembocadura del *río Zafir* en [[abel|Abel]] (*Gaïa Vol. I*, p. 44).
+**Puerto de Eburah** (*Ciudad, `48.000+` habitantes*) es uno de los puertos comerciales más importantes del [[el-mar-interior|Mar Interior]], ubicado en la desembocadura del *río Zafir* en [[abel|Abel]] (*Gaïa Vol. I*, p. 44).
 
 ## Gobierno y situación
 

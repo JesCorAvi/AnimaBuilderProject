@@ -26,7 +26,7 @@ status: revisado
 lot: G7C
 ---
 
-**El Trivium** es un retiro erudito (**500+ habitantes**) fundado hace casi dos siglos por la **Orden Ilustrada** en el **monte Tymon**, a pocos kilómetros de [[eustace|Eustace]] ([[abel|Abel]]), para sabios que prefieren el aislamiento y la meditación a la vida urbana.
+**El Trivium** es un retiro erudito (**500+ habitantes**) fundado hace casi dos siglos por la **[[ilmora|Orden Ilustrada]]** en el **monte Tymon**, a pocos kilómetros de [[eustace|Eustace]] ([[abel|Abel]]), para sabios que prefieren el aislamiento y la meditación a la vida urbana.
 
 ## Las tres instalaciones
 

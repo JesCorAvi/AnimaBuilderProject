@@ -28,6 +28,6 @@ lot: G6C
 
 **Vasska Faivorich** (*Hechicero Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 138).
 
-Vasska Faivorich un poderoso brujo que pertenece paralelamente a la Orden de Magus y la de Yehudah.
+Vasska Faivorich un poderoso brujo que pertenece paralelamente a la Orden de Magus y la de [[orden-de-yehudah|Yehudah]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

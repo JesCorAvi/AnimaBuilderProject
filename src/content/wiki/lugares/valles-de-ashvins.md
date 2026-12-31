@@ -26,6 +26,6 @@ lot: G7G
 
 **Valles de Ashvins** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 214).
 
-Ashvins o los Valles Gemelos es el nombre que recibe la zona comprendida entre la Cordillera Daitya y las Montañas de Vishvakarman.
+Ashvins o los Valles Gemelos es el nombre que recibe la zona comprendida entre la [[cordillera-daitya|Cordillera Daitya]] y las [[montanas-de-vishvakarman|Montañas de Vishvakarman]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

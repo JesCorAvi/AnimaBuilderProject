@@ -33,5 +33,5 @@ lot: E4B2
 
 ## Ambiciones y conflicto fraternal
 
-- **Sueño imperial:** excepcionalmente patriótico y ambicioso, no se conforma con independizar Manterra de [[abel|Abel]]: aspira a extender su influencia por todo *Eurakia* y erigir un nuevo imperio sobre el Nuevo Continente.
+- **Sueño imperial:** excepcionalmente patriótico y ambicioso, no se conforma con independizar Manterra de [[abel|Abel]]: aspira a extender su influencia por todo *[[eurakia-y-los-interregnos|Eurakia]]* y erigir un nuevo imperio sobre el Nuevo Continente.
 - **Tensión con [[mijhail|Mijhail]]:** desea hacerse con el poder militar de su hermano, ya sea atrayéndolo a su causa o, de ser necesario, mediante métodos mucho más siniestros. Mijhail —uno de los poquísimos seres hacia quienes conserva un lazo emocional— observa sus ambiciones con seria preocupación (*Gaïa Vol. II*, pp. 22, 25).

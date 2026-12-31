@@ -26,7 +26,7 @@ status: revisado
 lot: G6C
 ---
 
-**Marcelino** (*Ladrón Nv 1, ♂ D'Anjayni*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 102).
+**Marcelino** (*Ladrón Nv 1, ♂ [[cultura-danjayni|D'Anjayni]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 102).
 
 Marcelino les suplica que no le hagan daño. Es más, está dispuesto a devolverles todo lo que les ha robado a cambio tan sólo de un poco de comida o dinero para comprar pan y algunos cereales.
 

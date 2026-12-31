@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-**Srebro** es un fino arco metálico de tonalidad azulada, obra maestra de la artesanía sobrenatural [[cultura-sylvain|sylvain]] (*Prometheus Exxet*, p. 64). Fue regalado a su primer y más célebre portador, **Aeriel, el Caballero de Argenta**, y pasó después a la familia **Shainan** hasta [[la-guerra-de-dios|la Guerra de Dios]]. Actualmente forma parte de la colección custodiada por [[tol-rauko|Tol Rauko]].
+**Srebro** es un fino arco metálico de tonalidad azulada, obra maestra de la artesanía sobrenatural [[cultura-sylvain|sylvain]] (*Prometheus Exxet*, p. 64). Fue regalado a su primer y más célebre portador, **[[aeriel|Aeriel]], el Caballero de Argenta**, y pasó después a la familia **Shainan** hasta [[la-guerra-de-dios|la Guerra de Dios]]. Actualmente forma parte de la colección custodiada por [[tol-rauko|Tol Rauko]].
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Tipo | Especial | Ent. | Rot. | Pres. |
@@ -36,6 +36,6 @@ lot: E5A
 - **Calidad y elemento:** arco largo de **calidad `+15`**; sus ataques son **elementales de luz**.
 - **Aura de Poder:** toda flecha disparada adquiere la capacidad de **dañar energía** y sube a **calidad `+5`** (si era inferior).
 - **Flechas Infatigables:** alcance máximo de **`1 kilómetro`**, sin penalizadores por disparar más allá de la mitad de la distancia máxima.
-- **Percepción Especial** *(Noción de Uso 1)*: mientras apunta con Srebro, el portador disfruta del equivalente a **`PER 13`** y reduce en **dos grados** la dificultad del disparo.
+- **Percepción Especial** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: mientras apunta con Srebro, el portador disfruta del equivalente a **`PER 13`** y reduce en **dos grados** la dificultad del disparo.
 
 Véase [[combate-a-distancia|Combate a Distancia]] y [[fundamentos-de-artefactos|Fundamentos de Artefactos]].

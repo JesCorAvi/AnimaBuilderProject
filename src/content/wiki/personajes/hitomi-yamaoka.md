@@ -26,7 +26,7 @@ status: revisado
 lot: G6D
 ---
 
-**Hitomi Yamaoka** (*Sombra Nv 6, ♀ Daimah*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 159).
+**Hitomi Yamaoka** (*Sombra Nv 6, ♀ [[cultura-daimah|Daimah]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 159).
 
 Hitomi Yamaoka la Arconte de Hong Kua, planea preparar un grupo para investigar de qué puede tratarse.
 

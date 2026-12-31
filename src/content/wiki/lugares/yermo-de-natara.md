@@ -25,7 +25,7 @@ status: revisado
 lot: E6A5
 ---
 
-El **Yermo de Natara** (*Eyad Natara*, «el desierto de los secretos») se extiende entre las *Montañas de Samutai* y el *río Herabrim* en [[kushistan|Kushistán]] (*Gaïa Vol. I*, p. 178). Plagado de afiladas agujas de piedra y lechos fluviales secos (indicio de un pasado fértil), escapa por completo a la autoridad de los sultanes; sus tribus nómadas son esquivas o abiertamente violentas hacia cualquier forastero.
+El **Yermo de Natara** (*Eyad Natara*, «el desierto de los secretos») se extiende entre las *[[montanas-de-samutai|Montañas de Samutai]]* y el *río Herabrim* en [[kushistan|Kushistán]] (*Gaïa Vol. I*, p. 178). Plagado de afiladas agujas de piedra y lechos fluviales secos (indicio de un pasado fértil), escapa por completo a la autoridad de los sultanes; sus tribus nómadas son esquivas o abiertamente violentas hacia cualquier forastero.
 
 Por todo el yermo abundan ruinas de antiguos pobladores fechadas en los albores de Kushistán que los nómadas evitan por temor a la ira de sus moradores. **[[tol-rauko|Tol Rauko]]** sabe que al menos una gran metrópolis sigue dominada por extraños espíritus.
 

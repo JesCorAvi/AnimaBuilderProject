@@ -26,6 +26,6 @@ lot: G7A
 
 **Bosque de Zulan** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 51).
 
-Esta antigua foresta de cipreses es la mayor zona boscosa de Ilmora.
+Esta antigua foresta de cipreses es la mayor zona boscosa de [[ilmora|Ilmora]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

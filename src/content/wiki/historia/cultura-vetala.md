@@ -33,7 +33,7 @@ La **cultura Vetala** —los *Hijos de la Noche*— originó la mayoría de leye
 - **Religión y nombres:** cultos a los Dioses de la Sangre y el destino, además de facetas de [[jedah|Jedah]] y [[abbadon|Abbadon]]. Nombres abruptos similares a los norteños.
 
 ## Ramas culturales
-- **[[el-cielo-de-sangre|Nyhakryenzarath]]:** el inmenso imperio de la noche eterna en Eurakia (véase *Capítulo 5*, p. 174).
+- **[[el-cielo-de-sangre|Nyhakryenzarath]]:** el inmenso imperio de la noche eterna en [[eurakia-y-los-interregnos|Eurakia]] (véase *Capítulo 5*, p. 174).
 - **Elcios:** élite noble en [[elcia|Elcia]], alimentada legalmente con los condenados a muerte.
 
 Véase [[qiyamah|Qiyamah]] y [[mapa-viviente|Mapa Viviente]].

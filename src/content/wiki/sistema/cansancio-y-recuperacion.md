@@ -59,7 +59,7 @@ El máximo de **Cansancio** equivale a la **Constitución (`CON`, ver [[caracter
 - **`+15`** por punto a habilidades secundarias basadas en `FUE` o `AGI`, y a habilidades de combate basadas en **`DES` o `AGI`**.
 - **`+1`** por punto al margen de éxito en controles de `FUE`, `DES` o `AGI`.
 - **`+15 ACT`** o **`+1` a todas las Acumulaciones de Ki** durante ese asalto (ver [[fundamentos-del-ki|Fundamentos del Ki]]).
-- *No aplicable* a Proyección Mágica ni Psíquica.
+- *No aplicable* a [[lanzamiento-y-proyeccion-magica|Proyección Mágica]] ni Psíquica.
 
 **Agotamiento (*Tabla 27*):** `4 → -10`, `3 → -20`, `2 → -40`, `1 → -80`, `0 → -120` a toda acción. Si la `CON` base ya es `< 5`, el penalizador solo comienza al perder el primer punto. **Recuperación:** `1` punto cada **`30 min`** de reposo completo o cada **`1 h`** sin grandes esfuerzos.
 

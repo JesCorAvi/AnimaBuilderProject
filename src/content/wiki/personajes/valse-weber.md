@@ -28,6 +28,6 @@ lot: G6F
 
 **Valse Weber** (*Explorador Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 110).
 
-Valse Weber ha encontrado una llave a La Vigilia en la tundra helada que perteneció a una civilización desconocida para él.
+Valse Weber ha encontrado una llave a [[cosmologia-y-la-vigilia|La Vigilia]] en la tundra helada que perteneció a una civilización desconocida para él.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

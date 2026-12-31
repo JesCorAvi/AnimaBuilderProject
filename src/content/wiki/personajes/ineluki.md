@@ -28,6 +28,6 @@ lot: G6F
 
 **Ineluki** (*Warlock Nv 5, ♀ Jayán*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 31).
 
-Ineluki una princesa Jayán casada con un nómada humano llamado Taron (Explorador Nv 7, ♂), que actúa como campeón de la tribu.
+Ineluki una princesa Jayán casada con un nómada humano llamado [[taron|Taron]] (Explorador Nv 7, ♂), que actúa como campeón de la tribu.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

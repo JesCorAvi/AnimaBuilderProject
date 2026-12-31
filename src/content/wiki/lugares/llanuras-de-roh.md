@@ -29,4 +29,4 @@ Las **Llanuras de Roh** cubren la zona centroriental de [[phaion-eien-seimon|Pha
 
 ## Regreso de los Rakshas
 
-También menudean los ataques de **Rakshas**, monstruosos mastines negros cubiertos de ojos alterados sobrenaturalmente por **Judas** como bestias de guerra en la [[la-guerra-de-dios|Guerra de Dios]]. Creídos extintos tras quedar abandonados en la región, volvieron a manifestarse hace menos de una década y se han convertido en una pesadilla para las granjas locales.
+También menudean los ataques de **Rakshas**, monstruosos mastines negros cubiertos de ojos alterados sobrenaturalmente por **[[judas|Judas]]** como bestias de guerra en la [[la-guerra-de-dios|Guerra de Dios]]. Creídos extintos tras quedar abandonados en la región, volvieron a manifestarse hace menos de una década y se han convertido en una pesadilla para las granjas locales.

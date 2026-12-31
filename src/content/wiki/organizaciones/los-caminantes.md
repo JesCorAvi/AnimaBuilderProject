@@ -27,7 +27,7 @@ lot: E3B
 
 ## Origen y prestigio
 
-**Los Caminantes** es la fuerza mercenaria más célebre de Gaïa (*Gaïa Vol. I*, pp. 268–269). Fue fundada por **Zébulos**, antiguo Árbitro Imperial y Señor de la Guerra (amigo y rival de *Tadeus Van Horsman*) que dimitió meses después del ascenso de *Elías Barbados* al trono por rechazar su gobierno. Seguido por sus hombres más fieles, transformó su maestría militar en una compañía de alquiler.
+**Los Caminantes** es la fuerza mercenaria más célebre de Gaïa (*Gaïa Vol. I*, pp. 268–269). Fue fundada por **Zébulos**, antiguo Árbitro Imperial y Señor de la Guerra (amigo y rival de *[[tadeus-van-horsman|Tadeus Van Horsman]]*) que dimitió meses después del ascenso de *[[elias-barbados|Elías Barbados]]* al trono por rechazar su gobierno. Seguido por sus hombres más fieles, transformó su maestría militar en una compañía de alquiler.
 
 A los pocos meses ganó renombre mundial al derrotar por encargo de [[gabriel|Gabriel]] a un numeroso contingente norteño. Su valor en las **guerras arbitradas** —donde el número de combatientes está limitado— los volvió codiciados por decenas de principados. Solo admiten guerreros excepcionales, manteniendo sus efectivos en torno a **`500` hombres** cuya eficacia desborda ampliamente su tamaño.
 

@@ -32,7 +32,7 @@ status: revisado
 lot: E6B1
 ---
 
-**Ce Ácatl** fue el mayor de los gobernantes de la selva de [[itzi|Itzi]] tras la caída del antiguo reino de *Ilhuitemoc* (*Gaïa Vol. II*, p. 95). Sus contemporáneos le atribuían poderes sobrenaturales sin igual y lo llamaban **«el más cercano a los dioses»**, pues afirmaban que hablaba con ellos y los aplacaba a voluntad.
+**Ce Ácatl** fue el mayor de los gobernantes de la selva de [[itzi|Itzi]] tras la caída del antiguo reino de *[[culto-a-los-antiguos|Ilhuitemoc]]* (*Gaïa Vol. II*, p. 95). Sus contemporáneos le atribuían poderes sobrenaturales sin igual y lo llamaban **«el más cercano a los dioses»**, pues afirmaban que hablaba con ellos y los aplacaba a voluntad.
 
 ## Los «regalos celestiales» y su caída
 

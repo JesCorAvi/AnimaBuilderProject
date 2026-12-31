@@ -31,7 +31,7 @@ Las **Cuentas de Brahma** son collares sagrados de madera y metal creados por un
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `80 / 240 / 320` · **Sol Negro:** `7.200 MO` (`B`, bajo encargo).
-- **Katsu** *(Noción de Uso 2, `5 Ki` o `60 Zeón`)*: onda destructiva de **`10 m`** contra seres hostiles (`RF` vs **`2 × Presencia Base`**, pierde el fracaso en PV).
+- **Katsu** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2, `5 Ki` o `60 Zeón`)*: onda destructiva de **`10 m`** contra seres hostiles (`RF` vs **`2 × Presencia Base`**, pierde el fracaso en PV).
 - **Protección Sobrenatural** *(Noción de Uso 2 / Ritual, `1 Ki` o `5 Zeón/min`)*: impide acercarse o atacar a entidades sobrenaturales salvo **`RM` vs `2 × Presencia Base`** (1 intento/min).
 - **Atadura** *(Noción de Uso 3, `1 Ki` o `5 Zeón/as.`)*: presa física o intangible usando **`POD`** vs `FUE/AGI/POD`; si paraliza (parcial+) a un ente sobrenatural, **`RM 140`** o pierde sus poderes especiales mientras dure.
 - **Potenciador** *(Noción de Uso 2)*: **`+1` Acumulación Ki en `POD`** y **`+5 ACT`**.

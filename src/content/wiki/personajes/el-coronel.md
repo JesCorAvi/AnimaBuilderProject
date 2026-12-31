@@ -72,12 +72,12 @@ Pocas personas —apenas los dedos de una mano— conocen su nombre real: **Wilh
 
 ## Equipamiento: Hephastios y ficha oficial
 
-Además de su **Gabardina de Mando (`G. Armada +10`)** (`FIL 3, CON 2, PEN 4, CAL 3, ELE 4, FRI 4, ENE 2`; *Llevar Armadura 50*), es el actual portador de **[[hephastios|Hephastios, El Brazo del Dios del Fuego]]** (*Prometheus Exxet*, p. 70): guantelete hasta el hombro de *Malebolgia*, hueso de dragón ancestral y oro, atribuido por algunos historiadores al *Clan del Norte* (una de las *Trece Armas de Leyenda*; *Nivel de Poder 3+*, Fábula `180/240/280`, valor `580.000`).
+Además de su **Gabardina de Mando (`G. Armada +10`)** (`FIL 3, CON 2, PEN 4, CAL 3, ELE 4, FRI 4, ENE 2`; *Llevar Armadura 50*), es el actual portador de **[[hephastios|Hephastios, El Brazo del Dios del Fuego]]** (*Prometheus Exxet*, p. 70): guantelete hasta el hombro de *[[tuwileh|Malebolgia]]*, hueso de dragón ancestral y oro, atribuido por algunos historiadores al *Clan del Norte* (una de las *Trece Armas de Leyenda*; *Nivel de Poder 3+*, Fábula `180/240/280`, valor `580.000`).
 
 | Propiedad de *Hephastios* (*Prometheus Exxet*, p. 70) | Coste / Req. | Efecto mecánico |
 | --- | --- | --- |
 | **Calidad (`+15`)** | Pasivo | No suma a HA ni Turno; otorga **`+30` Daño Base** y **`-3 TA`** en artes marciales o desarmado. |
-| **Potenciador de Ki** | Noción de Uso 3 | **`+1` Acumulación** a *FUE, POD y VOL*; reserva interna de **`20 Ki`** (extraíbles con *Transmisión de Ki*). |
+| **Potenciador de Ki** | [[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3 | **`+1` Acumulación** a *FUE, POD y VOL*; reserva interna de **`20 Ki`** (extraíbles con *Transmisión de Ki*). |
 | **Dominio Marcial** | `20 CM` | Permite aprender *Llamas Eternas*, *Ifrid* y *Hephastios Crest*. |
 | **Llamas Eternas** | Noción 2 · `2 Ki/asalto` | Automático (sin acumular): **`+10` Daño Base**, **`+5` Rotura** y crítico secundario de **Fuego**. |
 | **Ifrid** | Noción 3 · `5 Ki` | Acción de ataque completa (sin acumular): descarga de Fuego a **`100 m`**, daño **`2 × Presencia + bono VOL`**. |

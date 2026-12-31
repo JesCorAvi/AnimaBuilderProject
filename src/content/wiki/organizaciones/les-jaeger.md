@@ -42,5 +42,5 @@ lot: G3
 Mientras la ciudadanía de Togarini repudia toda habilidad inexplicable y acude a las autoridades o a la [[la-inquisicion|Inquisición]], la política encubierta de Les Jaeger es pragmática: **detienen a individuos con poderes para ofrecerles un puesto en sus filas**. Quienes aceptan reciben permiso limitado para usar sus dones encubriéndolos como «milagros divinos»; quienes se niegan terminan entregados a la **Inquisición** (*Gaïa Vol. I*, p. 91).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Durante los últimos meses **[[el-coronel|El Coronel]]** ha volcado los recursos de Les Jaeger en localizar y asegurar artefactos de las **Logias Perdidas de Sólomon**, tarea que solo supervisa la cúpula de Les Jaeger en Azur (al igual que [[la-mano-del-emperador|La Mano del Emperador]] en Abel) para evitar implicar públicamente al Triunvirato (*Gaïa Vol. I*, p. 284; *DP*, p. 9).
+Durante los últimos meses **[[el-coronel|El Coronel]]** ha volcado los recursos de Les Jaeger en localizar y asegurar artefactos de las **[[logias-perdidas|Logias Perdidas]] de [[solomon|Sólomon]]**, tarea que solo supervisa la cúpula de Les Jaeger en Azur (al igual que [[la-mano-del-emperador|La Mano del Emperador]] en Abel) para evitar implicar públicamente al Triunvirato (*Gaïa Vol. I*, p. 284; *DP*, p. 9).
 :::

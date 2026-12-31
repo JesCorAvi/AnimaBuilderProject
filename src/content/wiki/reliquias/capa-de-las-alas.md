@@ -27,12 +27,12 @@ status: revisado
 lot: F4A
 ---
 
-Las **Capas de las Alas** (*Columbidae*) eran utilizadas por los Ebudan que habían perdido su capacidad natural de volar (*Prometheus Exxet*, p. 39). Pocas han sobrevivido al deterioro del tejido.
+Las **Capas de las Alas** (*Columbidae*) eran utilizadas por los [[cultura-ebudan|Ebudan]] que habían perdido su capacidad natural de volar (*Prometheus Exxet*, p. 39). Pocas han sobrevivido al deterioro del tejido.
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `1.750 MO` (`B`, bajo encargo).
 - **Armadura:** protección corporal blanda con **`TA 2`** contra todo tipo de ataque salvo Energía (pasiva continua).
-- **Salto del Ángel** *(Noción de Uso 2)*: impulso aéreo con equivalente a **`FUE 13`, `AGI 13`** y **`+80` a *Saltar***.
+- **Salto del Ángel** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: impulso aéreo con equivalente a **`FUE 13`, `AGI 13`** y **`+80` a *Saltar***.
 - **Planear** *(Noción de Uso 2)*: no permite volar, pero planea y reduce la altura de caída a **una cuarta parte** si se activa a tiempo.
 - **Impulso Defensivo** *(Noción de Uso 2)*: **`+10`** a una esquiva concreta en el asalto.
 - **Uso Limitado:** tras activar cualquiera de sus poderes (salvo *Armadura*), exige esperar **`5` asaltos**.

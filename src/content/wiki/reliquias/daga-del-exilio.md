@@ -32,6 +32,6 @@ Las **Dagas del Exilio** (más de un centenar en el imperio Devah) carecen de fi
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `140 / 180 / 240` · **Sol Negro:** `4.800 MO` (estándar).
 - **Exilio:** atraviesa a *Seres Entre Mundos* y *Ánimas* sin daño real y los obliga a tirar **`RM` contra `80 + daño teórico`** (**`DB 60`**, tope **`RM 180`**; contra *Acumulación*, divide el daño por su múltiplo) o quedar **desconvocados**.
-- **Ritual** *(Noción de Uso 2)*: usada en un ritual de convocatoria otorga **`+20` a *Controlar* y *Desconvocar***.
+- **Ritual** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: usada en un ritual de convocatoria otorga **`+20` a *Controlar* y *Desconvocar***.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Reglas: [[convocacion-y-pactos|Convocación y Pactos]].

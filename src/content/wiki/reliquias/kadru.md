@@ -28,7 +28,7 @@ lot: E5D2
 **Kadru** es el tesoro hereditario de la familia **Vilfain**: una naginata labrada en **oro y acero blanco** actualmente empuñada por [[valis-ul-del-vilfain|Valis Ul Del Vilfain]] (*Dramatis Personae Vol. II*, pp. 34, 38).
 
 ## Origen y leyenda
-Originalmente, el herrero **Karasu No Yoru** comenzó a forjar **Kadru** como un instrumento musical destinado al rey feérico. Al estallar la guerra Sylvain, la reconvirtió en un arma. Años después, su hijo —en misión como embajador— esperó más de una semana sin recibir audiencia en la corte y acabó entregando la naginata a la casa **Vilfain**.
+Originalmente, el herrero **Karasu No Yoru** comenzó a forjar **Kadru** como un instrumento musical destinado al rey feérico. Al estallar la guerra [[cultura-sylvain|Sylvain]], la reconvirtió en un arma. Años después, su hijo —en misión como embajador— esperó más de una semana sin recibir audiencia en la corte y acabó entregando la naginata a la casa **Vilfain**.
 
 ## Propiedades y reglas
 - **Calidad:** naginata sobrenatural de **calidad `+15`**, capaz de **dañar energía**.

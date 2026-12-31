@@ -68,7 +68,7 @@ Los modificadores aplicables en cada trimestre se **acumulan** entre sí según 
 | Segundo y tercer trimestre | `-10` | Consolidación progresiva de la clientela |
 | Robo | `-10 a -40` | Según el alcance del hurto o asalto |
 | Catástrofe menor | `-20` | Incendio localizado, inundación leve o huelga |
-| Catástrofe mayor | `-50` | Ruina del local, saqueo o embargo estatal |
+| Catástrofe mayor | `-50` | [[ruina|Ruina]] del local, saqueo o embargo estatal |
 | Ataque comercial rival | `-10 a -30` | Guerra de precios, sabotaje o difamación |
 
 ## Procedimiento paso a paso de un trimestre
@@ -80,7 +80,7 @@ Los modificadores aplicables en cada trimestre se **acumulan** entre sí según 
 
 ## Ejemplo oficial: D'elafeur en Chaville
 
-*Celia* y *Lemures* abren la tienda de armas **D'elafeur** en Chaville (puerto mercantil de Gabriel) contratando a un encargado llamado **Lecleck** (*Comerciar* `80`).
+*[[celia|Celia]]* y *Lemures* abren la tienda de armas **D'elafeur** en Chaville (puerto mercantil de Gabriel) contratando a un encargado llamado **Lecleck** (*Comerciar* `80`).
 
 | Paso | Cálculo en el primer trimestre | Valor |
 | --- | --- | --- |

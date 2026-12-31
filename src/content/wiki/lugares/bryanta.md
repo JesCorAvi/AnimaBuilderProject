@@ -29,7 +29,7 @@ lot: E6A3
 
 ## El castillo y su defecto secreto
 
-- **Sombra de Ogara:** hace poco más de cuatro siglos se edificó el **Castillo de Bryanta** imitando a menor escala el modelo del «Ángel Guardián» de *Ogara*, al resultar esta demasiado lejana para defender el paso. Pese a tener capacidad para casi **`10.000` personas**, solo lo ocupan unos **`1.000` soldados** y casi todas sus torres acumulan polvo.
+- **Sombra de [[ogara|Ogara]]:** hace poco más de cuatro siglos se edificó el **Castillo de Bryanta** imitando a menor escala el modelo del «Ángel Guardián» de *Ogara*, al resultar esta demasiado lejana para defender el paso. Pese a tener capacidad para casi **`10.000` personas**, solo lo ocupan unos **`1.000` soldados** y casi todas sus torres acumulan polvo.
 - **Error de cimentación:** al construirlo se ignoró la porosidad y humedad del suelo, lleno de filtraciones procedentes de lagos y riachuelos de Balthus y Zhória. El terreno reblandecido no soporta las torres y los soldados deben reforzar muros y tapar grietas cada año —un secreto celosamente guardado más por prestigio que por seguridad—.
 - **Auge comercial:** al ser siempre denegadas las peticiones de rehabilitación, en torno al castillo creció una animada ciudad comercial repleta de posadas y tiendas para el tráfico de viajeros.
 

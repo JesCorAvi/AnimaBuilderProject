@@ -25,11 +25,11 @@ status: revisado
 lot: G3
 ---
 
-**Tu'tam** es una de las creencias más antiguas y desorganizadas de *Gaïa*, originaria de las tribus *Jayán* de las llanuras de Eurakia y adoptada durante milenios por numerosos bárbaros humanos (*Gaïa Vol. II*, p. 166).
+**Tu'tam** es una de las creencias más antiguas y desorganizadas de *Gaïa*, originaria de las tribus *Jayán* de las llanuras de [[eurakia-y-los-interregnos|Eurakia]] y adoptada durante milenios por numerosos bárbaros humanos (*Gaïa Vol. II*, p. 166).
 
 ## Cosmovisión, cosmogonía y parentesco
 
-Concibe el plano físico y el del alma como dos caras de una misma moneda pobladas de espíritus que velan por el orden natural —desde entes menores hasta esencias colectivas como el «espíritu del caballo» o el «de las montañas»—. Cada individuo nace con un guardián que solo le abandona si peca contra el orden natural. Destaca su lenguaje de parentesco: humanos (*Nietos del Barro*), *Jayán* (*Sobrinos de las Montañas*) y *Sylvain* (*Primos de la Luz*), junto a marcas simbólicas propias de cada espíritu.
+Concibe el plano físico y el del alma como dos caras de una misma moneda pobladas de espíritus que velan por el orden natural —desde entes menores hasta esencias colectivas como el «espíritu del caballo» o el «de las montañas»—. Cada individuo nace con un guardián que solo le abandona si peca contra el orden natural. Destaca su lenguaje de parentesco: humanos (*Nietos del Barro*), *Jayán* (*Sobrinos de las Montañas*) y *[[cultura-sylvain|Sylvain]]* (*Primos de la Luz*), junto a marcas simbólicas propias de cada espíritu.
 
 Aunque cada tribu narra mitos distintos, el tronco común sitúa el origen cuando el *Sol*, la *Luna*, el *Vacío* y la *Doncella* buscaron dónde descansar: la *Doncella* tocó una mota de polvo en la noche y creó *Gaïa*, poblada luego por el resto de espíritus de las estrellas (*Gaïa Vol. II*, p. 166).
 

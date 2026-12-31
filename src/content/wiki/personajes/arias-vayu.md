@@ -35,7 +35,7 @@ Conocidas como *Reinas de los Vientos*, *Señoras de los Silfos* o *Portadoras d
 ## Naturaleza, aspecto y cultura
 
 - **Apariencia:** compuestas por corrientes de viento y electricidad condensadas; siempre adoptan una bellísima forma femenina de cabellos azulados y ropas etéreas flotantes, capaces de adquirir color y masa a voluntad.
-- **Carácter:** volubles y caprichosas como el viento, pero sumamente responsables ante asuntos serios y **promesas** (sagradas para ellas). Hablan con fluidez **todos los idiomas** y veneran la música y la danza —el mito *Sylvain* atribuye las tormentas violentas a una Arias Vayu danzando en el cielo—.
+- **Carácter:** volubles y caprichosas como el viento, pero sumamente responsables ante asuntos serios y **promesas** (sagradas para ellas). Hablan con fluidez **todos los idiomas** y veneran la música y la danza —el mito *[[cultura-sylvain|Sylvain]]* atribuye las tormentas violentas a una Arias Vayu danzando en el cielo—.
 - **Custodia climática:** aunque hoy apenas se relacionan con los mortales (a diferencia de la era previa a [[la-guerra-de-dios|la Guerra de Dios]]), mantienen antiguos acuerdos con los primeros pobladores para regular tormentas y sequías; aldeas lejanas aún festejan en su honor llamándolas «hadas de la tormenta» o «ángeles de la lluvia».
 
 ## Modus Operandi y rasgos clave

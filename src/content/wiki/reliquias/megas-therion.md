@@ -43,7 +43,7 @@ lot: E5D2
 | **Ritual de Poder** | `2` | Vencer al guardián **Eriald'ar** (*Seraphim Potestas*) en el anfiteatro (cada **`33` años**). |
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-El último Meister fue **Grim** (sacerdote de *Nathaniel* reclutado por [[imperium|Imperium]] como *Godkiller*), que se suicidó el día `173` de su mandato para regresar como espectro de La Vigilia y filtró pistas de la isla para poseer a un nuevo candidato. Su llamada ha atraído además a **Evangeline** (*Nathaniel*, quiere destruirla) y al **Triunvirato** de Mensajeros.
+El último Meister fue **Grim** (sacerdote de *Nathaniel* reclutado por [[imperium|Imperium]] como *Godkiller*), que se suicidó el día `173` de su mandato para regresar como espectro de [[cosmologia-y-la-vigilia|La Vigilia]] y filtró pistas de la isla para poseer a un nuevo candidato. Su llamada ha atraído además a **Evangeline** (*Nathaniel*, quiere destruirla) y al **Triunvirato** de Mensajeros.
 :::
 
 Véase [[los-mensajeros|Los Mensajeros]].

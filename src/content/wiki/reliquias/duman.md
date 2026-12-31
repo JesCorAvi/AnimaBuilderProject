@@ -38,7 +38,7 @@ lot: F4B
 - **Calidad:** lanza **`+10`** capaz de **dañar energía**.
 - **Voluntad:** envía imágenes mentales exigiendo defender el pantano; desobedecerla hace que se desvanezca en niebla.
 - **Dominio Marcial (`10 CM`):** necesario para desbloquear los tres poderes siguientes:
-  - **Bruma Roja** *(Noción de Uso 2)*: niebla estática de **`30 m` de radio** durante `1 min` que causa *Ceguera parcial* a todos salvo al portador (`1/día`, o recargable con `10 Ki`).
+  - **Bruma Roja** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: niebla estática de **`30 m` de radio** durante `1 min` que causa *Ceguera parcial* a todos salvo al portador (`1/día`, o recargable con `10 Ki`).
   - **Desvanecerse** *(Noción de Uso 3)*: sin acción activa ese turno, vuelve intangible al portador hasta el final del asalto (no puede moverse ni atacar, solo vulnerable a energía).
   - **Desgarro Persecutor:** al lanzarla se vuelve niebla, ignorando obstáculos físicos incapaces de detener energía hasta el impacto.
 

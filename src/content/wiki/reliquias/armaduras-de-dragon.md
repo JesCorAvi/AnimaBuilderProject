@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-Las **Armaduras de Dragón** se confeccionan con restos de dragones (sobre todo entre Duk'zarist y Vetala) y se comercializan ocasionalmente en Sol Negro (*Prometheus Exxet*, pp. 45–46).
+Las **Armaduras de Dragón** se confeccionan con restos de dragones (sobre todo entre [[cultura-dukzarist|Duk'zarist]] y [[cultura-vetala|Vetala]]) y se comercializan ocasionalmente en Sol Negro (*Prometheus Exxet*, pp. 45–46).
 
 ## Perfiles oficiales (Escamas, Placas, Completa)
 | Modelo (Dura) | Req. | Pen. | Mov. | Enter. | Pres. | FIL / CON / PEN / CAL / ELE / FRI / ENE |

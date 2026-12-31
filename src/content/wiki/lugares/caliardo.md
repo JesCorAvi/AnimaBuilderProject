@@ -25,7 +25,7 @@ status: revisado
 lot: E6A1
 ---
 
-**Caliardo** (*Metrópolis en ruinas, `18.000+` habitantes*) fue la orgullosa capital de [[remo|Remo]] —con más de **`500.000` habitantes**— hasta que los ejércitos imperiales la arrasaron por completo sin dejar piedra sobre piedra (*Gaïa Vol. I*, p. 100). Aún en decadencia había destacado por su belleza, sus monumentos y sus trofeos traídos del Nuevo Continente.
+**Caliardo** (*Metrópolis en ruinas, `18.000+` habitantes*) fue la orgullosa capital de [[remo|Remo]] —con más de **`500.000` habitantes**— hasta que los ejércitos imperiales la arrasaron por completo sin dejar piedra sobre piedra (*Gaïa Vol. I*, p. 100). Aún en decadencia había destacado por su belleza, sus monumentos y sus trofeos traídos del [[eurakia-y-los-interregnos|Nuevo Continente]].
 
 ## Situación actual y peligros
 

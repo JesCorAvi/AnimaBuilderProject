@@ -29,7 +29,7 @@ status: revisado
 lot: E6B2
 ---
 
-**Urdr** (*Tao Nv 15, ♀, Protodeus*) es la alcaldesa de la aldea de *Arcie*, en el Interregno de [[theresia|Theresia]], y antigua tercera al mando del escuadrón *Rossencraft* de [[jurgand|Jürgand]] (*Gaïa Vol. II*, p. 145).
+**Urdr** (*Tao Nv 15, ♀, Protodeus*) es la alcaldesa de la aldea de *Arcie*, en el [[eurakia-y-los-interregnos|Interregno]] de [[theresia|Theresia]], y antigua tercera al mando del escuadrón *Rossencraft* de [[jurgand|Jürgand]] (*Gaïa Vol. II*, p. 145).
 
 ## Fin de las Guerras de Imperium
 

@@ -27,11 +27,11 @@ status: revisado
 lot: F4A
 ---
 
-El **Anillo de Rudraskha** (*Rudraska* en Ap. I) fue creado por **Enlil**, uno de los Ascendidos de la Era del Caos, y actualmente está a la venta en Sol Negro (*Prometheus Exxet*, p. 40).
+El **Anillo de Rudraskha** (*Rudraska* en Ap. I) fue creado por **Enlil**, uno de los Ascendidos de la [[historia-y-cronologia-de-gaia|Era del Caos]], y actualmente está a la venta en Sol Negro (*Prometheus Exxet*, p. 40).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `8.000 MO` (`B`, bajo encargo).
 - **Inmunidad Elemental:** inmunidad absoluta a la electricidad natural y a **`20` intensidades** de electricidad mística (**`-100 DB`**, **`+100` Resistencias**). No protege frente a poderes de entidades **`GN 35+`**.
-- **Relámpago** *(Noción de Uso 2)*: descarga eléctrica sobrenatural de **`DB 100`** (usa la `PM` del portador o **`160`**). Tras dispararlo exige esperar a la **próxima tormenta natural** para recargarse.
+- **Relámpago** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: descarga eléctrica sobrenatural de **`DB 100`** (usa la `PM` del portador o **`160`**). Tras dispararlo exige esperar a la **próxima tormenta natural** para recargarse.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

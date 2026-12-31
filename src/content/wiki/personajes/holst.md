@@ -35,7 +35,7 @@ status: revisado
 lot: F5A
 ---
 
-**Holst**, *el que nunca debió nacer* y *Rey de Héroes*, fundó el reino de Haufmarsormen y desafió al propio destino (*Arcana Exxet*, pp. 86–87). Muchos invocadores lo consideran la Encarnación más poderosa conocida, equiparable a un semidiós.
+**Holst**, *el que nunca debió nacer* y *Rey de Héroes*, fundó el reino de [[haufman|Haufmarsormen]] y desafió al propio destino (*Arcana Exxet*, pp. 86–87). Muchos invocadores lo consideran la Encarnación más poderosa conocida, equiparable a un semidiós.
 
 ## Modificadores de invocación y Llaves
 

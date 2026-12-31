@@ -24,7 +24,7 @@ status: revisado
 lot: E5E
 ---
 
-Los **Turak** son humanoides reptilianos carnívoros de **`1,60` a `3 metros`** recubiertos de escamas (predominantemente rojas y verdes), asentados sobre todo en Eurakia, [[dafne|Dafne]] y Lunaris (*Gaïa Vol. II*, pp. 189–190). Viven entre **`300` y más de `800` años** y nunca dejan de crecer.
+Los **Turak** son humanoides reptilianos carnívoros de **`1,60` a `3 metros`** recubiertos de escamas (predominantemente rojas y verdes), asentados sobre todo en [[eurakia-y-los-interregnos|Eurakia]], [[dafne|Dafne]] y [[cosmologia-y-la-vigilia|Lunaris]] (*Gaïa Vol. II*, pp. 189–190). Viven entre **`300` y más de `800` años** y nunca dejan de crecer.
 
 ## Sociedad y biología
 - **Cercanía con El Dragón:** su jerarquía depende de cuántos rasgos dracónicos (cuernos, alas, colas, espinas) desarrolle cada individuo; los de aspecto «lagarto» son menos inteligentes y dominados por los más afines al dragón, pacientes y manipuladores.

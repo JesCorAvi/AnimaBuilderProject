@@ -33,7 +33,7 @@ lot: G3
 | **Thuriz** | Guerra y batalla | Primogénito de Anzus y el más fuerte; hombre colosal con armadura de escamas, hacha y escudo. Señor de guerreros y héroes. |
 | **Fehu** | Prosperidad y fortuna | Esposa de Anzus; mujer con ropajes faustos y cabello dorado invocada en cosechas y negocios. |
 | **Uruz** | Naturaleza salvaje y fieras | Hijo de *Jera* y *Dagaz*, cazador supremo con pieles y arco; compañero habitual de *Thuriz*. |
-| **Kenaz** | Luz | Gemela de *Hagalaz* y esposa de *Thuriz*; armadura de rayos de sol, cabello y piel blancos como la nieve. Ocultistas la vinculan con *C'iel* o *Khitna Misariel Beryl*. |
-| **Raido** | Aventuras y viajes | El más joven, hijo predilecto de *Anzus* y *Fehu*; joven risueño en ropas coloridas. Algunos lo relacionan con *Aerevah Nul Beryl* (*Uriel*). |
+| **Kenaz** | Luz | Gemela de *[[aityr-njordt|Hagalaz]]* y esposa de *Thuriz*; armadura de rayos de sol, cabello y piel blancos como la nieve. Ocultistas la vinculan con *C'iel* o *Khitna Misariel Beryl*. |
+| **Raido** | Aventuras y viajes | El más joven, hijo predilecto de *Anzus* y *Fehu*; joven risueño en ropas coloridas. Algunos lo relacionan con *[[torre-de-los-vientos|Aerevah Nul Beryl]]* (*[[uriel|Uriel]]*). |
 | **Gebo** | Equilibrio | *Dios de la balanza*, hermano mayor de *Anzus*; anciano meditabundo de barba larguísima. |
 | **Wunjo** | Felicidad | Joven pelirroja de ojos grises, la más hermosa de los Aityr; rodeada de pretendientes y amantes sin comprometerse con ninguno. |

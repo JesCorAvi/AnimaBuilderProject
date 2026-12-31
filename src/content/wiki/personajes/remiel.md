@@ -39,7 +39,7 @@ status: revisado
 lot: E6B1
 ---
 
-**Remiel** (*Warlock Nv 16+, ♀*) es una **deidad caída del fuego** que adoptó forma humana de joven rubia con ojos rojos para unirse a **[[la-cofradia|La Cofradía]]** de [[rah-sith|Rah Sith]] (*Gaïa Vol. I*, p. 24). Aunque las crónicas la llaman elemental, en *El Círculo de Bardos* (L5475, L8760) se aclara que **no es un elemental convencional**, sino una **entelequia elemental vinculada a la Guerra y la Destrucción** de un antiguo panteón de origen *Sylvain* (desplazado por el culto mayoritario a las *Beryl*).
+**Remiel** (*Warlock Nv 16+, ♀*) es una **deidad caída del fuego** que adoptó forma humana de joven rubia con ojos rojos para unirse a **[[la-cofradia|La Cofradía]]** de [[rah-sith|Rah Sith]] (*Gaïa Vol. I*, p. 24). Aunque las crónicas la llaman elemental, en *El Círculo de Bardos* (L5475, L8760) se aclara que **no es un elemental convencional**, sino una **entelequia elemental vinculada a la Guerra y la Destrucción** de un antiguo panteón de origen *[[cultura-sylvain|Sylvain]]* (desplazado por el culto mayoritario a las *Beryl*).
 
 ## Guerra de Dios y sacrificio
 
@@ -50,12 +50,12 @@ lot: E6B1
 ## Exilio en Neo Chronia (Gaïa Vol. II, p. 160)
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Atrapada en el Interregno de [[neo-chronia|Neo Chronia]] desde la creación de La Barrera, Remiel vive oculta bajo la identidad de **Lady Rushaldia Salazar**, una excéntrica e influyente noble del primer piso cuya opinión respetan incluso los Ministros. Tras siglos fracasando al intentar cruzar La Barrera por la fuerza para reunirse con Demeter, mantiene laboratorios secretos en las *Tierras Exteriores* investigando con calma cómo salir.
+Atrapada en el [[eurakia-y-los-interregnos|Interregno]] de [[neo-chronia|Neo Chronia]] desde la creación de [[cosmologia-y-la-vigilia|La Barrera]], Remiel vive oculta bajo la identidad de **Lady Rushaldia Salazar**, una excéntrica e influyente noble del primer piso cuya opinión respetan incluso los Ministros. Tras siglos fracasando al intentar cruzar La Barrera por la fuerza para reunirse con Demeter, mantiene laboratorios secretos en las *Tierras Exteriores* investigando con calma cómo salir.
 :::
 
 ## Poder conocido (El Círculo de Bardos, L5475, L8760–L8761)
 
-- **Escala:** *Warlock Nv 16+*, *Gnosis `35–40`*, atributos divinos extraordinarios (aprox. *DES/AGI `18`, POD `20`*), capaz de combatir indistintamente desarmada o con armas de fuego y de servir de *sparring* a *Amaterasu*.
+- **Escala:** *Warlock Nv 16+*, *Gnosis `35–40`*, atributos divinos extraordinarios (aprox. *DES/AGI `18`, POD `20`*), capaz de combatir indistintamente desarmada o con armas de fuego y de servir de *sparring* a *[[amaterasu|Amaterasu]]*.
 - **«El Fuego Original»:** habilidad característica que le permite destruir quemando para luego crear.
 
 Consulta [[la-cofradia|La Cofradía]], [[demeter-stratos|Demeter Stratos]] y [[neo-chronia|Neo Chronia]].

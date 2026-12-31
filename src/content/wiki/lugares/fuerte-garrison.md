@@ -33,5 +33,5 @@ lot: G7C
 El acceso está estrictamente prohibido: quienes rondan sin autorización corren el riesgo de ser acusados de espionaje y encerrados en la prisión del fuerte a la espera de un juicio predecible.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Desde la llegada de Elisabetta al trono se ha avistado allí a miembros de la [[orden-del-cielo|Orden del Cielo]]: en secreto, [[abel|el Imperio]] emplea el fuerte para desarrollar y probar armas experimentales basadas en las **Logias Perdidas**.
+Desde la llegada de Elisabetta al trono se ha avistado allí a miembros de la [[orden-del-cielo|Orden del Cielo]]: en secreto, [[abel|el Imperio]] emplea el fuerte para desarrollar y probar armas experimentales basadas en las **[[logias-perdidas|Logias Perdidas]]**.
 :::

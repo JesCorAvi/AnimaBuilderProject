@@ -31,7 +31,7 @@ El **Palacio Interior** (o **Samarkand**) es una caja [[cultura-devah|devah]] de
 - **Apertura** *(Ritual)*: al presionar ambas puertas laterales, el techo genera un vórtice automático que absorbe a todo el que esté en **`10 metros`** salvo **`FUE` contra `14`** (quien mantiene ambas manos sobre la caja evita ser absorbido).
 - **Palacio:** aposentos cómodos y **comida y bebida ilimitadas**.
 - **Portales:** la única salida es la **puerta principal**, abrible solo con la **contraseña** grabada en la parte inferior de la caja por el propietario actual.
-- **Prisión Mística** *(Noción de Uso 1)*: almacena criaturas atadas hasta **Presencia `180`** (no pueden atravesar la puerta ni con la contraseña, pero sí ser invocadas al exterior).
+- **Prisión Mística** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: almacena criaturas atadas hasta **Presencia `180`** (no pueden atravesar la puerta ni con la contraseña, pero sí ser invocadas al exterior).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Según un mito de Baho, tras una puerta oculta dentro del palacio existe una **segunda dimensión estanca** donde yace un prisionero misterioso: algunos dicen que es el creador de la caja; otros, el propio **rey de los Djinn**, encerrado por los dioses.

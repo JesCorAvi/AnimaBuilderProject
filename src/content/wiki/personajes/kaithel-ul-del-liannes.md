@@ -26,7 +26,7 @@ status: revisado
 lot: G6B
 ---
 
-**Kaithel Ul Del Liannes** (*Explorador Nv 3, ♀ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 76).
+**Kaithel Ul Del Liannes** (*Explorador Nv 3, ♀ [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 76).
 
 Kaithel Ul Del Liannes la alocada hija de la propia Marionneh, sea una de ellos, sólo presagia más dolores de cabeza para sus habitantes.
 

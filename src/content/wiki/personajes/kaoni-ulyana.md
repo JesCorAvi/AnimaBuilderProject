@@ -40,7 +40,7 @@ lot: E6B2
 ## Paradero real y resistencia
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Aunque el pueblo ignora su destino (algunos la suponen en la pirámide de [[khon-thami|Khon Thami]]), Kaoni permanece **oculta en las mazmorras de la fortaleza costera de Goredema**. Dandalion la trata con educación —más como invitada que como prisionera— esperando persuadirla de unir públicamente Kashmir a la Alianza Azur (*Gaïa Vol. I*, p. 211). Mientras tanto, *Laria Bounds* (*Asesina Nv 6, ♀*, de la *Orden del Quinto Cielo*) coordina desde Khon Thami una resistencia clandestina cuyo objetivo último es hallarla y rescatarla.
+Aunque el pueblo ignora su destino (algunos la suponen en la pirámide de [[khon-thami|Khon Thami]]), Kaoni permanece **oculta en las mazmorras de la fortaleza costera de Goredema**. Dandalion la trata con educación —más como invitada que como prisionera— esperando persuadirla de unir públicamente Kashmir a la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] (*Gaïa Vol. I*, p. 211). Mientras tanto, *[[laria-bounds|Laria Bounds]]* (*Asesina Nv 6, ♀*, de la *Orden del Quinto Cielo*) coordina desde Khon Thami una resistencia clandestina cuyo objetivo último es hallarla y rescatarla.
 :::
 
 Consulta [[kashmir|Kashmir]] y [[khon-thami|Khon Thami]].

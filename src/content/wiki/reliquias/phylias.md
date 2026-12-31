@@ -24,7 +24,7 @@ status: revisado
 lot: E5C
 ---
 
-Las **Phylias** son siete lanzas blancas aerodinámicas de triple filo en cruz forjadas en el esplendor del Imperio de **Yehudah** para los **Execrates**, su cuerpo de élite de magos guerreros (*Prometheus Exxet*, p. 77). Las siete sobrevivieron a la caída del imperio y son consideradas por muchos ocultistas la cúspide de la ciencia mágica bélica.
+Las **Phylias** son siete lanzas blancas aerodinámicas de triple filo en cruz forjadas en el esplendor del Imperio de **[[orden-de-yehudah|Yehudah]]** para los **Execrates**, su cuerpo de élite de magos guerreros (*Prometheus Exxet*, p. 77). Las siete sobrevivieron a la caída del imperio y son consideradas por muchos ocultistas la cúspide de la ciencia mágica bélica.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

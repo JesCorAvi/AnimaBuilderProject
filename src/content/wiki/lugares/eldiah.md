@@ -25,7 +25,7 @@ status: revisado
 lot: E6A3
 ---
 
-**Eldiah** (*Ciudad fantasma, sin habitantes*) yace en un profundo valle junto a la *Meseta de Somer* en [[phaion-eien-seimon|Phaion]], con una arquitectura más tradicional y menos oriental que el resto del principado (*Gaïa Vol. I*, p. 160).
+**Eldiah** (*Ciudad fantasma, sin habitantes*) yace en un profundo valle junto a la *[[meseta-de-somer|Meseta de Somer]]* en [[phaion-eien-seimon|Phaion]], con una arquitectura más tradicional y menos oriental que el resto del principado (*Gaïa Vol. I*, p. 160).
 
 ## El ritual fallido (hace once años)
 

@@ -25,7 +25,7 @@ status: revisado
 lot: E6A3
 ---
 
-**Hanamura** (*Ciudad, `8.500+` habitantes*), conocida como **la villa de las flores**, ocupa un valle repleto de cerezos cerca de las *Montañas de Kumoyama* en [[lannet|Lannet]] (*Gaïa Vol. I*, p. 227). Aunque rodeada por tierras *Takashi*, es independiente y pertenece al clan *Haneda*, cuyo cabecilla **Yuichi Haneda** (*Guerrero acróbata Nv 5, ♂*) habita un castillo a tres kilómetros.
+**Hanamura** (*Ciudad, `8.500+` habitantes*), conocida como **la villa de las flores**, ocupa un valle repleto de cerezos cerca de las *Montañas de [[kumoyama|Kumoyama]]* en [[lannet|Lannet]] (*Gaïa Vol. I*, p. 227). Aunque rodeada por tierras *Takashi*, es independiente y pertenece al clan *Haneda*, cuyo cabecilla **[[yuichi-haneda|Yuichi Haneda]]** (*Guerrero acróbata Nv 5, ♂*) habita un castillo a tres kilómetros.
 
 ## Festival de Primavera y criminalidad
 

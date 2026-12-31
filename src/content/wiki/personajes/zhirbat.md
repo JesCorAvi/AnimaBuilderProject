@@ -28,6 +28,6 @@ lot: G6E
 
 **Zhirbat** (*Novel Nv 0, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 216).
 
-Zhirbat es un niño que desde hace años tiene sueños premonitorios. Hace poco soñó que una gruta lateral de la ciudad (podría ser Thirghú o Sherena) se derrumbaba.
+Zhirbat es un niño que desde hace años tiene sueños premonitorios. Hace poco soñó que una gruta lateral de la ciudad (podría ser Thirghú o [[baho|Sherena]]) se derrumbaba.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

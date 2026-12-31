@@ -28,6 +28,6 @@ lot: G6B
 
 **Crystek Baltik** (*Explorador Nv 3, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 56).
 
-Crystek Baltik quien reside junto al príncipe Dorjan Kartarbak (Novel Nv 4, ♂) en la mansión de Nusa, el mayor edificio del principado.
+Crystek Baltik quien reside junto al príncipe [[dorjan-kartarbak|Dorjan Kartarbak]] (Novel Nv 4, ♂) en la mansión de Nusa, el mayor edificio del principado.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

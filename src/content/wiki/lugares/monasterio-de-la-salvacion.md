@@ -26,7 +26,7 @@ status: revisado
 lot: G7E
 ---
 
-El **Monasterio de la Salvación** es un gran monasterio de piedra (**250+ habitantes**) próximo a la **Cordillera de las Eras**, en [[helenia|Helenia]]. Lo mandó erigir [[zhorne-giovanni|Zhorne Giovanni]] en el año **236** tras entrevistarse con **Helena** y aportar recursos imperiales a su reconstrucción regional.
+El **Monasterio de la Salvación** es un gran monasterio de piedra (**250+ habitantes**) próximo a la **[[la-cordillera-de-las-eras|Cordillera de las Eras]]**, en [[helenia|Helenia]]. Lo mandó erigir [[zhorne-giovanni|Zhorne Giovanni]] en el año **236** tras entrevistarse con **Helena** y aportar recursos imperiales a su reconstrucción regional.
 
 ## Función y concesión
 

@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-Las **Haadia** son pulseras chamánicas tradicionales de los Jayán (por su tamaño, los humanos las llevan como colgantes), elaboradas con cristales de poder y plumas bendecidas por tótems tribales (*Prometheus Exxet*, p. 37). Todavía se fabrican en el Nuevo Continente.
+Las **Haadia** son pulseras chamánicas tradicionales de los Jayán (por su tamaño, los humanos las llevan como colgantes), elaboradas con cristales de poder y plumas bendecidas por tótems tribales (*Prometheus Exxet*, p. 37). Todavía se fabrican en el [[eurakia-y-los-interregnos|Nuevo Continente]].
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1+` · **Fábula:** `140 / 180 / 240` · **Sol Negro:** `1.150 MO` (estándar).

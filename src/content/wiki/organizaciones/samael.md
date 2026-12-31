@@ -28,11 +28,11 @@ lot: E3A
 
 ## Origen y naturaleza
 
-Tras la Guerra de Dios, multitud de seres sobrenaturales que permanecieron en Gaïa adoptaron disfraces humanos o aprovecharon su parecido físico para vivir en ciudades. Diezmados por [[la-inquisicion|la Inquisición]] y [[tol-rauko|Tol Rauko]], comprendieron que aislados desaparecerían y formaron **Samael** (*Core Exxet*, pp. 262–263).
+Tras la [[historia-y-cronologia-de-gaia|Guerra de Dios]], multitud de seres sobrenaturales que permanecieron en Gaïa adoptaron disfraces humanos o aprovecharon su parecido físico para vivir en ciudades. Diezmados por [[la-inquisicion|la Inquisición]] y [[tol-rauko|Tol Rauko]], comprendieron que aislados desaparecerían y formaron **Samael** (*Core Exxet*, pp. 262–263).
 
-No existe compañerismo real ni unidad racial: conviven elfos, *Duk'zarist*, *Daimah* y seres tenebrosos como una **red fría de protección mutua**. Por norma se ignoran y apenas saben quiénes son sus compañeros locales. Su prioridad es fomentar el escepticismo humano hacia lo sobrenatural (reduciéndolo a mito o literatura). Si alguien es capturado, intentan liberarlo antes de que delate la red —o **lo eliminan** si rescatarlo resulta imposible.
+No existe compañerismo real ni unidad racial: conviven elfos, *[[cultura-dukzarist|Duk'zarist]]*, *[[cultura-daimah|Daimah]]* y seres tenebrosos como una **red fría de protección mutua**. Por norma se ignoran y apenas saben quiénes son sus compañeros locales. Su prioridad es fomentar el escepticismo humano hacia lo sobrenatural (reduciéndolo a mito o literatura). Si alguien es capturado, intentan liberarlo antes de que delate la red —o **lo eliminan** si rescatarlo resulta imposible.
 
-* **Alcance geográfico:** fuerte en el Viejo Continente y principados apegados a la tradición imperial/eclesiástica; prácticamente innecesaria en los Yermos Gélidos o Tierras Oscuras. Quedan fuera las entidades demasiado poderosas (no temen a humanos) y las que desprecian ocultarse. Ocasionalmente trata con hechiceros y [[sol-negro|Sol Negro]].
+* **Alcance geográfico:** fuerte en el Viejo Continente y principados apegados a la tradición imperial/eclesiástica; prácticamente innecesaria en los Yermos Gélidos o [[moth|Tierras Oscuras]]. Quedan fuera las entidades demasiado poderosas (no temen a humanos) y las que desprecian ocultarse. Ocasionalmente trata con hechiceros y [[sol-negro|Sol Negro]].
 
 ## Estructura: Arcontes, Ángeles Caídos y Las Sombras
 
@@ -45,9 +45,9 @@ No existe compañerismo real ni unidad racial: conviven elfos, *Duk'zarist*, *Da
 :::callout{variant="aviso" title="Solo Director de Juego"}
 • **División estratégica en la cúpula:** conscientes de que no podrán esconderse eternamente, en el último siglo una facción busca preparar a la humanidad para revelarse pacíficamente, mientras otra desea desatar una crisis catastrófica para reclamar un lugar en el mundo entre las ruinas.
 
-• **Infiltración en la Iglesia:** aprovechando el declive imperial, han situado agentes en altos cargos eclesiásticos para sustituir a *Magnus* por un títere que controle la [[la-inquisicion|Inquisición]] y el dogma.
+• **Infiltración en la Iglesia:** aprovechando el declive imperial, han situado agentes en altos cargos eclesiásticos para sustituir a *[[iglesia-de-abel|Magnus]]* por un títere que controle la [[la-inquisicion|Inquisición]] y el dogma.
 
 • **Conspiración extremista (`3` miembros):** sin conocimiento de sus otros nueve hermanos, los tres Ángeles Caídos más radicales utilizan Samael para reunir las llaves que despertarán a **Filisnogos**, criatura capaz de causar estragos masivos a la humanidad.
 
-• **Reagrupamiento racial («La división»):** en las últimas décadas seres afines se concentran fuera del núcleo imperial —*Sylvain*, *Daimah* y seres luminosos en [[gabriel|Gabriel]] y [[helenia|Helenia]]; *Duk'zarist* y seres oscuros en [[alberia|Alberia]]—, elevando tensiones internas mientras los no alineados los ignoran.
+• **Reagrupamiento racial («La división»):** en las últimas décadas seres afines se concentran fuera del núcleo imperial —*[[cultura-sylvain|Sylvain]]*, *Daimah* y seres luminosos en [[gabriel|Gabriel]] y [[helenia|Helenia]]; *Duk'zarist* y seres oscuros en [[alberia|Alberia]]—, elevando tensiones internas mientras los no alineados los ignoran.
 :::

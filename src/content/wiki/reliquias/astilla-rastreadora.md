@@ -27,7 +27,7 @@ status: revisado
 lot: F4C
 ---
 
-La **Astilla Rastreadora** consta de una esquirla de madera y una brújula de dos manecillas empleada originalmente por los Duk'zarist para vigilar cautivos (*Prometheus Exxet*, p. 54).
+La **Astilla Rastreadora** consta de una esquirla de madera y una brújula de dos manecillas empleada originalmente por los [[cultura-dukzarist|Duk'zarist]] para vigilar cautivos (*Prometheus Exxet*, p. 54).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `2.800 MO` (estándar).

@@ -26,7 +26,7 @@ status: revisado
 lot: G6B
 ---
 
-**Shirael Ul Del Travius** (*Ilusionista Nv 4, ♀ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 51).
+**Shirael Ul Del Travius** (*Ilusionista Nv 4, ♀ [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 51).
 
 Shirael Ul Del Travius que emplea el nombre de lady Shirius Trevigne, acaba de ser promocionada por sorpresa al puesto de directora.
 

@@ -37,11 +37,11 @@ lot: E2D
 
 **Dravenor** (bandera: mujer sin rostro con espada ornamentada) abarca medio centenar de islas —más extenso que [[heinlein|Heinlein]] y [[theresia|Theresia]] contando el mar— que antaño fueron el corazón del antiguo Imperio de [[elcia|Elcia]] (*Gaïa Vol. II*, pp. 128–136). De clima tropical lluvioso (hoy helado en las islas terraformadas), llegó a superar `2.000.000` de habitantes antes de que *La Máquina* asimilara la mitad del territorio; hoy sobreviven apenas `500.000+`.
 
-Tras ~50 años de conflicto, el comercio y la economía han desaparecido: toda persona capaz lucha (la esclavitud fue abolida para movilizar hasta al último individuo y seres sobrenaturales proscritos se aliaron al ejército). Los niños entrenan desde pequeños; la deserción se castiga con muerte inmediata (o misiones suicidas de redención). El **Alto Consejo de Guerra** dirige el país de facto bajo la figura simbólica del joven emperador *Vizantin Agni*.
+Tras ~50 años de conflicto, el comercio y la economía han desaparecido: toda persona capaz lucha (la esclavitud fue abolida para movilizar hasta al último individuo y seres sobrenaturales proscritos se aliaron al ejército). Los niños entrenan desde pequeños; la deserción se castiga con muerte inmediata (o misiones suicidas de redención). El **Alto Consejo de Guerra** dirige el país de facto bajo la figura simbólica del joven emperador *[[vizantin-agni|Vizantin Agni]]*.
 
 ## Historia y las tres etapas de la Gran Guerra
 
-1. **Origen e independencia:** tras ~1 siglo aguardando al imperio *Duk'zarist* después de crearse La Barrera, los isleños se rebelaron, ejecutaron a la mayoría de los oscuros y fundaron **Dravenor**.
+1. **Origen e independencia:** tras ~1 siglo aguardando al imperio *[[cultura-dukzarist|Duk'zarist]]* después de crearse [[cosmologia-y-la-vigilia|La Barrera]], los isleños se rebelaron, ejecutaron a la mayoría de los oscuros y fundaron **Dravenor**.
 2. **Primer brote:** siglo y medio después, un sismo despertó larvas en una isla, pero los ejércitos frenaron los primeros tecnócritas sin sospechar lo que dormía bajo tierra.
 3. **Despertar de la Madre (hace ~50 años):** la Madre **Mazikeen** despertó completamente y el gobierno cometió el error fatal de **poner en cuarentena las islas un año** creyendo que era una epidemia.
 4. **La Gran Guerra:**
@@ -51,18 +51,18 @@ Tras ~50 años de conflicto, el comercio y la economía han desaparecido: toda p
 
 ### Unidades especiales de La Máquina en Dravenor
 
-Tras hallar hace tres décadas una **nave de combate de *Sólomon***, *Mazikeen* desarrolló tres modelos nuevos (junto a drones, tecnócritas y portadores):
+Tras hallar hace tres décadas una **nave de combate de *[[solomon|Sólomon]]***, *Mazikeen* desarrolló tres modelos nuevos (junto a drones, tecnócritas y portadores):
 
 * **Arañas de Tierra:** arácnidos de 0,6–1 m armados con sierras/cuchillas, fabricados en masa con carne y sangre fresca.
 * **Colosales:** humanoides de 8–20 m hechos con cientos de cuerpos vivos, exoarmadura y cañones *Legate* potenciados psíquicamente.
-* **Sabuesos:** exploradores lupinos rápidos, regenerativos y con camuflaje termo-óptico, creados a partir de cuerpos *Vetala*.
+* **Sabuesos:** exploradores lupinos rápidos, regenerativos y con camuflaje termo-óptico, creados a partir de cuerpos *[[cultura-vetala|Vetala]]*.
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — La verdad tras la guerra y Donis Krieger**
 
 • **Mazikeen** pudo aniquilar Dravenor en menos de un año. Alarga el conflicto adrede para estudiar patrones, desesperación y tácticas antes de reunirse con las otras **cinco Madres** al cruzar La Barrera; planea cerrar la guerra en 3–4 años.
 
-• **Dr. Donis Krieger (*Mensajero de La Máquina*):** discípulo de *Loctus Khan Schwarzwald* (condiscípulo de [[lucanor-giovanni|Lucanor Giovanni]]), transportado a Dravenor hace 20 años por una *Logia Perdida*. Asimilado como pretoriano único (conserva aspecto humano y gran telequinesis), viajó a Gaïa hace **un año** con larvas para construir una Logia gemela que abra un portal entre ambos mundos. Sin embargo, su **segunda personalidad humana aislada** sigue saboteándolo sutilmente.
+• **Dr. Donis Krieger (*Mensajero de La Máquina*):** discípulo de *[[logias-perdidas|Loctus Khan Schwarzwald]]* (condiscípulo de [[lucanor-giovanni|Lucanor Giovanni]]), transportado a Dravenor hace 20 años por una *Logia Perdida*. Asimilado como pretoriano único (conserva aspecto humano y gran telequinesis), viajó a Gaïa hace **un año** con larvas para construir una Logia gemela que abra un portal entre ambos mundos. Sin embargo, su **segunda personalidad humana aislada** sigue saboteándolo sutilmente.
 :::
 
 ## Geografía y lugares destacados
@@ -80,7 +80,7 @@ Tras hallar hace tres décadas una **nave de combate de *Sólomon***, *Mazikeen*
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Trama *El Arca***
-El Alto Consejo construyó el navío autosuficiente **El Arca** (capacidad ~10.000 personas) y prepara **El Salvador**. *Vicent Metan*, traumatizado y decidido a huir ya, reúne ~1.000 desertores para secuestrar *El Arca* y asesina a opositores (como el veterano *William Thross*, que deja pistas antes de morir).
+El Alto Consejo construyó el navío autosuficiente **El Arca** (capacidad ~10.000 personas) y prepara **[[la-fe-cristiana|El Salvador]]**. *Vicent Metan*, traumatizado y decidido a huir ya, reúne ~1.000 desertores para secuestrar *El Arca* y asesina a opositores (como el veterano *William Thross*, que deja pistas antes de morir).
 :::
 
 ## Datos de creación (Tabla XII y arquetipos)

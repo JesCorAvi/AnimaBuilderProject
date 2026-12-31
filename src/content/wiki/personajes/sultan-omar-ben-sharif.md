@@ -29,11 +29,11 @@ status: revisado
 lot: E6B3
 ---
 
-El **Gran Sultán Omar Ben Sharif** (*Novel Nv 4, ♂*) es la máxima autoridad política y religiosa de [[kushistan|Kushistán]], reverenciado por todos los demás sultanes del país (*Gaïa Vol. I*, pp. 174, 178). Reside en el fastuoso **palacio de Azzaraia** —elaborado en puro marfil y coronado por cúpulas de oro— en la capital de *Karjah*.
+El **Gran Sultán Omar Ben Sharif** (*Novel Nv 4, ♂*) es la máxima autoridad política y religiosa de [[kushistan|Kushistán]], reverenciado por todos los demás sultanes del país (*Gaïa Vol. I*, pp. 174, 178). Reside en el fastuoso **palacio de [[karjah|Azzaraia]]** —elaborado en puro marfil y coronado por cúpulas de oro— en la capital de *Karjah*.
 
 ## Ruptura con el Imperio y tensión con Argos
 
-- **Preparación e independencia:** aprovechando la bonanza comercial con [[gabriel|Gabriel]] y el descenso de la supervisión imperial, reforzó las tropas de Kushistán por encima de lo autorizado por el Alto Senado. Desde que [[eljared-historia|Eljared]] asumió el liderazgo de la Iglesia se preparó para el conflicto y, tras morir el Emperador y formarse la Alianza Azur, declaró el fin de la ocupación imperial (*Gaïa Vol. I*, p. 175).
+- **Preparación e independencia:** aprovechando la bonanza comercial con [[gabriel|Gabriel]] y el descenso de la supervisión imperial, reforzó las tropas de Kushistán por encima de lo autorizado por el [[el-alto-senado-de-abel|Alto Senado]]. Desde que [[eljared-historia|Eljared]] asumió el liderazgo de la Iglesia se preparó para el conflicto y, tras morir el Emperador y formarse la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]], declaró el fin de la ocupación imperial (*Gaïa Vol. I*, p. 175).
 - **Monarca cansado de guerras:** pese a su firmeza, Omar es un hombre mayor y agotado por los conflictos pasados que **desea evitar una guerra con [[argos|Argos]]**. Sin embargo, el odio de muchos sultanes hacia los cristianos y la aparición del radical Iluminado [[jaser-sal-kahlim|Jaser Sal Kahlim]] dificultan cada vez más contener el estallido bélico (*Gaïa Vol. I*, p. 174).
 
 Consulta [[kushistan|Kushistán]] y [[jaser-sal-kahlim|Jaser Sal Kahlim]].

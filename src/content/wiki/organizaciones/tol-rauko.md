@@ -35,7 +35,7 @@ lot: E3A
 
 El primer Emperador, [[zhorne-giovanni|Zhorne Giovanni]], la fundó escandalizado por las atrocidades que su propia [[la-inquisicion|Inquisición]] cometía contra antiguos aliados sobrenaturales, temiendo tanto el olvido total de la historia como el estallido de nuevas guerras místicas. Nombró primer mariscal a **Adam Graft**, quien elevó la orden hasta rivalizar militarmente con [[los-senores-de-la-guerra|los Señores de la Guerra]].
 
-Desligada de toda política salvo la corona imperial (su mariscal tiene asiento en el [[el-alto-senado-de-abel|Alto Senado de Abel]]), hoy la dirige **Malakías Graft**, leal a la Emperatriz pero cauto y con buenas relaciones hacia la Alianza Azur y principados independientes ante la crisis imperial. Para el público incrédulo, parecen simples privilegiados del antiguo Imperio, aunque se les teme por su poderío.
+Desligada de toda política salvo la corona imperial (su mariscal tiene asiento en el [[el-alto-senado-de-abel|Alto Senado de Abel]]), hoy la dirige **Malakías Graft**, leal a la Emperatriz pero cauto y con buenas relaciones hacia la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] y principados independientes ante la crisis imperial. Para el público incrédulo, parecen simples privilegiados del antiguo Imperio, aunque se les teme por su poderío.
 
 ## Organización interna y efectivos
 
@@ -65,5 +65,5 @@ Ubicada en el centro de [[el-mar-interior|el Mar Interior]] sobre un antiguo bal
 * **Orden de Magus:** cooperación encubierta ocasional frente a amenazas ancestrales.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-[[imperium|Imperium]] ejerce su mayor influencia terrestre a través de Tol Rauko, usándola para recoger objetos peligrosos (especialmente llaves naturales de *La Barrera*) y reclutar talento. El propio mariscal **Malakías Graft** colabora abiertamente con ellos sin imaginar la verdadera escala de su poder (*Core Exxet*, pp. 270, 272).
+[[imperium|Imperium]] ejerce su mayor influencia terrestre a través de Tol Rauko, usándola para recoger objetos peligrosos (especialmente llaves naturales de *[[cosmologia-y-la-vigilia|La Barrera]]*) y reclutar talento. El propio mariscal **Malakías Graft** colabora abiertamente con ellos sin imaginar la verdadera escala de su poder (*Core Exxet*, pp. 270, 272).
 :::

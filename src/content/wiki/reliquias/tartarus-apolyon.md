@@ -39,7 +39,7 @@ Irreverente, irónica y macabra, trata a todos de «niño» o «chaval», ama ma
 - **Calidad:** **calidad `+20`**, daña cualquier clase de ser.
 - **Sentiente:** **`INT 12`**, habla todos los idiomas, ve lo sobrenatural y posee **`240` en Ocultismo**.
 - **Portadora de Muerte:** todo crítico de resultado final **`≥ 50`** mata al instante (ignorado por **`Gnosis 40+`**).
-- **Innegable:** ignora protecciones mágicas, de Ki o psíquicas (regeneración, resistencias extra, armaduras místicas —no escudos—) salvo las de Nivel `4+`, **Alta Magia** o **Técnicas Nivel `3`**.
+- **Innegable:** ignora protecciones mágicas, de Ki o psíquicas (regeneración, resistencias extra, armaduras místicas —no escudos—) salvo las de Nivel `4+`, **[[alta-magia-rituales-y-grimorios|Alta Magia]]** o **Técnicas Nivel `3`**.
 - **Espectral:** se vuelve espectral junto a su portador espiritual, imparable por armas mundanas.
 - **Aura de Muerte:** tras dañar a un blanco, mientras siga a menos de **`50 m`** debe superar **`RM 180`** cada turno o perder **`10 PV`**.
 

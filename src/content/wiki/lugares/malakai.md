@@ -29,6 +29,6 @@ lot: G7E
 
 ## Comercio y presencia templaria
 
-Emplazada en el centro de las **Llanuras de Fuchs**, controla la mayoría de transacciones y envíos hacia la **Alianza Azur** y [[abel|el Imperio]], cuya coexistencia en sus calles ha desencadenado más de un enfrentamiento grave.
+Emplazada en el centro de las **Llanuras de Fuchs**, controla la mayoría de transacciones y envíos hacia la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]** y [[abel|el Imperio]], cuya coexistencia en sus calles ha desencadenado más de un enfrentamiento grave.
 
 Alberga además una pequeña fortaleza de [[tol-rauko|Tol Rauko]] —la única en [[lucrecio|Lucrecio]]—, gesto con el que [[lucanor-giovanni|Lucanor]] busca mantener buenas relaciones con los templarios.

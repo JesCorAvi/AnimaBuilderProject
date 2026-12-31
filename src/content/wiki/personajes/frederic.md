@@ -41,8 +41,8 @@ lot: E6B1
 
 ## Conspiraciones y apoyos
 
-- **Pacto con [[matthew-gaul|Matthew Gaul]]:** además de los nobles sobornados o amenazados, Frederic se alió en secreto con [[alianza-azur-y-naciones-del-viejo-continente|la Alianza Azur]], jurándole lealtad si obtiene el poder. Gaul le cedió agentes y asesinos sobrenaturales; si fallan las vías políticas, Frederic planea **asesinar a Marina y culpar a Karlson** (a quien no quiere matar). Sin saberlo, sus planes chocan con una escuadra de [[los-cuervos-de-wissenschaft|Cuervos de Wissenschaft]] que protegen a Marina por capricho de *Lucanor*.
-- **Secuestro en [[valle-de-ospren|Ospren]]:** mantiene el apoyo incondicional del duque *Kelton Smilhaussen* porque ha **secuestrado a su única hija** y amenaza con matarla si no colabora (*Gaïa Vol. I*, p. 75).
+- **Pacto con [[matthew-gaul|Matthew Gaul]]:** además de los nobles sobornados o amenazados, Frederic se alió en secreto con [[alianza-azur-y-naciones-del-viejo-continente|la Alianza Azur]], jurándole lealtad si obtiene el poder. Gaul le cedió agentes y asesinos sobrenaturales; si fallan las vías políticas, Frederic planea **asesinar a Marina y culpar a Karlson** (a quien no quiere matar). Sin saberlo, sus planes chocan con una escuadra de [[los-cuervos-de-wissenschaft|Cuervos de Wissenschaft]] que protegen a Marina por capricho de *[[lucanor-giovanni|Lucanor]]*.
+- **Secuestro en [[valle-de-ospren|Ospren]]:** mantiene el apoyo incondicional del duque *[[kelton-smilhaussen|Kelton Smilhaussen]]* porque ha **secuestrado a su única hija** y amenaza con matarla si no colabora (*Gaïa Vol. I*, p. 75).
 - **El torneo:** propuso públicamente que los tres hermanos decidan el cargo de virrey en el gran torneo anual de Galgados (admitiendo campeones, aunque él pretende combatir en persona; *Gaïa Vol. I*, p. 76).
 
 Consulta [[galgados|Galgados]] y [[matthew-gaul|Matthew Gaul]].

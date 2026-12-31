@@ -27,11 +27,11 @@ status: revisado
 lot: F4A
 ---
 
-El **Devorador Sobrenatural** es un pendiente de plata en forma de mandíbula que encierra una esfera de cristal azulado, probablemente forjado en Graven (Moth) con materiales del mundo real y de La Vigilia (*Prometheus Exxet*, p. 39).
+El **Devorador Sobrenatural** es un pendiente de plata en forma de mandíbula que encierra una esfera de cristal azulado, probablemente forjado en Graven (Moth) con materiales del mundo real y de [[cosmologia-y-la-vigilia|La Vigilia]] (*Prometheus Exxet*, p. 39).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2+` · **Fábula:** `180 / 240 / 280` · **Sol Negro:** `15.000 MO` (`A`, misión).
-- **Devorador de Magia:** tras llevarlo puesto un día entero, cada ataque físico o mágico del portador drena al rival **Zeón igual a la mitad del daño infligido** (tope **`250 Zeón/turno`**; no baja el Zeón rival de `10` ni afecta a criaturas con *Acumulación de Daño*).
+- **Devorador de Magia:** tras llevarlo puesto un día entero, cada ataque físico o mágico del portador drena al rival **Zeón igual a la mitad del daño infligido** (tope **`250 Zeón/turno`**; no baja el Zeón rival de `10` ni afecta a criaturas con *[[acumulacion-de-dano|Acumulación de Daño]]*).
 - **Mantenimiento:** absorbe **`40 Zeón diarios`** del portador como un conjuro mantenido.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

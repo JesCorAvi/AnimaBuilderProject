@@ -57,7 +57,7 @@ lot: R1
 
 ## Reglas generales de los Legados de Sangre
 
-- **Acceso:** disponibles para humanos, *Sylvain*, *Daimah*, *Duk'zarist* y demás razas jugables en creación de personaje (ver [[ventajas-desventajas-y-legados|Ventajas y Desventajas]]).
+- **Acceso:** disponibles para humanos, *[[cultura-sylvain|Sylvain]]*, *[[cultura-daimah|Daimah]]*, *[[cultura-dukzarist|Duk'zarist]]* y demás razas jugables en creación de personaje (ver [[ventajas-desventajas-y-legados|Ventajas y Desventajas]]).
 - **Modificador de nivel:** poseer uno o más Legados añade un **`+1`** al modificador de nivel para calcular [[experiencia-y-subida-de-nivel|PX]].
 - **Sin Liberalización:** salvo con *Sangre Latente*, no se permite gastar *Liberalización de PC* tras la creación para adquirir Legados.
 
@@ -67,7 +67,7 @@ Las ventajas generales son **Afinidad Elemental** (mitad de daño elemental, `+2
 
 | Legado | Elemento | Rasgos específicos |
 | --- | --- | --- |
-| **Kagutsuchi** | Fuego | Afinidad + Empatía (Fuego). |
+| **[[compendio-de-grandes-bestias-y-aeones|Kagutsuchi]]** | Fuego | Afinidad + Empatía (Fuego). |
 | **Boreas** | Aire | Afinidad + Empatía (Aire). |
 | **Niflheim** | Frío | Afinidad (Frío) + *Control del Frío* (`-5` a `-10 °C` en `20 m`) + *Sentir alteraciones ambientales* (`50 m` tras `3–4` asaltos; seres vivos resisten con `RF 100`). |
 | **Rudraksha** | Electricidad | Afinidad (Electricidad) + *Lazo con las Tormentas* (presentir tormentas con `12 h`, `+1` a `DES`, `AGI`, `FUE` o `POD` bajo tormenta). |
@@ -82,9 +82,9 @@ Las ventajas generales son **Afinidad Elemental** (mitad de daño elemental, `+2
 | --- | --- | --- |
 | **Ojos de la Muerte** *(Ayin Apholion)* | `2` | Ignora *Barrera de Daño*, **`+5` rotura**, **crítico automático** con todo ataque (apuntar `-10` → `+40` crítico; con *Acumulación de daño* todo el cuerpo es vulnerable); ve seres invisibles/espirituales con ceguera parcial (ilusiones siguen engañando); daña inmunidades salvo Gnosis inalcanzable. Requiere vista. |
 | **Ojos del Alma** | `1` | Sustituye *Advertir/Buscar* visuales por *Detección del Ki*; ve seres invisibles con energía espiritual; inmune a deslumbramiento y oscuridad natural. Exige *Erudición* (Ki) para pleno uso. |
-| **Legado de la Luna** *(Tsukiyomi)* | `1` | Solo de noche (salvo eclipse): Luna Llena **`+5 TA`**, Menguante **`+10 TA`**, Creciente **`+15 TA`**, Luna Nueva **`+20 TA`, Inhumano, `+2` Regen.**, Eclipse **`+30 TA`, Zen, `+8` Regen.** |
+| **Legado de la Luna** *([[shukyokami|Tsukiyomi]])* | `1` | Solo de noche (salvo eclipse): Luna Llena **`+5 TA`**, Menguante **`+10 TA`**, Creciente **`+15 TA`**, Luna Nueva **`+20 TA`, Inhumano, `+2` Regen.**, Eclipse **`+30 TA`, Zen, `+8` Regen.** |
 | **Sangre de Uroboros** | `1` | Obtiene *Sorpresa* superando al rival por **`100`** en lugar de `150`; retirarse del combate no sufre penalizador de *Flanco* en defensa. |
-| **Grandes Bestias** | `1 / 2 / 3` | **`40` / `80` / `120 PD`** de Poderes de Criatura (como `Gnosis 5`, sin Habilidades Esenciales y sin subir el Nivel). Requisito de *Eliodón*. |
+| **Grandes Bestias** | `1 / 2 / 3` | **`40` / `80` / `120 PD`** de Poderes de Criatura (como `Gnosis 5`, sin [[poderes-y-capacidades-de-monstruo|Habilidades Esenciales]] y sin subir el Nivel). Requisito de *Eliodón*. |
 | **Ojos del Destino** | `2` | Bono de combate personal (`1 Ki/asalto`, Tabla 20; nulo contra magia/psíquicos salvo *Ver lo Sobrenatural*). Se pierde si el rival cambia de estilo o sube de nivel su `HA/HD`. Además, *Imitación de Técnicas* descuenta **`15 / 25 / 40 CM`** (en vez de `10/20/30`). |
 | **Sangre Eterna** | `1` | Sin puntos vulnerables (inmune a muerte automática por crítico); muere a `-20 × CON` (penalizador = PV neg.) o **`+80 RF`** con *Entre la Vida y la Muerte*; **`+40`** a Resistencias contra muerte automática. Requisito de *Haima*. |
 | **Sangre de Orochi** | `1` | *Sangre de la Violencia* (`1` turno pasivo): **`+20 HA/HD/Turno`, `+1` Acum. Ki, `+20 ACT`**, pierde **`2 PV/asalto`** (*Sacrificio*). Control `VOL` (`-3` si activa) ante trauma, crítico o igual linaje: si falla (*Ira desencadenada*), **`+30`**, **`+2` Acum.**, estado *Ira* y **`5 PV/asalto`**. A `0 PV`, cae en *Entre la vida y la muerte* al fallar `VOL` o no quedar nadie vivo. |
@@ -94,12 +94,12 @@ Las ventajas generales son **Afinidad Elemental** (mitad de daño elemental, `+2
 | **Sangre de los Muertos** | `1` | Anima cadáveres intactos (`< 1 min`) sacrificando PV + **`Ki = PV/5`**: la marioneta gana **`4 × PV`** (tope sus PV en vida), usa habilidad de combate del dueño y Tabla 21, perdiendo **`5 PV/hora`** (a `0` no vuelve a levantarse). Sin puntos vulnerables ni dolor; puede ejecutar Técnicas del creador con su Ki. |
 | **Kami: Genus Loci** | `1` | Da acceso a *Inhumanidad*. En terreno afín: **`+1`** atributos físicos y Acumulaciones Ki (`+15 ACT` con Don). En el dominio original en Varja: **`+2`** (`+30 ACT`). |
 | **Kami: Señor de la Guerra** | `1` | Da acceso a *Inhumanidad*. Con el tipo de arma vinculada (`1 Ki/asalto`): **`+5` calidad** (máx. `+25`), daña energía (*Extensión del aura*) y **`+1`** a una Acumulación de Ki. |
-| **Sangre de El Dragón** | `1` | Rasgo narrativo requerido para acceder a los *Sellos del Dragón* (ver [[ars-magnus|Ars Magnus]]). |
+| **Sangre de El Dragón** | `1` | Rasgo narrativo requerido para acceder a los *[[sellos-del-dragon|Sellos del Dragón]]* (ver [[ars-magnus|Ars Magnus]]). |
 | **Sangre Latente** | `1` | Permite gastar el bono `+1` a característica de niveles pares como si fuera `1 PC` para despertar nuevos Legados. |
 
 ## Ventaja relacionada: Sangre Antigua (Gaïa Vol. I, p. 284)
 
-No es un Legado de *Dominus Exxet*, sino una ventaja de trasfondo de **`2 PC`**: identifica a descendientes de los `284` senadores de *Sólomon* capaces de conectar intuitivamente con máquinas y **Logias Perdidas** originales (sin efecto alguno sobre derivados fabricados por *Wissenschaft*). Sus efectos son estrictamente interpretativos.
+No es un Legado de *Dominus Exxet*, sino una ventaja de trasfondo de **`2 PC`**: identifica a descendientes de los `284` senadores de *[[solomon|Sólomon]]* capaces de conectar intuitivamente con máquinas y **[[logias-perdidas|Logias Perdidas]]** originales (sin efecto alguno sobre derivados fabricados por *Wissenschaft*). Sus efectos son estrictamente interpretativos.
 
 :::author-faq{id="faq-leg-lim-sidhe"}:::
 

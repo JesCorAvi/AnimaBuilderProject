@@ -31,11 +31,11 @@ lot: E5F2
 - **El centro:** escaparate del lujo y la ostentación que definen a la alta sociedad gabrielense, lleno de jardines, palacetes y monumentos. Destacan:
   - **Torre del Reloj:** edificio de **`30` pisos** decorado con gárgolas y ángeles, coronado por el **reloj de engranajes más grande del mundo**.
   - **Gran Capitolio:** sede donde los nobles burgueses del consejo debaten las decisiones clave y supervisan al Archicanciller.
-- **Puertos:** kilómetros de muelles equipados con todas las modernidades imaginables, capaces de abrigar a miles de buques (los locales aseguran que podrían acoger a toda la flota mercante del Mar Interior). Los mejores fondeaderos son **privados**, pertenecientes a grandes familias burguesas y sus flotas.
+- **Puertos:** kilómetros de muelles equipados con todas las modernidades imaginables, capaces de abrigar a miles de buques (los locales aseguran que podrían acoger a toda la flota mercante del [[el-mar-interior|Mar Interior]]). Los mejores fondeaderos son **privados**, pertenecientes a grandes familias burguesas y sus flotas.
 - **Barrios de Lorne:** inmensos suburbios miserables donde se hacinan los pobres entre suciedad, barro y pestilencia; su contraste con el centro resulta casi irreconocible.
 
 ## Gobierno e intrigas
-Chaville es el hogar del Archicanciller **[[joshua-fardelys|Joshua Fardelys]]** y de su hermana **Alystaire**, que gobiernan desde un enorme palacio. El título de **Canciller** lo ostenta actualmente el archiduque **Beauregard Poubel** (*Novel Nv 3, ♂*), amigo y hombre de confianza de Joshua.
+Chaville es el hogar del Archicanciller **[[joshua-fardelys|Joshua Fardelys]]** y de su hermana **[[alystaire-fardelys|Alystaire]]**, que gobiernan desde un enorme palacio. El título de **Canciller** lo ostenta actualmente el archiduque **[[beauregard-poubel|Beauregard Poubel]]** (*Novel Nv 3, ♂*), amigo y hombre de confianza de Joshua.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 El canciller **Beauregard Poubel** está perdidamente enamorado de **Alystaire**, quien se sirve de esos sentimientos para **controlarlo en secreto** y manipular buena parte de las decisiones de Chaville (*Gaïa Vol. I*, p. 149).

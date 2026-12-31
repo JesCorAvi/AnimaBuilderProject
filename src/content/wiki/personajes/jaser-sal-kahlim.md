@@ -40,12 +40,12 @@ lot: E6B3
 ## Predicación en Garmeh
 
 - **Revelación de *Kalih Yareht*:** asegura haber recibido su revelación del propio *Kalih Yareht* (señor de la guerra y de la venganza) y proclama que *Jihamath* destina a [[kushistan|Kushistán]] a sustituir a la «caída Abel» como nueva luz del mundo.
-- **División y peregrinaciones:** la mitad de la sociedad lo considera un farsante o fanático, pero miles de peregrinos acuden a *Garmeh* dispuestos a una guerra santa. El sultán *Hakim* aprovecha de momento la riqueza que traen los viajeros, aunque duda de poder controlarlo mucho tiempo —lo que inquieta también al Gran Sultán [[sultan-omar-ben-sharif|Omar Ben Sharif]]—.
+- **División y peregrinaciones:** la mitad de la sociedad lo considera un farsante o fanático, pero miles de peregrinos acuden a *[[garmeh-farath|Garmeh]]* dispuestos a una guerra santa. El sultán *Hakim* aprovecha de momento la riqueza que traen los viajeros, aunque duda de poder controlarlo mucho tiempo —lo que inquieta también al Gran Sultán [[sultan-omar-ben-sharif|Omar Ben Sharif]]—.
 
 ## Plan secreto: El Cuerno de Gurmah-Gharus
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Aunque ignora si es real, Jaser intenta hacerse en secreto con **El Cuerno** capaz de despertar a **Gurmah-Gharus** y atraerlo sin otorgar control sobre la bestia; planea llevarlo ocultamente hasta [[argos|Argos]] y hacerlo sonar allí para desatar inevitablemente la guerra santa entre ambos principados (*Bestiario*, p. 88; *Los que Caminaron con Nosotros*, p. 75).
+Aunque ignora si es real, Jaser intenta hacerse en secreto con **El Cuerno** capaz de despertar a **[[salazar|Gurmah-Gharus]]** y atraerlo sin otorgar control sobre la bestia; planea llevarlo ocultamente hasta [[argos|Argos]] y hacerlo sonar allí para desatar inevitablemente la guerra santa entre ambos principados (*Bestiario*, p. 88; *Los que Caminaron con Nosotros*, p. 75).
 :::
 
 Consulta [[fe-enneath|La Fe Enneath]], [[kushistan|Kushistán]] y [[sultan-omar-ben-sharif|Sultán Omar Ben Sharif]].

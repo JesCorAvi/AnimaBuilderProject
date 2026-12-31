@@ -29,7 +29,7 @@ lot: G7C
 
 ## El encargo de Rutger
 
-En un puerto o comunidad costera, un marino llamado **Rutger** (*Explorador Nv 1, ♂*) busca reclutar voluntarios para rescatar a la tripulación y la carga del carguero *Albatros*. Relata que, al cruzar el **Archipiélago de Hild**, una calma de vientos detuvo el navío hasta que quedó apresado por el hielo en pocos días. Rutger logró regresar con grandes penalidades para organizar una caravana de rescate.
+En un puerto o comunidad costera, un marino llamado **[[rutger|Rutger]]** (*Explorador Nv 1, ♂*) busca reclutar voluntarios para rescatar a la tripulación y la carga del carguero *Albatros*. Relata que, al cruzar el **[[archipielago-de-hild|Archipiélago de Hild]]**, una calma de vientos detuvo el navío hasta que quedó apresado por el hielo en pocos días. Rutger logró regresar con grandes penalidades para organizar una caravana de rescate.
 
 ## Lo sucedido a bordo
 

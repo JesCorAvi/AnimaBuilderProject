@@ -28,6 +28,6 @@ lot: G6F
 
 **Alto Árbitro Shaer** (*Guerrero Nv 8, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 72).
 
-Con la actual separación de Elcia del Sacro Santo trono el problema de Deinmencot ha resurgido y el Regente de las Penas solicitó oficialmente al Señor de la Guerra Mijhail Mashen'ka que entregara la…
+Con la actual separación de [[elcia|Elcia]] del Sacro Santo trono el problema de Deinmencot ha resurgido y el Regente de las Penas solicitó oficialmente al Señor de la Guerra [[mijhail|Mijhail]] Mashen'ka que entregara la…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

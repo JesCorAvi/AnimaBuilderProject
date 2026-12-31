@@ -28,6 +28,6 @@ lot: G6B
 
 **Gizella** (*Hechicero Mentalista Nv 5, ♂ e Ilusionista Nv 6, ♀ respectivamente*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 88).
 
-Gizella quienes se vieron obligados a escapar apresuradamente del Castillo de Odessa al ser acusados de alta traición, se encuentran en la actualidad bajo la protección de la Alianza Azur en Bellafonte. Ambos,
+Gizella quienes se vieron obligados a escapar apresuradamente del [[castillo-de-odessa|Castillo de Odessa]] al ser acusados de alta traición, se encuentran en la actualidad bajo la protección de la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] en Bellafonte. Ambos,
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -33,7 +33,7 @@ lot: E6B2
 
 ## La posesión en Sharanya
 
-- **Hastío y despertar:** su talento se convirtió en maldición al dejar de hallar rivales dignos entre la fauna. Durante una sanguinaria cacería en la *Cordillera de Sharanya*, tras abatir a tres leones, despertó accidentalmente a un **espíritu de las bestias** que vio en él un alma gemela.
+- **Hastío y despertar:** su talento se convirtió en maldición al dejar de hallar rivales dignos entre la fauna. Durante una sanguinaria cacería en la *Cordillera de [[cordillera-de-sharanya|Sharanya]]*, tras abatir a tres leones, despertó accidentalmente a un **espíritu de las bestias** que vio en él un alma gemela.
 - **Cazador de hombres:** el espíritu se introdujo en su interior y lo sedujo hacia una nueva clase de presa. Ahora Gunju recorre la sabana detectando instintivamente a humanos excepcionales; nunca ataca de frente, sino que los acosa metódicamente hasta llevarlos al límite de la desesperación para saborear la cacería.
 
 Consulta [[kashmir|Kashmir]].

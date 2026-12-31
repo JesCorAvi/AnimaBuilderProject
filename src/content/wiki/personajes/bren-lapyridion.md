@@ -28,6 +28,6 @@ lot: G6E
 
 **Bren Lapyridion** (*Mentalista Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 243).
 
-Bren Lapyridion un agente de Alystaire Fardelys que lleva tiempo en la isla patrocinando a corsarios para que ataquen las costas imperiales.
+Bren Lapyridion un agente de [[alystaire-fardelys|Alystaire Fardelys]] que lleva tiempo en la isla patrocinando a corsarios para que ataquen las costas imperiales.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

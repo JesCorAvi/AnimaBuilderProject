@@ -26,6 +26,6 @@ lot: G7E
 
 **Lago verde** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 86).
 
-Este extraño sitio es uno de los parajes más representativos de Kanon, un lugar de obligatoria visita para los que quieran disfrutar de un hermoso paisaje.
+Este extraño sitio es uno de los parajes más representativos de [[kanon|Kanon]], un lugar de obligatoria visita para los que quieran disfrutar de un hermoso paisaje.
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

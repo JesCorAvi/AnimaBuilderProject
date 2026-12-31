@@ -37,11 +37,11 @@ Gilgamesh es en realidad uno de los **Pilares de Almas** creados por [[imperium|
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `4+` *(potencialmente `5`)* · **Fábula:** `320 / 440 / 560`.
-- **Calidad y Ligada a Mortales:** **calidad `+20`** (sumable también a **`PM` y Proyección Psíquica**). Solo usable por **criaturas naturales** usando siempre su **`POD` original sin modificadores**.
+- **Calidad y Ligada a Mortales:** **calidad `+20`** (sumable también a **`PM` y [[uso-y-proyeccion-psiquica|Proyección Psíquica]]**). Solo usable por **criaturas naturales** usando siempre su **`POD` original sin modificadores**.
 - **Potenciador Mágico** *(Noción 3)*: **`+20` al `ACT`** (ampliable a **`+40`** gastando `50 Zeón/turno`).
 - **Namenoth** *(Noción 4)*: con **`POD` contra `16`**, durante **`3 min`** afecta en `100 m + 100 m/punto` (y a cualquiera que lo ataque) a Seres Entre Mundos y Espíritus con `POD ≤` al del portador: **`-60 ACT`**, **`-100 Pot. Psi.`**, **`-2 acum. Ki`**, **`-40` toda acción** contra el portador, **`+40` Resistencias** y **mitad de daño** (probablemente inútil contra `Gnosis 45+`). Fallar bloquea poderes sobrenaturales tantos **días** como el fracaso.
 - **Anulación Arcana:** cancela invocaciones ofensivas con **`POD`** y gasto de Zeón (`Dif. ≤ 240`: `POD 14 / 50 Zeón`; `≤ 320`: `POD 16 / 100`; `≤ 440`: `POD 18 / 200`).
 - **Comunión de Almas** *(Noción 4)*: con **`POD` contra `12`** (`+1`/asalto mantenido sin pasar 1 h), suma **`2 × bono POD`** a toda tirada; fallar cuesta **`-1 CON` irreversible**.
-- **Pilar Tecnomágico** *(Ritual arcano)*: toma el control de cualquier maquinaria inactiva de las Logias Perdidas (requiere conocimientos tecnomágicos para uso pleno).
+- **Pilar Tecnomágico** *(Ritual arcano)*: toma el control de cualquier maquinaria inactiva de las [[logias-perdidas|Logias Perdidas]] (requiere conocimientos tecnomágicos para uso pleno).
 
 Véase [[el-ojo-de-dios|El Ojo de Dios]] y [[combate-con-artefactos-y-tecnomagia|Tecnomagia]].

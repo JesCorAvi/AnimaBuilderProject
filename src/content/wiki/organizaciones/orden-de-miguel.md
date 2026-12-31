@@ -36,4 +36,4 @@ Sus miembros juran defender los máximos ideales de **honor y justicia** en todo
 
 ## Reliquias vinculadas
 
-- **Sacramentum:** de las tres armaduras sagradas *Sacramentum* existentes (dos armaduras de placas `Calidad +10` y una semicompleta `Calidad +10`, sobrenaturales y ornamentadas con grabados), una obra en poder del **líder de la Orden de Miguel** y otra pertenece a los *Caballeros de Santa Helena*; el paradero de la tercera se desconoce (*Prometheus Exxet*, p. 58).
+- **Sacramentum:** de las tres armaduras sagradas *[[sacramentum|Sacramentum]]* existentes (dos armaduras de placas `Calidad +10` y una semicompleta `Calidad +10`, sobrenaturales y ornamentadas con grabados), una obra en poder del **líder de la Orden de Miguel** y otra pertenece a los *Caballeros de Santa Helena*; el paradero de la tercera se desconoce (*Prometheus Exxet*, p. 58).

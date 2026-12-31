@@ -84,7 +84,7 @@ Los **Nephilim** no recuerdan sus vidas pasadas ni forman sociedades propias: na
 
 - **Cómo funciona el modificador:** esos niveles virtuales no otorgan PV, PD, Presencia ni bonos de categoría. Un personaje de nivel `1` con modificador **`+2`** arranca con **`225 PX`** (el umbral de nivel `3` en la Tabla 6), por lo que requiere **`375 PX`** para subir a nivel `2`, **`550 PX`** para nivel `3` y así sucesivamente (*Los que Caminaron con Nosotros*, p. 166).
 - **Legados de Sangre:** añadir uno o más [[legados-de-sangre|Legados de Sangre]] suma **`+1`** adicional al modificador de nivel (un solo `+1` total, independientemente de cuántos Legados se elijan).
-- **Razas perdidas ampliadas:** los detalles mecánicos completos de **Devah**, **Vetala** (incluyendo *Vrykolakas* y sus Nephilim) y **Tuan Dalyr** figuran en [[razas-perdidas-devah-vetala-tuan-dalyr|Razas Perdidas: Devah, Vetala y Tuan Dalyr]].
+- **Razas perdidas ampliadas:** los detalles mecánicos completos de **Devah**, **[[cultura-vetala|Vetala]]** (incluyendo *Vrykolakas* y sus Nephilim) y **[[alberia|Tuan Dalyr]]** figuran en [[razas-perdidas-devah-vetala-tuan-dalyr|Razas Perdidas: Devah, Vetala y Tuan Dalyr]].
 
 Para reglas de *Sentidos Agudos* y compatibilidad con [[ventajas-desventajas-y-legados|Ventajas, Desventajas y Legados]], verifica siempre la suma de bonificadores en [[caracteristicas-y-resistencias|Características, Presencia y Resistencias]].
 

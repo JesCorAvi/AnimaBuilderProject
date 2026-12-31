@@ -26,8 +26,8 @@ status: revisado
 lot: G6F
 ---
 
-**Euphrosyne** (*Warlock Nv 10, ♂ Duk'zarist*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 123).
+**Euphrosyne** (*Warlock Nv 10, ♂ [[cultura-dukzarist|Duk'zarist]]*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 123).
 
-Euphrosyne un general de los tiempos de la Guerra de Dios que la mayoría de habitantes de Heinlein consideran el individuo más poderoso del interregno.
+Euphrosyne un general de los tiempos de la [[historia-y-cronologia-de-gaia|Guerra de Dios]] que la mayoría de habitantes de Heinlein consideran el individuo más poderoso del interregno.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -26,7 +26,7 @@ status: revisado
 lot: G6D
 ---
 
-**Keenan Dogmus** (*Warlock Nv 7, ♂, Duk'zarist*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 180).
+**Keenan Dogmus** (*Warlock Nv 7, ♂, [[cultura-dukzarist|Duk'zarist]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 180).
 
 Keenan Dogmus que a pesar de sus muchas diferencias trabajan conjuntamente contra Ikram, aunque de momento no parece que tengan oportunidades de ganar.
 

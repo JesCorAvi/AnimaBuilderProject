@@ -40,7 +40,7 @@ lot: E6B3
 - **Llamado en sueños:** al penetrar en la jungla sufrirá sueños recurrentes con una sensual mujer de piel negra como el alquitrán, siguiendo instintivamente el llamado hasta las ruinas donde reposa **Yaldabaoth Veda** (*La Niña del Vacío*).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Sin que él mismo lo sepa, por las venas de Santos corre la sangre de una familia vinculada a **Edamiel**. Tanto *Gaïa Vol. I* (p. 198) como *El Círculo de Bardos* (L9076) confirman que, si logra llegar hasta Veda, su sola presencia podría **despertarla involuntariamente** y desencadenar una catástrofe de proporciones colosales.
+Sin que él mismo lo sepa, por las venas de Santos corre la sangre de una familia vinculada a **[[edamiel|Edamiel]]**. Tanto *Gaïa Vol. I* (p. 198) como *El Círculo de Bardos* (L9076) confirman que, si logra llegar hasta Veda, su sola presencia podría **despertarla involuntariamente** y desencadenar una catástrofe de proporciones colosales.
 :::
 
 Consulta [[nanwe|Nanwe]] y [[magburaka|Magburaka]].

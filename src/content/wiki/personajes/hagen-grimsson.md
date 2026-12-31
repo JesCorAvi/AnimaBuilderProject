@@ -28,6 +28,6 @@ lot: G6C
 
 **Hagen Grimsson** (*Guerrero Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 120).
 
-Rey de Haufman, gobierna sus dominios desde el Castillo de Ragnhildur, una construcción parcialmente encastrada en la montaña que conecta, según se dice, con decenas de grutas que descienden hasta las…
+Rey de Haufman, gobierna sus dominios desde el [[hildestheinn|Castillo de Ragnhildur]], una construcción parcialmente encastrada en la montaña que conecta, según se dice, con decenas de grutas que descienden hasta las…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

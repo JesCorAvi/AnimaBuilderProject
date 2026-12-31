@@ -25,7 +25,7 @@ status: revisado
 lot: G7E
 ---
 
-Las **Lagunas de Merle** ocupan una extensa depresión conocida como el **Bajío de Merle**, al sur de [[ascani|Ascani]] y de los Llanos Santos, en [[bellafonte|Bellafonte]].
+Las **Lagunas de Merle** ocupan una extensa depresión conocida como el **Bajío de Merle**, al sur de [[ascani|Ascani]] y de los [[llanos-santos|Llanos Santos]], en [[bellafonte|Bellafonte]].
 
 ## Hidrología y pronóstico climático
 

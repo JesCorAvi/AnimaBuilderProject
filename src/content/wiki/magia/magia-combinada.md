@@ -42,7 +42,7 @@ lot: R6
 
 ## Requisitos y resolución del círculo mágico
 
-Esta esfera de la rama *Potestas Archanum* (ver [[metamagia-y-esferas|Metamagia y Esferas]]) permite fusionar la energía mística de dos o más hechiceros en un único sortilegio masivo:
+Esta esfera de la rama *Potestas [[logias-perdidas|Archanum]]* (ver [[metamagia-y-esferas|Metamagia y Esferas]]) permite fusionar la energía mística de dos o más hechiceros en un único sortilegio masivo:
 
 - **Proximidad y conocimiento:** todos deben estar cerca y conocer el conjuro que se lanza.
 - **Aporte mínimo:** cada participante debe acumular al menos **la mitad del coste en Grado Base** (quien no alcance ese mínimo no logra enlazar su Zeón al conjunto).

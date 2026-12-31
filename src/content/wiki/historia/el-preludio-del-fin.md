@@ -24,7 +24,7 @@ status: revisado
 lot: E5E
 ---
 
-Al concluir [[la-guerra-de-dios|la Guerra de Dios]], [[imperium|Imperium]], la **Tecnocracia** y los **Iluminati** descartaron soluciones parciales (como manipular sociedades o forjar nuevos «Mesías») e impusieron **La Barrera**, separando de raíz los tres planos y sus razas (*Gaïa Vol. II*, p. 181). Por diseño, jamás debía poder destruirse sin el acuerdo simultáneo de **Shajads, Beryls y los tres Poderes en la Sombra**.
+Al concluir [[la-guerra-de-dios|la Guerra de Dios]], [[imperium|Imperium]], la **Tecnocracia** y los **Iluminati** descartaron soluciones parciales (como manipular sociedades o forjar nuevos «Mesías») e impusieron **La Barrera**, separando de raíz los tres planos y sus razas (*Gaïa Vol. II*, p. 181). Por diseño, jamás debía poder destruirse sin el acuerdo simultáneo de **Shajads, Beryls y los tres [[organizaciones-secretas-de-gaia|Poderes en la Sombra]]**.
 
 ## El legado de la Ruptura de los Cielos
 - **Fluctuaciones e inestabilidad:** la alteración existencial provocada por **Eljared** en [[la-ruptura-de-los-cielos|la Ruptura de los Cielos]] dañó seriamente La Barrera. Aunque conserva la mayor parte de su fuerza la mayoría del tiempo, ahora sufre **episodios de debilitamiento errático** que abren grietas y agujeros entre mundos.

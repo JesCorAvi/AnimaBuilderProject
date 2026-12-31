@@ -25,7 +25,7 @@ status: revisado
 lot: E6A5
 ---
 
-**Tiberias** (*Metrópolis, `370.000+` habitantes*) es el **«Ángel Guardián»** oriental de [[abel|Abel]], protegida naturalmente por la [[cordillera-de-tol-jaegren|Cordillera de Tol Jaegren]] y el *Bosque de la Luna* (*Gaïa Vol. I*, p. 44). Nacida como fortaleza y expandida en los últimos tres siglos (tras un declive bajo *Lascar Giovanni*), luce palacios azules y blancos con torres cristalinas resplandecientes que le valen el sobrenombre de **«Ciudad de nubes y cielos»**.
+**Tiberias** (*Metrópolis, `370.000+` habitantes*) es el **«Ángel Guardián»** oriental de [[abel|Abel]], protegida naturalmente por la [[cordillera-de-tol-jaegren|Cordillera de Tol Jaegren]] y el *[[el-bosque-de-la-luna|Bosque de la Luna]]* (*Gaïa Vol. I*, p. 44). Nacida como fortaleza y expandida en los últimos tres siglos (tras un declive bajo *[[lascar-giovanni|Lascar Giovanni]]*), luce palacios azules y blancos con torres cristalinas resplandecientes que le valen el sobrenombre de **«Ciudad de nubes y cielos»**.
 
 ## Castillo del Serafín y gobierno
 

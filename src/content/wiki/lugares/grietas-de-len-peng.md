@@ -25,7 +25,7 @@ status: revisado
 lot: G7C
 ---
 
-Conocidas popularmente como las **«brechas de la pena»**, las **Grietas de Len Peng** son simas insondables y tenebrosas en [[shivat|Shivat]] de las que algunas noches emergen lamentos y gritos de dolor. La leyenda atribuye su origen al grito de **Amaterasu no Mikoto** al presenciar la muerte de su esposa.
+Conocidas popularmente como las **«brechas de la pena»**, las **Grietas de Len Peng** son simas insondables y tenebrosas en [[shivat|Shivat]] de las que algunas noches emergen lamentos y gritos de dolor. La leyenda atribuye su origen al grito de **[[amaterasu|Amaterasu no Mikoto]]** al presenciar la muerte de su esposa.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 La creencia popular de que conducen al infierno tiene base real: la tragedia desgarró la realidad abriendo un vínculo directo con el **Naraku**. Aunque los demonios no pueden cruzar libremente, arrojar un **cadáver** a la sima abre el paso durante unos instantes y permite escapar a algún demonio oscuro.

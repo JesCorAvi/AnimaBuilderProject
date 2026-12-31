@@ -50,7 +50,7 @@ Fue fundada en los albores del Imperio por las casas nobles **Delacroix** y **St
 ## El Libro de los Muertos (Et Versiculum Mortem)
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Hace **`43` años**, la mejor división de Recuperadores de los **Delacroix** halló en unas ruinas de [[moth|Moth]] un tomo metálico llamado ***Et Versiculum Mortem*** (*[[el-libro-de-los-muertos|El Libro de los Muertos]]*), con rituales nigrománticos perdidos desde la Guerra de la Oscuridad. Todos los miembros de aquel equipo se transformaron en no muertos por exposición prolongada y sirven aún como agentes de élite de la familia.
+Hace **`43` años**, la mejor división de Recuperadores de los **Delacroix** halló en unas ruinas de [[moth|Moth]] un tomo metálico llamado ***Et Versiculum Mortem*** (*[[el-libro-de-los-muertos|El Libro de los Muertos]]*), con rituales nigrománticos perdidos desde la [[la-era-del-caos|Guerra de la Oscuridad]]. Todos los miembros de aquel equipo se transformaron en no muertos por exposición prolongada y sirven aún como agentes de élite de la familia.
 
 **Jean Pierre Delacroix** mantiene varios campos de pruebas fortificados —cada uno con solo un fragmento copiado, mientras la ubicación del original la conocen únicamente él y sus hijos— para fabricar armas capaces de desestabilizar principados enteros. Una o dos fugas ya arrasaron aldeas cercanas (encubiertas con su influencia). Los **Steiner** conocen y desaprueban el proyecto, pero evitan una guerra civil incierta. *Core Exxet* (p. 270) confirma que incluso [[imperium|Imperium]] vigila el tomo sin intervenir por el momento.
 :::

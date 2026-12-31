@@ -40,7 +40,7 @@ lot: F1
 
 ## Reglas comunes y enlaces a cada rama
 
-Todos los *Ars Magnus* pagan su coste de **PD** contra el límite de **Habilidades Primarias de Combate** más un coste de **Conocimiento Marcial (`CM`)**. Algunos exigen además [[legados-de-sangre|Legados de Sangre]] (*Haima* → *Sangre Eterna*, *Eliodón* → *Grandes Bestias*, *Sellos del Dragón* → *Sangre de El Dragón*).
+Todos los *Ars [[iglesia-de-abel|Magnus]]* pagan su coste de **PD** contra el límite de **Habilidades Primarias de Combate** más un coste de **Conocimiento Marcial (`CM`)**. Algunos exigen además [[legados-de-sangre|Legados de Sangre]] (*Haima* → *Sangre Eterna*, *Eliodón* → *Grandes Bestias*, *Sellos del Dragón* → *Sangre de El Dragón*).
 
 - **[[ars-magnus-menores|Ars Magnus Menores]]** (`pp. 082–084`): `6` estilos accesibles desde nivel 1 (`10 CM` fijos).
 - **[[ars-magnus-mayores-de-combate|Ars Magnus Mayores de Combate]]** (`pp. 084–095`): `15` estilos no transformativos, *Tablas 22–23* (*Infinium/Summun*) y erratas *Mundus/Shinkyou*.

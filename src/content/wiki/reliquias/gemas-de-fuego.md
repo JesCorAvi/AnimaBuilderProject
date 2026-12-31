@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-Las **Gemas de Fuego** son cristales elementales negros formados cuando muere un elemental de fuego intermedio o mayor (*Prometheus Exxet*, p. 35). Se volvieron abundantes tras la activación de la Máquina de Rah y aún se hallan sin pulir o talladas como joyas y granadas improvisadas. Al absorber llamas viran de negro azabache a rojo intenso y finalmente a amarillo anaranjado en estado crítico.
+Las **Gemas de Fuego** son cristales elementales negros formados cuando muere un elemental de fuego intermedio o mayor (*Prometheus Exxet*, p. 35). Se volvieron abundantes tras la activación de la [[maquina-de-rah|Máquina de Rah]] y aún se hallan sin pulir o talladas como joyas y granadas improvisadas. Al absorber llamas viran de negro azabache a rojo intenso y finalmente a amarillo anaranjado en estado crítico.
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1+ / 2 / 2+ / 3` (según tamaño y pureza) · **Fábula:** `140 / 180 / 240`.

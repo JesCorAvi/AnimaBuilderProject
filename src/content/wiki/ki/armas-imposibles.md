@@ -117,7 +117,7 @@ Usa `min(HA, Música)`. **`2 Ki/ataque`**, ataque único (sin adicionales), desc
 
 ### Ophiucos: Señor de las Espadas Infinitas (50 PD / 100 CM)
 
-Req.: `HA 250+`, *Extensión del Ki al arma*, *Zen*. Exige `10+` espadas calidad `≥ +10` atadas con `50 Ki` en sangre (aplica la menor calidad). `DB 80` (sin `FUE` en Liberación), `Vel +10`, `FIL/PEN`, `Rot 15 / Ent 30`. **Liberación Absoluta:** tira `1d10` ataques independientes a habilidad plena (`1 Ki` por ataque; sin extras). **Liberación en Área (`5 Ki`):** área `5 m` (`-20 HA`). **Uso Sellado (`0 Ki`):** empuñar 1–2 espadas con perfil real. No combinable con Técnicas ni otros Magnus durante las Liberaciones.
+Req.: `HA 250+`, *Extensión del Ki al arma*, *Zen*. Exige `10+` espadas calidad `≥ +10` atadas con `50 Ki` en sangre (aplica la menor calidad). `DB 80` (sin `FUE` en Liberación), `Vel +10`, `FIL/PEN`, `Rot 15 / Ent 30`. **Liberación Absoluta:** tira `1d10` ataques independientes a habilidad plena (`1 Ki` por ataque; sin extras). **Liberación en Área (`5 Ki`):** área `5 m` (`-20 HA`). **Uso Sellado (`0 Ki`):** empuñar 1–2 espadas con perfil real. No combinable con Técnicas ni otros [[iglesia-de-abel|Magnus]] durante las Liberaciones.
 
 :::author-faq{id="faq-ai-erratas-cw3"}:::
 :::author-faq{id="faq-ai-dobles-ophiucos"}:::

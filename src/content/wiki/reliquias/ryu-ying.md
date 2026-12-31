@@ -24,7 +24,7 @@ status: revisado
 lot: E5B
 ---
 
-**Ryu Ying** es la legendaria vara de combate de metal azul del héroe **Lo Pao** de [[shivat|Shivat]], forjada por el dragón celestial **Seiryu** con parte de uno de sus cuernos y pelos de su barba (*Prometheus Exxet*, pp. 66–67). Las leyendas discrepan sobre si Lo Pao la robó, la ganó mediante engaños o la recibió como regalo; a los **272 años** se la cedió a su tataranieta **Mei Li**. Hoy aguarda oculta en los **Picos de Liang** bajo la custodia de un dragón.
+**Ryu Ying** es la legendaria vara de combate de metal azul del héroe **[[lo-pao|Lo Pao]]** de [[shivat|Shivat]], forjada por el dragón celestial **[[compendio-de-grandes-bestias-y-aeones|Seiryu]]** con parte de uno de sus cuernos y pelos de su barba (*Prometheus Exxet*, pp. 66–67). Las leyendas discrepan sobre si Lo Pao la robó, la ganó mediante engaños o la recibió como regalo; a los **272 años** se la cedió a su tataranieta **Mei Li**. Hoy aguarda oculta en los **[[picos-de-liang|Picos de Liang]]** bajo la custodia de un dragón.
 
 ## Estadísticas de arma
 | Daño (M / E / G) | Turno (M / E / G) | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |
@@ -34,7 +34,7 @@ lot: E5B
 ## Propiedades y reglas
 - **Nivel de Poder:** `3` · **Fábula:** `80 / 180 / 280`.
 - **Calidad:** **calidad `+10`**, capaz de **dañar energía**, casi irrompible (**Entereza `50`**).
-- **Alterar Tamaño** *(Noción de Uso 2)*: puede crecer o encoger hasta **10 veces** su tamaño original conservando siempre el mismo peso aparente para el portador (mantiene la última forma ordenada).
+- **Alterar Tamaño** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: puede crecer o encoger hasta **10 veces** su tamaño original conservando siempre el mismo peso aparente para el portador (mantiene la última forma ordenada).
 - **Daño variable:** al pasar de tamaño medio a enorme o gigante suma **`+30` o `+60` al daño base** y aplica solo **`-10` o `-30` al Turno**.
 - **Área Monstruosa:** a tamaño máximo, en campo abierto alcanza hasta **25 objetivos de tamaño medio** por ataque en área.
 - **Pértiga:** puede alzar hasta **`300 kg`**; con un control de **Acrobacias `120`**, impulsa a su dueño hasta **`20 metros`** de altura.

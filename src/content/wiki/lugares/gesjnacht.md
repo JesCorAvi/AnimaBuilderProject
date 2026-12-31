@@ -25,7 +25,7 @@ status: revisado
 lot: G7C
 ---
 
-**Gesjnacht** (*«la tierra de la muerte»*) es el único cementerio de los Habitantes de las Charcas (**Lochgjest**), ubicado en el **Cabo de Hild**, en [[hendell|Hendell]]. Se trata de la zona más fría y desolada del país: una extensión gris y nebulosa famosa por no desprender olor alguno.
+**Gesjnacht** (*«la tierra de la muerte»*) es el único cementerio de los Habitantes de las Charcas (**[[las-charcas|Lochgjest]]**), ubicado en el **Cabo de Hild**, en [[hendell|Hendell]]. Se trata de la zona más fría y desolada del país: una extensión gris y nebulosa famosa por no desprender olor alguno.
 
 ## Tradición funeraria
 

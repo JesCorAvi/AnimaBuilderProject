@@ -29,5 +29,5 @@ lot: G7B
 Las **Cuevas de Sália** forman un complejo laberinto de varios kilómetros dentro de la **Cordillera de Reiz** ([[el-dominio|El Dominio]]), célebre por el mito de que el Mesías grabó en sus muros un fragmento de la palabra de Dios. Habita el enclave la [[orden-del-conocimiento|Orden del Conocimiento]], dedicada desde hace siglos a descifrar esas inscripciones; el acceso está prohibido sin autorización del propio Consejo de cardenales.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Las escrituras **no fueron grabadas por el Mesías**, quien simplemente las encontró ya allí: existían varios **miles de años antes**. Tanto la [[iglesia-de-abel|Iglesia]] como la Orden del Conocimiento lo saben y ocultan celosamente su contenido. Además de una guardia de soldados de élite, **tres Altos Inquisidores** tienen encomendada la custodia permanente del complejo.
+Las escrituras **no fueron grabadas por el Mesías**, quien simplemente las encontró ya allí: existían varios **miles de años antes**. Tanto la [[iglesia-de-abel|Iglesia]] como la Orden del Conocimiento lo saben y ocultan celosamente su contenido. Además de una guardia de soldados de élite, **tres [[la-inquisicion|Altos Inquisidores]]** tienen encomendada la custodia permanente del complejo.
 :::

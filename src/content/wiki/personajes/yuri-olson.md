@@ -69,7 +69,7 @@ Durante **[[la-ruptura-de-los-cielos|la Ruptura de los Cielos]]** se consagró c
 
 ### Muerte fingida y La Mano de la Emperatriz
 
-Tras la coronación de **[[anna-never|Elisabetta Barbados]]**, Tadeus le ofreció comandar un cuerpo secreto que solo respondiera ante la Emperatriz: **La Mano de la Emperatriz**. Para asumir el cargo tuvo que «morir» en un accidente fingido en alta mar. Desde entonces supervisa operaciones encubiertas y suele capitanear personalmente los equipos de incursión (*DP*, p. 21).
+Tras la coronación de **[[anna-never|Elisabetta Barbados]]**, Tadeus le ofreció comandar un cuerpo secreto que solo respondiera ante la Emperatriz: **[[la-mano-del-emperador|La Mano]] de la Emperatriz**. Para asumir el cargo tuvo que «morir» en un accidente fingido en alta mar. Desde entonces supervisa operaciones encubiertas y suele capitanear personalmente los equipos de incursión (*DP*, p. 21).
 
 ## Personalidad y Modus Operandi
 

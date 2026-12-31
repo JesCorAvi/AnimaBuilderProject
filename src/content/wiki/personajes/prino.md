@@ -26,7 +26,7 @@ status: revisado
 lot: G6C
 ---
 
-**Prino** (*Ladrón Nv 7, ♂ D'Anjayni*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 108).
+**Prino** (*Ladrón Nv 7, ♂ [[cultura-danjayni|D'Anjayni]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 108).
 
 Prino señor del gremio de ladrones. Desde hace unos meses, la ciudad es escenario de una lucha de poder en las sombras contra una sociedad criminal llamada «los Escorpiones Negros», quienes sirven al señor…
 

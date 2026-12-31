@@ -38,7 +38,7 @@ Se atribuye a dos hermanos artesanos que apostaron diez años de labor para ofre
 ## Propiedades y reglas
 - **Nivel de Poder:** `3` · **Fábula:** `120 / 180 / 280`.
 - **Dual:** ambas piezas son de **calidad `+10`** y capaces de **dañar energía**.
-- **Remolino** *(Noción de Uso)*: girando la copa superior (tras espolvorear **sal** que se consume en cada uso), genera un torbellino en línea de **`10 m × 2 m`** (acción completa de ataque): **`HA 240`**, daño base **`20` CON**, impacto **`FUE 12`** que lanza por los aires.
+- **Remolino** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]])*: girando la copa superior (tras espolvorear **sal** que se consume en cada uso), genera un torbellino en línea de **`10 m × 2 m`** (acción completa de ataque): **`HA 240`**, daño base **`20` CON**, impacto **`FUE 12`** que lanza por los aires.
 - **Llamada** *(Noción de Uso 1)*: el portador del tanto puede invocar la sombrilla volando hasta su mano; retenerla exige un control de **`FUE` contra `14`**. No atraviesa muros ni puertas resistentes.
 - **Escudo:** funciona como **escudo corporal** frente a proyectiles.
 - **Cuchilla Voladora** *(Noción de Uso 2)*: lanzable hasta **`25 m`** con crítico **Filo**, golpea hasta **5 enemigos** separados como máximo **`10 m`** entre sí y regresa como bumerán. Atrapar la vuelta requiere **Trucos de Manos contra Difícil** (o recibir el propio ataque); un rival que la bloquee puede atraparla con **Absurdo**.

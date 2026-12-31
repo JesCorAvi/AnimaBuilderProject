@@ -31,6 +31,6 @@ lot: E6A2
 
 - **Cristianos contra [[lillium|Lillium]]:** existe una fuerte tensión entre la nueva mayoría cristiana y los devotos de Lillium (con disputas y ocasionales apaleamientos nocturnos, aunque sin muertes hasta ahora), algo suavizada por el edicto religioso de Elisabetta.
 - **Certamen de *La Voz*:** considerada el mayor hervidero de bardos del principado, cada **tres años** celebra esta competición de relatos, poesía y canto por el prestigioso título de **«El Bardo de Alberia»**.
-- **Casa Konagar:** la rige el segundo noble más poderoso de Alberia, el duque **Allen Konagar** (*Maestro en Armas Nv 4, ♂*), rival del príncipe *Aidem Roy*. Está casado con la hermana de este, **[[meriel-roy|Meriel Roy]]** (*Convocadora Nv 6, ♀*), ignorando que ella es en secreto una alta sacerdotisa de Lillium afectada por doble personalidad.
+- **Casa Konagar:** la rige el segundo noble más poderoso de Alberia, el duque **[[allen-konagar|Allen Konagar]]** (*Maestro en Armas Nv 4, ♂*), rival del príncipe *Aidem Roy*. Está casado con la hermana de este, **[[meriel-roy|Meriel Roy]]** (*Convocadora Nv 6, ♀*), ignorando que ella es en secreto una alta sacerdotisa de Lillium afectada por doble personalidad.
 
 Consulta [[alberia|Alberia]] y [[meriel-roy|Meriel Roy]].

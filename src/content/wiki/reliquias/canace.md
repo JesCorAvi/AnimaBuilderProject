@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-Los **Canace** («arcos de espiral») son arcos cortos Duk'zarist hechos de madera de Ghestal con encantamientos de viento que hacen girar las flechas al volar (*Prometheus Exxet*, p. 41).
+Los **Canace** («arcos de espiral») son arcos cortos [[cultura-dukzarist|Duk'zarist]] hechos de madera de Ghestal con encantamientos de viento que hacen girar las flechas al volar (*Prometheus Exxet*, p. 41).
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Tipo | Especial | Enter. / Rot. / Pres. |

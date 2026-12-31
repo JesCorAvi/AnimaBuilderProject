@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-Los **Anillos de No Muerto** (20 creados originalmente; 7 siguen con **Hringham**, Señor de la No Vida) fueron hechos para proteger a sus invitados de sus siervos menores (*Prometheus Exxet*, p. 47).
+Los **Anillos de No Muerto** (20 creados originalmente; 7 siguen con **[[hringham|Hringham]]**, Señor de la No Vida) fueron hechos para proteger a sus invitados de sus siervos menores (*Prometheus Exxet*, p. 47).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `1.500 MO` (`B`, bajo encargo).

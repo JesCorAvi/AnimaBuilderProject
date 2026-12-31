@@ -31,6 +31,6 @@ lot: E6A3
 
 - **Plaza de las Gárgolas:** su enclave más llamativo, bautizado por **trece bestias de metal negro** apostadas en las cornisas vecinas; los ciudadanos las veneran como espíritus guardianes de la capital.
 - **Armeros de élite:** autosuficiente, solo comercia de forma regular con pueblos vecinos y [[mullenheinn|Mullenheinn]], sobre todo exportando armas forjadas por sus renombrados armeros.
-- **Castillo de Ragnhildur:** sede del rey **Hagen Grimsson** (*Guerrero Nv 5, ♂*), parcialmente excavada en la montaña; según se afirma, enlaza con decenas de grutas que descienden a las profundidades.
+- **Castillo de Ragnhildur:** sede del rey **[[hagen-grimsson|Hagen Grimsson]]** (*Guerrero Nv 5, ♂*), parcialmente excavada en la montaña; según se afirma, enlaza con decenas de grutas que descienden a las profundidades.
 
 Consulta [[haufman|Haufman]] y [[mullenheinn|Mullenheinn]].

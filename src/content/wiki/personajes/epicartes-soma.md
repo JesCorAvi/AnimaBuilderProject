@@ -28,6 +28,6 @@ lot: G6F
 
 **Epicartes Soma** (*Paladín Oscuro Nv 7, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 33).
 
-Cedric Astrolomenia, (Paladín Nv 4, ♂) y Calcifer Remilia (Maestro de Armas Nv 6, ♂).
+Cedric Astrolomenia, (Paladín Nv 4, ♂) y [[calcifer-remilia|Calcifer Remilia]] (Maestro de Armas Nv 6, ♂).
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -28,4 +28,4 @@ lot: G7F
 
 **Pragna** es una ciudad de ladera (**27.000+ habitantes**) próxima a [[la-llaga-del-martir|La Llaga del Mártir]], en [[dwanholf|Dwänholf]]. Única urbe del principado que sobrevivió a la [[la-guerra-de-dios|Guerra de Dios]], su trazado en pendiente forma un verdadero laberinto de escaleras y callejones.
 
-Especializada en el **contrabando de mercancías de la Costa de Comercio** y punto frecuente de reunión mercenaria, obedece actualmente a **Karlen «un ojo» Braxtus** (*Guerrero Nv 5, ♂*), célebre exmercenario convertido en señor del crimen tras eliminar al consejo nobiliario y a sus propios señores.
+Especializada en el **contrabando de mercancías de la [[gabriel|Costa de Comercio]]** y punto frecuente de reunión mercenaria, obedece actualmente a **Karlen «un ojo» [[braxtus|Braxtus]]** (*Guerrero Nv 5, ♂*), célebre exmercenario convertido en señor del crimen tras eliminar al consejo nobiliario y a sus propios señores.

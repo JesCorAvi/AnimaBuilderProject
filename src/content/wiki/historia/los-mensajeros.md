@@ -33,23 +33,23 @@ Siglos atrás, la santa inquisidora **Harael Grimoire** profetizó veintiuna ent
 | `II` | **Desdémona** | Hechicera inmortal de máscara de plata; creadora de vida/no vida entre música y coros. |
 | `III` | **Tiamat** | Última demonio de primera jerarquía; viaja como dama social con sus hijos/amantes. |
 | `IV` | **Orgullo** | Último príncipe-demonio original; rival declarado de Tiamat, alas grises y guadaña. |
-| `V` | **Ra-Me-Tek** | Guardián de Zemial enloquecido por su sangre; seis alas, aniquila todo lo que mira. |
+| `V` | **Ra-Me-Tek** | Guardián de [[zemial|Zemial]] enloquecido por su sangre; seis alas, aniquila todo lo que mira. |
 | `VI` | **Ambrosía** | *El Triunvirato*: mestiza duk'zarist / encarnación de [[barakiel|Barakiel]]; armas mentales. |
-| `VII` | **Bringreus** | Sustituyó al destruido *Nascal*; humanoide sin rostro, cambiaforma y combate extremo. |
+| `VII` | **Bringreus** | Sustituyó al destruido *[[nascal|Nascal]]*; humanoide sin rostro, cambiaforma y combate extremo. |
 | `VIII` | **Svalkislavos** | *El Triunvirato*: dragón ancestral fusionado con un mortal elegido. |
-| `IX` | **Ergo Mundus** | Sellado en el grimorio *Le Grimuah* ([[cuarta-guerra-secreta-ergo-mundus\|4.ª Guerra Secreta]]); colabora con la Iglesia. |
-| `X` | **Glaudio Fenstermacher** | *El Triunvirato*: espíritu inmortal en una armadura negra de las Logias Perdidas. |
-| `XI` | **El Caballero del Ángel** | Armadura oxidada alada y caballo enfermo; temido incluso por Malekith. |
+| `IX` | **Ergo Mundus** | Sellado en el grimorio *[[cuarta-guerra-secreta-ergo-mundus|Le Grimuah]]* ([[cuarta-guerra-secreta-ergo-mundus\|4.ª Guerra Secreta]]); colabora con la Iglesia. |
+| `X` | **Glaudio Fenstermacher** | *El Triunvirato*: espíritu inmortal en una armadura negra de las [[logias-perdidas|Logias Perdidas]]. |
+| `XI` | **El Caballero del Ángel** | Armadura oxidada alada y caballo enfermo; temido incluso por [[malekith|Malekith]]. |
 | `XII` | **El Sin Nombre** | Cazador de Mensajeros; su brazo derecho encadenado mata de un golpe. |
-| `XIII` | **[[hringham\|Hringham]]** | Rey de la No Vida; derrotó a la Muerte; castillo en La Vigilia. |
-| `XIV` | **Jonathan Kappel** | Aspecto infantil y caprichoso; portales/Vigilia; vive sobre el Aeon *Xanathos*. |
+| `XIII` | **[[hringham\|Hringham]]** | [[hringham|Rey de la No Vida]]; derrotó a la Muerte; castillo en [[cosmologia-y-la-vigilia|La Vigilia]]. |
+| `XIV` | **[[kappel|Jonathan Kappel]]** | Aspecto infantil y caprichoso; portales/Vigilia; vive sobre el Aeon *Xanathos*. |
 | `XV` | **Malachi** | Demonio de la Guerra; rechazó arrodillarse ante Shajads; brazo hecho con uña de Gaira. |
 | `XVI` | **Yami no Tsubasa** | Atrae la desgracia pese a amar a los humanos; profetizado portador del Apocalipsis. |
 | `XVII` | **El Primer Caos** | Mujer sin rostro de 12 pares de alas negras invocada por la demencia colectiva. |
 | `XVIII` | **[[malekith\|Malekith]]** | Príncipe de los Cuervos; mayor Señor de las Pesadillas, señor de *Graven*. |
-| `XIX` | **Eltheldrea** | La Primera Bruja (aspecto adolescente pelirrojo); fundadora antigua de Yehudah. |
+| `XIX` | **Eltheldrea** | [[etheldrea|La Primera Bruja]] (aspecto adolescente pelirrojo); fundadora antigua de [[orden-de-yehudah|Yehudah]]. |
 | `XX` | **Void** | Cabeza similar a tiburón metálico; crea vórtices de vacío; renace antes de crisis. |
-| `XXI` | **Baal** | La Puerta del Infierno ([[tercera-guerra-secreta-baal\|3.ª Guerra Secreta]]). |
+| `XXI` | **Baal** | [[avatar-de-baal|La Puerta del Infierno]] ([[tercera-guerra-secreta-baal\|3.ª Guerra Secreta]]). |
 | `0` | **El Ignoto** | Título reservado al arcano cero; se ignora si existe. |
 
 Véase [[las-guerras-secretas|Las Guerras Secretas]].

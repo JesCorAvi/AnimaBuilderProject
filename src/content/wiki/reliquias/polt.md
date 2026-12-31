@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-**Polt** es el peto dorado cubierto de grabados y runas rituales que perteneció a **Regios**, el primero de los grandes archimagos del Imperio de **Yehudah** (*Prometheus Exxet*, p. 62). Enterrado con él, su tumba fue saqueada tiempo atrás y sus posesiones se dispersaron por Gaïa.
+**Polt** es el peto dorado cubierto de grabados y runas rituales que perteneció a **Regios**, el primero de los grandes archimagos del Imperio de **[[orden-de-yehudah|Yehudah]]** (*Prometheus Exxet*, p. 62). Enterrado con él, su tumba fue saqueada tiempo atrás y sus posesiones se dispersaron por Gaïa.
 
 ## Estadísticas de armadura
 | Req. | Pen. Nat. | Restr. Mov. | Ent. | Pres. | Loca. | Clase |

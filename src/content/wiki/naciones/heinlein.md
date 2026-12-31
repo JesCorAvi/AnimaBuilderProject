@@ -34,13 +34,13 @@ lot: E2D
 
 ## Panorama general y geografía
 
-**Heinlein** (sin bandera ni gentilicio) es el segundo mayor Interregno conocido —casi del tamaño de [[ilmora|Ilmora]]—, un fragmento frío y boscoso de *Lunaris* ubicado espacialmente al norte de [[haufman|Haufman]] (*Gaïa Vol. II*, pp. 120–128). Al norte y al este **La Barrera** se manifiesta como una tormenta perpetua de hielo en las *Montañas del Fin*, y al oeste como una grieta abismal en *Ginnungagap*; cruzarla destruye cuerpo y alma en pocos minutos y engendra un espectro de *La Vigilia*.
+**Heinlein** (sin bandera ni gentilicio) es el segundo mayor [[eurakia-y-los-interregnos|Interregno]] conocido —casi del tamaño de [[ilmora|Ilmora]]—, un fragmento frío y boscoso de *[[cosmologia-y-la-vigilia|Lunaris]]* ubicado espacialmente al norte de [[haufman|Haufman]] (*Gaïa Vol. II*, pp. 120–128). Al norte y al este **La Barrera** se manifiesta como una tormenta perpetua de hielo en las *Montañas del Fin*, y al oeste como una grieta abismal en *[[credo-aityr|Ginnungagap]]*; cruzarla destruye cuerpo y alma en pocos minutos y engendra un espectro de *La Vigilia*.
 
 ### Accidentes geográficos relevantes
 
 * **Páramos de Ginnungagap (O):** llanura helada donde cae nieve mezclada con ceniza gris hasta una sima infranqueable (La Barrera).
 * **La Gran Hendidura:** grieta de cientos de kilómetros (hasta 600 m de ancho y >100 m de desnivel) con agua hirviente cercana al magma; la cruzan con artefactos tipo *cavalgavientos* de [[galgados|Galgados]].
-* **Llanos de Thuriz (S):** región más cálida y variada (bosques, colinas, cultivos y pueblos protegidos por cazadores).
+* **Llanos de [[aityr-valdyr|Thuriz]] (S):** región más cálida y variada (bosques, colinas, cultivos y pueblos protegidos por cazadores).
 * **Llanuras de Thome (O):** planicies abiertas con más monstruos errantes y asentamientos mejor fortificados.
 * **Montañas de Fehu (centro):** laberinto de pasos con los mayores yacimientos metálicos del Interregno (vitales para fabricar armas durante las *Lágrimas*).
 * **El Valle de los Grifos:** hondonada fértil donde anidan grifos hostiles por el robo de huevos en el mercado negro.
@@ -50,7 +50,7 @@ lot: E2D
 
 ### Reglas de las flores de Luname (Gaïa Vol. II, p. 123)
 
-| Estado / cantidad | Puntos de Poder (PP) |
+| Estado / cantidad | [[fundamentos-de-artefactos|Puntos de Poder]] (PP) |
 | --- | --- |
 | 1 flor sin tratar | `50 PP` de Nivel 1 |
 | Jugo tratado de ≥10 flores | `50 PP` de Nivel 2 |
@@ -60,9 +60,9 @@ lot: E2D
 
 ## Sociedad, política y las Lágrimas de las Estrellas
 
-Nobles locales sin vasallaje obligatorio se reúnen cada **cinco años** para elegir al **Rey de los Hielos** (poder limitado; actualmente [[rygar-svarty|Rygar Svarty]] busca centralizar el gobierno). La cultura es abierta y tolerante hacia *Jayán* y *Sylvain* (creencias *Aityr* sin iglesia unificada). La magia es normal y se enseña en la **Torre de Pherto**.
+Nobles locales sin vasallaje obligatorio se reúnen cada **cinco años** para elegir al **Rey de los Hielos** (poder limitado; actualmente [[rygar-svarty|Rygar Svarty]] busca centralizar el gobierno). La cultura es abierta y tolerante hacia *Jayán* y *[[cultura-sylvain|Sylvain]]* (creencias *Aityr* sin iglesia unificada). La magia es normal y se enseña en la **Torre de Pherto**.
 
-El prestigio social descansa en los **cazadores de monstruos**, financiados por un instituto común que clasifica criaturas y fija recompensas. Esto responde a las **Lágrimas de las Estrellas**: cada `10–15` años, durante varias semanas, las estrellas desaparecen del cielo y hordas de bestias caen o brotan de *La Vigilia* (cuando la membrana se rompe por saturación; abatir a las más poderosas reduce el límite de aparición). Los *Duk'zarist* del norte viven aislados bajo un estricto rango numérico (menor número = mayor estatus).
+El prestigio social descansa en los **cazadores de monstruos**, financiados por un instituto común que clasifica criaturas y fija recompensas. Esto responde a las **Lágrimas de las Estrellas**: cada `10–15` años, durante varias semanas, las estrellas desaparecen del cielo y hordas de bestias caen o brotan de *La Vigilia* (cuando la membrana se rompe por saturación; abatir a las más poderosas reduce el límite de aparición). Los *[[cultura-dukzarist|Duk'zarist]]* del norte viven aislados bajo un estricto rango numérico (menor número = mayor estatus).
 
 ## Historia y los Visitantes del Más Allá
 
@@ -73,14 +73,14 @@ El prestigio social descansa en los **cazadores de monstruos**, financiados por 
 ## Lugares destacados y figuras clave
 
 * **Nornas (capital temporal, metrópolis, 195.000+ hab.):** ~10.000 edificios modernos (alumbrado, alcantarillado), 12 barrios amurallados individualmente en torno a la Ciudad Vieja, puerto mayor con el único navío de guerra (*Bhunhilde*) y la fortaleza **Rapnos**, sede de **[[rygar-svarty|Rygar Svarty]]** (Tecnicista Nv 10, ♂).
-* **Equirón (84.000+ hab.):** segunda ciudad, protegida por una barrera mística emitida por la **Torre de Pherto**. Regida trienalmente por el Canciller de Pherto: actualmente *Aviedna Lakers* (Hechicera Nv 7, ♀, anciana con aspecto juvenil, antigua aliada de Rygar y hoy su principal opositora).
-* **Jembatan (48.700+ hab.):** ciudad-puente sobre la Gran Hendidura (peaje estatal y puentes familiares baratos). Regida por *Kreis Shagul* (Hechicero Nv 6, ♂, obsesionado con objetos «monos» y criadas con orejas de gato).
-* **Feras (24.500+ hab.):** famosa por su coliseo penal de juicios con bestias. Único señor no humano: *Michone* (Maestro de Armas Nv 7, ♂ *Jayán*).
-* **Ark Anankei (ruinas):** antigua fortaleza voladora *Duk'zarist* caída por la Máquina de Rah y tomada en 432 por una masa de oscuridad, carne y fauces inmune a la convocación (posible *Aeon* tipo *Pandemonium*).
-* **Ark Morpheon (4.500+ hab.):** ciudad-fortaleza *Duk'zarist* impenetrable al comercio exterior (solo trueque puntual), regida por el anciano *Euphrosyne* (Warlock Nv 10, ♂ *Duk'zarist*, próximo a morir).
+* **Equirón (84.000+ hab.):** segunda ciudad, protegida por una barrera mística emitida por la **Torre de Pherto**. Regida trienalmente por el Canciller de Pherto: actualmente *[[aviedna-lakers|Aviedna Lakers]]* (Hechicera Nv 7, ♀, anciana con aspecto juvenil, antigua aliada de Rygar y hoy su principal opositora).
+* **Jembatan (48.700+ hab.):** ciudad-puente sobre la Gran Hendidura (peaje estatal y puentes familiares baratos). Regida por *[[kreis-shagul|Kreis Shagul]]* (Hechicero Nv 6, ♂, obsesionado con objetos «monos» y criadas con orejas de gato).
+* **Feras (24.500+ hab.):** famosa por su coliseo penal de juicios con bestias. Único señor no humano: *[[michone|Michone]]* (Maestro de Armas Nv 7, ♂ *Jayán*).
+* **Ark Anankei (ruinas):** antigua fortaleza voladora *Duk'zarist* caída por la [[maquina-de-rah|Máquina de Rah]] y tomada en 432 por una masa de oscuridad, carne y fauces inmune a la convocación (posible *Aeon* tipo *Pandemonium*).
+* **Ark Morpheon (4.500+ hab.):** ciudad-fortaleza *Duk'zarist* impenetrable al comercio exterior (solo trueque puntual), regida por el anciano *[[euphrosyne|Euphrosyne]]* (Warlock Nv 10, ♂ *Duk'zarist*, próximo a morir).
 * **Belkin (1.900+ hab.):** pueblo de herreros con competición anual; sus armas defectuosas fundidas forman la muralla exterior.
 * **Sidus (ruinas):** antiguo observatorio cuyo mapa celeste grabado revela discrepancias con el cielo actual (pista de La Barrera).
-* **Eviriel (54.000+ hab.):** ciudad boscosa de raíz *Sylvain* (únicos *Daimah* de Heinlein), sede de los *Jardines de Isa*, la academia *Belengeriol*, el *Templo de la Luz* y el **IECF** (*Instituto de Estudio de Criaturas y Fenómenos*). Regida por *Daimiel Ul Del Noster* (Guerrero Convocador Nv 7, ♂ *Sylvain*).
+* **Eviriel (54.000+ hab.):** ciudad boscosa de raíz *Sylvain* (únicos *[[cultura-daimah|Daimah]]* de Heinlein), sede de los *Jardines de Isa*, la academia *Belengeriol*, el *Templo de la Luz* y el **IECF** (*Instituto de Estudio de Criaturas y Fenómenos*). Regida por *[[daimiel-ul-del-noster|Daimiel Ul Del Noster]]* (Guerrero Convocador Nv 7, ♂ *Sylvain*).
 * **Otras poblaciones:** Oregrund, Rejmyre, Lindersberg, Vendelan, Ljunvagerk, Hammerstrend, Nernusand, Gunhern, Vidsel, Moskesel, Absyn, Bergsvik, Hoskvi, Norsju.
 
 :::callout{variant="aviso"}
@@ -101,4 +101,4 @@ El prestigio social descansa en los **cazadores de monstruos**, financiados por 
 | `91–100` | Nobleza | Ropa fina, montura resistente al frío, varias armas/armaduras, trofeos. `70 MO` |
 
 * **Raíces culturales:** Clase media/baja (*Atletismo +20, Trepar +20, Advertir +20, Rastrear +20, Animales +20, Ocultismo +20, Ocultarse +20, Trampería +20*); Burgués (*Liderazgo +20, Tasación +20, Persuasión +20* en lugar de Trepar/Rastrear/Trampería); Nobleza (*Liderazgo +30, Frialdad +30*).
-* **Arquetipos (p. 128):** *Habitante de Heinlein* (Novel Nv 0, PV 85, HA/HE 25), *Cazador de Monstruos Veterano* (Guerrero Nv 4, PV 170, Peto, HA/HP 125, Mandoble 110), *Nómada de Ark Morpheon* (Sombra Nv 5, PV 160, HA 150/HE 140, Zebah 70, Ki 60, *Uso/Control/Ocultación del Ki* + 1 técnica).
+* **Arquetipos (p. 128):** *Habitante de Heinlein* (Novel Nv 0, PV 85, HA/HE 25), *Cazador de Monstruos Veterano* (Guerrero Nv 4, PV 170, Peto, HA/HP 125, Mandoble 110), *Nómada de Ark Morpheon* (Sombra Nv 5, PV 160, HA 150/HE 140, [[zebah|Zebah]] 70, Ki 60, *Uso/Control/Ocultación del Ki* + 1 técnica).

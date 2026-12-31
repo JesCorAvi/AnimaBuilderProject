@@ -27,7 +27,7 @@ lot: E5D1
 **Claidheim Soluis**, *la espada de la luz*, es una singular Arma de Leyenda que evoluciona heredando un poder de cada portador digno —recibiendo cinco nombres sucesivos: **Dyrnwyn, Calad Bolg, Carn, Fragarach y Nua** (*Prometheus Exxet*, p. 104). Hace más de trescientos años que carece de portador y su paradero se desconoce.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Aunque figura entre las Trece Armas de Leyenda, Claidheim Soluis fue forjada a partir de los restos de un **Pilar de Almas de [[imperium|Imperium]]** (y probablemente un arma de Azrael): ese es el verdadero origen de su capacidad evolutiva.
+Aunque figura entre las Trece Armas de Leyenda, Claidheim Soluis fue forjada a partir de los restos de un **[[gilgamesh-la-vara-del-dominador|Pilar de Almas]] de [[imperium|Imperium]]** (y probablemente un arma de [[azrael|Azrael]]): ese es el verdadero origen de su capacidad evolutiva.
 :::
 
 ## Estadísticas (normal / Dyrnwyn activo)

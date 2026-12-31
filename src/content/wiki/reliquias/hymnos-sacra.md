@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Hymnos Sacra** (*Teikoku*, *la voz divina*) fue el Legislador del Rey Santo **Joachim Thurston**, forjado en una sola pieza de metal azul oscuro a modo de inmenso diapasón (*Prometheus Exxet*, p. 93). Capturada por la Cofradía de Rah en [[la-guerra-de-dios|la Guerra de Dios]], reapareció siglos después en Varja en manos de **Yoshitaka Kurokami**, quien colaboró contra Baal. Reclamada por [[la-inquisicion|la Inquisición]], desapareció hace poco más de una década al morir su último portador.
+**Hymnos Sacra** (*Teikoku*, *la voz divina*) fue el Legislador del Rey Santo **Joachim Thurston**, forjado en una sola pieza de metal azul oscuro a modo de inmenso diapasón (*Prometheus Exxet*, p. 93). Capturada por la [[la-cofradia|Cofradía de Rah]] en [[la-guerra-de-dios|la Guerra de Dios]], reapareció siglos después en Varja en manos de **Yoshitaka Kurokami**, quien colaboró contra Baal. Reclamada por [[la-inquisicion|la Inquisición]], desapareció hace poco más de una década al morir su último portador.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Ent. | Rot. | Pres. |
@@ -41,6 +41,6 @@ lot: E5D1
 - **Tajo de Sonido** *(Noción 3, acción completa)*: descarga invisible de sonido (`CON`, **`60 + bono DES`**, detectar exige *Advertir `180`* o *Buscar `120`*).
 - **Pantalla de Sonido** *(Noción 3, acción completa)*: escudo sobrenatural usando Parada (**`200` PV**, solo energía, dura `3 asaltos`).
 - **Compatibilidad con *Virgo*** *(Noción 2)*: **`+40`** a *Control del Sonido* y **`+20`** a *Tajo/Pantalla*.
-- **Voz Divina** *(Noción 3)*: **`+10` Iniciativa, Daño y `HA`** cada **`3` asaltos** (máx. `+30`; reinicia en el asalto `13`).
+- **Voz Divina** *(Noción 3)*: **`+10` [[iniciativa|Iniciativa]], Daño y `HA`** cada **`3` asaltos** (máx. `+30`; reinicia en el asalto `13`).
 
 Véase [[ars-magnus|Ars Magnus]].

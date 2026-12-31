@@ -29,11 +29,11 @@ status: revisado
 lot: E6B3
 ---
 
-El duque **Mateo di Mezzo** (*Paladín Nv 4, ♂*) es el auténtico gobernante de [[elisio|Elisio]], en [[bellafonte|Bellafonte]], y reside en el **castillo santo del Amanecer** en el distrito céntrico (*El Corazón*) (*Gaïa Vol. I*, p. 107). *(Nota: las menciones a «Mezzo Forte» en Arcana Exxet, Compilación de los Foros y Complemento Web Vol. 3 corresponden a un conjuro homónimo sin relación con este personaje.)*
+El duque **Mateo di Mezzo** (*Paladín Nv 4, ♂*) es el auténtico gobernante de [[elisio|Elisio]], en [[bellafonte|Bellafonte]], y reside en el **castillo santo del Amanecer** en el distrito céntrico (*[[karh|El Corazón]]*) (*Gaïa Vol. I*, p. 107). *(Nota: las menciones a «Mezzo Forte» en Arcana Exxet, Compilación de los Foros y Complemento Web Vol. 3 corresponden a un conjuro homónimo sin relación con este personaje.)*
 
 ## Posición en Elisio
 
 - **Vínculo con [[juliano-stratto|Juliano Stratto]]:** mantiene una relación muy estrecha con el archiduque de Bellafonte mientras equilibra la sana competitividad entre las casas de los barrios (*Merello*, *Grimaldi* y los señores del sur).
-- **Entorno militar y oculto:** Elisio concentra numerosas órdenes militares que compiten anualmente en juegos de guerra; además, [[samael|Samael]] mantiene una fuerte presencia oculta en la ciudad (sobre todo de *Sylvain* y otras entidades).
+- **Entorno militar y oculto:** Elisio concentra numerosas órdenes militares que compiten anualmente en juegos de guerra; además, [[samael|Samael]] mantiene una fuerte presencia oculta en la ciudad (sobre todo de *[[cultura-sylvain|Sylvain]]* y otras entidades).
 
 Consulta [[elisio|Elisio]], [[bellafonte|Bellafonte]] y [[juliano-stratto|Juliano Stratto]].

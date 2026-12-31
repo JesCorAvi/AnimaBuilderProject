@@ -96,12 +96,12 @@ Puesto al frente del grueso de los Cuervos hace menos de un año, aparece sin av
 ## Equipamiento, Ki y habilidades
 
 * **Armas tecnomágicas:** ***Nillium*** y ***Ether*** (una espada-pistola y un revólver automático con silenciador según *El Círculo de Bardos*); `HA 270` (`Leo +10` / `E. Larga +10`), `HD 265 Esquiva`, daño `110 Espada / 80 Balas / 90 E. Larga +10`, `Turno 190` nat. / `180 E. Larga` / `170 Pistola` y `Leo (Pist.)` / `140 Leo (Espada)`. Sin armadura (*Llevar Armadura 10*).
-* **Ventajas, desventajas y artes:** *Ambidestría*, *Fobia Grave* (ruido), *Ki Imperceptible*, *Visión Nocturna*, *Inmune al dolor y al cansancio*; *Ars Magnus: Leo*, *E. Larga*; poderes: ***Inhumanidad*** y ***Zen***.
-* **Ki (`CM 250`, `Ki Genérico 96`):** Acumulaciones `FUE 1, DES 3, AGI 3, CON 1, POD 1, VOL 3`; *Uso del Ki, Control del Ki, Detección del Ki, Erudición, Eliminación de peso, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Ocultación del Ki, Aura de ocultación*. Técnicas: ***Veritas***, ***Versus*** y ***Visio Dei***.
+* **Ventajas, desventajas y artes:** *Ambidestría*, *Fobia Grave* (ruido), *Ki Imperceptible*, *Visión Nocturna*, *Inmune al dolor y al cansancio*; *[[ars-magnus|Ars Magnus]]: Leo*, *E. Larga*; poderes: ***Inhumanidad*** y ***Zen***.
+* **Ki (`CM 250`, `Ki Genérico 96`):** Acumulaciones `FUE 1, DES 3, AGI 3, CON 1, POD 1, VOL 3`; *Uso del Ki, Control del Ki, Detección del Ki, Erudición, Eliminación de peso, Extrusión de presencia, Extensión del aura al arma, Uso de la energía necesaria, Ocultación del Ki, Aura de ocultación*. Técnicas: ***[[veritas|Veritas]]***, ***Versus*** y ***Visio Dei***.
 * **Habilidades secundarias oficiales (`25` listadas):** *Ocultación del Ki 435*, *Sigilo 260*, *Ocultarse/Advertir/Buscar/Detección del Ki 250*, *Disfraz 130*, *Acrobacias 90*, *Frialdad/Resistir el dolor 75*, *Atletismo/Trepar/Ciencia/Historia/Medicina/Memorizar 65*, *Nadar 40*, *Cerrajería/Robo/Rastrear/Trucos de manos 30*, *Saltar/Estilo/Liderazgo/Venenos 20*.
 
 ## Notas curiosas
 
-* Entre los Cuervos de *El Círculo de Bardos*, **Breogan Fawr (*El Emperador*)** es peor agente que XII pero uno de los pocos capaces de plantarle cara en duelo directo gracias a su sangre de *Tuan Dalyr* león.
+* Entre los Cuervos de *El Círculo de Bardos*, **Breogan Fawr (*El Emperador*)** es peor agente que XII pero uno de los pocos capaces de plantarle cara en duelo directo gracias a su sangre de *[[alberia|Tuan Dalyr]]* león.
 
 Consulta su bloque estadístico completo en la pestaña **Anexo: Ficha de Combate**.

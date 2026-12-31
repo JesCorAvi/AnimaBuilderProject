@@ -39,7 +39,7 @@ El **Maestro Po** (*Tao Nv 10, ♂*) es un enigmático y afable anciano que lide
 
 ## Prestigio y crisis reciente
 
-- **Leyenda del *Maisen*:** en el pasado figuró entre los mejores luchadores del mundo —se dice que venció varias veces el gran torneo *Maisen*— y, pese a su edad, conserva intacto su talento. Sus monjes dominan múltiples estilos, pero solo los usan para socorrer a los débiles y preservar la paz. *(En El Círculo de Bardos, L8611, se recuerda que tampoco Po forma parte de los rarísimos artistas marciales con un Arte Marcial Avanzada en grado Arcano.)*
+- **Leyenda del *Maisen*:** en el pasado figuró entre los mejores luchadores del mundo —se dice que venció varias veces el gran torneo *Maisen*— y, pese a su edad, conserva intacto su talento. Sus monjes dominan múltiples estilos, pero solo los usan para socorrer a los débiles y preservar la paz. *(En El Círculo de Bardos, L8611, se recuerda que tampoco Po forma parte de los rarísimos artistas marciales con un [[artes-marciales|Arte Marcial]] Avanzada en grado Arcano.)*
 - **Traición de [[shang|Shang]]:** el atentado de su discípulo renegado *Shang* contra uno de los hijos del Emperador Dorado empañó la reputación del templo ante la corte; varios monjes han salido a capturarlo.
 
 Consulta [[shivat|Shivat]] y [[shang|Shang]].

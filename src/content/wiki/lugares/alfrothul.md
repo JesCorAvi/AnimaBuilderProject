@@ -38,4 +38,4 @@ El secreto del microclima es la **piedra del Sol**, un pequeño orbe de cristal 
 
 ## Personajes principales
 
-El señor de Alfrothul es **Hjörtur Trygvi** (*Maestro en armas Nv 3, ♂*), aunque su figura más célebre es el enigmático **Hrafn El Umbrío** (*Tecnicista Nv 7, ♂*), comandante de los guerreros locales.
+El señor de Alfrothul es **Hjörtur [[trygvi|Trygvi]]** (*Maestro en armas Nv 3, ♂*), aunque su figura más célebre es el enigmático **Hrafn El Umbrío** (*Tecnicista Nv 7, ♂*), comandante de los guerreros locales.

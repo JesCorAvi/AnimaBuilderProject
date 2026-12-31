@@ -29,8 +29,8 @@ lot: E6A4
 
 ## Fortaleza invicta
 
-- **Tecnomagia de *Sólomon*:** antiguo bastión militar jamás conquistado —única plaza de [[dalaborn|Dalaborn]] que resistió a los ejércitos de Rah y punto de partida del contraataque de Zhorne—. Sus murallas metálicas de más de **`8` metros**, forjadas con tecnomagia de Sólomon, resultan prácticamente infranqueables incluso por medios sobrenaturales.
+- **Tecnomagia de *[[solomon|Sólomon]]*:** antiguo bastión militar jamás conquistado —única plaza de [[dalaborn|Dalaborn]] que resistió a los ejércitos de Rah y punto de partida del contraataque de Zhorne—. Sus murallas metálicas de más de **`8` metros**, forjadas con tecnomagia de Sólomon, resultan prácticamente infranqueables incluso por medios sobrenaturales.
 - **Mando y tropas:** principal cuartel de [[tadeus-van-horsman|Tadeus Van Horsman]]; casi la mitad de sus habitantes son soldados. La gobierna su mano derecha, el joven e impetuoso general **[[yuri-olson|Yuri Olson]]** (*Maestro en Armas Nv 6, ♂*), en una sociedad dominada por la nobleza militar frente a una burguesía casi sin peso.
-- **Alcantarillado y *Logias Perdidas*:** su red subterránea rivaliza con la de [[arkangel|Arkángel]] (ambas heredadas de Sólomon) y esconde restos de **Logias Perdidas** investigados en secreto por agentes de la Emperatriz.
+- **Alcantarillado y *[[logias-perdidas|Logias Perdidas]]*:** su red subterránea rivaliza con la de [[arkangel|Arkángel]] (ambas heredadas de Sólomon) y esconde restos de **Logias Perdidas** investigados en secreto por agentes de la Emperatriz.
 
 Consulta [[dalaborn|Dalaborn]] y [[yuri-olson|Yuri Olson]].

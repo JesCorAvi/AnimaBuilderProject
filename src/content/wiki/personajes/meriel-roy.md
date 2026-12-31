@@ -32,7 +32,7 @@ status: revisado
 lot: E6B3
 ---
 
-**Meriel Roy** (*Convocadora Nv 6, ♀*) es la hermana del príncipe *Aidem Roy* de [[alberia|Alberia]] y esposa del duque *Allen Konagar* (*Maestro en Armas Nv 4, ♂*, segundo noble más poderoso del país y rival de Aidem) (*Gaïa Vol. I*, p. 69).
+**Meriel Roy** (*Convocadora Nv 6, ♀*) es la hermana del príncipe *Aidem Roy* de [[alberia|Alberia]] y esposa del duque *[[allen-konagar|Allen Konagar]]* (*Maestro en Armas Nv 4, ♂*, segundo noble más poderoso del país y rival de Aidem) (*Gaïa Vol. I*, p. 69).
 
 ## Secreto religioso y doble personalidad
 

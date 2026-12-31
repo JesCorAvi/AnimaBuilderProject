@@ -44,7 +44,7 @@ status: revisado
 lot: E4B
 ---
 
-**Sylvia Ul Del Sylvanus** (Explorador Nv 11, *Sylvain*), apodada por su pueblo la *Portadora de Desgracia* o *«Niña de Traiciones y Lágrimas»*, es la hermana melliza menor de [[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]] y una de las supervivientes de la desaparecida capital élfica **[[sylvania|Sylvania]]** (*Gaïa Vol. I*, pp. 272–275).
+**Sylvia Ul Del Sylvanus** (Explorador Nv 11, *[[cultura-sylvain|Sylvain]]*), apodada por su pueblo la *Portadora de Desgracia* o *«Niña de Traiciones y Lágrimas»*, es la hermana melliza menor de [[nerelas-ul-del-sylvanus|Nérelas Ul Del Sylvanus]] y una de las supervivientes de la desaparecida capital élfica **[[sylvania|Sylvania]]** (*Gaïa Vol. I*, pp. 272–275).
 
 ## Biografía por etapas
 
@@ -53,7 +53,7 @@ lot: E4B
 - **Vínculo opuesto con Nérelas:** mientras Taumiel instruía a Nérelas para gobernar, Sylvia —alocada, divertida, soñadora y rebelde— despreciaba el protocolo y la corona. Siempre arrastraba a su hermano a travesuras, y él asumía el castigo para protegerla (*Gaïa Vol. I*, pp. 272–273).
 
 ### Los Días del Despertar y El Final de los Cuentos de Hadas (c. 899)
-- **El amigo humano:** cuando *Eljared* y su acompañante irrumpieron en Sylvania y envolvieron a Taumiel en experimentos con metal negro de Sólomon y sujetos humanos secuestrados, Sylvia entabló amistad en secreto con uno de esos sujetos amnésicos. Se le permitió visitarlo por la respuesta positiva que mostraba, pese a la firme oposición de Nérelas (*Gaïa Vol. I*, p. 273).
+- **El amigo humano:** cuando *Eljared* y su acompañante irrumpieron en Sylvania y envolvieron a Taumiel en experimentos con metal negro de [[solomon|Sólomon]] y sujetos humanos secuestrados, Sylvia entabló amistad en secreto con uno de esos sujetos amnésicos. Se le permitió visitarlo por la respuesta positiva que mostraba, pese a la firme oposición de Nérelas (*Gaïa Vol. I*, p. 273).
 - **La apertura de las barreras:** la noche de la caída, con [[imperium|Imperium]] inyectando un virus en el *Nexus Depranon* para emponzoñar a los *Sylvain*, Sylvia halló a su amigo ensangrentado y en shock. Creyendo su susurro de que las barreras estancaban la ponzoña dentro de la ciudad, **abrió los muros sobrenaturales**, permitiendo el asalto inmediato de los ejércitos imperiales y eclesiásticos preparados fuera por Imperium (*Gaïa Vol. I*, p. 274).
 - **Supervivencia inexplicada:** sobrevivió junto a Nérelas y unos cientos de *Sylvain*, aunque ninguno recuerda con claridad qué ocurrió exactamente en las horas finales.
 

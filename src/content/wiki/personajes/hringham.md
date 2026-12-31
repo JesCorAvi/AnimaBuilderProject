@@ -80,7 +80,7 @@ lot: E1C
 
 Las epopeyas del norte narran que **Hringham** fue antaño un guerrero mortal invencible admirado incluso por los dioses (*Dramatis Personae Vol. II*, p. 29). Cuando su esposa —hija del *Clan del Norte*— murió al romperse el cuello cayendo del caballo, se arrancó el corazón con sus propias manos y desafió a **Aishia**, una de las tres parcas, cuando descendió por su alma. Contra todo pronóstico venció y exigió el regreso de su amada; orgullosa, la Muerte reconoció su derrota y lo condenó a no entrar jamás en el más allá, dejándolo atrapado entre mundos.
 
-Consumido por la ira, reunió un ejército de muertos, bestias y demonios para guerrear contra los propios dioses, pero fue derrotado por **Thuriz** y su esposa **Kenaz**, quien maldijo su carne para arder bajo el sol. Precipitado a las entrañas de la tierra, recuperó su poder según las leyendas bebiendo sangre y esencia ajena —o incluso devorando la carne muerta de un gigante creador— hasta perder toda humanidad (*DP2*, p. 30). Con el paso de los siglos se volvió melancólico y regresó a [[el-pico-del-mundo|El Pico del Mundo]] para alzar su hogar eterno: el [[castillo-de-la-medianoche|Castillo de la Medianoche]] (*Gaïa Vol. I*, p. 122), que se repliega a la Vigilia cuando no se manifiesta en Gaïa.
+Consumido por la ira, reunió un ejército de muertos, bestias y demonios para guerrear contra los propios dioses, pero fue derrotado por **[[aityr-valdyr|Thuriz]]** y su esposa **Kenaz**, quien maldijo su carne para arder bajo el sol. Precipitado a las entrañas de la tierra, recuperó su poder según las leyendas bebiendo sangre y esencia ajena —o incluso devorando la carne muerta de un gigante creador— hasta perder toda humanidad (*DP2*, p. 30). Con el paso de los siglos se volvió melancólico y regresó a [[el-pico-del-mundo|El Pico del Mundo]] para alzar su hogar eterno: el [[castillo-de-la-medianoche|Castillo de la Medianoche]] (*Gaïa Vol. I*, p. 122), que se repliega a la Vigilia cuando no se manifiesta en Gaïa.
 
 ### Apariencia y carácter
 
@@ -94,7 +94,7 @@ Hringham conoce a **Malachi** (*Príncipe Oscuro*) desde antes de volverse inmor
 
 Agradece la visita de intrusos que hayan superado los peligros de su castillo: suele conversar brevemente para saber por qué acudieron, advierte que si pierden podría alimentarse de uno o dos y les ofrece retirarse libremente llevándose lo que ya hayan saqueado (*DP2*, p. 30).
 
-En combates normales utiliza su habilidad plena por educación, pero **lucha sin estrategia**: no elimina primero a los lanzadores, cae en trampas obvias y a menudo admite la derrota o se retira si le hieren seriamente sin adoptar su forma *Nosophoros*. Solo se vuelve realmente letal —calculando cuándo preparar sus *Ars Magnus*, dosificando puntos de sangre e invocando *Balmung*— ante **creaciones del Libro de los Muertos** o ante **un igual** (solo tres o cuatro seres en toda la historia han merecido ese rango; *DP2*, p. 31).
+En combates normales utiliza su habilidad plena por educación, pero **lucha sin estrategia**: no elimina primero a los lanzadores, cae en trampas obvias y a menudo admite la derrota o se retira si le hieren seriamente sin adoptar su forma *Nosophoros*. Solo se vuelve realmente letal —calculando cuándo preparar sus *[[ars-magnus|Ars Magnus]]*, dosificando puntos de sangre e invocando *Balmung*— ante **creaciones del Libro de los Muertos** o ante **un igual** (solo tres o cuatro seres en toda la historia han merecido ese rango; *DP2*, p. 31).
 
 ## Poderes y debilidades (forma humana)
 
@@ -107,14 +107,14 @@ En combates normales utiliza su habilidad plena por educación, pero **lucha sin
   * **Grado 3 (`Gnosis 35` o `+20` sobre Natura):** estalla en cenizas dispersas varios kilómetros; entra en letargo hasta que pasado al menos un mes una parte toca sangre.
   * **Grado 4 (`Gnosis 40+`):** puede destruirlo permanentemente solo si le causó directamente al menos la mitad del daño total.
 * **Consciencia Nigromántica, Olor de la Mentira e Inmunidad Sobrenatural:** percibe a escala global muertes masivas o nigromancia; huele la mentira consciente (evitable con `RM 140`); inmune a muerte automática y metamorfosis sobrenatural.
-* **Ki y Némesis:** sustituye *Extensión del aura al arma* por *Extrusión de Vacío* ([[nemesis|Némesis]]) para activar sus *Ars Magnus* *Magnum (Liberación de Poder)* y *Samiel (Retribución Final)*.
+* **Ki y Némesis:** sustituye *Extensión del aura al arma* por *Extrusión de Vacío* ([[nemesis|Némesis]]) para activar sus *Ars [[iglesia-de-abel|Magnus]]* *Magnum (Liberación de Poder)* y *Samiel (Retribución Final)*.
 * **Debilidades (*La Leyenda del Vampiro*):**
   * **Plata y Madera:** atravesar su corazón en forma humana impide la transformación a *Nosophoros* y suma **`+5` al Gnosis efectivo** del golpe para *La Maldición de la Vida Eterna*.
   * **Luz del Sol:** **`5 PV/turno`** en humano (`50 PV/turno` en *Nosophoros*), sin mitigación, anula regeneración e impide transformarse; la mitad es daño *Sacrificio* (solo curado con sangre: `5–25 PV`/día). No lo mata (para en `0 PV` con *Debilidad* y `-40` a toda acción).
 
 ## Hringham Nosophoros (+3 nivel)
 
-Una monstruosidad de casi cinco metros de altura con torso descomunal, pelaje negro cenizo, costillas expuestas, cráneo animal de hueso gris con cornamenta de ciervo negra y corona de espinas (*DP2*, pp. 29, 32). La transformación dura `1` asalto (solo dañable por `Gnosis 40+`) y mantiene reservas de PV separadas (`735 PV`, `FUE/DES/CON 16`, `AGI 11`, `TA Natural 8 / ENE 4`). Conserva sus secundarias de conocimiento humanas y pierde *Ars Magnus*, *Tablas de Armas/Estilo* y *Artes Marciales*, manteniendo **Némesis**.
+Una monstruosidad de casi cinco metros de altura con torso descomunal, pelaje negro cenizo, costillas expuestas, cráneo animal de hueso gris con cornamenta de ciervo negra y corona de espinas (*DP2*, pp. 29, 32). La transformación dura `1` asalto (solo dañable por `Gnosis 40+`) y mantiene reservas de PV separadas (`735 PV`, `FUE/DES/CON 16`, `AGI 11`, `TA Natural 8 / ENE 4`). Conserva sus secundarias de conocimiento humanas y pierde *Ars Magnus*, *Tablas de Armas/Estilo* y *[[artes-marciales|Artes Marciales]]*, manteniendo **Némesis**.
 
 * **Garras y Fauces Monstruosas:** arma natural tamaño *Gigantesco*, ataca en `ENE`, daño incrementado (`175`), `-3 TA` (p. 29) / `-4 TA` (p. 32). Permite **Presa** a `-20` (manteniendo víctima media o menor en una mano a `-20`).
 * **Ataque Sobrenatural** (1/asalto, sin repetir dos turnos seguidos): *Apéndices Espectrales* (`2` ataques `ENE`, `50 m`, `-2 TA`, *Cegado* sin ver espíritus); *Espino Negro* (área `25 m`, `PEN 150`, sin discriminar); *Condena* (`PEN 120`, `-2 TA`, si daña exige `RM 120` o el alma se destruye en el vórtice); *Invierno* (`ENE 200`, `25 m`, `-4 TA`, daño incrementado).
@@ -138,7 +138,7 @@ Aunque el *Clan del Norte* siguió el mismo estilo conceptual y conocimientos qu
 * Su color favorito es el **verde**, como los ojos de su esposa; no sueña durante sus letargos.
 * Luchó en la [[tercera-guerra-secreta-baal|Tercera Guerra Secreta]] defendiendo la *Ciudad Santa de Kheni* engañado por [[etheldrea|Etheldrea]] (*Gaïa Vol. II*, p. 172), y acabó agradeciéndoselo porque disfrutó enormemente el combate.
 * Visita cada cincuenta años a la Reina de [[bekent|Bekent]] para retarla a juegos con apuestas (*Gaïa Vol. II*, p. 109).
-* Aunque ha perdido varios combates sin esforzarse, **la única entidad que lo derrotó luchando al 100 % fue *Amaterasu no Mikoto***: Hringham reconoció que ni en cien revanchas cambiaría el resultado.
+* Aunque ha perdido varios combates sin esforzarse, **la única entidad que lo derrotó luchando al 100 % fue *[[amaterasu|Amaterasu no Mikoto]]***: Hringham reconoció que ni en cien revanchas cambiaría el resultado.
 * Los padres de su esposa forjaron **Balmung** a cambio de que rompiera su compromiso con su hija; Hringham aceptó la espada y se casó en secreto de todos modos.
 
 Consulta sus estadísticas completas en **Anexo: Ficha de Combate**.

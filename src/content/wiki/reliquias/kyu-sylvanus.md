@@ -27,7 +27,7 @@ lot: E5B
 **Kyu Sylvanus** es un hacha de mano viva y consciente creada por la alquimista [[cultura-daimah|daimah]] **Nekomusume** —aprendiz de Gaudemus— por encargo de los Kami del Ten-gati (*Prometheus Exxet*, p. 72). Mezcla estética sylvain, rasgos daimah y energía oriental, y está decorada con un hermoso rostro femenino.
 
 ## Personalidad y paradero
-Concebida para detectar y sellar grietas del Samsara, continuó su labor incluso tras llegar al Viejo Continente. De carácter **benigno, formal y ceremonial**, pierde los nervios con enorme facilidad: grita, se enfurruña y exige disculpas antes de volver a su pose solemne. Actualmente yace abandonada en unas ruinas tras discutir con su anterior dueño —esperando ansiosa a alguien nuevo porque está *muy, muy, muy aburrida*.
+Concebida para detectar y sellar grietas del [[shivat|Samsara]], continuó su labor incluso tras llegar al Viejo Continente. De carácter **benigno, formal y ceremonial**, pierde los nervios con enorme facilidad: grita, se enfurruña y exige disculpas antes de volver a su pose solemne. Actualmente yace abandonada en unas ruinas tras discutir con su anterior dueño —esperando ansiosa a alguien nuevo porque está *muy, muy, muy aburrida*.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

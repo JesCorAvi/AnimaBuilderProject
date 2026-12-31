@@ -74,7 +74,7 @@ lot: R1
 | Sigla | Nombre | Tipo | Impacto principal en juego |
 | --- | --- | --- | --- |
 | `FUE` | Fuerza | Física | Daño cuerpo a cuerpo, carga/peso, rotura, controles de [[presa|Presa]]/Derribo. |
-| `DES` | Destreza | Física | `HA`, `HP`, Proyección Mágica/Psíquica, [[iniciativa|Turno]], motricidad fina. |
+| `DES` | Destreza | Física | `HA`, `HP`, [[lanzamiento-y-proyeccion-magica|Proyección Mágica]]/Psíquica, [[iniciativa|Turno]], motricidad fina. |
 | `AGI` | Agilidad | Física | `HE`, [[iniciativa|Turno]], Tipo de Movimiento, acrobacias y equilibrio. |
 | `CON` | Constitución | Física | PV base, [[cansancio-y-recuperacion|Cansancio]], Regeneración, `RF`, `RE` y `RV`. |
 | `INT` | Inteligencia | Psíquica/mental | Conocimiento, idiomas, aprendizaje de conjuros y ciencias. |
@@ -106,7 +106,7 @@ La **Presencia** mide el peso existencial de un ser u objeto: en personajes vale
 | **`RM` (Mágica)** | `Presencia + POD` | Conjuros y efectos místicos. |
 | **`RP` (Psíquica)** | `Presencia + VOL` | Poderes mentales y efectos sobre la mente. |
 
-**Tirada y éxito automático:** se tira `1d100 + Resistencia` **sin Tirada Abierta**. Un `100` natural siempre supera el control; si la Resistencia base ya supera la dificultad, se aprueba automáticamente (ver errata abajo).
+**Tirada y éxito automático:** se tira `1d100 + Resistencia` **sin [[pifias-y-tiradas-abiertas|Tirada Abierta]]**. Un `100` natural siempre supera el control; si la Resistencia base ya supera la dificultad, se aprueba automáticamente (ver errata abajo).
 
 :::author-faq{id="faq-car-res-auto"}:::
 

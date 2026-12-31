@@ -55,7 +55,7 @@ lot: R12C
 | **Bárbaro (`p. 59`) y precios (`p. 68`)** | *Hacha de combate* = dos manos; *Pólvora* (2 disp.) `10 MO`; *Catalejo* `150 MO`; *Libro grande* `1 MO` |
 | **Armas (`pp. 69–74`)** | *Espada ancha `-5`* daño `45`; *Enormes* `+6 ENT/+3 ROT`, *Gigantes* `+16 ENT/+8 ROT`; críticos presa = `CON`; FUE 1/2m: *Bastarda `7/9`, Lanza `4/6`, Tridente `6/7`, Hacha leñador `5/7`*; *Jabalina* cadencia `80`; *Arco Largo (Compuesto)* 2 manos |
 | **Yelmos / Vuelo / Lanzamiento (`pp. 79, 85, 91`)** | Duros: *Anilla, Frentón, Coronilla, Completo Abierto*; blando: *Capucha de malla*; *Tabla 40 Vuelo* `7–14`; `4` proyectiles `-30` |
-| **Esencia (`p. 119`) y *Jedah* (`p. 267`)** | Vía opuesta a *Esencia* = *Ilusión*; *Señor de las Sombras* exige **`Elan 65`** |
+| **Esencia (`p. 119`) y *[[jedah|Jedah]]* (`p. 267`)** | Vía opuesta a *Esencia* = *Ilusión*; *Señor de las Sombras* exige **`Elan 65`** |
 | **Conjuros (`pp. 127–177`)** | *Rey Pesadillas* (`p. 127`): GN 30 si sueño agradable; *Metamorfismo* (`p. 131`): sin `+10 m`; *Destr. Matrices* (`p. 134`): Pasivo; *Magia Cap. Fuego* (`p. 147`): `+1` solo `1` atrib.; *Crear Ifreet* (`p. 147`): elem. fuego; *Escudo Magnético* (`p. 149`): Pasivo/Defensa; *Resistencia* (`p. 150`): `+50 PV`; *Barrera Almas* (`p. 152`): *Lluvia de Destrucción*; *Confusión* (`p. 157`): `RM 120`; *Drenar Vida* (`p. 160`): Pasivo; *Cambio Aspecto* (`p. 169`): sin `+10` Presencia; *Desproteger* (`p. 160`): Automático; *Fortalecer Magia* (`p. 177`): Nv `90–100` |
 | **Psíquicos (`pp. 207–209`)** | *Incr. Percepción*: sin añadido; *Incr. Total*: ½ progreso sobre `10`; *Descarga/Cúpula de Energía*: visibles sin ver matrices |
 

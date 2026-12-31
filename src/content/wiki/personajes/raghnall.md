@@ -28,6 +28,6 @@ lot: G6B
 
 **Raghnall** (*Sombra Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 70).
 
-Raghnall su único hijo, le asquea esa visión y sólo desea que los suyos vuelvan a convertirse en nómadas salvajes como otras tribus Tuan Dalyr.
+Raghnall su único hijo, le asquea esa visión y sólo desea que los suyos vuelvan a convertirse en nómadas salvajes como otras tribus [[alberia|Tuan Dalyr]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

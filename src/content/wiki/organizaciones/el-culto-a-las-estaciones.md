@@ -25,9 +25,9 @@ status: revisado
 lot: G3
 ---
 
-**El Culto a las Estaciones** es una religión ancestral de origen *Daimah* nacida en *Varja* hace más de cinco mil años (*Gaïa Vol. II*, p. 165). Carece de dioses: todo lo existente posee un espíritu que integra el **alma de Gaïa**, cuya cosmogonía niega principio o fin. Aunque sus ciclos se repiten eternamente, el espíritu del mundo envejece poco a poco y requiere rituales que le «recuerden» cuándo cerrar un ciclo e iniciar el siguiente.
+**El Culto a las Estaciones** es una religión ancestral de origen *[[cultura-daimah|Daimah]]* nacida en *Varja* hace más de cinco mil años (*Gaïa Vol. II*, p. 165). Carece de dioses: todo lo existente posee un espíritu que integra el **alma de Gaïa**, cuya cosmogonía niega principio o fin. Aunque sus ciclos se repiten eternamente, el espíritu del mundo envejece poco a poco y requiere rituales que le «recuerden» cuándo cerrar un ciclo e iniciar el siguiente.
 
-Cada persona nace ligada a una estación que moldea su alma. Su simbología es reducida —cuatro marcas semejantes a kanjis arcaicos que representan los cuatro elementos—. Entre humanos no existen iglesias organizadas, pero hay varios miles de fieles repartidos por *Varja* y el Nuevo Continente (en especial [[pristina|Pristina]], [[corinia|Corinia]] y [[espheria|Espheria]]) que practican desde gestos al alba y ocaso hasta grandes festivales.
+Cada persona nace ligada a una estación que moldea su alma. Su simbología es reducida —cuatro marcas semejantes a kanjis arcaicos que representan los cuatro elementos—. Entre humanos no existen iglesias organizadas, pero hay varios miles de fieles repartidos por *Varja* y el [[eurakia-y-los-interregnos|Nuevo Continente]] (en especial [[pristina|Pristina]], [[corinia|Corinia]] y [[espheria|Espheria]]) que practican desde gestos al alba y ocaso hasta grandes festivales.
 
 ## Las cuatro figuras sacerdotales y el Festival
 

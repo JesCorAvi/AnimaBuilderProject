@@ -28,6 +28,6 @@ lot: G6D
 
 **Diego García** (*Hechicero Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 169).
 
-Diego García un miembro de la Orden de Yehudah que quiere extender su poder en el principado gracias a los Veracruz.
+Diego García un miembro de la Orden de [[orden-de-yehudah|Yehudah]] que quiere extender su poder en el principado gracias a los Veracruz.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

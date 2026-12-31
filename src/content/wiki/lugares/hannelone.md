@@ -33,6 +33,6 @@ lot: E6A2
 Ninguno de sus habitantes es humano. Valiéndose de extraordinarios poderes mágicos y maestría sobre la ilusión, llevan siglos pasando por un pacífico pueblo humano y manteniendo contactos ocasionales y reservados con aldeas vecinas. Su disfraz ha engañado incluso a agentes de **[[samael|Samael]]** y a los templarios de **[[tol-rauko|Tol Rauko]]** que visitaron la aldea en el pasado.
 :::
 
-- **Líderes y conflicto generacional:** la comunidad está guiada por una antigua reina *Sylvain*, **Marionneh Ul Del Liannes** (*Ilusionista Nv 8, ♀*), cuyo único deseo es vivir en paz. Sin embargo, algunos jóvenes impulsivos quieren conocer el mundo exterior y ya han empezado a escaparse; entre ellos figura la propia hija de Marionneh, **Kaithel Ul Del Liannes** (*Explorador Nv 3, ♀*).
+- **Líderes y conflicto generacional:** la comunidad está guiada por una antigua reina *Sylvain*, **[[marionneh-ul-del-liannes|Marionneh Ul Del Liannes]]** (*Ilusionista Nv 8, ♀*), cuyo único deseo es vivir en paz. Sin embargo, algunos jóvenes impulsivos quieren conocer el mundo exterior y ya han empezado a escaparse; entre ellos figura la propia hija de Marionneh, **[[kaithel-ul-del-liannes|Kaithel Ul Del Liannes]]** (*Explorador Nv 3, ♀*).
 
 Consulta [[galgados|Galgados]] y [[cultura-sylvain|Cultura Sylvain]].

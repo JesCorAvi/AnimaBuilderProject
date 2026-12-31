@@ -25,12 +25,12 @@ status: revisado
 lot: E6A2
 ---
 
-**Uzure** (*Ciudad, `9.000+` habitantes*) nació en [[remo|Remo]] hace poco más de tres siglos como un ambicioso proyecto recreativo que trasladó objetos, monumentos y edificios enteros desde el Nuevo Continente para entretener a la nobleza imperial (*Gaïa Vol. I*, p. 101). Al pasar esa moda se quedaron inmigrantes de [[itzi|Itzi]] y [[elcia|Elcia]], otorgando a la ciudad una arquitectura extraordinariamente heterogénea.
+**Uzure** (*Ciudad, `9.000+` habitantes*) nació en [[remo|Remo]] hace poco más de tres siglos como un ambicioso proyecto recreativo que trasladó objetos, monumentos y edificios enteros desde el [[eurakia-y-los-interregnos|Nuevo Continente]] para entretener a la nobleza imperial (*Gaïa Vol. I*, p. 101). Al pasar esa moda se quedaron inmigrantes de [[itzi|Itzi]] y [[elcia|Elcia]], otorgando a la ciudad una arquitectura extraordinariamente heterogénea.
 
 ## Crisis actual y poder real
 
 - **Penuria y saqueadores:** se autoabastece con agricultura local y artesanía modesta, pero la guerra, el cierre comercial imperial y los saqueadores nocturnos están provocando grave escasez de alimentos.
-- **Gobierno aparente y caciques:** oficialmente la rige la baronesa **Elia Di La Roca** (*Novel Nv 2, ♀*), pero el poder real pertenece a una agrupación de caciques de barrio encabezada por **Nuro Harazdi** (*Hechicero Nv 6, ♂*), hombre respetado que practica en secreto tradiciones chamánicas ancestrales.
+- **Gobierno aparente y caciques:** oficialmente la rige la baronesa **Elia Di La Roca** (*Novel Nv 2, ♀*), pero el poder real pertenece a una agrupación de caciques de barrio encabezada por **[[nuro-harazdi|Nuro Harazdi]]** (*Hechicero Nv 6, ♂*), hombre respetado que practica en secreto tradiciones chamánicas ancestrales.
 - **Ritual de fertilidad:** muchos monumentos traídos de Itzi son en realidad artefactos sobrenaturales; Nuro busca los componentes necesarios para activar un ritual que fertilice las tierras cercanas. Además, [[samael|Samael]] y los *Buscadores* de [[sol-negro|Sol Negro]] tienen fuerte presencia en la ciudad.
 
 Consulta [[remo|Remo]] y [[itzi|Itzi]].

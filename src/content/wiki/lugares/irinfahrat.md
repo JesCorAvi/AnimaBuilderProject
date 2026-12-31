@@ -30,6 +30,6 @@ lot: E6A2
 ## Sociedad, gastronomía y gobierno
 
 - **Vida y cocina:** compuesto por humildes casas de barro y madera (solo sobresale el sencillo palacio del sultán) y accesible casi exclusivamente por mar. A pesar de su pobreza y escasez de ingredientes, su **gastronomía** es celebrada incluso fuera de Kushistán y atrae visitantes desde largas distancias. Sus vecinos son cordiales una vez se gana su confianza.
-- **Sultán viajero:** su gobernante **Fadir al Dawla** (*Ilusionista Nv 3, ♂*), simpático y excéntrico apasionado de la cocina, delegó temporalmente el poder en su hijo **Hissam** (*Novel Nv 1, ♂*) para recorrer Gaïa probando sus ideas culinarias y buscando devolver el esplendor a su patria.
+- **Sultán viajero:** su gobernante **Fadir al Dawla** (*Ilusionista Nv 3, ♂*), simpático y excéntrico apasionado de la cocina, delegó temporalmente el poder en su hijo **[[hissam|Hissam]]** (*Novel Nv 1, ♂*) para recorrer Gaïa probando sus ideas culinarias y buscando devolver el esplendor a su patria.
 
 Consulta [[kushistan|Kushistán]] y [[nanwe|Nanwe]].

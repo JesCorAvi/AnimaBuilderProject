@@ -36,7 +36,7 @@ lot: E5F1
 | **Siglos posteriores** | Cada **`50–100` años** la golpea una calamidad distinta: **peste**, **huracán**, **plaga de insectos**, **lluvia de pequeños meteoros**, entre otras. |
 
 ## Gobierno y facciones
-El casco antiguo reúne mansiones nobles y el **Castillo de Bier**, sede de los príncipes de Moth hasta que *Lucer Grey* se trasladó a [[graven|Graven]]. Hoy gobierna el duque **Vasska Faivorich** (*Hechicero Nv 6, ♂*), un poderoso brujo que milita **paralelamente en la [[orden-de-magus|Orden de Magus]] y la [[orden-de-yehudah|Orden de Yehudah]]**. Además, Torda es la **única ciudad de Moth con una tienda de objetos sobrenaturales de [[sol-negro|Sol Negro]]**.
+El casco antiguo reúne mansiones nobles y el **Castillo de Bier**, sede de los príncipes de Moth hasta que *Lucer Grey* se trasladó a [[graven|Graven]]. Hoy gobierna el duque **[[vasska-faivorich|Vasska Faivorich]]** (*Hechicero Nv 6, ♂*), un poderoso brujo que milita **paralelamente en la [[orden-de-magus|Orden de Magus]] y la [[orden-de-yehudah|Orden de Yehudah]]**. Además, Torda es la **única ciudad de Moth con una tienda de objetos sobrenaturales de [[sol-negro|Sol Negro]]**.
 
 ## Los tres cementerios
 En las afueras se alzan tres cementerios amurallados cerrados de noche: el **Cementerio Viejo** y el **Nuevo Cementerio** (pueblo llano), y el **Campo del Cielo** (nobleza).

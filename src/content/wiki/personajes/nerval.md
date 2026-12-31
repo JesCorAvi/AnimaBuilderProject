@@ -35,7 +35,7 @@ status: revisado
 lot: F5A
 ---
 
-**Nerval**, *Defensor de los Perdidos*, data de los primeros siglos de la Era del Caos y fue el primero de los *Lim Shide* cuyo nombre ha sobrevivido (*Arcana Exxet*, pp. 74–75). De su leyenda solo perdura una certeza: jamás murió una sola persona bajo su protección.
+**Nerval**, *Defensor de los Perdidos*, data de los primeros siglos de la [[historia-y-cronologia-de-gaia|Era del Caos]] y fue el primero de los *Lim Shide* cuyo nombre ha sobrevivido (*Arcana Exxet*, pp. 74–75). De su leyenda solo perdura una certeza: jamás murió una sola persona bajo su protección.
 
 ## Modificadores de invocación y Llaves
 
@@ -51,7 +51,7 @@ lot: F5A
 
 - **Alerta Absoluta:** ventaja *Sentido del Peligro*.
 - **Nestor (Armadura):** coraza de hueso de dragón con **`TA 5`** física y **`TA 3`** contra **`ENE`**, pero **`-40` al Turno**.
-- **Defensor de los perdidos:** se considera en posesión del Ars Magnus Menor *Guardián*.
+- **Defensor de los perdidos:** se considera en posesión del [[ars-magnus|Ars Magnus]] Menor *Guardián*.
 
 ## Grados de afinidad
 

@@ -26,7 +26,7 @@ status: revisado
 lot: G6F
 ---
 
-**Lydiel Ul Del Zeruel** (*Ilusionista Nv 6, ♀ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 22).
+**Lydiel Ul Del Zeruel** (*Ilusionista Nv 6, ♀ [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 22).
 
 Lydiel Ul Del Zeruel a quién se le encargó eliminar.
 

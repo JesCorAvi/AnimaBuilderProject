@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Sylphide** (*estoque del viento*) es un estoque élfico reforjado hace menos de dos siglos por un alquimista de la Orden de Magus en Galgados con poder residual de una *Arias Vayu* (*Prometheus Exxet*, p. 47).
+**Sylphide** (*estoque del viento*) es un estoque élfico reforjado hace menos de dos siglos por un alquimista de la Orden de Magus en [[galgados|Galgados]] con poder residual de una *[[arias-vayu|Arias Vayu]]* (*Prometheus Exxet*, p. 47).
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Enter. / Rot. / Pres. |
@@ -36,6 +36,6 @@ lot: F4B
 
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `13.500 MO` (`B`, bajo encargo).
 - **Calidad y Velocidad:** estoque **`+10`** con un bono especial adicional de **`+10` al Turno**.
-- **Estocada Final** *(Noción de Uso 3)*: desde **`> 5 m`**, pliega el espacio hasta un blanco; si no la espera (1.ª–2.ª vez), tira *Advertir* **`Muy Difícil/Absurdo`** o sufre *Sorpresa* o flanco/espalda. Recarga: **`5` asaltos**.
+- **Estocada Final** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3)*: desde **`> 5 m`**, pliega el espacio hasta un blanco; si no la espera (1.ª–2.ª vez), tira *Advertir* **`Muy Difícil/Absurdo`** o sufre *Sorpresa* o flanco/espalda. Recarga: **`5` asaltos**.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

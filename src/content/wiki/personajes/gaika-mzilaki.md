@@ -28,6 +28,6 @@ lot: G6B
 
 **Gaika Mzilaki** (*Novel Nv 1, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 82).
 
-Gaika Mzilaki es la princesa de una tribu de Itzi que ha sido entregada en sacrificio a un viejo espíritu demoníaco de la podredumbre llamado Kuazkelmonde.
+Gaika Mzilaki es la princesa de una tribu de Itzi que ha sido entregada en sacrificio a un viejo espíritu demoníaco de la podredumbre llamado [[la-joven-esclava|Kuazkelmonde]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

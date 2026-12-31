@@ -47,7 +47,7 @@ lot: R11
 
 ## Naturaleza, Reinas y Príncipes (pp. 038–039)
 
-Los **demonios** nacen como «elementales de mal» ancestrales o a partir de **almas mortales** corrompidas moldeadas por una de las seis **Reinas Demonio** (entidades de al menos 2.ª Jerarquía, con *Tiamat* como la más célebre). Los **Príncipes Demonio** encarnan los siete pecados capitales (2.ª Jerarquía fuera de Círculo; si uno cae, su esencia salta a otro demonio poderoso). No existe un «Infierno» físico: residen en el límite entre el Flujo de Almas y el mundo real, o vagan entre *La Vigilia* y Gaïa.
+Los **demonios** nacen como «elementales de mal» ancestrales o a partir de **almas mortales** corrompidas moldeadas por una de las seis **Reinas Demonio** (entidades de al menos 2.ª Jerarquía, con *Tiamat* como la más célebre). Los **Príncipes Demonio** encarnan los siete pecados capitales (2.ª Jerarquía fuera de Círculo; si uno cae, su esencia salta a otro demonio poderoso). No existe un «Infierno» físico: residen en el límite entre el [[cosmologia-y-la-vigilia|Flujo de Almas]] y el mundo real, o vagan entre *La Vigilia* y Gaïa.
 
 ## Regla Vulnerable a lo Sagrado (p. 039)
 

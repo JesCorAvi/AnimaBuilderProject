@@ -51,7 +51,7 @@ lot: R12A
 Por su naturaleza ligada al alma de Gaïa, los dragones **no** pueden ser atados como familiares ni sometidos por convocatoria convencional; su único vínculo permanente es el **Pacto** (menos de un centenar sellados en toda la historia). La unión es **voluntaria**, **única** e **irreversible** salvo por muerte: el dragón funde la mitad de su alma con el mortal, convirtiéndolo en un *Elegido del Dragón*.
 
 - **Ganancia de niveles:** el participante de nivel inferior gana tantos niveles como la **mitad de la diferencia** (redondeo abajo; *ej.:* Nv `3` + dragón Nv `9` → el PJ sube **`+3` niveles**). Si el mortal tiene nivel superior, es el dragón quien sube; si la diferencia es `0` o `1`, **ambos** ganan **`+1` nivel**.
-- **El sacrificio (*Tabla 35*):** el precio es impredecible e involuntario (se elige por DJ o `1d100` en *Tabla 35*: **`41–44`** capacidad de soñar, **`45–48`** esperanza o ganas de vivir, hasta **`85–00`** razón de ser). Tras la activación de la *Máquina de Rah*, la mayoría de dragones y Elegidos cayeron en letargo.
+- **El sacrificio (*Tabla 35*):** el precio es impredecible e involuntario (se elige por DJ o `1d100` en *Tabla 35*: **`41–44`** capacidad de soñar, **`45–48`** esperanza o ganas de vivir, hasta **`85–00`** razón de ser). Tras la activación de la *[[maquina-de-rah|Máquina de Rah]]*, la mayoría de dragones y Elegidos cayeron en letargo.
 
 ## Los Cinco Lazos del Elegido (p. 292)
 

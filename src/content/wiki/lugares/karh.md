@@ -37,7 +37,7 @@ lot: E5F1
 Tras la cosecha anual se celebra una gran feria culminada por el **Certamen Gremial**: familias nobles y burguesas patrocinan a maestros artesanos para que expongan sus mejores obras e inventos; el ganador aporta un enorme peso político ante el Consejo (*Gaïa Vol. I*, p. 81). Aunque oficialmente abierto a todos, quienes no pertenecen a los Gremios suelen ser sobornados o ignorados, y no faltan sabotajes, secuestros ni asesinatos. Los artesanos de la familia **Rotermaiyer** llevan **tres años seguidos** ganando entre rumores de irregularidades.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-**Trama de espionaje vinícola (*Gaïa Vol. I*, p. 83):** el productor local **Simón Gudmunson** desvía vino de contrabando hacia un terrateniente de Togarini a través de principados neutrales. Su vecino y pretendiente despechado de su prometida *Christina*, **Paul Wedger** (*Asesino Nv 4, ♂*, espía de [[les-jaeger|Les Jaeger]]), ha introducido información secreta en un envío y chantajea a Christina con denunciar a Simón por traición si no lo abandona.
+**Trama de espionaje vinícola (*Gaïa Vol. I*, p. 83):** el productor local **Simón Gudmunson** desvía vino de contrabando hacia un terrateniente de Togarini a través de principados neutrales. Su vecino y pretendiente despechado de su prometida *Christina*, **[[paul-wedger|Paul Wedger]]** (*Asesino Nv 4, ♂*, espía de [[les-jaeger|Les Jaeger]]), ha introducido información secreta en un envío y chantajea a Christina con denunciar a Simón por traición si no lo abandona.
 :::
 
 Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

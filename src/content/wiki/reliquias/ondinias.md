@@ -38,7 +38,7 @@ Inspirada en las corrientes marinas, el arma representa a una joven ondina cuyo 
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320`.
 - **Calidad y naturaleza:** hacha de mano de **calidad `+5`** capaz de **dañar energía**.
 - **Elemental (Agua):** inflige daño adicional contra criaturas vulnerables al agua.
-- **Hacha de Agua** *(Noción de Uso 2)*: a voluntad se vuelve líquida manteniendo una sola pieza. Incapaz de cortar en ese estado, permite ejecutar una maniobra de [[presa|presa]] **sin penalizador** con atributo equivalente a **`FUE 8`** (sin causar daño ni poder atacar con el hacha mientras dure el agarre).
+- **Hacha de Agua** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: a voluntad se vuelve líquida manteniendo una sola pieza. Incapaz de cortar en ese estado, permite ejecutar una maniobra de [[presa|presa]] **sin penalizador** con atributo equivalente a **`FUE 8`** (sin causar daño ni poder atacar con el hacha mientras dure el agarre).
 - **Ola** *(Ritual)*: al golpear el suelo con fuerza proyecta una ola en una línea de **`3 m` de ancho × `20 m` de largo**. Emplea la `HA` del portador con **`-20`**, es parcialmente inmaterial (solo parable con escudos medios o superiores o armas que detengan energía), ataca en **Contundente (Daño base `30`)** y produce impacto de **`FUE 10`**. Para reactivarla debe mojarse en **agua salada**.
 
 Véase [[fundamentos-de-artefactos|Fundamentos de Artefactos]] y [[maniobras-de-combate|Maniobras de Combate]].

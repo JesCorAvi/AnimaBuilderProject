@@ -37,10 +37,10 @@ Por encima de los Kami locales destacan seis grandes deidades que personifican c
 
 | Gran Kami | Dominio y notas |
 | --- | --- |
-| **Varja** | Espíritu de la gran isla y señor supremo de los Kami. Se encarnó en su propio hijo mortal como *Amaterasu no Mikoto*, primer emperador del ancestral *Kuon Teikoku*. Protector de las dinastías imperiales de [[lannet|Lannet]] y [[shivat|Shivat]]. |
+| **Varja** | Espíritu de la gran isla y señor supremo de los Kami. Se encarnó en su propio hijo mortal como *[[amaterasu|Amaterasu no Mikoto]]*, primer emperador del ancestral *Kuon [[hymnos-sacra|Teikoku]]*. Protector de las dinastías imperiales de [[lannet|Lannet]] y [[shivat|Shivat]]. |
 | **Michinokami** | Diosa de los caminos, piedras y buena fortuna; comparte trono en *Ten-gati* con su esposo *Yamato no Shura*. Protectora de la familia *Asakura*. |
-| **Karasu no Yoru** | *El Hechicero*, señor de la luna, la oscuridad y las artes sobrenaturales; vela a los muertos mediante cuervos. Protector de los *Karasuma* y presunto creador de la *Magatama* de madera. |
-| **Umetsuki** | Señora de los océanos y madre de *Yagarema*, célebre por su carácter voluble. Protectora de la casa *Takashi*. Supuestamente destruida hace siete siglos por su hija *Yukari* (aunque al persistir los océanos se ignora si vive o si Yukari absorbió su poder). |
+| **Karasu no Yoru** | *[[ambrose-magus|El Hechicero]]*, señor de la luna, la oscuridad y las artes sobrenaturales; vela a los muertos mediante cuervos. Protector de los *Karasuma* y presunto creador de la *Magatama* de madera. |
+| **Umetsuki** | Señora de los océanos y madre de *Yagarema*, célebre por su carácter voluble. Protectora de la casa *Takashi*. Supuestamente destruida hace siete siglos por su hija *[[yukari-nozuel|Yukari]]* (aunque al persistir los océanos se ignora si vive o si Yukari absorbió su poder). |
 | **Yamato no Shura** | Dios supremo de la guerra y las tormentas, segundo luchador tras Amaterasu; representado con máscara demoníaca y general de *Ten-gati*. Protector de los *Kurokami* y abuelo del Shogun oscuro *Hideyuki*. |
 | **Taiyonohikari** | Sol y luz, de sexo ambiguo; hermano mayor de *Karasu no Yoru* y guardián de la familia *Konoe*. |
 
@@ -50,7 +50,7 @@ Por encima de los Kami locales destacan seis grandes deidades que personifican c
 - **Shoten / Nai Shoten:** clero oficial al servicio del gobierno en grandes metrópolis y templos de *Kotoamatsukami* (*Gaïa Vol. I*, p. 258).
 - **Tasogare no Shinsou (Sacerdotes del Crepúsculo):** independientes del culto a los Kami, vestidos de negro y tatuados en la frente; ofician funerales y contienen espíritus de los muertos. Solo se reúnen cuando muere el gran sacerdote de la capital para que el Emperador nombre sucesor.
 - **Bukkoshamori (guardianes de los muertos):** subordinados a los *Tasogare*, vigilan las *Puertas del Infierno* entre festivales (en aldeas pequeñas asume su tarea el propio *Tasogare*). Se rumorea que existen guardianes errantes dedicados a devolver espíritus perdidos.
-- **Kagami no Miko (Sacerdotisas del Espejo):** casi todas *Saniwas* capaces de ver y hablar con los difuntos; suelen ser una por Templo del Crepúsculo (dos o tres en los mayores). Carecen de poder político pero sus consejos son sagrados; viven apartadas con voto de celibato cuya ruptura conlleva ejecución para ambos amantes.
+- **[[kagami|Kagami]] no Miko (Sacerdotisas del Espejo):** casi todas *Saniwas* capaces de ver y hablar con los difuntos; suelen ser una por Templo del Crepúsculo (dos o tres en los mayores). Carecen de poder político pero sus consejos son sagrados; viven apartadas con voto de celibato cuya ruptura conlleva ejecución para ambos amantes.
 - **Festivales y *Toya*:** cada pueblo celebra más de treinta fiestas anuales (si falta sacerdote se elige por votación un *Toya* honorífico). El intento de Lannet hace menos de un siglo de unificarlas fracasó (*Gaïa Vol. I*, p. 258).
 - **Festival de Ayakashi y Puertas del Infierno:** en la primera semana de agosto se incineran los cuerpos acumulados durante el año en fosas subterráneas (*Puertas del Infierno*, o *Salas de los Muertos* en templos familiares). Sus cenizas, mezcladas con arroz y leche, se arrojan al río (o en barquitas de cáñamo con vela en la costa). Las Puertas son en realidad brechas hacia el *Samsara* donde se congregan espectros de la Vigilia que obedecen a las *Kagami no Miko* esperando alcanzar el descanso (*Gaïa Vol. I*, p. 258).
 

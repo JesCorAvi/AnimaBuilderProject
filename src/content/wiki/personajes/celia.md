@@ -39,7 +39,7 @@ lot: E6B1
 
 ## Deserción de Selene (Dramatis Personae, p. 7)
 
-- **Rivalidad con Kali:** durante su formación en la isla de Selene fue la única adepta capaz de igualar el prodigioso talento marcial de [[kali|Kali]], la hija de *Alaxa*. Entre ambas nació una mezcla de fuerte rivalidad y profundo compañerismo.
+- **Rivalidad con Kali:** durante su formación en la isla de Selene fue la única adepta capaz de igualar el prodigioso talento marcial de [[kali|Kali]], la hija de *[[alaxa|Alaxa]]*. Entre ambas nació una mezcla de fuerte rivalidad y profundo compañerismo.
 - **La prueba de la Ejecutora:** decidieron resolver quién heredaría el título de *Ejecutora de Selene* en una misión decisiva. Sorprendentemente, **Celia halló primero el objetivo, pero eligió desertar** de la organización (a diferencia de *La Negra*, que también abandonó Selene pero fue dada por muerta; *El Círculo de Bardos*, L7575).
 - **Consecuencia:** Kali asumió el título devastada por la pérdida de su única amiga, junto con la obligación de encontrarla y matarla algún día. Aun así, lo que Kali más aprecia sigue siendo un colgante que le regaló Celia.
 

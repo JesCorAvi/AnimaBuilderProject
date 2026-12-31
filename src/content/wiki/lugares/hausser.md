@@ -29,15 +29,15 @@ lot: E5F1
 
 ## Las Torres y el saber
 - **Casi un centenar de torres:** levantadas siglos atrás por filósofos y nobles en una competición donde la torre más alta simbolizaba la mayor sabiduría. Muchas superan ya los **cientos de metros** (seguir ampliándolas conlleva riesgo estructural). Más de la mitad son museos o bibliotecas públicas; las privadas están cerradas al público.
-- **Universidades y copistas:** posee **tres grandes universidades** (**letras**, **ciencias**, y **leyes y política**) y decenas de talleres de copiado encabezados por la **Compañía de Epirión**, muchos de cuyos copistas, impresores y fabricantes de tinta se forman en la escuela del *Jardín de Oriente* (*Gaïa Vol. I*, p. 51).
+- **Universidades y copistas:** posee **tres grandes universidades** (**letras**, **ciencias**, y **leyes y política**) y decenas de talleres de copiado encabezados por la **Compañía de Epirión**, muchos de cuyos copistas, impresores y fabricantes de tinta se forman en la escuela del *[[jardin-de-oriente|Jardín de Oriente]]* (*Gaïa Vol. I*, p. 51).
 
 ## Gobierno y monumentos
 - **Orden Ilustrada:** tiene su sede en Hausser y ejerce directamente el gobierno y la administración de la ciudad.
-- **Palacio de la Música:** suntuoso edificio de **metal blanco y cristal** visible desde toda la ciudad; acoge el **Baile de Primavera** y las representaciones teatrales y musicales más importantes del Sacro Santo Imperio.
+- **Palacio de la Música:** suntuoso edificio de **metal blanco y cristal** visible desde toda la ciudad; acoge el **Baile de Primavera** y las representaciones teatrales y musicales más importantes del [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio]].
 
 ## Secretos y facciones
 :::callout{variant="aviso" title="Solo Director de Juego"}
-- **Reliquias prohibidas:** se rumorea que varias torres privadas guardan reliquias y tomos prohibidos abandonados por los ejércitos de **Rah** o la antigua **Sólomon**.
+- **Reliquias prohibidas:** se rumorea que varias torres privadas guardan reliquias y tomos prohibidos abandonados por los ejércitos de **Rah** o la antigua **[[solomon|Sólomon]]**.
 - **Sol Negro y Wissenschaft:** muchos coleccionistas privados compran obras antiguas a través de **[[sol-negro|Sol Negro]]**, mientras agentes de **[[wissenschaft|Wissenschaft]]** operan activamente en Ilmora y ya han secuestrado a varios pensadores para apropiarse de sus avances (*Gaïa Vol. I*, p. 52).
 :::
 

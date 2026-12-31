@@ -26,7 +26,7 @@ status: revisado
 lot: G6C
 ---
 
-**Akari Eiorios** (*Ladrona Nv 4, ♀ Daimah*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 128).
+**Akari Eiorios** (*Ladrona Nv 4, ♀ [[cultura-daimah|Daimah]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 128).
 
 Akari Eiorios una Daimah que hace el papel de Arconte de Samael en la ciudad, a pesar de que sólo hay doce miembros de la organización en todo el bastión.
 

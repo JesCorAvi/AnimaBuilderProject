@@ -25,7 +25,7 @@ status: revisado
 lot: G7C
 ---
 
-**El Salto de la Primavera** es una gran catarata de varios kilómetros de anchura situada en la vertiente norte de la **Cordillera de las Eras**, en [[helenia|Helenia]].
+**El Salto de la Primavera** es una gran catarata de varios kilómetros de anchura situada en la vertiente norte de la **[[la-cordillera-de-las-eras|Cordillera de las Eras]]**, en [[helenia|Helenia]].
 
 ## Ciclo estacional
 

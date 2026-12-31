@@ -28,6 +28,6 @@ lot: G6C
 
 **Rey Erick Sterki** (*Guerrero Nv 9, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 128).
 
-Rey Erick Sterki es el señor de Karlsrude, aunque como tiene poco tiempo para menesteres como la administración, deja esos asuntos en manos de su hermano pequeño Ingimund Sterki (Guerrero Nv 4, ♂).
+Rey Erick Sterki es el señor de [[hendell|Karlsrude]], aunque como tiene poco tiempo para menesteres como la administración, deja esos asuntos en manos de su hermano pequeño [[ingimund-sterki|Ingimund Sterki]] (Guerrero Nv 4, ♂).
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

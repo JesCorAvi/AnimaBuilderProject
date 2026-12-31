@@ -27,13 +27,13 @@ status: revisado
 lot: F4C
 ---
 
-Los **Relojes Astronómicos** fueron diseñados por el alquimista **Graham Minakelsus** para la sociedad secreta de Belasarius; al menos tres escaparon del grupo (*Prometheus Exxet*, p. 52).
+Los **Relojes Astronómicos** fueron diseñados por el alquimista **Graham Minakelsus** para la sociedad secreta de [[belasarius|Belasarius]]; al menos tres escaparon del grupo (*Prometheus Exxet*, p. 52).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2+` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `15.000 MO` (`A`, misión).
 - **Contraseña** *(Ritual arcano)*: exige conocer fecha/hora clave, ajustar sol/luna del día actual y tener **`Ciencia 80`** (o **`Astronomía 40`**).
 - **Magia Oculta:** detectarlo exige *Valoración Mágica* **`280`** (desmontarlo disipa su magia; destruirlo de un golpe la baja a **`80`**).
-- **Contenedor de Conjuros** *(Noción de Uso 3)*: guarda hasta **`300 Zeón`** en conjuros preparados (potencial máx. **`150`**; lanza con `PM` propia o **`240`**).
+- **Contenedor de Conjuros** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3)*: guarda hasta **`300 Zeón`** en conjuros preparados (potencial máx. **`150`**; lanza con `PM` propia o **`240`**).
 - **Contenedor de Entidades** *(Noción de Uso 2)*: encierra entidades invocadas de hasta **`90` de Presencia**.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

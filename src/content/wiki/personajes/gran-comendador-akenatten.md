@@ -28,6 +28,6 @@ lot: G6D
 
 **Gran Comendador Akenatten** (*Novel Nv 2, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 186).
 
-Gran Comendador Akenatten quien está casado con Ramila (Sombra Nv 7, ♀), una agente de Selene retirada.
+Gran Comendador Akenatten quien está casado con [[ramila|Ramila]] (Sombra Nv 7, ♀), una agente de Selene retirada.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

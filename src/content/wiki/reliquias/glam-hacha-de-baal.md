@@ -41,7 +41,7 @@ Los señores demoníacos de la más alta jerarquía llevan tres siglos buscando 
 ## Propiedades y reglas
 - **Nivel de Poder:** `3+` · **Fábula:** `280 / 320 / 440`.
 - **Calidad:** hacha a dos manos de **calidad `+15`**, capaz de **dañar energía**.
-- **Ala de la Muerte** *(Noción de Uso 1)*: **Lanzable**; regresa como bumerán al final del asalto (atraparla requiere **Trucos de Manos contra Muy Difícil / `140`**).
+- **Ala de la Muerte** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: **Lanzable**; regresa como bumerán al final del asalto (atraparla requiere **Trucos de Manos contra Muy Difícil / `140`**).
 - **Avatar del Infierno** *(Noción de Uso 3)*: otorga entre **`+10` y `+100`** a repartir libremente entre `HA` y `HD` durante tantos asaltos como el atributo `POD` del portador. Exige un control de **`POD` contra `10 + (bono total / 10)`**. Un fallo mancha el alma de forma maligna; un **segundo fallo** transforma al portador en un **Ser Entre Mundos demoníaco ligado a Baal** (`Gnosis 25`, `100 PD` en poderes). Requiere **5–6 horas** de recarga (menos en lugares de gran energía maligna).
 - **Potenciador Mágico** *(Noción de Uso 2)*: **`+20` al `ACT`** en las subvías **Pecado**, **Sangre** y **Tiempo**.
 - **Hijos de Baal:** obedecen ciegamente al portador como elegido de su maestro.

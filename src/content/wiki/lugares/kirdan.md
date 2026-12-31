@@ -25,7 +25,7 @@ status: revisado
 lot: E6A2
 ---
 
-**Kirdan** (*Isla media, `1.800+` habitantes*) es una isla seca y apartada del Mar Interior —con solo tres pueblos, un gran castillo y flora ajena a cualquier litoral cercano— que casi nadie recuerda (*Gaïa Vol. I*, p. 247).
+**Kirdan** (*Isla media, `1.800+` habitantes*) es una isla seca y apartada del [[el-mar-interior|Mar Interior]] —con solo tres pueblos, un gran castillo y flora ajena a cualquier litoral cercano— que casi nadie recuerda (*Gaïa Vol. I*, p. 247).
 
 ## El despertar subterráneo de La Máquina
 

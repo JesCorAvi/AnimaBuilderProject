@@ -25,11 +25,11 @@ status: revisado
 lot: E6A1
 ---
 
-La **Villa de Tres Cruces** (*Pueblo, `800+` habitantes*) se resguarda del viento en un entrante rocoso de la ladera exterior de la *Cordillera Miürenheim*, en [[moth|Moth]] (*Gaïa Vol. I*, p. 139). Está formada por cerca de un centenar de pequeñas casas de piedra y una imponente catedral.
+La **Villa de Tres Cruces** (*Pueblo, `800+` habitantes*) se resguarda del viento en un entrante rocoso de la ladera exterior de la *[[cordillera-miurenheim|Cordillera Miürenheim]]*, en [[moth|Moth]] (*Gaïa Vol. I*, p. 139). Está formada por cerca de un centenar de pequeñas casas de piedra y una imponente catedral.
 
 ## Las cruces y la catedral maldita
 
-- **Tres cruces precristianas:** toma su nombre de tres cruces de piedra alzadas a la entrada del pueblo cuyo origen nadie ha logrado datar; podrían ser varios siglos anteriores a Cristo.
+- **Tres cruces precristianas:** toma su nombre de tres cruces de piedra alzadas a la entrada del pueblo cuyo origen nadie ha logrado datar; podrían ser varios siglos anteriores a [[las-guerras-de-la-cruz|Cristo]].
 - **El padre Holgen y la capilla cerrada:** el templo se levantó hace poco más de un siglo, pero el primer cura (*Holgen*) **se suicidó ahorcándose del campanario** semanas después de llegar. Desde entonces ningún sacerdote aguantó más de uno o dos meses antes de huir o sufrir accidentes mortales (incluidos los enviados por [[monasterio-de-stelea|el Monasterio de Stelea]]). Lleva **más de diez años cerrada a cal y canto**, aunque un cura vecino acude una vez al mes.
 - **Campanas a medianoche:** en las noches sin luna más oscuras, las campanas suenan solas a medianoche; los aldeanos esparcen **sal en puertas y ventanas** y se encierran hasta el alba.
 

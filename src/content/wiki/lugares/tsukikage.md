@@ -25,7 +25,7 @@ status: revisado
 lot: E5F2
 ---
 
-**Tsukikage** (*Metrópolis, `983.000+` habitantes*) es la capital imperial de [[lannet|Lannet]] y la ciudad más grande e importante de toda **Varja** (*Gaïa Vol. I*, p. 228). Casi **una tercera parte** de su población pertenece a familias samuráis. Erigida sobre la antigua *Corte Eterna* de **Kuon Teikoku**, concentra las delegaciones de todos los grandes clanes que pugnan por influir en la corte.
+**Tsukikage** (*Metrópolis, `983.000+` habitantes*) es la capital imperial de [[lannet|Lannet]] y la ciudad más grande e importante de toda **Varja** (*Gaïa Vol. I*, p. 228). Casi **una tercera parte** de su población pertenece a familias samuráis. Erigida sobre la antigua *Corte Eterna* de **Kuon [[hymnos-sacra|Teikoku]]**, concentra las delegaciones de todos los grandes clanes que pugnan por influir en la corte.
 
 ## Arquitectura y ritmo urbano
 - **Cuna del estilo lannetense:** apenas ha variado desde los tiempos de Kuon Teikoku. Combina arboledas, mansiones con jardines y lagos, **más de `200` templos** consagrados a distintos *Kami* y grandes teatros de **kabuki**.
@@ -33,6 +33,6 @@ lot: E5F2
 - **Vida cotidiana:** destaca por un ajetreo continuo desde el amanecer hasta la noche, donde prácticamente nadie salvo niños o ancianos parece disponer de ocio.
 
 ## Poder imperial y tensión con el Shogunato
-La figura suprema es el Emperador **[[akira-tachibana-no-mikoto|Akira Tachibana No Mikoto]]** (*Guerrero acróbata Nv 7, ♂*), hombre reflexivo, inteligente y dotado por su linaje de extrañas capacidades, cuyo carácter se ensombrece por pesadillas premonitorias. El Shogun **[[shin-kagutsuchi|Shin Kagutsuchi]]** (*Tecnicista Nv 9, ♂*, con sede oficial en *Sensou-jo*) pasa también largas temporadas en Tsukikage librando con Akira una abierta guerra fría de descrédito político pese a haber sido estrechos amigos (*Gaïa Vol. I*, p. 228).
+La figura suprema es el Emperador **[[akira-tachibana-no-mikoto|Akira Tachibana No Mikoto]]** (*Guerrero acróbata Nv 7, ♂*), hombre reflexivo, inteligente y dotado por su linaje de extrañas capacidades, cuyo carácter se ensombrece por pesadillas premonitorias. El Shogun **[[shin-kagutsuchi|Shin Kagutsuchi]]** (*Tecnicista Nv 9, ♂*, con sede oficial en *[[sensou-jo|Sensou-jo]]*) pasa también largas temporadas en Tsukikage librando con Akira una abierta guerra fría de descrédito político pese a haber sido estrechos amigos (*Gaïa Vol. I*, p. 228).
 
 Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

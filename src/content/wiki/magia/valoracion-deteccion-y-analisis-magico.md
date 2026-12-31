@@ -65,7 +65,7 @@ Para identificar la vía, grado y efecto de un conjuro observado se utiliza la *
 
 - **Bono por conocimiento:** **`+40`** si el analizador ya conoce ese conjuro concreto.
 - **Conjuro oculto:** si el lanzador intenta camuflar su hechizo, puede oponer su *Valoración Mágica*.
-- **Objetos místicos:** el DJ fija la dificultad de análisis (para el análisis formal de artefactos de *Prometheus Exxet*, también existe el valor de Presencia / *Noción de Uso* en [[fundamentos-de-artefactos|Fundamentos de Artefactos]]).
+- **Objetos místicos:** el DJ fija la dificultad de análisis (para el análisis formal de artefactos de *Prometheus Exxet*, también existe el valor de Presencia / *[[fabula-analisis-y-nocion-de-uso|Noción de Uso]]* en [[fundamentos-de-artefactos|Fundamentos de Artefactos]]).
 
 ## Efectos visibles al acumular Zeón y Ver lo Sobrenatural
 

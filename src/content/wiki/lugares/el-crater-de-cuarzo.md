@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-**El cráter de cuarzo** es una depresión kilométrica completamente cristalizada en el centro de la *Meseta Oeste* de [[togarini|Togarini]], cubierta de aristas semejantes a columnas de diamante que provocan mareo, desasosiego y frío intenso (*Gaïa Vol. I*, p. 93).
+**El cráter de cuarzo** es una depresión kilométrica completamente cristalizada en el centro de la *[[meseta-oeste|Meseta Oeste]]* de [[togarini|Togarini]], cubierta de aristas semejantes a columnas de diamante que provocan mareo, desasosiego y frío intenso (*Gaïa Vol. I*, p. 93).
 
 ## Leyenda y fenómenos arcanos
 

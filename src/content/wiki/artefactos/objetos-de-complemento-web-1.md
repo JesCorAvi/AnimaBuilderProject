@@ -48,7 +48,7 @@ Armas místicas creadas tradicionalmente como espadas bastardas negras (existen 
 
 - **Calidad excepcional (`+10`):** aplica todos los bonos a habilidad, turno, daño, Presencia, Entereza y Rotura.
 - **Arma sobrenatural (`Presencia 125`):** corta cuerpos etéreos, magia y matrices psíquicas (puede detener energía).
-- **Naturaleza sagrada:** bendecidas por la Iglesia Vaticana.
+- **Naturaleza sagrada:** bendecidas por la [[iglesia-de-abel|Iglesia Vaticana]].
 - **Dote de la Sangre (`1 o 2` poderes):** *Resistencia sobrenatural* (`+15 RM`), *Arma disruptora* (`RM vs 100` o pierde poderes temporalmente tras daño), *Sesgadora* (`+20` a críticos contra entidades místicas), *Sangre ígnea* (bañada en sangre sobrenatural, crítico secundario *Fuego* durante unos minutos) y *Percepción sobrenatural* (tiembla cerca de seres místicos no ocultos).
 
 *(Los Legisladores con nombre propio y la lista completa de Dotes viven en Prometheus Exxet pp. 091–096; ver [[reliquias-maldiciones-y-complementos|Reliquias, Maldiciones y Complementos]].)*

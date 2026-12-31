@@ -29,7 +29,7 @@ lot: E6A4
 
 ## Del caos al reinado de Balthasar Dux
 
-Antaño regida por doce *Reyes Piratas*, se sumió en la anarquía hace unos años cuando fuerzas especiales de [[phaion-eien-seimon|Phaion]] mataron o secuestraron a siete de ellos. En medio de la lucha interna surgió el enigmático **Balthasar Dux** —un señor del crimen al que nadie ha visto jamás—, que sometió a los supervivientes y hoy se erige como principal antagonista de la alianza de los *Cuatro Señores*.
+Antaño regida por doce *Reyes Piratas*, se sumió en la anarquía hace unos años cuando fuerzas especiales de [[phaion-eien-seimon|Phaion]] mataron o secuestraron a siete de ellos. En medio de la lucha interna surgió el enigmático **Balthasar Dux** —un señor del crimen al que nadie ha visto jamás—, que sometió a los supervivientes y hoy se erige como principal antagonista de la alianza de los *[[puerto-de-tibas|Cuatro Señores]]*.
 
 ## El Buscador de Eternidad
 

@@ -35,7 +35,7 @@ status: revisado
 lot: F5A
 ---
 
-**Linx Kazte Hex**, *La Sombra que trae la Muerte*, fue una heroína legendaria de [[togarini|Togarini]] que desafió al Imperio de Yehudah durante más de una década (*Arcana Exxet*, pp. 73–74). Las leyendas cuentan que era una noble de extraordinaria belleza y carisma que usaba su identidad pública para infiltrarse en las fortalezas enemigas; acabó con el primer señor de Yehudah en duelo personal, aunque aparentemente murió en la confrontación.
+**Linx Kazte Hex**, *[[cultura-danjayni|La Sombra]] que trae la Muerte*, fue una heroína legendaria de [[togarini|Togarini]] que desafió al [[judas|Imperio de Yehudah]] durante más de una década (*Arcana Exxet*, pp. 73–74). Las leyendas cuentan que era una noble de extraordinaria belleza y carisma que usaba su identidad pública para infiltrarse en las fortalezas enemigas; acabó con el primer señor de [[orden-de-yehudah|Yehudah]] en duelo personal, aunque aparentemente murió en la confrontación.
 
 ## Modificadores de invocación y Llaves
 

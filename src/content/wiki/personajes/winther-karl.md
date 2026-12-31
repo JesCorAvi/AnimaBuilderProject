@@ -28,6 +28,6 @@ lot: G6F
 
 **Winther Karl** (*Hechicero Nv 7, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 74).
 
-Winther Karl el señor del gremio Ala de Tormenta. Dresdent (Pueblo, 1 000+ habitantes) Aunque los pueblos en Elcia son bastante escasos y no muy relevantes, Dresdent merece una mención especial ya que, casi desde sus…
+Winther Karl el señor del gremio Ala de Tormenta. Dresdent (Pueblo, 1 000+ habitantes) Aunque los pueblos en [[elcia|Elcia]] son bastante escasos y no muy relevantes, Dresdent merece una mención especial ya que, casi desde sus…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

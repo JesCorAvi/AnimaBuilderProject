@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-La **Macahuitl** conservada actualmente no es el arma original de Quezcatli, héroe de Itxi, sino una réplica conmemorativa encantada por sacerdotes que hoy se confunde con la auténtica (*Prometheus Exxet*, p. 43). Fue ocultada tras un intento de robo por Tol Rauko.
+La **Macahuitl** conservada actualmente no es el arma original de [[quezcatli|Quezcatli]], héroe de Itxi, sino una réplica conmemorativa encantada por sacerdotes que hoy se confunde con la auténtica (*Prometheus Exxet*, p. 43). Fue ocultada tras un intento de robo por Tol Rauko.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 | Tipo | Enter. / Rot. / Pres. |

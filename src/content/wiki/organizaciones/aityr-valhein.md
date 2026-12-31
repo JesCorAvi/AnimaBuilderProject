@@ -29,7 +29,7 @@ lot: G3
 
 | Dios | Dominio | Rasgos y notas |
 | --- | --- | --- |
-| **Tiwaz** | Justicia y victoria | Patriarca práctico del grupo y segundo dios más adorado en Holst tras *Thuriz*; originó la Ley de los hombres y el *ritual de las Diez Espadas*. |
+| **Tiwaz** | Justicia y victoria | Patriarca práctico del grupo y segundo dios más adorado en [[holst|Holst]] tras *[[aityr-valdyr|Thuriz]]*; originó la Ley de los hombres y el *ritual de las Diez Espadas*. |
 | **Berkana** | Nacimiento y fertilidad | Hermana de *Mannaz* y esposa de *Tiwaz*, señora de Valhein; invocada en siembras y partos. |
 | **Ehwaz** | Caballos y jinetes | Creador del caballo, animal capital para la casta de Holst; representado a veces como cazador. |
 | **Mannaz** | Creadora del hombre | La más venerada de los Valhein; mezcló su sangre con dos árboles para formar a los primeros mortales. |

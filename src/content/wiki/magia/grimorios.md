@@ -59,41 +59,41 @@ A diferencia de un manual de teoría mágica (ver [[aprendizaje-magico-y-maestro
 
 - **Requisitos:** poseer **El Don**, leer el idioma (ver [[idiomas-de-gaia|Idiomas de Gaïa]]) y alcanzar la **INT** exigida por el grado escrito.
 - **Lanzamiento rígido:** se recita siempre a **`ACT / 2`**, en el **grado exacto** y con la finalidad concreta inscrita (no puede alterarse ni ampliarse).
-- **Teoremas orientales y Vodoun:** los tomos de tradición **Onmyodo** (*Mahotai, Onmyodo No Tenshi*), **Vodoun** (*Dus Vodoum*) o **Chamánica** (*Nyu Dai*) bajan todos sus conjuros a grado **Base** si los recita alguien ajeno a ese [[teoremas-magicos|Teorema]].
+- **Teoremas orientales y Vodoun:** los tomos de tradición **[[teorema-onmyodo|Onmyodo]]** (*Mahotai, Onmyodo No Tenshi*), **Vodoun** (*Dus Vodoum*) o **Chamánica** (*Nyu Dai*) bajan todos sus conjuros a grado **Base** si los recita alguien ajeno a ese [[teoremas-magicos|Teorema]].
 
 ## Los 18 Grimorios oficiales uno a uno (pp. 114–117)
 
 ### 1. Sapta Vedas (p. 114)
-- **Idioma / Copias:** *Devah* · `3` localizadas (*Tol Rauko, Orden de Yehudah, familia Dhanyata de Samael*); `7` presuntamente perdidas. Protegidas por medidas sobrenaturales.
+- **Idioma / Copias:** *Devah* · `3` localizadas (*Tol Rauko, Orden de [[orden-de-yehudah|Yehudah]], familia Dhanyata de Samael*); `7` presuntamente perdidas. Protegidas por medidas sobrenaturales.
 - **Invocaciones:** **todos los Arcanos** (puros e invertidos) e invocaciones menores/intermedias conocidas.
-- **Rituales / Criaturas:** *Akasha*. *Cazador Espectral, Medusa, Etrien Gnosos, Ginnungaus, Ignis, Simbiosis, Barroque, Seraphim Potestas, Humbaba, Cerberus, Stribog, Esfinge* y otras.
+- **Rituales / Criaturas:** *Akasha*. *Cazador Espectral, Medusa, [[etrien-gnosos|Etrien Gnosos]], [[ginnungaus|Ginnungaus]], Ignis, Simbiosis, Barroque, Seraphim Potestas, [[humbaba|Humbaba]], Cerberus, Stribog, Esfinge* y otras.
 - **Conocimiento / Especial:** **`+60` Ocultismo** al analizar criaturas sobrenaturales. Contiene el **nombre verdadero** de gran cantidad de criaturas. *Sin Teoría Mágica.*
 
 ### 2. Sennos Pesanta Somnis (p. 114)
 - **Idioma / Copias:** *Latín antiguo* · `< 20` copias (creado por *Nuruel Nux*).
-- **Conjuros:** *Oscuridad:* *Introducirse en los Sueños* (Avanz.), *Introducirse en las Pesadillas* (Arc.), *Señor de las Pesadillas* (Base). *Libre Acceso:* *Niebla* (Base), *Enviar Sueños* (Avanz.), *Dormir* (Interm.), *Eliminar los Sueños* (Avanz.). *Subvía Sueños:* *Sentir los Sueños* (Avanz.), *Sueño Imperturbable* (Interm.), *Rasgar la Membrana* (Base).
-- **Rituales / Criaturas / Conocimiento:** *Rito de Erebus*. *Sombra, Señor de las Tinieblas*, *Señores de las Pesadillas*, *Tsukiyomi*. **`+40` Ocultismo** (Vigilia) y **`+40` VM** (sueños). *Sin Teoría Mágica.*
+- **Conjuros:** *Oscuridad:* *Introducirse en los [[cosmologia-y-la-vigilia|Sueños]]* (Avanz.), *Introducirse en las Pesadillas* (Arc.), *Señor de las Pesadillas* (Base). *Libre Acceso:* *Niebla* (Base), *Enviar Sueños* (Avanz.), *Dormir* (Interm.), *Eliminar los Sueños* (Avanz.). *Subvía Sueños:* *Sentir los Sueños* (Avanz.), *Sueño Imperturbable* (Interm.), *Rasgar la Membrana* (Base).
+- **Rituales / Criaturas / Conocimiento:** *Rito de [[erebus|Erebus]]*. *Sombra, Señor de las Tinieblas*, *Señores de las Pesadillas*, *[[shukyokami|Tsukiyomi]]*. **`+40` Ocultismo** (Vigilia) y **`+40` VM** (sueños). *Sin Teoría Mágica.*
 
 ### 3. Dus Vodoum (p. 114)
 - **Idioma / Copias / Riesgo:** *Kannawa* · `9` volúmenes en piel humana y huesos. **Maldición:** quien posea uno sin estar destinado atrae **mala suerte** a su alrededor.
 - **Conjuros (*Vodoun*; si no, grado Base):** toda *Oscuridad* hasta Nv `20` (Interm.) + *Libre Acceso* (Avanz.): *Mensaje Estático, Atraer Alimañas Menores, Maldición, Causar Enfermedad, Dormir, Mudez, Sordera, Ceguera, Causar Miedo*.
-- **Rituales / Invocaciones / Teoría / Conocimiento:** *Veras, Asegurar el Camino, Tónico de Amor*. *Enamon, Naaga, Pandora, Idea, Raksasha*. Teoría: *Oscuridad `36`*. **`+50` Ocultismo** (*Vodoun*).
+- **Rituales / Invocaciones / Teoría / Conocimiento:** *Veras, Asegurar el Camino, Tónico de Amor*. *[[compendio-de-grandes-bestias-y-aeones|Enamon]], Naaga, [[prision-de-pandora|Pandora]], Idea, Raksasha*. Teoría: *Oscuridad `36`*. **`+50` Ocultismo** (*Vodoun*).
 
 ### 4. Nyu Dai (p. 115)
 - **Idioma / Copias:** variación de *Yamato* · originales perdidos; copias en templos remotos.
 - **Conjuros (*Chamánica*; si no, Base):** toda *Esencia* hasta Nv `50` (Interm.).
-- **Rituales / Invocaciones / Criaturas:** *Bendición de la Cosecha*. *Genbu, Suzaku, Seiryu, Byakko*. *Hamadría, Huldra, León de Espinas, Belphe, Shinigami*.
+- **Rituales / Invocaciones / Criaturas:** *Bendición de la Cosecha*. *Genbu, Suzaku, Seiryu, Byakko*. *Hamadría, Huldra, [[cath-flidais|León de Espinas]], Belphe, Shinigami*.
 - **Teoría / Conocimiento:** *Esencia `60`*. **`+20`** *Animales, Herbolaria, Venenos, Ocultismo* y *VM* sobre Varja.
 
 ### 5. Mahotai (p. 115)
 - **Idioma / Copias:** *Yamato arcaico* · mochilas de madera con pergaminos independientes (perseguidos por Lannet y Shivat).
 - **Teoría / Criaturas / Conocimiento:** `1` vía elemental Nv `40` (*Onmyodo*; si no, Base). *Yukionna, Chichusei, Oni Ashura, Oni Menor* y otras. **`+40` Historia y Ocultismo** (Varja).
-- **Especial:** describe los principios de las Artes Marciales *Aikido* y *Shotokan*, y las técnicas *Arashido, El Camino de la Tormenta, Di Quiu* y *Wushu*.
+- **Especial:** describe los principios de las [[artes-marciales|Artes Marciales]] *Aikido* y *Shotokan*, y las técnicas *Arashido, El Camino de la Tormenta, Di Quiu* y *Wushu*.
 
 ### 6. Umbra Sigma (p. 115)
 - **Idioma / Copias:** *Nepranus* · mayoría en *Tol Rauko* o *Samael* (`~20` libres).
 - **Conjuros:** *Fuego* y *Oscuridad* hasta Nv `40` (Interm.).
-- **Invocaciones / Criaturas / Teoría / Conocimiento:** *Garuda*. *Efreet, Agni, Acinonyx, Nyx, Ahriman, Señor de las Tinieblas, Sombra, Dragón de Gaira*. Teoría: *Fuego `50`, Oscuridad `50`*. **`+20` Ocultismo**.
+- **Invocaciones / Criaturas / Teoría / Conocimiento:** *Garuda*. *Efreet, Agni, [[la-marca-gris|Acinonyx]], Nyx, Ahriman, Señor de las Tinieblas, Sombra, [[dragon-de-gaira|Dragón de Gaira]]*. Teoría: *Fuego `50`, Oscuridad `50`*. **`+20` Ocultismo**.
 
 ### 7. Uber Spiegel (p. 115)
 - **Idioma / Copias:** *Latín* · `~30` copias en el Viejo Continente.
@@ -120,12 +120,12 @@ A diferencia de un manual de teoría mágica (ver [[aprendizaje-magico-y-maestro
 
 ### 12. Terras ex Gaïa (p. 116)
 - **Idioma / Copias:** *Lileth* · versión incompleta del proyecto de *Keith Sith* (Rah).
-- **Conjuros / Rituales / Invocaciones / Criaturas:** toda *Tierra* hasta Nv `50` (Interm.). *Illean, Ull Ni Perduro*. *Behemoth*. *Hamadría, Huldra, Humbaba, Gusano de las profundidades, Gurmah-Gharus, Dragón, Chton, Sierpe, Ira de la Naturaleza, Titán* y otros elementales de tierra.
+- **Conjuros / Rituales / Invocaciones / Criaturas:** toda *Tierra* hasta Nv `50` (Interm.). *Illean, Ull Ni Perduro*. *Behemoth*. *Hamadría, Huldra, Humbaba, Gusano de las profundidades, [[salazar|Gurmah-Gharus]], Dragón, Chton, Sierpe, Ira de la Naturaleza, Titán* y otros elementales de tierra.
 - **Teoría / Conocimiento:** *Tierra `70`*. **`+40` Ciencia (Geología), `+20` Ocultismo** (criaturas de tierra).
 
 ### 13. Mitos y leyendas Lilium de Ediciones Labra (p. 116)
 - **Idioma / Riesgo:** *Latín* · impreso como libro de cuentos y prohibido en `2` días por la **Inquisición** (editorial clausurada, copias sobrevivientes aisladas).
-- **Conjuros / Rituales / Invocaciones / Criaturas:** *Esencia* hasta Nv `4`, *LA*: *Crear Música* (Base), *Atraer Alimañas Menores* (Base), *Montura Mágica* (Interm.). Rituales: *Erialkathes, Rito de Ephesus, Lugnadh Fraed*. Invoc.: *Nerval, Gygjur, Ruatha Sinn*. Criaturas: *Lapsia, León de Espinas, Huldra, Hamadría, Mantícora, Zaqqun, Sierpe, Dragón*.
+- **Conjuros / Rituales / Invocaciones / Criaturas:** *Esencia* hasta Nv `4`, *LA*: *Crear Música* (Base), *Atraer Alimañas Menores* (Base), *Montura Mágica* (Interm.). Rituales: *Erialkathes, Rito de Ephesus, Lugnadh Fraed*. Invoc.: *[[nerval|Nerval]], [[gygjur|Gygjur]], Ruatha Sinn*. Criaturas: *Lapsia, León de Espinas, Huldra, Hamadría, Mantícora, Zaqqun, Sierpe, Dragón*.
 - **Teoría / Conocimiento / Especial:** *Esencia `10`*. **`+20` Historia, `+40` Ocultismo** (*Lilium*). Describe en detalle las armas de leyenda de los *Lim Shide*.
 
 ### 14. Sactus Miraculum (p. 116)
@@ -133,12 +133,12 @@ A diferencia de un manual de teoría mágica (ver [[aprendizaje-magico-y-maestro
 - **Conjuros / Teoría / Conocimiento:** cada volumen contiene una vía hasta Nv `30` (Base) entre *Luz, Aire, Agua, Fuego, Tierra, Esencia, Creación* e *Ilusión*. Teoría: esa vía a Nv `40`. **`+20` Ocultismo**.
 
 ### 15. Estudio sobre la Mutabilidad de la Magia en el Alma Humana (p. 116)
-- **Idioma / Autor:** *Latín* · *Kalandra Ilmora* («libro de cabecera» de *Belasarius*).
+- **Idioma / Autor:** *Latín* · *Kalandra [[ilmora|Ilmora]]* («libro de cabecera» de *[[belasarius|Belasarius]]*).
 - **Conjuros (*Libre Acceso*):** *Aseamiento* (Interm.), *Detección de Magia* (Interm.), *Cambiar Color* (Base), *Encantar* (Base), *Reparación* (Base), *Serenidad* (Interm.), *Purificación* (Avanz.), *Maldición* (Base), *Enviar Sueños* (Base), *Dormir* (Base), *Olvido* (Base).
 - **Teoría / Conocimiento:** cualquier vía Nv `10`. **`+10` VM, `+30` Ocultismo**.
 
 ### 16. Lumen (p. 116)
-- **Idioma:** *Elium lacrimae* (lengua muerta Sylvain).
+- **Idioma:** *Elium lacrimae* (lengua muerta [[cultura-sylvain|Sylvain]]).
 - **Conjuros / Criaturas / Teoría / Conocimiento:** toda *Luz* hasta Nv `30` (Interm.). *Luminaria, Elhaym, Alius, Belphe, Seraphim Potestas*. Teoría: *Luz `50`*. **`+30` Historia (Sylvain), `+40` Ocultismo (Elium lacrimae), `+10` Música**.
 
 ### 17. Extractos de Lhenas (p. 116)

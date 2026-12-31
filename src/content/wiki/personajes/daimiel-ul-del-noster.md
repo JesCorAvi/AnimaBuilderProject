@@ -26,7 +26,7 @@ status: revisado
 lot: G6F
 ---
 
-**Daimiel Ul Del Noster** (*Guerrero Convocador Nv 7, ♂ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 125).
+**Daimiel Ul Del Noster** (*Guerrero Convocador Nv 7, ♂ [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 125).
 
 Daimiel Ul Del Noster quien es además el cabecilla de todos los elfos de Heinlein. Otras Poblaciones: Oregrund, Rejmyre, Lindersberg, Vendelan, Ljunvagerk, Hammerstrend, Nernusand, Gunhern, Vidsel, Moskesel, Absyn, Bergsvik…
 

@@ -32,7 +32,7 @@ lot: E5F2
 - **Monos tití:** la ciudad está infestada de pequeños monos tití, considerados simultáneamente su estampa más icónica y su peor plaga.
 
 ## Economía y sociedad
-- **Monopolio de gemas:** la poderosa nobleza local controla las gemas extraídas de las **Montañas de Dahabu** a través del pueblo dependiente de **Almasi** (*2.900+* hab., hogar del maestro tallador *Norris Ulther*, único yacimiento conocido de la gema **Sangre de Paloma**, p. 197). Gracias a ello comercian directamente con [[gabriel|Gabriel]] importando bienes de lujo.
+- **Monopolio de gemas:** la poderosa nobleza local controla las gemas extraídas de las **Montañas de Dahabu** a través del pueblo dependiente de **[[almasi|Almasi]]** (*2.900+* hab., hogar del maestro tallador *[[norris-ulther|Norris Ulther]]*, único yacimiento conocido de la gema **[[montanas-de-dahabu|Sangre de Paloma]]**, p. 197). Gracias a ello comercian directamente con [[gabriel|Gabriel]] importando bienes de lujo.
 - **Integración social:** persiste cierta desigualdad entre descendientes de colonos y nativos, aunque las bodas mixtas cada vez más frecuentes la van reduciendo.
 
 Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

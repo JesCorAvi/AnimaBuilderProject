@@ -34,7 +34,7 @@ Los **Eru Pelegrí** son un par de pendientes plateados llenos de intrincados ad
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `1` · **Fábula:** `180 / 240 / 280` · **Presencia:** `80–100` · **Sol Negro:** `2.500 MO` (estándar).
-- **Unión** *(Noción de Uso 1)*: conecta a los dos portadores permitiéndoles **hablar libremente a cualquier distancia** mediante un lazo espiritual (no transmite ideas ni pensamientos). Solo barreras místicas o protecciones sobrenaturales bloquean el enlace.
+- **Unión** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: conecta a los dos portadores permitiéndoles **hablar libremente a cualquier distancia** mediante un lazo espiritual (no transmite ideas ni pensamientos). Solo barreras místicas o protecciones sobrenaturales bloquean el enlace.
 - **Vínculo necesario:** cada pendiente está unido exclusivamente a su pareja. Si los llevan dos desconocidos no surte efecto; cuanta mayor confianza o afecto haya, mejor responden (llegando a intuir si el compañero corre peligro grave).
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Precios: [[precios-de-sol-negro-y-costes-de-poderes|Precios de Sol Negro]].

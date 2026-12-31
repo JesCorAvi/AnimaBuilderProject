@@ -34,22 +34,22 @@ lot: E2C
 
 ## Panorama general, geografía y Jayán
 
-**Corinia** («Tierra de Bárbaros») es la mayor región de Eurakia: una estepa rojiza semiárida (`óxido de hierro`) sin unidad nacional ni impuestos, basada en trueque y ganadería (*Gaïa Vol. II*, pp. 30–38). Los nómadas aceptan lo sobrenatural con asombro; las ciudades con cautela (prohibiendo residir a los *Jayán*). Ignoraron casi por completo a [[abel|Abel]] y su caída.
+**Corinia** («Tierra de Bárbaros») es la mayor región de [[eurakia-y-los-interregnos|Eurakia]]: una estepa rojiza semiárida (`óxido de hierro`) sin unidad nacional ni impuestos, basada en trueque y ganadería (*Gaïa Vol. II*, pp. 30–38). Los nómadas aceptan lo sobrenatural con asombro; las ciudades con cautela (prohibiendo residir a los *Jayán*). Ignoraron casi por completo a [[abel|Abel]] y su caída.
 
 * **Cañón de las Estrellas (*Hatakiri*):** garganta de `>600 km` de largo y `2.000 m` de profundidad recorrida por el río *Nelón*. Llena de *Lagors*, dragones jóvenes, vetas inmensas de oro/gemas y el *valle de las serpientes*, donde duerme **Naga, madre de los venenos**.
-* **Cordillera de Umbranos (oeste):** frontera con [[ygdramar|Ygdramar]] (`>100` cumbres de `>7.000 m`), antiguas sedes de *Nyhakryenzarath*. Hogar del caníbal **Clan Blanco** (esclavos alterados por los *Vetala*) y del demente **Velión, el Dragón de Sangre**.
+* **Cordillera de Umbranos (oeste):** frontera con [[ygdramar|Ygdramar]] (`>100` cumbres de `>7.000 m`), antiguas sedes de *[[el-cielo-de-sangre|Nyhakryenzarath]]*. Hogar del caníbal **Clan Blanco** (esclavos alterados por los *[[cultura-vetala|Vetala]]*) y del demente **Velión, el Dragón de Sangre**.
 * **Elakomkwik** (*estepa carmesí*, calor hasta `60 °C`) y **La Cicatriz** (garganta con oro/diamantes habitada por mestizos monstruosos humano-Jayán).
-* **Estepa Central**, **Costa de Bray**, **Pwowe** (`18` lagos conectados con un elemental superior de agua en *Woen*), **Estepas de Monkoto** (infiltración colonial de *Espheria*), **Achomawi** (géiseres y `2` tribus aisladas con un secreto continental) e **Itsaya** (bosque donde pugnan el *Señor de las Forestas* y el *Rey de las Bestias*, abriendo portales a La Vigilia).
-* **Las `~20` tribus *Jayán* (*p. 33*):** montan enormes búfalos. Destacan **Inu'kala** (`~1.000`, líder **Atananka**, `Maestro de Armas Nv 9`, jura arrasar *Valruk* por la muerte de su hijo a manos de los *Soma*) y **Che'iani** (`>600`, liderada por **Ineluki**, `Warlock Nv 5`, casada con el humano **Taron**, `Explorador Nv 7`).
+* **Estepa Central**, **Costa de Bray**, **Pwowe** (`18` lagos conectados con un elemental superior de agua en *Woen*), **Estepas de Monkoto** (infiltración colonial de *Espheria*), **Achomawi** (géiseres y `2` tribus aisladas con un secreto continental) e **Itsaya** (bosque donde pugnan el *Señor de las Forestas* y el *Rey de las Bestias*, abriendo portales a [[cosmologia-y-la-vigilia|La Vigilia]]).
+* **Las `~20` tribus *Jayán* (*p. 33*):** montan enormes búfalos. Destacan **Inu'kala** (`~1.000`, líder **[[atananka|Atananka]]**, `Maestro de Armas Nv 9`, jura arrasar *Valruk* por la muerte de su hijo a manos de los *Soma*) y **Che'iani** (`>600`, liderada por **[[ineluki|Ineluki]]**, `Warlock Nv 5`, casada con el humano **[[taron|Taron]]**, `Explorador Nv 7`).
 
 ## Historia, Sentencia y lugares destacados
 
-Tras caer *Nyhakryenzarath* los *Jayán* ocuparon la estepa y chocaron siglos contra *Ygdramar* y *Elcia*. *Upnapistim* los desconectó de los espíritus; tras la derrota de *Tukamon*, Abel fundó `3` ciudades que acabaron pobladas por colonos. Los cazarrecompensas **Sentencia** (gabardina negra y parche de horca, fundados por el ex mariscal *Clarence LeRoy*) actúan en las colonias.
+Tras caer *Nyhakryenzarath* los *Jayán* ocuparon la estepa y chocaron siglos contra *Ygdramar* y *[[elcia|Elcia]]*. *Upnapistim* los desconectó de los espíritus; tras la derrota de *Tukamon*, Abel fundó `3` ciudades que acabaron pobladas por colonos. Los cazarrecompensas **Sentencia** (gabardina negra y parche de horca, fundados por el ex mariscal *Clarence LeRoy*) actúan en las colonias.
 
 * **Sheenar *(`34.000+` hab., mayor ciudad)*:** sin leyes internas (mariscales mafiosos cobran protección), dominada de facto por el obispo **Semprem Obiotus** (`Hechicero Nv 7`), obsesionado con terminar la *Torre Elyseum* por cualquier medio.
 * **Rhundar *(`31.000+` hab.)*:** ciudad más sucia y violenta; alberga la subterránea **Arena de Sangre** (antigua prisión *Vetala*).
-* **Valruk *(`29.000+` hab.)*:** feudal, fundada por nobles expulsados de *Ygdramar* (`s. VI`). Disputada por **Epicartes Soma** (`Paladín Oscuro Nv 7`), **Cedric Astrolomenia** (`Paladín Nv 4`) y **Calcifer Remilia** (`Maestro de Armas Nv 6`).
-* **Mesaverde *(`2.800` hab.)*:** mayor pueblo minero (fiebre del oro), con el *Banco de Mesaverde* de **Emilio de León** (`Explorador Nv 3`).
+* **Valruk *(`29.000+` hab.)*:** feudal, fundada por nobles expulsados de *Ygdramar* (`s. VI`). Disputada por **[[epicartes-soma|Epicartes Soma]]** (`Paladín Oscuro Nv 7`), **Cedric Astrolomenia** (`Paladín Nv 4`) y **[[calcifer-remilia|Calcifer Remilia]]** (`Maestro de Armas Nv 6`).
+* **Mesaverde *(`2.800` hab.)*:** mayor pueblo minero (fiebre del oro), con el *Banco de Mesaverde* de **[[emilio-de-leon|Emilio de León]]** (`Explorador Nv 3`).
 * **Kryzeth *(Templo de la Sangre, Umbranos)*:** antiguo santuario *Vetala* de basalto y canales de oro donde se suicidaron `32` *Videntes de Sangre*; guarda en secreto el artefacto **Menziah**.
 * **Sephae *(`100+` hab., secreto)*:** monasterio subterráneo a oscuras cuyos monjes custodian el nodo agotado donde duerme la **ascendida Selene**.
 * **Akionantes** (laberinto de madera *Jayán* con brutal reflejo en La Vigilia), **Hohokam** (tumbas malditas *Vanuqee*) y **Mezaros Ulroack** (ruinas *Vetala*). *Otras poblaciones:* Kurn, Tunia, Valakar, Valessa, Lores, Racknos, Parion, Masnos, Ziorca, Witcha, Proveon, Cedural, Cristonella, Trespiedras.
@@ -57,7 +57,7 @@ Tras caer *Nyhakryenzarath* los *Jayán* ocuparon la estepa y chocaron siglos co
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Corinia"}
 • **¿Robots Vampiro?:** la desequilibrada investigadora de [[wissenschaft|Wissenschaft]] **Sasharalia Von Der Linger** se cree *Nephilim Vetala* tras cortarse en unas ruinas y caza aldeanos para extraer sangre usando *marionetas y una exoarmadura decoradas como vampiros*.
 
-• **Monstruos humanos:** *Epicartes Soma* contrató a **Marissa Scarlet** (`Guerrera Convocadora Nv 9`, *Azathoth* de [[orden-de-yehudah|Yehudah]] enamorada de él) para crear soldados híbridos.
+• **Monstruos humanos:** *Epicartes Soma* contrató a **[[marissa-scarlet|Marissa Scarlet]]** (`Guerrera Convocadora Nv 9`, *[[azathoth|Azathoth]]* de [[orden-de-yehudah|Yehudah]] enamorada de él) para crear soldados híbridos.
 
 • **La Cría:** la *Arena de Sangre* de *Rhundar* capturó una cría de dragón de arena cuya madre avanza sobre la ciudad.
 :::

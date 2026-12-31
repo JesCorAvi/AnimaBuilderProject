@@ -53,9 +53,9 @@ lot: E4B
 - **El parricidio forzado (11 de marzo de `957`):** durante el golpe de Estado encabezado por [[elias-barbados|Elías Barbados]], Lascar obligó al pequeño Lucanor a ensartarlo con [[seoman-kephas-la-espada-imperial|Seoman]], el Legislador Imperial de [[zhorne-giovanni|Zhorne Giovanni]]. El niño quedó descalificado para heredar la Corona al derramar sangre imperial y él mismo declaró públicamente que no debía reinar. Elías le otorgó el título de príncipe de Lucrecio (por legado materno, tras morir también su corrupto tío *Bruno Frey*) y lo alejó de Arkángel (*Gaïa Vol. I*, pp. 28, 200, 204).
 
 ### Formación, Ilmora y ascenso en Lucrecio
-- **Universidad de Ilmora:** en solo tres años se doctoró en Filosofía y Ciencias, superando a todos sus profesores. Allí conoció al profesor *Loctus Khan Schwarzwald*, quien se convirtió en su tutor privado (*Gaïa Vol. I*, p. 204; *Gaïa Vol. II*, p. 24).
+- **Universidad de Ilmora:** en solo tres años se doctoró en Filosofía y Ciencias, superando a todos sus profesores. Allí conoció al profesor *[[logias-perdidas|Loctus Khan Schwarzwald]]*, quien se convirtió en su tutor privado (*Gaïa Vol. I*, p. 204; *Gaïa Vol. II*, p. 24).
 - **Toma de control y transformación de Lucrecio:** regresó con Schwarzwald y eliminó sin contemplaciones a todo noble u obstáculo que se opusiera a sus decisiones, sustituyendo la vieja nobleza por leales designados personalmente (comendadores que supervisan alcaldes electos). En dos décadas multiplicó por diez la población de la capital *Neustadt* —rebautizada como [[dulucart|Du'Lucart]]—, introdujo pavimento, alcantarillado, alumbrado, hospitales, escuelas, presas en el río *Turín* y cuatro líneas comerciales de zepelines dos meses después de la desaparición de *La Dama* (*Gaïa Vol. I*, pp. 199–206).
-- **Fundación de Wissenschaft y alianza con Eljared:** creó en secreto Wissenschaft (con sede subterránea bajo la *Gran Universidad de Lucrecio* y un ala en el *Castillo de Larcs*). Durante sus viajes conoció a [[eljared-historia|Eljared]], de quien obtuvo una de las **treinta piezas de metal negro de Sólomon** clave para completar *El Proceso* (*Core Exxet*, pp. 263–264; *Gaïa Vol. I*, p. 204).
+- **Fundación de Wissenschaft y alianza con Eljared:** creó en secreto Wissenschaft (con sede subterránea bajo la *[[la-gran-universidad|Gran Universidad de Lucrecio]]* y un ala en el *Castillo de Larcs*). Durante sus viajes conoció a [[eljared-historia|Eljared]], de quien obtuvo una de las **treinta piezas de metal negro de [[solomon|Sólomon]]** clave para completar *El Proceso* (*Core Exxet*, pp. 263–264; *Gaïa Vol. I*, p. 204).
 
 ## Apariencia, personalidad y capacidades
 
@@ -68,27 +68,27 @@ lot: E4B
 
 | Ámbito / Figura | Relación y hechos oficiales |
 | --- | --- |
-| **[[lucrecio|Lucrecio]] y la crisis de `988–989`** | Neutralidad estricta: ni ha jurado lealtad a [[anna-never|Elisabetta Barbados]] ni se ha unido a la Alianza Azur. Aunque *Core Exxet* especula con que desee el trono imperial (incluso desposando a Elisabetta), sus allegados dudan de que la Corona le importe realmente. |
-| **[[wissenschaft|Wissenschaft]] y *[[los-cuervos-de-wissenschaft|Los Cuervos]]*** | Dirige personalmente las divisiones de la sociedad, incluyendo el rescate de *Reist Ebersbacher* de la hoguera inquisitorial y la rectoría de *Meridian Kappel* (enamorada de él) en la Gran Universidad. Intentó secuestrar a Elisabetta con sus Cuervos antes de la Ruptura (*Gaïa Vol. I*, p. 45). |
+| **[[lucrecio|Lucrecio]] y la crisis de `988–989`** | Neutralidad estricta: ni ha jurado lealtad a [[anna-never|Elisabetta Barbados]] ni se ha unido a la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]. Aunque *Core Exxet* especula con que desee el trono imperial (incluso desposando a Elisabetta), sus allegados dudan de que la Corona le importe realmente. |
+| **[[wissenschaft|Wissenschaft]] y *[[los-cuervos-de-wissenschaft|Los Cuervos]]*** | Dirige personalmente las divisiones de la sociedad, incluyendo el rescate de *[[reist-ebersbacher|Reist Ebersbacher]]* de la hoguera inquisitorial y la rectoría de *Meridian [[kappel|Kappel]]* (enamorada de él) en la Gran Universidad. Intentó secuestrar a Elisabetta con sus Cuervos antes de la Ruptura (*Gaïa Vol. I*, p. 45). |
 | **[[samael|Samael]] y [[requiem|Réquiem]]** | Reunió por la fuerza a los Arcontes de Samael en Lucrecio y les ofreció ciudadanía protegida frente a la Inquisición y Tol Rauko con la condición de no dañar humanos: prometió devolver diez veces cada acción. Cuando un miembro se alimentó de un alma humana, el culpable y nueve compañeros desaparecieron en horas. Muchos integrantes de Samael colaboran encubiertos en Réquiem (*Gaïa Vol. I*, p. 200; *El Círculo de Bardos*, L376). |
-| **[[tol-rauko|Tol Rauko]] y [[sol-negro|Sol Negro]]** | Mantiene una única fortaleza templaria en *Malakai* como gesto diplomático, y vigila las actividades de Sol Negro en *Puerto Misrech* a través del comendador barón *Akërman*. |
+| **[[tol-rauko|Tol Rauko]] y [[sol-negro|Sol Negro]]** | Mantiene una única fortaleza templaria en *[[malakai|Malakai]]* como gesto diplomático, y vigila las actividades de Sol Negro en *[[puerto-misrech|Puerto Misrech]]* a través del comendador barón *Akërman*. |
 | **[[mijhail|Mijhail Mashen'ka]]** | Extraña relación de afecto fraternal y rivalidad heredada de su infancia en Arkángel y estudios compartidos en [[ilmora|Ilmora]] (*Gaïa Vol. II*, pp. 24–25). |
-| **Daaku (guardaespaldas)** | Cría de pantera negra recogida en *Nanwe* y sometida al grado máximo de *El Proceso*. Destrozó a diez *Hecatondies* en segundos, posee inteligencia humana, devoción absoluta hacia Lucanor y muta haciéndose más fuerte cada vez que cae herida (*Gaïa Vol. I*, p. 205). |
+| **Daaku (guardaespaldas)** | Cría de pantera negra recogida en *[[nanwe|Nanwe]]* y sometida al grado máximo de *El Proceso*. Destrozó a diez *Hecatondies* en segundos, posee inteligencia humana, devoción absoluta hacia Lucanor y muta haciéndose más fuerte cada vez que cae herida (*Gaïa Vol. I*, p. 205). |
 
 :::author-faq{id="lucanor-procesados-daaku-schwarzwald"}:::
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-• **Consciencia de los Poderes en la Sombra:** Lucanor es una de las poquísimas personas de Gaïa que sospecha/sabe de la existencia de los Poderes en la Sombra y los considera una molestia. Sabe que aún no es rival para ellos y contempla absorber sociedades como [[sol-negro|Sol Negro]] o [[samael|Samael]] antes de dar un paso sin retorno (*Core Exxet*, p. 264; *Gaïa Vol. I*, p. 205).
+• **Consciencia de los [[organizaciones-secretas-de-gaia|Poderes en la Sombra]]:** Lucanor es una de las poquísimas personas de Gaïa que sospecha/sabe de la existencia de los Poderes en la Sombra y los considera una molestia. Sabe que aún no es rival para ellos y contempla absorber sociedades como [[sol-negro|Sol Negro]] o [[samael|Samael]] antes de dar un paso sin retorno (*Core Exxet*, p. 264; *Gaïa Vol. I*, p. 205).
 
 • **El *prisionero* de Santa Mariannes:** el autor dejó caer sin confirmarlo que ciertas cartas o anotaciones ligadas al misterioso antiguo *prisionero* de *Santa Mariannes* aparecen firmadas a veces como **Lucanor Giovanni Frey** (*El Círculo de Bardos*, L1006).
 
 • **Relación con la *flora* de Gaïa y el desastre futuro:** el autor insiste en que Lucanor *«es probablemente la persona más consciente del lío en el que se está metiendo»* (*El Círculo de Bardos*, L1133).
 
-• **Separación con Schwarzwald y el fugitivo *13*:** tras la autoexperimentación y desaparición del profesor *Loctus Khan Schwarzwald*, Lucanor heredó solo restos de la fase final del proyecto. Otro incidente activo en Lucrecio es el del procesado fugitivo *13*, refugiado en el pueblo fantasma de *Holzburg* (*Gaïa Vol. I*, p. 205).
+• **Separación con Schwarzwald y el fugitivo *13*:** tras la autoexperimentación y desaparición del profesor *Loctus Khan Schwarzwald*, Lucanor heredó solo restos de la fase final del proyecto. Otro incidente activo en Lucrecio es el del procesado fugitivo *13*, refugiado en el pueblo fantasma de *[[holzburg|Holzburg]]* (*Gaïa Vol. I*, p. 205).
 :::
 
 ## Notas curiosas
 
-* **Los dos conflictos con Kanon (`652` y `701`):** antes de la llegada de Lucanor, Lucrecio había perdido dos guerras arbitradas contra Kanon; la llegada del príncipe convirtió en dos décadas el pequeño principado en la mayor potencia tecnológica del Viejo Continente (*Gaïa Vol. I*, p. 31).
-* **La línea de tiempo de *Sombra de Omega*:** aunque en el juego de cartas *Selene* aparece como rival de Wissenschaft, Lucanor suele contratar sus servicios; el roce reflejado en cartas ocurre meses después del presente editorial de `989` (*El Círculo de Bardos*, L369–370).
+* **Los dos conflictos con [[kanon|Kanon]] (`652` y `701`):** antes de la llegada de Lucanor, Lucrecio había perdido dos guerras arbitradas contra Kanon; la llegada del príncipe convirtió en dos décadas el pequeño principado en la mayor potencia tecnológica del Viejo Continente (*Gaïa Vol. I*, p. 31).
+* **La línea de tiempo de *Sombra de [[omega|Omega]]*:** aunque en el juego de cartas *Selene* aparece como rival de Wissenschaft, Lucanor suele contratar sus servicios; el roce reflejado en cartas ocurre meses después del presente editorial de `989` (*El Círculo de Bardos*, L369–370).
 * **Protagonista previsto:** el autor lo incluye entre sus personajes predilectos junto a Elisabetta, Millenium y Eljared (*El Círculo de Bardos*, L1118).

@@ -28,6 +28,6 @@ lot: G6F
 
 **Kyryu** (*Sombra Nv 6, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 144).
 
-Kyryu que le sirve con obsesiva devoción. Carmila (Fortaleza, 1 500+ habitantes) Situada en el norte, más allá de las fronteras del Imperio de Vatiel, se encuentra Carmila, la fortaleza más antigua e inexpugnable…
+Kyryu que le sirve con obsesiva devoción. Carmila (Fortaleza, 1 500+ habitantes) Situada en el norte, más allá de las fronteras del [[theresia|Imperio de Vatiel]], se encuentra Carmila, la fortaleza más antigua e inexpugnable…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

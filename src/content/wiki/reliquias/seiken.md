@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-**Seiken** fue forjada para un Kami de la guerra de Varja que atacó Phaion; su filo serrado con grabados de cráneos se diseñó contra armaduras pesadas occidentales (*Prometheus Exxet*, p. 41). Pasó como pago a Hoshitaka Meizo y desde entonces simboliza el liderazgo de la compañía mercenaria Akaryu.
+**Seiken** fue forjada para un Kami de la guerra de Varja que atacó Phaion; su filo serrado con grabados de cráneos se diseñó contra armaduras pesadas occidentales (*Prometheus Exxet*, p. 41). Pasó como pago a [[compania-akaryu|Hoshitaka Meizo]] y desde entonces simboliza el liderazgo de la compañía mercenaria Akaryu.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 | Tipo | Especial | Enter. / Rot. / Pres. |

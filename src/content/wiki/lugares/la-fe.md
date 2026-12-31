@@ -28,4 +28,4 @@ lot: G7D
 
 Pese a su pequeño tamaño (**1.300+ habitantes**), **La Fe** es un puerto suntuoso creado con un propósito único: servir de puerta principal a la [[isla-de-narses|Isla de Narses]] e impresionar a los viajeros rumbo a [[albidion|Albídion]]. Sus edificios lujosos albergan decenas de comercios y hoteles para visitantes adinerados.
 
-La entrada al puerto está flanqueada por dos colosales estatuas de mármol blanco de casi **ochenta metros** dedicadas a los arcángeles **Mikael** y **Gabriel**. Custodia la localidad una guarnición de la **Guardia Eclesiástica**, siempre acompañada de al menos **dos inquisidores** para evitar infiltraciones de brujos o demonios.
+La entrada al puerto está flanqueada por dos colosales estatuas de mármol blanco de casi **ochenta metros** dedicadas a los arcángeles **[[mikael|Mikael]]** y **Gabriel**. Custodia la localidad una guarnición de la **Guardia Eclesiástica**, siempre acompañada de al menos **dos inquisidores** para evitar infiltraciones de brujos o demonios.

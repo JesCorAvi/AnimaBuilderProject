@@ -26,7 +26,7 @@ status: revisado
 lot: G7F
 ---
 
-La **Puerta de Oriente** es una de las construcciones más antiguas de [[phaion-eien-seimon|Phaion]], fechada hace casi **dos mil años** durante la invasión costera del Emperador Eterno. Según la tradición, fue obra de dos poderosos kami siguiendo órdenes de **Amaterasu** para enlazar las islas orientales con el continente como portal sobrenatural hacia su gemela, la [[puerta-de-occidente|Puerta de Occidente]] en [[lannet|Lannet]].
+La **Puerta de Oriente** es una de las construcciones más antiguas de [[phaion-eien-seimon|Phaion]], fechada hace casi **dos mil años** durante la invasión costera del [[amaterasu|Emperador Eterno]]. Según la tradición, fue obra de dos poderosos kami siguiendo órdenes de **Amaterasu** para enlazar las islas orientales con el continente como portal sobrenatural hacia su gemela, la [[puerta-de-occidente|Puerta de Occidente]] en [[lannet|Lannet]].
 
 ## Estado actual y leyenda
 

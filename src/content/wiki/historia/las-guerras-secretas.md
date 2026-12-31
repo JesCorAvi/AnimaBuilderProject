@@ -29,10 +29,10 @@ Creer que [[la-ruptura-de-los-cielos|la Ruptura de los Cielos]] fue la única cr
 ## Resumen de las cinco Guerras Secretas
 | Conflicto | Periodo / Año | Amenaza principal | Bajas estimadas |
 | --- | --- | --- | ---: |
-| **[[primera-guerra-secreta-primigenios\|1.ª: Alzamiento de los Primigenios]]** | `356–357` | Balzak de *Yha-Teli-Yuan*, *Nyogtha*, *Vorvadoss* y *Zuchequon* | **`110.000`** |
+| **[[primera-guerra-secreta-primigenios\|1.ª: Alzamiento de los Primigenios]]** | `356–357` | Balzak de *Yha-Teli-Yuan*, *[[primera-guerra-secreta-primigenios|Nyogtha]]*, *Vorvadoss* y *Zuchequon* | **`110.000`** |
 | **[[segunda-guerra-secreta-consorcio-de-las-sombras\|2.ª: Consorcio de las Sombras]]** | Siglo IV–V | *Absolom, Avaricia, Hitsuko no Ebi* y la *Aeon Kali* | **`48.000`** |
 | **[[tercera-guerra-secreta-baal\|3.ª: Baal, La Puerta del Infierno]]** | `479–481` | El Mensajero *Baal* y *Druaga* (*Khemi*) | **`550.000`** |
-| **[[cuarta-guerra-secreta-ergo-mundus\|4.ª: Ergo Mundus]]** | `~552` | El Mensajero *Ergo Mundus* (*Le Grimuah*) | **`400`** |
-| **[[la-ruptura-de-los-cielos\|Última: La Ruptura de los Cielos]]** | `988` | *Eljared* y la *Nueva Cofradía* | *Guerra abierta / global* |
+| **[[cuarta-guerra-secreta-ergo-mundus\|4.ª: Ergo Mundus]]** | `~552` | El Mensajero *Ergo Mundus* (*[[cuarta-guerra-secreta-ergo-mundus|Le Grimuah]]*) | **`400`** |
+| **[[la-ruptura-de-los-cielos\|Última: La Ruptura de los Cielos]]** | `988` | *Eljared* y la *[[la-nueva-cofradia|Nueva Cofradía]]* | *Guerra abierta / global* |
 
 Véase [[el-preludio-del-fin|El Preludio del Fin]] y [[los-mensajeros|Los Mensajeros]].

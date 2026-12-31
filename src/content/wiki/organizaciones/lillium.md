@@ -42,7 +42,7 @@ Cada árbol posee un alma propia y, a la vez, integra un gran espíritu colectiv
 | **Acebo** | Árbol de los héroes y las leyendas. |
 | **Manzano** | Frontera entre vivos y muertos; dones regenerativos y sanadores. |
 | **Tejo** | Árbol funerario y de la muerte, en contacto con el más allá; todas las piras mortuorias se arman con madera de tejo. |
-| **Abedul** | Fuerza benigna primigenia de esencia femenina (solo mujeres pueden vincularse a él). Se usaba para ahuyentar demonios y azotar delitos menores; círculos ocultistas lo relacionan con la Beryl *Azrael*. |
+| **Abedul** | Fuerza benigna primigenia de esencia femenina (solo mujeres pueden vincularse a él). Se usaba para ahuyentar demonios y azotar delitos menores; círculos ocultistas lo relacionan con la Beryl *[[azrael|Azrael]]*. |
 | **Sauce** | Brujas, poetas, embrujo y creatividad; sus dones varían según se vincule a un hombre o a una mujer. |
 | **Espino blanco** | Árbol maligno, venenoso y oscuro como el alma de quienes se asocian a él. |
 
@@ -52,6 +52,6 @@ Según el mito, los **Sidhe** fueron los primeros pobladores de Alberia, aliados
 
 ## Sacerdocio, rituales y ciclo vital
 
-- **Clero sin rangos:** los sacerdotes (en el pasado magos y augures; hoy transmisores y consejeros) son iguales entre sí una vez completado el aprendizaje. Hombres y mujeres comparten privilegios, y las opiniones femeninas suelen valorarse más por su vínculo con la fertilidad. No construyen templos: celebran ritos prohibidos a profanos en claros junto a manantiales o pozos. El **Bosque de Glenda** es el corazón de su fe, donde se congregan cada año al cambio de estaciones. Su único líder vitalicio es el **Gran Sacerdote**, elegido durante la celebración llamada *La Llegada* (*Gaïa Vol. I*, p. 255).
+- **Clero sin rangos:** los sacerdotes (en el pasado magos y augures; hoy transmisores y consejeros) son iguales entre sí una vez completado el aprendizaje. Hombres y mujeres comparten privilegios, y las opiniones femeninas suelen valorarse más por su vínculo con la fertilidad. No construyen templos: celebran ritos prohibidos a profanos en claros junto a manantiales o pozos. El **[[bosque-de-glenda|Bosque de Glenda]]** es el corazón de su fe, donde se congregan cada año al cambio de estaciones. Su único líder vitalicio es el **Gran Sacerdote**, elegido durante la celebración llamada *La Llegada* (*Gaïa Vol. I*, p. 255).
 - **Naturaleza y música:** los ritos sacerdotales emplean sacrificios animales y brebajes que enlazan brevemente con los grandes espíritus; para el pueblo llano, la plegaria se expresa mediante **canto e instrumentos musicales** (*Gaïa Vol. I*, p. 256).
 - **Vida, muerte y Tierra de las Brumas:** la lucha y el aprovechamiento natural (incluso talar un bosque para construir) son parte válida del ciclo; lo repudiado es la matanza o devastación sin sentido, que daña a La Madre. Al morir, las almas viajan a la **Tierra de las Brumas** más allá del océano y esperan años hasta reencarnar sin recuerdos (que solo recuperan al volver a morir). No hay cementerios: los cuerpos se incineran en piras de **tejo** o, para figuras importantes, se envían al mar en una barca (*Gaïa Vol. I*, p. 256).

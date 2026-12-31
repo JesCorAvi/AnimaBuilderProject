@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-**Jealous Fang** (*Jelous Fang* en la ficha de tablas) perteneció al Vetala **Victorus Kerion**, célebre asesino de las Once Casas de la Sangre (*Prometheus Exxet*, p. 39). Tallada en jade con forma de serpiente, canaliza el poder de la Naga sobre los venenos vertidos en su hoja.
+**Jealous Fang** (*Jelous Fang* en la ficha de tablas) perteneció al [[cultura-vetala|Vetala]] **Victorus Kerion**, célebre asesino de las Once Casas de la Sangre (*Prometheus Exxet*, p. 39). Tallada en jade con forma de serpiente, canaliza el poder de la Naga sobre los venenos vertidos en su hoja.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico 1 / 2 | Tipo | Especial | Enter. / Rot. / Pres. |

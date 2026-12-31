@@ -25,11 +25,11 @@ status: revisado
 lot: E5F2
 ---
 
-**Mortharion** es el lugar más célebre y letal de **Alaxia**: un gigantesco laberinto subterráneo creado en el año **`674`** (*Gaïa Vol. II*, p. 17) por orden de los **Trece Duques**, remodelando una antigua cárcel **D'Anjayni** para ofrecer un espectáculo superior a cualquier coliseo de Gaïa (*Gaïa Vol. II*, p. 113).
+**Mortharion** es el lugar más célebre y letal de **Alaxia**: un gigantesco laberinto subterráneo creado en el año **`674`** (*Gaïa Vol. II*, p. 17) por orden de los **Trece Duques**, remodelando una antigua cárcel **[[cultura-danjayni|D'Anjayni]]** para ofrecer un espectáculo superior a cualquier coliseo de Gaïa (*Gaïa Vol. II*, p. 113).
 
 ## Competición y estructura
 - **Reto bienal:** cada **dos años** se invita a los mejores aventureros y mercenarios a firmar una exención asumiendo su probable muerte. Quien logra atravesarlo vivo recibe **`500.000` Escudos de Oro**, la mayor recompensa económica conocida del mundo.
-- **Trece salas de cristal:** el laberinto permanece oculto salvo **trece grandes salas** situadas bajo las principales plazas de Alaxia; normalmente selladas con planchas metálicas de seguridad, se descubren durante los **dos días** del evento mostrando las masacres tras gruesas paredes de cristal reforzado.
+- **Trece salas de cristal:** el laberinto permanece oculto salvo **trece grandes salas** situadas bajo las principales plazas de [[zonas-independientes-de-eurakia|Alaxia]]; normalmente selladas con planchas metálicas de seguridad, se descubren durante los **dos días** del evento mostrando las masacres tras gruesas paredes de cristal reforzado.
 - **Los *Destructores de Mortharion*:** en más de tres siglos solo **cinco personas** han logrado superarlo. Cada vez que ocurre, los Trece Duques cierran el complejo **cinco años** para reconstruirlo más letal aún y subir su numeración. La versión actual, **«Mortharion VI»**, se considera insalvable incluso para los cinco Destructores reunidos.
 
 ## Elia Malphas, Señora de las Trampas

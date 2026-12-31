@@ -44,7 +44,7 @@ lot: R3
 
 Los ataques en la `TA` de **Calor (`CAL`)** nunca producen desangramiento, pero las heridas orgánicas tardan **el doble de tiempo** en curarse. Cada vez que un personaje recibe daño de fuego:
 
-- **Tirada:** `1d100` *(sin Tirada Abierta)* + daño sufrido en PV.
+- **Tirada:** `1d100` *(sin [[pifias-y-tiradas-abiertas|Tirada Abierta]])* + daño sufrido en PV.
 - **Modificadores:** ropajes inflamables **`+10` a `+40`**; armaduras/ropajes excepcionales o ignífugos **hasta `-60`**; cada intensidad reducida resta **`-20`**. Criaturas con [[acumulacion-de-dano|Acumulación de Daño]]: **dividir el resultado final entre `5`**.
 - **Progresión:** cada asalto sin intentar apagar el fuego suma **`+10`** al nivel en la Tabla 76.
 

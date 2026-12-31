@@ -29,7 +29,7 @@ lot: E6A4
 
 ## Monumentos, guarnición y frontera
 
-- **Monumentos:** destacan el **Palacio azul** (una catedral reconvertida en museo de historia natural) y el **Éxodum** (inmensa bóveda columnada de tiempos de *Sólomon*).
+- **Monumentos:** destacan el **Palacio azul** (una catedral reconvertida en museo de historia natural) y el **Éxodum** (inmensa bóveda columnada de tiempos de *[[solomon|Sólomon]]*).
 - **Aristocracia militar:** más de **`25.000` soldados** custodian la región bajo el mando del comandante **Archibald del Pietro** (*Guerrero Nv 7, ♂*), hombre exaltado y excéntrico que ve complots en todas partes. Aunque no hay guerra declarada, ya se repiten escaramuzas con bajas contra patrullas de Togarini a las afueras.
 
 Consulta [[abel|Abel]] y [[togarini|Togarini]].

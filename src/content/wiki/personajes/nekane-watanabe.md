@@ -28,6 +28,6 @@ lot: G6D
 
 **Nekane Watanabe** (*Conjuradora Nv 2, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 160).
 
-Nekane Watanabe hija de una rica familia de Phaion que posee unos pequeños astilleros, ha pasado varios años estudiando en las universidades de Ilmora donde fue reclutada por la Orden de Magus.
+Nekane Watanabe hija de una rica familia de Phaion que posee unos pequeños astilleros, ha pasado varios años estudiando en las universidades de [[ilmora|Ilmora]] donde fue reclutada por la Orden de Magus.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

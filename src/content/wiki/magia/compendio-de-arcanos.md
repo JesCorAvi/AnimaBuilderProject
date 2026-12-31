@@ -42,7 +42,7 @@ status: revisado
 lot: F5B
 ---
 
-Reglas generales de pactos, *Tabla 67 (La Rueda)* y *Pandora* en **[[invocaciones-y-arcanos|Invocaciones, Arcanos y Pandora]]**.
+Reglas generales de pactos, *Tabla 67 (La Rueda)* y *[[prision-de-pandora|Pandora]]* en **[[invocaciones-y-arcanos|Invocaciones, Arcanos y Pandora]]**.
 
 ## Los 22 Arcanos Puros (Core Exxet, pp. 200–205)
 
@@ -80,7 +80,7 @@ Reglas generales de pactos, *Tabla 67 (La Rueda)* y *Pandora* en **[[invocacione
 - **VI Los Enamorados inv.** (`180 / 250 · HA 200 · Activa`): *Pacto:* destruir lo que más ama. *Efecto:* **`RM 120`** (`+5` c/`+10`), drena PV y Zeón = fracaso (invocador absorbe; víctima no cura hasta que este pierda esa cantidad).
 - **VII El Carro inv.** (`190 / 300 · HA 220 · Activa`): *Pacto:* sobrevivir y regresar de un teletransporte aleatorio a miles de km. *Efecto:* **`RM 160`** o teletransportado al azar a **`100 km`** (`+100 km` c/`+10`).
 - **VIII La Fuerza inv.** (`200 / 350 · HA 220 · Activa · 1 as. c/+10`): *Pacto:* iniciar peleas dictadas por ella. *Efecto:* golpe `CON`, **`DB 100`** (`+20` por asalto sin dañar; ataca al invocador si no hay blanco).
-- **IX El Ermitaño inv.** (`240 / 400 · Activa`): *Pacto:* aislarse 1 año entero sin ver seres vivos. *Efecto:* **`RM 140`** (`+5` c/`+10`) o encerrado en *La Vigilia* **`1 min` por pto** de fracaso.
+- **IX El Ermitaño inv.** (`240 / 400 · Activa`): *Pacto:* aislarse 1 año entero sin ver seres vivos. *Efecto:* **`RM 140`** (`+5` c/`+10`) o encerrado en *[[cosmologia-y-la-vigilia|La Vigilia]]* **`1 min` por pto** de fracaso.
 - **X La Rueda inv.** (`240 / 450 · HA 240 · Activa`): *Pacto:* romper al azar 1 pacto (mín. 4). *Efecto:* área **`100 m`**, **`RM 120`** (`+5` c/`+10`) o pierde **`1` Nivel** (`+1` c/`40` de fracaso) permanente.
 - **XI La Justicia inv.** (`260 / 500 · HA 240 · Activa · 1 min c/+10`): *Pacto:* actos injustos que desaten caos. *Efecto:* **`RM 140`** o **drena** un grupo primario completo (combate, magia o psíquicos) para el invocador.
 - **XII El Colgado inv.** (`280 / 550 · HA 260 · Activa`): *Pacto:* sufrir *Dolor Intenso* (`-80`) hasta que otro lo acepte por él. *Efecto:* radio **`50 m`**, **`RM 140`** (`+5` c/`+10`) o penalizador = fracaso (recupera `10/h`; `>80` permanente).

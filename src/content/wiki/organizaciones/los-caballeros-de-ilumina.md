@@ -36,4 +36,4 @@ A cambio de su lealtad y de descender regularmente a la **Prisión de Noah** (to
 
 ## Miembros destacados
 
-En la actualidad solo tres caballeros sirven a Ilumina; el más devoto es **Halion Soulbringer** (*Guerrero Acróbata Nv 8, ♂*), enamorado de ella desde hace dos años. Hace poco sufrió heridas gravísimas en la prisión que ni los poderes de Ilumina logran sanar con rapidez, por lo que necesita un largo reposo y obliga a su señora a buscar reemplazos en el próximo torneo.
+En la actualidad solo tres caballeros sirven a Ilumina; el más devoto es **[[halion-soulbringer|Halion]] Soulbringer** (*Guerrero Acróbata Nv 8, ♂*), enamorado de ella desde hace dos años. Hace poco sufrió heridas gravísimas en la prisión que ni los poderes de Ilumina logran sanar con rapidez, por lo que necesita un largo reposo y obliga a su señora a buscar reemplazos en el próximo torneo.

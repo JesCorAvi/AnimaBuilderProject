@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Caliburn**, *la espada de los reyes*, es la más poderosa de las Trece Armas de Leyenda, forjada con metal estelar meteórico y asociada al Roble Sagrado (*Prometheus Exxet*, p. 103). La empuñaron el rey Lim Sidhe **Nuada** y el emperador [[lazaro-giovanni|Lázaro Giovanni]]. Aunque públicamente se cree en posesión del monarca de [[alberia|Alberia]], **ese ejemplar es una imitación**: la auténtica aguarda perdida en [[cosmologia-y-la-vigilia|La Vigilia]].
+**Caliburn**, *la espada de los reyes*, es la más poderosa de las Trece Armas de Leyenda, forjada con metal estelar meteórico y asociada al Roble Sagrado (*Prometheus Exxet*, p. 103). La empuñaron el rey [[lillium|Lim Sidhe]] **Nuada** y el emperador [[lazaro-giovanni|Lázaro Giovanni]]. Aunque públicamente se cree en posesión del monarca de [[alberia|Alberia]], **ese ejemplar es una imitación**: la auténtica aguarda perdida en [[cosmologia-y-la-vigilia|La Vigilia]].
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |
@@ -32,7 +32,7 @@ lot: E5D1
 | `110` | `-10` | `7/9` | `FIL / CON` | Espada / Mandoble | 1 o 2 manos | *Irromp.* | `13` | `225` |
 
 ## Propiedades y reglas
-- **Nivel de Poder:** `4+` · **Fábula:** `80 / 240 / 280` · **Calidad:** **`+20`** (sumable también a **`PM` y Proyección Psíquica**), irrompible y daña energía.
+- **Nivel de Poder:** `4+` · **Fábula:** `80 / 240 / 280` · **Calidad:** **`+20`** (sumable también a **`PM` y [[uso-y-proyeccion-psiquica|Proyección Psíquica]]**), irrompible y daña energía.
 - **Poder del Alma / Soberano / Aferrada:** **`+2 POD`**, **`+80 Liderazgo`** y **`+3`** contra desarme.
 - **Inmunidad:** inmune a desangramiento, prenderse fuego y congelación.
 - **General:** todos los aliados cercanos reciben **`+10` a toda acción de combate y Resistencias**.

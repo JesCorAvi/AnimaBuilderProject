@@ -32,7 +32,7 @@ status: revisado
 lot: E6B1
 ---
 
-**Baba Yaga** (*Hechicera Nv 12, ♀*) es la anciana reina de las brujas y dueña indiscutible de las ruinas malditas de **Moglan**, en el Interregno de [[theresia|Theresia]] (*Gaïa Vol. II*, pp. 146–147).
+**Baba Yaga** (*Hechicera Nv 12, ♀*) es la anciana reina de las brujas y dueña indiscutible de las ruinas malditas de **Moglan**, en el [[eurakia-y-los-interregnos|Interregno]] de [[theresia|Theresia]] (*Gaïa Vol. II*, pp. 146–147).
 
 ## Historia y personalidad
 

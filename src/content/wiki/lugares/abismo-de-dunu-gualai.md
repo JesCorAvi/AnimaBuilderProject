@@ -26,6 +26,6 @@ lot: G7A
 
 **Abismo de Dun'u Gualai** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 197).
 
-En lo más profundo de la jungla de Nanwe existe un inmenso abismo que las tribus denominan Dun'u Gualai (pozo al infierno).
+En lo más profundo de la jungla de [[nanwe|Nanwe]] existe un inmenso abismo que las tribus denominan Dun'u Gualai (pozo al infierno).
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

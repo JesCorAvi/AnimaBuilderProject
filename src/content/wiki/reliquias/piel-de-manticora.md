@@ -27,7 +27,7 @@ status: revisado
 lot: F4C
 ---
 
-La **Piel de Mantícora** es símbolo de poder entre las tribus bárbaras del Nuevo Continente; nadie logra tratar una piel nueva desde hace medio siglo (*Prometheus Exxet*, p. 51).
+La **Piel de Mantícora** es símbolo de poder entre las tribus bárbaras del [[eurakia-y-los-interregnos|Nuevo Continente]]; nadie logra tratar una piel nueva desde hace medio siglo (*Prometheus Exxet*, p. 51).
 
 ## Perfil de armadura y reglas
 | Pieza (Camisola blanda) | Req. | Pen. | Mov. | Enter. | Pres. | FIL / CON / PEN / CAL / ELE / FRI / ENE |
@@ -38,6 +38,6 @@ La **Piel de Mantícora** es símbolo de poder entre las tribus bárbaras del Nu
 - **Calidad:** piel **`+10`** (incluye bono contra **Energía**).
 - **Imparable:** en combate da **`+20 RF`**, **`+50 Resistir el Dolor`** e **ignora penalizadores de cansancio** (pero **se duplican** al terminar cada combate).
 - **Quemar Energía:** cada punto de Cansancio invertido da **`+20`** (en lugar de `+15`).
-- **Inagotable** *(Noción de Uso 3)*: genera **`1` punto de Cansancio virtual extra por turno** en combate (no acumulable ni recuperable).
+- **Inagotable** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 3)*: genera **`1` punto de Cansancio virtual extra por turno** en combate (no acumulable ni recuperable).
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]] · Reglas: [[cansancio-y-recuperacion|Cansancio y Recuperación]].

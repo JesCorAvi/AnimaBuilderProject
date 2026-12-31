@@ -25,7 +25,7 @@ status: revisado
 lot: E6A3
 ---
 
-**Maisen** (*Edificación, `250+` habitantes*) es el legendario templo consagrado al combate sin armas, escondido en los inaccesibles picos de la *Cordillera de Sen Monogatari* en [[shivat|Shivat]] (*Gaïa Vol. I*, p. 237). Reputada como la mejor escuela de lucha de Gaïa, mantiene siempre **`21` maestros** (cada uno experto sin igual en un estilo) y más de cien discípulos; al graduarse, cada luchador recibe el **tatuaje de una bestia legendaria** en el brazo según los estilos dominados.
+**Maisen** (*Edificación, `250+` habitantes*) es el legendario templo consagrado al combate sin armas, escondido en los inaccesibles picos de la *[[cordillera-de-sen-monogatari|Cordillera de Sen Monogatari]]* en [[shivat|Shivat]] (*Gaïa Vol. I*, p. 237). Reputada como la mejor escuela de lucha de Gaïa, mantiene siempre **`21` maestros** (cada uno experto sin igual en un estilo) y más de cien discípulos; al graduarse, cada luchador recibe el **tatuaje de una bestia legendaria** en el brazo según los estilos dominados.
 
 ## El torneo quinquenal
 

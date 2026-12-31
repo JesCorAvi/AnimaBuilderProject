@@ -25,7 +25,7 @@ status: revisado
 lot: G3
 ---
 
-La **Fe Enneath** («Herederos del Destino») es la religión más antigua de la humanidad, anterior en siglos al imperio de *Sólomon* (*Gaïa Vol. I*, p. 262). Prohibe toda simbología por considerarla idolatría, aunque sus templos suelen exhibir un libro con la palabra **Ka** («Destino»).
+La **Fe Enneath** («Herederos del Destino») es la religión más antigua de la humanidad, anterior en siglos al imperio de *[[solomon|Sólomon]]* (*Gaïa Vol. I*, p. 262). Prohibe toda simbología por considerarla idolatría, aunque sus templos suelen exhibir un libro con la palabra **Ka** («Destino»).
 
 ## Doctrina: Jihamath, Inara y Qamar
 
@@ -47,7 +47,7 @@ De entre casi un centenar de dogmas revelados por los *Kalih* a los *Iluminados*
 - **Zafires (ortodoxos, predominan en [[kushistan|Kushistán]]):** solo *Jihamath* es Dios; los *Kalih* son meros arcángeles mensajeros y las palabras de los *Iluminados* son ley estricta. Encabezados por el **Gran Sultán** (poder militar y religioso), asistido por los sultanes locales (*Gaïa Vol. I*, pp. 263–264).
 - **Mulares (heterodoxos, predominan en [[estigia|Estigia]] y [[salazar|Salazar]]):** ven a los *Kalih* como dioses bajo Jihamath y permiten elegir afínmente qué revelaciones seguir. Encabezados por el **Rey-Faraón** de Estigia y **ocho grandes sacerdotes** puramente religiosos, cada uno a cargo del templo de un *Kalih*.
 - **Augures:** único cargo común a ambas ramas; predicadores locales independientes que interpretan el destino (los más sabios reciben el trato honorífico de *grandes augures*).
-- **Los Iluminados:** profetas excepcionales (uno o dos por generación) que reciben fragmentos del *Libro del Destino*. El primero fue *El Eyad* en las montañas de *Samutai*. Hoy solo vive uno: *Jaser Sal Kahlim*, discutido por muchos mulares (*Gaïa Vol. I*, p. 264).
+- **Los Iluminados:** profetas excepcionales (uno o dos por generación) que reciben fragmentos del *Libro del Destino*. El primero fue *El Eyad* en las montañas de *Samutai*. Hoy solo vive uno: *[[jaser-sal-kahlim|Jaser Sal Kahlim]]*, discutido por muchos mulares (*Gaïa Vol. I*, p. 264).
 
 ## Los nueve Kalih
 
@@ -65,4 +65,4 @@ De entre casi un centenar de dogmas revelados por los *Kalih* a los *Iluminados*
 
 ## Vínculo con los Ebudan y otras religiones
 
-Los paralelismos entre *Ka*/*Inara* y el *Ka*/*Sue'Aman* de los **Ebudan** resultan innegables: los primeros escritos llaman *Wassemah* a seres angelicales nacidos de las plumas de los *Kalih* —claros reflejos de los Ebudan antes de su caída (*Gaïa Vol. I*, pp. 264–265). Pese a considerar falsos a los demás cultos, los Enneath prohíben imponer la fe por la fuerza; no obstante, mantienen un odio acérrimo hacia la **[[iglesia-de-abel|Iglesia de Abel]]** desde que esta intentó equiparar a Jihamath con su Dios (*Gaïa Vol. I*, p. 264).
+Los paralelismos entre *Ka*/*Inara* y el *Ka*/*Sue'Aman* de los **[[cultura-ebudan|Ebudan]]** resultan innegables: los primeros escritos llaman *Wassemah* a seres angelicales nacidos de las plumas de los *Kalih* —claros reflejos de los Ebudan antes de su caída (*Gaïa Vol. I*, pp. 264–265). Pese a considerar falsos a los demás cultos, los Enneath prohíben imponer la fe por la fuerza; no obstante, mantienen un odio acérrimo hacia la **[[iglesia-de-abel|Iglesia de Abel]]** desde que esta intentó equiparar a Jihamath con su Dios (*Gaïa Vol. I*, p. 264).

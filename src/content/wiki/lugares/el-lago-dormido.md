@@ -25,7 +25,7 @@ status: revisado
 lot: G7C
 ---
 
-**El Lago Dormido** se halla en mitad de los Llanos de Komerlëigh ([[goldar|Goldar]]), a medio camino entre [[komerfest|Komerfest]] y el Bosque de Wulfgar, alimentado por pequeños ríos nacidos en [[cordillera-miurenheim|Miürenheim]] o [[el-pico-del-mundo|El Pico del Mundo]]. Poco profundo y de superficie inmóvil, en invierno se cubre de una fina capa de hielo muy quebradiza que supone una trampa mortal; en primavera y verano atrae fauna y patrullas de jinetes del **clan Baldisung**.
+**El Lago Dormido** se halla en mitad de los [[llanos-de-komerleigh|Llanos de Komerlëigh]] ([[goldar|Goldar]]), a medio camino entre [[komerfest|Komerfest]] y el [[bosque-de-wulfgar|Bosque de Wulfgar]], alimentado por pequeños ríos nacidos en [[cordillera-miurenheim|Miürenheim]] o [[el-pico-del-mundo|El Pico del Mundo]]. Poco profundo y de superficie inmóvil, en invierno se cubre de una fina capa de hielo muy quebradiza que supone una trampa mortal; en primavera y verano atrae fauna y patrullas de jinetes del **clan Baldisung**.
 
 ## El castillo invertido
 

@@ -28,6 +28,6 @@ lot: G6C
 
 **Liv Frifdottir** (*Exploradora Nv 4, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 128).
 
-Liv Frifdottir una seguidora de Eihwaz que tiene una gran afinidad con la Beryl Rafael, es la regente de la ciudad tras la muerte de su padre.
+Liv Frifdottir una seguidora de [[aityr-njordt|Eihwaz]] que tiene una gran afinidad con la Beryl [[rafael|Rafael]], es la regente de la ciudad tras la muerte de su padre.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

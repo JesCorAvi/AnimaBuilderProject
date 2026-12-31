@@ -82,7 +82,7 @@ lot: F
 
 ## Diferencia entre Gnosis y Natura
 
-- **Natura (`0`, `+5`, `+10`):** mide cuán sobrenatural es la raza de origen en el nacimiento (*Humanos, Nephilim, Jayán, Tuan Dalyr*: `0`; *Sylvain, D'Anjayni, Daimah, Duk'zarist, Devah, Vetala, Turak*: `+5`; *Ebudan puros*: `+10`). Determina el nivel de los PP si se sacrifica esa vida ([[creacion-y-forja-de-artefactos|Creación de Artefactos]], *Prometheus* `p. 011`).
+- **Natura (`0`, `+5`, `+10`):** mide cuán sobrenatural es la raza de origen en el nacimiento (*Humanos, Nephilim, Jayán, [[alberia|Tuan Dalyr]]*: `0`; *[[cultura-sylvain|Sylvain]], [[cultura-danjayni|D'Anjayni]], [[cultura-daimah|Daimah]], [[cultura-dukzarist|Duk'zarist]], Devah, [[cultura-vetala|Vetala]], Turak*: `+5`; *[[cultura-ebudan|Ebudan]] puros*: `+10`). Determina el nivel de los PP si se sacrifica esa vida ([[creacion-y-forja-de-artefactos|Creación de Artefactos]], *Prometheus* `p. 011`).
 - **Gnosis (`0–50`):** mide la importancia existencial en el [[cosmologia-y-la-vigilia|Flujo de Almas]]. Los personajes jugadores suelen tener **Gnosis `10`** (héroes singulares); los *Seres entre Mundos* y *Ánimas* parten siempre de un mínimo de **`10`**.
 
 :::author-faq{id="faq-gno-no-absoluto"}:::

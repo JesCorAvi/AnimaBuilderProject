@@ -28,6 +28,6 @@ lot: G6D
 
 **Norris Ulther** (*Novel Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 197).
 
-Norris Ulther posiblemente el mejor maestro tallador de gemas de Gaïa. Magburaka (Ciudad, 37.000+ habitantes) Magburaka es la ciudad habitada más antigua de Nanwe, pues fue erigida hace algo más de seis siglos por…
+Norris Ulther posiblemente el mejor maestro tallador de gemas de Gaïa. Magburaka (Ciudad, 37.000+ habitantes) Magburaka es la ciudad habitada más antigua de [[nanwe|Nanwe]], pues fue erigida hace algo más de seis siglos por…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

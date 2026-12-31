@@ -61,7 +61,7 @@ lot: R7
 
 Para consultar los pactos, dificultades, costes y efectos exactos de cada entidad (ausentes en los nombres planos de `magic.json`), abre los dos compendios completos:
 - **[[compendio-de-arcanos|Compendio de los 44 Arcanos]]** (*Core Exxet* pp. 200–209: 22 Puros + 22 Invertidos).
-- **[[compendio-de-grandes-bestias-y-aeones|Compendio de Grandes Bestias, Aeones y Guardianes]]** (*Arcana Exxet* pp. 58–71: Menores, Intermedios, Grandes Potencias, Trinidad, Cardinales, El Vendedor y Tawil At-U'mr).
+- **[[compendio-de-grandes-bestias-y-aeones|Compendio de Grandes Bestias, Aeones y Guardianes]]** (*Arcana Exxet* pp. 58–71: Menores, Intermedios, [[entidades-superiores-y-dragones|Grandes Potencias]], Trinidad, Cardinales, El Vendedor y Tawil At-U'mr).
 
 - **Incompatibilidad de opuestos:** jamás pueden sellarse pactos con dos versiones opuestas del mismo Arcano (p. ej. *La Justicia* y *La Justicia Inversa*).
 - **Dificultad inicial ausente:** si una entidad (*Kagutsuchi*, etc.) no lista dificultad inicial de pacto, usa la de su invocación de menor nivel (*Kagutsuchi*: Dif. `200`, `350` Zeón).

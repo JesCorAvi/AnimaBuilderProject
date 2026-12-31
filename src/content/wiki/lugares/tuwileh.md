@@ -31,5 +31,5 @@ A medio camino entre mito y realidad, **Tuwileh** es un cementerio natural ocult
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Tuwileh surgió en torno a los cadáveres de **dragones antiguos** que acudieron allí a morir, por lo que su centro acumula grandes cantidades de **Malebolgia** (la sustancia de los huesos dracónicos).
 
-Durante la [[la-guerra-de-dios|Guerra de Dios]], un gran nigromante estigio al servicio de **Judas** intentó reanimar uno de estos esqueletos, pero el poder innato del dragón desbordó al nigromante y lo destruyó. Apático y sin deseos de moverse, el **dragón no muerto** sigue reposando junto a sus congéneres, y solo reaccionará si alguien profana los huesos de su especie.
+Durante la [[la-guerra-de-dios|Guerra de Dios]], un gran nigromante estigio al servicio de **[[judas|Judas]]** intentó reanimar uno de estos esqueletos, pero el poder innato del dragón desbordó al nigromante y lo destruyó. Apático y sin deseos de moverse, el **dragón no muerto** sigue reposando junto a sus congéneres, y solo reaccionará si alguien profana los huesos de su especie.
 :::

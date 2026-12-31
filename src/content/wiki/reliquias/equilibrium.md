@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Equilibrium** (*Equilibrum*) es el Legislador de **Adrian Magdalus**: una alabarda de empuñadura de **`1,80 m`** rematada en cadenas y engranajes móviles que alteran su forma y peso para interceptar todo ataque (*Prometheus Exxet*, pp. 94–95). Tras pasar por el mariscal **Nazahel** y los Señores de la Guerra, regresó a [[la-inquisicion|la Inquisición]]; hoy está desaparecida junto a su último portador, el Alto Inquisidor **Radamantis** (agente secreto de [[imperium|Imperium]]).
+**Equilibrium** (*Equilibrum*) es el Legislador de **Adrian Magdalus**: una alabarda de empuñadura de **`1,80 m`** rematada en cadenas y engranajes móviles que alteran su forma y peso para interceptar todo ataque (*Prometheus Exxet*, pp. 94–95). Tras pasar por el mariscal **Nazahel** y los [[los-senores-de-la-guerra|Señores de la Guerra]], regresó a [[la-inquisicion|la Inquisición]]; hoy está desaparecida junto a su último portador, el Alto Inquisidor **[[los-renegados|Radamantis]]** (agente secreto de [[imperium|Imperium]]).
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

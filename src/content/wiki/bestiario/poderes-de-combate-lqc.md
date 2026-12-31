@@ -57,7 +57,7 @@ lot: R12C
 | **Ataque Retardado** | `1 T`: `10/10` · `3 T`: `20/20` · `5 T`: `30/25` · `20 T (1 min)`: `40/30` | Se declara el asalto al lanzar; estalla al final de ese asalto (1/turno) |
 | **Ataque Camuflado** | `120/40`: `20/5` · `140/80`: `30/10` · `180/120`: `40/15` · `240/140`: `60/25` · `280/180`: `80/30` | `Adv./Bus.` o **Cegado**; compras extra a `½ PD` si ≤ al primero |
 | **Ataque Mantenido** | `+1 T`: `50/10` · `+2 T`: `60/15` · `+3 T`: `80/20` · `+4 T`: `100/25` · `+5 T`: `120/30` | Defensa nueva al inicio de cada asalto; máx. `1` activo a la vez |
-| **Imparable** | `-80 HD/-20 HA`: `20/0` · `-60 HD/-10 HA`: `40/10` · `-40 HD`: `60/30` | Se declara antes de Iniciativa; se anula si recibe **crítico con efectos** |
+| **Imparable** | `-80 HD/-20 HA`: `20/0` · `-60 HD/-10 HA`: `40/10` · `-40 HD`: `60/30` | Se declara antes de [[iniciativa|Iniciativa]]; se anula si recibe **crítico con efectos** |
 | **Reflejar Ataques** | `Dist.`: `30/10` · `CaC`: `40/15` · `Elección blanco`: `+20/15` · `Contra ilim.`: `+40/30` | Requiere defensa exitosa y gastar `1` ataque; *Elección* pierde bono de contra |
 | **Arma Nat. a Distancia** | `Base (30 m, 2–5 mun.)`: `20/5` · `Avanzada (50, 1/h)`: `+20/10` · `Ilim.`: `+40/20` · `Larga (100 m)`: `+30/10` · `Disparo`: `+20/10` | Base recarga `1` semana/proyectil y cuenta como *lanzado* salvo *Disparo* |
 | **Ataque Auto. Condic.** | *HA:* `-60`: `10/5` · `-40`: `20/10` · `-20`: `30/20` · `Plena`: `40/30` — *Cond.:* `Daño Menor`: `40/20` (`100` PV / `1.000` Acum.) · `Mayor`: `20/10` (`200`/`2.500`) · `Crítico`: `30/15` · `Muerte`: `10/5` · `Compleja`: `10/10` · `Simple`: `40/20` | Ignora negativos de dolor, críticos y cansancio; máx. `1` disparo/turno |

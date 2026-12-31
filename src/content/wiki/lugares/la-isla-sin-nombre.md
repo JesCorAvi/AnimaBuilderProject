@@ -30,9 +30,9 @@ lot: G7D
 
 ## Tecnología y seguridad
 
-Exteriormente parece solo un viejo castillo descuidado, pero en su interior se despliega una de las escasas instalaciones en las que [[abel|Abel]] emplea **Logias Perdidas** como sistema de contención. El complejo tecnomágico equipa cada celda con dispositivos de **anulación de poderes sobrenaturales** y un **control de gravedad** capaz de aplastar contra el suelo a cualquier recluso violento, haciendo virtualmente imposible escapar.
+Exteriormente parece solo un viejo castillo descuidado, pero en su interior se despliega una de las escasas instalaciones en las que [[abel|Abel]] emplea **[[logias-perdidas|Logias Perdidas]]** como sistema de contención. El complejo tecnomágico equipa cada celda con dispositivos de **anulación de poderes sobrenaturales** y un **control de gravedad** capaz de aplastar contra el suelo a cualquier recluso violento, haciendo virtualmente imposible escapar.
 
-El alcaide es el brujo **Souma** (*Hechicero Nv 6, ♂*), antiguo asesor imperial de asuntos sobrenaturales, al mando de un cuerpo de guardianes de élite.
+El alcaide es el brujo **[[souma|Souma]]** (*Hechicero Nv 6, ♂*), antiguo asesor imperial de asuntos sobrenaturales, al mando de un cuerpo de guardianes de élite.
 
 ## Prisioneros notables
 

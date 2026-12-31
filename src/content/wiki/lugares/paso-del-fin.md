@@ -26,6 +26,6 @@ lot: G7F
 
 **Paso del Fin** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 93).
 
-El Paso del Fin es la mayor abertura que cruza la Cordillera de la cicatriz, comunicando Togarini con Kanon.
+El Paso del Fin es la mayor abertura que cruza la [[cordillera-de-la-cicatriz|Cordillera de la cicatriz]], comunicando Togarini con [[kanon|Kanon]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

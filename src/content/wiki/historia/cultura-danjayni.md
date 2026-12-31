@@ -30,7 +30,7 @@ Los **D'Anjayni** fueron el pueblo más hermético y clandestino de Gaïa, movi�
 - **Vida subterránea y poder de la información:** habitaban metrópolis ocultas bajo tierra, húmedas, frías y laberínticas. Despreciaban la riqueza material en favor de **redes de espionaje y archivos históricos**; cualquier filtración o traición se castigaba severamente.
 - **Sin jerarquía y nombres verdaderos:** todos poseían el mismo estatus, y rara vez se conocían entre sí; únicamente los líderes mantenían autoridad porque **conocían los nombres verdaderos** (que otorgaban poder real). En público usaban apodos descriptivos (*«El Tuerto Con Cicatriz»*).
 - **Aportes:** grandes avances mundanos en arquitectura, engranajes, **lampyridae**, **pólvora**, alquimia/venenos, biología mágica y los siniestros **porta-caras** (maletines conservadores de rostros extraídos).
-- **Relaciones y religión:** solo salieron abiertamente a la luz en la Guerra de la Oscuridad contra los Duk'zarist. Minoritariamente seguían [[fe-aramense|la fe aramense]] o cultos ligados a [[meseguis|Meseguis]] y [[erebus|Erebus]].
+- **Relaciones y religión:** solo salieron abiertamente a la luz en la [[la-era-del-caos|Guerra de la Oscuridad]] contra los [[cultura-dukzarist|Duk'zarist]]. Minoritariamente seguían [[fe-aramense|la fe aramense]] o cultos ligados a [[meseguis|Meseguis]] y [[erebus|Erebus]].
 
 ## Ramas culturales
 | Rama | Rasgo distintivo |

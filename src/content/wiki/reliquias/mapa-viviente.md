@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-Un **Mapa Viviente** es un tejido semiconsciente elaborado con la misma técnica que emplean las ancianas videntes de la [[cultura-vetala|cultura Vetala]] en sus telares proféticos (*Prometheus Exxet*, p. 57). Numerosos ejemplares sobreviven en el Nuevo Continente, especialmente en antiguos territorios vetala.
+Un **Mapa Viviente** es un tejido semiconsciente elaborado con la misma técnica que emplean las ancianas videntes de la [[cultura-vetala|cultura Vetala]] en sus telares proféticos (*Prometheus Exxet*, p. 57). Numerosos ejemplares sobreviven en el [[eurakia-y-los-interregnos|Nuevo Continente]], especialmente en antiguos territorios vetala.
 
 ## Propiedades y reglas
 | Parámetro | Valor |

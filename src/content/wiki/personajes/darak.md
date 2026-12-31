@@ -27,4 +27,4 @@ status: revisado
 lot: G6A
 ---
 
-**Darak** es un *Nephilim Turak* con el alma del fundador de **[[los-hijos-del-dragon|Los Hijos del Dragón]]**, reencarnado hace más de tres siglos (*Gaïa Vol. II*, p. 176). Para preservar su vida selló un pacto con un dragón.
+**Darak** es un *[[cultura-nephilim|Nephilim Turak]]* con el alma del fundador de **[[los-hijos-del-dragon|Los Hijos del Dragón]]**, reencarnado hace más de tres siglos (*Gaïa Vol. II*, p. 176). Para preservar su vida selló un pacto con un dragón.

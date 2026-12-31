@@ -29,7 +29,7 @@ status: revisado
 lot: E6B2
 ---
 
-**Dorjan Kartarbak** (*Novel Nv 4, ♂*) es el anciano príncipe de [[helenia|Helenia]] (*Gaïa Vol. I*, pp. 54, 56). Afable, sonriente y sumamente querido por sus súbditos, reside en la **mansión de Nusa** (el mayor edificio del principado), en la ciudad de [[farna|Farna]], junto al alcalde *Crystek Baltik* (*Explorador Nv 3, ♂*) —sin saber que Farna oculta una fuerte presencia de [[samael|Samael]]—.
+**Dorjan Kartarbak** (*Novel Nv 4, ♂*) es el anciano príncipe de [[helenia|Helenia]] (*Gaïa Vol. I*, pp. 54, 56). Afable, sonriente y sumamente querido por sus súbditos, reside en la **mansión de Nusa** (el mayor edificio del principado), en la ciudad de [[farna|Farna]], junto al alcalde *[[crystek-baltik|Crystek Baltik]]* (*Explorador Nv 3, ♂*) —sin saber que Farna oculta una fuerte presencia de [[samael|Samael]]—.
 
 ## Diplomacia y vínculos
 

@@ -26,7 +26,7 @@ status: revisado
 lot: G3
 ---
 
-**Réquiem** es el cuerpo especializado encargado de investigar brujería, posesiones demoníacas y sucesos inexplicables en [[lucrecio|Lucrecio]], sustituyendo de facto a la **[[la-inquisicion|Inquisición]]** (*Gaïa Vol. I*, p. 200). Aunque la Iglesia envió ejecutores para supervisar sus actividades, la influencia de *Lucanor Giovanni* en las altas esferas eclesiásticas permitió **absorber a la mayoría** dentro de la propia Réquiem.
+**Réquiem** es el cuerpo especializado encargado de investigar brujería, posesiones demoníacas y sucesos inexplicables en [[lucrecio|Lucrecio]], sustituyendo de facto a la **[[la-inquisicion|Inquisición]]** (*Gaïa Vol. I*, p. 200). Aunque la Iglesia envió ejecutores para supervisar sus actividades, la influencia de *[[lucanor-giovanni|Lucanor]] Giovanni* en las altas esferas eclesiásticas permitió **absorber a la mayoría** dentro de la propia Réquiem.
 
 ## Filosofía operativa
 
@@ -34,4 +34,4 @@ A diferencia de las purgas indiscriminadas de la Inquisición, Réquiem actúa d
 
 ## Vínculo secreto con Samael
 
-Tras asumir el poder y activar [[wissenschaft|Wissenschaft]], *Lucanor* convocó a los Arcontes de **[[samael|Samael]]** residentes en Lucrecio (secuestrando a quienes declinaron asistir) y les otorgó estatus de ciudadanos «oficiales» bajo condición de permanecer ocultos y no dañar a nadie, advirtiendo que retribuiría **diez veces** cada acto —amenaza demostrada días después cuando un agresor y otros nueve miembros desaparecieron sin rastro— (*Gaïa Vol. I*, p. 200). Como resultado, las autoridades recurren en secreto y bajo estricto anonimato a miembros de Samael para investigaciones complejas, por lo que no es imposible hallar algún *Sylvain*, *Daimah* o *Duk'zarist* operando dentro de Réquiem.
+Tras asumir el poder y activar [[wissenschaft|Wissenschaft]], *Lucanor* convocó a los Arcontes de **[[samael|Samael]]** residentes en Lucrecio (secuestrando a quienes declinaron asistir) y les otorgó estatus de ciudadanos «oficiales» bajo condición de permanecer ocultos y no dañar a nadie, advirtiendo que retribuiría **diez veces** cada acto —amenaza demostrada días después cuando un agresor y otros nueve miembros desaparecieron sin rastro— (*Gaïa Vol. I*, p. 200). Como resultado, las autoridades recurren en secreto y bajo estricto anonimato a miembros de Samael para investigaciones complejas, por lo que no es imposible hallar algún *[[cultura-sylvain|Sylvain]]*, *[[cultura-daimah|Daimah]]* o *[[cultura-dukzarist|Duk'zarist]]* operando dentro de Réquiem.

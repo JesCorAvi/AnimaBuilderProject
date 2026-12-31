@@ -33,7 +33,7 @@ lot: E2D
 
 ## Panorama general y anomalías
 
-**Santa Mariannes** (~`180 km²`, ciudad fantasma de ~`150 km²`) no es conocida por *Beryl*, *Shajad* ni los Poderes en la Sombra, ni existía en los registros previos a La Barrera (*Gaïa Vol. II*, pp. 157–158). Presenta arquitectura cuadriculada gris similar a *Du'Lucart* (pero más sobria), con plazas y mansiones aisladas. Rodeada por grietas de ~50 m tras las que solo hay niebla: acercarse desata susurros estridentes y entrar en la niebla **descrea** al viajero sin dejar rastro.
+**Santa Mariannes** (~`180 km²`, ciudad fantasma de ~`150 km²`) no es conocida por *Beryl*, *Shajad* ni los [[organizaciones-secretas-de-gaia|Poderes en la Sombra]], ni existía en los registros previos a [[cosmologia-y-la-vigilia|La Barrera]] (*Gaïa Vol. II*, pp. 157–158). Presenta arquitectura cuadriculada gris similar a *Du'Lucart* (pero más sobria), con plazas y mansiones aisladas. Rodeada por grietas de ~50 m tras las que solo hay niebla: acercarse desata susurros estridentes y entrar en la niebla **descrea** al viajero sin dejar rastro.
 
 No existe día, noche, lluvia ni viento, pero cae una ceniza fina que no mancha. Un cielo gris perpetuo deja intuir una silueta colosal en movimiento; cada cierto tiempo suena una sirena estridente y un enorme **pilar metálico cubierto de runas** cae del cielo hundiéndose en tierra. Todo quedó abandonado en plena actividad (ropa en armarios, comida a medio hacer), con libros ilegibles y fechas ajenas a todo calendario conocido.
 
@@ -45,5 +45,5 @@ No existe día, noche, lluvia ni viento, pero cae una ceniza fina que no mancha.
 
 ## Reglas sobrenaturales y escape
 
-* **Sin *La Vigilia* ni planos vinculados:** queda **prohibido todo teletransporte** y **toda convocación** (incluso *Arcanos* o *Aeones*); únicamente funcionan criaturas ya atadas en objetos portados antes de entrar.
+* **Sin *La Vigilia* ni planos vinculados:** queda **prohibido todo teletransporte** y **toda convocación** (incluso *Arcanos* o *[[arium|Aeones]]*); únicamente funcionan criaturas ya atadas en objetos portados antes de entrar.
 * **Cómo escapar:** reunir una masa suficiente de objetos de elevada energía existencial (proporcional al potencial de quienes escapan) altera el entorno y desvanece a los presentes tras unos minutos, **pero atrae de inmediato a *Noths* cercanos (incluso de alta jerarquía)**. Ningún superviviente vivo conoce este método, aunque existen notas de un antiguo «prisionero».

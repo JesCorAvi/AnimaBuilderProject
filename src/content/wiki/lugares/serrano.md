@@ -26,7 +26,7 @@ status: revisado
 lot: G7G
 ---
 
-**Serrano** es una gran fortaleza de [[argos|Argos]] con más de **9.000 habitantes**, situada en la **Meseta de Seldo**, en el extremo septentrional de la **Cordillera de Erasia**.
+**Serrano** es una gran fortaleza de [[argos|Argos]] con más de **9.000 habitantes**, situada en la **Meseta de Seldo**, en el extremo septentrional de la **[[cordillera-de-erasia|Cordillera de Erasia]]**.
 
 ## Historia y reconstrucción
 

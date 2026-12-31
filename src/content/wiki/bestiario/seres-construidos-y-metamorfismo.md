@@ -52,7 +52,7 @@ lot: R11
 
 ## Seres Construidos y sincronía de convocatoria
 
-Los **seres construidos** (autómatas, golems, marionetas) forman una subcategoría de *Entre Mundos*. Reciben gratis **Exención física**, arrancan con **Regeneración `0`** (solo se reparan) y son **inmunes a Convocatoria** por quedar fuera del Flujo de Almas. Solo alguien cuya esencia sincronice con el elemento sobrenatural empleado en su creación (p. ej., chamán Jayán con un *Humbaba*, o *Sangre Antigua* con autómatas de Sólomon) puede ignorar esta inmunidad; los diseños puramente científicos nunca son convocables. Ver [[reglas-de-constructos-y-golems|Reglas de Constructos y Golems]].
+Los **seres construidos** (autómatas, golems, marionetas) forman una subcategoría de *Entre Mundos*. Reciben gratis **Exención física**, arrancan con **Regeneración `0`** (solo se reparan) y son **inmunes a Convocatoria** por quedar fuera del [[cosmologia-y-la-vigilia|Flujo de Almas]]. Solo alguien cuya esencia sincronice con el elemento sobrenatural empleado en su creación (p. ej., chamán Jayán con un *[[humbaba|Humbaba]]*, o *Sangre Antigua* con autómatas de [[solomon|Sólomon]]) puede ignorar esta inmunidad; los diseños puramente científicos nunca son convocables. Ver [[reglas-de-constructos-y-golems|Reglas de Constructos y Golems]].
 
 ## Metamorfismo y Puntos de Vida (p. 172)
 

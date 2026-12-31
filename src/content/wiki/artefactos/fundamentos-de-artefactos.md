@@ -74,7 +74,7 @@ lot: E
 
 ## Origen y niveles de poder (Prometheus, pp. 004–006 y 034)
 
-En Gaïa, nueve de cada diez artefactos tienen más de siete siglos (anteriores a la Máquina de Rah) y Tol Rauko custodia cerca de la mitad; solo la Orden de Magus y Sol Negro producen objetos de forma organizada. Nacen por tres vías: **Magia pura** (Zeón en bruto, perecedero), **Artefactos elaborados** (runas, alquimia, animismo, ocultismo) y **Creación fortuita** (exclusiva del DJ).
+En Gaïa, nueve de cada diez artefactos tienen más de siete siglos (anteriores a la [[maquina-de-rah|Máquina de Rah]]) y Tol Rauko custodia cerca de la mitad; solo la Orden de Magus y Sol Negro producen objetos de forma organizada. Nacen por tres vías: **Magia pura** (Zeón en bruto, perecedero), **Artefactos elaborados** (runas, alquimia, animismo, ocultismo) y **Creación fortuita** (exclusiva del DJ).
 
 Tol Rauko los divide en cinco niveles (**`+`** indica que roza el grado superior): **Nv 1** (menores o curiosidad), **Nv 2** (comunes en partida: armas encantadas, conjuros básicos), **Nv 3** (armas de leyenda muy peligrosas), **Nv 4** (escala casi divina) y **Nv 5** (teóricos, capaces de amenazar al mundo).
 

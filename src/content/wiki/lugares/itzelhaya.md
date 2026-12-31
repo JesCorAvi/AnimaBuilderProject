@@ -25,7 +25,7 @@ status: revisado
 lot: E6A2
 ---
 
-**Itzelhaya** (*Ruinas, sin habitantes conocidos*) fue antes de la invasión imperial un próspero pueblo fortificado y puerto de comercio con el Nuevo Continente en [[remo|Remo]], con más de **`5.000` habitantes** y una gran estatua de piedra traída de [[itzi|Itzi]] en su plaza central (*Gaïa Vol. I*, p. 102).
+**Itzelhaya** (*Ruinas, sin habitantes conocidos*) fue antes de la invasión imperial un próspero pueblo fortificado y puerto de comercio con el [[eurakia-y-los-interregnos|Nuevo Continente]] en [[remo|Remo]], con más de **`5.000` habitantes** y una gran estatua de piedra traída de [[itzi|Itzi]] en su plaza central (*Gaïa Vol. I*, p. 102).
 
 ## La victoria imposible y las desapariciones
 

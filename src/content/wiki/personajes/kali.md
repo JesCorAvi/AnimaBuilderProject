@@ -60,7 +60,7 @@ lot: E1A
 
 ## Identidad y rasgos personales
 
-**Kali Ul Del Serendis**, temida en toda **[[selene|Selene]]** como **La Ejecutora**, nació en la isla de Selene, tiene **20 años** (muy joven para su herencia élfica), etnia **vildiana con sangre Sylvain**, mide **`1,74 m`**, pesa **`41 kg`** y sus medidas son `82-59-89` (*Dramatis Personae*, p. 7). Colecciona **pañuelos**, lo que más aprecia es **un colgante que le regaló Celia**, y lo que más detesta es **fallarle a su madre**.
+**Kali Ul Del Serendis**, temida en toda **[[selene|Selene]]** como **La Ejecutora**, nació en la isla de Selene, tiene **20 años** (muy joven para su herencia élfica), etnia **vildiana con sangre [[cultura-sylvain|Sylvain]]**, mide **`1,74 m`**, pesa **`41 kg`** y sus medidas son `82-59-89` (*Dramatis Personae*, p. 7). Colecciona **pañuelos**, lo que más aprecia es **un colgante que le regaló Celia**, y lo que más detesta es **fallarle a su madre**.
 
 ## Biografía por etapas
 

@@ -35,7 +35,7 @@ Los **Etrien Gnosos** (también escritos *Etrien Nosos*) encarnan el reverso abs
 ## Conducta y hábitat
 
 - **Sin personalidad ni propósito:** actúan por puro vaivén del entorno (pueden devorar a alguien o ignorarlo), aunque **nunca dañan** a personas en proceso de convertirse en uno de ellos.
-- **Presencia habitual:** siempre hay al menos uno o dos en los templos dedicados a la Beryl *Edamiel*, además de zonas donde se fracturó la realidad o puntos grises de [[cosmologia-y-la-vigilia|La Vigilia]]. Son completamente visibles e inmunes a todo estado psicológico.
+- **Presencia habitual:** siempre hay al menos uno o dos en los templos dedicados a la Beryl *[[edamiel|Edamiel]]*, además de zonas donde se fracturó la realidad o puntos grises de [[cosmologia-y-la-vigilia|La Vigilia]]. Son completamente visibles e inmunes a todo estado psicológico.
 
 ## Poderes, rasgos mecánicos y vulnerabilidad
 

@@ -26,6 +26,6 @@ lot: G7A
 
 **Bastión Bergenfaur, La Araña** (*Lugares de interés*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 129).
 
-(Ciudad, sin habitantes conocidos). Bergenfaur es uno de los bastiones que los Raidivah arrasaron durante la Guerra de Dios.
+(Ciudad, sin habitantes conocidos). Bergenfaur es uno de los bastiones que los Raidivah arrasaron durante la [[historia-y-cronologia-de-gaia|Guerra de Dios]].
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

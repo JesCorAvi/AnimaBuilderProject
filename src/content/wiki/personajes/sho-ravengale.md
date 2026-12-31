@@ -34,7 +34,7 @@ lot: E6B2
 ## Resurgimiento de los Yogoreta
 
 - **Unificación desde la nada:** durante siglos los *Yogoreta* («los mancillados») habían quedado reducidos a cultistas dispersos y supervivientes ocultos en la isla oscura. La misteriosa llegada de Sho Ravengale hace apenas unos años transformó el panorama: reunió en secreto a los antiguos devotos y sedujo a centenares más (*shugenja* oscuros, *ronin*, espíritus y *Oni*) mediante promesas y sueños.
-- **Objetivo estratégico:** oculto en la **isla oscura**, reúne un gran ejército para reanudar la *Eterna Guerra de la Sombra* y someter Varja en nombre de Yagarema. Su primer blanco es la ciudad de **Kurai Hanko**, a la que planea convertir en la capital oscura de su futuro imperio (*Gaïa Vol. I*, p. 229).
+- **Objetivo estratégico:** oculto en la **isla oscura**, reúne un gran ejército para reanudar la *Eterna Guerra de la Sombra* y someter Varja en nombre de Yagarema. Su primer blanco es la ciudad de **[[kurai-hanko|Kurai Hanko]]**, a la que planea convertir en la capital oscura de su futuro imperio (*Gaïa Vol. I*, p. 229).
 - **Infiltración en [[lannet|Lannet]], [[shivat|Shivat]] y [[yokai|Yokai]]:** mantiene agentes infiltrados en puestos clave de Kurai Hanko y de los dos imperios para debilitarlos desde dentro, así como un numeroso grupo de Devotos de la Sombra preparando el terreno en la ciudad libre de *Yokai* (*Gaïa Vol. I*, p. 238).
 
 Consulta [[lannet|Lannet]], [[shivat|Shivat]] y [[yokai|Yokai]].

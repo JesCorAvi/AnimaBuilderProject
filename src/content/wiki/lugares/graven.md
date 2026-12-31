@@ -30,7 +30,7 @@ lot: E5F1
 ## Naturaleza real: ciudad en la Vigilia
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Graven **no existe todavía físicamente en Gaïa**: es una gigantesca metrópolis en construcción dentro de **[[cosmologia-y-la-vigilia|la Vigilia]]** que actúa como nexo con el mundo real. Su creador y señor es el Señor de las Pesadillas **[[malekith|Malekith]]** (*Príncipe de los Cuervos*), cuyo gran proyecto consiste en manifestarla en Gaïa y fusionar ambos planos para ejercer poder absoluto sobre un fragmento de la realidad (*Gaïa Vol. I*, p. 139).
-- **Acceso:** cuando alguien duerme viajando por Moth, su consciencia puede ser atraída hasta despertar en las afueras de Graven; el nexo más frecuente es el **Bosque Gehena**.
+- **Acceso:** cuando alguien duerme viajando por Moth, su consciencia puede ser atraída hasta despertar en las afueras de Graven; el nexo más frecuente es el **Bosque [[bosque-gehena|Gehena]]**.
 - **La enfermedad del sueño:** desde hace algo más de una década, víctimas en Moth caen en un sueño imperturbable (a veces durante años o indefinidamente). Al despertar no recuerdan nada y se vuelven melancólicas. Su origen es Graven, que **atrapa sus consciencias oníricas** para poblar y ayudar a levantar inconscientemente la ciudad.
 :::
 

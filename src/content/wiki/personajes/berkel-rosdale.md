@@ -28,6 +28,6 @@ lot: G6C
 
 **Berkel Rosdale** (*Novel Nv 1, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 140).
 
-Berkel Rosdale es un hombre próximo a los cuarenta. Hace casi veinte años que su mujer, embarazada, desapareció misteriosamente en el bosque de Gehena.
+Berkel Rosdale es un hombre próximo a los cuarenta. Hace casi veinte años que su mujer, embarazada, desapareció misteriosamente en el bosque de [[bosque-gehena|Gehena]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

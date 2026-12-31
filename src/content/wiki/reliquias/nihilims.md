@@ -27,7 +27,7 @@ status: revisado
 lot: F4B
 ---
 
-Los **Nihilims** son armas de metal negro grabadas con runas azules (normalmente sables o armas ligeras) creadas en secreto por el Árbitro Balthassar en la fortaleza de Seifer para los mejores agentes de **Les Jaeger** y la Alianza Azur (*Prometheus Exxet*, p. 42).
+Los **Nihilims** son armas de metal negro grabadas con runas azules (normalmente sables o armas ligeras) creadas en secreto por el Árbitro [[balthassar|Balthassar]] en la fortaleza de Seifer para los mejores agentes de **[[les-jaeger|Les Jaeger]]** y la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] (*Prometheus Exxet*, p. 42).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `8.000 MO` (`B`, bajo encargo).

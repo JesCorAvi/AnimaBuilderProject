@@ -28,6 +28,6 @@ lot: G6E
 
 **Kikyo Takahime** (*Convocador Nv 6, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 229).
 
-Kikyo Takahime quien está perdidamente enamorada del Shogun Kagutsuchi. Koga (Metrópolis, 102.000+ habitantes) Esta metrópolis, la más importante ciudad de la familia Kurokami, es un gran bastión fortificado situado en…
+Kikyo Takahime quien está perdidamente enamorada del Shogun [[compendio-de-grandes-bestias-y-aeones|Kagutsuchi]]. Koga (Metrópolis, 102.000+ habitantes) Esta metrópolis, la más importante ciudad de la familia Kurokami, es un gran bastión fortificado situado en…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

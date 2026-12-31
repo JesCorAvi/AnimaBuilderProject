@@ -40,10 +40,10 @@ lot: E6B1
 
 - **Renacimiento de Gabriel:** en ocho años de mandato ha revertido dos siglos de declive comercial frente a [[phaion-eien-seimon|Phaion]], explotando la fragmentación de [[el-imperio-de-abel-y-la-iglesia|Abel]] y la demanda económica de otros principados. Pocos dudan de que renovará su puesto.
 - **Carácter y estilo:** hombre atractivo y pragmático; prefiere jugar limpio cuando sus rivales lo hacen (considera así el reto más emocionante), pero por encima de todo busca **ganar** y asume que una victoria vale más que una derrota honorable.
-- **Frentes abiertos:** mientras debilita en secreto tanto al Imperio como a la Alianza Azur, negocia acuerdos con oriente —como sus conversaciones con el gobernador [[lo-pao|Lo Pao]] en [[shivat|Shivat]] a través del embajador duque *Ferrel*— para arrebatar influencia a Phaion (*Gaïa Vol. I*, pp. 153, 237).
+- **Frentes abiertos:** mientras debilita en secreto tanto al Imperio como a la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]], negocia acuerdos con oriente —como sus conversaciones con el gobernador [[lo-pao|Lo Pao]] en [[shivat|Shivat]] a través del embajador duque *Ferrel*— para arrebatar influencia a Phaion (*Gaïa Vol. I*, pp. 153, 237).
 
 ## Punto ciego
 
-Su canciller y amigo de confianza es el archiduque *Beauregard Poubel* (*Novel Nv 3, ♂*). Pese a su agudeza política, Joshua **no sospecha absolutamente nada** de las intrigas sobrenaturales, asesinatos ni sentimientos románticos de su adorada hermana [[alystaire-fardelys|Alystaire]].
+Su canciller y amigo de confianza es el archiduque *[[beauregard-poubel|Beauregard Poubel]]* (*Novel Nv 3, ♂*). Pese a su agudeza política, Joshua **no sospecha absolutamente nada** de las intrigas sobrenaturales, asesinatos ni sentimientos románticos de su adorada hermana [[alystaire-fardelys|Alystaire]].
 
 Consulta [[alystaire-fardelys|Alystaire Fardelys]], [[gabriel|Gabriel]] y [[chaville|Chaville]].

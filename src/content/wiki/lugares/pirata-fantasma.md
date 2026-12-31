@@ -34,7 +34,7 @@ En los últimos meses un barco medio destrozado y de velas jironadas aparece ent
 ## Origen real
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Se trata de un antiguo barco pirata que permaneció perdido en **[[cosmologia-y-la-vigilia|La Vigilia]]** tanto tiempo que casco y tripulación quedaron imbuidos por las tinieblas. Ahora sirven al **Príncipe de los Cuervos** (*Malekith*) para sembrar el pavor hacia lo sobrenatural en toda la región.
+Se trata de un antiguo barco pirata que permaneció perdido en **[[cosmologia-y-la-vigilia|La Vigilia]]** tanto tiempo que casco y tripulación quedaron imbuidos por las tinieblas. Ahora sirven al **[[malekith|Príncipe de los Cuervos]]** (*Malekith*) para sembrar el pavor hacia lo sobrenatural en toda la región.
 :::
 
 Consulta [[puerto-rue|Puerto Rue]] y [[cosmologia-y-la-vigilia|Cosmología y La Vigilia]].

@@ -24,7 +24,7 @@ status: revisado
 lot: E5D2
 ---
 
-**El Libro de los Muertos** —el volumen sin nombre ni autor conocido— es el artefacto de **Clase Omega** más temido de Gaïa: un compendio de **más de `3.000` páginas** de piel humana, papel y metal escritas en sangre (*Prometheus Exxet*, pp. 109–110). Paradójicamente, trata la nigromancia como una **ciencia fría y mecánica** ajena a la magia tradicional.
+**El Libro de los Muertos** —el volumen sin nombre ni autor conocido— es el artefacto de **Clase [[omega|Omega]]** más temido de Gaïa: un compendio de **más de `3.000` páginas** de piel humana, papel y metal escritas en sangre (*Prometheus Exxet*, pp. 109–110). Paradójicamente, trata la nigromancia como una **ciencia fría y mecánica** ajena a la magia tradicional.
 
 ## Historia y paradero actual
 Desaparecido un siglo antes de Abel, fue hallado hace décadas por buscadores de [[sol-negro|Sol Negro]]. Hoy permanece sellado por **Adrian Delacroix** en una base secreta de [[bekent|Bekent]] (mientras se distribuyen copias parciales): allí Delacroix emplea sus secretos para fabricar un dios artificial de la nigromancia, un *«ángel fantasma»*.

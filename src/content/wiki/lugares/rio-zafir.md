@@ -25,11 +25,11 @@ status: revisado
 lot: G7G
 ---
 
-El **Río Zafir** es el mayor y más importante río de [[abel|Abel]]. Nace en las **Montañas de Balthus**, atraviesa el corazón imperial y desemboca en el [[el-mar-interior|Mar Interior]], en la **Costa de los Anhelos**.
+El **Río Zafir** es el mayor y más importante río de [[abel|Abel]]. Nace en las **[[montanas-de-balthus|Montañas de Balthus]]**, atraviesa el corazón imperial y desemboca en el [[el-mar-interior|Mar Interior]], en la **Costa de los Anhelos**.
 
 ## Navegación y comercio
 
-Casi todos sus afluentes confluyen cerca de [[arkangel|Arkángel]], abasteciendo a la capital de agua y abundante pesca. Hasta allí baja con corriente rápida y fuerte; al este se ensancha, pierde profundidad y se vuelve más lento, resultando **navegable desde Arkángel hasta el mar** para veleros rápidos y naves de bajo calado. Constituye así el principal eje comercial entre el [[el-mar-interior|Mar Interior]] y la Costa de Comercio.
+Casi todos sus afluentes confluyen cerca de [[arkangel|Arkángel]], abasteciendo a la capital de agua y abundante pesca. Hasta allí baja con corriente rápida y fuerte; al este se ensancha, pierde profundidad y se vuelve más lento, resultando **navegable desde Arkángel hasta el mar** para veleros rápidos y naves de bajo calado. Constituye así el principal eje comercial entre el [[el-mar-interior|Mar Interior]] y la [[gabriel|Costa de Comercio]].
 
 ## La Vía de Lucer
 

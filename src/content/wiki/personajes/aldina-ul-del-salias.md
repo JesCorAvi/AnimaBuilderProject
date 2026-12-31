@@ -26,8 +26,8 @@ status: revisado
 lot: G6D
 ---
 
-**Aldina Ul Del Sálias** (*Hechicero Nv 6, ♀, Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 180).
+**Aldina Ul Del Sálias** (*Hechicero Nv 6, ♀, [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 180).
 
-Aldina Ul Del Sálias y Keenan Dogmus (Warlock Nv 7, ♂, Duk'zarist), que a pesar de sus muchas diferencias trabajan conjuntamente contra Ikram, aunque de momento no parece que tengan oportunidades de ganar.
+Aldina Ul Del Sálias y [[keenan-dogmus|Keenan Dogmus]] (Warlock Nv 7, ♂, [[cultura-dukzarist|Duk'zarist]]), que a pesar de sus muchas diferencias trabajan conjuntamente contra Ikram, aunque de momento no parece que tengan oportunidades de ganar.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

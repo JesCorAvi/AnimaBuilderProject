@@ -27,10 +27,10 @@ status: revisado
 lot: F4C
 ---
 
-Los **Nullum Lusec** son esferas metálicas del tamaño de un puño creadas por el Imperio de Judas; varias siguen en servicio entre **Les Jaeger** (*Prometheus Exxet*, p. 50).
+Los **Nullum Lusec** son esferas metálicas del tamaño de un puño creadas por el Imperio de [[judas|Judas]]; varias siguen en servicio entre **[[les-jaeger|Les Jaeger]]** (*Prometheus Exxet*, p. 50).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2+` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `9.500 MO` (`B`, bajo encargo).
-- **Potenciador** *(Noción de Uso 2)*: otorga **`+30` a Toda Acción** hasta un máximo de **`10` asaltos**, drenando **`10 Ki` o `100 Zeón` por turno** (resistirse con **`RM 100`** lo desactiva). Exige **`3 horas`** de espera tras su uso.
+- **Potenciador** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: otorga **`+30` a Toda Acción** hasta un máximo de **`10` asaltos**, drenando **`10 Ki` o `100 Zeón` por turno** (resistirse con **`RM 100`** lo desactiva). Exige **`3 horas`** de espera tras su uso.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

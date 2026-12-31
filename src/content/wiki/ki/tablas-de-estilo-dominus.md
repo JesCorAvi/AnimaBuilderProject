@@ -49,7 +49,7 @@ lot: R8
 - **Segunda Arma: Estilo Defensivo (`30 PD`):** desplaza un escalón hacia atrás toda la *Tabla 44* de [[defensas-adicionales-y-ataques-multiples|Defensas Adicionales]] (2.º ataque `0`, 3.º `-30`, 4.º `-50`, 5.º `-70`, 6.º+ `-90`). **Prohíbe** usar esa arma secundaria para realizar un ataque adicional ese turno.
 - **Esquiva con Escudo (`30 PD`):** el escudo aporta su bono completo de *Parada* al esquivar (ej. escudo medio `+20` en vez de `+10`). *El Círculo de Bardos* (02/11/2024) confirma que, sin esta tabla, el bono de calidad de un escudo siempre se aplica a la mitad en esquiva.
 - **Guardaespaldas (`30 PD`):** reduce *Cubrir* (`-40`) y *Apartar* (`-30`) a **`-10`**, pero **no** beneficia a escudos sobrenaturales (*Foros*, p. 37).
-- **Crítico Incrementado (`20 PD`):** su **`+10`** al Nivel de Crítico se **suma** con Técnicas de Ki, armas especiales y otros bonificadores.
+- **Crítico Incrementado (`20 PD`):** su **`+10`** al [[criticos-y-localizaciones|Nivel de Crítico]] se **suma** con Técnicas de Ki, armas especiales y otros bonificadores.
 - **Presa Inusual (`40 PD`):** permite [[presa|Presa]] con cualquier arma que carezca de la regla *Presa* aplicando `-60 HA` (en vez de `-40`) y disputando el control enfrentado con `DES - 3`.
 
 Ver también [[modulos-y-tablas-de-combate|Módulos de Armas y Tablas de Combate]] y [[maniobras-avanzadas-y-maestras|Maniobras Avanzadas y Maestras]].

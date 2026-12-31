@@ -46,7 +46,7 @@ lot: E6B1
 
 ## Historia y reliquias
 
-- **La Vara de Pertho:** este artefacto primordial —forjado a partir de un diente de un primigenio anterior a los `14+2`— pasó por las manos de Ambrose Magus antes de perderse tras su muerte. Los bastones modernos repartidos entre los *Magus Locci* y Yehudah se inspiran en ella (*El Círculo de Bardos*, L2212).
+- **La [[vara-de-pertho|Vara de Pertho]]:** este artefacto primordial —forjado a partir de un diente de un primigenio anterior a los `14+2`— pasó por las manos de Ambrose Magus antes de perderse tras su muerte. Los bastones modernos repartidos entre los *Magus Locci* y Yehudah se inspiran en ella (*El Círculo de Bardos*, L2212).
 - **Muerte en la Guerra Secreta:** murió combatiendo junto a un emperador Giovanni durante una de las Guerras Secretas (*Arcana Exxet*, p. 81). Su inmensa presencia sobrenatural hizo que su energía cristalizara en una de las **Encarnaciones** más recientes conocidas.
 
 :::callout{variant="aviso" title="Aclaración del Autor (errata en Arcana Exxet)"}

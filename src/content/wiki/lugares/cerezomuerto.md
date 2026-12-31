@@ -29,6 +29,6 @@ lot: E6A3
 
 ## Caída en la herejía
 
-Hace más de dos décadas llegó **[[agata|Ágata]]** (*Convocadora Nv 6, ♀*), seguidora de *Abbadon Shajad* que trascendió su humanidad sin envejecer. Tras volver milagrosamente fértiles los campos, el párroco local intentó quemarla acusándola de brujería, pero **los aldeanos quemaron al sacerdote**. Desde entonces toda la aldea practica la brujería y realiza un **sacrificio humano mensual** en luna nueva con viajeros solitarios o vecinos secuestrados de otros pueblos. Ágata planea partir pronto y legar la comunidad a sus tres aprendices: **Bernardo, Amador e Ignacio**.
+Hace más de dos décadas llegó **[[agata|Ágata]]** (*Convocadora Nv 6, ♀*), seguidora de *[[abbadon|Abbadon]] Shajad* que trascendió su humanidad sin envejecer. Tras volver milagrosamente fértiles los campos, el párroco local intentó quemarla acusándola de brujería, pero **los aldeanos quemaron al sacerdote**. Desde entonces toda la aldea practica la brujería y realiza un **sacrificio humano mensual** en luna nueva con viajeros solitarios o vecinos secuestrados de otros pueblos. Ágata planea partir pronto y legar la comunidad a sus tres aprendices: **Bernardo, Amador e Ignacio**.
 
 Consulta [[agata|Ágata]] y [[argos|Argos]].

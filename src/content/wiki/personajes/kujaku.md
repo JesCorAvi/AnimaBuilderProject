@@ -62,7 +62,7 @@ De carácter decidido y apasionado por la aventura, su **sangre de *Kami* (*Mich
 
 ### El Santuario de Akuchi y la fuga de Orochi
 
-A los **22 años** recibió la orden de casarse con un importante noble de la familia imperial. Aunque no le entusiasmaba la idea, aceptó el deber familiar; sin embargo, antes de la boda cometió su primera imprudencia desobedeciendo el tabú y penetrando en el *Santuario de Akuchi*. Al desenvainar la antigua nodachi del altar rompió la prisión donde dormía la **novena cabeza de *Orochi*** —el Aeon Oscuro desmembrado y sellado en la antigüedad por el emperador *Amaterasu no Mikoto* con los *Tres Tesoros Sagrados*— (*DP*, p. 27; *Prometheus Exxet*, p. 107).
+A los **22 años** recibió la orden de casarse con un importante noble de la familia imperial. Aunque no le entusiasmaba la idea, aceptó el deber familiar; sin embargo, antes de la boda cometió su primera imprudencia desobedeciendo el tabú y penetrando en el *Santuario de Akuchi*. Al desenvainar la antigua nodachi del altar rompió la prisión donde dormía la **novena cabeza de *Orochi*** —el Aeon Oscuro desmembrado y sellado en la antigüedad por el emperador *[[amaterasu|Amaterasu no Mikoto]]* con los *Tres Tesoros Sagrados*— (*DP*, p. 27; *Prometheus Exxet*, p. 107).
 
 Una gigantesca serpiente de sombra arrasó el templo. *Takanosuke* interpuso su cuerpo para salvarla de morir aplastada, y la princesa comprendió al empuñar el filo —la legendaria **[[kusanagi-no-tsurugi|Kusanagi no Tsurugi]]**— que su afinidad espiritual solo había servido de enlace para que *Orochi* la manipulara. Debilitado aún, el Aeon únicamente logró **infectar su sangre con su veneno** antes de huir para localizar y liberar sus otras ocho partes (*DP*, p. 27).
 

@@ -36,16 +36,16 @@ lot: E2D
 
 **Dafne** (bandera: un cisne y una rosa blanca; más del doble de tamaño que [[ilmora|Ilmora]]) es la isla más relevante de las «tierras lejanas» tras Varja (*Gaïa Vol. II*, pp. 96–105). Una cordillera transversal (**Oldbrown**) divide el sur (colinas, flores y cultivos) del norte (bosques abruptos). El clima es templado con lluvias y neblinas abundantes; destacan aves y felinos endémicos.
 
-Rica en diamantes, metales preciosos, acero, agricultura y ganadería, goza de una economía autosuficiente centrada en el comercio interno (solo exporta/importa lujo nobiliario). Sus fuerzas armadas exclusivamente femeninas son la **4.ª potencia militar** de Eurakia (y la **2.ª naval**). Es también cuna de [[ophiel|Ophiel Akerontes Zeros]].
+Rica en diamantes, metales preciosos, acero, agricultura y ganadería, goza de una economía autosuficiente centrada en el comercio interno (solo exporta/importa lujo nobiliario). Sus fuerzas armadas exclusivamente femeninas son la **4.ª potencia militar** de [[eurakia-y-los-interregnos|Eurakia]] (y la **2.ª naval**). Es también cuna de [[ophiel|Ophiel Akerontes Zeros]].
 
 ### Accidentes geográficos relevantes
 
 * **Cordillera de Oldbrown:** bajas montañas centrales llenas de pasos vigilados, hoteles y pueblos; fuera de ruta acechan niebla, bestias y ruinas *Turak*.
 * **Montes de Maning (S):** zona más poblada, cubierta de campos de flores aromáticas.
-* **Bosque Real (E de Maning):** gran foresta laberíntica; sus hadas —dormidas por el Señor de los Bosques *Etreyu* ante la Máquina de Rah— empiezan a despertar de nuevo.
+* **Bosque Real (E de Maning):** gran foresta laberíntica; sus hadas —dormidas por el Señor de los Bosques *Etreyu* ante la [[maquina-de-rah|Máquina de Rah]]— empiezan a despertar de nuevo.
 * **Blightlands (costa O):** zona marchita y mutada donde una Línea de Dragón fue corrompida por la Máquina de Rah; oficialmente prohibida por «nubes tóxicas».
 * **Nortdone (N):** montes cubiertos de niebla con ruinas de hace 2.000+ años y *Gwyllgi* invisibles en noches de luna llena.
-* **Montañas de Skarrafall (costa N):** abrupta cadena coronada por castillos abandonados desde la Guerra de Dios.
+* **Montañas de Skarrafall (costa N):** abrupta cadena coronada por castillos abandonados desde la [[historia-y-cronologia-de-gaia|Guerra de Dios]].
 * **Bosques de Sheelemoor (*Bosque Muerto*, O de Nortdone):** árboles retorcidos y niebla.
 * **Bosque de Eve:** principal coto de caza insular, con una reserva exclusiva nobiliaria (*el Coto de las Rosas*).
 
@@ -53,7 +53,7 @@ Rica en diamantes, metales preciosos, acero, agricultura y ganadería, goza de u
 
 La sociedad invierte los roles tradicionales: las **mujeres** dominan política, milicia y nobleza de primer grado, mientras los hombres asumen el hogar (baja nobleza y burguesía se abren a ambos sexos). Existe educación gratuita hasta los 12 años y costosas universidades; el auge industrial urbano generó amplios suburbios pobres.
 
-La **Dafne (*Señora de las Rosas*)** ejerce poder absoluto y, gracias a la apóstol **Judiel**, rango religioso episcopal separado de [[el-dominio|El Dominio]] y [[abel|Abel]]. Tras la destrucción de [[remo|Remo]] por *Elías*, Dafne se independizó; mantiene buena sintonía con *Elisabetta* e intenta mediar entre el Imperio y la Alianza Azur. Los isleños son pragmáticos y descreídos respecto a la magia (la Inquisición carece de peso); la [[orden-de-la-rosa|Orden de la Rosa]] (nueve nobles **Elegidas del Dragón** con nombres florales, lideradas de forma oficiosa por la princesa *Chantelle*) vigila en secreto lo sobrenatural y protege a **El Dragón** —actualmente conmocionada tras el asesinato de una de sus nueve miembros. *(Nota: el texto alterna «Orden de la Rosa» y «Orden de las Rosas»).*
+La **Dafne (*Señora de las Rosas*)** ejerce poder absoluto y, gracias a la apóstol **Judiel**, rango religioso episcopal separado de [[el-dominio|El Dominio]] y [[abel|Abel]]. Tras la destrucción de [[remo|Remo]] por *Elías*, Dafne se independizó; mantiene buena sintonía con *Elisabetta* e intenta mediar entre el Imperio y la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]. Los isleños son pragmáticos y descreídos respecto a la magia (la Inquisición carece de peso); la [[orden-de-la-rosa|Orden de la Rosa]] (nueve nobles **Elegidas del Dragón** con nombres florales, lideradas de forma oficiosa por la princesa *Chantelle*) vigila en secreto lo sobrenatural y protege a **El Dragón** —actualmente conmocionada tras el asesinato de una de sus nueve miembros. *(Nota: el texto alterna «Orden de la Rosa» y «Orden de las Rosas»).*
 
 ## La Tierra de El Dragón (reglas y dones)
 
@@ -66,7 +66,7 @@ Bajo Dafne duerme una consciencia ancestral masculina (*El Guardián*, *La Serpi
 
 ### Limitación Sobrenatural (penalizadores cerca de gente común, ~2 km)
 
-| Personas sin poderes | ACT | Acumulación de Ki | Potencial Psíquico y Convocación |
+| Personas sin poderes | ACT | Acumulación de Ki | [[fundamentos-psiquicos|Potencial Psíquico]] y Convocación |
 | --- | :---: | :---: | :---: |
 | `1` | `-5` | `-1` a la más alta | `-10` |
 | `2–10` | `-10` | `-1` a las 2 más altas | `-20` |
@@ -79,32 +79,32 @@ Bajo Dafne duerme una consciencia ancestral masculina (*El Guardián*, *La Serpi
 
 1. **Tiranía *Turak* y unificación:** tras dos milenios de luchas entre ~20 estados, unos *Turak* intentaron exterminar al resto. Un grupo de mujeres refugiadas en las montañas expulsó a los invasores y unificó **Dafne** bajo la primera *Señora de las Rosas*.
 2. **Guerra de los Hombres (~1 siglo):** al ser depuesta y asesinada la fundadora, sus guerreras reconquistaron tres cuartas partes de la isla e instauraron el dominio femenino absoluto (dando libertad de marcharse a los disconformes).
-3. **Apóstol Judiel y Guerra de Dios:** *Judiel* llevó la visión tolerante del Mesías hacia seres no humanos. Dafne resistió el primer embate de *Rah*, pero acabó arrasada a más del 50 % por *La Cofradía*, experimentos y una fortaleza *Duk'zarist*; se reconstruyó en 70 años a puerta cerrada.
+3. **Apóstol Judiel y Guerra de Dios:** *Judiel* llevó la visión tolerante del Mesías hacia seres no humanos. Dafne resistió el primer embate de *Rah*, pero acabó arrasada a más del 50 % por *[[la-cofradia|La Cofradía]]*, experimentos y una fortaleza *[[cultura-dukzarist|Duk'zarist]]*; se reconstruyó en 70 años a puerta cerrada.
 4. **Anexión pactada e independencia:** primera tierra fuera del Viejo Continente unida voluntariamente a [[abel|Abel]] (negoció libertades políticas ante *Zhorne Giovanni*). Se desligó al ordenar *Elías* el ataque a [[remo|Remo]].
 
 ## Lugares destacados y figuras clave
 
-* **Luciel (capital, metrópolis, 1.720.000+ hab., >300 km²):** moderna (alcantarillado, acueductos, calles pavimentadas, fábricas con sindicatos fuertes que evitan los abusos de Chaville), rodeada de flores y humo industrial. Destacan Senado, universidad, los **Tres Palacios** (defensa mágica sobre líneas del dragón) y el **Jardín de las Rosas**, residencia de la reina **Lady Celianes Ventreus** (Paladín Nv 6, ♀; viuda, distante de *Chantelle*, abandonada por *Cennette*, incapaz de eliminar a su gemela traidora pese a sospechar de ella y sin haber descubierto aún su poder de Elegida).
-* **Eve (1.150.000+ hab.):** *la flor gris*, mayor puerto comercial y sede de la flota de guerra, barrios centrales con forma de pétalos y niebla diaria guiada por faros internos. Regida por la gemela menor **Lady Regina Ventreus** (Paladín Oscuro Nv 8, ♀, muy querida por su eficaz campaña anticrimen).
+* **Luciel (capital, metrópolis, 1.720.000+ hab., >300 km²):** moderna (alcantarillado, acueductos, calles pavimentadas, fábricas con sindicatos fuertes que evitan los abusos de Chaville), rodeada de flores y humo industrial. Destacan Senado, universidad, los **Tres Palacios** (defensa mágica sobre líneas del dragón) y el **Jardín de las Rosas**, residencia de la reina **[[lady-celianes-ventreus|Lady Celianes Ventreus]]** (Paladín Nv 6, ♀; viuda, distante de *Chantelle*, abandonada por *Cennette*, incapaz de eliminar a su gemela traidora pese a sospechar de ella y sin haber descubierto aún su poder de Elegida).
+* **Eve (1.150.000+ hab.):** *la flor gris*, mayor puerto comercial y sede de la flota de guerra, barrios centrales con forma de pétalos y niebla diaria guiada por faros internos. Regida por la gemela menor **[[lady-regina-ventreus|Lady Regina Ventreus]]** (Paladín Oscuro Nv 8, ♀, muy querida por su eficaz campaña anticrimen).
 * **Calian'ul Veritatis Munde:** santuario en Oldbrown que protege la entrada a la gruta de El Dragón; apantallado incluso ante seres cuasidivinos, conocido solo por la Dafne y tres miembros de la Orden de la Rosa.
 * **La Espina (ruinas):** fortaleza de la Guerra de Dios donde *Rottenmeier* (Orden de la Rosa) canalizó la línea del dragón y sepultó en espinas a aliados y enemigos.
 * **Drissmoor (2.000+ hab.):** pueblo adornado con estatuas de piedra y metal de hasta 12 m —en verdad gólems tecnomágicos inertes de origen incierto.
-* **Santuario de Annwn (7.500+ hab.):** mayor secreto de Dafne; refugio amurallado/prisión en Oldbrown para no humanos (`50 %` *Sylvain*, *Jayán*, *Daimah*, *Ebudan*, humanos), fundado tras la Guerra de Dios para protegerlos de *Zhorne Giovanni*. Solo tiene un túnel sellado; comercian mediante agentes *Dulhan*. Lo rige el **Consejo de las Rosas Grises** (ocho mujeres).
+* **Santuario de Annwn (7.500+ hab.):** mayor secreto de Dafne; refugio amurallado/prisión en Oldbrown para no humanos (`50 %` *[[cultura-sylvain|Sylvain]]*, *Jayán*, *[[cultura-daimah|Daimah]]*, *[[cultura-ebudan|Ebudan]]*, humanos), fundado tras la Guerra de Dios para protegerlos de *Zhorne Giovanni*. Solo tiene un túnel sellado; comercian mediante agentes *Dulhan*. Lo rige el **Consejo de las Rosas Grises** (ocho mujeres).
 * **Prut (ruinas, 300+ hab.):** gruta bajo Skarrafall.
 * **Kaohikia:** laberinto metálico de 1 km y 10.000+ años indestructible sobre una línea de poder; mover sus piezas desata cataclismos.
 * **Arom (800+ hab.):** aldea perfumera cuyas esencias resultan irresistibles para seres sobrenaturales y portadores del Don (disputa comercial encubierta).
 * **Rosenoir (1.000+ hab.):** mayor academia de esgrima de Eurakia (maestros extranjeros sin predominio femenino); las mejores alumnas (**los Pétalos**) aprenden Ki. Desde hace un año aparecen alumnas asesinadas con una rosa negra.
-* **Bloomport (28.000+ hab.):** puerto más cercano a Eurakia y con fuerte despliegue militar; regido por la duquesa *Phaedra* (Tao Nv 8, ♀, Orden de la Rosa, manipula gravedad/peso) con consejo senatorial. Mantiene restricciones para filtrar noticias de [[espheria|Espheria]].
+* **Bloomport (28.000+ hab.):** puerto más cercano a Eurakia y con fuerte despliegue militar; regido por la duquesa *[[phaedra|Phaedra]]* (Tao Nv 8, ♀, Orden de la Rosa, manipula gravedad/peso) con consejo senatorial. Mantiene restricciones para filtrar noticias de [[espheria|Espheria]].
 * **Otras poblaciones:** Southam, Spennymoor, Sleaford, Rothwell, Ramsgate, Prudhoe, Otley, Northallerton, Melksham, Marlborough, Carterton, Amesbury.
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Conspiraciones y secretos**
 
-• **Lady Regina y la Orden Sombría:** convencida de ser la verdadera primogénita apartada por superar a su madre, Regina conspira hace dos décadas con los *Hijos del Dragón* y la *Orden Sombría* para matar a Celianes. En **Annwn**, la Rosa Gris *Alieal Ul Del Fasyel* (Warlock Nv 6, ♀ *Sylvain*) trabaja para Regina.
+• **Lady Regina y la Orden Sombría:** convencida de ser la verdadera primogénita apartada por superar a su madre, Regina conspira hace dos décadas con los *[[los-hijos-del-dragon|Hijos del Dragón]]* y la *Orden Sombría* para matar a Celianes. En **Annwn**, la Rosa Gris *[[alieal-ul-del-fasyel|Alieal Ul Del Fasyel]]* (Warlock Nv 6, ♀ *Sylvain*) trabaja para Regina.
 
 • **Hijos del Dragón:** tienen agentes en las alcantarillas de Luciel, en Blightlands, en Eve (con permiso de Regina) y su base principal en **Prut**, custodiada por la dragona adulta *Phitios* (incapaz de salir sin derrumbar la cueva sobre las crías *Turak*).
 
-• **Sheelemoor / Skarrafall / La Espina:** la *Corte Oscura* habita castillos de Skarrafall y el *Castillo de las Sombras* en *La Vigilia* de Sheelemoor; el espectro de *Rottenmeier* (*la Reina Negra*) combate a parte de esa Corte buscando la muerte definitiva.
+• **Sheelemoor / Skarrafall / La Espina:** la *Corte Oscura* habita castillos de Skarrafall y el *Castillo de las Sombras* en *[[cosmologia-y-la-vigilia|La Vigilia]]* de Sheelemoor; el espectro de *Rottenmeier* (*la Reina Negra*) combate a parte de esa Corte buscando la muerte definitiva.
 
 • **Bloomport:** única ciudad con delegación de [[sol-negro|Sol Negro]] (la de Luciel fue destruida hace un año por traficar con nigromancia).
 

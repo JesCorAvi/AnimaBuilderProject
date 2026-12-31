@@ -31,7 +31,7 @@ status: revisado
 lot: E6B2
 ---
 
-**Pietro Giovanni**, conocido tradicionalmente como **La Corona de la Iglesia** (signo zodiacal **Aries**), fue el primero de los discípulos de Cristo, el más importante de los *Doce Apóstoles* y el antepasado de la dinastía imperial Giovanni (*Gaïa Vol. I*, pp. 20, 252).
+**Pietro Giovanni**, conocido tradicionalmente como **La Corona de la Iglesia** (signo zodiacal **Aries**), fue el primero de los discípulos de [[las-guerras-de-la-cruz|Cristo]], el más importante de los *Doce Apóstoles* y el antepasado de la dinastía imperial Giovanni (*Gaïa Vol. I*, pp. 20, 252).
 
 ## Historia y legado
 

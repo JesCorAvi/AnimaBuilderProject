@@ -43,24 +43,24 @@ Pertenecer a una fe mundana **no otorga magia divina ni Elan** de forma automát
 
 | Religión | Rasgo clave | Gancho o límite para el DJ |
 | --- | --- | --- |
-| **Fe Cristiana / Iglesia** (`pp. 251–255`) | Monoteísta; `13.º Cardenal` controla la **Inquisición** (sin voto de castidad, pero sin familia) | Los **Inquisidores** persiguen brujos y demonios (pena capital). Los **Falsos Ídolos** solo reciben amonestaciones. Útil ventaja **Santo (`2 PC`)** |
-| **Lillium** (`p. 255`) | Animista (*La Madre*, *8 Árboles Sagrados*, *Sidhe*); sin templos ni rangos clericales | Ritos cerrados solo a sacerdotes (hombres y mujeres iguales); los ajenos no deben intervenir. Bosque de Glenda como eje |
-| **Shukyokami** (`pp. 257–259`) | Costumbres y kami locales en Varja; *Shoten* imperiales vs. *shinsou* de aldea | Tolera cultos extranjeros salvo fricción de orgullo con el cristianismo (traición cultural si un habitante de Varja se convierte) |
-| **Aityr** (`pp. 259–262`) | Politeísmo nórdico oral (runas, *Haufmarsormen*, *Parcas*, *Tres Bestias*) | Rechaza depender de la intervención divina; tensión con la formalista Iglesia cristiana |
-| **Enneath** (`p. 262`) | Monoteísmo del destino (*Jihamath*, sendas *Inara* vs. *Qamar*); prohibición de imágenes | Sin idolatría ni símbolos salvo el libro *Ka*; útil para trasfondos fatalistas o dilemas morales |
+| **[[la-fe-cristiana|Fe Cristiana]] / Iglesia** (`pp. 251–255`) | Monoteísta; `13.º Cardenal` controla la **Inquisición** (sin voto de castidad, pero sin familia) | Los **Inquisidores** persiguen brujos y demonios (pena capital). Los **Falsos Ídolos** solo reciben amonestaciones. Útil ventaja **Santo (`2 PC`)** |
+| **Lillium** (`p. 255`) | Animista (*La Madre*, *8 [[lillium|Árboles Sagrados]]*, *Sidhe*); sin templos ni rangos clericales | Ritos cerrados solo a sacerdotes (hombres y mujeres iguales); los ajenos no deben intervenir. [[bosque-de-glenda|Bosque de Glenda]] como eje |
+| **Shukyokami** (`pp. 257–259`) | Costumbres y kami locales en Varja; *[[shukyokami|Shoten]]* imperiales vs. *shinsou* de aldea | Tolera cultos extranjeros salvo fricción de orgullo con el cristianismo (traición cultural si un habitante de Varja se convierte) |
+| **Aityr** (`pp. 259–262`) | Politeísmo nórdico oral (runas, *[[haufman|Haufmarsormen]]*, *Parcas*, *Tres Bestias*) | Rechaza depender de la intervención divina; tensión con la formalista Iglesia cristiana |
+| **Enneath** (`p. 262`) | Monoteísmo del destino (*[[fe-enneath|Jihamath]]*, sendas *Inara* vs. *Qamar*); prohibición de imágenes | Sin idolatría ni símbolos salvo el libro *Ka*; útil para trasfondos fatalistas o dilemas morales |
 
 ## Organizaciones clave como Contactos, Aliados o Enemigos (Tabla 33)
 
 | Organización | Alcance / Estatus | Qué aporta o qué riesgo genera en partida |
 | --- | --- | --- |
-| **Orden de Magus** (`p. 266`) | Secreta; Academias universitarias (*Coeptum → Magus → Magíster → Magius Locci → Magus Rex*) | Tutores, laboratorios, acceso a conjuros y encargos discretos; alianzas con *Sol Negro* / *Tol Rauko*; **enemiga de Inquisición y Yehudah** |
-| **Orden de Yehudah** (`p. 267`) | Secreta; `5` círculos (duelo para ascender) y *Azathoth* (`10` líderes) | Antagonista elitista supremacista del Don; busca nodos, artefactos y entidades atadas |
-| **El Consorcio** (`pp. 267–268`) | Ultrasecreta; equilibrio económico mundial | Corrige ganancias mágicas desmedidas robando/destruyendo valor equivalente y borrando memorias |
-| **Los Caminantes / Orden de Miguel** (`pp. 269, 271`) | Caballería (`5` div. de `100`, lanzas de `5`) / templarios pro-Iglesia | Apoyo militar u honorable a favor de los desfavorecidos y escoltas |
-| **Nueva Cofradía / Clan Barakah** (`pp. 269, 271`) | Brazo oculto eclesiástico / asesinos sobrenaturales | Persecución de alto nivel o contrato implacable (*Enemigo Poderoso*) |
-| **Sol Negro** (`p. 271`) | Corporación mercantil y tráfico oculto de artefactos | *Buscadores*, mercado negro de reliquias y sector nigromántico (*Delacroix*); rival de **Providence** |
+| **Orden de Magus** (`p. 266`) | Secreta; Academias universitarias (*Coeptum → Magus → Magíster → [[orden-de-magus|Magius Locci]] → Magus Rex*) | Tutores, laboratorios, acceso a conjuros y encargos discretos; alianzas con *Sol Negro* / *Tol Rauko*; **enemiga de Inquisición y [[orden-de-yehudah|Yehudah]]** |
+| **Orden de Yehudah** (`p. 267`) | Secreta; `5` círculos (duelo para ascender) y *[[azathoth|Azathoth]]* (`10` líderes) | Antagonista elitista supremacista del Don; busca nodos, artefactos y entidades atadas |
+| **El [[el-consorcio|Consorcio]]** (`pp. 267–268`) | Ultrasecreta; equilibrio económico mundial | Corrige ganancias mágicas desmedidas robando/destruyendo valor equivalente y borrando memorias |
+| **[[los-caminantes|Los Caminantes]] / [[orden-de-miguel|Orden de Miguel]]** (`pp. 269, 271`) | Caballería (`5` div. de `100`, lanzas de `5`) / templarios pro-Iglesia | Apoyo militar u honorable a favor de los desfavorecidos y escoltas |
+| **[[la-nueva-cofradia|Nueva Cofradía]] / [[clan-barakah|Clan Barakah]]** (`pp. 269, 271`) | Brazo oculto eclesiástico / asesinos sobrenaturales | Persecución de alto nivel o contrato implacable (*Enemigo Poderoso*) |
+| **Sol Negro** (`p. 271`) | Corporación mercantil y tráfico oculto de artefactos | *Buscadores*, mercado negro de reliquias y sector nigromántico (*Delacroix*); rival de **[[empresas-providence|Providence]]** |
 | **Tol Rauko** (`p. 271`) | Vigilancia oculta de amenazas no humanas | Contención de peligros ancestrales; puede perseguir o reclutar PJ sobrenaturales |
-| **Wissenschaft** (`p. 271`) | Servicio de *Lucanor Giovanni* | Tecnomagia punta y la mejor red de espionaje de Gaïa |
-| **Selene / Belasarius / Providence** (`p. 271`) | Asesinas (mujeres, AM/Ki) / eruditos / multinacional de armas de fuego | Entrenamiento letal (*Selene*), bibliotecas/alquimia (*Belasarius*) o acceso legal a **armas de fuego** (*Providence*) |
+| **Wissenschaft** (`p. 271`) | Servicio de *[[lucanor-giovanni|Lucanor]] Giovanni* | Tecnomagia punta y la mejor red de espionaje de Gaïa |
+| **Selene / [[belasarius|Belasarius]] / Providence** (`p. 271`) | Asesinas (mujeres, AM/Ki) / eruditos / multinacional de armas de fuego | Entrenamiento letal (*Selene*), bibliotecas/alquimia (*Belasarius*) o acceso legal a **armas de fuego** (*Providence*) |
 
 Consulta [[contactos-y-aliados|Contactos y Aliados]], [[juicios-y-procesos-legales|Juicios y Procesos Legales]] y [[trasfondo-ventajas-y-desventajas-gaia|Trasfondo y Nuevas Secundarias]].

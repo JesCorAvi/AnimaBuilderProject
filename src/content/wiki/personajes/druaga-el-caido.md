@@ -32,12 +32,12 @@ status: revisado
 lot: G1B
 ---
 
-**Druaga, El Caído**, fue uno de los mayores héroes y *Árbitros* del Sacro Santo Imperio de [[abel|Abel]] (y gran Inquisidor) hasta que **[[avatar-de-baal|Baal]]** lo sedujo en secreto (*Bestiario*, p. 204). Manipulado sin saberlo, destruyó los pilares del *Templo de las Estaciones*, alterando el orden natural del mundo para ascender a una forma humanoide demoníaca casi divina.
+**Druaga, El Caído**, fue uno de los mayores héroes y *Árbitros* del [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio]] de [[abel|Abel]] (y gran Inquisidor) hasta que **[[avatar-de-baal|Baal]]** lo sedujo en secreto (*Bestiario*, p. 204). Manipulado sin saberlo, destruyó los pilares del *Templo de las Estaciones*, alterando el orden natural del mundo para ascender a una forma humanoide demoníaca casi divina.
 
 ## Motivaciones y destino
 
 - **Ambición y rivalidad:** creyó ser una faceta primordial de Baal más que un peón; solo ansiaba convertirse en un pilar indeleble de la historia. Pese a todo, sentía una mezcla de admiración, afecto y profunda envidia hacia su discípulo, el emperador **[[elias-barbados|Elías Barbados]]**.
-- **Caída:** fue destruido por el propio *Elías* durante la *Tercera Guerra Secreta*, aunque un fragmento de su esencia **permanece latente en el hacha** que empuñó en vida (*Bestiario*, p. 204).
+- **Caída:** fue destruido por el propio *Elías* durante la *[[tercera-guerra-secreta-baal|Tercera Guerra Secreta]]*, aunque un fragmento de su esencia **permanece latente en el hacha** que empuñó en vida (*Bestiario*, p. 204).
 
 ## Poderes y rasgos clave
 

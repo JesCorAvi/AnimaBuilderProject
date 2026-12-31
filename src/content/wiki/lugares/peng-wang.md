@@ -34,7 +34,7 @@ Para eludir la peligrosa y escarpada costa oriental de Shivat, la urbe se levant
 ## Liu Pang y el demonio Utpala
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Su enigmático gobernador, **Liu Pang** (*Hechicero Nv 6, ♂*), combina una eficacia implacable con una crueldad legendaria (capaz de hacer desaparecer a todas las mujeres de una aldea por un insulto o obligar a un padre a elegir el orden de ejecución de sus hijos). En verdad está **poseído por *Utpala***, un poderoso demonio del *Naraku* que se filtró durante un sortilegio y huyó para rebelarse contra *Tsukiyomi*, la Señora de las Pesadillas. Anticipando represalias, Utpala reúne guerreros poderosos a su lado. Al mismo tiempo, numerosos *Devotos de la Sombra* de **[[sho-ravengale|Sho Ravengale]]** se han infiltrado en la urbe preparando un futuro asalto.
+Su enigmático gobernador, **Liu Pang** (*Hechicero Nv 6, ♂*), combina una eficacia implacable con una crueldad legendaria (capaz de hacer desaparecer a todas las mujeres de una aldea por un insulto o obligar a un padre a elegir el orden de ejecución de sus hijos). En verdad está **poseído por *Utpala***, un poderoso demonio del *Naraku* que se filtró durante un sortilegio y huyó para rebelarse contra *[[shukyokami|Tsukiyomi]]*, la [[seline-luna|Señora de las Pesadillas]]. Anticipando represalias, Utpala reúne guerreros poderosos a su lado. Al mismo tiempo, numerosos *Devotos de la Sombra* de **[[sho-ravengale|Sho Ravengale]]** se han infiltrado en la urbe preparando un futuro asalto.
 :::
 
 Consulta [[shivat|Shivat]] y [[sho-ravengale|Sho Ravengale]].

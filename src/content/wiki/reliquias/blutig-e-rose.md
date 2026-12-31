@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-**Blutige Rose** es el menos conocido de los dos artefactos de la heroína **Linx Kazte Hex** (el otro es [[wonne-stieg|Wonne Stieg]]) (*Prometheus Exxet*, p. 62). Se trata de un cestus bellamente ornamentado con empuñadura circular y una cruz semejante a un lirio afilado.
+**Blutige Rose** es el menos conocido de los dos artefactos de la heroína **[[linx-kazte-hex|Linx Kazte Hex]]** (el otro es [[wonne-stieg|Wonne Stieg]]) (*Prometheus Exxet*, p. 62). Se trata de un cestus bellamente ornamentado con empuñadura circular y una cruz semejante a un lirio afilado.
 
 Al impactar, su punta se abre brevemente para desplegar diminutas agujas eléctricas por músculos y nervios, destrozando el cuerpo desde dentro de modo que incluso un rasguño en el hombro puede resultar letal. Fue descubierto recientemente por [[tol-rauko|Tol Rauko]], aunque la orden aún no planea trasladarlo a su isla.
 
@@ -37,6 +37,6 @@ Al impactar, su punta se abre brevemente para desplegar diminutas agujas eléctr
 - **Nivel de Poder:** `3+` · **Fábula:** `180 / 240 / 280`.
 - **Calidad:** cestus de **calidad `+15`** capaz de **dañar energía**.
 - **Precisión:** todos sus ataques se consideran dirigidos a **puntos vulnerables** a la hora de calcular si producen críticos.
-- **Electricidad** *(Noción de Uso 1)*: puede atacar en **Electricidad** como crítico secundario.
+- **Electricidad** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 1)*: puede atacar en **Electricidad** como crítico secundario.
 
 Véase [[criticos-y-localizaciones|Críticos y Localizaciones]] y [[fundamentos-de-artefactos|Fundamentos de Artefactos]].

@@ -67,7 +67,7 @@ lot: R1
 
 ## Monedas, disponibilidad y equipo inicial
 
-Las monedas de Gaïa (*Escudos*) se dividen en **cobre (`MC`)**, **plata (`MP`)** y **oro (`MO`)**, con conversión estándar **`1 MO = 100 MP = 1.000 MC`**. Para las excepciones de divisa en Eurakia e Islas Lejanas (*Ygdramar, Corinia, Itzi, Beckent*) y el desglose del impuesto sobre armas, consulta [[valores-monetarios-y-divisas-de-gaia|Valores Monetarios y Divisas de Gaïa]].
+Las monedas de Gaïa (*Escudos*) se dividen en **cobre (`MC`)**, **plata (`MP`)** y **oro (`MO`)**, con conversión estándar **`1 MO = 100 MP = 1.000 MC`**. Para las excepciones de divisa en [[eurakia-y-los-interregnos|Eurakia]] e Islas Lejanas (*Ygdramar, Corinia, Itzi, [[bekent|Beckent]]*) y el desglose del impuesto sobre armas, consulta [[valores-monetarios-y-divisas-de-gaia|Valores Monetarios y Divisas de Gaïa]].
 
 - **Disponibilidad:** sin marca = común (aldeas/ciudades); **`B`** = raro (grandes capitales); **`A`** = muy raro (casi imposible de encontrar). El equipo regional (como armas orientales) suele subir de rareza fuera de su tierra de origen.
 - **Armas y armaduras iniciales:** quienes poseen habilidades de combate comienzan con su arma básica (y opcionalmente armadura ligera económica) además de sus fondos.

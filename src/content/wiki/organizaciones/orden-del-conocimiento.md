@@ -29,5 +29,5 @@ lot: G3
 La **Orden del Conocimiento** es una hermandad religiosa vinculada a la **[[iglesia-de-abel|Iglesia de Abel]]** que habita desde hace siglos el complejo laberíntico de las **Cuevas de Sália**, excavadas a lo largo de varios kilómetros en la *Cordillera de Reiz* ([[el-dominio|El Dominio]]) (*Gaïa Vol. I*, p. 163). El acceso está terminantemente prohibido sin autorización expresa del *Consejo de cardenales*.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Según el mito oficial, el Mesías escribió en las paredes de Sália un fragmento de la palabra de Dios. En realidad, **Abel solo descubrió esas inscripciones**, que ya existían **varios miles de años antes**. Tanto la Iglesia como la Orden conocen la verdad y dedican todos sus esfuerzos a ocultarla: además de una guardia de soldados de élite, **tres Altos Inquisidores** custodian permanentemente el enclave (*Gaïa Vol. I*, p. 163).
+Según el mito oficial, el Mesías escribió en las paredes de Sália un fragmento de la palabra de Dios. En realidad, **Abel solo descubrió esas inscripciones**, que ya existían **varios miles de años antes**. Tanto la Iglesia como la Orden conocen la verdad y dedican todos sus esfuerzos a ocultarla: además de una guardia de soldados de élite, **tres [[la-inquisicion|Altos Inquisidores]]** custodian permanentemente el enclave (*Gaïa Vol. I*, p. 163).
 :::

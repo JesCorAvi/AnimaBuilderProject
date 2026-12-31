@@ -33,11 +33,11 @@ lot: E6B1
 
 ## Carácter y gobierno
 
-- **Idealista oscurecido:** conocido por su carácter emprendedor, firme y atento a la voz de su pueblo, gobierna rodeado de consejeros nobles y clericales. Cuenta con el apoyo militar de numerosas órdenes de cruzados y de su primo [[roca|Ignacio de la Roca]], mariscal de los cruzados en Serrano.
-- **Consejero eclesiástico:** su íntimo amigo y principal consejero religioso es el **Cardenal Salvador Meruelo** (*Paladín oscuro Nv 5, ♂*), residente en la Catedral del Redentor de Ilion y uno de los mayores instigadores de la guerra contra [[kushistan|Kushistán]].
+- **Idealista oscurecido:** conocido por su carácter emprendedor, firme y atento a la voz de su pueblo, gobierna rodeado de consejeros nobles y clericales. Cuenta con el apoyo militar de numerosas órdenes de cruzados y de su primo [[roca|Ignacio de la Roca]], mariscal de los cruzados en [[serrano|Serrano]].
+- **Consejero eclesiástico:** su íntimo amigo y principal consejero religioso es el **[[cardenal-salvador-meruelo|Cardenal Salvador Meruelo]]** (*Paladín oscuro Nv 5, ♂*), residente en la Catedral del Redentor de Ilion y uno de los mayores instigadores de la guerra contra [[kushistan|Kushistán]].
 
 ## Desaparición de lady Mónica Miró
 
-La prometida del rey, **lady Mónica Miró**, desapareció en circunstancias extrañas. Aunque no existen pruebas sólidas, se atribuye el secuestro a fanáticos seguidores de *Jihamath*. El monarca, consumido por una oscura ira, ha perdido parte de su antiguo optimismo y **[[el-dominio|El Dominio]]** aprovecha la tensión para impulsar una guerra santa contra sus ancestrales enemigos.
+La prometida del rey, **lady [[monica-miro|Mónica Miró]]**, desapareció en circunstancias extrañas. Aunque no existen pruebas sólidas, se atribuye el secuestro a fanáticos seguidores de *[[fe-enneath|Jihamath]]*. El monarca, consumido por una oscura ira, ha perdido parte de su antiguo optimismo y **[[el-dominio|El Dominio]]** aprovecha la tensión para impulsar una guerra santa contra sus ancestrales enemigos.
 
 Consulta [[argos|Argos]], [[ilion|Ilion]] y [[roca|Ignacio de la Roca]].

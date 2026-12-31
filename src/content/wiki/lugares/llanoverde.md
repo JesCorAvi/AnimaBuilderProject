@@ -26,6 +26,6 @@ lot: G7E
 
 **Llanoverde** (*Accidentes geográficos relevantes*) es un enclave o accidente geográfico documentado en *Gaïa Vol. I* (p. 169).
 
-Opuestas a la Marca Gris, las tierras de la región norte de Argos reciben este nombre por sus abundantes cultivos y su buena ganadería.
+Opuestas a la [[argos|Marca Gris]], las tierras de la región norte de Argos reciben este nombre por sus abundantes cultivos y su buena ganadería.
 
 Para navegar por el resto de enclaves, ciudades, bosques e islas de Gaïa, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

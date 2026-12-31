@@ -24,7 +24,7 @@ status: revisado
 lot: E5C2
 ---
 
-**Zelber**, *la espada del fin de los tiempos*, fue fraguada por las hadas con metal estelar y la punta de la guadaña de una de las Tres Parcas (*Prometheus Exxet*, p. 89). Quien la enfrenta con intención letal ve reflejado su propio esqueleto en el filo plateado. Perteneció a la casa **Sylvanus** desde **Aeriel** hasta **Taumiel**; tras la caída de [[sylvania|Sylvania]], su paradero actual es **desconocido**.
+**Zelber**, *la espada del fin de los tiempos*, fue fraguada por las hadas con metal estelar y la punta de la guadaña de una de las Tres Parcas (*Prometheus Exxet*, p. 89). Quien la enfrenta con intención letal ve reflejado su propio esqueleto en el filo plateado. Perteneció a la casa **Sylvanus** desde **[[aeriel|Aeriel]]** hasta **Taumiel**; tras la caída de [[sylvania|Sylvania]], su paradero actual es **desconocido**.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Ent. | Rot. | Pres. |

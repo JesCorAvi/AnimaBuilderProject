@@ -27,7 +27,7 @@ lot: E5A
 **Syr** es el nombre que recibían los estandartes de guerra empleados por los grandes monarcas [[cultura-sylvain|sylvain]] cuando marchaban a batalla (*Prometheus Exxet*, p. 59). Más allá de su valor simbólico, inspiraban de forma sobrenatural a todos los combatientes que luchaban bajo su enseña.
 
 ## Historia y paradero
-Se usaron por última vez en [[la-guerra-de-dios|la Guerra de Dios]], cuando los ejércitos élficos se alzaron contra las fuerzas de Judas y los [[cultura-dukzarist|Duk'zarist]]. La mayoría ardió junto a sus reyes, aunque un puñado sobrevivió —ya sea rescatado por [[tol-rauko|Tol Rauko]] o reutilizado por facciones ajenas.
+Se usaron por última vez en [[la-guerra-de-dios|la Guerra de Dios]], cuando los ejércitos élficos se alzaron contra las fuerzas de [[judas|Judas]] y los [[cultura-dukzarist|Duk'zarist]]. La mayoría ardió junto a sus reyes, aunque un puñado sobrevivió —ya sea rescatado por [[tol-rauko|Tol Rauko]] o reutilizado por facciones ajenas.
 
 ## Propiedades y reglas (Inspiración)
 - **Nivel de Poder:** `2+` · **Fábula:** `240 / 280 / 320`.

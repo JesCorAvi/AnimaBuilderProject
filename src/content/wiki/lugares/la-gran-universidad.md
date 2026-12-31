@@ -25,7 +25,7 @@ status: revisado
 lot: E5F2
 ---
 
-**La Gran Universidad** (*Edificación, `800+` habitantes*) es el centro universitario más prestigioso de Gaïa (*Gaïa Vol. I*, pp. 12, 203). Levantada en mitad de las **Llanuras de Fuchs** (al oeste de la capital de [[lucrecio|Lucrecio]]), fue diseñada personalmente por el príncipe **Lucanor** para formar a jóvenes promesas de todo el mundo.
+**La Gran Universidad** (*Edificación, `800+` habitantes*) es el centro universitario más prestigioso de Gaïa (*Gaïa Vol. I*, pp. 12, 203). Levantada en mitad de las **Llanuras de Fuchs** (al oeste de la capital de [[lucrecio|Lucrecio]]), fue diseñada personalmente por el príncipe **[[lucanor-giovanni|Lucanor]]** para formar a jóvenes promesas de todo el mundo.
 
 ## Estructura, biblioteca y admisión
 - **Seis plantas:** organizadas en alas de aulas, laboratorios experimentales, dormitorios y recreo.
@@ -35,7 +35,7 @@ lot: E5F2
 ## Cuartel principal de Wissenschaft
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Bajo el edificio se extiende un enorme **complejo subterráneo secreto** que sirve como **principal base operativa y experimental de [[wissenschaft|Wissenschaft]]** (*Gaïa Vol. I*, p. 203). Varios profesores son miembros que vigilan a los alumnos brillantes para reclutar nuevos talentos. La seguridad superficial corre a cargo de guardias (**cuervos** en su mayoría), reforzada drásticamente en el subsuelo cuando visita el príncipe Lucanor (quien incluso ha impartido alguna clase excepcional).
-- **Rectora:** **Meridian Kappel** (*Novel Nv 7, ♀*), una **Nephilim Sylvain** que ha recuperado recuerdos y saberes de su vida anterior como erudita. Idolatra a Lucanor y está enamorada de él tanto como de la ciencia *(en ese orden)*.
+- **Rectora:** **Meridian [[kappel|Kappel]]** (*Novel Nv 7, ♀*), una **Nephilim [[cultura-sylvain|Sylvain]]** que ha recuperado recuerdos y saberes de su vida anterior como erudita. Idolatra a Lucanor y está enamorada de él tanto como de la ciencia *(en ese orden)*.
 :::
 
 Para más enclaves, consulta el [[indice-de-lugares-de-gaia|Índice de Lugares de Gaïa]].

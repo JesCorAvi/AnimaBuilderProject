@@ -27,12 +27,12 @@ status: revisado
 lot: F4B
 ---
 
-El **Brazal del Dragón** es un brazalete Duk'zarist de madera de Ghestal y jade impulsado por el alma de una sierpe, actualmente en manos de Sol Negro (*Prometheus Exxet*, p. 42).
+El **Brazal del Dragón** es un brazalete [[cultura-dukzarist|Duk'zarist]] de madera de Ghestal y jade impulsado por el alma de una sierpe, actualmente en manos de Sol Negro (*Prometheus Exxet*, p. 42).
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `2` · **Fábula:** `240 / 280 / 320` · **Sol Negro:** `6.000 MO` (`B`, bajo encargo).
 - **Resistencia:** calidad **`+10`** para Presencia y Resistencia del propio brazal.
 - **Protección contra el Fuego:** inmunidad a **`10` intensidades de Fuego** (`-50 DB` y `+50` a Resistencias frente a Fuego).
-- **Aliento de Dragón** *(Noción de Uso 2)*: exige *Transmisión del Ki* e invertir **`5 Ki`**. Lanza una descarga cónica de fuego de **`20 m`** con la HA del usuario y **`DB 80` (Calor)**. Recarga: **`5` asaltos**.
+- **Aliento de Dragón** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: exige *Transmisión del Ki* e invertir **`5 Ki`**. Lanza una descarga cónica de fuego de **`20 m`** con la HA del usuario y **`DB 80` (Calor)**. Recarga: **`5` asaltos**.
 
 Índice: [[objetos-magicos-menores-de-prometheus|Objetos Mágicos Menores de Prometheus]].

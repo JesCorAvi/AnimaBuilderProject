@@ -24,4 +24,4 @@ status: revisado
 lot: G3
 ---
 
-**Tenebrae Carmen** («Canción de las tinieblas») designa al conjunto de cultos de origen *Duk'zarist* centrados en los **[[elan-y-dones|Shajads]]** (*Gaïa Vol. I*, p. 265). A diferencia de [[luminus-lacrimae|Luminus Lacrimae]], jamás conformó una iglesia conjunta: como los Señores Oscuros mantenían lazos débiles y solían estar enfrentados entre sí, cada religión Duk'zarist dedicada a un Shajad fue completamente independiente de las demás.
+**Tenebrae Carmen** («Canción de las tinieblas») designa al conjunto de cultos de origen *[[cultura-dukzarist|Duk'zarist]]* centrados en los **[[elan-y-dones|Shajads]]** (*Gaïa Vol. I*, p. 265). A diferencia de [[luminus-lacrimae|Luminus Lacrimae]], jamás conformó una iglesia conjunta: como los Señores Oscuros mantenían lazos débiles y solían estar enfrentados entre sí, cada religión Duk'zarist dedicada a un Shajad fue completamente independiente de las demás.

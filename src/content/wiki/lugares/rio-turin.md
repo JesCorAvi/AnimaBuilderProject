@@ -25,10 +25,10 @@ status: revisado
 lot: E6A3
 ---
 
-El **Río Turín** es el gran cauce fluvial de [[lucrecio|Lucrecio]]: nace en las *Montañas de Creix* y desciende hacia el *Mar Interior* atravesando todo el principado y comunicando comunidades rurales como [[krause|Krause]] (*Gaïa Vol. I*, p. 201).
+El **Río Turín** es el gran cauce fluvial de [[lucrecio|Lucrecio]]: nace en las *[[montanas-de-creix|Montañas de Creix]]* y desciende hacia el *[[el-mar-interior|Mar Interior]]* atravesando todo el principado y comunicando comunidades rurales como [[krause|Krause]] (*Gaïa Vol. I*, p. 201).
 
 ## Presas y La Vereda del Agua
 
-Por orden de *Lucanor*, se levantaron numerosas presas y esclusas a lo largo del río para optimizar el suministro de las poblaciones cercanas. Hace más de una década culminó además **La Vereda del Agua**, una larga desviación fluvial cuya construcción duró **más de quince años** para abastecer directamente a *Du'Lucart*. *(En la misma página comienza el recuadro sobre las cuatro líneas comerciales de zepelines creadas por Lucanor tras desaparecer La Dama, con pasajes normal/lujo, 20 % de descuento a ciudadanos de Lucrecio y un Cuervo de Wissenschaft encubierto en cada vuelo.)*
+Por orden de *[[lucanor-giovanni|Lucanor]]*, se levantaron numerosas presas y esclusas a lo largo del río para optimizar el suministro de las poblaciones cercanas. Hace más de una década culminó además **La Vereda del Agua**, una larga desviación fluvial cuya construcción duró **más de quince años** para abastecer directamente a *Du'Lucart*. *(En la misma página comienza el recuadro sobre las cuatro líneas comerciales de zepelines creadas por Lucanor tras desaparecer La Dama, con pasajes normal/lujo, 20 % de descuento a ciudadanos de Lucrecio y un Cuervo de Wissenschaft encubierto en cada vuelo.)*
 
 Consulta [[lucrecio|Lucrecio]] y [[krause|Krause]].

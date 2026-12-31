@@ -26,7 +26,7 @@ status: revisado
 lot: G6B
 ---
 
-**Marionneh Ul Del Liannes** (*Ilusionista Nv 8, ♀ Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 76).
+**Marionneh Ul Del Liannes** (*Ilusionista Nv 8, ♀ [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 76).
 
 Marionneh Ul Del Liannes una pacífica mujer que sólo quiere vivir en armonía con los demás.
 

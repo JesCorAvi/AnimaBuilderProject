@@ -57,7 +57,7 @@ lot: F
 
 ## Conocimiento público en Gaïa
 
-Para la ciencia de **Ilmora** (heredera de las investigaciones de *Sólomon*), **Gaïa** orbita alrededor del Sol; esta teoría heliocéntrica fue rechazada durante los [[los-once-reinos-santos|Reinos Santos]], pero siglos después el Imperio la reconoció oficialmente (*Gaïa Vol. I*, `p. 007`). Muchas culturas y campesinos siguen creyendo que Gaïa es el centro del universo.
+Para la ciencia de **[[ilmora|Ilmora]]** (heredera de las investigaciones de *[[solomon|Sólomon]]*), **Gaïa** orbita alrededor del Sol; esta teoría heliocéntrica fue rechazada durante los [[los-once-reinos-santos|Reinos Santos]], pero siglos después el Imperio la reconoció oficialmente (*Gaïa Vol. I*, `p. 007`). Muchas culturas y campesinos siguen creyendo que Gaïa es el centro del universo.
 
 La luna **Selene** —antiguamente venerada como deidad vigilante— es un planetoide cuya órbita influye tanto en las mareas como en las membranas que separan el mundo material del **Mar de Almas** y de **La Vigilia**.
 
@@ -72,7 +72,7 @@ Toda realidad combina sustancia material y esencia anímica en el **Flujo de Alm
 
 Entre lo físico y el Flujo de Almas palpita **La Vigilia**, un espejo umbrío formado por los vestigios espirituales de objetos inanimados, emociones humanas y residuos energéticos (*Core Exxet*, `pp. 266–267`). Cada río, bosque o casa posee allí su duplicado, moldeado por las emociones dominantes: un prado sereno se convierte en paraíso, mientras que cárceles, cámaras de tortura o campos de batalla se transforman en infiernos de pesadilla.
 
-- **Afinidad paradójica:** humanos, animales y plantas están más apartados de La Vigilia que razas místicas como *D'Anjayni* o elfos (que entran con más facilidad), pero los sentimientos y actos humanos son los que **mayor huella** imprimen en ella.
+- **Afinidad paradójica:** humanos, animales y plantas están más apartados de La Vigilia que razas místicas como *[[cultura-danjayni|D'Anjayni]]* o elfos (que entran con más facilidad), pero los sentimientos y actos humanos son los que **mayor huella** imprimen en ella.
 - **Puertas:** carecen de forma fija (desde ruinas de piedra hasta una moneda antigua) y reaccionan a emociones extremas (rabia o dicha intensas), arrastrando a menudo a personas inconscientes del cruce.
 - **Niveles de acceso:** en el grado básico solo se entrevén fragmentos sin poder interactuar —destacan videntes, **gatos, locos y moribundos** en sus delirios—. Quien cruza físicamente una **puerta** desaparece de Gaïa y queda atrapado en una realidad tan tangible como la material hasta hallar salida.
 - **Sueños y trances:** al soñar con fuerza emocional, en zonas de membrana delgada o mediante rituales/alucinógenos, el subconsciente puede caminar por La Vigilia; casi siempre sin riesgo, aunque sumergirse en exceso puede causar daño físico o incluso la muerte.
@@ -81,7 +81,7 @@ Entre lo físico y el Flujo de Almas palpita **La Vigilia**, un espejo umbrío f
 
 - **Espectros de la Vigilia:** no son almas auténticas sino ecos emocionales de muertes violentas o asuntos inconclusos. Suelen permanecer atados a una zona, ignorando su condición, y el entorno oscuro puede volverlos pesadillas vivientes.
 - **Criaturas refugiadas:** entes espirituales y bestias físicas que huyeron del exterminio o fueron confinados.
-- **Señores de las Pesadillas:** entidades que dominan enclaves frecuentados por durmientes para alimentarse de miedos y poseer cuerpos en la vigilia real. Destacan **cinco** señores enfrentados entre sí; el más poderoso es **Malekith**, príncipe de los cuervos, quien levanta piedra a piedra la ciudad oscura de **[[graven|Graven]]** sobre la Vigilia de [[moth|Moth]] con intención de manifestarla en Gaïa.
+- **Señores de las Pesadillas:** entidades que dominan enclaves frecuentados por durmientes para alimentarse de miedos y poseer cuerpos en la vigilia real. Destacan **cinco** señores enfrentados entre sí; el más poderoso es **[[malekith|Malekith]]**, príncipe de los cuervos, quien levanta piedra a piedra la ciudad oscura de **[[graven|Graven]]** sobre la Vigilia de [[moth|Moth]] con intención de manifestarla en Gaïa.
 
 ### Reglas especiales dentro de La Vigilia
 
@@ -95,7 +95,7 @@ Entre lo físico y el Flujo de Almas palpita **La Vigilia**, un espejo umbrío f
 ## Secretos de la realidad
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-La forma «redonda» actual de Gaïa es un espejismo dimensional. En el año `226`, **Rah Sith** activó la Máquina de Tol Rauko (tecnología de las Logias Perdidas de Sólomon), destruyendo dos continentes y generando una infección sobrenatural mortal para las razas mágicas (*Gaïa I*, `p. 025`). Para evitar la extinción mutua, los [[organizaciones-secretas-de-gaia|Poderes en la Sombra]] erigieron **La Barrera**, partiendo el mundo en tres planos: **Gaïa** (humanos), **Khalis** (Sylvain) y **Lunaris** (Duk'zarist). Cruzar La Barrera desde cualquiera de ellos te teletransporta al extremo opuesto del mismo mundo, salvo fluctuaciones como el *Maëlstrom* de [[haufman|Haufman]] que conducen a los **[[eurakia-y-los-interregnos|Interregnos]]**.
+La forma «redonda» actual de Gaïa es un espejismo dimensional. En el año `226`, **Rah Sith** activó la Máquina de Tol Rauko (tecnología de las [[logias-perdidas|Logias Perdidas]] de Sólomon), destruyendo dos continentes y generando una infección sobrenatural mortal para las razas mágicas (*Gaïa I*, `p. 025`). Para evitar la extinción mutua, los [[organizaciones-secretas-de-gaia|Poderes en la Sombra]] erigieron **La Barrera**, partiendo el mundo en tres planos: **Gaïa** (humanos), **Khalis** ([[cultura-sylvain|Sylvain]]) y **Lunaris** ([[cultura-dukzarist|Duk'zarist]]). Cruzar La Barrera desde cualquiera de ellos te teletransporta al extremo opuesto del mismo mundo, salvo fluctuaciones como el *Maëlstrom* de [[haufman|Haufman]] que conducen a los **[[eurakia-y-los-interregnos|Interregnos]]**.
 :::
 
 :::author-faq{id="faq-cos-mares-barrera"}:::

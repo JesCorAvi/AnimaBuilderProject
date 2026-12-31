@@ -36,7 +36,7 @@ lot: E5E
 ## La noche roja y sus consecuencias
 - **Alteración global:** agentes de Eljared activaron una estructura sobrenatural centrada en [[arkangel|Arkángel]]: la tierra tembló, los mares se oscurecieron y el cielo ardió en rojo. Dentro del palacio, el trastornado Elías intentó matar a su hija **Elisabetta**, pero el caballero **[[kisidan|Kisidan]]** lo abatió para protegerla.
 - **Últimas palabras:** Eljared desapareció desde la torre del gran ángel proclamando: *«¿Es el hombre sólo un fallo de Dios, o Dios sólo un fallo del hombre? [...] Al final, negar a Dios será la única forma de salvar el mundo.»*
-- **Estado en `989`:** **Elisabetta** reclama el trono de un Imperio fragmentado frente a la **Alianza Azur** de **[[matthew-gaul|Matthew Gaul]]** y una [[iglesia-de-abel|Iglesia]] neutral con Sumo Arzobispo propio.
+- **Estado en `989`:** **Elisabetta** reclama el trono de un Imperio fragmentado frente a la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]** de **[[matthew-gaul|Matthew Gaul]]** y una [[iglesia-de-abel|Iglesia]] neutral con Sumo Arzobispo propio.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 Según *Gaïa Vol. II* (p. 174), la verdadera consecuencia fue la reactivación masiva de las **Líneas de Dragón**, la degradación de **[[el-preludio-del-fin|La Barrera]]**, la llegada de los **[[los-noth|Noth]]** y el **silencio absoluto de Shajads y Beryls** (incluso para [[imperium|Imperium]]).

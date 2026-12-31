@@ -25,7 +25,7 @@ status: revisado
 lot: G3
 ---
 
-El **Credo Aityr** agrupa las creencias de los pueblos de los Yermos Gélidos y los descendientes de la casta de *Holst*, transmitidas por tradición oral (*Gaïa Vol. I*, p. 259). Fue religión oficial del antiguo reino de *Haufmarsormen* y sigue siendo el credo predominante en el norte. Sus fieles invocan indistintamente a cualquiera de sus dioses según la necesidad del momento, y representan a cada deidad con una **runa** considerada su verdadero nombre.
+El **Credo Aityr** agrupa las creencias de los pueblos de los Yermos Gélidos y los descendientes de la casta de *[[holst|Holst]]*, transmitidas por tradición oral (*Gaïa Vol. I*, p. 259). Fue religión oficial del antiguo reino de *[[haufman|Haufmarsormen]]* y sigue siendo el credo predominante en el norte. Sus fieles invocan indistintamente a cualquiera de sus dioses según la necesidad del momento, y representan a cada deidad con una **runa** considerada su verdadero nombre.
 
 No existe infierno: quienes realizan grandes hazañas en vida ascienden a los cielos para combatir junto a los dioses, mientras los demás duermen eternamente en el reino de *Helion* hasta que nadie los recuerde —para los norteños, el olvido es peor que cualquier tormento (*Gaïa Vol. I*, p. 259).
 
@@ -37,7 +37,7 @@ En el abismo helado y vacío de *Ginnungagap* nacieron cuatro gigantes sin nombr
 
 ## Las Tres Bestias y guerras divinas
 
-- **Fenrisulf (la destrucción):** lobo capaz de engullir los cielos; encadenado bajo tierra hasta que *Jera* lo liberó. La fe cristiana lo describe como un demonio abatido por Cristo al pie del *Pico del Mundo* (*Gaïa Vol. I*, p. 262).
+- **[[las-guerras-de-la-cruz|Fenrisulf]] (la destrucción):** lobo capaz de engullir los cielos; encadenado bajo tierra hasta que *Jera* lo liberó. La fe cristiana lo describe como un demonio abatido por Cristo al pie del *Pico del Mundo* (*Gaïa Vol. I*, p. 262).
 - **Skule (el devorador / corruptor):** serpiente o dragón padre de todas las bestias (distintas de las fieras de *Uruz*); encadenado para siempre bajo la tierra por sus crímenes mayores.
 - **Helion (la muerte):** única hija de *Jera* con forma humana; no combatió a los dioses, por lo que *Anzus* le asignó gobernar el reino de los muertos olvidados.
 

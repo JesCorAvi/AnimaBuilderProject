@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Nothung** es el hacha/alabarda sagrada del invierno eterno, **gemela de [[gram|Gram]]** y primera arma de **Gygjur Lobdrock**, el asesino de dragones (*Prometheus Exxet*, p. 100). Forjada con rocío matutino de los Árboles Sagrados solidificado en lágrimas de Lissandra y empuñadura del Gran Abedul Lilium, tras al menos diez portadores hoy permanece **sin señor**.
+**Nothung** es el hacha/alabarda sagrada del invierno eterno, **gemela de [[gram|Gram]]** y primera arma de **[[gygjur|Gygjur]] Lobdrock**, el asesino de dragones (*Prometheus Exxet*, p. 100). Forjada con rocío matutino de los [[lillium|Árboles Sagrados]] solidificado en lágrimas de Lissandra y empuñadura del Gran Abedul Lilium, tras al menos diez portadores hoy permanece **sin señor**.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

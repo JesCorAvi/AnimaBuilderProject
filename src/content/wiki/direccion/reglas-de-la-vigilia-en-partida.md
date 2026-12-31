@@ -53,7 +53,7 @@ lot: R12C
 ## Puertas, razas y enlace con otros subsistemas
 
 - **Puertas sin forma fija:** cualquier objeto o enclave (*ruinas de piedra, una moneda antigua*) puede ocultar una grieta cuando el velo adelgaza. **No siguen un método fijo:** reaccionan a **emociones extremas** (estallido de ira, terror o dicha súbita) y suelen arrastrar a personas que no comprenden qué han abierto.
-- **Asimetría racial:** los humanos, animales y plantas naturales viven más lejos de *La Vigilia* que seres místicos como *Elfos* o *D'Anjayni* (que acceden con mayor facilidad), pero los **sentimientos y actos humanos** generan las **alteraciones más profundas** en ese plano.
+- **Asimetría racial:** los humanos, animales y plantas naturales viven más lejos de *La Vigilia* que seres místicos como *Elfos* o *[[cultura-danjayni|D'Anjayni]]* (que acceden con mayor facilidad), pero los **sentimientos y actos humanos** generan las **alteraciones más profundas** en ese plano.
 - **Reglas conectadas:** utiliza [[faceta-esoterica-ego-y-portales|Creador de Portales]] (*Prometheus p. 032*) para abrir tránsitos controlados con artefactos, [[samsara-reglas|Samsara y Brechas]] para las fracturas de *Shivat* y [[ambientes-sobrenaturales-e-infeccion|Ambientes Sobrenaturales e Infección]] para lugares corrompidos de forma permanente.
 
 Consulta [[cosmologia-y-la-vigilia|Cosmología y La Vigilia]] y [[estilos-de-campana-y-argumentos|Estilos de Campaña y Argumentos]].

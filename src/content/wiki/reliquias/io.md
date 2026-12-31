@@ -24,7 +24,7 @@ status: revisado
 lot: E5A
 ---
 
-El sistema **IO** es un artefacto de vigilancia fabricado en serie por la antigua civilización de Sólomon —más místico que tecnomágico—, compuesto por dos cristales vinculados mediante energía mágica y psíquica (*Prometheus Exxet*, p. 58).
+El sistema **IO** es un artefacto de vigilancia fabricado en serie por la antigua civilización de [[solomon|Sólomon]] —más místico que tecnomágico—, compuesto por dos cristales vinculados mediante energía mágica y psíquica (*Prometheus Exxet*, p. 58).
 
 ## Uso histórico y variante moderna
 Diseñado para espiar a través de los ojos de agentes en misión o recuperar sus recuerdos visuales al caer, sigue siendo utilizado por numerosas organizaciones secretas. Incluso [[wissenschaft|Wissenschaft]] ha desarrollado una versión propia que **incorpora audio**.

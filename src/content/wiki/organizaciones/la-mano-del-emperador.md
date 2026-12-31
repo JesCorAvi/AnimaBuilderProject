@@ -25,7 +25,7 @@ status: revisado
 lot: G3
 ---
 
-**La Mano del Emperador** es el servicio de inteligencia del Sacro Santo Imperio de [[abel|Abel]] (*Gaïa Vol. I*, p. 270). Su cometido es doble: mantener al Emperador informado de todo acontecimiento relevante y **eliminar de manera encubierta** cualquier amenaza potencial contra el trono.
+**La Mano del Emperador** es el servicio de inteligencia del [[el-imperio-de-abel-y-la-iglesia|Sacro Santo Imperio]] de [[abel|Abel]] (*Gaïa Vol. I*, p. 270). Su cometido es doble: mantener al Emperador informado de todo acontecimiento relevante y **eliminar de manera encubierta** cualquier amenaza potencial contra el trono.
 
 ## Composición y alcance
 
@@ -37,5 +37,5 @@ lot: G3
 - **Vértice de Palabras:** sistema sobrenatural de transmisión que permite a los agentes de La Mano enviar informes a gran velocidad de un punto a otro del mundo (*Gaïa Vol. I*, p. 270).
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
-Tanto la Emperatriz como los líderes de la Alianza Azur evitan verse asociados públicamente con hallazgos de las *Logias Perdidas* de *Sólomon*. En el Imperio, únicamente los cargos más altos de **La Mano del Emperador** (al igual que la cúpula de **[[les-jaeger|Les Jaeger]]** en Azur) supervisan de cerca las excavaciones y avances arqueológicos sobre esos restos (*Gaïa Vol. I*, p. 284).
+Tanto la Emperatriz como los líderes de la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] evitan verse asociados públicamente con hallazgos de las *[[logias-perdidas|Logias Perdidas]]* de *[[solomon|Sólomon]]*. En el Imperio, únicamente los cargos más altos de **La Mano del Emperador** (al igual que la cúpula de **[[les-jaeger|Les Jaeger]]** en Azur) supervisan de cerca las excavaciones y avances arqueológicos sobre esos restos (*Gaïa Vol. I*, p. 284).
 :::

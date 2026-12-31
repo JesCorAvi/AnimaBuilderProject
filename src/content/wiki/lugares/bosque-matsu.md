@@ -27,4 +27,4 @@ lot: G7B
 
 El **Bosque Matsu** (*Bosque de los Pinos*) se alza cerca de la costa de [[phaion-eien-seimon|Phaion]] y abastece de madera y caza a [[markushias|Markushias]].
 
-La vieja creencia de que allí reposan varios kami llegados con los ejércitos de **Amaterasu** resulta cierta: **kitsunes** y espíritus menores vigilan un pequeño claro pétreo en el centro que sirve de descanso a verdaderos kami incapaces de alcanzar el *Ten Gati*. Los guardianes observan con inquietud el avance de la tala hacia las zonas sagradas, temiendo que perturbe el sueño de sus señores.
+La vieja creencia de que allí reposan varios kami llegados con los ejércitos de **[[amaterasu|Amaterasu]]** resulta cierta: **kitsunes** y espíritus menores vigilan un pequeño claro pétreo en el centro que sirve de descanso a verdaderos kami incapaces de alcanzar el *Ten Gati*. Los guardianes observan con inquietud el avance de la tala hacia las zonas sagradas, temiendo que perturbe el sueño de sus señores.

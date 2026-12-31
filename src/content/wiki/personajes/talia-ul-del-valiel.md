@@ -26,7 +26,7 @@ status: revisado
 lot: G6E
 ---
 
-**Talia Ul Del Valiel** (*Ilusionista Nv 4, ♀, Sylvain*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 206).
+**Talia Ul Del Valiel** (*Ilusionista Nv 4, ♀, [[cultura-sylvain|Sylvain]]*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 206).
 
 Talia Ul Del Valiel y dirá pertenecer a Réquiem, las fuerzas de investigación sobrenatural de Lucrecio.
 

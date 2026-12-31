@@ -26,7 +26,7 @@ status: revisado
 lot: G7D
 ---
 
-**La Ciudadela** es una colosal urbe fantasma que se extiende decenas de kilómetros bajo las rocas del **Paso de Hécate**. Aunque su nombre original se perdió hace siglos y la mayoría de los ocultistas la atribuye a los sylvain hundidos en la guerra contra los Dioses Primigenios, es en realidad la **ancestral capital de los Ebudan**, que milenios atrás surcaba los cielos hasta que su raza fue expulsada de ellos.
+**La Ciudadela** es una colosal urbe fantasma que se extiende decenas de kilómetros bajo las rocas del **[[hecate|Paso de Hécate]]**. Aunque su nombre original se perdió hace siglos y la mayoría de los ocultistas la atribuye a los sylvain hundidos en la guerra contra los Dioses Primigenios, es en realidad la **ancestral capital de los [[cultura-ebudan|Ebudan]]**, que milenios atrás surcaba los cielos hasta que su raza fue expulsada de ellos.
 
 ## Estado y peligros
 

@@ -86,7 +86,7 @@ Todo *Sanctum Sanctorum* posee tres rasgos automáticos: (1) paredes y suelos se
 | **Control del Poder Sobrenatural** | **`+20 ACT`** propio; brujos no autorizados sufren **`-30 ACT`** y **`-30` Zeón** en hechizos activos (se anulan si caen bajo su base; ignorable con `Gnosis ≥ propio + 10`) |
 | **Nexo de Recuperación** | **`Regeneración 8`** (o duplica hasta máx. `14`) y **quintuplica (`×5`)** la Regeneración Zeónica |
 | **Control del Espacio** | Teletransporta sin acumular dentro del Santuario (coste = Presencia en Zeón; no voluntarios resisten con **`RM 80`**) |
-| **Alto Archimago** | Otorga la esfera metamágica **Alta Magia** dentro del Santuario |
+| **Alto Archimago** | Otorga la esfera metamágica **[[alta-magia-rituales-y-grimorios|Alta Magia]]** dentro del Santuario |
 | **Área Mayor** | Dimensiones hasta una **pequeña ciudad o pueblo grande** |
 | **Perfección Física** | **`+2`** a `DES, FUE, AGI, CON` y `PER` |
 

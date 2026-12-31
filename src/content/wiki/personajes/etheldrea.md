@@ -27,4 +27,4 @@ status: revisado
 lot: G6A
 ---
 
-**Etheldrea**, *la Primera Bruja*, aparece referenciada en el trasfondo de Eurakia en *Gaïa Vol. II* (p. 82).
+**Etheldrea**, *la Primera Bruja*, aparece referenciada en el trasfondo de [[eurakia-y-los-interregnos|Eurakia]] en *Gaïa Vol. II* (p. 82).

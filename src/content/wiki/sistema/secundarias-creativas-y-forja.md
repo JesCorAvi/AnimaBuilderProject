@@ -87,6 +87,6 @@ La calidad final **nunca supera la calidad máxima del material** empleado:
 | **Iluminati** | `+80` | `+5` | No accesible |
 | **Acero Blanco de Shivath** | `-40` | `+10` | `B` |
 | **Elektra** *(negro + blanco)* | `+20` | `+10` | `A` |
-| **Madera de Ghestal** *(Duk'zarist)* | `-40` *(`+40` solo)* | `+10` | No accesible |
-| **Malebolgia** *(hueso de dragón)* | `+20` | `+15` | No accesible |
+| **[[los-illuminati|Madera de Ghestal]]** *([[cultura-dukzarist|Duk'zarist]])* | `-40` *(`+40` solo)* | `+10` | No accesible |
+| **[[tuwileh|Malebolgia]]** *(hueso de dragón)* | `+20` | `+15` | No accesible |
 | **Metal Estelar** | `+80` | `+15` | No accesible |

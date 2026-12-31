@@ -34,7 +34,7 @@ Durante más de siglo y medio la posee el noble **René Noir du Blanc**, de [[ga
 - **Absorción de Almas** *(Ritual)*: al introducirla en el corazón de una víctima recién asesinada, suma los **años de vida restantes** de esta y absorbe temporalmente sus **Niveles de Vía, Técnicas de Ki, Habilidades de Convocación y Don** (solo conserva los poderes de **una víctima a la vez**: la nueva reemplaza a la anterior).
 - **Marchitar:** el contacto con su piel exige **`RF` contra `Presencia del portador + 40`** (o `+40` adicional cerca del corazón) o sufrir **`-3` a atributos físicos** y **`-30` a toda acción** (recuperación: `10/hora`, `1 atributo/hora`).
 - **Semivida:** tras la **segunda víctima**, el portador pasa a ser similar a un no muerto (sin sufrir efectos exclusivos contra nigrománticos), gana acciones **Inhumanas** y **`+3` a `FUE` y `DES`** (máx. `15`).
-- **Potenciador** *(Noción de Uso 2)*: **`+1` a todas las acumulaciones de Ki** y **`+20` al `ACT`**.
+- **Potenciador** *([[fabula-analisis-y-nocion-de-uso|Noción de Uso]] 2)*: **`+1` a todas las acumulaciones de Ki** y **`+20` al `ACT`**.
 - **Adicción y Poder Superior:** la energía robada se consume **cada vez más deprisa**; cada nueva víctima debe igualar al menos la **Presencia de la anterior** o no otorgará vitalidad adicional (solo reemplazará poderes).
 
 Véase [[reliquias-maldiciones-y-complementos|Reliquias y Maldiciones]].

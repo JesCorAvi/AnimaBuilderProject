@@ -37,9 +37,9 @@ lot: E2C
 Más que un país unificado, **Nanwe** es una jungla meridional casi inexplorada que cubre más del **`90 %`** del territorio, bajo calor húmedo (`30–40 °C`) y una estación de lluvias torrenciales de `3` meses (*Gaïa Vol. I*, pp. 196–200). Bandera: pantera negra saltando sobre fondo verde. Las tribus viven del trueque, mientras las dos ciudades-estado costeras exportan gemas.
 
 * **Jungla de Nanwe:** selva de dosel impenetrable, ruinas de civilizaciones desconocidas, plantas carnívoras, insectos gigantes y dinosaurios. Su reflejo en [[cosmologia-y-la-vigilia|La Vigilia]] —*Njozi Iliyopotea* («Sueño Perdido»)— sufre lluvia eterna y alberga gigantescos depredadores.
-* **Montañas de Dahabu (*Montañas de Oro*):** posiblemente el mayor yacimiento de gemas de Gaïa (explotado desde *Almasi*), patrullado por panteras negras **Nya Leusi** (la misma especie que *Daaku*, el guardián de [[lucanor-giovanni|Lucanor]]). Único lugar donde aparece la **Sangre de Paloma** (gema de máxima *Presencia* bruta y valor monetario).
-* **Acantilado de Zarb Nobat:** pared de `~60 m` sobre arrecifes al este de Dahabu, considerada el fin del mundo por las tribus.
-* **Abismo de Dun'u Gualai (*pozo al infierno*):** sima de `>300 m` de diámetro y profundidad insondable; ocultistas especulan que encierra al *Aeon Apocalipsis* o a un *Durmiente* (*Filisnogos* o *Götterdämmerung*).
+* **Montañas de Dahabu (*[[montanas-de-dahabu|Montañas de Oro]]*):** posiblemente el mayor yacimiento de gemas de Gaïa (explotado desde *[[almasi|Almasi]]*), patrullado por panteras negras **Nya Leusi** (la misma especie que *Daaku*, el guardián de [[lucanor-giovanni|Lucanor]]). Único lugar donde aparece la **Sangre de Paloma** (gema de máxima *Presencia* bruta y valor monetario).
+* **Acantilado de [[acantilado-de-zarb-nobat|Zarb Nobat]]:** pared de `~60 m` sobre arrecifes al este de Dahabu, considerada el fin del mundo por las tribus.
+* **[[abismo-de-dunu-gualai|Abismo de Dun'u Gualai]] (*pozo al infierno*):** sima de `>300 m` de diámetro y profundidad insondable; ocultistas especulan que encierra al *Aeon Apocalipsis* o a un *Durmiente* (*Filisnogos* o *Götterdämmerung*).
 * **Cordillera de Nondo:** gris frontera septentrional con el Mar Cerrado donde habitan los *Sauda*. Esconde un templo sellado con un camino submarino considerado un **sello de nivel divino** por la [[orden-de-magus|Orden de Magus]].
 
 ## Las cinco tribus clave y cultura
@@ -62,14 +62,14 @@ Grabados antiguos sugieren una guerra remota liderada por los *Rakushian* contra
 
 * **[[magburaka|Magburaka]] *(`37.000+` hab.)*:** asentamiento más antiguo (acequias en barrios altos, plaga de monos tití, comercio de lujo con [[gabriel|Gabriel]]). Su antiguo príncipe-consejo (`2` nobles, `1` burgués, `1` cacique) proclamó la independencia.
 * **[[mabanu|Mabanu]] *(`24.000+` hab.)*:** puerto comercial erigido sobre ruinas costeras. Gobernada por **Hasad y Ofelia, duques de Harva**, descendientes de demonios devoradores que **solo devoran criminales convictos**, manteniendo el crimen al mínimo.
-* **Almasi *(`2.900+` hab.)*:** villa minera empalizada de Dahabu dependiente de Magburaka; hogar de **Norris Ulther** (`Novel Nv 4`), posiblemente el mejor tallador de gemas de Gaïa.
-* **Ciudadela de Sauda *(ruinas silenciosas)*:** rodeada de **lotos grises** (aroma aturdidor; ingerir su néctar borra la memoria y genera adicción) y vigilada desde fuera por decenas de *Adian*. En su pozo duerme **Yaldabaoth Veda** (*la niña de la nada*, hija de la *Portadora de la Nada*, encarnación de *Edamiel Beryl*, de piel alquitrán y pelo plateado, custodiada por `4` *Etrien Nosos*).
-* **Zarb Kiná *(`150+` hab.)*:** aldea de los *Kinai* construida sobre un antiguo asentamiento de *Devas*; sus *iznaya* (elementales oscuros atados) obedecen a los aldeanos. Su jefe **Zaadun («Fred»)** (`Sombra Nv 2`) habla latín. *Otras poblaciones:* Sirakoro.
+* **Almasi *(`2.900+` hab.)*:** villa minera empalizada de Dahabu dependiente de Magburaka; hogar de **[[norris-ulther|Norris Ulther]]** (`Novel Nv 4`), posiblemente el mejor tallador de gemas de Gaïa.
+* **[[ciudadela-de-sauda|Ciudadela de Sauda]] *(ruinas silenciosas)*:** rodeada de **lotos grises** (aroma aturdidor; ingerir su néctar borra la memoria y genera adicción) y vigilada desde fuera por decenas de *Adian*. En su pozo duerme **Yaldabaoth Veda** (*la niña de la nada*, hija de la *Portadora de la Nada*, encarnación de *[[edamiel|Edamiel]] Beryl*, de piel alquitrán y pelo plateado, custodiada por `4` *Etrien Nosos*).
+* **[[zarb-kina|Zarb Kiná]] *(`150+` hab.)*:** aldea de los *Kinai* construida sobre un antiguo asentamiento de *Devas*; sus *iznaya* (elementales oscuros atados) obedecen a los aldeanos. Su jefe **[[zaadun|Zaadun]] («Fred»)** (`Sombra Nv 2`) habla latín. *Otras poblaciones:* Sirakoro.
 
 :::callout{variant="aviso" title="Solo Director de Juego — Tramas de Nanwe"}
-• **El historiador y la nada:** el joven erudito de [[ilmora|Ilmora]] *Santos Shupronia* (`Novel Nv 3`) ignora portar sangre ligada a *Edamiel*; guiado por sueños hacia *Sauda* (y traicionado por su guía), **podría despertar a Yaldabaoth Veda**.
+• **El historiador y la nada:** el joven erudito de [[ilmora|Ilmora]] *[[santos-shupronia|Santos Shupronia]]* (`Novel Nv 3`) ignora portar sangre ligada a *Edamiel*; guiado por sueños hacia *Sauda* (y traicionado por su guía), **podría despertar a Yaldabaoth Veda**.
 
-• **La Bestia:** nobles de [[gabriel|Gabriel]] organizan `3` expediciones rivales en Mabanu para capturar vivo a un **tiranosaurio negro** (adorado como deidad por una tribu) y soltarlo como presa definitiva en el *Bosque l'Ark*.
+• **La Bestia:** nobles de [[gabriel|Gabriel]] organizan `3` expediciones rivales en Mabanu para capturar vivo a un **tiranosaurio negro** (adorado como deidad por una tribu) y soltarlo como presa definitiva en el *[[bosque-lark|Bosque l'Ark]]*.
 :::
 
 *Arquetipos (`Gaïa Vol. I`, p. 200):* **Indígena** (`Explorador Nv 1`, `PV 95`, `Trepar 60`, *Tabla Aborigen*). *Raíces culturales:* véase [[raices-culturales-y-economia|Raíces culturales y economía]] (*Pobre `1–20`, Indígena medio `21–60`, Ciudadano medio `61–85`, Burgués `86–100`*).

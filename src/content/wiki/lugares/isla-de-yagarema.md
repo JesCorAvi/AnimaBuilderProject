@@ -25,7 +25,7 @@ status: revisado
 lot: E6A5
 ---
 
-Según los mitos, la **Isla de Yagarema** (*la isla oscura*) se separó de Varja hace milenios cuando la *Kami Umetsuki* dio a luz a *Yagarema no Mikoto*, constituyendo su forma terrenal (*Gaïa Vol. I*, p. 227). Mientras el dios Insidioso estuvo activo impidió todo asentamiento de [[lannet|Lannet]] o [[shivat|Shivat]] mediante terremotos, vendavales y locura colectiva, hasta que la Máquina de Rah apagó su presencia.
+Según los mitos, la **Isla de Yagarema** (*la isla oscura*) se separó de Varja hace milenios cuando la *Kami Umetsuki* dio a luz a *Yagarema no Mikoto*, constituyendo su forma terrenal (*Gaïa Vol. I*, p. 227). Mientras el dios Insidioso estuvo activo impidió todo asentamiento de [[lannet|Lannet]] o [[shivat|Shivat]] mediante terremotos, vendavales y locura colectiva, hasta que la [[maquina-de-rah|Máquina de Rah]] apagó su presencia.
 
 ## Paisaje, signos recientes y regla especial
 

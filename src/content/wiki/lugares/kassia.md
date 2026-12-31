@@ -26,7 +26,7 @@ status: revisado
 lot: G7D
 ---
 
-**Kassia** es una fortaleza (**8.000+ habitantes**) erigida en [[kanon|Kanon]] por la **familia Vanderveer** en el año **653**, tras la primera guerra con [[lucrecio|Lucrecio]]. De tres torres y altas murallas sobre una meseta estratégica, pasó de alojar unos pocos cientos de soldados a ser reforzada apresuradamente con tropas de [[kanon|Kanon]] y del Señor de la Guerra al lindar ahora con la **Alianza Azur**.
+**Kassia** es una fortaleza (**8.000+ habitantes**) erigida en [[kanon|Kanon]] por la **familia Vanderveer** en el año **653**, tras la primera guerra con [[lucrecio|Lucrecio]]. De tres torres y altas murallas sobre una meseta estratégica, pasó de alojar unos pocos cientos de soldados a ser reforzada apresuradamente con tropas de [[kanon|Kanon]] y del Señor de la Guerra al lindar ahora con la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]**.
 
 ## Mando
 

@@ -24,7 +24,7 @@ status: revisado
 lot: E5D2
 ---
 
-**Kusanagi no Tsurugi**, *la espada del viento*, es el primero de los **Tres Tesoros Sagrados** regalados por los *Shizukana Sozosha* al Emperador Eterno **Amaterasu no Mikoto** (reunir los tres probaría ser su reencarnación y daría derecho al trono de [[lannet|Lannet]] y [[shivat|Shivat]]) (*Prometheus Exxet*, p. 107). Empleada para decapitar al Aeón Oscuro **Orochi** y sellar parte de su esencia, Amaterasu la selló al quedar contaminada; el sello se rompió recientemente y se cree portada por una **princesa fugitiva del clan Asakura** en el Viejo Continente.
+**Kusanagi no Tsurugi**, *la espada del viento*, es el primero de los **Tres Tesoros Sagrados** regalados por los *Shizukana Sozosha* al [[amaterasu|Emperador Eterno]] **Amaterasu no Mikoto** (reunir los tres probaría ser su reencarnación y daría derecho al trono de [[lannet|Lannet]] y [[shivat|Shivat]]) (*Prometheus Exxet*, p. 107). Empleada para decapitar al Aeón Oscuro **Orochi** y sellar parte de su esencia, Amaterasu la selló al quedar contaminada; el sello se rompió recientemente y se cree portada por una **princesa fugitiva del clan Asakura** en el Viejo Continente.
 
 ## Estadísticas de arma
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

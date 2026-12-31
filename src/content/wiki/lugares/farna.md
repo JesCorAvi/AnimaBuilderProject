@@ -32,7 +32,7 @@ lot: E5F1
 - **Feria anual:** congrega cada año a miles de visitantes extranjeros en torno a espectáculos y competiciones (desde concursos de tartas hasta carreras de caballos), generando enormes ingresos para el principado.
 
 ## Gobierno y facciones ocultas
-La ciudad está regida por el alcalde **Crystek Baltik** (*Explorador Nv 3, ♂*), quien reside junto al príncipe **Dorjan Kartarbak** (*Novel Nv 4, ♂*) en la **mansión de Nusa**, el mayor edificio de todo el principado.
+La ciudad está regida por el alcalde **[[crystek-baltik|Crystek Baltik]]** (*Explorador Nv 3, ♂*), quien reside junto al príncipe **[[dorjan-kartarbak|Dorjan Kartarbak]]** (*Novel Nv 4, ♂*) en la **mansión de Nusa**, el mayor edificio de todo el principado.
 
 :::callout{variant="aviso" title="Solo Director de Juego"}
 **Presencia de Samael:** Farna oculta una **fuerte concentración de miembros de [[samael|Samael]]**, completamente desconocida para los habitantes locales (*Gaïa Vol. I*, p. 56).

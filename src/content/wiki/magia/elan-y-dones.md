@@ -73,7 +73,7 @@ lot: C
 
 ## Mecánica de sincronización y Dones
 
-- **Dos potencias primordiales:** *C'iel* (Luz, representada por las **7 Beryls**: *Mikael, Uriel, Gabriel, Rafael, Azrael, Barakiel, Edamiel*) y *Gaira* (Oscuridad, representado por los **7 Shajads**: *Zemial, Jedah, Meseguis, Erebus, Abbadon, Eriol, Noah*). No exigen adoración explícita: se sincroniza actuando en consonancia con sus principios.
+- **Dos potencias primordiales:** *C'iel* (Luz, representada por las **7 Beryls**: *[[mikael|Mikael]], [[uriel|Uriel]], Gabriel, [[rafael|Rafael]], [[azrael|Azrael]], [[barakiel|Barakiel]], [[edamiel|Edamiel]]*) y *Gaira* (Oscuridad, representado por los **7 Shajads**: *[[zemial|Zemial]], [[jedah|Jedah]], [[meseguis|Meseguis]], [[erebus|Erebus]], [[abbadon|Abbadon]], [[eriol|Eriol]], Noah*). No exigen adoración explícita: se sincroniza actuando en consonancia con sus principios.
 - **Gasto sin pérdida:** los puntos invertidos en **Dones** siguen contando para tu total de Elan (`0–100`). Cada don exige un **Elan mínimo** y a veces otro don previo.
 - **Pérdida de Elan:** si tus actos reducen tu Elan y el total ya no cubre los Dones adquiridos, se disipan empezando por los de **mayor coste**.
 - **Múltiples deidades:** puedes acumular Elan de varias potencias (incluso Beryls y Shajads a la vez), pero superar `50` en una reduce el techo máximo permitido en las demás (*Tabla 83*).

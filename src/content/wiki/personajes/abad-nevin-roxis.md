@@ -28,6 +28,6 @@ lot: G6C
 
 **Abad Nevin Roxis** (*Ilusionista Nv 4, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 97).
 
-Abad Nevin Roxis pero cuando los miembros de Azathoth no están presentes, las instalaciones están dirigidas por el Maestro Margulis (Convocador Nv 7, ♂), que desea convertirse en uno de los señores de la Orden.
+Abad Nevin Roxis pero cuando los miembros de [[azathoth|Azathoth]] no están presentes, las instalaciones están dirigidas por el [[maestro-margulis|Maestro Margulis]] (Convocador Nv 7, ♂), que desea convertirse en uno de los señores de la Orden.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

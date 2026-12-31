@@ -25,7 +25,7 @@ status: revisado
 lot: E5F2
 ---
 
-**Yokai** (*Metrópolis, `189.000+` habitantes*) es una de las cuatro **ciudades de libre comercio**, sin sujeción a [[lannet|Lannet]] ni a [[shivat|Shivat]] (*Gaïa Vol. I*, p. 238). Encajada en una ensenada occidental de la **Cordillera de Sen Monogatari**, solo es accesible por mar o por arduos pasos de montaña.
+**Yokai** (*Metrópolis, `189.000+` habitantes*) es una de las cuatro **ciudades de libre comercio**, sin sujeción a [[lannet|Lannet]] ni a [[shivat|Shivat]] (*Gaïa Vol. I*, p. 238). Encajada en una ensenada occidental de la **[[cordillera-de-sen-monogatari|Cordillera de Sen Monogatari]]**, solo es accesible por mar o por arduos pasos de montaña.
 
 ## Urbanismo y población
 - **Mezcla y dos niveles:** combina estilos lannetense y shivatense sin predominio claro, dividida en **ciudad baja** (costa) y **ciudad alta** (meseta a unos `100 m` sobre el mar), enlazadas por grandes escaleras excavadas en la roca.
@@ -37,8 +37,8 @@ Apodada **«la ciudad de los fantasmas»**, Yokai reposa sobre una enorme fisura
 ## El Consejo de Gobierno
 | Miembro | Perfil | Representación |
 | --- | --- | --- |
-| **Daisuke Kurokami** | *Guerrero acróbata Nv 6, ♂* (exiliado del clan Kurokami por nexos yakuza) | Familias criminales |
-| **Mei Lin Fu**, *«La Flor»* | *Novel Nv 4, ♀* | Gremio de comerciantes |
+| **[[daisuke-kurokami|Daisuke Kurokami]]** | *Guerrero acróbata Nv 6, ♂* (exiliado del clan Kurokami por nexos yakuza) | Familias criminales |
+| **[[mei-lin-fu|Mei Lin Fu]]**, *«La Flor»* | *Novel Nv 4, ♀* | Gremio de comerciantes |
 | **Kai** | *Hechicero Nv 8, ¿♂/♀?* (enmascarado) | Consejero espiritual |
 | **Yami** *(oculto)* | Poderoso espíritu | **«La mitad oscura»** (cuarto miembro no visible) |
 

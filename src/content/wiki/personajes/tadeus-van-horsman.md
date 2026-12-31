@@ -40,4 +40,4 @@ lot: E4B2
 ## Familia, dilemas y relaciones
 
 - **Hijos adoptivos:** hombre amante de la familia, adoptó a **[[exodo-van-horsman|Éxodo Van Horsman]]** desde niño y a **Donoban** siendo ya casi adulto. Ambos desaparecieron durante la Ruptura y su destino constituye hoy su mayor angustia (*Gaïa Vol. I*, pp. 62, 269).
-- **Gobierno y *Alianza Azur*:** a pesar de su avanzada edad, encabeza la mayor fuerza militar de Gaïa y actúa como consejero cercano de Elisabetta. Le preocupa su negativa a atacar la *Alianza Azur* (aunque él mismo no desea más matanzas) y le desesperan sus escapadas secretas bajo el alias de *Anna Never* (*Gaïa Vol. I*, pp. 45, 62).
+- **Gobierno y *[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]*:** a pesar de su avanzada edad, encabeza la mayor fuerza militar de Gaïa y actúa como consejero cercano de Elisabetta. Le preocupa su negativa a atacar la *Alianza Azur* (aunque él mismo no desea más matanzas) y le desesperan sus escapadas secretas bajo el alias de *Anna Never* (*Gaïa Vol. I*, pp. 45, 62).

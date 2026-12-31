@@ -32,10 +32,10 @@ status: revisado
 lot: E6B3
 ---
 
-**Remy Miyuki** (*Ladrón Nv 6, ♀, Daimah*) es la **Arconte de [[samael|Samael]]** en *Bastionblanco* ([[argos|Argos]]) (*Gaïa Vol. I*, p. 172), citada también entre los principales agentes destacados de la organización en *El Círculo de Bardos* (L4195).
+**Remy Miyuki** (*Ladrón Nv 6, ♀, [[cultura-daimah|Daimah]]*) es la **Arconte de [[samael|Samael]]** en *[[bastionblanco|Bastionblanco]]* ([[argos|Argos]]) (*Gaïa Vol. I*, p. 172), citada también entre los principales agentes destacados de la organización en *El Círculo de Bardos* (L4195).
 
 ## Doble vida en Bastionblanco
 
-En apariencia es una simple criada en la casa del duque *Sergio de Garragrís* (*Explorador Nv 2, ♂*, apodado «el Lince»), un hombre canoso y austero entregado por entero a su labor que ni ha buscado esposa. Sin que el duque sospeche su verdadera naturaleza ni cargo en Samael, Remy lleva **muchos años perdidamente enamorada de él** (*Gaïa Vol. I*, p. 172).
+En apariencia es una simple criada en la casa del duque *[[sergio-de-garragris|Sergio de Garragrís]]* (*Explorador Nv 2, ♂*, apodado «el Lince»), un hombre canoso y austero entregado por entero a su labor que ni ha buscado esposa. Sin que el duque sospeche su verdadera naturaleza ni cargo en Samael, Remy lleva **muchos años perdidamente enamorada de él** (*Gaïa Vol. I*, p. 172).
 
 Consulta [[samael|Samael]] y [[argos|Argos]].

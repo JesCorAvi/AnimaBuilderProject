@@ -24,7 +24,7 @@ status: revisado
 lot: E5D2
 ---
 
-**Yata no Kagami**, *el espejo de la verdad*, fue el Tesoro Sagrado heredado por [[shivat|Shivat]] tras Amaterasu (*Prometheus Exxet*, pp. 107–108). Pequeño espejo de plata adornado con una media luna, fue robado del Palacio Dorado hace siglos; se sospecha que sigue oculto en la ciudad de [[yokai|Yokai]].
+**Yata no Kagami**, *el espejo de la verdad*, fue el Tesoro Sagrado heredado por [[shivat|Shivat]] tras [[amaterasu|Amaterasu]] (*Prometheus Exxet*, pp. 107–108). Pequeño espejo de plata adornado con una media luna, fue robado del [[shan-lu|Palacio Dorado]] hace siglos; se sospecha que sigue oculto en la ciudad de [[yokai|Yokai]].
 
 ## Propiedades y reglas
 - **Nivel de Poder:** `4` · **Fábula:** `80 / 180 / 320`.

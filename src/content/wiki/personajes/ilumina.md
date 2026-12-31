@@ -63,7 +63,7 @@ lot: E1C
 
 ## El pecado en la Era del Caos
 
-Durante la *Era del Caos*, cuando Beryls y Shajads limitaron su intervención directa mediante prerrogativas pactadas entre *C'iel* y *Gaira*, **Ilumina** sirvió como enviada de [[noah|Noah]] mientras **Araxiel** actuaba como agente de [[azrael|Azrael]] (*Dramatis Personae Vol. II*, p. 12). Ambos se profesaron un odio y respeto mutuos durante milenios sin haberse visto jamás, hasta que recibieron la misión excepcional de cooperar para impedir el despertar de la quinta encarnación de [[zemial|Zemial]].
+Durante la *[[historia-y-cronologia-de-gaia|Era del Caos]]*, cuando Beryls y Shajads limitaron su intervención directa mediante prerrogativas pactadas entre *C'iel* y *Gaira*, **Ilumina** sirvió como enviada de [[noah|Noah]] mientras **Araxiel** actuaba como agente de [[azrael|Azrael]] (*Dramatis Personae Vol. II*, p. 12). Ambos se profesaron un odio y respeto mutuos durante milenios sin haberse visto jamás, hasta que recibieron la misión excepcional de cooperar para impedir el despertar de la quinta encarnación de [[zemial|Zemial]].
 
 En el combate final contra el *Portador de Catástrofes*, Ilumina cayó gravemente herida y Araxiel se interpuso recibiendo el golpe letal destinado a ella, permitiéndole destruir al engendro. Con su rival moribundo e indefenso a sus pies, Ilumina fue incapaz de cumplir la orden de ejecutarlo: durante la campaña se habían enamorado. Esa noche fundieron sus esencias —quedando ella impregnada de oscuridad y él de luz— y juraron reencontrarse.
 
@@ -71,7 +71,7 @@ En el combate final contra el *Portador de Catástrofes*, Ilumina cayó gravemen
 
 ## Fundación de Deimos y apariencia
 
-Al comprender que solo **mortales** podían cruzar el sello de la prisión, aguardó a la activación de la Máquina de Rah y adoptó identidad humana para cofundar la ciudad de libre comercio de **[[deimos|Deimos]]** justo sobre la cárcel de Araxiel (*DP2*, p. 12; *Gaïa Vol. I*, p. 154). Desde allí reúne campeones —notablemente mediante el *Torneo de los Señores de la Lucha*— y cultiva contactos en el submundo sobrenatural para rescatar a su amado.
+Al comprender que solo **mortales** podían cruzar el sello de la prisión, aguardó a la activación de la [[maquina-de-rah|Máquina de Rah]] y adoptó identidad humana para cofundar la ciudad de libre comercio de **[[deimos|Deimos]]** justo sobre la cárcel de Araxiel (*DP2*, p. 12; *Gaïa Vol. I*, p. 154). Desde allí reúne campeones —notablemente mediante el *Torneo de los Señores de la Lucha*— y cultiva contactos en el submundo sobrenatural para rescatar a su amado.
 
 Su apariencia humana es la de una mujer hermosa y delicada de largo cabello blanco, con un tatuaje en forma de lágrima bajo el ojo derecho que sustituye el llanto que le fue negado. Sus alas negras y su guadaña sombría revelan su verdadera condición. El sufrimiento incesante la ha vuelto oscura y maquiavélica, dispuesta a sacrificar a quien haga falta por liberar a Araxiel.
 
@@ -83,11 +83,11 @@ Pese a su porte altivo, su experiencia milenaria como general la hace **extremad
 
 Como una de las *Elhaym* más antiguas (con esencia oscura añadida), supera ampliamente a cualquier *Doncella de Luz* común (*DP2*, pp. 12–13):
 
-* **Ashiron, Filo de Luz Oscura:** extensión de su propia esencia (materializable a voluntad). Guadaña de guerra de **calidad `+15`** capaz de dañar energía, elemental **dual de Luz y Oscuridad** (aplica siempre el elemento más dañino al blanco) y suma **`+15` a su Proyección Mágica** (`PM 240` of. / `260` def.).
+* **Ashiron, Filo de Luz Oscura:** extensión de su propia esencia (materializable a voluntad). Guadaña de guerra de **calidad `+15`** capaz de dañar energía, elemental **dual de Luz y Oscuridad** (aplica siempre el elemento más dañino al blanco) y suma **`+15` a su [[lanzamiento-y-proyeccion-magica|Proyección Mágica]]** (`PM 240` of. / `260` def.).
 * **Elemental dual y Forma elemental dual:** obtiene los beneficios de ambos elementos sin ninguna debilidad (recibe **mitad de daño** de ataques de *Luz* y de *Oscuridad*). Puede volverse inmaterial incluso sin fuente de luz directa, aunque entonces emite un tenue resplandor oscuro y las armas de *Luz* le dañan normalmente.
 * **Alas negras:** vuelo tipo **`12`** (bonos tácticos por vuelo no incluidos en su ficha base).
 * **Vinculación Oscura:** la existencia de Araxiel estabiliza sus energías opuestas. Si él muriera, Ilumina entraría en una sobrecarga fatal durante unas pocas horas: **`+40` a toda acción, `+25 ACT` y `+1.500 Zeón`** adicionales; al agotarse el lapso, probablemente moriría entre terribles sufrimientos (o sobreviviría reteniendo ese poder permanentemente).
-* **[[elan-y-dones|Elan]] oscuro y luminoso:** **`20` Meseguis** y **`20` Gabriel**.
+* **[[elan-y-dones|Elan]] oscuro y luminoso:** **`20` [[meseguis|Meseguis]]** y **`20` Gabriel**.
 * **Magia:** `90 Luz` / `90 Oscuridad` (`ACT 140` en ambas, `120` otras; `1.745 Zeón`).
 
 ## Arsenal habitual
@@ -105,10 +105,10 @@ En el interior de la prisión aguarda una «máquina de guerra» de Noah —un c
 ## Notas curiosas
 
 * Tiene una risa característica (*«Ohohohohoho»*).
-* Aunque ama obsesivamente a Araxiel, ha desarrollado un afecto genuino hacia *Halion* y desea que no sufra daño.
+* Aunque ama obsesivamente a Araxiel, ha desarrollado un afecto genuino hacia *[[halion-soulbringer|Halion]]* y desea que no sufra daño.
 * Muestra una sorprendente **ternura protectora hacia los niños**: mantiene **dos orfanatos** en Deimos y en cierta ocasión mató cruelmente a un asesino de niños sin contemplar siquiera aprovecharlo.
 * Bebe vino en cantidades que harían alcohólico a un humano (a duras penas logra ponerse algo alegre).
-* Tiene por criada-espía a **Y'dalia'nt («Yda»)**, una niña *D'Anjayni* vestida de uniforme negro y delantal que la venera como a una diosa tras ser salvada de la Inquisición (*CB*, 24/07/2020).
+* Tiene por criada-espía a **Y'dalia'nt («Yda»)**, una niña *[[cultura-danjayni|D'Anjayni]]* vestida de uniforme negro y delantal que la venera como a una diosa tras ser salvada de la Inquisición (*CB*, 24/07/2020).
 * Trafica con **obras de arte robadas** para financiar parte de sus gastos.
 * Mantiene contactos vagos con *Warlock*, *Deimos* y [[malekith|Malekith]], además de tratos estrechos con la familia *Steiner* de [[sol-negro|Sol Negro]] (que ignora su naturaleza).
 * Fue cercana a [[etheldrea|Etheldrea]] en el pasado, pero cortó la relación cuando la Primera Bruja se negó a bajar a la prisión de Araxiel.

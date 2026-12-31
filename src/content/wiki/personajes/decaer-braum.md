@@ -28,6 +28,6 @@ lot: G6B
 
 **Decaer Braum** (*Novel Nv 2, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 43).
 
-Decaer Braum que pasa la mayor parte de su tiempo componiendo poesías. En la ciudad también se reúnen a veces «buscadores de tesoros» que pretenden sacar provecho de las ruinas de Sólomon que hay en el bosque, pero es…
+Decaer Braum que pasa la mayor parte de su tiempo componiendo poesías. En la ciudad también se reúnen a veces «buscadores de tesoros» que pretenden sacar provecho de las ruinas de [[solomon|Sólomon]] que hay en el bosque, pero es…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

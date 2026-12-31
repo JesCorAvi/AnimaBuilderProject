@@ -64,7 +64,7 @@ Req.: `HA 220+`, *Uso de la energía necesaria*, *Zen*, `POD 11+`. Acción activ
 
 ### Agnitum: Ojo Absoluto (30 PD / 30 CM, p. 085)
 
-Req.: `HA 180+`, *Erudición*, `PER 11+`. `3 Ki` en **1 proyectil por turno** (lanzado o disparado). Concede **`+20 HA`**, ignora **cobertura** y alcanza objetivos fuera de línea visual dentro del alcance (p. ej. tras una esquina), sin revelar posición si ataca oculto. A cambio sufre **`-20 HD`** y **`-40` a controles de Percepción** ese turno. Combinable con Técnicas y otros Magnus.
+Req.: `HA 180+`, *Erudición*, `PER 11+`. `3 Ki` en **1 proyectil por turno** (lanzado o disparado). Concede **`+20 HA`**, ignora **cobertura** y alcanza objetivos fuera de línea visual dentro del alcance (p. ej. tras una esquina), sin revelar posición si ataca oculto. A cambio sufre **`-20 HD`** y **`-40` a controles de Percepción** ese turno. Combinable con Técnicas y otros [[iglesia-de-abel|Magnus]].
 
 ### Caos Meister: Control del Caos (80 PD / 100 CM, pp. 085–086)
 
@@ -87,7 +87,7 @@ Req.: `HA 200+`, *Extensión del aura al arma*. Declara de **`1` a `5` asaltos**
 
 ### Infinium: Fluctuación del Espacio (40 PD / 40 CM, p. 088)
 
-Req.: `HA 200+`, *Inhumanidad*, `AGI 11+`. Acción pasiva ligada a un ataque (`2 Ki`, 1/asalto, desplazamiento máx. **`¼ Mov`**). Intenta situarse en **Flanco o Espalda**; el rival tira *Advertir* según la **Tabla 22** (si renuncia a su acción y lleva la Iniciativa, usa *Buscar* 2 grados más fácil). Si la `AGI` del usuario es menor que la del rival, este suma **`+80` a *Advertir***.
+Req.: `HA 200+`, *Inhumanidad*, `AGI 11+`. Acción pasiva ligada a un ataque (`2 Ki`, 1/asalto, desplazamiento máx. **`¼ Mov`**). Intenta situarse en **Flanco o Espalda**; el rival tira *Advertir* según la **Tabla 22** (si renuncia a su acción y lleva la [[iniciativa|Iniciativa]], usa *Buscar* 2 grados más fácil). Si la `AGI` del usuario es menor que la del rival, este suma **`+80` a *Advertir***.
 
 ### Matrix: División Existencial (50 PD / 50 CM, p. 088)
 

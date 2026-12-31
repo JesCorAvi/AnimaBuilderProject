@@ -34,6 +34,6 @@ Se levanta dentro de un **volcán extinto hace más de mil años**: su base repo
 
 ## Papel estratégico y mando
 
-Antes de la creación de la **Alianza Azur** (véase [[arbitros-de-azur|Árbitros de Azur]]) pertenecía al Señor de la Guerra de [[togarini|Togarini]]. Su protección natural y su proximidad a [[sepher|Sepher]] la han convertido en el principal baluarte de la Alianza, reforzado con tropas enviadas tanto por [[bellafonte|Bellafonte]] como por [[remo|Remo]]; sus patrullas han tenido ya diversos roces con soldados imperiales de Sepher.
+Antes de la creación de la **[[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]** (véase [[arbitros-de-azur|Árbitros de Azur]]) pertenecía al Señor de la Guerra de [[togarini|Togarini]]. Su protección natural y su proximidad a [[sepher|Sepher]] la han convertido en el principal baluarte de la Alianza, reforzado con tropas enviadas tanto por [[bellafonte|Bellafonte]] como por [[remo|Remo]]; sus patrullas han tenido ya diversos roces con soldados imperiales de Sepher.
 
 Coordina sus ejércitos el Árbitro [[balthassar|Balthassar]] (*Guerrero convocador Nv 10, ♂*), quien además conduce en los niveles subterráneos numerosos experimentos místicos destinados a crear una pequeña hueste de seres sobrenaturales al servicio de la Alianza.

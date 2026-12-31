@@ -25,7 +25,7 @@ status: revisado
 lot: E6A3
 ---
 
-**Huan Zhou** (*Metrópolis, `315.000+` habitantes*) es el principal puerto comercial de [[shivat|Shivat]] (quizá salvo [[yokai|Yokai]]) y rival directo del puerto lannetense de *Setsu* en el tráfico con el Viejo Continente (*Gaïa Vol. I*, p. 237). Es la urbe shivatense con más extranjeros y mansiones de influencia gabrielense.
+**Huan Zhou** (*Metrópolis, `315.000+` habitantes*) es el principal puerto comercial de [[shivat|Shivat]] (quizá salvo [[yokai|Yokai]]) y rival directo del puerto lannetense de *[[setsu|Setsu]]* en el tráfico con el Viejo Continente (*Gaïa Vol. I*, p. 237). Es la urbe shivatense con más extranjeros y mansiones de influencia gabrielense.
 
 ## Escuelas marciales y gobierno
 

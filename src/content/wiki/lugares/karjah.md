@@ -35,6 +35,6 @@ lot: E6A2
 
 ## Lucha oculta
 
-Tanto **[[orden-de-yehudah|la Orden de Yehudah]]** como **[[samael|Samael]]** mantienen gran presencia en la capital y llevan tiempo enfrentándose movidas únicamente por odio mutuo. El sumo maestre de Yehudah en el país, **Nouh ab Zaiah** (*Guerrero conjurador Nv 7, ♂*), se presenta abiertamente como hechicero (ocultando su afiliación) y asesora al Gran Sultán, quien desconfía de él pero aprovecha la utilidad de sus saberes.
+Tanto **[[orden-de-yehudah|la Orden de Yehudah]]** como **[[samael|Samael]]** mantienen gran presencia en la capital y llevan tiempo enfrentándose movidas únicamente por odio mutuo. El sumo maestre de Yehudah en el país, **Nouh ab [[zaiah|Zaiah]]** (*Guerrero conjurador Nv 7, ♂*), se presenta abiertamente como hechicero (ocultando su afiliación) y asesora al Gran Sultán, quien desconfía de él pero aprovecha la utilidad de sus saberes.
 
 Consulta [[kushistan|Kushistán]] y [[sultan-omar-ben-sharif|Sultán Omar Ben Sharif]].

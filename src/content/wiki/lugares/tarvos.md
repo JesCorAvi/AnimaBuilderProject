@@ -28,7 +28,7 @@ lot: E5F2
 **Tarvos** (*Ciudad, `6.000+` habitantes*) es el puerto principal de la isla homónima, anexionada a [[el-dominio|El Dominio]] por edicto imperial en el año **`411`** (*Gaïa Vol. I*, pp. 163, 165).
 
 ## Geografía y papel estratégico
-- **Despensa de la teocracia:** a diferencia de la árida *Narses*, la isla de Tarvos rebosa vegetación y bosques gracias a una barrera montañosa en su costa oeste que frena los vientos marinos. El puerto reúne toda la producción agrícola de las aldeas isleñas y la envía a **La Fe**.
+- **Despensa de la teocracia:** a diferencia de la árida *Narses*, la isla de Tarvos rebosa vegetación y bosques gracias a una barrera montañosa en su costa oeste que frena los vientos marinos. El puerto reúne toda la producción agrícola de las aldeas isleñas y la envía a **[[la-fe|La Fe]]**.
 - **Dependencia crítica:** sin los cargamentos de Tarvos, **[[albidion|Albídion]] tendría serios problemas para sobrevivir más de `3–4` meses**.
 
 ## Sociedad

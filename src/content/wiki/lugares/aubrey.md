@@ -29,7 +29,7 @@ lot: E6A3
 
 ## Arquitectura, economía y ley marcial
 
-- **Raíces de *Sólomon*:** antiguo bastión militar imperial derrumbado de la noche a la mañana junto con el resto de Sólomon y reconstruido después por tribus nómadas. Solo su barrio central conserva rasgos antiguos; el resto exhibe arquitectura gótica oscura. Su prestigiosa siderurgia fabrica lujosas armaduras labradas, aunque el cierre fronterizo con Abel ha golpeado su economía.
-- **Interés secreto de [[matthew-gaul|Matthew Gaul]]:** pese a no ser una plaza estratégica de primera línea, Gaul ha impuesto allí la **ley marcial**, concentrado tropas e invertido grandes sumas en infraestructuras. El verdadero motivo es que el subsuelo oculta **tecnología y *Logias Perdidas* de Sólomon** capaces de inclinar la balanza de poder.
+- **Raíces de *[[solomon|Sólomon]]*:** antiguo bastión militar imperial derrumbado de la noche a la mañana junto con el resto de Sólomon y reconstruido después por tribus nómadas. Solo su barrio central conserva rasgos antiguos; el resto exhibe arquitectura gótica oscura. Su prestigiosa siderurgia fabrica lujosas armaduras labradas, aunque el cierre fronterizo con Abel ha golpeado su economía.
+- **Interés secreto de [[matthew-gaul|Matthew Gaul]]:** pese a no ser una plaza estratégica de primera línea, Gaul ha impuesto allí la **ley marcial**, concentrado tropas e invertido grandes sumas en infraestructuras. El verdadero motivo es que el subsuelo oculta **tecnología y *[[logias-perdidas|Logias Perdidas]]* de Sólomon** capaces de inclinar la balanza de poder.
 
 Consulta [[togarini|Togarini]] y [[matthew-gaul|Matthew Gaul]].

@@ -72,7 +72,7 @@ lot: E1B
 
 ## Identidad y rasgos personales
 
-**Nérelas Ul Del Sylvanus** (*«hijo de la familia Sylvanus»* según la nomenclatura Sylvain de *Gaïa Vol. II*, p. 183), llamado **El Príncipe Caído**, *Heredero de Ruinas* y *Soberano de los Traicionados*, nació en **[[sylvania|Sylvania]]**, tiene **254 años**, etnia **Sylvain**, mide **`1,82 m`** y pesa **`68 kg`** (*Dramatis Personae*, p. 17). Su afición es **leer**; lo que más aprecia sigue siendo su hermana gemela **[[sylvia-ul-del-sylvanus|Sylvia]]** y lo que más detesta es **la humanidad**.
+**Nérelas Ul Del Sylvanus** (*«hijo de la familia Sylvanus»* según la nomenclatura [[cultura-sylvain|Sylvain]] de *Gaïa Vol. II*, p. 183), llamado **El [[principe-caido|Príncipe Caído]]**, *Heredero de Ruinas* y *Soberano de los Traicionados*, nació en **[[sylvania|Sylvania]]**, tiene **254 años**, etnia **Sylvain**, mide **`1,82 m`** y pesa **`68 kg`** (*Dramatis Personae*, p. 17). Su afición es **leer**; lo que más aprecia sigue siendo su hermana gemela **[[sylvia-ul-del-sylvanus|Sylvia]]** y lo que más detesta es **la humanidad**.
 
 ## Biografía por etapas
 
@@ -86,14 +86,14 @@ Cuando dos intrusos de poder divino (una mujer de largo cabello negro —*Eljare
 
 La fatídica noche en que **[[imperium|Imperium]]** intervino y Sylvia desconectó las defensas de la ciudad, cayó la capital que ni *Rah* ni *Ghestalt Noah Orbatos* habían podido tomar (*Gaïa Vol. I*, p. 274; *DP*, p. 17). Nérelas sobrevivió junto a unos cientos de Sylvain (sin recordar con exactitud cómo), erigiéndose en líder de **Los Perdidos**, un grupo de élite y civiles supervivientes entregados por completo a él. Entre ellos destacan (*Gaïa Vol. I*, p. 274; *El Círculo de Bardos*):
 
-* **Crystal Ul Del Shainan** (*Convocador Nv 10*, capaz de vislumbrar fragmentos del futuro): ama en silencio a Nérelas desde niña y coordina *Los Perdidos* como su lugarteniente.
-* **Los cuatro «Reyes Celestiales»** (*El Círculo de Bardos*): **Viselis Ul Del Evenel** (niño Sylvain prodigio de magia de Aire e Ilusión), **Adiriel Ul Del Savalus** (antiguo general con máscara de plata y espada bastarda, movido por orgullo racial), **Sheena** (asesina con katars ligada secretamente a *Meseguis*, ignorado por Nérelas) y **Afkiel Ul Del Kalios** (Warlock de Fuego enamorado en secreto de Nérelas, portador de una lanza ligada a *Barakiel*).
+* **[[crystal-ul-del-shainan|Crystal Ul Del Shainan]]** (*Convocador Nv 10*, capaz de vislumbrar fragmentos del futuro): ama en silencio a Nérelas desde niña y coordina *Los Perdidos* como su lugarteniente.
+* **Los cuatro «Reyes Celestiales»** (*El Círculo de Bardos*): **Viselis Ul Del Evenel** (niño Sylvain prodigio de magia de Aire e Ilusión), **Adiriel Ul Del Savalus** (antiguo general con máscara de plata y espada bastarda, movido por orgullo racial), **Sheena** (asesina con katars ligada secretamente a *[[meseguis|Meseguis]]*, ignorado por Nérelas) y **Afkiel Ul Del Kalios** (Warlock de Fuego enamorado en secreto de Nérelas, portador de una lanza ligada a *[[barakiel|Barakiel]]*).
 
 Además, junto a *Los Perdidos*, Nérelas trasladó el cadáver de *Taumiel* y la armadura **[[zabiel|Zabiel]]** a un mausoleo secreto (*Prometheus Exxet*, p. 89).
 
 ### Búsqueda de El Ojo de Dios y pacto con Kagami
 
-Armado con los saberes de los *Días del Despertar*, localizó **El Ojo de Dios** en las profundidades de **[[bekent|Bekent]]**. Al carecer de acceso y de fuente energética suficiente sin alertar a los poderes en la sombra, se alió con el agente renegado de *Jürgand* **[[kagami|Kagami]]**, sabiendo perfectamente que ambos planean traicionarse en cuanto obtengan lo que buscan (*DP*, p. 17; *Gaïa Vol. II*, pp. 177–178). Su meta es emplear *El Ojo* para reducir a cenizas la civilización humana aunque *Imperium* acabe deteniéndolo horas después.
+Armado con los saberes de los *Días del Despertar*, localizó **[[el-ojo-de-dios|El Ojo de Dios]]** en las profundidades de **[[bekent|Bekent]]**. Al carecer de acceso y de fuente energética suficiente sin alertar a los poderes en la sombra, se alió con el agente renegado de *Jürgand* **[[kagami|Kagami]]**, sabiendo perfectamente que ambos planean traicionarse en cuanto obtengan lo que buscan (*DP*, p. 17; *Gaïa Vol. II*, pp. 177–178). Su meta es emplear *El Ojo* para reducir a cenizas la civilización humana aunque *Imperium* acabe deteniéndolo horas después.
 
 Los *Ángeles Caídos* de **[[samael|Samael]]** llevan años intentando reclutarlo en una posición privilegiada, pero los rechaza siempre (*DP*, p. 17).
 

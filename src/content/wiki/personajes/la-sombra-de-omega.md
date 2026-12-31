@@ -38,7 +38,7 @@ lot: G1B
 ## Manifestaciones y conducta
 
 - **Historia:** se ha manifestado **dos veces** desde el nacimiento de Omega (una de ellas décadas después de la activación de *Upnapistim*). Tras **[[la-ruptura-de-los-cielos|la Ruptura de los Cielos]]**, parece prepararse para volver a proyectarse en busca de una «llave» capaz de abrir su prisión (*LQC*, p. 120).
-- **Psicología:** a diferencia de su forma desatada, *La Sombra* es sumamente **calculador y prudente**, consciente de que no es imparable. Se comporta como una divinidad seductora que susurra promesas vanas para manipular mortales como títeres, pese a sufrir brotes de locura e ira aniquiladora.
+- **Psicología:** a diferencia de su forma desatada, *[[cultura-danjayni|La Sombra]]* es sumamente **calculador y prudente**, consciente de que no es imparable. Se comporta como una divinidad seductora que susurra promesas vanas para manipular mortales como títeres, pese a sufrir brotes de locura e ira aniquiladora.
 - **Percepción religiosa:** sin relación alguna con demonios (incluso los seres infernales lo temen), la [[iglesia-de-abel|Iglesia de Abel]] y la [[la-inquisicion|Inquisición]] interpretan sus apariciones como encarnaciones de «El Diablo» buscando desatar el Apocalipsis (*LQC*, p. 122).
 - **Limitación de arma:** *La Sombra* **no puede esgrimir la verdadera *Lanza de Longinus***, sino solo una proyección ilusoria/parcial de esta.
 

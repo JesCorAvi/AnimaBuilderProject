@@ -45,7 +45,7 @@ lot: R10
 - **Recargo por Faceta:** concentrar poderes de la misma Faceta encarece su distribución energética. Si un objeto reúne más de una habilidad de la misma Faceta, **todos** los poderes de esa Faceta suman **`+10 PP` por cada poder adicional**. *Ejemplo oficial:* tres poderes ofensivos de `30 / 25 / 50 PP` suben `+20` cada uno hasta **`50 / 45 / 70 PP`**.
 - **Debilidades:** siempre ligadas a un poder concreto (admiten varias por poder), descuentan PP pero **nunca pueden bajar el coste por debajo de la mitad (`½`) del valor original** (ej.: `60 PP` con `-15` y `-25` queda en `30 PP`, no `20`).
 - **Extinguible:** reduce a la **mitad** el coste en PP del poder a cambio de degradarse: **`-1 PP/día`** en uso continuo (cesa al llegar a `0`) o **`-5 PP` por cada activación**. El Zeón en bruto usado como materia prima siempre impone *Extinguible* sin rebaja adicional.
-- **Cargas de Energía (`Tabla 10`):** rebaja **`-30 PP`** por poder afectado y exige verter una única clase de energía (fija por artefacto: Zeón, Ki, CV o PV) para operar **5 asaltos** tomando como referencia el poder de **mayor nivel**. En seres con Acumulación de Daño, el coste en PV se multiplica por su múltiplo y se recupera como daño de sacrificio.
+- **Cargas de Energía (`Tabla 10`):** rebaja **`-30 PP`** por poder afectado y exige verter una única clase de energía (fija por artefacto: Zeón, Ki, CV o PV) para operar **5 asaltos** tomando como referencia el poder de **mayor nivel**. En seres con [[acumulacion-de-dano|Acumulación de Daño]], el coste en PV se multiplica por su múltiplo y se recupera como daño de sacrificio.
 
 ### Debilidades comunes por poder (Prometheus Exxet, pp. 20–32)
 

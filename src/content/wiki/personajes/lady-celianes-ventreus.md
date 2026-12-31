@@ -28,6 +28,6 @@ lot: G6F
 
 **Lady Celianes Ventreus** (*Paladín Nv 6, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 100).
 
-Dafne y señora de las rosas, es la reina suprema de la isla. Elegida por el Dragón y entrenada por su madre para ser la dirigente que se esperaba de ella, es una mujer inteligente, genial en la política y…
+[[dafne|Dafne]] y señora de las rosas, es la reina suprema de la isla. Elegida por el Dragón y entrenada por su madre para ser la dirigente que se esperaba de ella, es una mujer inteligente, genial en la política y…
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

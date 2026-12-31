@@ -29,7 +29,7 @@ El **Dedo de Hierro** (*Fortaleza, `33.000+` habitantes*) es un inmenso bastión
 
 ## Origen misterioso y valor estratégico
 
-- **Arquitectura no humana:** tras años abandonado, recuperó importancia ante el riesgo de guerra contra Abel. Se ignora quién lo edificó (algunos especulan con un bastión élfico contra los *Duk'zarist*, aunque no consta ninguna nación *Sylvain* tan al sur). Muy pocos saben que posee **potentes protecciones sobrenaturales**.
+- **Arquitectura no humana:** tras años abandonado, recuperó importancia ante el riesgo de guerra contra Abel. Se ignora quién lo edificó (algunos especulan con un bastión élfico contra los *[[cultura-dukzarist|Duk'zarist]]*, aunque no consta ninguna nación *[[cultura-sylvain|Sylvain]]* tan al sur). Muy pocos saben que posee **potentes protecciones sobrenaturales**.
 - **Inexpugnable:** resguardado al norte por la gran grieta, funciona hoy como pieza fronteriza clave y centro de entrenamiento de las *Seis Legiones*. El flujo de soldados atrajo a comerciantes y locales de ocio en sus alrededores.
 - **La Árbitro *Arkaid* (*Guerrero convocador Nv 9, ♀, Sylvain*):** comanda la fortaleza e instruye a los oficiales de las Seis Legiones. Criada entre humanos, detesta la guerra y las bajas inútiles, pero ejecuta cada orden con eficiencia mecánica.
 

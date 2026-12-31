@@ -28,6 +28,6 @@ lot: G6F
 
 **Marissa Scarlet** (*Guerrera Convocadora Nv 9, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. II* (p. 36).
 
-Marissa Scarlet una de los Azathoth de Yehudah, quien está perdidamente enamorada de él.
+Marissa Scarlet una de los [[azathoth|Azathoth]] de [[orden-de-yehudah|Yehudah]], quien está perdidamente enamorada de él.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

@@ -28,6 +28,6 @@ lot: G6C
 
 **Belu Greingel Sterki** (*Asesina Nv 4, ♀*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 130).
 
-Belu Greingel Sterki quien asegura ser descendiente del hijo menor de Brui Sterki y de una hechicera Lochgjest.
+Belu Greingel Sterki quien asegura ser descendiente del hijo menor de Brui Sterki y de una hechicera [[las-charcas|Lochgjest]].
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

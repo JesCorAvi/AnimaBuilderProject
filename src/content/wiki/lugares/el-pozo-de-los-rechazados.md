@@ -25,7 +25,7 @@ status: revisado
 lot: E6A5
 ---
 
-**El Pozo de los Rechazados** (*Edificación, sin habitantes*) se alza en el centro del campo de *Términus* ([[togarini|Togarini]]) sobre la inmensa fosa donde se arrojaron los cadáveres no humanos (*Sylvain*, *Duk'zarist*, gigantes y *wyrns*) caídos en [[terminus-y-el-oscuro-dia-despues|la batalla final de la Guerra de Dios]] (*Gaïa Vol. I*, p. 96).
+**El Pozo de los Rechazados** (*Edificación, sin habitantes*) se alza en el centro del campo de *Términus* ([[togarini|Togarini]]) sobre la inmensa fosa donde se arrojaron los cadáveres no humanos (*[[cultura-sylvain|Sylvain]]*, *[[cultura-dukzarist|Duk'zarist]]*, gigantes y *wyrns*) caídos en [[terminus-y-el-oscuro-dia-despues|la batalla final de la Guerra de Dios]] (*Gaïa Vol. I*, p. 96).
 
 ## El mausoleo sellado de Tol Rauko
 

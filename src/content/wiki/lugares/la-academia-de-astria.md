@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-**La academia de Astria** (*Edificación, `300+` habitantes*) es la institución educativa más exclusiva de [[gabriel|Gabriel]], ubicada en un antiguo monasterio rodeado de nubes cerca de la cumbre del *monte Ástrega* (*Cordilleras de Lucille*) (*Gaïa Vol. I*, p. 151).
+**La academia de Astria** (*Edificación, `300+` habitantes*) es la institución educativa más exclusiva de [[gabriel|Gabriel]], ubicada en un antiguo monasterio rodeado de nubes cerca de la cumbre del *monte Ástrega* (*[[cordilleras-de-lucille|Cordilleras de Lucille]]*) (*Gaïa Vol. I*, p. 151).
 
 ## Escuela de Divas y pacto con Selene
 

@@ -24,7 +24,7 @@ status: revisado
 lot: E5D2
 ---
 
-**Primum** es el cetro de mando del Emperador de Sólomon, forjado con los conocimientos combinados de **tres de las treinta piezas de metal negro** (*Dramatis Personae Vol. II*, pp. 21–22). Perdido tras la muerte del emperador **Andromalius**, aguardó en [[cosmologia-y-la-vigilia|La Vigilia]] hasta que los drones **[[romulo-y-remo|Rómulo y Remo]]** condujeron hasta él a [[matthew-gaul|Matthew Gaul]].
+**Primum** es el cetro de mando del Emperador de [[solomon|Sólomon]], forjado con los conocimientos combinados de **tres de las treinta piezas de metal negro** (*Dramatis Personae Vol. II*, pp. 21–22). Perdido tras la muerte del emperador **Andromalius**, aguardó en [[cosmologia-y-la-vigilia|La Vigilia]] hasta que los drones **[[romulo-y-remo|Rómulo y Remo]]** condujeron hasta él a [[matthew-gaul|Matthew Gaul]].
 
 ## Propiedades y reglas
 - **Calidad y Cambiante** *(Noción 1)*: **calidad `+20`**, daña energía; alterna en un turno entre **vara, lanza o alabarda**.

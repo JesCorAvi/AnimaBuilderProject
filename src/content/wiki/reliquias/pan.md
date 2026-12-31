@@ -27,7 +27,7 @@ status: revisado
 lot: F4A
 ---
 
-Los **Pan** son picos de metal blanco de origen Sylvain pensados como herramienta de escalada en roca protegida mágicamente (*Prometheus Exxet*, p. 38). Queda poco más de una decena en Gaïa.
+Los **Pan** son picos de metal blanco de origen [[cultura-sylvain|Sylvain]] pensados como herramienta de escalada en roca protegida mágicamente (*Prometheus Exxet*, p. 38). Queda poco más de una decena en Gaïa.
 
 ## Perfil de arma y reglas
 | Daño | Turno | FUE R. | Crítico | Tipo | Enter. / Rot. / Pres. |

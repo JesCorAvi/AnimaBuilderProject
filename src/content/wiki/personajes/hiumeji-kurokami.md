@@ -28,6 +28,6 @@ lot: G6E
 
 **Hiumeji Kurokami** (*Guerrero acróbata Nv 7, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 229).
 
-Hiumeji Kurokami hijo del patriarca Yuu Kurokami, que se ha ganado el apelativo de «la espada del demonio» por su gran habilidad.
+Hiumeji Kurokami hijo del patriarca [[yuu-kurokami|Yuu Kurokami]], que se ha ganado el apelativo de «la espada del demonio» por su gran habilidad.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

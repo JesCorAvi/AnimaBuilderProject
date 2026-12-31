@@ -29,7 +29,7 @@ El **Castillo de Odessa** (*Fortaleza, `3.000+` habitantes*) es un enorme basti�
 
 ## Los barones de Rasia y situación actual
 
-- **Conspiración fallida:** hasta hace pocos meses perteneció a los **barones de Rasia**, un matrimonio investigado antaño por [[la-inquisicion|la Inquisición]] por presunta brujería. Partidarios de separar Kanon del Imperio, enviaron asesinos contra el príncipe *Mileck* para pactar luego con la Alianza Azur; al descubrirse la trama, huyeron a paradero desconocido.
+- **Conspiración fallida:** hasta hace pocos meses perteneció a los **barones de Rasia**, un matrimonio investigado antaño por [[la-inquisicion|la Inquisición]] por presunta brujería. Partidarios de separar Kanon del Imperio, enviaron asesinos contra el príncipe *Mileck* para pactar luego con la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]]; al descubrirse la trama, huyeron a paradero desconocido.
 - **Ocupación imperial y pasadizos ocultos:** tras su huida, tropas del *Señor de la Guerra* ocuparon la fortaleza como baluarte defensivo. Sus investigadores han descubierto **centenares de pasadizos y cámaras secretas** que contienen objetos y escritos de oscura procedencia.
 
 Consulta [[kanon|Kanon]].

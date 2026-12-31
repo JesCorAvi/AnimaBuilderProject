@@ -34,14 +34,14 @@ lot: E2D
 
 ## Panorama general y geografía
 
-Situada en el NO del Nuevo Continente (bandera: cruz roja llena de estrellas), **Espheria** es la nación más joven de Gaïa (menos de tres siglos) y el epicentro diplomático reciente tras legalizar públicamente el uso de poderes sobrenaturales (*Gaïa Vol. II*, pp. 78–87). Su geografía mezcla montañas, mesetas, llanuras, bosques, ríos, lagos y pantanos; el sur es seco y caluroso (lluvias esporádicas pero intensas) y el norte cálido con inviernos fríos y nevadas ocasionales.
+Situada en el NO del [[eurakia-y-los-interregnos|Nuevo Continente]] (bandera: cruz roja llena de estrellas), **Espheria** es la nación más joven de Gaïa (menos de tres siglos) y el epicentro diplomático reciente tras legalizar públicamente el uso de poderes sobrenaturales (*Gaïa Vol. II*, pp. 78–87). Su geografía mezcla montañas, mesetas, llanuras, bosques, ríos, lagos y pantanos; el sur es seco y caluroso (lluvias esporádicas pero intensas) y el norte cálido con inviernos fríos y nevadas ocasionales.
 
-Su economía es agraria y artesanal (frutas y cereales muy demandados en la Costa Brechada y Varja), con industria urbana en crecimiento durante las dos últimas décadas y una densa red de pueblos y aldeas (rara vez pasan cinco horas de camino sin encontrar población).
+Su economía es agraria y artesanal (frutas y cereales muy demandados en la [[faro-de-bronwen|Costa Brechada]] y Varja), con industria urbana en crecimiento durante las dos últimas décadas y una densa red de pueblos y aldeas (rara vez pasan cinco horas de camino sin encontrar población).
 
 ### Accidentes geográficos relevantes
 
-* **Bosques de Lith (NO):** constelación de bosques densos de >100 km separados por 1–3 km, con abundancia de osos salvajes, leñadores y cazadores. Heredan la belleza salvaje del antiguo reino *Sylvain* de *Shainan*, con ruinas y templos a las *Beryl*.
-* **Cordillera Nightos (S):** rica en oro (100+ pueblos y minas). Laderas occidentales verdes y orientales escarpadas; antigua frontera occidental de *Nyhakryenzarath*, con estatuas que marcaban la oscuridad eterna y murciélagos gigantes. Leyendas hablan de túneles *Vetala* excavados ante una guerra con *Vithra*.
+* **Bosques de Lith (NO):** constelación de bosques densos de >100 km separados por 1–3 km, con abundancia de osos salvajes, leñadores y cazadores. Heredan la belleza salvaje del antiguo reino *[[cultura-sylvain|Sylvain]]* de *Shainan*, con ruinas y templos a las *Beryl*.
+* **Cordillera Nightos (S):** rica en oro (100+ pueblos y minas). Laderas occidentales verdes y orientales escarpadas; antigua frontera occidental de *[[el-cielo-de-sangre|Nyhakryenzarath]]*, con estatuas que marcaban la oscuridad eterna y murciélagos gigantes. Leyendas hablan de túneles *[[cultura-vetala|Vetala]]* excavados ante una guerra con *Vithra*.
 * **Llanuras de los Fundadores:** vasta zona verde de cultivos, pastos y posadas.
 * **Cordillera de Abran (E):** gran barrera nevada todo el año, pero llena de pasos transitables; habitan tribus bárbaras pacíficas desde hace >50 años.
 * **Bosque de Balder (S):** abetos y abedules rojos en otoño, frontera parcial con [[corinia|Corinia]], poblado por grandes gorilas blancos no autóctonos (introducidos artificialmente siglos atrás).
@@ -51,7 +51,7 @@ Su economía es agraria y artesanal (frutas y cereales muy demandados en la Cost
 
 :::callout{variant="aviso"}
 **Solo Director de Juego — Movimientos ocultos**
-En las **Llanuras de los Fundadores**, soldados encubiertos del Rey Negro de [[ygdramar|Ygdramar]] asaltan caravanas haciéndose pasar por bandidos para obtener armas y suministros.
+En las **Llanuras de los Fundadores**, soldados encubiertos del [[stravos-veritas|Rey Negro]] de [[ygdramar|Ygdramar]] asaltan caravanas haciéndose pasar por bandidos para obtener armas y suministros.
 :::
 
 ## Política, sociedad y cultura
@@ -59,19 +59,19 @@ En las **Llanuras de los Fundadores**, soldados encubiertos del Rey Negro de [[y
 El gobierno recae en el **Congreso de Espheria** (`128` congresistas electos cada `4` años, agrupados en `7` facciones). Existe igualdad legal total entre sexos y clases (la nobleza carece de privilegios salvo riqueza); la educación no es obligatoria pero abundan escuelas públicas con alta alfabetización. Los espheros son muy nacionalistas y confían en sus tribunales.
 
 * **Libertad religiosa:** cualquier culto es legal si no practica sacrificios (ni siquiera animales), incluyendo pequeños grupos devotos de *Beryl* y *Shajad*, lo que provoca fricciones frecuentes con fieles de la Iglesia de Abel.
-* **Independencia y secreto exterior:** tras la muerte de *Elías*, Espheria negoció libertad política y religiosa con la niña emperatriz; al romperse las conversaciones por intrigas eclesiásticas y congresuales, se proclamó independiente. [[abel|Abel]], la Alianza Azur y la Iglesia silencian la noticia en el Viejo Continente tratándola como mero rumor.
+* **Independencia y secreto exterior:** tras la muerte de *Elías*, Espheria negoció libertad política y religiosa con la niña emperatriz; al romperse las conversaciones por intrigas eclesiásticas y congresuales, se proclamó independiente. [[abel|Abel]], la [[alianza-azur-y-naciones-del-viejo-continente|Alianza Azur]] y la Iglesia silencian la noticia en el Viejo Continente tratándola como mero rumor.
 * **Afrontar lo sobrenatural:** primera nación que **legaliza abiertamente** las habilidades sobrenaturales (hace pocos meses), tratándolas con curiosidad o fascinación tipo «famosos». Dañar inocentes con ellas se pena severamente; el cuerpo especial **Los Pacificadores** previene incidentes y persigue abusos. Persiste oposición entre fieles de Abel y congresistas temerosos de represalias extranjeras.
 
 ## Historia
 
-1. **Tres potencias ancestrales:** confluyeron *Nyhakryenzarath* (caída en la Guerra de los Tres Reyes), el reino *Sylvain* de *Shainan* (destruido en la Guerra de Dios) y la colonia *Devah* de **Vithra**.
-2. **Catástrofe de Metatron:** aislada tras la Máquina de Rah y asediada por bárbaros y *Jayán* de [[corinia|Corinia]], Vithra activó el sistema **Metatron** para abrir el Flujo de Almas; la deflagración mató a más de `2.000.000` de seres y dejó la tierra baldía durante `200` años.
-3. **Colonización y Guerra de las Cadenas (~680–730):** colonos de [[gabriel|Gabriel]] y [[dalaborn|Dalaborn]] levantaron ciudades (5.000 familias emigraron en 50 años). Gabriel reclamó la colonia y envió un ejército mercenario; quince líderes (**Los Fundadores**) organizaron milicias y enviaron delegados a *Arkángel*. El Señor de la Guerra de Eurakia intervino un día antes de que el Alto Senado reconociera la independencia esphera. Gabriel bloqueó el comercio e incitó ataques piratas durante un siglo, mientras Corinia hostigaba el sur.
+1. **Tres potencias ancestrales:** confluyeron *Nyhakryenzarath* (caída en la Guerra de los Tres Reyes), el reino *Sylvain* de *Shainan* (destruido en la [[historia-y-cronologia-de-gaia|Guerra de Dios]]) y la colonia *Devah* de **Vithra**.
+2. **Catástrofe de Metatron:** aislada tras la [[maquina-de-rah|Máquina de Rah]] y asediada por bárbaros y *Jayán* de [[corinia|Corinia]], Vithra activó el sistema **Metatron** para abrir el [[cosmologia-y-la-vigilia|Flujo de Almas]]; la deflagración mató a más de `2.000.000` de seres y dejó la tierra baldía durante `200` años.
+3. **Colonización y Guerra de las Cadenas (~680–730):** colonos de [[gabriel|Gabriel]] y [[dalaborn|Dalaborn]] levantaron ciudades (5.000 familias emigraron en 50 años). Gabriel reclamó la colonia y envió un ejército mercenario; quince líderes (**Los Fundadores**) organizaron milicias y enviaron delegados a *Arkángel*. El Señor de la Guerra de Eurakia intervino un día antes de que el [[el-alto-senado-de-abel|Alto Senado]] reconociera la independencia esphera. Gabriel bloqueó el comercio e incitó ataques piratas durante un siglo, mientras Corinia hostigaba el sur.
 4. **Expansión y legalización:** hace tres décadas la futura arzobispo *Eljared* ocupó un escaño bajo otra identidad y sembró precedentes legales que cristalizaron pocos meses después de la muerte de *Elías* en la legalización de lo sobrenatural.
 
 ## Figuras clave
 
-* **[[etheldrea|Etheldrea, la Primera Bruja]] (*Reah Eliot*):** presidenta del Congreso y una de las 21 Mensajeras según la profecía de *Grimoire*. El manual detalla aquí su pasado como posible *Meister* de *Megas Therion*, archimaga fundadora de [[orden-de-yehudah|Yehudah]] hastiada de sus experimentos, aspecto de adolescente pálida con pelo rojo (teñido de blanco como *Reah*) y sombrilla, promesa a su amiga moribunda *Elisabeth Eliot*, afecto por *Ambrosía* y ruptura con *El Sin Nombre*. Ver ficha completa en [[etheldrea|Etheldrea]].
+* **[[etheldrea|Etheldrea, la Primera Bruja]] (*Reah Eliot*):** presidenta del Congreso y una de las 21 Mensajeras según la profecía de *Grimoire*. El manual detalla aquí su pasado como posible *Meister* de *[[megas-therion|Megas Therion]]*, archimaga fundadora de [[orden-de-yehudah|Yehudah]] hastiada de sus experimentos, aspecto de adolescente pálida con pelo rojo (teñido de blanco como *Reah*) y sombrilla, promesa a su amiga moribunda *Elisabeth Eliot*, afecto por *Ambrosía* y ruptura con *El Sin Nombre*. Ver ficha completa en [[etheldrea|Etheldrea]].
 * **[[adam-w-lancerot|Adam W. Lancerot]]** (Hechicero Nv 13, ♂, 26 años, etnia *asher*): congresista conservador más joven (aboga por frenar, no prohibir, lo sobrenatural), miope con gafas y guantes blancos. En secreto es el mayor intermediario sobrenatural del mundo y sumo agente mortal de [[los-cinco|Los Cinco]], ex pupilo de [[alexei-magus|Alexei Magus]] y desertor de Yehudah. Ver ficha completa en [[adam-w-lancerot|Adam W. Lancerot]].
 
 ## Lugares destacados
@@ -81,8 +81,8 @@ El gobierno recae en el **Congreso de Espheria** (`128` congresistas electos cad
 * **Otatown (11.000+ hab.):** famosa por festivales absurdos (lanzamiento de gordos colina abajo, carreras de viejos con ventaja por edad, carreras a ciegas con manos atadas) y por un templo *Sylvain* de 300 m reconstruido dedicado a la *Beryl* *Gabriel*.
 * **Rianon (158.000+ hab.):** núcleo industrial excavado en una cavidad abierta de la montaña *Holhaunt* (antiguas excavaciones *Vetala*), con miles de chimeneas estilo Chaville (ver [[gabriel|Gabriel]]).
 * **Balter (29.000+ hab.):** urbe manufacturera maderera sobre una colina cruzada por las *Escaleras de la Libertad* (5 km). Famosa por su pacifismo/cobardía (se rindió el primer día ante Gabriel): prohíbe llevar armas dentro y aclama como héroes a sus dos magos declarados.
-* **Abaleste (275.000+ hab.):** «la de los mil templos», sobre la antigua capital de *Vithra*, con casi medio centenar de cultos tolerados en parques verdes. Regida por *Harold Lawrence* (Novel Nv 2, ♂, *nephilim Devah* atormentado por pesadillas de su pasado). Nota: el texto alterna *Abaleste*/*Abalaste* y en un párrafo menciona por errata *Osborne* respecto a la división de la [[orden-de-magus|Orden de Magus]] que acepta abiertamente aprendices.
-* **Shavertown (17.000+ hab., antaño ~200.000):** vieja capital del comercio terrestre con Eurakia venida a menos tras abrirse rutas marítimas. Dominada por el señor del crimen *Michel Borenoz* (Asesino Nv 5, ♂), heredero decaído de un Fundador que sueña con volverla Ciudad de Libre Comercio.
+* **Abaleste (275.000+ hab.):** «la de los mil templos», sobre la antigua capital de *Vithra*, con casi medio centenar de cultos tolerados en parques verdes. Regida por *[[harold-lawrence|Harold Lawrence]]* (Novel Nv 2, ♂, *nephilim Devah* atormentado por pesadillas de su pasado). Nota: el texto alterna *Abaleste*/*Abalaste* y en un párrafo menciona por errata *Osborne* respecto a la división de la [[orden-de-magus|Orden de Magus]] que acepta abiertamente aprendices.
+* **Shavertown (17.000+ hab., antaño ~200.000):** vieja capital del comercio terrestre con Eurakia venida a menos tras abrirse rutas marítimas. Dominada por el señor del crimen *[[michel-borenoz|Michel Borenoz]]* (Asesino Nv 5, ♂), heredero decaído de un Fundador que sueña con volverla Ciudad de Libre Comercio.
 * **Drakkan (ruinas):** torre de basalto y metal de 250 m coronada por una escultura de dragón, obra *Turak* sellada oficialmente por [[tol-rauko|Tol Rauko]].
 * **Otras poblaciones:** Belter, Blanding, Greseword, Ferming, Meade, Seward, Sharon, Dregon, Girard, Hutch, Coldwater.
 
@@ -91,11 +91,11 @@ El gobierno recae en el **Congreso de Espheria** (`128` congresistas electos cad
 
 • **Osborne:** viven 12 miembros ocultos de [[samael|Samael]] y [[sol-negro|Sol Negro]] abrió una tienda pública de artefactos sin rastro corporativo.
 
-• **Otatown:** el templo luminoso oculta una de las armas de *Zemial*; agentes de [[los-cinco|Los Cinco]] empiezan a investigar el lugar.
+• **Otatown:** el templo luminoso oculta una de las armas de *[[zemial|Zemial]]*; agentes de [[los-cinco|Los Cinco]] empiezan a investigar el lugar.
 
-• **Balter / Shavertown / Drakkan:** en Balter reside temporalmente el Mensajero *Yami No Tsubasa* (afín a su filosofía de huir siempre). El reflejo de Shavertown en *La Vigilia* es gris y repleto de sombras mendigas (atacarlas maldice con infortunio) y del Señor de las Pesadillas *Scarrow*. En **Drakkan** se ocultan *Hijos del Dragón* custodiando una docena de huevos bajo sus cimientos.
+• **Balter / Shavertown / Drakkan:** en Balter reside temporalmente el Mensajero *Yami No Tsubasa* (afín a su filosofía de huir siempre). El reflejo de Shavertown en *La Vigilia* es gris y repleto de sombras mendigas (atacarlas maldice con infortunio) y del Señor de las Pesadillas *Scarrow*. En **Drakkan** se ocultan *[[los-hijos-del-dragon|Hijos del Dragón]]* custodiando una docena de huevos bajo sus cimientos.
 
-• ***El incidente*:** el ex obispo extremista *Guideon Execer* planea una masacre sobrenatural seguida de una bomba-artefacto en *Belter* (el texto alterna *Belter* y *Balter*): tres asesinos de [[orden-de-yehudah|Yehudah]] engañados (ignoran que su *Azathoth* está preso por la Inquisición), dos gemelos piró/crioquinéticos con Collares de Señorío, un miembro chantajeado de la Orden de Magus (su hija es rehén) y tres mercenarios. *Etheldrea* ya sospecha algo.
+• ***El incidente*:** el ex obispo extremista *Guideon Execer* planea una masacre sobrenatural seguida de una bomba-artefacto en *Belter* (el texto alterna *Belter* y *Balter*): tres asesinos de [[orden-de-yehudah|Yehudah]] engañados (ignoran que su *[[azathoth|Azathoth]]* está preso por la Inquisición), dos gemelos piró/crioquinéticos con Collares de Señorío, un miembro chantajeado de la Orden de Magus (su hija es rehén) y tres mercenarios. *Etheldrea* ya sospecha algo.
 
 • ***La dama y la bestia*:** el elemental de oscuridad *Dokil* busca ayuda tras asustar a *Jannis* (hija de su patrón *Rothx*), que huyó al templo de Gabriel en Abaleste con un artefacto peligroso cuyos sellos oscuros se debilitan dentro del santuario.
 :::

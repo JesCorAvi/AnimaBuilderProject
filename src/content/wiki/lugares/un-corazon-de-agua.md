@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-**Un corazón de agua** es una trama oficial ambientada en el *Lago Profundo* de [[helenia|Helenia]] (*Gaïa Vol. I*, p. 57). *(Nota editorial: se conserva en `lugares/` por compatibilidad de enlaces.)*
+**Un corazón de agua** es una trama oficial ambientada en el *[[lago-profundo|Lago Profundo]]* de [[helenia|Helenia]] (*Gaïa Vol. I*, p. 57). *(Nota editorial: se conserva en `lugares/` por compatibilidad de enlaces.)*
 
 ## El robo del Corazón del Mar
 

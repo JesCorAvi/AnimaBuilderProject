@@ -25,7 +25,7 @@ status: revisado
 lot: E6A4
 ---
 
-El **Desierto de Salazar** es el mayor desierto de Gaïa —comparable a los arenales de [[corinia|Corinia]]— y cubre el territorio de [[salazar|Salazar]] hasta la *Cordillera de Sharanya* (*Gaïa Vol. I*, p. 190). Se divide en dos grandes sectores: la **zona Occidental** (azotada por tormentas de arena de semanas) y **El Manto** (resguardado de los vientos por Sharanya).
+El **Desierto de Salazar** es el mayor desierto de Gaïa —comparable a los arenales de [[corinia|Corinia]]— y cubre el territorio de [[salazar|Salazar]] hasta la *Cordillera de [[cordillera-de-sharanya|Sharanya]]* (*Gaïa Vol. I*, p. 190). Se divide en dos grandes sectores: la **zona Occidental** (azotada por tormentas de arena de semanas) y **El Manto** (resguardado de los vientos por Sharanya).
 
 ## Clima extremo y puertas de espejismo
 

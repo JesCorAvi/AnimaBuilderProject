@@ -28,6 +28,6 @@ lot: G6B
 
 **Kiryl Stefan** (*Guerrero Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 61).
 
-Kiryl Stefan antiguo héroe de guerra que combatió junto a Elías Barbados y que tiene como único propósito mantener la paz y la tranquilidad en la zona.
+Kiryl Stefan antiguo héroe de guerra que combatió junto a [[elias-barbados|Elías Barbados]] y que tiene como único propósito mantener la paz y la tranquilidad en la zona.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

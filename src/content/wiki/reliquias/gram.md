@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Gram**, *la espada negra del infierno*, es la gemela oscura de [[nothung|Nothung]] y fue empuñada por **Dullahan**, el más sanguinario de los Lim Sidhe (*Prometheus Exxet*, p. 100). Espada de cristal negro con enredaderas espinosas hecha con rocío sagrado, lágrimas de Lissandra y savia del Espino Blanco, actualmente la posee un alto miembro de [[samael|Samael]] ajeno al linaje Lim Sidhe.
+**Gram**, *la espada negra del infierno*, es la gemela oscura de [[nothung|Nothung]] y fue empuñada por **Dullahan**, el más sanguinario de los [[lillium|Lim Sidhe]] (*Prometheus Exxet*, p. 100). Espada de cristal negro con enredaderas espinosas hecha con rocío sagrado, lágrimas de Lissandra y savia del Espino Blanco, actualmente la posee un alto miembro de [[samael|Samael]] ajeno al linaje Lim Sidhe.
 
 ## Estadísticas (0 PP / 1–6 PP / 7–13 PP)
 | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |
@@ -36,7 +36,7 @@ lot: E5D1
 - **Calidad:** **`+10`** (`+15` con `1+` PP, **`+20`** con `7+` PP); Resistencia y Presencia siempre **`+20`**. Crítico secundario **Frío**.
 - **Vorpal:** ataques apuntados a la cabeza solo sufren **`-20`** y ganan **`+40` a críticos**.
 - **Bebedora de Sangre:** cada muerte de un ser con sangre otorga **`+1` PP** (máx. **`13`**). Consume **`1` PP/día** (**`1/hora`** para no descendientes Lim Sidhe); si llega a `0`, inflige **`50 PV` diarios (sacrificio)**.
-- **Gasto de Puntos de Poder:**
+- **Gasto de [[fundamentos-de-artefactos|Puntos de Poder]]:**
   - *Decapitadora (`1 PP`):* anula penalizador a la cabeza y da **`+80` crítico**.
   - *Robar Vida (`1 PP`):* recupera **`40 PV`**.
   - *Infierno de Sangre (`1 PP`):* **`+50` daño base** ese asalto.

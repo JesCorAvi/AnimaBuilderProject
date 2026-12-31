@@ -31,6 +31,6 @@ Los **Ebudan** fueron la primera gran potencia anterior incluso al auge de [[cul
 - **Estructura en círculos:** organizados por edad y sabiduría; en la cima gobernaban los **Iluminados** (Ebudan que habían alcanzado su *Sue'aman* pero decidieron permanecer en el mundo).
 - **Arquitectura aérea:** residían en **ciudadelas voladoras** de arcos abiertos, terrazas y entradas en altura pensadas para volar; cuando una caía, trataban de repararla entre ruinas para regresar al cielo.
 - **Aportes:** obsesionados por recobrar el pasado, se les atribuyen los **libros** (y acaso la escritura), la psicología, la política y el **primer intento teórico de controlar Nodos de Poder**.
-- **Religión y nombres:** religión y sociedad eran indistinguibles, basadas en un **destino absoluto** (semejante a los Enneath pero sin Jihamath). Empleaban largos nombres compuestos por los de sus progenitores junto a versiones cortas de 2–3 sílabas.
+- **Religión y nombres:** religión y sociedad eran indistinguibles, basadas en un **destino absoluto** (semejante a los Enneath pero sin [[fe-enneath|Jihamath]]). Empleaban largos nombres compuestos por los de sus progenitores junto a versiones cortas de 2–3 sílabas.
 
 Véase [[el-arbol-de-almas|El Árbol de Almas]] y [[razas-y-nephilim|Razas y Nephilim]].

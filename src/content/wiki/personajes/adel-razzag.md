@@ -28,6 +28,6 @@ lot: G6D
 
 **Adel Razzag** (*Guerrero acróbata Nv 5, ♂*) es un personaje secundario oficial documentado en *Gaïa Vol. I* (p. 180).
 
-Estudiante de leyes de la Gran Universidad de Lucrecio, Adel es un hombre obsesionado con la justicia.
+Estudiante de leyes de la [[la-gran-universidad|Gran Universidad de Lucrecio]], Adel es un hombre obsesionado con la justicia.
 
 Para consultar otros personajes con nombre del trasfondo oficial, vuelve al [[indice-de-personajes-de-gaia|Índice de Personajes de Gaïa]].

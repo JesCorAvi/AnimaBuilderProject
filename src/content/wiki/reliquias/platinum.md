@@ -24,7 +24,7 @@ status: revisado
 lot: E5D1
 ---
 
-**Platinum** es el Legislador de **Thanos Setep**, único filo sagrado reforjado por Abel a partir del propio mandoble del Apóstol (*Prometheus Exxet*, p. 94). Perdida durante casi mil años hasta que la encontró la Sumo Arzobispo Eljared, actualmente la porta el Alto Inquisidor [[marchosias-lostaroth|Marchosias]].
+**Platinum** es el Legislador de **Thanos Setep**, único filo sagrado reforjado por Abel a partir del propio mandoble del Apóstol (*Prometheus Exxet*, p. 94). Perdida durante casi mil años hasta que la encontró la [[eljared-historia|Sumo Arzobispo Eljared]], actualmente la porta el Alto Inquisidor [[marchosias-lostaroth|Marchosias]].
 
 ## Estadísticas (Unida / Separada en Platina y Algol)
 | Forma | Daño | Turno | FUE R. | Crítico | Tipo | Especial | Ent. | Rot. | Pres. |

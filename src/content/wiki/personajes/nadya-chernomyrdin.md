@@ -31,7 +31,7 @@ status: revisado
 lot: E6B3
 ---
 
-**Nadya Chernomyrdin** (*Paladín oscuro Nv 9, ♀*) es la enigmática regente de la fortaleza de *Gaïtende* —conocida popularmente como el **Castillo de los Mercenarios**—, donde gestiona el alojamiento de espadas de alquiler e intermedia contratos y misiones a cambio de un porcentaje (*Gaïa Vol. I*, p. 120).
+**Nadya Chernomyrdin** (*Paladín oscuro Nv 9, ♀*) es la enigmática regente de la fortaleza de *[[castillo-de-gaitende|Gaïtende]]* —conocida popularmente como el **Castillo de los Mercenarios**—, donde gestiona el alojamiento de espadas de alquiler e intermedia contratos y misiones a cambio de un porcentaje (*Gaïa Vol. I*, p. 120).
 
 ## Perfil y rumores
 
