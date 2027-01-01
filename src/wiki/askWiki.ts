@@ -11,6 +11,7 @@
  * 5. Envía la consulta autenticada a `/api/wiki-ask` (`credentials: 'same-origin'`).
  */
 import type MiniSearch from 'minisearch';
+import { STATUS_EFFECT_DEFS } from '@/engine/statusEffects';
 import { normalizeWikiText } from './aliases';
 import type {
   WikiArticle,
@@ -27,7 +28,7 @@ export const ASK_WIKI_BACKLINK_SEEDS = 2;
 export const ASK_WIKI_MAX_BACKLINK_EXPANSIONS = 2;
 export const ASK_WIKI_MAX_SOURCES = ASK_WIKI_TOP_RESULTS + ASK_WIKI_MAX_BACKLINK_EXPANSIONS; // 6
 export const ASK_WIKI_MAX_CONTEXT_CHARS = 12_000;
-export const ASK_WIKI_MAX_PER_SOURCE_CHARS = 2_400;
+export const ASK_WIKI_MAX_PER_SOURCE_CHARS = 3_200;
 export const ASK_WIKI_MAX_HISTORY_MESSAGES = 6;
 export const ASK_WIKI_MAX_HISTORY_MESSAGE_CHARS = 800;
 export const ASK_WIKI_MAX_HISTORY_TOTAL_CHARS = 3_000;
@@ -356,6 +357,31 @@ function tokensToPlain(tokens: WikiInlineToken[]): string {
     .join('');
 }
 
+function formatSignedMod(n: number): string {
+  return n > 0 ? `+${n}` : String(n);
+}
+
+function expandStatusEffectsEmbed(filter?: string, limit = 30): string[] {
+  const fNorm = normalizeWikiText(filter ?? '');
+  const rows = STATUS_EFFECT_DEFS.filter(
+    (e) =>
+      !fNorm ||
+      normalizeWikiText(e.id).includes(fNorm) ||
+      normalizeWikiText(e.nombre).includes(fNorm) ||
+      normalizeWikiText(e.categoria).includes(fNorm),
+  ).slice(0, limit);
+
+  return rows.map((eff) => {
+    const flags = [
+      eff.afectaProyeccion ? 'afecta Proyección' : 'no afecta Proyección',
+      eff.impideAccionesActivas ? 'impide acciones activas' : '',
+    ]
+      .filter(Boolean)
+      .join(', ');
+    return `${eff.nombre} (${eff.categoria}): penalizadores HA/ataque ${formatSignedMod(eff.ataque)}, HP/parada ${formatSignedMod(eff.parada)}, HE/esquiva ${formatSignedMod(eff.esquiva)}, Turno ${formatSignedMod(eff.turno)}, Física ${formatSignedMod(eff.accionFisica)} (${flags}). ${eff.resumen}`;
+  });
+}
+
 function articleToSegments(article: WikiArticle): string[] {
   const segments: string[] = [];
   let pendingHeading = '';
@@ -408,8 +434,20 @@ function articleToSegments(article: WikiArticle): string[] {
         pushSegment(`${block.title ? `${block.title}: ` : ''}${body}`);
         break;
       }
+      case 'catalog_embed': {
+        if (block.embedType === 'status-effects') {
+          const lines = expandStatusEffectsEmbed(block.filter, block.limit ?? 30);
+          const heading = block.title || pendingHeading;
+          if (lines.length > 0) {
+            pendingHeading = '';
+            for (const line of lines) {
+              segments.push(heading ? `${heading} — ${line}` : line);
+            }
+          }
+        }
+        break;
+      }
       case 'author_faq':
-      case 'catalog_embed':
       case 'npc_statblock':
       case 'separator':
         break;

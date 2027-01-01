@@ -223,6 +223,53 @@ describe('askWiki · Extracción de extractos y recorte de presupuesto', () => {
     expect(excerpt).toContain('Darius Sombra');
   });
 
+  it('expande bloques catalog_embed de tipo status-effects con penalizadores reales', () => {
+    const presaArticle: WikiArticle = {
+      slug: 'presa',
+      title: 'Presa',
+      aliases: [],
+      namespace: 'reglas',
+      category: 'combate',
+      bookTheme: 'core',
+      priority: 90,
+      tldr: 'Maniobra para inmovilizar al rival.',
+      tldrSteps: [],
+      infobox: {
+        tipo: 'Maniobra',
+        libroPrincipal: { book: 'Core Exxet', pages: '90' },
+        terminosClave: [],
+        formulasRapidas: [],
+      },
+      authorFaqs: [],
+      references: [{ book: 'Core Exxet', pages: '90' }],
+      catalogRefs: ['status-effects'],
+      status: 'revisado',
+      toc: [],
+      linksOut: [],
+      backlinks: [],
+      hasAuthorFaq: false,
+      blocks: [
+        {
+          kind: 'paragraph',
+          tokens: [{ kind: 'text', value: 'Mientras mantiene la presa, el atacante sufre Parálisis menor.' }],
+        },
+        {
+          kind: 'catalog_embed',
+          embedType: 'status-effects',
+          filter: 'paralisis',
+          title: 'Grados de Parálisis',
+        },
+      ],
+    };
+
+    const excerpt = extractRelevantExcerpt(presaArticle, ['apreso', 'penalizador'], 1200);
+    expect(excerpt).toContain('Grados de Parálisis');
+    expect(excerpt).toContain('Parálisis menor');
+    expect(excerpt).toContain('HP/parada -20');
+    expect(excerpt).toContain('HE/esquiva -40');
+    expect(excerpt).toContain('Turno -20');
+  });
+
   it('recorta el conjunto de fuentes para no superar el límite de 12.000 caracteres', () => {
     const sources = Array.from({ length: 8 }, (_, i) => ({
       slug: `fuente-${i}`,
