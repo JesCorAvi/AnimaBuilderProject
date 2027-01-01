@@ -9,8 +9,10 @@ import {
   ChevronRight,
   Clock,
   Library,
+  Lock,
   Search,
   Shield,
+  Sparkles,
   Star,
   X,
 } from 'lucide-react';
@@ -38,6 +40,7 @@ import {
   WikiStatblockBadge,
 } from './WikiBadge';
 import { WIKI_TOTAL_CATALOG_ENTRIES, WikiCatalogsExplorer } from './WikiCatalogsExplorer';
+import { WikiAskDialog } from './WikiAskDialog';
 import { WikiPinBar } from './WikiPinBar';
 
 const PAGE_SIZE = 48;
@@ -62,6 +65,7 @@ export function WikiView({
   const appNavBackLabel = useCharacterStore((s) => s.navBackLabel);
   const appGoBack = useCharacterStore((s) => s.goBack);
   const appGoForward = useCharacterStore((s) => s.goForward);
+  const authUser = useCharacterStore((s) => s.authUser);
 
   const hydrated = useWikiStore((s) => s.hydrated);
   const hydrate = useWikiStore((s) => s.hydrate);
@@ -93,6 +97,7 @@ export function WikiView({
   const [onlyWithStatblock, setOnlyWithStatblock] = React.useState(false);
   const [onlyOfficialStatblocks, setOnlyOfficialStatblocks] = React.useState(false);
   const [page, setPage] = React.useState(1);
+  const [askDialogOpen, setAskDialogOpen] = React.useState(false);
 
   React.useEffect(() => {
     if (!hydrated) void hydrate();
@@ -372,13 +377,29 @@ export function WikiView({
         sheetTitle="Wiki Enciclopédica"
         book={activeArticle?.bookTheme ?? 'core'}
         actions={
-          <Button size="sm" variant="outline" onClick={onOpenSearch}>
-            <Search className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Buscar en Wiki y Catálogos</span>
-            <kbd className="hidden sm:inline text-[9.5px] font-mono text-muted border border-border rounded-[2px] px-1">
-              Ctrl+K
-            </kbd>
-          </Button>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Button
+              size="sm"
+              variant="outline"
+              onClick={() => setAskDialogOpen(true)}
+              title={
+                authUser
+                  ? 'Hacer una pregunta cerrada al canon de la Wiki'
+                  : 'Requiere iniciar sesión para usar el asistente IA'
+              }
+            >
+              <Sparkles className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
+              <span>Preguntar a la Wiki</span>
+              {!authUser && <Lock className="h-3 w-3 text-muted" aria-hidden="true" />}
+            </Button>
+            <Button size="sm" variant="outline" onClick={onOpenSearch}>
+              <Search className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Buscar en Wiki y Catálogos</span>
+              <kbd className="hidden sm:inline text-[9.5px] font-mono text-muted border border-border rounded-[2px] px-1">
+                Ctrl+K
+              </kbd>
+            </Button>
+          </div>
         }
       >
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
@@ -841,6 +862,13 @@ export function WikiView({
           </aside>
         </div>
       )}
+
+      <WikiAskDialog
+        open={askDialogOpen}
+        onClose={() => setAskDialogOpen(false)}
+        previews={manifest?.previews ?? {}}
+        onNavigate={handleNavigate}
+      />
     </div>
   );
 }

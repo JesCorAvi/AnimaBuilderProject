@@ -453,4 +453,39 @@ test.describe('Wiki enciclopédica v2 y buscador Modo Partida', () => {
     expect(consoleErrors).toEqual([]);
     expect(pageErrors).toEqual([]);
   });
+
+  test('Preguntar a la Wiki exige sesión iniciada y nunca llama a /api/wiki-ask sin login', async ({
+    page,
+  }) => {
+    const wikiAskRequests: string[] = [];
+    page.on('request', (req) => {
+      if (req.url().includes('/api/wiki-ask')) {
+        wikiAskRequests.push(req.url());
+      }
+    });
+
+    await page.setViewportSize({ width: 1280, height: 820 });
+    await page.goto('/?view=wiki');
+    await expect(page.getByRole('heading', { level: 1, name: 'Wiki Enciclopédica' })).toBeVisible({
+      timeout: 10000,
+    });
+
+    const askBtn = page.getByRole('button', { name: /Preguntar a la Wiki/i });
+    await expect(askBtn).toBeVisible();
+    await askBtn.click();
+
+    const askDialog = page.getByRole('dialog', { name: 'Preguntar a la Wiki' });
+    await expect(askDialog).toBeVisible();
+    await expect(
+      askDialog.getByText('Inicia sesión para hacer preguntas a la IA de la Wiki'),
+    ).toBeVisible();
+    await expect(askDialog.locator('textarea')).toHaveCount(0);
+
+    // El botón directo abre el flujo existente de inicio de sesión
+    await askDialog.getByRole('button', { name: 'Iniciar sesión' }).click();
+    await expect(askDialog).toBeHidden();
+    await expect(page.getByRole('dialog', { name: /Acceder al Grimorio/i })).toBeVisible();
+
+    expect(wikiAskRequests).toEqual([]);
+  });
 });

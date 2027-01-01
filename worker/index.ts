@@ -7,6 +7,7 @@ import { errorResponse } from './http.ts';
 import { handleApiRoutes } from './routes/characters.ts';
 import { handleCampaignRoutes } from './routes/campaigns.ts';
 import { handleNotebookRoutes } from './routes/notebooks.ts';
+import { handleWikiAskRoute } from './routes/wikiAsk.ts';
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -16,6 +17,9 @@ export default {
     try {
       if (pathname.startsWith('/auth/')) {
         return await handleAuthRoutes(request, env, pathname);
+      }
+      if (pathname === '/api/wiki-ask') {
+        return await handleWikiAskRoute(request, env);
       }
       if (
         /^\/api\/characters\/[^/]+\/notebook(\/|$)/.test(pathname) ||

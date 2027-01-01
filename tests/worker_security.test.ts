@@ -10,6 +10,19 @@ import type { Env } from '../worker/env.ts';
 import { handleApiRoutes } from '../worker/routes/characters.ts';
 import { handleCampaignRoutes } from '../worker/routes/campaigns.ts';
 import { handleNotebookRoutes } from '../worker/routes/notebooks.ts';
+import {
+  WIKI_AI_GLOBAL_LIMIT_PER_HOUR,
+  WIKI_AI_MAX_CONTEXT_CHARS,
+  WIKI_AI_MAX_QUESTION_CHARS,
+  WIKI_AI_MAX_SOURCES,
+  WIKI_AI_MODEL,
+  WIKI_AI_USER_LIMIT_PER_HOUR,
+  checkAndConsumeWikiAskRateLimit,
+  clampSourcesToContextBudget,
+  handleWikiAskRoute,
+  resetWikiAskRateLimits,
+  sanitizeAnswerAndExtractSlugs,
+} from '../worker/routes/wikiAsk.ts';
 import { CampaignError, validateHandoutExternalUrl } from '../worker/db/campaignRepository.ts';
 import {
   MAX_NOTEBOOK_PAGE_BYTES,
@@ -254,5 +267,291 @@ describe('D1 zero-trust session lock and ALLOWED_EMAILS whitelist', () => {
       content: [{ type: 'paragraph', content: [{ type: 'text', text: 'a'.repeat(MAX_NOTEBOOK_PAGE_BYTES + 100) }] }],
     });
     expect(validateTiptapJsonString(huge).valid).toBe(false);
+  });
+});
+
+function createMockSessionEnv(options: {
+  sessionUser: { id: string; email: string; display_name: string; avatar_url: string | null } | null;
+  expiresAt?: string;
+  aiHandler?: (model: string, input: unknown) => Promise<unknown>;
+  omitAi?: boolean;
+}): {
+  env: Env;
+  getAiCalls: () => Array<{ model: string; input: unknown }>;
+  getDbCalls: () => number;
+} {
+  let dbCalls = 0;
+  const aiCalls: Array<{ model: string; input: unknown }> = [];
+
+  const mockDb = {
+    prepare(sql: string) {
+      dbCalls += 1;
+      return {
+        bind() {
+          return {
+            async first() {
+              if (!options.sessionUser) return null;
+              return {
+                user_id: options.sessionUser.id,
+                expires_at: options.expiresAt ?? new Date(Date.now() + 60_000).toISOString(),
+                email: options.sessionUser.email,
+                display_name: options.sessionUser.display_name,
+                avatar_url: options.sessionUser.avatar_url,
+              };
+            },
+            async run() {
+              if (sql.includes('DELETE')) return { success: true };
+              return { success: true };
+            },
+          };
+        },
+      };
+    },
+  } as unknown as D1Database;
+
+  const mockAi = {
+    async run(model: string, input: unknown) {
+      aiCalls.push({ model, input });
+      if (options.aiHandler) return await options.aiHandler(model, input);
+      return { response: 'Según [[romeo-exxet|Romeo Exxet]], no consta más detalle.' };
+    },
+  } as unknown as Ai;
+
+  return {
+    env: {
+      ASSETS: { fetch: () => Promise.resolve(new Response('ok')) } as unknown as Fetcher,
+      DB: mockDb,
+      ...(options.omitAi ? {} : { AI: mockAi }),
+      GOOGLE_CLIENT_ID: 'test-client-id',
+      GOOGLE_CLIENT_SECRET: 'test-client-secret',
+    },
+    getAiCalls: () => aiCalls,
+    getDbCalls: () => dbCalls,
+  };
+}
+
+describe('POST /api/wiki-ask security, quota caps, and RAG grounding', () => {
+  it('returns 401 without calling env.AI.run when anonymous or malformed cookie', async () => {
+    resetWikiAskRateLimits();
+    const { env, getDbCalls } = createPoisonEnv();
+    let aiCalls = 0;
+    env.AI = {
+      async run() {
+        aiCalls += 1;
+        throw new Error('env.AI.run MUST NOT be called without a valid session!');
+      },
+    } as unknown as Ai;
+
+    const payload = JSON.stringify({
+      question: '¿Quién era Romeo Exxet?',
+      sources: [{ slug: 'romeo-exxet', title: 'Romeo Exxet', category: 'personajes', excerpt: 'Texto.' }],
+    });
+
+    for (const cookie of ['', 'anima_session=bad-token', `anima_session=${'a'.repeat(42)}`]) {
+      const req = new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(cookie ? { Cookie: cookie } : {}),
+        },
+        body: payload,
+      });
+      const res = await handleWikiAskRoute(req, env);
+      expect(res.status).toBe(401);
+      const json = (await res.json()) as { error: string };
+      expect(json.error).toBe('Debes iniciar sesión para usar el asistente de la Wiki.');
+    }
+
+    expect(getDbCalls()).toBe(0);
+    expect(aiCalls).toBe(0);
+  });
+
+  it('returns 401 without calling env.AI.run when session token format is valid but missing or expired in D1', async () => {
+    resetWikiAskRateLimits();
+    const validFormatToken = randomToken(32);
+    const payload = JSON.stringify({
+      question: '¿Cómo funciona Presa?',
+      sources: [{ slug: 'presa', title: 'Presa', category: 'combate', excerpt: 'Maniobra de combate.' }],
+    });
+
+    // Sesión inexistente en D1
+    const missing = createMockSessionEnv({ sessionUser: null });
+    const resMissing = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${validFormatToken}` },
+        body: payload,
+      }),
+      missing.env,
+    );
+    expect(resMissing.status).toBe(401);
+    expect(missing.getAiCalls()).toHaveLength(0);
+
+    // Sesión caducada en D1
+    const expired = createMockSessionEnv({
+      sessionUser: { id: 'usr_exp', email: 'e@anima.test', display_name: 'Exp', avatar_url: null },
+      expiresAt: '2020-01-01T00:00:00.000Z',
+    });
+    const resExpired = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${validFormatToken}` },
+        body: payload,
+      }),
+      expired.env,
+    );
+    expect(resExpired.status).toBe(401);
+    expect(expired.getAiCalls()).toHaveLength(0);
+  });
+
+  it('validates question/sources limits, clamps context budget, and strips hallucinated slugs', async () => {
+    resetWikiAskRateLimits();
+    const token = randomToken(32);
+    const { env, getAiCalls } = createMockSessionEnv({
+      sessionUser: { id: 'usr_ok', email: 'ok@anima.test', display_name: 'Ok', avatar_url: null },
+      aiHandler: async () => ({
+        response: 'Ver [[presa|Presa]] y también [[inventado-fake|Falso]].',
+      }),
+    });
+
+    // Pregunta > 300 chars
+    const tooLongQ = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${token}` },
+        body: JSON.stringify({
+          question: 'a'.repeat(WIKI_AI_MAX_QUESTION_CHARS + 1),
+          sources: [{ slug: 'presa', title: 'Presa', category: 'combate', excerpt: 'Texto' }],
+        }),
+      }),
+      env,
+    );
+    expect(tooLongQ.status).toBe(400);
+    expect(getAiCalls()).toHaveLength(0);
+
+    // > 6 fuentes
+    const tooManySrc = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${token}` },
+        body: JSON.stringify({
+          question: '¿Qué es Presa?',
+          sources: Array.from({ length: WIKI_AI_MAX_SOURCES + 1 }, (_, i) => ({
+            slug: `art-${i}`,
+            title: `Art ${i}`,
+            category: 'combate',
+            excerpt: 'Extracto',
+          })),
+        }),
+      }),
+      env,
+    );
+    expect(tooManySrc.status).toBe(400);
+    expect(getAiCalls()).toHaveLength(0);
+
+    // Recorte de contexto <= 12.000
+    const clamped = clampSourcesToContextBudget(
+      Array.from({ length: 6 }, (_, i) => ({
+        slug: `art-${i}`,
+        title: `Art ${i}`,
+        category: 'lore',
+        excerpt: 'x'.repeat(3500),
+      })),
+    );
+    const totalChars = clamped.reduce((acc, s) => acc + s.excerpt.length, 0);
+    expect(totalChars).toBeLessThanOrEqual(WIKI_AI_MAX_CONTEXT_CHARS);
+
+    // Consulta válida: usa WIKI_AI_MODEL y sanea slugs inventados
+    const okRes = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${token}` },
+        body: JSON.stringify({
+          question: '¿Cómo funciona Presa?',
+          sources: [{ slug: 'presa', title: 'Presa', category: 'combate', excerpt: 'Maniobra de combate.' }],
+        }),
+      }),
+      env,
+    );
+    expect(okRes.status).toBe(200);
+    const data = (await okRes.json()) as { answer: string; usedSlugs: string[] };
+    expect(data.usedSlugs).toEqual(['presa']);
+    expect(data.answer).toContain('[[presa|Presa]]');
+    expect(data.answer).not.toContain('inventado-fake');
+    expect(data.answer).toContain('Falso');
+    expect(getAiCalls()).toHaveLength(1);
+    expect(getAiCalls()[0].model).toBe(WIKI_AI_MODEL);
+
+    const sanitized = sanitizeAnswerAndExtractSlugs('[[a|Uno]] y [[b|Dos]] y [[a|Otra vez]]', [
+      { slug: 'a', title: 'Uno', category: 'lore', excerpt: 't' },
+    ]);
+    expect(sanitized).toEqual({ answer: '[[a|Uno]] y Dos y [[a|Otra vez]]', usedSlugs: ['a'] });
+  });
+
+  it('enforces per-userId rate limit without blocking other users and enforces global safety cap', () => {
+    resetWikiAskRateLimits();
+    const t0 = 1_700_000_000_000;
+
+    for (let i = 0; i < WIKI_AI_USER_LIMIT_PER_HOUR; i += 1) {
+      expect(checkAndConsumeWikiAskRateLimit('user-A', t0 + i * 1000).allowed).toBe(true);
+    }
+    const blockedA = checkAndConsumeWikiAskRateLimit('user-A', t0 + 30_000);
+    expect(blockedA.allowed).toBe(false);
+    expect(blockedA.reason).toBe('user');
+
+    // Otro jugador (misma IP/Wi-Fi, distinto userId) no queda bloqueado
+    expect(checkAndConsumeWikiAskRateLimit('user-B', t0 + 31_000).allowed).toBe(true);
+
+    // Tras pasar la ventana de 1 hora, user-A vuelve a poder preguntar
+    expect(checkAndConsumeWikiAskRateLimit('user-A', t0 + 60 * 60 * 1000 + 5_000).allowed).toBe(true);
+
+    // Tope global de seguridad
+    resetWikiAskRateLimits();
+    for (let i = 0; i < WIKI_AI_GLOBAL_LIMIT_PER_HOUR; i += 1) {
+      const uid = `usr_${Math.floor(i / 5)}`;
+      expect(checkAndConsumeWikiAskRateLimit(uid, t0 + i * 10).allowed).toBe(true);
+    }
+    const globalBlocked = checkAndConsumeWikiAskRateLimit('usr_fresh', t0 + 5_000);
+    expect(globalBlocked.allowed).toBe(false);
+    expect(globalBlocked.reason).toBe('global');
+  });
+
+  it('degrades cleanly when AI binding is missing or throws quota error', async () => {
+    resetWikiAskRateLimits();
+    const token = randomToken(32);
+    const body = JSON.stringify({
+      question: '¿Quién es Nascal?',
+      sources: [{ slug: 'nascal', title: 'Nascal', category: 'personajes', excerpt: 'Ser antiguo.' }],
+    });
+
+    const missingAi = createMockSessionEnv({
+      sessionUser: { id: 'usr_m', email: 'm@anima.test', display_name: 'M', avatar_url: null },
+      omitAi: true,
+    });
+    const res503 = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${token}` },
+        body,
+      }),
+      missingAi.env,
+    );
+    expect(res503.status).toBe(503);
+
+    const quotaErr = createMockSessionEnv({
+      sessionUser: { id: 'usr_q', email: 'q@anima.test', display_name: 'Q', avatar_url: null },
+      aiHandler: async () => {
+        throw new Error('429 daily free neuron quota exceeded');
+      },
+    });
+    const res429 = await handleWikiAskRoute(
+      new Request('https://anima.test/api/wiki-ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Cookie: `anima_session=${token}` },
+        body,
+      }),
+      quotaErr.env,
+    );
+    expect(res429.status).toBe(429);
   });
 });
