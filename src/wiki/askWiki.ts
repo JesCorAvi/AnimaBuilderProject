@@ -361,24 +361,30 @@ function formatSignedMod(n: number): string {
   return n > 0 ? `+${n}` : String(n);
 }
 
+function matchesWordFilter(text: string, fNorm: string): boolean {
+  if (!fNorm) return true;
+  const escaped = fNorm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?:^|\\s)${escaped}(?:\\s|$)`).test(normalizeWikiText(text));
+}
+
 function expandStatusEffectsEmbed(filter?: string, limit = 30): string[] {
   const fNorm = normalizeWikiText(filter ?? '');
   const rows = STATUS_EFFECT_DEFS.filter(
     (e) =>
       !fNorm ||
-      normalizeWikiText(e.id).includes(fNorm) ||
-      normalizeWikiText(e.nombre).includes(fNorm) ||
-      normalizeWikiText(e.categoria).includes(fNorm),
+      matchesWordFilter(e.id.replace(/_/g, ' '), fNorm) ||
+      matchesWordFilter(e.nombre, fNorm) ||
+      matchesWordFilter(e.categoria, fNorm),
   ).slice(0, limit);
 
   return rows.map((eff) => {
     const flags = [
-      eff.afectaProyeccion ? 'afecta Proyección' : 'no afecta Proyección',
-      eff.impideAccionesActivas ? 'impide acciones activas' : '',
+      eff.afectaProyeccion ? 'afecta Proy.' : 'no afecta Proy.',
+      eff.impideAccionesActivas ? 'impide acc. activas' : '',
     ]
       .filter(Boolean)
       .join(', ');
-    return `${eff.nombre} (${eff.categoria}): penalizadores HA/ataque ${formatSignedMod(eff.ataque)}, HP/parada ${formatSignedMod(eff.parada)}, HE/esquiva ${formatSignedMod(eff.esquiva)}, Turno ${formatSignedMod(eff.turno)}, Física ${formatSignedMod(eff.accionFisica)} (${flags}). ${eff.resumen}`;
+    return `${eff.nombre} (${eff.categoria}): HA ${formatSignedMod(eff.ataque)}, HP ${formatSignedMod(eff.parada)}, HE ${formatSignedMod(eff.esquiva)}, Turno ${formatSignedMod(eff.turno)}, Física ${formatSignedMod(eff.accionFisica)} (${flags}).`;
   });
 }
 
@@ -562,6 +568,7 @@ export function extractRelevantExcerpt(
 /**
  * Recorta los extractos de las fuentes para garantizar que la suma total de caracteres
  * no supere `maxTotalChars` (por defecto 12.000).
+ * Cuando el total excede el presupuesto, prioriza las fuentes mejor puntuadas (top 2).
  */
 export function trimSourcesToBudget(
   sources: WikiAskSourcePayload[],
@@ -571,16 +578,20 @@ export function trimSourcesToBudget(
   const total = capped.reduce((sum, s) => sum + s.excerpt.length, 0);
   if (total <= maxTotalChars) return capped;
 
+  const weights = capped.map((_, idx) => (idx < 2 ? 1.6 : idx < 4 ? 1.0 : 0.7));
+  const totalWeight = weights.reduce((a, b) => a + b, 0);
+  const rawShares = weights.map((w) => Math.max(120, Math.floor((maxTotalChars * w) / totalWeight)));
+
   let used = 0;
   const out: WikiAskSourcePayload[] = [];
   for (let i = 0; i < capped.length; i += 1) {
     const src = capped[i];
-    const remainingSources = capped.length - i;
     const remainingBudget = maxTotalChars - used;
     if (remainingBudget <= 0) break;
 
-    const fairShare = Math.max(120, Math.floor(remainingBudget / remainingSources));
-    const allowed = Math.min(src.excerpt.length, fairShare, remainingBudget);
+    const remainingMinReserve = (capped.length - i - 1) * 120;
+    const targetShare = Math.max(120, Math.min(rawShares[i], remainingBudget - remainingMinReserve));
+    const allowed = Math.min(src.excerpt.length, targetShare, remainingBudget);
     const trimmed = truncateCleanly(src.excerpt, allowed);
     if (trimmed) {
       out.push({ ...src, excerpt: trimmed });
@@ -655,14 +666,26 @@ export async function askWikiQuestion(
 
   const loadedArticles = await Promise.all(candidateSlugs.map((slug) => loadWikiArticle(slug)));
   const rawSources: WikiAskSourcePayload[] = [];
-  const perSourceBudget = Math.min(
-    ASK_WIKI_MAX_PER_SOURCE_CHARS,
-    Math.floor(ASK_WIKI_MAX_CONTEXT_CHARS / Math.max(1, candidateSlugs.length)) + 400,
-  );
 
-  for (const art of loadedArticles) {
+  // En repreguntas cortas/referenciales, añadir palabras clave del último intercambio
+  // para que el extractor priorice los párrafos/estados mencionados antes ("Parálisis parcial", etc.).
+  const excerptKeywords = [...keywords];
+  if (trimmedHistory.length > 0 && isReferentialFollowUp(question, keywords)) {
+    for (const prevMsg of trimmedHistory.slice(-2)) {
+      for (const kw of extractQuestionKeywords(prevMsg.content)) {
+        if (!excerptKeywords.includes(kw)) {
+          excerptKeywords.push(kw);
+        }
+      }
+    }
+  }
+
+  for (let idx = 0; idx < loadedArticles.length; idx += 1) {
+    const art = loadedArticles[idx];
     if (!art) continue;
-    const excerpt = extractRelevantExcerpt(art, keywords, perSourceBudget);
+    const perSourceBudget =
+      idx < 2 ? ASK_WIKI_MAX_PER_SOURCE_CHARS : idx < 4 ? 1_800 : 1_000;
+    const excerpt = extractRelevantExcerpt(art, excerptKeywords, perSourceBudget);
     if (!excerpt) continue;
     rawSources.push({
       slug: art.slug,

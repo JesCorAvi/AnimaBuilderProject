@@ -265,9 +265,10 @@ describe('askWiki · Extracción de extractos y recorte de presupuesto', () => {
     const excerpt = extractRelevantExcerpt(presaArticle, ['apreso', 'penalizador'], 1200);
     expect(excerpt).toContain('Grados de Parálisis');
     expect(excerpt).toContain('Parálisis menor');
-    expect(excerpt).toContain('HP/parada -20');
-    expect(excerpt).toContain('HE/esquiva -40');
+    expect(excerpt).toContain('HP -20');
+    expect(excerpt).toContain('HE -40');
     expect(excerpt).toContain('Turno -20');
+    expect(excerpt).not.toContain('Sorpresa');
   });
 
   it('recorta el conjunto de fuentes para no superar el límite de 12.000 caracteres', () => {
