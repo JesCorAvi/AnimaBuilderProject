@@ -15,8 +15,19 @@ import {
   type WikiHistoryRecord,
 } from '@/db/charactersDb';
 import { WIKI_MAX_HISTORY, WIKI_MAX_PINS } from '@/wiki/schemas';
+import type { WikiAskSourcePayload } from '@/wiki/askWiki';
 import type { UnifiedSearchScope } from '@/wiki/search';
 import { registerWikiHistoryBridge } from '@/store/useCharacterStore';
+
+export interface WikiAskChatMessage {
+  id: string;
+  role: 'user' | 'assistant';
+  content: string;
+  createdAt: number;
+  usedSlugs?: string[];
+  sources?: WikiAskSourcePayload[];
+  errorKind?: 'unauthorized' | 'rate_limited' | 'offline' | 'no_sources' | 'validation' | 'error';
+}
 
 const LS_FALLBACK_PINS = 'anima_wiki_pins_v1';
 const LS_FALLBACK_FAVS = 'anima_wiki_favs_v1';
@@ -89,8 +100,12 @@ interface WikiStoreState {
   quickViewStack: Array<{ slug: string; title: string }>;
   navStack: WikiNavEntry[];
   navIndex: number;
+  // Hilo conversacional en memoria de pestaña (NO se persiste en Dexie/localStorage)
+  askMessages: WikiAskChatMessage[];
 
   hydrate: () => Promise<void>;
+  appendAskMessage: (message: WikiAskChatMessage) => void;
+  clearAskMessages: () => void;
   openArticle: (slug: string, title?: string) => void;
   goToIndex: (scope?: UnifiedSearchScope, category?: string, title?: string) => void;
   updateNavTitle: (slug: string, title: string) => void;
@@ -128,6 +143,14 @@ export const useWikiStore = create<WikiStoreState>((set, get) => ({
   quickViewStack: [],
   navStack: [],
   navIndex: -1,
+  askMessages: [],
+
+  appendAskMessage: (message) =>
+    set((state) => ({
+      askMessages: [...state.askMessages, message],
+    })),
+
+  clearAskMessages: () => set({ askMessages: [] }),
 
   hydrate: async () => {
     if (get().hydrated) return;

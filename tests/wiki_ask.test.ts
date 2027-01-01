@@ -4,10 +4,15 @@
 import { describe, expect, it } from 'vitest';
 import {
   ASK_WIKI_MAX_CONTEXT_CHARS,
+  ASK_WIKI_MAX_HISTORY_MESSAGES,
+  ASK_WIKI_MAX_HISTORY_MESSAGE_CHARS,
+  ASK_WIKI_MAX_HISTORY_TOTAL_CHARS,
   ASK_WIKI_MAX_SOURCES,
   extractQuestionKeywords,
   extractRelevantExcerpt,
+  isReferentialFollowUp,
   selectCandidateSlugsWithBacklinks,
+  trimHistoryForRequest,
   trimSourcesToBudget,
 } from '@/wiki/askWiki';
 import type { WikiArticle, WikiArticleSearchDoc, WikiBacklinksMap } from '@/wiki/schemas';
@@ -230,5 +235,101 @@ describe('askWiki · Extracción de extractos y recorte de presupuesto', () => {
     expect(trimmed.length).toBeLessThanOrEqual(ASK_WIKI_MAX_SOURCES);
     const total = trimmed.reduce((acc, s) => acc + s.excerpt.length, 0);
     expect(total).toBeLessThanOrEqual(ASK_WIKI_MAX_CONTEXT_CHARS);
+  });
+});
+
+describe('askWiki · Memoria multi-turno y repreguntas cortas', () => {
+  it('detecta repreguntas referenciales y recorta historial a 6 mensajes / 800 c/u / 3000 total', () => {
+    expect(isReferentialFollowUp('¿y qué arma usa?', ['arma', 'usa'])).toBe(true);
+    expect(isReferentialFollowUp('¿en qué nación nació él?', ['nacion', 'nacio', 'el'])).toBe(true);
+    expect(
+      isReferentialFollowUp('Diferencia entre resistencia física y mágica en combate', [
+        'diferencia',
+        'resistencia',
+        'fisica',
+        'magica',
+        'combate',
+      ]),
+    ).toBe(false);
+
+    const longHist = Array.from({ length: 10 }, (_, i) => ({
+      role: (i % 2 === 0 ? 'user' : 'assistant') as 'user' | 'assistant',
+      content: `msg-${i} ` + 'x'.repeat(1000),
+    }));
+    const trimmed = trimHistoryForRequest(longHist);
+    expect(trimmed.length).toBeLessThanOrEqual(ASK_WIKI_MAX_HISTORY_MESSAGES);
+    for (const m of trimmed) {
+      expect(m.content.length).toBeLessThanOrEqual(ASK_WIKI_MAX_HISTORY_MESSAGE_CHARS);
+    }
+    expect(trimmed.reduce((s, m) => s + m.content.length, 0)).toBeLessThanOrEqual(
+      ASK_WIKI_MAX_HISTORY_TOTAL_CHARS,
+    );
+    expect(trimmed[trimmed.length - 1].content.startsWith('msg-9')).toBe(true);
+  });
+
+  it('conserva previousSlugs y expande backlinks útiles en una repregunta sin nombre propio', () => {
+    const entries = [
+      makeDoc(
+        'daaku',
+        'Daaku',
+        'Pantera guardaespaldas personal de Lucanor Giovanni.',
+        'Recogida en Nanwe y mejorada con El Proceso.',
+      ),
+      makeDoc(
+        'lucanor-giovanni',
+        'Lucanor Giovanni',
+        'Señor de Wissenschaft y líder en Lucrecio.',
+        'Cuenta con la protección de Daaku.',
+      ),
+      makeDoc(
+        'garras-de-acero',
+        'Garras de Acero',
+        'Arma equipada habitualmente por Daaku en combate.',
+        'Hoja curva de aleación oscura.',
+      ),
+      makeDoc(
+        'nacion-nanwe',
+        'Nanwe',
+        'Región selvática remota.',
+        'Lugar de origen de bestias exóticas.',
+        'lore',
+        'lugares',
+      ),
+      makeDoc(
+        'otra-arma-aleatoria',
+        'Alabarda del Norte',
+        'Arma pesada de infantería en Togarini.',
+        'Sin relación con Daaku.',
+      ),
+    ];
+
+    const index = createArticleMiniSearch(entries.map((e) => e.doc));
+    const previews: Record<string, ArticlePreviewLookup> = {};
+    for (const e of entries) previews[e.preview.slug] = e.preview;
+
+    const backlinks: WikiBacklinksMap = {
+      daaku: [
+        { slug: 'garras-de-acero', title: 'Garras de Acero', namespace: 'lore', category: 'personajes', bookTheme: 'core' },
+        { slug: 'nacion-nanwe', title: 'Nanwe', namespace: 'lore', category: 'lugares', bookTheme: 'core' },
+      ],
+    };
+
+    const slugs = selectCandidateSlugsWithBacklinks({
+      question: '¿y qué arma usa?',
+      articleIndex: index,
+      loreArticleIndex: null,
+      articlePreviews: previews,
+      backlinksMap: backlinks,
+      history: [
+        { role: 'user', content: '¿Quién es el guardaespaldas de Lucanor?' },
+        { role: 'assistant', content: 'Es Daaku, una pantera negra.' },
+      ],
+      previousSlugs: ['daaku', 'lucanor-giovanni'],
+    });
+
+    expect(slugs.length).toBeLessThanOrEqual(ASK_WIKI_MAX_SOURCES);
+    expect(slugs).toContain('daaku');
+    expect(slugs).toContain('lucanor-giovanni');
+    expect(slugs).toContain('garras-de-acero');
   });
 });

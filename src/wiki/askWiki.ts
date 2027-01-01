@@ -28,6 +28,15 @@ export const ASK_WIKI_MAX_BACKLINK_EXPANSIONS = 2;
 export const ASK_WIKI_MAX_SOURCES = ASK_WIKI_TOP_RESULTS + ASK_WIKI_MAX_BACKLINK_EXPANSIONS; // 6
 export const ASK_WIKI_MAX_CONTEXT_CHARS = 12_000;
 export const ASK_WIKI_MAX_PER_SOURCE_CHARS = 2_400;
+export const ASK_WIKI_MAX_HISTORY_MESSAGES = 6;
+export const ASK_WIKI_MAX_HISTORY_MESSAGE_CHARS = 800;
+export const ASK_WIKI_MAX_HISTORY_TOTAL_CHARS = 3_000;
+export const ASK_WIKI_MAX_PREVIOUS_SLUGS = 2;
+
+export interface WikiAskHistoryMessage {
+  role: 'user' | 'assistant';
+  content: string;
+}
 
 export interface WikiAskSourcePayload {
   slug: string;
@@ -95,12 +104,64 @@ export function extractQuestionKeywords(question: string): string[] {
   return out;
 }
 
+const REFERENTIAL_FOLLOWUP_TERMS = new Set<string>([
+  'el', 'ella', 'ellos', 'ellas', 'su', 'sus', 'eso', 'esa', 'ese', 'esos', 'esas',
+  'esto', 'esta', 'este', 'estos', 'estas', 'tambien', 'mas', 'otro', 'otra', 'otros',
+  'arma', 'armas', 'espada', 'nivel', 'origen', 'nacion', 'pais', 'ciudad', 'raza',
+  'clase', 'edad', 'poder', 'poderes', 'tecnica', 'tecnicas', 'estilo', 'padre', 'madre',
+  'hermano', 'hermana', 'maestro', 'discipulo', 'guardaespaldas', 'afiliacion',
+  'usa', 'utiliza', 'lleva', 'tiene', 'nacio', 'vive', 'murio', 'pertenece', 'trabaja',
+]);
+
+/**
+ * Detecta si una nueva pregunta es una repregunta corta o referencial que depende
+ * del turno anterior (0 neuronas).
+ */
+export function isReferentialFollowUp(question: string, keywords: string[]): boolean {
+  if (keywords.length <= 3) return true;
+  const rawTokens = normalizeWikiText(question).split(' ').filter(Boolean);
+  return rawTokens.some((tok) => REFERENTIAL_FOLLOWUP_TERMS.has(tok));
+}
+
+/**
+ * Prepara el historial conversacional para enviarlo al Worker:
+ * últimos 6 mensajes, máx. 800 chars c/u y presupuesto total ≤ 3.000 chars.
+ */
+export function trimHistoryForRequest(
+  history: WikiAskHistoryMessage[] | undefined,
+): WikiAskHistoryMessage[] {
+  if (!history || history.length === 0) return [];
+  const recent = history.slice(-ASK_WIKI_MAX_HISTORY_MESSAGES);
+  const kept: WikiAskHistoryMessage[] = [];
+  let used = 0;
+
+  for (let i = recent.length - 1; i >= 0; i -= 1) {
+    const item = recent[i];
+    const clean = item.content.trim();
+    if (!clean) continue;
+    const perMsg =
+      clean.length <= ASK_WIKI_MAX_HISTORY_MESSAGE_CHARS
+        ? clean
+        : truncateCleanly(clean, ASK_WIKI_MAX_HISTORY_MESSAGE_CHARS);
+    const remaining = ASK_WIKI_MAX_HISTORY_TOTAL_CHARS - used;
+    if (remaining <= 0) break;
+    const finalText = perMsg.length <= remaining ? perMsg : truncateCleanly(perMsg, remaining);
+    if (finalText) {
+      kept.unshift({ role: item.role, content: finalText });
+      used += finalText.length;
+    }
+  }
+  return kept;
+}
+
 export interface CandidateSelectionParams {
   question: string;
   articleIndex: MiniSearch<WikiArticleSearchDoc>;
   loreArticleIndex?: MiniSearch<WikiArticleSearchDoc> | null;
   articlePreviews: Record<string, ArticlePreviewLookup>;
   backlinksMap: WikiBacklinksMap;
+  history?: WikiAskHistoryMessage[];
+  previousSlugs?: string[];
   topLimit?: number;
   backlinkSeeds?: number;
   maxBacklinkExpansions?: number;
@@ -118,9 +179,10 @@ function tokenMatchesText(term: string, normalizedText: string, words: Set<strin
 }
 
 /**
- * Selecciona hasta 4 artículos principales vía `searchUnified` y expande con hasta 2
- * artículos procedentes de los `backlinks` de los 2 resultados principales cuando sus
- * títulos, alias o resumen coincidan con términos de la pregunta.
+ * Selecciona hasta 4 artículos principales vía `searchUnified` (reforzando la búsqueda con
+ * títulos de `previousSlugs` o la última pregunta en repreguntas cortas/referenciales),
+ * conserva hasta 2 artículos de `previousSlugs` y expande sus `backlinks` + los de los
+ * resultados principales hasta el tope total de 6 fuentes.
  */
 export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionParams): string[] {
   const {
@@ -129,14 +191,51 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     loreArticleIndex,
     articlePreviews,
     backlinksMap,
+    history,
+    previousSlugs,
     topLimit = ASK_WIKI_TOP_RESULTS,
     backlinkSeeds = ASK_WIKI_BACKLINK_SEEDS,
     maxBacklinkExpansions = ASK_WIKI_MAX_BACKLINK_EXPANSIONS,
   } = params;
 
   const keywords = extractQuestionKeywords(question);
-  const cleanedQuery = keywords.length > 0 ? keywords.join(' ') : question.trim();
-  if (!cleanedQuery) return [];
+  const validPrevSlugs = (previousSlugs ?? [])
+    .filter((slug, idx, arr) => Boolean(articlePreviews[slug]) && arr.indexOf(slug) === idx)
+    .slice(0, ASK_WIKI_MAX_PREVIOUS_SLUGS);
+
+  const hasContext = validPrevSlugs.length > 0 || Boolean(history?.some((m) => m.role === 'user'));
+  const followUp = hasContext && isReferentialFollowUp(question, keywords);
+
+  // Términos de contexto (títulos de previousSlugs o palabras clave de la última pregunta de usuario)
+  const contextKeywords: string[] = [];
+  if (followUp) {
+    for (const prevSlug of validPrevSlugs) {
+      const pv = articlePreviews[prevSlug];
+      if (!pv) continue;
+      for (const kw of extractQuestionKeywords(pv.title)) {
+        if (!contextKeywords.includes(kw) && !keywords.includes(kw)) {
+          contextKeywords.push(kw);
+        }
+      }
+    }
+    if (contextKeywords.length === 0 && history && history.length > 0) {
+      for (let i = history.length - 1; i >= 0; i -= 1) {
+        if (history[i].role === 'user') {
+          for (const kw of extractQuestionKeywords(history[i].content)) {
+            if (!contextKeywords.includes(kw) && !keywords.includes(kw)) {
+              contextKeywords.push(kw);
+            }
+          }
+          break;
+        }
+      }
+    }
+  }
+
+  const combinedKeywords = [...keywords, ...contextKeywords];
+  const cleanedQuery =
+    combinedKeywords.length > 0 ? combinedKeywords.join(' ') : question.trim();
+  if (!cleanedQuery) return validPrevSlugs.slice(0, ASK_WIKI_MAX_SOURCES);
 
   const { results } = searchUnified({
     query: cleanedQuery,
@@ -151,22 +250,51 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     limit: Math.max(topLimit + 6, 10),
   });
 
+  // Conserva hasta 2 artículos de previousSlugs (priorizados en repreguntas) y añade nuevos resultados
   const wikiSlugs: string[] = [];
-  for (const r of results) {
-    if (r.source === 'wiki' && r.articleSlug && !wikiSlugs.includes(r.articleSlug)) {
-      wikiSlugs.push(r.articleSlug);
-      if (wikiSlugs.length >= topLimit) break;
+  if (followUp) {
+    for (const prevSlug of validPrevSlugs) {
+      if (!wikiSlugs.includes(prevSlug)) wikiSlugs.push(prevSlug);
     }
   }
 
-  if (wikiSlugs.length === 0 || keywords.length === 0 || maxBacklinkExpansions <= 0) {
-    return wikiSlugs;
+  const maxPrimary = followUp
+    ? Math.max(topLimit, Math.min(ASK_WIKI_MAX_SOURCES, validPrevSlugs.length + 2))
+    : topLimit;
+
+  for (const r of results) {
+    if (r.source === 'wiki' && r.articleSlug && !wikiSlugs.includes(r.articleSlug)) {
+      wikiSlugs.push(r.articleSlug);
+      if (wikiSlugs.length >= maxPrimary) break;
+    }
   }
 
-  const chosenSet = new Set(wikiSlugs);
-  const seedSlugs = wikiSlugs.slice(0, backlinkSeeds);
+  // Si no era repregunta referencial pero aún caben previousSlugs y hay sitio, no exceder 6
+  if (!followUp && validPrevSlugs.length > 0) {
+    for (const prevSlug of validPrevSlugs) {
+      if (!wikiSlugs.includes(prevSlug) && wikiSlugs.length < ASK_WIKI_MAX_SOURCES) {
+        wikiSlugs.push(prevSlug);
+      }
+    }
+  }
 
-  // Términos presentes en el título del primer/segundo resultado (para priorizar términos secundarios como "guardaespaldas")
+  const cappedPrimary = wikiSlugs.slice(0, ASK_WIKI_MAX_SOURCES);
+  const remainingSlots = ASK_WIKI_MAX_SOURCES - cappedPrimary.length;
+  if (
+    cappedPrimary.length === 0 ||
+    keywords.length === 0 ||
+    maxBacklinkExpansions <= 0 ||
+    remainingSlots <= 0
+  ) {
+    return cappedPrimary;
+  }
+
+  const chosenSet = new Set(cappedPrimary);
+  const seedSlugs = Array.from(
+    new Set([...validPrevSlugs, ...cappedPrimary.slice(0, backlinkSeeds)]),
+  );
+
+  // Términos presentes en el título de los artículos semilla (prioriza términos secundarios como "guardaespaldas", "arma", "espada")
   const seedTitleWords = new Set<string>();
   for (const seed of seedSlugs) {
     const pv = articlePreviews[seed];
@@ -210,12 +338,13 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     }
   }
 
+  const extrasLimit = Math.min(maxBacklinkExpansions, remainingSlots);
   const extras = Array.from(candidateScores.entries())
     .sort((a, b) => b[1].score - a[1].score || a[1].title.localeCompare(b[1].title, 'es'))
-    .slice(0, maxBacklinkExpansions)
+    .slice(0, extrasLimit)
     .map(([slug]) => slug);
 
-  return [...wikiSlugs, ...extras];
+  return [...cappedPrimary, ...extras].slice(0, ASK_WIKI_MAX_SOURCES);
 }
 
 function tokensToPlain(tokens: WikiInlineToken[]): string {
@@ -429,7 +558,11 @@ export function trimSourcesToBudget(
  */
 export async function askWikiQuestion(
   rawQuestion: string,
-  options?: { signal?: AbortSignal },
+  options?: {
+    signal?: AbortSignal;
+    history?: WikiAskHistoryMessage[];
+    previousSlugs?: string[];
+  },
 ): Promise<AskWikiResult> {
   const question = rawQuestion.trim();
   if (question.length < 2) {
@@ -462,6 +595,7 @@ export async function askWikiQuestion(
     loadWikiSearchIndexLore(),
   ]);
 
+  const trimmedHistory = trimHistoryForRequest(options?.history);
   const keywords = extractQuestionKeywords(question);
   const candidateSlugs = selectCandidateSlugsWithBacklinks({
     question,
@@ -469,6 +603,8 @@ export async function askWikiQuestion(
     loreArticleIndex: loreIndex,
     articlePreviews: manifest.previews,
     backlinksMap,
+    history: trimmedHistory,
+    previousSlugs: options?.previousSlugs,
   });
 
   if (candidateSlugs.length === 0) {
@@ -516,7 +652,11 @@ export async function askWikiQuestion(
         'Content-Type': 'application/json',
         Accept: 'application/json',
       },
-      body: JSON.stringify({ question, sources }),
+      body: JSON.stringify({
+        question,
+        sources,
+        ...(trimmedHistory.length > 0 ? { history: trimmedHistory } : {}),
+      }),
       signal: options?.signal,
     });
   } catch (err: unknown) {
