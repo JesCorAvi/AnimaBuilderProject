@@ -388,7 +388,11 @@ function expandStatusEffectsEmbed(filter?: string, limit = 30): string[] {
   });
 }
 
-function articleToSegments(article: WikiArticle): string[] {
+function articleToSegments(article: WikiArticle): {
+  segments: string[];
+  pinnedStatusLines: string[];
+} {
+  const pinnedStatusLines: string[] = [];
   const segments: string[] = [];
   let pendingHeading = '';
 
@@ -447,7 +451,12 @@ function articleToSegments(article: WikiArticle): string[] {
           if (lines.length > 0) {
             pendingHeading = '';
             for (const line of lines) {
-              segments.push(heading ? `${heading} — ${line}` : line);
+              const formatted = heading ? `${heading} — ${line}` : line;
+              if (block.filter) {
+                pinnedStatusLines.push(formatted);
+              } else {
+                segments.push(formatted);
+              }
             }
           }
         }
@@ -461,10 +470,10 @@ function articleToSegments(article: WikiArticle): string[] {
   }
 
   for (const faq of article.authorFaqs) {
-    pushSegment(`FAQ Autor (${faq.question}): ${faq.summary}`);
+    segments.push(`FAQ Autor (${faq.question}): ${faq.summary}`);
   }
 
-  return segments;
+  return { segments, pinnedStatusLines };
 }
 
 function truncateCleanly(text: string, maxChars: number): string {
@@ -513,7 +522,20 @@ export function extractRelevantExcerpt(
     appendPart(`Pasos: ${article.tldrSteps.join(' ')}`);
   }
 
-  const segments = articleToSegments(article);
+  const { segments, pinnedStatusLines } = articleToSegments(article);
+
+  // Fijar siempre bloques filtrados de `status-effects` (p. ej. Presa / Parálisis: HP -20, HE -40)
+  // justo después del resumen para que ningún recorte de prosa los pierda.
+  if (pinnedStatusLines.length > 0 && currentLen < maxChars - 80) {
+    const pinCap = Math.min(maxChars - currentLen, 750);
+    let pinUsed = 0;
+    for (const line of pinnedStatusLines) {
+      if (pinUsed + line.length + 1 > pinCap) break;
+      if (!appendPart(line)) break;
+      pinUsed += line.length + 1;
+    }
+  }
+
   if (segments.length > 0 && currentLen < maxChars - 80) {
     const normTldr = normalizeWikiText(article.tldr);
     const scored = segments.map((seg, idx) => {

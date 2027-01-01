@@ -128,18 +128,28 @@ function renderFormattedAnswer(
 }
 
 function getPreviousContextSlugs(messages: WikiAskChatMessage[]): string[] {
-  for (let i = messages.length - 1; i >= 0; i -= 1) {
+  const picked: string[] = [];
+  let seenAssistantTurns = 0;
+
+  for (let i = messages.length - 1; i >= 0 && seenAssistantTurns < 2 && picked.length < 2; i -= 1) {
     const msg = messages[i];
     if (msg.role === 'assistant' && !msg.errorKind) {
-      if (msg.usedSlugs && msg.usedSlugs.length > 0) {
-        return msg.usedSlugs.slice(0, 2);
-      }
-      if (msg.sources && msg.sources.length > 0) {
-        return msg.sources.slice(0, 2).map((s) => s.slug);
+      seenAssistantTurns += 1;
+      const candidates =
+        msg.usedSlugs && msg.usedSlugs.length > 0
+          ? msg.usedSlugs
+          : msg.sources
+            ? msg.sources.slice(0, 2).map((s) => s.slug)
+            : [];
+      for (const slug of candidates) {
+        if (!picked.includes(slug)) {
+          picked.push(slug);
+          if (picked.length >= 2) break;
+        }
       }
     }
   }
-  return [];
+  return picked;
 }
 
 /**
