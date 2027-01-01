@@ -19,6 +19,7 @@ import {
   WIKI_AI_USER_LIMIT_PER_HOUR,
   checkAndConsumeWikiAskRateLimit,
   clampSourcesToContextBudget,
+  extractAiResponseText,
   handleWikiAskRoute,
   resetWikiAskRateLimits,
   sanitizeAnswerAndExtractSlugs,
@@ -486,6 +487,22 @@ describe('POST /api/wiki-ask security, quota caps, and RAG grounding', () => {
       { slug: 'a', title: 'Uno', category: 'lore', excerpt: 't' },
     ]);
     expect(sanitized).toEqual({ answer: '[[a|Uno]] y Dos y [[a|Otra vez]]', usedSlugs: ['a'] });
+
+    // Soporta tanto Chat Completions (`choices[0].message.content`) como `{ response }` clásico
+    expect(
+      extractAiResponseText({
+        choices: [{ message: { content: 'Respuesta [[presa|Presa]].' } }],
+      }),
+    ).toBe('Respuesta [[presa|Presa]].');
+    expect(
+      extractAiResponseText({
+        choices: [{ message: { content: [{ type: 'text', text: 'Parte 1 ' }, { type: 'text', text: 'Parte 2' }] } }],
+      }),
+    ).toBe('Parte 1 Parte 2');
+    expect(extractAiResponseText({ response: 'Formato clásico.' })).toBe('Formato clásico.');
+    expect(getAiCalls()[0].input).toMatchObject({
+      chat_template_kwargs: { enable_thinking: false },
+    });
   });
 
   it('enforces per-userId rate limit without blocking other users and enforces global safety cap', () => {

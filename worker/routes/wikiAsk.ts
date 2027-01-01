@@ -16,12 +16,14 @@ import type { Env } from '../env.ts';
 import { errorResponse, jsonResponse, verifyCsrfOrigin } from '../http.ts';
 
 /**
- * Modelo ligero, activo y económico en neuronas dentro del catálogo Workers AI
- * (`11.161` neuronas/M entrada · `24.215` neuronas/M salida en plan Free de 10.000/día).
- * Alternativas configurables: `@cf/meta/llama-4-scout-17b-16e-instruct` o
+ * Modelo activo, ligero (MoE 4B activos) y económico en neuronas en el catálogo vivo
+ * de Workers AI (`$0,10/M` entrada · `$0,30/M` salida ≈ `~37` neuronas por consulta RAG
+ * con `enable_thinking: false` → `~270` consultas/día en plan Free de 10.000/día).
+ * Alternativas activas verificadas con `wrangler ai models list`:
+ * `@cf/zai-org/glm-4.7-flash`, `@cf/ibm-granite/granite-4.0-h-micro`,
  * `@cf/mistralai/mistral-small-3.1-24b-instruct`.
  */
-export const WIKI_AI_MODEL = '@cf/meta/llama-3.1-8b-instruct-awq' as const;
+export const WIKI_AI_MODEL = '@cf/google/gemma-4-26b-a4b-it' as const;
 
 export const WIKI_AI_MAX_QUESTION_CHARS = 300;
 export const WIKI_AI_MAX_SOURCES = 6;
@@ -224,9 +226,49 @@ export function sanitizeAnswerAndExtractSlugs(
   };
 }
 
+/**
+ * Extrae el texto generado tanto de respuestas OpenAI Chat Completions
+ * (`{ choices: [{ message: { content } }] }`) como del formato clásico (`{ response }`).
+ */
+export function extractAiResponseText(aiResult: unknown): string {
+  if (typeof aiResult === 'string') return aiResult;
+  if (typeof aiResult !== 'object' || aiResult === null) return '';
+
+  if ('choices' in aiResult) {
+    const choices = (aiResult as { choices?: unknown }).choices;
+    if (Array.isArray(choices) && choices.length > 0) {
+      const first = choices[0];
+      if (typeof first === 'object' && first !== null && 'message' in first) {
+        const msg = (first as { message?: unknown }).message;
+        if (typeof msg === 'object' && msg !== null && 'content' in msg) {
+          const content = (msg as { content?: unknown }).content;
+          if (typeof content === 'string') return content;
+          if (Array.isArray(content)) {
+            return content
+              .map((part) =>
+                typeof part === 'object' && part !== null && 'text' in part
+                  ? String((part as { text?: unknown }).text ?? '')
+                  : '',
+              )
+              .join('');
+          }
+        }
+      }
+    }
+  }
+
+  if ('response' in aiResult) {
+    const resp = (aiResult as { response?: unknown }).response;
+    if (typeof resp === 'string') return resp;
+  }
+
+  return '';
+}
+
 function classifyAiError(err: unknown): { status: number; code: string; message: string } {
   const raw = err instanceof Error ? err.message : String(err ?? '');
   const lower = raw.toLowerCase();
+  console.warn('[wiki-ask] Workers AI error:', raw.slice(0, 400));
 
   if (
     lower.includes('429') ||
@@ -240,6 +282,24 @@ function classifyAiError(err: unknown): { status: number; code: string; message:
       code: 'AI_QUOTA_EXCEEDED',
       message:
         'Se ha alcanzado temporalmente la cuota de Cloudflare Workers AI. Inténtalo de nuevo más tarde.',
+    };
+  }
+
+  if (lower.includes('5028') || lower.includes('deprecated')) {
+    return {
+      status: 503,
+      code: 'AI_MODEL_DEPRECATED',
+      message:
+        'El modelo configurado en Workers AI está retirado o no disponible. Revisa WIKI_AI_MODEL.',
+    };
+  }
+
+  if (lower.includes('agree') || lower.includes('license') || lower.includes('terms')) {
+    return {
+      status: 503,
+      code: 'AI_TERMS_REQUIRED',
+      message:
+        'Es necesario aceptar los términos del modelo en Cloudflare Workers AI antes de usarlo.',
     };
   }
 
@@ -336,14 +396,10 @@ export async function handleWikiAskRoute(request: Request, env: Env): Promise<Re
       ],
       max_tokens: 450,
       temperature: 0.1,
+      chat_template_kwargs: { enable_thinking: false },
     });
 
-    const rawText =
-      typeof aiResult === 'string'
-        ? aiResult
-        : typeof aiResult === 'object' && aiResult !== null && 'response' in aiResult
-          ? String((aiResult as { response?: unknown }).response ?? '')
-          : '';
+    const rawText = extractAiResponseText(aiResult);
 
     if (!rawText.trim()) {
       return errorResponse(
