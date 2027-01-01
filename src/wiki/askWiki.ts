@@ -248,8 +248,93 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     catalogIndex: null,
     catalogById: new Map(),
     allCatalogItems: [],
-    limit: Math.max(topLimit + 6, 10),
+    limit: Math.max(topLimit + 6, 12),
   });
+
+  // Ranking RAG complementario por término (0 neuronas): evita que la expansión de alias de
+  // palabras genéricas ("esquiva" -> "he", "penalizador" -> "miedo") entierre términos raros y
+  // decisivos como "apresado" -> `presa` o nombres propios de lore.
+  const perTermScores = new Map<string, number>();
+  const activeIndices: Array<MiniSearch<WikiArticleSearchDoc>> = [articleIndex];
+  if (loreArticleIndex && loreArticleIndex !== articleIndex) {
+    activeIndices.push(loreArticleIndex);
+  }
+  const scoredTerms = combinedKeywords.filter((kw) => kw.length >= 3).slice(0, 8);
+  for (const term of scoredTerms) {
+    const isContextTerm = contextKeywords.includes(term);
+    const termHits = new Map<string, number>();
+    let usedFuzzyFallback = false;
+
+    // 1) Pasada exacta/prefijo (sin fuzzy): evita que "apresado" o "penalizador"
+    //    se mezclen con "analizador" / "apresurado" / erratas en 30 artículos de lore.
+    for (const idx of activeIndices) {
+      const hits = idx.search(term, {
+        fuzzy: 0,
+        prefix: term.length >= 4,
+        combineWith: 'AND',
+      });
+      for (const hit of hits.slice(0, 12)) {
+        const slug = String(hit.slug ?? hit.id);
+        const pv = articlePreviews[slug];
+        if (!pv) continue;
+        const nsBoost = pv.namespace === 'reglas' ? 1.35 : 1.0;
+        const val = hit.score * nsBoost;
+        const prev = termHits.get(slug) ?? 0;
+        if (val > prev) termHits.set(slug, val);
+      }
+    }
+
+    // 2) Fallback fuzzy suave solo si no hubo coincidencias exactas
+    if (termHits.size === 0 && term.length >= 5) {
+      usedFuzzyFallback = true;
+      for (const idx of activeIndices) {
+        const hits = idx.search(term, {
+          fuzzy: 0.2,
+          prefix: true,
+          combineWith: 'AND',
+        });
+        for (const hit of hits.slice(0, 6)) {
+          const slug = String(hit.slug ?? hit.id);
+          const pv = articlePreviews[slug];
+          if (!pv) continue;
+          const nsBoost = pv.namespace === 'reglas' ? 1.35 : 1.0;
+          const val = hit.score * nsBoost;
+          const prev = termHits.get(slug) ?? 0;
+          if (val > prev) termHits.set(slug, val);
+        }
+      }
+    }
+
+    if (termHits.size === 0) continue;
+    // Peso IDF: un término exacto que aparece en 1-4 artículos pesa mucho más que uno en 20+
+    const matchQuality = usedFuzzyFallback ? 0.25 : 1.0;
+    const idfWeight =
+      Math.log(1 + 20 / termHits.size) * (isContextTerm ? 0.75 : 1) * matchQuality;
+    const rankedHits = Array.from(termHits.entries())
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 8);
+    const maxHitScore = rankedHits[0]?.[1] || 1;
+    for (const [slug, rawScore] of rankedHits) {
+      const normScore = rawScore / maxHitScore;
+      perTermScores.set(slug, (perTermScores.get(slug) ?? 0) + normScore * idfWeight * 10);
+    }
+  }
+
+  // Fusión ponderada entre ranking por término raro/distinto y ranking global de searchUnified
+  const fusedScores = new Map<string, number>();
+  for (const [slug, score] of perTermScores.entries()) {
+    fusedScores.set(slug, score);
+  }
+  const maxUnified = results[0]?.score || 1;
+  for (let i = 0; i < results.length; i += 1) {
+    const r = results[i];
+    if (r.source !== 'wiki' || !r.articleSlug) continue;
+    const normUni = (r.score / maxUnified) * 6;
+    fusedScores.set(r.articleSlug, (fusedScores.get(r.articleSlug) ?? 0) + normUni);
+  }
+  const rankedSlugs = Array.from(fusedScores.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([slug]) => slug);
 
   // Conserva hasta 2 artículos de previousSlugs (priorizados en repreguntas) y añade nuevos resultados
   const wikiSlugs: string[] = [];
@@ -263,9 +348,9 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     ? Math.max(topLimit, Math.min(ASK_WIKI_MAX_SOURCES, validPrevSlugs.length + 2))
     : topLimit;
 
-  for (const r of results) {
-    if (r.source === 'wiki' && r.articleSlug && !wikiSlugs.includes(r.articleSlug)) {
-      wikiSlugs.push(r.articleSlug);
+  for (const slug of rankedSlugs) {
+    if (!wikiSlugs.includes(slug)) {
+      wikiSlugs.push(slug);
       if (wikiSlugs.length >= maxPrimary) break;
     }
   }

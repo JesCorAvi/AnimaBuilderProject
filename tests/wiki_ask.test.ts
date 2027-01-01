@@ -380,4 +380,55 @@ describe('askWiki · Memoria multi-turno y repreguntas cortas', () => {
     expect(slugs).toContain('lucanor-giovanni');
     expect(slugs).toContain('garras-de-acero');
   });
+
+  it('prioriza coincidencias exactas de términos raros (apresado -> presa) sobre términos genéricos (esquiva)', () => {
+    const entries = [
+      makeDoc(
+        'presa',
+        'Presa',
+        'Maniobra para inmovilizar; mientras mantiene al rival apresado sufre Parálisis menor.',
+        'La esquiva y parada sufren penalizador.',
+        'reglas',
+        'combate',
+      ),
+      makeDoc(
+        'ataque-y-defensa',
+        'Ataque y Defensa',
+        'Habilidad de esquiva y parada en combate.',
+        'Uso opuesto de esquiva y parada con penalizador.',
+        'reglas',
+        'combate',
+      ),
+      makeDoc(
+        'otra-esquiva',
+        'Defensa con Esquiva',
+        'Detalles de esquiva y penalizador de armadura.',
+        'Esquiva ante proyectiles.',
+        'reglas',
+        'combate',
+      ),
+      makeDoc(
+        'tercera-esquiva',
+        'Regla de Esquiva',
+        'Esquiva frente a ataques de área con penalizador.',
+        'Esquiva básica.',
+        'reglas',
+        'combate',
+      ),
+    ];
+
+    const index = createArticleMiniSearch(entries.map((e) => e.doc));
+    const previews: Record<string, ArticlePreviewLookup> = {};
+    for (const e of entries) previews[e.preview.slug] = e.preview;
+
+    const slugs = selectCandidateSlugsWithBacklinks({
+      question: 'Si me defiendo con esquiva mientras tengo a alguien apresado, qué penalizador tengo?',
+      articleIndex: index,
+      loreArticleIndex: null,
+      articlePreviews: previews,
+      backlinksMap: {},
+    });
+
+    expect(slugs[0]).toBe('presa');
+  });
 });
