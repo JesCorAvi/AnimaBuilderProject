@@ -24,7 +24,7 @@ function makeDoc(
   tldr: string,
   bodyText: string,
   namespace: 'reglas' | 'lore' = 'lore',
-  category: 'personajes' | 'combate' | 'lugares' | 'organizaciones' = 'personajes',
+  category: 'personajes' | 'combate' | 'lugares' | 'organizaciones' | 'sistema' = 'personajes',
 ): { doc: WikiArticleSearchDoc; preview: ArticlePreviewLookup } {
   return {
     doc: {
@@ -265,8 +265,9 @@ describe('askWiki · Extracción de extractos y recorte de presupuesto', () => {
     const excerpt = extractRelevantExcerpt(presaArticle, ['apreso', 'penalizador'], 1200);
     expect(excerpt).toContain('Grados de Parálisis');
     expect(excerpt).toContain('Parálisis menor');
-    expect(excerpt).toContain('HP -20');
-    expect(excerpt).toContain('HE -40');
+    expect(excerpt).toContain('HA (Ataque) -20');
+    expect(excerpt).toContain('HP (Parada) -20');
+    expect(excerpt).toContain('HE (Esquiva) -40');
     expect(excerpt).toContain('Turno -20');
     expect(excerpt).not.toContain('Sorpresa');
   });
@@ -430,5 +431,69 @@ describe('askWiki · Memoria multi-turno y repreguntas cortas', () => {
     });
 
     expect(slugs[0]).toBe('presa');
+  });
+
+  it('atenúa falsos hits de cuerpo en Lore ante señal mecánica sin penalizar PNJs cuyo título coincide', () => {
+    const entries = [
+      makeDoc(
+        'presa',
+        'Presa',
+        'Maniobra para inmovilizar; mientras mantiene al rival apresado sufre Parálisis menor.',
+        'La esquiva y parada sufren penalizador.',
+        'reglas',
+        'combate',
+      ),
+      makeDoc(
+        'estados-alterados',
+        'Estados Alterados',
+        'Tabla viva de penalizador en combate para esquiva y parada.',
+        'Parálisis menor aplica esquiva -40.',
+        'reglas',
+        'sistema',
+      ),
+      makeDoc(
+        'el-albatros',
+        'El Albatros',
+        'Carguero atrapado en el hielo.',
+        'Su tripulación quedó apresado bajo la tormenta.',
+        'lore',
+        'lugares',
+      ),
+      makeDoc(
+        'alystaire-fardelys',
+        'Alystaire Fardelys',
+        'Guerrero legendario de Gaïa.',
+        'Empuña una espada ancestral en combate.',
+        'lore',
+        'personajes',
+      ),
+    ];
+
+    const index = createArticleMiniSearch(entries.map((e) => e.doc));
+    const previews: Record<string, ArticlePreviewLookup> = {};
+    for (const e of entries) previews[e.preview.slug] = e.preview;
+
+    // Q1 mecánica: presa #1 y estados-alterados por delante de el-albatros
+    const mechSlugs = selectCandidateSlugsWithBacklinks({
+      question: 'Si me defiendo con esquiva mientras tengo a alguien apresado, qué penalizador tengo?',
+      articleIndex: index,
+      loreArticleIndex: null,
+      articlePreviews: previews,
+      backlinksMap: {},
+    });
+    expect(mechSlugs[0]).toBe('presa');
+    expect(mechSlugs.indexOf('estados-alterados')).toBeLessThan(
+      mechSlugs.indexOf('el-albatros') === -1 ? 99 : mechSlugs.indexOf('el-albatros'),
+    );
+
+    // Lore con palabra mecánica ("arma"): Alystaire sigue #1
+    const loreSlugs = selectCandidateSlugsWithBacklinks({
+      question: '¿Qué arma usa Alystaire Fardelys?',
+      articleIndex: index,
+      loreArticleIndex: null,
+      articlePreviews: previews,
+      backlinksMap: {},
+    });
+    expect(loreSlugs[0]).toBe('alystaire-fardelys');
   });
 });

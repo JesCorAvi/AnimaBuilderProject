@@ -677,6 +677,12 @@ describe('POST /api/wiki-ask security, quota caps, and RAG grounding', () => {
     };
     expect(callInput.messages).toHaveLength(4);
     expect(callInput.messages[0].role).toBe('system');
+    expect(callInput.messages[0].content).toContain('HE = Habilidad de Esquiva');
+    expect(callInput.messages[0].content).toContain('HP = Habilidad de Parada');
+    expect(callInput.messages[0].content).toContain('combinar dos hechos explícitos');
+    expect(getAiCalls()[0].input).toMatchObject({
+      chat_template_kwargs: { enable_thinking: false },
+    });
     expect(callInput.messages[1]).toEqual({
       role: 'user',
       content: '¿Quién es el guardaespaldas de Lucanor?',

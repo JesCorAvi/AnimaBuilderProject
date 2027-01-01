@@ -179,6 +179,28 @@ function tokenMatchesText(term: string, normalizedText: string, words: Set<strin
   return false;
 }
 
+const MECHANICAL_SIGNAL_TERMS = new Set<string>([
+  'penalizador', 'penalizadores', 'bono', 'bonos', 'regla', 'reglas',
+  'esquiva', 'esquivar', 'parada', 'parar', 'tirada', 'tiradas',
+  'dificultad', 'coste', 'pd', 'pds', 'pc', 'pcs', 'ta', 'ha', 'hp',
+  'he', 'hd', 'cm', 'turno', 'iniciativa', 'presa', 'apresado',
+  'derribado', 'cordura', 'shock', 'ventaja', 'ventajas',
+  'desventaja', 'desventajas', 'ataque', 'defensa', 'defiendo',
+  'iguales', 'lucho', 'escudo', 'escudos',
+]);
+
+function hasTitleOrAliasMatch(pv: ArticlePreviewLookup, terms: string[]): boolean {
+  const normTitle = normalizeWikiText(`${pv.title} ${pv.aliases.join(' ')}`);
+  const titleWords = normTitle.split(' ').filter(Boolean);
+  for (const term of terms) {
+    if (term.length < 3) continue;
+    if (titleWords.some((w) => w === term || (term.length >= 4 && w.startsWith(term)))) {
+      return true;
+    }
+  }
+  return false;
+}
+
 /**
  * Selecciona hasta 4 artículos principales vía `searchUnified` (reforzando la búsqueda con
  * títulos de `previousSlugs` o la última pregunta en repreguntas cortas/referenciales),
@@ -254,7 +276,9 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
   // Ranking RAG complementario por término (0 neuronas): evita que la expansión de alias de
   // palabras genéricas ("esquiva" -> "he", "penalizador" -> "miedo") entierre términos raros y
   // decisivos como "apresado" -> `presa` o nombres propios de lore.
+  const hasMechanicalSignal = combinedKeywords.some((kw) => MECHANICAL_SIGNAL_TERMS.has(kw));
   const perTermScores = new Map<string, number>();
+  const exactTermCounts = new Map<string, number>();
   const activeIndices: Array<MiniSearch<WikiArticleSearchDoc>> = [articleIndex];
   if (loreArticleIndex && loreArticleIndex !== articleIndex) {
     activeIndices.push(loreArticleIndex);
@@ -277,7 +301,12 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
         const slug = String(hit.slug ?? hit.id);
         const pv = articlePreviews[slug];
         if (!pv) continue;
-        const nsBoost = pv.namespace === 'reglas' ? 1.35 : 1.0;
+        const nsBoost =
+          pv.namespace === 'reglas'
+            ? hasMechanicalSignal
+              ? 1.55
+              : 1.2
+            : 1.0;
         const val = hit.score * nsBoost;
         const prev = termHits.get(slug) ?? 0;
         if (val > prev) termHits.set(slug, val);
@@ -297,7 +326,12 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
           const slug = String(hit.slug ?? hit.id);
           const pv = articlePreviews[slug];
           if (!pv) continue;
-          const nsBoost = pv.namespace === 'reglas' ? 1.35 : 1.0;
+          const nsBoost =
+            pv.namespace === 'reglas'
+              ? hasMechanicalSignal
+                ? 1.55
+                : 1.2
+              : 1.0;
           const val = hit.score * nsBoost;
           const prev = termHits.get(slug) ?? 0;
           if (val > prev) termHits.set(slug, val);
@@ -317,10 +351,16 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     for (const [slug, rawScore] of rankedHits) {
       const normScore = rawScore / maxHitScore;
       perTermScores.set(slug, (perTermScores.get(slug) ?? 0) + normScore * idfWeight * 10);
+      if (!usedFuzzyFallback) {
+        exactTermCounts.set(slug, (exactTermCounts.get(slug) ?? 0) + 1);
+      }
     }
   }
 
-  // Fusión ponderada entre ranking por término raro/distinto y ranking global de searchUnified
+  // Fusión ponderada + bono por cobertura multitérmino + protección segura contra falsos hits de Lore:
+  // Si hay señal mecánica clara y un artículo de `lore` NO coincide en su título ni alias,
+  // se atenúa para que un único término raro en prosa de lore (p. ej. "apresado" en "El Albatros")
+  // no desplace a los artículos de reglas que coinciden en varios términos.
   const fusedScores = new Map<string, number>();
   for (const [slug, score] of perTermScores.entries()) {
     fusedScores.set(slug, score);
@@ -331,6 +371,33 @@ export function selectCandidateSlugsWithBacklinks(params: CandidateSelectionPara
     if (r.source !== 'wiki' || !r.articleSlug) continue;
     const normUni = (r.score / maxUnified) * 6;
     fusedScores.set(r.articleSlug, (fusedScores.get(r.articleSlug) ?? 0) + normUni);
+  }
+
+  for (const [slug, baseScore] of fusedScores.entries()) {
+    const pv = articlePreviews[slug];
+    if (!pv) continue;
+    const exactCount = exactTermCounts.get(slug) ?? 0;
+    const titleMatched = hasTitleOrAliasMatch(pv, combinedKeywords);
+
+    let adjusted = baseScore;
+    // Cobertura multitérmino: recompensa clara por coincidir con >= 2 términos exactos
+    if (exactCount >= 2) {
+      adjusted += (exactCount - 1) * 14;
+    }
+    // Bono suave cuando el propio título o alias coincide con la pregunta (sin dejar que una
+    // palabra genérica como "regla"/"esquiva" tape una coincidencia rara y exacta como "apresado")
+    if (titleMatched) {
+      adjusted *= 1.12;
+    }
+    // Atenuar falsos hits de cuerpo en Lore solo ante señal mecánica clara y sin match en título/alias
+    if (hasMechanicalSignal && pv.namespace === 'lore' && !titleMatched) {
+      adjusted *= exactCount <= 1 ? 0.35 : 0.65;
+    }
+    // Refuerzo suave a reglas cuando hay señal mecánica clara
+    if (hasMechanicalSignal && pv.namespace === 'reglas') {
+      adjusted *= 1.35;
+    }
+    fusedScores.set(slug, adjusted);
   }
   const rankedSlugs = Array.from(fusedScores.entries())
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
@@ -469,7 +536,7 @@ function expandStatusEffectsEmbed(filter?: string, limit = 30): string[] {
     ]
       .filter(Boolean)
       .join(', ');
-    return `${eff.nombre} (${eff.categoria}): HA ${formatSignedMod(eff.ataque)}, HP ${formatSignedMod(eff.parada)}, HE ${formatSignedMod(eff.esquiva)}, Turno ${formatSignedMod(eff.turno)}, Física ${formatSignedMod(eff.accionFisica)} (${flags}).`;
+    return `${eff.nombre} (${eff.categoria}): HA (Ataque) ${formatSignedMod(eff.ataque)}, HP (Parada) ${formatSignedMod(eff.parada)}, HE (Esquiva) ${formatSignedMod(eff.esquiva)}, Turno ${formatSignedMod(eff.turno)}, Física ${formatSignedMod(eff.accionFisica)} (${flags}).`;
   });
 }
 
