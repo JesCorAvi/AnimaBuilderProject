@@ -502,6 +502,13 @@ describe('POST /api/wiki-ask security, quota caps, and RAG grounding', () => {
       usedSlugs: ['lucanor-giovanni'],
     });
 
+    // Limpia wikilinks truncados al final y convierte viñetas inline `. * **` en saltos reales
+    const truncated = sanitizeAnswerAndExtractSlugs(
+      'Mecánica: * **Efectos:** Parálisis menor. * **Variante de [[tablas-de',
+      [{ slug: 'presa', title: 'Presa', category: 'combate', excerpt: 't' }],
+    );
+    expect(truncated.answer).toBe('Mecánica:\n\n- **Efectos:** Parálisis menor.');
+
     // Soporta tanto Chat Completions (`choices[0].message.content`) como `{ response }` clásico
     expect(
       extractAiResponseText({
