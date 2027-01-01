@@ -488,6 +488,16 @@ describe('POST /api/wiki-ask security, quota caps, and RAG grounding', () => {
     ]);
     expect(sanitized).toEqual({ answer: '[[a|Uno]] y Dos y [[a|Otra vez]]', usedSlugs: ['a'] });
 
+    // Limpia URLs/enlaces Markdown inventados sin borrar números legítimos ("Proceso 1")
+    const noUrls = sanitizeAnswerAndExtractSlugs(
+      'La pantera de [[lucanor-giovanni|Lucanor Giovanni]] sufrió El Proceso 1(https://wiki.anima.beyondfantasy/lucanor-giovanni). Ver [1](https://example.com) y [Wissenschaft](https://example.com/w).',
+      [{ slug: 'lucanor-giovanni', title: 'Lucanor Giovanni', category: 'personajes', excerpt: 't' }],
+    );
+    expect(noUrls).toEqual({
+      answer: 'La pantera de [[lucanor-giovanni|Lucanor Giovanni]] sufrió El Proceso 1. Ver y Wissenschaft.',
+      usedSlugs: ['lucanor-giovanni'],
+    });
+
     // Soporta tanto Chat Completions (`choices[0].message.content`) como `{ response }` clásico
     expect(
       extractAiResponseText({
